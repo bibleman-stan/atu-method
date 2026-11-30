@@ -53,3 +53,7 @@ Each class needs a known-good and a known-bad case and the over-merge audit.
 - parser training (closed, 21–6).
 
 **Prerequisite for any parse measurement:** label the yardstick by author.
+
+## Status — later the same day (readers-bofm `7041a6d`)
+
+Recommendation A was carried out before the one-time regeneration: **12 head loops reverted** to `45278ed` by character position; **55 continuous multi-root merges split** back into their sentences (rendering-neutral); **40 interleaved multi-root sentences left as they are** — every repair tried (root→parataxis, cut at old boundaries, restore old sentences whole) merged lines (e.g. 3 Ne 13:25, Mosiah 20:25, Ether 14:17), and they render correctly today. **Not done:** the Alma 34:7 fix into the JSON, and the CoNLL-U re-export (no consumer reads it for output; validators still read `llm-direct/`, a26). Reported by the readers-bofm session; the regeneration commit message states the same counts.

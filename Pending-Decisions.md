@@ -12,7 +12,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **When closed, it leaves this file** and is entered in the log under the same ID.
 - **An entry already answered by a decision Stan has made is OVERTAKEN: Claude verifies that against the files, closes it, and logs it as overtaken — it is not left open with a "recommend close".** (Stan, readers-bofm 2026-11-30: *"if entries are overtaken, remove them"*; and here: *"if it is moot, it is moot"*.)
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m34**).
+  (next: **m35**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -24,7 +24,26 @@ this is a decisions document; the resolved should be in a log somewhere."*
 ## Open
 
 
+### m34 — [2026-11-30] Rename the pipeline stages: sequential numbers, and a deployed folder named for what it is?
+
+**Your ask** (via the readers-bofm session): framework §3 labels the stages *v0 → v1 → v1.5 → v2 (optional LLM) → v3 (editorial)*, then says the final rendering is committed to `data/text-files/v2/`. You find that unintuitive — *"should it not be v0 → v5?"* — and there is a real collision: **"v2" names both the LLM-adjudication stage and the deployed folder**, and the folder names differ per repo (BoFM `v2/`, Tanakh `v2/heb/`, GNT, LXX and Vulgate `v1.5/`).
+
+- **(a) Recommended — renumber the stages in the documents now; rename folders later, separately.** Stages become **v0 source · v1 parse / clause atoms · v2 binding rules (was v1.5) · v3 LLM adjudication, optional (was v2) · v4 editorial review (was v3) · v5 published edition**, with a one-line old→new map in framework §3. The deployed folders get a name that says what they are (e.g. `data/text-files/edition/`) — **never a stage number again** — done as one cross-repo move later (builders, validators, Pages guest lists and the vault all name them).
+- **(b)** Do both now in one sweep.
+- **(c)** Keep the current labels and add only the old→new note.
+
+**Why (a):** the documents are cheap to change and the confusion is in the documents; folder renames touch every builder, validator, Pages guest list and the live sites, so they belong in one planned move (`repoint-paths-safely`), not bundled with a wording change. Naming the folder by role ends the collision for good.
+**Cons:** for a while the docs say "v5 published edition" while the folders still say `v2/` and `v1.5/` — the map in §3 has to carry that; and every older commit message and finding keeps using the old numbers.
+
 ### m11 — [2026-08-08] Greenfield rebuild, or a new core with the old parts?
+
+> **⚑ Your trigger has fired (2026-11-30, `readers-bofm` `7041a6d`) — this is ready for your ruling.** You deferred it *"after we see how the new rules/loops/etc. handle a bofm-reader regeneration."* What the regeneration showed:
+> - **It went through the new machinery end to end:** your a1–a29 rulings ported to code; a per-violation comparison built and calibrated before the commit gate was re-baselined (m2/a7 — no bypass); your hand edits carried as pins; damaged parse trees repaired first by the same evidence-first method; atu-method's health run green.
+> - **It measurably improved the edition:** gold-yardstick F1 0.727 → 0.764, over-merges (your red line) 165 → 134; 1,280 of 6,604 verses changed.
+> - **What it exposed:** 40 parse trees still malformed (render correctly; no repair found); validators still read an older parse (`llm-direct`, a26); the Rule 7 validator predates a21; sermon and liturgical F1 slightly down; the replayable-case ledger (m22) is not built yet, so "does the old core carry the new criterion?" is answered for one regeneration, not proven.
+>
+> **Recommendation: close as "keep and repair" — no greenfield.** The core carried a full regeneration under a new rule set with measurement at every step; the defects it exposed are repairable in place, each already on the board. **Reopen only if** the m14 amendment or m22's case replay shows the current core cannot carry them.
+> **Cons:** I am not neutral — I built or touched much of what this keeps. The evidence is one regeneration of one corpus. And a full greenfield would force every convention to be re-justified, which "keep and repair" does not.
 
 > **Current status — DEFERRED by Stan 2026-11-30, with a trigger:** *"let's revisit after we see how the new rules/loops/etc. handle a bofm-reader regeneration."* Revisit when the `readers-bofm` regeneration under the ported a1–a23 rules (m15) has run through the new machinery — health run, pins, case ledger, guards. Until then no one argues it either way, and there is no pending recommendation.
 >
