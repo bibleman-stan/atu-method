@@ -8,7 +8,7 @@
 
 *Still to be written here:* the rest of the Greek catalog (the lit-mined rule candidates and per-rule Macula signatures — board item "GNT ὅτι: re-source bind/stand from Macula").
 
-## §G1 Object-slot test[^wallace]
+## §G1 Object-slot test[^1]
 
   1. **Object-slot test (complement vs. causal/adverbial ὅτι).** The complement-vs-quote rule applies ONLY when the ὅτι-clause actually fills the verb's object slot. Macula marks this directly: `rule="that-VP"` / clause `role="o"` = a ὅτι/ἵνα **complement** (bind-eligible); `rule="sub-CL"` / `role="adv"` = a **causal/adverbial** ὅτι, which is neither a complement nor a quoted performance — it is an adverbial adjunct and follows subordinate-clause handling, NOT this rule. This resolves *Janus* verbs (same lemma, both functions): `ὤμοσεν … ὅτι χρόνος οὐκέτι ἔσται` (Rev 10:6, `that-VP` = oath's content → **bind**) vs. `ὀμόσῃς … ὅτι οὐ δύνασαι` (Matt 5:36, `sub-CL` = causal → **stand**); likewise John 2:18, 1Cor 3:13 (`sub-CL` → stand). No lemma list can separate these; the treebank does.
 
@@ -20,4 +20,4 @@
 
   **Status (2026-05-26):** the earlier hand-counted "citation-attribution COLLAPSE-CLEAN, 14/15 bind" claim is **superseded** — it pre-dated the deixis test and the Macula re-sourcing, and over-bound the re-performed verbatim citations (Rom 9:17, John 15:25) that should stand. The bind/stand rates must be **re-measured mechanically** off Macula's `rule`/`role`/`person`/`referent` features, not eyeballed. Engine implication: the GNT binding decision should source these features from **Macula Greek** (`readers-gnt/research/macula-greek/`), where it currently reads the thinner `sblgnt-lowfat`; the lemma-list generalization of `merge_cognition_hoti` attempted 2026-05-26 produced causal over-binds (Matt 5:36, John 2:18, 1Cor 3:13) precisely because it lacked the `that-VP`/`sub-CL` signal. The one regression-free piece of that attempt — the `_junction_same_verse` guard (no silent cross-verse ὅτι merge, framework [§3](<framework.md#§3 Architecture — mechanical-first>)) — is independently ship-worthy.
 
-[^wallace]: Wallace 1996 draws the same line: direct discourse ("Recitative Clause, *Recitativum*") is "a specialized use of the direct object clause"; causal ὅτι ("Causal (Adverbial) [because]") is to be distinguished "from the declarative [ὅτι]" (Wallace, *Greek Grammar Beyond the Basics*, the ὅτι-clause section; PDF pp. 1815, 1836 — printed page to pin). Wallace lists John 2:18 under the *epexegetical* use, not the causal (PDF p. 1834).
+[^1]: Wallace 1996 draws the same line: direct discourse ("Recitative Clause, *Recitativum*") is "a specialized use of the direct object clause"; causal ὅτι ("Causal (Adverbial) [because]") is to be distinguished "from the declarative [ὅτι]" (Wallace, *Greek Grammar Beyond the Basics*, the ὅτι-clause section; PDF pp. 1815, 1836 — printed page to pin). Wallace lists John 2:18 under the *epexegetical* use, not the causal (PDF p. 1834).
