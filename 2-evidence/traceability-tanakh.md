@@ -74,9 +74,9 @@ LEFT UNVERIFIED DELIBERATELY. The quote above is from §155o, not the cited §12
 
 > e — Verbal clause: Gn 18.13 הַאַף אָמְנָם אֵלֵד וַאֲנִי זָקַנְתִּי is it that I shall truly give birth, being old as I am?
 
-- **Page**: 567 (§159e, immediately preceding the §160 heading)
+- **Page**: 566 (§159e, shortly before the §160 heading) — corrected 2026-11-30 from 567, by the export's [p. N] markers
 - **Edition**: Joüon–Muraoka, A Grammar of Biblical Hebrew, revised English edition, Roma: Pontificio Istituto Biblico, 2006
-- **Receipt**: `atu-nlp-wiki/raw/Jouon-2006.pdf (PDF p.85)`
+- **Receipt**: `atu-nlp-wiki/raw/Jouon-2006.pdf (PDF p.85). Re-pinned 2026-11-30 to Stan's complete export (~/Desktop/jouon.pdf) PDF p.2259; the old receipt page in atu-nlp-wiki/raw/Jouon-2006.pdf (a concatenation of Logos page-range exports) no longer resolves to this text.`
 - **Checked**: 2026-08-11
 
 The constraint cites 'Joüon §159e' for a conditional protasis. §159 is Circumstantial clause, and §159e is a circumstantial VERBAL clause — the Gn 18.13 example above is a rhetorical question with a concessive circumstantial, not a protasis. Conditional clauses are §167 ('Conditional clause. [a Use of juxtaposition; b Expressed by Waw; c אִם, לוּ and כִּי; g Tenses; k Unreal condition ...]'). The §167 route also has the WO cross-reference the constraint pairs with. This says nothing about whether the constraint itself is right — only that its warrant points at the wrong section. Suspected from the TOC earlier the same day; now confirmed by reading the page, which matters because the TOC alone cannot show what §159e actually contains.
@@ -85,9 +85,9 @@ The constraint cites 'Joüon §159e' for a conditional protasis. §159 is Circum
 
 > A noun or a pronoun is often placed at the head of a clause in such a way as to stand aloof from what follows, and then resumed by means of a retrospective pronoun. The noun is thus suspended, so to speak, hence it is termed casus pendens.
 
-- **Page**: 552 (§156a); poetic parallelism at 552-553 (§156aa)
+- **Page**: 551 (§156a) — corrected 2026-11-30 from 552; poetic parallelism at 552-553 (§156aa)
 - **Edition**: Joüon–Muraoka, A Grammar of Biblical Hebrew, revised English edition, Roma: Pontificio Istituto Biblico, 2006
-- **Receipt**: `atu-nlp-wiki/raw/Jouon-2006.pdf (PDF pp. 205-206)`
+- **Receipt**: `atu-nlp-wiki/raw/Jouon-2006.pdf (PDF pp. 205-206). Re-pinned 2026-11-30 to Stan's complete export (~/Desktop/jouon.pdf) PDF p.2203; the old receipt page in atu-nlp-wiki/raw/Jouon-2006.pdf (a concatenation of Logos page-range exports) no longer resolves to this text.`
 - **Checked**: 2026-08-11
 
 Citation is correct: §156 is 'APPENDIX: Casus pendens before a nominal or verbal clause', exactly as named. The support is the strongest yet found. The constraint is a SPLIT — the casus pendens should occupy its own line — and Joüon supplies detachment language rather than cohesion language: the noun 'stands aloof from what follows' and is 'suspended'. That is the inverse of the construct-chain case, where Joüon asserts cohesion and we infer do-not-break; here he asserts detachment and we infer do-break. The direction matches the rule. Footnote 1 adds an information-structure warrant: 'the topic would correspond to what is, in traditional Hebrew grammars, called casus pendens, and the comment to what follows it' — two units, not one. §156aa is a bonus for this program specifically: 'in many cases poetic parallelism appears to lead to the use of the casus pendens', which places the construction where colometry matters most. WHY STILL NOT GROUNDED: Joüon is describing syntax and information structure, not text layout. He nowhere says the suspended noun should be written on a separate line. The step from 'syntactically aloof' to 'typographically separate' remains ours — better motivated than any other row so far, but ours.
@@ -98,7 +98,7 @@ Citation is correct: §156 is 'APPENDIX: Casus pendens before a nominal or verba
 
 - **Page**: 435 (§129a); chain length at 436 (§129c)
 - **Edition**: Joüon–Muraoka, A Grammar of Biblical Hebrew, revised English edition, Roma: Pontificio Istituto Biblico, 2006
-- **Receipt**: `atu-nlp-wiki/raw/Jouon-2006.pdf (PDF pp. 20-21)`
+- **Receipt**: `atu-nlp-wiki/raw/Jouon-2006.pdf (PDF pp. 20-21). Re-pinned 2026-11-30 to Stan's complete export (~/Desktop/jouon.pdf) PDF p.1747; the old receipt page in atu-nlp-wiki/raw/Jouon-2006.pdf (a concatenation of Logos page-range exports) no longer resolves to this text.`
 - **Checked**: 2026-08-11
 
 The citation is CORRECT and the support is strong. §129 is 'Genitive and construct state' as cited, and §129a states that a nomen regens separated from its nomen rectum would stand 'in cantilever' with no resting point — an assertion of impossibility, not merely of cohesion. §129c independently confirms the edge case the constraint handles: chains run to 4 nouns (Gn 41.10) and 6 (Is 21.17), and all levels hold together. §129d calls them 'two mutually dependent nouns'. WHY NOT GROUNDED: Joüon describes SYNTACTIC inseparability — you cannot construct the phrase otherwise, you cannot insert material between the terms. He nowhere discusses where a line ends in a written edition. Our rule converts 'cannot stand alone syntactically' into 'must not be divided by a line break', and that inference is ours. Note also that Joüon himself uses 'break' for a syntactic alternative — 'sometimes a ל can break the chain of genitives' (§129c, §130c) — which is a different operation from a typographic break and should not be read as licence for one.
