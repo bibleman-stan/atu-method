@@ -80,10 +80,49 @@ def parse(repo: str):
         # The glosses are commentary, not
         # identity, so they are stripped -- but a reader should know the count is
         # sensitive to this and check the names below before trusting a promotion.
-        sub = re.split(r"\s+—\s+", sub)[0].strip()
-        sub = re.sub(r"\s*\(.*$", "", sub).strip()
-        fac = re.sub(r"\s*\(.*$", "", fac).strip()
-        yield (repo, date, title, fac, sub)
+        yield (repo, date, title, normalize(fac, is_factor=True), normalize(sub))
+
+
+def normalize(raw: str, is_factor: bool = False) -> str:
+    """The ONE normaliser -- parse() and calibrate() both call it, so the
+    calibration exercises the code that counts (2026-11-30; before, calibrate()
+    re-implemented the em-dash split and never touched the parenthetical strip)."""
+    s = raw.strip()
+    if not is_factor:
+        s = re.split(r"\s+—\s+", s)[0].strip()
+    return re.sub(r"\s*\(.*$", "", s).strip()
+
+
+def tally(rows):
+    """rows: (repo, date, title, factor, sub). A strike is a distinct EVENT
+    (date + title), not a log row (m10): the same retraction cascaded into three
+    repos counts once."""
+    seen, distinct = set(), []
+    dupes = collections.defaultdict(list)
+    for repo, date, title, fac, sub in rows:
+        key = (date, title)
+        dupes[key].append(repo)
+        if key in seen:
+            continue
+        seen.add(key)
+        distinct.append((date, title, fac, sub))
+    return distinct, collections.Counter((f, s) for _, _, f, s in distinct), dupes
+
+
+PROMOTED_RE = re.compile(r"^## \d{4}-\d{2}-\d{2}\s*—\s*DISCIPLINE PROMOTED\s*—\s*(.+?)\s*$", re.M)
+
+
+def promoted() -> set:
+    """Sub-patterns already promoted (a DISCIPLINE PROMOTED block in any log),
+    so the report stops flagging them as due."""
+    out = set()
+    for repo in LOGS:
+        for rel in ("2-evidence/retraction-log.md", "retraction-log.md"):
+            path = os.path.join(REPOS, repo, rel)
+            if os.path.exists(path):
+                out |= {normalize(m) for m in PROMOTED_RE.findall(open(path, encoding="utf-8", errors="replace").read())}
+                break
+    return out
 
 
 def calibrate() -> bool:
@@ -96,14 +135,29 @@ def calibrate() -> bool:
         ("**Sub-pattern:** new-rule reflex over uniform-application",
          "new-rule reflex over uniform-application", "spaces and hyphens both survive"),
     ]
+    cases += [
+        ("**Sub-pattern:** rhetorical-figure smuggling (treating a rhetorical pattern as a licence)",
+         "rhetorical-figure smuggling", "parenthetical gloss stripped (decides the m27 count)"),
+    ]
     for line, want, why in cases:
         m = SUBPAT.search(line)
-        got = re.split(r"\s+—\s+", m.group(1).strip())[0].strip() if m else None
+        got = normalize(m.group(1)) if m else None
         hit = got == want
         ok &= hit
         print(f"  [{'PASS' if hit else 'FAIL'}] {why}", file=sys.stderr)
         if not hit:
             print(f"        got {got!r}", file=sys.stderr)
+    # tally poles: one event logged in two repos counts ONCE; different names never merge
+    rows = [("bofm", "2026-04-19", "A", "A", "x"), ("gnt", "2026-04-19", "A", "A", "x"),
+            ("bofm", "2026-04-23", "B", "A", "x"),
+            ("bofm", "2026-05-14", "C", "B", "new-rule reflex"),
+            ("gnt", "2026-05-15", "D", "B", "new-rule reflex over uniform-application")]
+    _, counts, _ = tally(rows)
+    for (key, want, why) in [(("A", "x"), 2, "cascaded copy of one event counts once"),
+                             (("B", "new-rule reflex"), 1, "different names are not merged (known-bad guard)")]:
+        hit = counts.get(key) == want
+        ok &= hit
+        print(f"  [{'PASS' if hit else 'FAIL'}] {why} (got {counts.get(key)}, want {want})", file=sys.stderr)
     return ok
 
 
@@ -122,19 +176,8 @@ def main() -> int:
         return 1
 
     rows = [r for repo in LOGS for r in parse(repo)]
-    # Dedupe on (date, title): the same retraction logged in three repos is ONE
-    # strike, not three.
-    seen, distinct = set(), []
-    dupes = collections.defaultdict(list)
-    for repo, date, title, fac, sub in rows:
-        key = (date, title)
-        dupes[key].append(repo)
-        if key in seen:
-            continue
-        seen.add(key)
-        distinct.append((date, title, fac, sub))
-
-    counts = collections.Counter((f, s) for _, _, f, s in distinct)
+    distinct, counts, dupes = tally(rows)
+    done = promoted()
     shared = {k: v for k, v in dupes.items() if len(v) > 1}
 
     print(f"\n    rows across all logs      : {len(rows)}")
@@ -144,13 +187,14 @@ def main() -> int:
     print(f"\n    sub-pattern counts (deduped), threshold = {THRESHOLD}:\n")
     hits = 0
     for (f, s), n in counts.most_common():
-        flag = "   <== AT THRESHOLD" if n >= THRESHOLD else ""
-        hits += n >= THRESHOLD
+        due = n >= THRESHOLD and s not in done
+        flag = "   <== AT THRESHOLD" if due else ("   (promoted)" if s in done else "")
+        hits += due
         print(f"      {n}  [{f}] {s}{flag}")
-    print(f"\n    sub-patterns at or over threshold: {hits}")
+    print(f"\n    sub-patterns at or over threshold and not yet promoted: {hits}")
     if not hits:
-        print("    The loop is not stalled — nothing has recurred often enough")
-        print("    to promote. Zero promotions is the CORRECT output.")
+        print("    Nothing is due: every sub-pattern that reached the threshold has")
+        print("    been promoted, and no other has recurred often enough.")
     return 0
 
 

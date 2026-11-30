@@ -100,6 +100,9 @@ def scan(root: Path, fix: bool):
                 src = src.replace(m.group(0), f"{m.group('indent')}{m.group('name')} = "
                                   f"Path(__file__).resolve()" + ".parent" * need)
                 changed = True
+        # The os.path idiom seeds from a *_DIR that is already one level up
+        # (dirname of __file__), so it needs one FEWER dirname than the pathlib
+        # walk needs .parent hops.
         for m in DIRNAME_ASSIGN.finditer(src):
             checked += 1
             have = m.group("walk").count("os.path.dirname(")
@@ -138,44 +141,11 @@ def main() -> int:
         print(f"{args.repo}: no 5-machinery/ — nothing moved")
         return 0
 
-    wrong, checked, fixed = [], 0, 0
-    for py in sorted((root / "5-machinery").rglob("*.py")):
-        src = py.read_text(encoding="utf-8", errors="replace")
-        changed = False
-        rel = py.relative_to(root).as_posix()
-        need = required_depth(py, root)
-
-        for m in ROOT_ASSIGN.finditer(src):
-            checked += 1
-            have = m.group("walk").count(".parent")
-            if have == need:
-                continue
-            wrong.append((rel, m.group("name"), have, need))
-            if args.fix:
-                src = src.replace(m.group(0),
-                                  f"{m.group('indent')}{m.group('name')} = "
-                                  f"Path(__file__).resolve()" + ".parent" * need)
-                changed = True
-
-        # The os.path idiom seeds from a *_DIR that is already one level up
-        # (dirname of __file__), so it needs one FEWER dirname than the pathlib
-        # walk needs .parent hops.
-        for m in DIRNAME_ASSIGN.finditer(src):
-            checked += 1
-            have = m.group("walk").count("os.path.dirname(")
-            want = need - 1
-            if have == want:
-                continue
-            wrong.append((rel, m.group("name"), have, want))
-            if args.fix:
-                src = src.replace(
-                    m.group(0),
-                    f"{m.group('indent')}{m.group('name')} = "
-                    + "os.path.dirname(" * want + m.group("seed") + ")" * want)
-                changed = True
-        if changed:
-            py.write_text(src, encoding="utf-8", newline="\n")
-            fixed += 1
+    # The reporting path IS the calibrated path (2026-11-30): main() used to carry
+    # its own copy of this loop, so calibrate() exercised code that never reported
+    # -- the defect decision_log.py documents ("none of the calibration poles
+    # reached this branch").
+    wrong, checked, fixed = scan(root, fix=args.fix)
 
     print(f"{args.repo}: {checked} root-resolution(s) checked")
     if not wrong:
