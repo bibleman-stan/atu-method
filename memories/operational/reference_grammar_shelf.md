@@ -21,4 +21,6 @@ metadata:
 | Allen & Greenough, *New Latin Grammar* (1903) | `~/work/latin/raw/Allen-Greenough-1903.{pdf,txt}` | Fetched 2026-11-30 from archive.org (`allengreenoughsn00alleiala`, NOT_IN_COPYRIGHT). For the Vulgate. |
 | Bennett, *New Latin Grammar* (1908) | `~/work/latin/raw/Bennett-1908.txt` | Gutenberg #15665 via archive.org mirror. |
 
-**Scope:** Greek is **Koine** — the GNT and the Septuagint. Smyth (classical Attic) is out of scope (Stan, 2026-11-30). **Not on any shelf:** an Early Modern English grammar (Barber / Görlach — m32, Stan's to obtain; modern and in copyright).
+| Abbott, *A Shakespearian Grammar* (1884 ed.) | `~/work/eme/raw/Abbott-1884.{pdf,txt}` | Fetched 2026-11-30 (`shakespeariangra00abborich`, NOT_IN_COPYRIGHT). Elizabethan/KJV-era English — the BoFM register. |
+
+**Scope:** Greek is **Koine** — the GNT and the Septuagint. Smyth (classical Attic) is out of scope (Stan, 2026-11-30). **Not on any shelf, and optional:** Barber, *Early Modern English* — only if Abbott falls short (m32, closed).

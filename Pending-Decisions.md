@@ -23,20 +23,6 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ## Open
 
-*m32 comes from the seven 2026-11-30 reviews; m29–m31 and m33, from the same reviews, are decided — see the log (raw reports: `.archive/reviews-2026-11-30/`). Everything those reviews found that does **not** need a ruling (wrong counts, dead paths, stale status lines, miscitations) is Claude's to fix and is being fixed, not queued here.*
-
-### m32 — [2026-11-30] Get the reference grammars the citation work needs?
-
-> **Corrected 2026-11-30, same day.** The first version of this entry said no Greek grammar was on disk. That was false: the review agents searched only `atu-nlp-wiki/raw/`, and Claude relayed the negative without checking. **BDF** (`work/koine-greek/raw/Blass-1961.pdf`), **Wallace 1996**, **Robertson 1914** and **Porter 1999** (same folder) and **Runge's *Discourse Grammar*** (Dropbox) were there all along. Whether a source is on disk is now answered only by `5-machinery/scripts/find_reference.py`, which searches all 19 shelves and is calibrated to find BDF and Quirk.
-
-**The ask, corrected** — searched across every shelf with `find_reference.py`; only these are genuinely absent:
-- ~~**Joüon, the sections the current export skips**~~ — **resolved 2026-11-30:** Stan's new export (`Desktop\jouon.pdf`, 9:47) is the complete grammar, 2,798 pages with a text layer; the older `atu-nlp-wiki/raw/Jouon-2006.pdf` is the partial one. (Its Hebrew extracts in a legacy font encoding, so Hebrew quotations are still checked against the rendered page.)
-- **Early Modern English:** Barber, *Early Modern English*, or Görlach — none on disk; the framework's English claims currently rest on Present-Day English (Quirk).
-- ~~**Langacker,** *Foundations of Cognitive Grammar*~~ — **resolved 2026-11-30:** Stan supplied Vol. II (`Downloads\foundations-of-cognitive-grammar-volume-ii-…_compress.pdf`, 600 pp, text layer, full contents). Directly useful: ch. 6 *The Auxiliary: Grounding* (finiteness), §6.2.2.1 *Indirect Speech* and §6.2.3.2 *A Shifted Deictic Center* (the warrant for m33 (a)), ch. 10 *Complex Sentences* (connectors, complementation). *Original note:* **if one volume, Vol. II, *Descriptive Application* (1991)**: clause structure, the auxiliary as grounding, complex sentences — the grammar the framework actually argues about. Vol. I, *Theoretical Prerequisites* (1987), backs only the "units as conventional packagings" framing, which the Zotero excerpt of his 2013 *Essentials* may already cover. Also worth having: "Discourse in Cognitive Grammar," *Cognitive Linguistics* 12 (2001), the most direct on discourse units. Zotero holds only a 94-page excerpt of his 2013 *Essentials*; check whether that suffices before buying.
-- ~~**Smyth**~~ — **out of scope** (Stan, 2026-11-30): the Greek corpora are Koine; BDF, Wallace and Robertson cover the GNT, and Thackeray 1909 (fetched, public domain) covers the Septuagint.
-- ~~**Latin**~~ — **done:** Allen & Greenough 1903 and Bennett 1908 fetched (public domain) to `~/work/latin/raw/`.
-
-**Recommendation: yes, but small** — one EME grammar is all that remains (Joüon and Langacker resolved the same day). The Greek work proceeds now on BDF and Wallace. **Cons:** your time in Logos; until then the affected footnotes read *[source needed]*.
 
 ### m11 — [2026-08-08] Greenfield rebuild, or a new core with the old parts?
 
