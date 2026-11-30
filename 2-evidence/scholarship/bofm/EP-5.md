@@ -30,7 +30,7 @@ Stacked moral-quality NPs are a special case of the more general coordinate-noun
 Quirk et al. *Comprehensive Grammar of the English Language* (CGEL-Quirk, 1985) §13.45-13.73 on coordination distinguishes between:
 
 - **Mere coordination** — bare *and*/*or* between members of a compound complement; no inter-member predicative weight.
-- **Polysyndetic coordination** — repeated *and* / repeated preposition / repeated possessive between members; each member carries its own beat. CGEL-Quirk §13.74 explicitly notes that polysyndetic coordination has rhetorical weight beyond the syntactic conjunction — each conjunction acts as an attentional reset.
+- **Polysyndetic coordination** — repeated *and* / repeated preposition / repeated possessive between members; each member carries its own beat. Quirk et al. §13.17 (p. 927): polysyndeton, *"since it transgresses the principle 'reduce where possible' … tends to be reserved for stylistically marked effects"* — e.g. *"to emphasize a dramatic sequence of events"*. Reading each conjunction as an attentional reset is this note's interpretation, not Quirk's. *(Corrected 2026-11-30: previously cited as §13.74, which treats genitives.)*
 - **Asyndetic coordination** — comma-only joining without explicit conjunction; ambiguous between mere coordination and polysyndetic shape; depends on member count and formal context.
 
 The EP-5 diagnostic 1 (pattern-detection scan) operationalizes the polysyndetic-coordination test against the BoFM corpus's virtue/vice lemma inventory.
