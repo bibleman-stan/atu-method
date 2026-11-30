@@ -333,6 +333,8 @@ def calibrate_reader_pass() -> bool:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--verbose", action="store_true")
+    ap.add_argument("--json", metavar="OUT", help="also write every finding, keyed file+ref (no line numbers), for "
+                                                  "the scheduled health run's new-vs-waived comparison (m21)")
     args = ap.parse_args()
 
     print("reader-pass calibration")
@@ -471,6 +473,18 @@ def main() -> int:
     print(f"  broken reader pointers: {len(reader_broken)}")
     for repo_name, f, line, tok in reader_broken:
         print(f"  {repo_name}/{f.relative_to(REPOS_DIR / repo_name).as_posix()}:{line}  {tok}")
+
+    if args.json:
+        import json as _json
+        rel = lambda p: p.relative_to(REPO_ROOT).as_posix()  # noqa: E731
+        findings = {
+            "hub_doc_paths": sorted({f"{rel(p)} -> {ref}" for p, _, ref, _ in broken_paths}),
+            "hub_anchors": sorted({f"{rel(p)} -> {ref}" for p, _, ref, _ in broken_anchors}),
+            "hub_wikilinks": sorted({f"{rel(p)} -> {ref}" for p, _, ref, _ in broken_wiki}),
+            "reader_pointers": sorted({f"{r}/{f.relative_to(REPOS_DIR / r).as_posix()} -> {tok}"
+                                       for r, f, _, tok in reader_broken}),
+        }
+        Path(args.json).write_text(_json.dumps(findings, indent=1, ensure_ascii=False), encoding="utf-8")
 
     if broken_paths or broken_anchors or broken_wiki or reader_broken:
         print("\nFix the pointer, or add a genuinely-external ref to SKIP_PATHS /"

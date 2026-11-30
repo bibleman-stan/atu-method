@@ -1,0 +1,49 @@
+name: Health
+
+# The scheduled health run (Pending-Decisions m21, with m25 built in).
+# Report-only: it never blocks a deploy. A failed run emails Stan, so a finding
+# reaches him while nobody is working. It fails only on something NEW — every
+# known failure is dated and explained in 5-machinery/health-waivers.json.
+# Script: 5-machinery/scripts/health_ci.py.
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 13 * * 1"      # Mondays 13:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      # All repos side by side, exactly as on Stan's machine (repos/<name>),
+      # so cross-repo pointers resolve the same way.
+      - uses: actions/checkout@v4
+        with: { path: atu-method }
+      - uses: actions/checkout@v4
+        with: { repository: bibleman-stan/readers-tanakh, path: readers-tanakh }
+      - uses: actions/checkout@v4
+        with: { repository: bibleman-stan/readers-gnt, path: readers-gnt }
+      - uses: actions/checkout@v4
+        with: { repository: bibleman-stan/readers-lxx, path: readers-lxx }
+      - uses: actions/checkout@v4
+        with: { repository: bibleman-stan/readers-vulgate, path: readers-vulgate }
+      - uses: actions/checkout@v4
+        with: { repository: bibleman-stan/readers-bofm, path: readers-bofm }
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e atu-method
+
+      - name: Quick checks (every push)
+        if: github.event_name == 'push'
+        run: python atu-method/5-machinery/scripts/health_ci.py
+
+      - name: Full checks (weekly + on demand)
+        if: github.event_name != 'push'
+        run: python atu-method/5-machinery/scripts/health_ci.py --sites --bofm-validators
