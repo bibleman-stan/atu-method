@@ -1,6 +1,9 @@
 # Finding — the same Isaiah, two editions, 34% apart
 
-**Measured 2026-08-07.** Stan: *"I am also suspicious we have not done right by Isaiah and his bicola and tricola intentions."* This tests that against the one place the program has a genuine natural experiment.
+**Measured at:** `readers-tanakh@5aaef598d` — `data/text-files/v2/heb/23-isaiah`
+**Measured at:** `readers-bofm@bee8a01` — `data/text-files/v2`
+
+**Measured 2026-08-07** *(pins added 2026-11-30 under m20: the commits live on the measurement date).* Stan: *"I am also suspicious we have not done right by Isaiah and his bicola and tricola intentions."* This tests that against the one place the program has a genuine natural experiment.
 
 **The setup.** BoFM quotes Isaiah verbatim (2 Nephi 12–24 = Isaiah 2–14), and `readers-tanakh` publishes the Hebrew of the same chapters. So the *same text* exists in two of our editions, segmented by two different substrates: BHSA gold clause-atoms with te'amim available on the Hebrew side, Stanza EModE on the BoFM side. Any divergence is ours, not the text's.
 
@@ -30,7 +33,7 @@
 | 20 / 21 | 5 | 3 | differ |
 | **total** | **63** | **47** | |
 
-**14 of 20 verses disagree, and BoFM is coarser in 13 of the 14.** The Hebrew edition breaks 34% more often on identical content. The single exception (15/16) runs the other way.
+**13 of 20 verses disagree, and BoFM is coarser in 12 of the 13.** The Hebrew edition breaks 34% more often on identical content (63 lines against 47); put the other way, BoFM has about 25% fewer lines. The single exception (15/16) runs the other way. *(Corrected 2026-11-30: this line said 14 and 13, which the table above does not support — a 2-evidence review re-tallied it.)*
 
 ## What this means
 
@@ -48,4 +51,4 @@ One chapter, twenty verses, one book. Line counts, not boundary alignment — tw
 
 ## Bearing
 
-Feeds the §1/§2 reframe under discussion (Chafe / Givón / Fields / Louw / Marschall / Nässelqvist), and the non-finite predication ruling in `../Pending-Decisions.md`. Also a candidate first entry for a substrate loop, which [[4-process/improvement-loops.md|improvement-loops.md]] Gap 3 records as missing.
+Feeds the §1/§2 reframe under discussion (Chafe / Givón / Fields / Louw / Marschall / Nässelqvist), and the non-finite predication ruling (decided as m1, `../Decision-Log.md`). Also a candidate first entry for a substrate loop, which [[4-process/maturation-loops.md|maturation-loops.md]] Gap 3 records as missing.
