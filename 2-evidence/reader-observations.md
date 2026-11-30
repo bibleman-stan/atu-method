@@ -1,5 +1,7 @@
 # Reader observations — the comprehension channel
 
+**Measured at:** `readers-bofm@bee8a01` — `data/text-files/v2` *(pinned 2026-11-30 under m20: readers-bofm HEAD on 2026-08-07, the day this file was written; its BoFM figures are from that state)*
+
 **What this is.** The only place in the program where *reading the edition* counts as evidence. Every other instrument compares our method to another method — Skousen's judgment, Marschall's criteriology, our own Hebrew edition, a gold yardstick. Those measure consistency with a comparandum. None of them involves anyone reading, so none can say whether a line lands.
 
 This file exists because `4-process/maturation-loops.md` records Loop 6 as MISSING and because the observations were accumulating in conversation, where they decay to anecdote. **Created 2026-08-07.**

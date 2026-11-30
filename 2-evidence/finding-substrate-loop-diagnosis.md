@@ -1,5 +1,7 @@
 # Finding — the substrate loop is not missing an instrument. It is missing a filter.
 
+**Measured at:** `readers-bofm@7afd7a4` — `data/text-files/v2` *(pinned 2026-11-30 under m20: readers-bofm HEAD on 2026-08-08, the day this file was written; its BoFM figures are from that state)*
+
 **Diagnosed 2026-08-08**, in answer to Stan's question: *"tell me about the substrate loop that is still missing."*
 
 [[4-process/maturation-loops.md|maturation-loops.md]] Gap 3 says there is **no substrate loop**: "UD corrections happen in waves when somebody runs one, not as a cycle with a trigger and a measure." That is true about the *cadence* and wrong about the *cause*. The measure exists, it was built, it produced a hard number, and Stan correctly demoted it — and the one thing needed to make it usable was never built. Naming the missing part precisely is the difference between a buildable loop and a wish.
