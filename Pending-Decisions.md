@@ -56,14 +56,16 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ### m32 — [2026-11-30] Get the reference grammars the citation work needs?
 
-**The ask.** The citation sweep could verify Hebrew and English claims against your shelf (Joüon, Waltke–O'Connor, Quirk, Givón, Lambrecht, Tov …) but **not one Greek or Latin grammar claim** — none is on disk. Specifically missing:
-- **Greek:** BDF and/or Wallace (causal vs declarative ὅτι, pro-drop, omitted εἶναι, ὅς/ὅστις, ναί, δέ/γάρ/οὖν).
-- **Joüon, re-exported:** §§138–152 (§146, the subject pronoun) and §105 (הִנֵּה) — the current Logos export skips them.
-- **Early Modern English:** Barber, *Early Modern English*, or Görlach — the framework's English claims rest on Present-Day English (Quirk).
-- **Langacker,** *Foundations of Cognitive Grammar* (1987) — the framework's one named theorist, and not on the shelf.
-- **Latin:** Allen & Greenough is public domain (1903); Claude can fetch it, so it is not part of this ask.
+> **Corrected 2026-11-30, same day.** The first version of this entry said no Greek grammar was on disk. That was false: the review agents searched only `atu-nlp-wiki/raw/`, and Claude relayed the negative without checking. **BDF** (`work/koine-greek/raw/Blass-1961.pdf`), **Wallace 1996**, **Robertson 1914** and **Porter 1999** (same folder) and **Runge's *Discourse Grammar*** (Dropbox) were there all along. Whether a source is on disk is now answered only by `5-machinery/scripts/find_reference.py`, which searches all 19 shelves and is calibrated to find BDF and Quirk.
 
-**Recommendation: yes — BDF or Wallace and the Joüon re-export first;** those close most of the 7 unverifiable footnotes and the Greek-specific claims m31 would relocate. **Cons:** cost and your time in Logos; until then those footnotes read *[source needed]*, which is honest but unfinished.
+**The ask, corrected** — searched across every shelf with `find_reference.py`; only these are genuinely absent:
+- **Joüon, the sections the current export skips:** §105 (הִנֵּה) and §§138–152 (§146, the subject pronoun). *(A `jouon.pdf` was being written to your Desktop at 9:45; Claude will check what it covers before asking again.)*
+- **Early Modern English:** Barber, *Early Modern English*, or Görlach — none on disk; the framework's English claims currently rest on Present-Day English (Quirk).
+- **Langacker,** *Foundations of Cognitive Grammar* (1987). Zotero holds only a 94-page excerpt of his 2013 *Essentials*; check whether that suffices before buying.
+- **Smyth** (classical Greek) — not on disk; optional, since BDF/Wallace cover Koine.
+- **Latin:** Allen & Greenough is public domain (1903); Claude fetches it — not part of this ask.
+
+**Recommendation: yes, but small** — the Joüon sections and one EME grammar. The Greek work proceeds now on BDF and Wallace. **Cons:** your time in Logos; until then the affected footnotes read *[source needed]*.
 
 ### m33 — [2026-11-30] Your note at framework line 46: how should quote-status count?
 

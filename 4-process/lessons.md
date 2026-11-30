@@ -40,6 +40,12 @@ precedence claim about the methodology.
 
 ## Open — captured, not yet promoted
 
+### [2026-11-30] A one-folder search became "not on disk", and Stan paid for it
+
+Three review agents reported "no Greek or Latin reference grammar on disk" after searching only `atu-nlp-wiki/raw/`. I relayed that into decision m32 without checking. BDF, Wallace, Robertson and Porter were in `work/koine-greek/raw/`, and Runge was in Dropbox. Stan started re-supplying books he already had: *"this is very tedious if they're already there and you were just lazy."*
+
+This is the m23 rule (*a zero is a claim too*), promoted into CLAUDE.md #6 **the same morning**. A prose rule did not stop it, because the zero came from a sub-agent and the check that fails is mine: the relay step. **Mechanism built the same turn:** `5-machinery/scripts/find_reference.py` searches every shelf (all `work/*/raw`, Zotero, Dropbox, Desktop, Documents, Downloads, the vaults — 19 in all) and is calibrated to find BDF and Quirk. **Candidate guard for ratification:** any sub-agent spec that cites or seeks a source must require `find_reference.py` output as its receipt, and a "not on disk" claim without that receipt is not relayed.
+
 ### [2026-11-30] A stated blocker is a claim — test it before scheduling around it
 
 Six review agents stopped with a 5-hour usage-limit error that named a reset time (1 pm). I scheduled their resume for 1:07 pm and told Stan to wait — while I was still replying to him, which was itself proof that requests were going through. Stan: *"resume the reviews; the fact we're talking should have clued you in."* Resuming them immediately worked.
