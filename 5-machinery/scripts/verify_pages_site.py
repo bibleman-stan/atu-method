@@ -90,7 +90,7 @@ def on_list(path: str, guests: list) -> bool:
     return any(path == g or path.startswith(g + "/") for g in guests)
 
 
-def fetch(url: str, head: bool):
+def _fetch_once(url: str, head: bool):
     req = urllib.request.Request(url, headers=UA, method="HEAD" if head else "GET")
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
@@ -99,6 +99,20 @@ def fetch(url: str, head: bool):
         return e.code, None, None
     except Exception as e:  # network trouble is a failure, never a pass
         return f"ERR {type(e).__name__}", None, None
+
+
+def fetch(url: str, head: bool):
+    """Retry only TRANSIENT failures (5xx, network). A 404 or 200 is an answer
+    and is never retried. Added after tanakh's first switch: one 503 among 970
+    parallel fetches read as 'missing' and triggered a rollback."""
+    import time
+    for attempt in range(4):
+        st, body, clen = _fetch_once(url, head)
+        transient = (isinstance(st, str)) or (isinstance(st, int) and st >= 500)
+        if not transient:
+            return st, body, clen
+        time.sleep(2 * (attempt + 1))
+    return st, body, clen
 
 
 def main() -> int:
