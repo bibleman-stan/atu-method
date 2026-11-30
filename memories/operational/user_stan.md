@@ -4,6 +4,8 @@ description: Stan's role, expertise, and working style for the Tanakh Reader pro
 type: user
 ---
 
+> **⚠ CORRECTED 2026-11-30 — superseded lines below:** (1) *"He commits substantive work himself and pushes"* — Claude commits **and pushes** after each substantive change (Stan: *"keep doing it"*). (2) *"Wrap calls: … Report state and ask 'what else?'"* — replaced by [[feedback_no_idle_after_side_request]]: keep executing the authorized queue; end a turn only when it is empty or blocked on Stan, with a `**BL:**` block. (3) Scope is now **five** readers (Tanakh, BoFM, GNT, LXX, Vulgate) plus the atu-method hub; Stan reads and annotates through the Obsidian vault mirror (`feedback_vault_annotations_workflow.md`). (4) The `Co-Authored-By` footer line at the end is obsolete — use the one the harness specifies.
+
 > **PROVENANCE**: recovered 2026-08-06 from jsonl-archive (session agent-a8fc91b31a4bea456.gz, last full Write 2026-04-28); 1 later Edit call(s) NOT replayed (content may be missing those patches); possibly stale — re-verify before relying.
 
 

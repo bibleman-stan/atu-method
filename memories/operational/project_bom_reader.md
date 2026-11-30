@@ -7,6 +7,8 @@ metadata:
   originSessionId: 87af68a0-0291-4910-962f-d0913b5722e6
 ---
 
+> **⚠ CORRECTED 2026-11-30 — these lines below are now false; do not act on them:** (1) *"Claude cannot push (403)"* — Claude commits **and pushes** (Stan: *"keep doing it"*, 2026-11-30). (2) *"handoffs/ are the authoritative state"* — `handoffs/` is gone (2026-08-07 reorg); start at `readers-bofm/00-start-here.md`, rulings in its `Pending-Decisions.md` / `Decision-Log.md`, work on the colometry-project board. (3) The repo structure listed is from 2026-03 — the five numbered folders replaced it. (4) Live state: `atu-method/2-evidence/deployment-status.md` — the edition was regenerated 2026-11-30 under a1–a29 (`7041a6d`); the live parse is `data/parses/v0-cache/<book>.json`.
+
 > **PROVENANCE**: recovered 2026-08-06 from Claude Code file-history (`87af68a0-0291-4910-962f-d0913b5722e6/7e754ffd8d994501@v2`); state as of 2026-05-26 (snapshot mtime); possibly stale — re-verify before relying.
 
 
