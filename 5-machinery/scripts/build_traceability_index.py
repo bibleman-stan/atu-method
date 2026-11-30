@@ -187,8 +187,13 @@ def main() -> int:
     print("| `MISCITED` | The section named does not cover the claim. A defect in the **citation**, not a verdict on the rule. |")
     print("| `UNVERIFIED` | Not yet judged by a human. The generator never guesses. |\n")
     print("## Constraints\n")
-    judged = sum(1 for cid, _, _ in rows if cid in curated)
-    print(f"*Grounding judged: **{judged}/{len(rows)}**. Curated in "
+    # Corrected 2026-11-30: "judged" used to count every curated entry, including
+    # ones deliberately left UNVERIFIED after a reading. Report both.
+    examined = sum(1 for cid, _, _ in rows if cid in curated)
+    judged = sum(1 for cid, _, _ in rows
+                 if cid in curated and curated[cid].get("grounding") not in (None, "UNVERIFIED"))
+    print(f"*Grounding judged: **{judged}/{len(rows)}** ({examined} examined; "
+          f"{examined - judged} of those deliberately left `UNVERIFIED`). Curated in "
           f"`2-evidence/traceability-grounding.json`, merged at build time so "
           f"regenerating never discards it.*\n")
     print("| Constraint | Source (scholarship) | Validator | Grounding |")

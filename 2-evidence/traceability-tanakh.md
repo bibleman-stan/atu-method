@@ -24,7 +24,7 @@
 
 ## Constraints
 
-*Grounding judged: **9/26**. Curated in `2-evidence/traceability-grounding.json`, merged at build time so regenerating never discards it.*
+*Grounding judged: **7/26** (9 examined; 2 of those deliberately left `UNVERIFIED`). Curated in `2-evidence/traceability-grounding.json`, merged at build time so regenerating never discards it.*
 
 | Constraint | Source (scholarship) | Validator | Grounding |
 |---|---|---|---|
