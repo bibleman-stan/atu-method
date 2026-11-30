@@ -22,32 +22,6 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ## Open
 
-### m28 — [2026-11-30] Allow `--no-verify` for two `readers-bofm` commits that only change paths?
-
-**The ask.** Two finished fixes sit uncommitted in `readers-bofm` because its pre-commit gate blocks any commit touching `5-machinery/validators/` while the four known regressions (rule_12 +2, rule_15 +3, rule_19 +10, rule_29 +1 — m2) are above the stale baseline. Neither fix touches a rule, a validator's logic, or the corpus:
-1. **Hooks:** `5-machinery/validators/hooks/{pre-commit,commit-msg}` call `py -3` instead of `python3` (the Microsoft Store stub on this machine) and carry the post-reorg paths the installed copy already had. Already installed and working locally.
-2. **Validator paths:** 14 validators defaulted to this laptop's absolute path (`c:/Users/bibleman/repos/readers-bofm/data/text-files/v2`), so they could only ever run on this one machine — found by the new GitHub health run (m21), where all 14 reported PARSE-FAIL. Now repo-relative (`data/text-files/v2`). **Verified:** the full suite gives identical counts before and after on all 41 validators.
-
-**Recommendation: allow it, for exactly these two commits.** Each changes paths only, and the second is what lets the weekly health run check the BoFM validators at all. **Cons:** a `--no-verify` is a gate bypass; the alternative is to wait for m2 (the per-violation set-diff), which has stalled since August — and until one of the two happens, the weekly health email will report the BoFM validators as unable to run.
-
-### m15 — [2026-11-30] Regenerate the 13 BoFM books that lag the code?
-
-**The ask.** The reproducibility gate's first run
-([[2-evidence/finding-bofm-reproducibility-2026-11-30.md|finding]]) found **437 of 6,604**
-deployed verses are not what the current code produces. Alma and Words of Mormon match
-exactly; the other 13 books were never regenerated after later rule changes. Regenerating
-would split 280 verses further and merge 152.
-
-**Options.** (a) Regenerate now, after the over-merge + atomicity audit of the 152 merges.
-(b) **Wait for m14 and the Mosiah trial**, then regenerate once under whatever rules
-survive. (c) Adjudicate the 437 individually first.
-
-**Recommendation: (b).** If the criterion changes, regenerating now is done twice, and the
-152 merge-direction verses sit on the over-merge red line either way.
-
-**Cons.** The live reader keeps lagging its own code in 13 books meanwhile, so any reader
-observation in those books is about stale output.
-
 ### m11 — [2026-08-08] Greenfield rebuild, or a new core with the old parts?
 
 > **⚠ 2026-08-09 — the master proposal built on this entry is [[4-process/master-proposal-rebuild.md|WITHDRAWN]].** Its inventory was wrong on eight counts, including that a 62-spec YAML rule system already exists in `readers-tanakh/validators/specs/`. This entry's *question* stands; its framing of what exists does not. **Decide the reproducibility gate above first.**
@@ -108,7 +82,7 @@ Meanwhile the assets that look expensive are mostly **portable, not re-earned**:
 - **If the arbiter question fails, step 1 is the whole answer** and steps 2–4 are wasted motion. That is a feature (it fails cheap) but it means this plan may terminate at step 1.
 - **A full greenfield has one advantage this forfeits**: it forces every convention to be re-justified, and some of ours — the five-tier scheme, per-repo naming drift, the memory namespace — have never been justified at all.
 
-> **2026-11-30:** gated on m14 — the criterion decides what a rebuilt core would implement.
+> **2026-11-30 — now unblocked.** It was gated on m14, which Stan decided (b) the same day: grammar licenses, the bidirectional test guards, a read-aloud test activates, outside witnesses measure. A rebuilt core would implement *that*. Note that much of this entry's reasoning (the arbiter question, the decision record) has since moved: the arbiter question is answered by m14's outside witnesses, and the decision record is m22 (rulings as replayable cases) plus the ID'd Decision-Logs. Re-read it in that light before deciding.
 
 ### m13 — [2026-08-09] Rewrite git history to purge `private/` canon from the public repos?
 
@@ -180,6 +154,8 @@ Worked out in the atu-nlp-wiki session 2026-08-08 and originally **recorded here
 **Cons:** any edit to §1 is a scope claim, Category B by §7.0's own diagnostic, and §1 is cited from every reader repo's canon. It also risks reopening the "rhetoric bandwagon" failure the canon has fought repeatedly — a NOT-list is a cheap defence and a nuanced replacement is a more expensive one to maintain.
 
 ### m10 — [2026-08-07] Count retraction strikes by distinct events, not log entries?
+
+> **2026-11-30 — narrowed.** The promotion this entry held back is done: Stan promoted *rhetorical-figure smuggling* as m27 ("cues activate, grammar licenses"), and the strikes were counted exactly as proposed here — distinct events, not log rows. **What is still open is only the counting rule itself**: amend `4-process/retraction-log-protocol.md` so a strike is a distinct retraction event (date + retracted claim), not a log entry. **Recommendation: adopt** — m27 already relied on it. **Cons:** none new; the rule only stops one cascaded mistake counting as three.
 
 **The ask.** Surfaced while drafting the first promotions (closed as m3). The protocol
 ([[4-process/retraction-log-protocol.md|retraction-log-protocol.md]]) says *"the 3 strikes
