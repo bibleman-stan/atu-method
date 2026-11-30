@@ -212,6 +212,14 @@ def bofm_validators(report: list, waivers: dict, write: bool) -> bool:
            for n, c in regs.items() if n not in w or c > w[n]["max"]]
     report.append(f"{'ok  ' if not new else 'FAIL'} bofm validators: {len(regs)} known regression(s), {len(new)} NEW or worse")
     report += [f"     NEW  {x}" for x in new]
+    # Show WHAT regressed, not just how many — re-run each new one alone.
+    for x in new[:3]:
+        name = x.split(":")[0]
+        hit = next(iter(sorted((bofm / "5-machinery" / "validators").rglob(name))), None)
+        if hit:
+            _, detail = run([PY, str(hit)], cwd=bofm, timeout=300)
+            keep = [l for l in detail.splitlines() if l.strip()][-8:]
+            report += [f"       {l.strip()[:160]}" for l in keep]
     report += [f"     cleared — remove waiver: {n}" for n in w if n not in regs]
     return not new
 
