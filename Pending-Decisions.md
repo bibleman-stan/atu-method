@@ -22,32 +22,13 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ## Open
 
-### m21 — [2026-11-30] Run the health checks on GitHub on a schedule, so they reach Stan without a session?
-
-**The ask.** Today every check (`loop_health.py`, the pointer lint, the validators, `verify_pages_site.py`, the reproducibility gate) runs only when a session starts or someone remembers — so during the 108-day dormancy nothing ran, and today three safeguards were found dead **by hand**. Meta-wiki has the same hole (*"Nothing schedules it"*, catalog #55). What changed on 2026-11-30: every reader repo now publishes through GitHub Actions and `gh` is signed in, so a check can run on GitHub's machines on a timer, and **a failed scheduled run emails Stan** — the report reaches him during a dormancy instead of sitting in a file.
-
-**Proposal.** One `health.yml` workflow per repo, weekly + on every push, **report-only** (it never blocks a deploy): run each checker's `--calibrate` first (detector-of-detectors — a checker whose poles fail fails the run), then the checks that need only the repo — pointer lint, hook-wiring (installed-vs-tracked can't run in CI, but *"every path a hook gates exists"* can), validators vs baseline, live-site guest-list check, decision-queue age. Machine-local checks (junctions, global hooks) stay in `loop_health`.
-
-**Recommendation: yes, start with atu-method + readers-bofm.** It is the missing piece of Loop 4 (`4-process/improvement-loops.md`: *"an out-of-session scheduler… that fires into silence"*), and the email answers that document's objection that *"a scheduler firing into genuine dormancy produces reports nobody reads"*. **Cons:** a check that fails every week for a known reason (e.g. the stale baselines, m2) teaches Stan to ignore the emails — so each known failure needs an explicit, dated waiver in the repo, not silence; and it is one more moving part Stan can't diagnose himself (`2-evidence/external-practice.md:99`).
-
 ### m22 — [2026-11-30] Make "every ruling becomes a test case" the compounding loop?
 
-**The ask.** The program's loops are **additive, not compounding** (`4-process/improvement-loops.md`, Summary): closing one class does not make the next cheaper, findings never become rules, and 911 BoFM overrides are bare lists with no reasons. In a normative, authored canon the compounding mechanism is not a wiki's cross-links — it is **replay**: each of Stan's rulings recorded as a case (verse, what the rules give, what he wants, why), and every rule change re-run against all of them before it ships, so each ruling makes the next rule change safer and cheaper. The pieces already exist but are unconnected: `readers-bofm` **a13** (pins carry reasons; check all 911 once), the ID'd Decision-Logs (a-, m-), `2-evidence/decision-log.jsonl` (437 unreviewed cases), and `proposal-loop-3.md`'s case ledger (never built).
+**The ask.** The program's loops are **additive, not compounding** (`4-process/improvement-loops.md`, Summary): closing one class does not make the next cheaper, findings never become rules, and 911 BoFM overrides are bare lists with no reasons. In a normative, authored canon the compounding mechanism is not a wiki's cross-links — it is **replay**: each of Stan's rulings recorded as a case (verse, what the rules give, what he wants, why), and every rule change re-run against all of them before it ships, so each ruling makes the next rule change safer and cheaper. The pieces already exist but are unconnected: `readers-bofm` **a13** — *already approved* 2026-11-30 in that repo's `Decision-Log.md` (every hand-pin records what the rules give, what we want, and why; check all 911 once) — the ID'd Decision-Logs (a-, m-), `2-evidence/decision-log.jsonl` (437 unreviewed cases), and `proposal-loop-3.md`'s case ledger (never built).
 
-**Recommendation: yes — adopt a13 as the first instance, then extend the same case format to every corpus.** **Cons:** the ledger *"may make the past authoritative"* (`proposal-loop-3.md:341`) — a ruling made under the old criterion would block a change m14 wants, so cases need a criterion-version stamp and m14 should land first; and it adds a record Stan's rulings must flow into.
+**Recommendation: yes — treat a13's pin format as the case format, make "replay every case before a rule change ships" the gate, and extend it to every corpus.** **Cons:** the ledger *"may make the past authoritative"* (`proposal-loop-3.md:341`) — a ruling made under the old criterion would block a change m14 wants, so cases need a criterion-version stamp and m14 should land first; and it adds a record Stan's rulings must flow into.
 
 > **m17–m20 and m16 come from the 2026-11-30 meta-wiki audit.** Its answer: adopt no new wiki machinery; fix the safeguards that are installed but not firing. Evidence: [[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding-meta-wiki-adoption-2026-11-30.md]].
-
-### m17 — [2026-11-30] Fix the three safeguards that look installed but don't run, and the four stale reader CLAUDE.md files?
-
-**The ask.** Approve Claude doing four repairs (all verified 2026-11-30):
-1. **GNT's commit gate is blind.** Every corpus trigger in `readers-gnt`'s pre-commit hook matches `data/text-files/v4/…`, which has not existed since 2026-05-24 (`b3e2547c`); 11 commits to the live Greek text since then were never gated. Fix: repoint to `v1.5/`, in the tracked copy and the installed copy.
-2. **The four quieter reader CLAUDE.md files** (tanakh, gnt, lxx, vulgate) tell every session to "hand off" to an orchestrator that no longer exists, and cite `~/repos/atu-method/docs/`, which is gone. Fix: rewrite on `readers-bofm`'s "Work here. Do not hand off." pattern, keeping lxx/vulgate's "fabric first" status lines verbatim.
-3. **The pointer lint can't see the reader repos** — `check_broken_pointers.py` skips `readers-` / `repos/` / `~` paths. Fix: widen it to reader CLAUDE.md files and indexes, with a calibration pole that must catch a `~/repos/atu-method/docs/` path.
-4. **Nothing checks that a hook still fires.** Fix: a hook-wiring check in `loop_health.py` — installed hook == tracked hook; every path a hook gates exists — with both poles.
-
-**Recommendation: approve all four.** They repair, they add no new process surface, and 3–4 make sure 1–2 can't silently recur.
-**Cons.** Fix 1 has a consequence: once the GNT gate can see `v1.5/`, it will run GNT's validators on the next corpus commit — and their baseline is stale (`loop_health`), so it may start **blocking** GNT commits until the baseline question is settled (the same situation as `readers-bofm` a7 / m2).
 
 ### m18 — [2026-11-30] Two user-level hook settings — apply them, or let Claude?
 

@@ -15,6 +15,38 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | check_broken_pointers: reader pass (m17) - resolves every path in each reader's CLAUDE.md + 3-project/00-index.md, folders included; calibrated both poles; first run found 13 real dead pointers, now repaired
+
+`f85377f`
+
+## [2026-11-30] decisions | m21 (scheduled health checks on GitHub that email Stan) and m22 (rulings-as-replayable-cases as the compounding loop)
+
+`61bdf62`
+
+## [2026-11-30] schema | an audit's asks go to the top of Pending-Decisions, one ID each, same turn
+
+`a10a697`
+
+## [2026-11-30] decisions | m17-m20 from the meta-wiki audit go to the top of the queue, not just the finding and the board
+
+`d87995c`
+
+## [2026-11-30] finding | meta-wiki adoption audit (3 readers + 2 critics) — adopt no new wiki machinery; real failures are dead safeguards (GNT gate blind since May, resume hook injects nothing), stale reader CLAUDE.md stubs, unratified promotions; m16 queued
+
+`f1f5afc`
+
+## [2026-11-30] — | sync_vault.py: keep the yogurt-vaults annotation copy in step with the repos without overwriting Stan's [CAPS] notes; flags STALE / STALE+NOTES (first run: 8 stale files, refreshed)
+
+`aee11d2`
+
+## [2026-11-30] schema | the yogurt-vaults annotation workflow (ALL-CAPS notes in a vault copy; repo stays source of truth; carry in only when Stan says)
+
+`0038fd2`
+
+## [2026-11-30] decisions | open-only queue with permanent m-IDs + Decision-Log.md (Stan's readers-bofm convention); m1-m8 closed with evidence, m9-m15 open (m14 criterion, m15 regenerate are new); correct CLAUDE.md line count and the missing SessionStart hook
+
+`3e8023e`
+
 ## [2026-11-30] pages | all five sites publish only their guest list (verified); record the 1.5 GB audio warning and the Node 20 action deprecation
 
 `b995494`
@@ -302,35 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-08] build | wikilink sweep + Current-Tasks board + rebuilt vault map
 
 `f6e0e2b`
-
-## [2026-08-08] measure | the substrate loop is missing a filter, not an instrument
-
-`f7b18e6`
-
-## [2026-08-08] propose | collapsed-maturation-loops — the two-partner model, drawn per loop
-
-`7f0aa4b`
-
-## [2026-08-08] build | repoint readers-bofm machinery paths; revert an unanchored rule
-
-`dbd32e8`
-
-## [2026-08-08] decisions | record the cross-repo loop design before it evaporates
-
-`58e3267`
-
-## [2026-08-07] measure | system brief for external review
-
-`fc9b63c`
-
-## [2026-08-07] skills | repair the jsonl skill — SKILL.md was missing, and a nested copy
-
-`292c234`
-
-## [2026-08-07] skills | return them to this repo — project skills must travel with the project
-
-`dab6005`
-
-## [2026-08-07] skills | move to the portfolio — skills are Claude's, not the project's
-
-`d6d71f1`

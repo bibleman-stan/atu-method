@@ -105,6 +105,83 @@ def check_environment() -> list:
     return out
 
 
+_HOOK_PATH_RE = re.compile(
+    r"(?<![\w./-])((?:data|5-machinery|validators|scripts|books|1-method)/[\w./()|\\-]*)")
+
+
+def _hook_path_problems(text: str, repo: Path) -> list:
+    """Paths a hook gates or runs that do not exist. Comment and echo lines are
+    prose, not wiring. A regex like `data/text-files/v4/(grk|eng-kjv)/` is cut
+    at its first metacharacter and the literal prefix must exist."""
+    missing = []
+    for line in text.splitlines():
+        s = line.strip()
+        if not s or s.startswith("#") or s.startswith("echo"):
+            continue
+        for m in _HOOK_PATH_RE.finditer(s):
+            lit = re.split(r"[(|\\*+?\[\]^$]", m.group(1))[0]
+            if lit.count("/") < 1 or lit.endswith("."):
+                continue
+            if not (repo / lit).exists():
+                missing.append(lit)
+    return sorted(set(missing))
+
+
+def check_hooks() -> list:
+    """Do installed safeguards still fire? Added 2026-11-30 (atu-method m17)
+    after three were found dead by hand the same day: readers-gnt's pre-commit
+    gated a `v4/` tier deleted six months earlier (11 corpus commits ungated);
+    readers-bofm's hooks called `python3`, the Microsoft Store stub on this
+    machine; and the user-level resume hook reads a section that moved out of
+    the file it reads. An installed hook that matches nothing looks exactly like
+    a hook with nothing to report."""
+    import shutil
+    # Both poles, asserted before reporting: a dead path MUST be caught, a live
+    # one MUST NOT.
+    pole_bad = _hook_path_problems('X=$(git diff | grep -E "^data/zz-nonexistent/")', REPO)
+    pole_good = _hook_path_problems("py -3 5-machinery/scripts/loop_health.py", REPO)
+    if pole_bad != ["data/zz-nonexistent/"] or pole_good:
+        return [("FAIL", f"hook-wiring check MISCALIBRATED (bad={pole_bad}, good={pole_good}) — not reporting")]
+    out = []
+    py3 = shutil.which("python3") or ""
+    py3_stub = "WindowsApps" in py3
+    for name in SIBLINGS:
+        repo = REPO.parent / name
+        hooks_dir = repo / ".git" / "hooks"
+        if not hooks_dir.is_dir():
+            continue
+        for hook in sorted(hooks_dir.iterdir()):
+            if hook.suffix == ".sample" or not hook.is_file():
+                continue
+            text = hook.read_text(encoding="utf-8", errors="replace").replace("\r\n", "\n")
+            tracked = next((repo / d / hook.name for d in ("5-machinery/validators/hooks", "validators/hooks")
+                            if (repo / d / hook.name).exists()), None)
+            problems = []
+            if tracked is None:
+                problems.append("no tracked copy in the repo")
+            elif tracked.read_text(encoding="utf-8", errors="replace").replace("\r\n", "\n") != text:
+                problems.append(f"installed copy differs from {tracked.relative_to(repo).as_posix()}")
+            gone = _hook_path_problems(text, repo)
+            if gone:
+                problems.append("gates/runs paths that do not exist: " + ", ".join(gone))
+            if py3_stub and re.search(r"(?m)^[^#]*\bpython3\b", text):
+                problems.append("calls `python3`, which is the Microsoft Store stub here")
+            if problems:
+                out.append(("FAIL", f"{name} {hook.name}: " + "; ".join(problems)))
+            else:
+                out.append(("ok", f"{name} {hook.name}: wired (tracked == installed, every gated path exists)"))
+    # User-level resume hook: does the section it injects still exist where it looks?
+    inj = Path.home() / ".claude" / "hooks" / "inject_standing_defaults.py"
+    if inj.exists():
+        src = inj.read_text(encoding="utf-8", errors="replace")
+        marker = re.search(r'start_marker\s*=\s*"([^"]+)"', src)
+        target = Path.home() / ".claude" / "CLAUDE.md"
+        if marker and target.exists() and marker.group(1) not in target.read_text(encoding="utf-8", errors="replace"):
+            out.append(("FAIL", f"inject_standing_defaults.py looks for '{marker.group(1)}' in "
+                                f"~/.claude/CLAUDE.md, which no longer has it — it injects nothing (Pending-Decisions m18)"))
+    return out or [("ok", "no installed hooks found")]
+
+
 def _days_since(stamp: str) -> int | None:
     try:
         d = _dt.date.fromisoformat(stamp[:10])
@@ -578,6 +655,7 @@ def main() -> int:
 
     sections = [
         ("environment (can the checks below run at all?)", check_environment),
+        ("hook wiring (do installed safeguards still fire?)", check_hooks),
         ("dormancy since last check", check_dormancy),
         ("full-audit due? (move-count trigger)", check_audit_due),
         ("retraction -> promotion loop", check_retraction_logs),
