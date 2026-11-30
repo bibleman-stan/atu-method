@@ -11,7 +11,8 @@
 | | |
 |---|---|
 | [colometry-project board](https://github.com/users/bibleman-stan/projects/1) | **What is in flight** — every item whose status changes, across all repos. |
-| [[Pending-Decisions.md]] | **What needs your ruling**, one entry per decision with a recommendation, why that one, and its cons. |
+| [[Pending-Decisions.md]] | **What needs your ruling** — open decisions only, each with a permanent ID (`m1`, `m2` …), a recommendation, why that one, and its cons. Close one by ID: *"close m11: …"*. |
+| [[Decision-Log.md]] | **What you have already decided**, under the same IDs — and what work each ruling still has to follow. |
 
 ---
 
@@ -74,7 +75,7 @@ Scripts live in [`5-machinery/scripts/`](5-machinery/scripts/). The ones that ma
 
 | Script | What it does |
 |---|---|
-| `loop_health.py` | Mechanical staleness check across every loop. Runs on session start; warns, never blocks. |
+| `loop_health.py` | Mechanical staleness check across every loop; warns, never blocks. Meant to run on session start via a user-level `SessionStart` hook — **not registered on this machine since the 2026-08-16 reinstall** (verified 2026-11-30); run it by hand until restored. |
 | `check_broken_pointers.py` | Pointer integrity — broken doc paths, broken anchors, broken wikilinks. |
 | `add_wikilinks.py` | Turns unlinked `doc.md §N` mentions into clickable wikilinks. Idempotent; dry-run by default. |
 
