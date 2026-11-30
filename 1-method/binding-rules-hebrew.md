@@ -31,7 +31,7 @@ The catalog was validated across four chapters spanning four genres (Gen 22 / Ps
 | Justification | Restrictive relative clauses bind to their head noun regardless of internal completeness; removing them leaves the head not uniquely identified. |
 | Excluded by construction | Causal `יַעַן אֲשֶׁר` / `עֵקֶב אֲשֶׁר` (don't start with `אשר`) |
 | Example | Gen 22:2 `אֶת־יְחִידְךָ` + `אֲשֶׁר־אָהַבְתָּ` → one ATU |
-| Known limitation | Length-dependent over-binding. Long propositionally-weighty ʾăšer clauses with internal subject + verb sometimes should stand alone (LDHB SUB-POINT pattern). Not mechanically distinguishable from short modifiers; remains a known gap for v2 LLM. |
+| Known limitation | Length-dependent over-binding. Long propositionally-weighty ʾăšer clauses with internal subject + verb sometimes should stand alone (LDHB SUB-POINT pattern). Not mechanically distinguishable from short modifiers; remains a known gap for v3 LLM. |
 
 ## B4 — REMOVED
 

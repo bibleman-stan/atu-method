@@ -61,7 +61,7 @@ Headlines only; full record + warrants at [[memories/operational/_north_star.md|
 |---|---|
 | `repos/atu-method/1-method/framework.md` | Any methodology / rule-design / canon-touching question |
 | `repos/atu-method/1-method/binding-rules-hebrew.md` | Hebrew binding-rule catalog (B1-B14) work |
-| `repos/atu-method/3-implementation/toolset-architecture.md` | Pipeline implementation (v0→v3 stages) |
+| `repos/atu-method/3-implementation/toolset-architecture.md` | Pipeline implementation (v0→v5 stages) |
 | `repos/atu-method/3-implementation/apparatus.md` | English-layer work, swap-system, 4-layer integrity |
 | `repos/atu-method/memories/` | Cross-corpus methodology rules (32 files) |
 | `repos/readers-tanakh/CLAUDE.md` | Tanakh-specific data + deploy details (post-Phase-6, thin stub) |

@@ -49,7 +49,7 @@ for the full statement + future-paper framing.
 - Complement-integrity / M2 (clausal complement → matrix binds): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` paragraph 4
 - Speech-act announcement / J3 (quotative frame stands as own ATU): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` paragraph 4
 - Punctuation-not-a-signal: `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` final paragraph
-- Versification-not-a-signal: `[framework.md §3](<framework.md#§3 Architecture — mechanical-first>)` v1.6 cross-verse continuity
+- Versification-not-a-signal: `[framework.md §3](<framework.md#§3 Architecture — mechanical-first>)` cross-verse continuity (a v4 editorial rule; was "v1.6")
 - Authorial asymmetry (§1.13 old): per-corpus — `BoFM canon §1` Tier 0 + `GNT canon §3.7` R28
 - Parallel-List Uniformity (§1.12 old): per-corpus — `BoFM canon §1` Tier 0 (Moroni 10:8-17 canonical case)
 - Categories A/B/C: `[framework.md §7.0](<framework.md#§7.0 Categories A / B / C>)`
@@ -327,7 +327,7 @@ deterministic so two appliers following the canon converge on the same output re
 rule they check first within a step.
 
 **Step 0 — Input filter.** Punctuation is never a break signal (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` final
-paragraph). Versification is never a break signal (`[framework.md §3](<framework.md#§3 Architecture — mechanical-first>)` v1.6). Per-corpus authorial
+paragraph). Versification is never a break signal (`[framework.md §3](<framework.md#§3 Architecture — mechanical-first>)`, cross-verse continuity). Per-corpus authorial
 asymmetry rules (BoFM canon §1 Tier 0; GNT canon §3.7 R28) govern batch-sweep discipline — they
 filter what counts as a candidate signal *before* generative evaluation begins. None operate within
 the per-location procedure; they operate upstream of it.

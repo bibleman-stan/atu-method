@@ -1,6 +1,6 @@
 # Toolset Architecture — Mechanical-First Pipeline
 
-This document specifies the pipeline implementation. The framework spec ([`framework.md` §3](<../1-method/framework.md#§3 Architecture — mechanical-first>)) defines the v0→v3 stages; this document specifies WHAT each stage runs.
+This document specifies the pipeline implementation. The framework spec ([`framework.md` §3](<../1-method/framework.md#§3 Architecture — mechanical-first>)) defines the v0→v4 stages; this document specifies WHAT each stage runs.
 
 The pipeline is **mechanical-first**: parse-derived clause units are merged into ATU candidate groups by feature-driven binding rules. LLM adjudication is OPTIONAL and narrow-task. Editorial review handles residuals.
 
@@ -41,7 +41,7 @@ For Hebrew specifically, v1 extracts each `clause_atom` with these features:
 
 Output: JSONL with one record per parse-derived clause, in document order.
 
-## v1.5 — Binding rules
+## v2 — Binding rules (was v1.5)
 
 A small catalog of binding rules merges adjacent v1 clauses into ATU candidate groups. Each rule:
 
@@ -53,7 +53,7 @@ For Hebrew, see [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md)
 
 Output: JSONL with one record per ATU candidate group + binding-history per group.
 
-## v2 — LLM adjudication (optional)
+## v3 — LLM adjudication (optional; was v2)
 
 When the mechanical layer's output diverges from editorial expectation on specific patterns (e.g., length-dependent restrictive ʾăšer), narrow LLM calls can adjudicate:
 
@@ -69,11 +69,11 @@ For pilots and validated chapters, the mechanical layer alone is publishable. v2
 - Direct API call via `anthropic` SDK (requires `ANTHROPIC_API_KEY`)
 - Agent-dispatch from a host Claude Code session (no external API key needed)
 
-## v3 — Editorial review
+## v4 — Editorial review (was v3)
 
 The editor sees:
-- The mechanical-first ATU group sequence (v1.5 output)
-- Any v2 LLM verdicts on residuals
+- The mechanical-first ATU group sequence (v2 output)
+- Any v3 LLM verdicts on residuals
 - Flagged-uncertain cases
 
 Editor produces the final ATU rendering, committed to the corpus's `data/text-files/v2/` (or equivalent).
@@ -88,7 +88,7 @@ The mechanical signal should be the COARSEST reliable signal. Finer signals (te'
 
 | Signal | Role |
 |---|---|
-| Versification | Hard upper bound on ATU spans in the *mechanical* layer (no binding crosses a verse); the v1.6 editorial cross-verse exception is framework §3 |
+| Versification | Hard upper bound on ATU spans in the *mechanical* layer (no binding crosses a verse); the v4 editorial cross-verse exception (was "v1.6") is framework §3 |
 | Parse-derived clauses (BHSA / Macula / CoNLL-U) | Primary mechanical unit (clause-atom) |
 | Te'amim / cantillation | Informational (performance/breathing anchors, not cognitive) |
 | Editorial punctuation (KJV, Stephanus, Masoretic) | Calibration evidence at audit time only; not piped into pipeline |
@@ -104,8 +104,8 @@ The pilot scripts at `readers-tanakh/2-evidence/atu-pilot-mechanical-first/` are
 |---|---|
 | `build_baseline_docx.py` | Generates 3-layer cold-eye docx (Hebrew / transliteration / KJV) |
 | `v1_extract_clauses.py` | v0 → v1 (BHSA clause-atom extraction) |
-| `v1_5_apply_bindings.py` | v1 → v1.5 (binding rules applied) |
-| `v2_llm_atu_judgments.py` | v1.5 → v2 (Opus 3-pass; optional) |
+| `v1_5_apply_bindings.py` | v1 → v2 (binding rules applied; the script name keeps the old number) |
+| `v2_llm_atu_judgments.py` | v2 → v3 (Opus 3-pass; optional; old number in the name) |
 | `v3_three_way_compare.py` | Compare pipeline / cold-eye / LDHB |
 | `parse_ldhb.py` | Parse LDHB markup for calibration |
 | `pilot_config.py` | Single source of truth for chapter selection |
@@ -121,7 +121,7 @@ The pilot scripts are research-quality. Productizing for full-corpus rendering r
 1. **Batching across chapters** — currently config is single-chapter; needs orchestration
 2. **Integration with `refresh_book.py` cascade** — automatic v0→v2/heb pipeline triggering
 3. **Regression fixtures** — per-binding-rule test cases
-4. **Cost / time monitoring** — for any v2 LLM scale-up
+4. **Cost / time monitoring** — for any v3 LLM scale-up
 
 These are engineering moves, not methodology moves. *(The criterion itself is under amendment — m14 (b), 2026-11-30.)*
 

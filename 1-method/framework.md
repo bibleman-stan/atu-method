@@ -77,14 +77,27 @@ v1  Parse-derived clauses (BHSA clause-atoms for Hebrew;
                            Macula Greek for Greek;
                            CoNLL-U for EME English)
   ↓
-v1.5  Binding rules applied — ATU candidate groups
+v2  Binding rules applied — ATU candidate groups
   ↓
-v2  (Optional) LLM adjudication on residual cases
+v3  (Optional) LLM adjudication on residual cases
   ↓
-v3  Editorial review of remaining ambiguity
+v4  Editorial review of remaining ambiguity (incl. cross-verse continuity)
   ↓
-Final ATU rendering — committed to data/text-files/v2/
+v5  Published edition — the deployed text each reader site is built from
 ```
+
+**Stage numbers changed 2026-11-30 (Stan, decision m34)** — sequential, no half-steps, and no stage shares a number with a folder. What each stage *does* is unchanged:
+
+| Stage now | Was | Notes |
+|---|---|---|
+| v0 Source text | v0 | |
+| v1 Parse-derived clauses | v1 | |
+| v2 Binding rules | **v1.5** | |
+| v3 LLM adjudication (optional) | **v2** | |
+| v4 Editorial review | **v3** | includes cross-verse continuity (was "v1.6") |
+| v5 Published edition | "Final ATU rendering" | |
+
+**Folder names still carry the old numbers** until the deployed folders are renamed by role (m34 (b)): the published edition lives in Tanakh `data/text-files/v2/heb/`, BoFM `data/text-files/v2/`, and GNT / LXX / Vulgate `data/text-files/v1.5/`. A folder called `v2/` is **not** stage v2. Older commits, findings and memories use the old stage numbers.
 
 ### v1 — Parse-derived clauses
 
@@ -96,17 +109,17 @@ Each language uses its own parse layer:
 
 Output: one parse-derived clause per record, with linguistic features attached (clause type, head verb lemma, relation tags, etc.).
 
-### v1.5 — Binding rules
+### v2 — Binding rules (was v1.5)
 
 A small catalog of **binding rules**, each grounded in the bidirectional test, takes the v1 clauses and merges them into ATU candidate groups. Each rule fires based on parse-derived linguistic features (clause type, head lemma, text prefix after pointing-strip).
 
-For Hebrew, the validated catalog is **14 binding rules** (B1-B14 with B4 retired); see [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md).
+For Hebrew, the validated catalog is **14 numbered binding rules, 13 live** (B1–B14, B4 retired); see [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md).
 
 All bindings fire only **within a single verse**. The current architecture binds adjacent clauses (it does not split below clause-atom or bind across verse boundaries).
 
-### v1.6 — Cross-verse continuity (editorial Layer 3 rule)
+### Cross-verse continuity — an editorial rule, applied at v4 (was "v1.6")
 
-The mechanical binding fabric (v1.5) operates strictly within single verses by design — verse boundaries are versification artifacts, not parse-derivable features, so the mechanical layer cannot decide cross-verse merges without judgment input. But a real class of structural cases exists where **a single atomic thought spans a verse boundary** because LDS / MT / KJV versification chunked the source text in a way that breaks the structural thought-unit (e.g., a topic-fronted NP in verse N whose finite predication arrives in verse N+1; a subordinator at end-of-verse whose clause begins in the next).
+The mechanical binding fabric (v2) operates strictly within single verses by design — verse boundaries are versification artifacts, not parse-derivable features, so the mechanical layer cannot decide cross-verse merges without judgment input. But a real class of structural cases exists where **a single atomic thought spans a verse boundary** because LDS / MT / KJV versification chunked the source text in a way that breaks the structural thought-unit (e.g., a topic-fronted NP in verse N whose finite predication arrives in verse N+1; a subordinator at end-of-verse whose clause begins in the next).
 
 **The rule:** when an editorial decision identifies a cross-verse continuity case, **the sense-line stays intact in the EARLIER verse's block**. The versification reference for the continuation is preserved by an **inline superscript verse-number marker** rendered as a clickable anchor in the HTML output. The mechanical fabric's "no cross-verse binding" guard remains intact; this is a strictly Layer-3 editorial override.
 
@@ -123,10 +136,10 @@ The mechanical binding fabric (v1.5) operates strictly within single verses by d
 
 **Mechanism shape (cross-corpus shared design):**
 - A per-corpus data file declares each cross-verse merge — first verse ref, the trailing text-or-token boundary in the first verse, the leading text in the next verse that fuses upward, and the inline verse-marker character to embed at the seam.
-- The corpus's renderer applies the merge at v2 generation: the merged ATU lives in the earlier verse's block; the later verse's block starts with whatever ATU content follows the merged head.
+- The corpus's renderer applies the merge when the published edition (v5) is generated: the merged ATU lives in the earlier verse's block; the later verse's block starts with whatever ATU content follows the merged head.
 - The HTML build step converts inline superscript digits to `<sup class="verse-marker">` anchors so the versification reference is preserved, clickable, and addressable by TOC.
 
-### v2 — LLM adjudication (optional)
+### v3 — LLM adjudication (optional; was v2)
 
 For cases the mechanical layer cannot decide (typically length-dependent restrictive ʾăšer, aetiological formulas, dense parallelism), narrow per-group LLM calls answer specific yes/no questions. This is OPTIONAL — the mechanical layer alone produces a publishable draft.
 
@@ -137,11 +150,15 @@ When used, the LLM:
 
 The LLM does NOT do chapter-level rendering. Its scope is narrow per-group adjudication on the mechanical layer's residuals.
 
-### v3 — Editorial review
+### v4 — Editorial review (was v3)
 
-The editor adjudicates between the mechanical-first output and any v2 LLM verdicts, plus inspects flagged-uncertain cases. Output is the final ATU rendering.
+The editor adjudicates between the mechanical-first output and any v3 LLM verdicts, plus inspects flagged-uncertain cases. Output is the final ATU rendering.
 
-For chapters where the editor produces a hand-validated rendering, v0-v2 serve as cross-check, not replacement.
+For chapters where the editor produces a hand-validated rendering, v0–v3 serve as cross-check, not replacement.
+
+### v5 — Published edition
+
+The deployed text each reader site is built from — the output of v2–v4. Where it lives today is in the map above; m34 (b) renames those folders by role.
 
 ## §4 Per-corpus instantiation
 
@@ -171,13 +188,13 @@ Boundary F1 is genre-stable (85-91%). Recall is consistently ≥ 80%. Precision 
 
 ## §6 Known gaps
 
-Three architectural gaps the v1.5 mechanical layer cannot currently handle:
+Three architectural gaps the mechanical binding layer (v2) cannot currently handle:
 
 1. **Sub-clause gapping** — when BHSA puts two ATUs inside one clause-atom via verb-ellipsis in parallel comparatives (Gen 22:17 stars + sand pattern). Requires sub-clause splitter.
 2. **BHSA-fine subject-predicate split** — when BHSA puts one ATU across two clause-atoms (subject NP + asyndetic verb predicate, Ps 1:3 vekhol-asher-ya'aseh / yatzliach). B14 handles the common case; some variants remain.
 3. **Length-dependent restrictive ʾăšer** — propositionally-weighty asher clauses with internal subject + verb sometimes stand as own ATU (Stan's editorial choice), sometimes bind. Not mechanically decidable.
 
-All three are appropriate cases for optional v2 LLM adjudication or editorial review.
+All three are appropriate cases for optional v3 LLM adjudication or v4 editorial review.
 
 ## §7 Change discipline
 

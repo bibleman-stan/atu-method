@@ -27,16 +27,16 @@ This document is normative for any project consuming `atu-method`. Drift from th
 │   • Glossary (universal terms) — shared in atu-method/1-method/  │
 │   • Cross-project discipline memories — shared in atu-method/    │
 │   • Binding-rule catalog — per-repo, language-specific           │
-│   • (optional) v2 adjudication prompts — per-repo, narrow-task   │
+│   • (optional) v3 adjudication prompts — per-repo, narrow-task   │
 └─────────────────────────────────────────────────────────────────┘
                                 ↓
 ┌─────────────────────────────────────────────────────────────────┐
 │ TOOLING PLANE                                                    │
 │   • Source-text anchoring (Macula, TAHOT, Strong's, Skousen)     │
 │   • Parse adapters (BHSA / Macula-lowfat / CoNLL-U)             │
-│   • v1.5 binding-rule engine (feature-driven ATU grouping)       │
-│   • Optional v2 LLM adjudication (narrow-task, on residuals)     │
-│   • v3 editorial review surface                                  │
+│   • v2 binding-rule engine (feature-driven ATU grouping)       │
+│   • Optional v3 LLM adjudication (narrow-task, on residuals)     │
+│   • v4 editorial review surface                                  │
 │   • KJV-alignment subsystem (atu_method/kjv_alignment/)          │
 │   • Audit gates (commit hooks, baseline checks)                  │
 └─────────────────────────────────────────────────────────────────┘
@@ -70,10 +70,10 @@ ORTHOGONAL: WORKFLOW
 | Glossary | ✓ (universal terms) | ✓ (project-specific terms only) |
 | Discipline memories | ✓ | (referenced, not duplicated) |
 | Binding-rule catalog | (template + cross-corpus map) | ✓ (language-specific rules) |
-| v2 adjudication prompts (optional) | (cross-corpus template) | ✓ (per-language, narrow-task) |
+| v3 adjudication prompts (optional) | (cross-corpus template) | ✓ (per-language, narrow-task) |
 | Parse adapters | *planned* — `atu_method/adapters/` is a stub today | ✓ (each repo parses its own) |
-| v1.5 binding-rule engine | *planned* (board: binding-engine extraction) | ✓ (rules **and** engine live in each repo today) |
-| v2 LLM adjudication (optional) | — | ✓ (per-repo override layers) |
+| v2 binding-rule engine | *planned* (board: binding-engine extraction) | ✓ (rules **and** engine live in each repo today) |
+| v3 LLM adjudication (optional) | — | ✓ (per-repo override layers) |
 | Editorial review surface | (pattern) | ✓ (per-repo workflow) |
 | KJV-alignment subsystem | ✓ (full implementation) | (consumed via thin wrapper) |
 | Audit gates | ✓ | (wired per-repo) |
@@ -93,7 +93,7 @@ The specification plane describes the editorial methodology and binding-rule cat
 
 ### Specification plane → Tooling plane
 
-The v1.5 binding-rule engine in the tooling plane consumes the binding-rule catalog from the specification plane. The interface is:
+The v2 binding-rule engine in the tooling plane consumes the binding-rule catalog from the specification plane. The interface is:
 
 - **Trigger** — the parse-derived feature condition (clause type, head lemma, relation, text prefix) under which a binding rule fires (per-rule field in the catalog entry).
 - **Closed lists** — Named lemma / category sets cross-referenced from rule entries. The engine loads these at start.
@@ -104,9 +104,9 @@ Drift between a binding rule as documented in the canon and its `should_bind()` 
 ### Data plane ↔ Tooling plane
 
 - **v1 parse extraction reads** the source text + parse layer; emits parse-derived clause units.
-- **v1.5 binding-rule engine reads** the clause units; emits ATU candidate groups (a publishable draft on its own).
-- **v2 LLM adjudication (optional)** reads a residual clause-group + context; emits a yes/no verdict for that group only.
-- **Editorial review (v3)** consumes the mechanical output + any v2 verdicts; writes to the rendered corpus via TxLog with rollback support.
+- **v2 binding-rule engine reads** the clause units; emits ATU candidate groups (a publishable draft on its own).
+- **v3 LLM adjudication (optional)** reads a residual clause-group + context; emits a yes/no verdict for that group only.
+- **Editorial review (v3)** consumes the mechanical output + any v3 verdicts; writes to the rendered corpus via TxLog with rollback support.
 - **Build pipeline** (delivery plane) reads the rendered corpus and produces HTML fragments.
 
 ### Workflow ↔ all planes
@@ -128,9 +128,9 @@ The four-plane model carves by **where things live** (data / spec / tooling / de
 The Tooling plane subdivides into the mechanical-first pipeline stages, each fit for a different task type:
 
 1. **v1 — parse extraction** — reads the per-corpus parse layer (BHSA clause-atoms / Macula clause nodes / CoNLL-U sentences) into parse-derived clause units with their linguistic features. Deterministic.
-2. **v1.5 — binding rules** — feature-driven binding rules merge the v1 clause units into ATU candidate groups. Mechanical execution; each rule grounded in the bidirectional test, firing on parse-derived features. This is the primary segmenter — it produces a publishable draft on its own.
-3. **v2 — optional LLM adjudication** — for the narrow residual cases the mechanical layer cannot decide, per-group LLM calls answer a single yes/no question (3 passes, agreement-scored). OPTIONAL and narrow; the LLM does NOT do chapter-level rendering.
-4. **v3 — editorial review** — human adjudicates between the mechanical output and any v2 verdicts, plus flagged-uncertain cases; produces the final rendering.
+2. **v2 — binding rules** (was v1.5) — feature-driven binding rules merge the v1 clause units into ATU candidate groups. Mechanical execution; each rule grounded in the bidirectional test, firing on parse-derived features. This is the primary segmenter — it produces a publishable draft on its own.
+3. **v3 — optional LLM adjudication** (was v2) — for the narrow residual cases the mechanical layer cannot decide, per-group LLM calls answer a single yes/no question (3 passes, agreement-scored). OPTIONAL and narrow; the LLM does NOT do chapter-level rendering.
+4. **v4 — editorial review** (was v3) — human adjudicates between the mechanical output and any v3 verdicts, plus flagged-uncertain cases; produces the final rendering.
 
 These stages differ in cost profile, auditability, discipline requirements, and failure modes — distinctions that matter for system design and that the four-plane model alone does not surface.
 

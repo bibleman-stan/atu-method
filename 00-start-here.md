@@ -20,7 +20,7 @@
 
 The normative layer. Everything else is downstream of these.
 
-- [[1-method/framework.md|framework.md]] — **the canonical methodology specification.** The bidirectional test (§2.1), the explicit-marker license (§2.2), mechanical-first architecture, the v0→v3 pipeline, and the §7 change discipline that governs edits to itself. **Read first.**
+- [[1-method/framework.md|framework.md]] — **the canonical methodology specification.** The bidirectional test (§2.1), the explicit-marker license (§2.2), mechanical-first architecture, the v0→v5 pipeline, and the §7 change discipline that governs edits to itself. **Read first.**
 - [[1-method/cross-corpus-principles.md|cross-corpus-principles.md]] — the universal-principles companion. Candidate-ATU substrate, structural justifications J1/J2/J4/J5, merge-overrides M1/M4, application order, the N=2/N=3+ cliff, and the rhetoric-figures-constrain firewall. *Not* a break-licensor — those live in framework §2.1/§2.2.
 - [[1-method/binding-rules-hebrew.md|binding-rules-hebrew.md]] — the 14 validated Hebrew rules (B1–B14, B4 retired). Trigger, justification, example, counter-example, evaluation order.
 - [[1-method/binding-rules-lxx.md|binding-rules-lxx.md]] — LXX-Greek catalog. **PARKED** (2026-05-27 smoke-test artifact; not wired live).
@@ -53,7 +53,7 @@ Findings live here, filed in the same turn they are produced (standing default #
 ## 3-implementation — how it is actually built
 
 - [[3-implementation/substrate.md|substrate.md]] — **the Textual Fabric Doctrine.** Substrate before superstructure; the framework is a Container, not an Originator; fabric quality bounds the claims. The mechanical ceiling and the three past-ceiling levers, fabric-parity tiers per corpus, the GIGO guardrail, the new-corpus START gate.
-- [[3-implementation/toolset-architecture.md|toolset-architecture.md]] — pipeline implementation per stage: parse layers, v1.5 binding-rule application, optional v2 LLM adjudication, v3 editorial review.
+- [[3-implementation/toolset-architecture.md|toolset-architecture.md]] — pipeline implementation per stage: parse layers, v2 binding-rule application, optional v3 LLM adjudication, v4 editorial review.
 - [[3-implementation/architecture.md|architecture.md]] — the four-plane technical architecture (data / specification / tooling / delivery) and which plane is shared vs per-repo.
 - [[3-implementation/apparatus.md|apparatus.md]] — scope statement: what the apparatus is, what it produces, and the KJV-anchored English layer as a concern separate from ATU segmentation.
 

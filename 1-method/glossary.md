@@ -26,12 +26,12 @@ Reference convention: term names are bolded in source documents; first use in an
 - **Char-offset** — the column position within a rendered line where an applier inserts a break or merges to the previous line.
 - **Coarse anchor** — the coarsest reliable signal used as the primary candidate-break source (typically versification). Finer signals (te'amim, punctuation, parse boundaries) are informational, not adjudicative. See [`toolset-architecture.md`](../3-implementation/toolset-architecture.md).
 - **Cognitive identification first; constraints second** — *(RETIRED 2026-05-18)* the short-lived 2026-05-17 principle that ATU identification was a cognitive task done by the LLM (minimal rubric), with syntactic constraints auditing the result. Superseded by **mechanical-first**: binding rules are the primary segmenter; LLM adjudication is optional and narrow-task on residuals. See [`framework.md` §3](<framework.md#§3 Architecture — mechanical-first>).
-- **Binding-rule catalog** — per-language inventory of binding rules; each fires on a parse-derived feature condition to merge clause units into ATU candidate groups (v1.5). The validated Hebrew set is B1–B14; see [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md). *(Replaces the retired "constraint catalog" / Stage-2 audit concept.)*
+- **Binding-rule catalog** — per-language inventory of binding rules; each fires on a parse-derived feature condition to merge clause units into ATU candidate groups (stage v2; was v1.5). The validated Hebrew set is B1–B14; see [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md). *(Replaces the retired "constraint catalog" / Stage-2 audit concept.)*
 
 ## E
 
 - **EME English** — Early Modern English register (KJV / Skousen-edition BoFM); has its own binding-rule catalog distinct from modern English.
-- **Editorial review** — v3 of the mechanical-first pipeline; the human adjudicates between the binding-rule output and any optional v2 LLM verdicts, and inspects flagged-uncertain cases, to produce the final rendering.
+- **Editorial review** — v3 of the mechanical-first pipeline; the human adjudicates between the binding-rule output and any optional v3 LLM verdicts, and inspects flagged-uncertain cases, to produce the final rendering.
 
 ## F
 
@@ -44,7 +44,7 @@ Reference convention: term names are bolded in source documents; first use in an
 ## M
 
 - **Marker Registry** — the closed, per-corpus, audited list of explicit author-placed boundary tokens that trigger the **explicit-marker license** (§2.2). A token enters only if (i) it is an explicit source lexeme, (ii) the clause it heads is propositionally complete minus the marker (or a shared element), and (iii) it is not already covered by the bidirectional test. Adding a marker is a §7.3 closed-list-extension audit trigger. See `[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (secondary criterion)>)`.
-- **Minimal rubric** — *(RETIRED 2026-05-18)* the LLM-primary identification prompt from the 2026-05-17 design (bidirectional test + restrictive-relative binding + small constraint set + default KEEP-AS-IS). Retired with that architecture; the optional v2 adjudication uses narrow per-group yes/no prompts instead.
+- **Minimal rubric** — *(RETIRED 2026-05-18)* the LLM-primary identification prompt from the 2026-05-17 design (bidirectional test + restrictive-relative binding + small constraint set + default KEEP-AS-IS). Retired with that architecture; the optional v3 adjudication uses narrow per-group yes/no prompts instead.
 
 ## P
 
@@ -57,11 +57,11 @@ Reference convention: term names are bolded in source documents; first use in an
 
 ## S
 
-- **Pipeline stages (v0 / v1 / v1.5 / v2 / v3)** — the mechanical-first pipeline: v0 source → v1 parse-derived clauses → v1.5 binding rules (primary segmenter) → optional v2 narrow-task LLM adjudication on residuals → v3 editorial review. See [`framework.md` §3](<framework.md#§3 Architecture — mechanical-first>) and [`toolset-architecture.md`](../3-implementation/toolset-architecture.md). *(Supersedes the retired Stage 1/2/3 LLM-primary scheme.)*
+- **Pipeline stages (v0–v5; renumbered 2026-11-30, m34)** — the mechanical-first pipeline: v0 source → v1 parse-derived clauses → v2 binding rules (primary segmenter) → optional v3 narrow-task LLM adjudication on residuals → v4 editorial review. See [`framework.md` §3](<framework.md#§3 Architecture — mechanical-first>) and [`toolset-architecture.md`](../3-implementation/toolset-architecture.md). *(Supersedes the retired Stage 1/2/3 LLM-primary scheme.)*
 
 ## T
 
-- **Mechanical-first pipeline** — the architecture of the apparatus: v0 source → v1 parse-derived clauses → v1.5 binding rules (the primary segmenter, producing a publishable draft) → optional v2 narrow-task LLM adjudication on residuals → v3 editorial review. *(Replaced the retired three-stage LLM-primary pipeline on 2026-05-18.)*
+- **Mechanical-first pipeline** — the architecture of the apparatus: v0 source → v1 parse-derived clauses → v2 binding rules (the primary segmenter, producing a publishable draft) → optional v3 narrow-task LLM adjudication on residuals → v4 editorial review. *(Replaced the retired three-stage LLM-primary pipeline on 2026-05-18.)*
 - **TxLog** — transaction log for corpus mutations supporting rollback.
 
 ## U

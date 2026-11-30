@@ -107,7 +107,7 @@ See [`framework.md`](../1-method/framework.md) for the methodology specification
 - [`deployment-status.md`](../2-evidence/deployment-status.md) — **What is LIVE per reader** (single source of truth; all five run mechanical-first). Read before asserting deployment state.
 - [`framework.md`](../1-method/framework.md) — Methodology specification (bidirectional test, mechanical-first architecture).
 - [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md) — The 13 live rules (B1–B14; B4 retired).
-- [`toolset-architecture.md`](toolset-architecture.md) — Pipeline implementation (v0→v3 stages).
+- [`toolset-architecture.md`](toolset-architecture.md) — Pipeline implementation (v0→v5 stages).
 - [`methodology-position.md`](../4-process/methodology-position.md) — Relationship to LDHB / discourse-grammar references.
 - [`glossary.md`](../1-method/glossary.md) — Defined terms.
 - [`../memories/`](../memories/) — Cross-project discipline lessons.

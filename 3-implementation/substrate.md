@@ -7,7 +7,7 @@ claims.** Do not draw ATU boundaries on a corpus whose fabric is below parity; b
 
 ## 1. The mechanical ceiling (why this doc exists)
 
-Mechanical-first (v0→v1 treebank clause-atoms→v1.5 binding rules) is the right *first* pass, but it has
+Mechanical-first (v0→v1 treebank clause-atoms→v2 binding rules) is the right *first* pass, but it has
 a hard **ceiling**. The ATU decisions that sit above it require **token-in-context judgment** a rule over
 a parse cannot reliably make:
 - **complement-vs-quote** — a finite complement BINDS (shared deictic center) vs. re-performed direct
@@ -18,7 +18,7 @@ a parse cannot reliably make:
 - **shared-vs-distinct subject** in coordinate chains — ellipsis is a grammatical fact, not an ATU verdict.
 
 Past the ceiling, two of the levers are **(a) better substrate** (a gold/near-gold treebank) and
-**(b) v2 narrow-task LLM adjudication** on the residuals (§1a below lists all three). Adding more mechanical rules over a weak parse
+**(b) v3 narrow-task LLM adjudication** on the residuals (§1a below lists all three). Adding more mechanical rules over a weak parse
 re-hits the same wall (proven on BoFM 2026-05-27: three rule-designs — a splitter, a blunt gold-POS
 re-parse, and a merger — were all reshaped/killed at the §7.3 audit gate *before* code).
 
@@ -28,9 +28,9 @@ Relocated here 2026-08-06 from [[CLAUDE.md]], where it was the only copy. Once m
 
 - **(a) Better *real-gold* substrate.** The strongest lever and the first to consider. **CLOSED for BoFM** via the manufactured-gold / parser-bootstrap route — a PCEEC-letters-trained parser lost a blind two-adjudicator gate to off-the-shelf Stanza 21–6, and the register gap is not closed by a stronger encoder. Do not reopen without genuinely new *in-register* gold.
 - **(b) Cross-corpus convergence-projection.** BHSA → alignment → target, for Hebrew-source corpora (LXX, Vulgate-OT). This is the **FIRST mechanical move for those corpora, not a v2 defer** — the substrate already exists and only needs projecting.
-- **(c) v2 narrow-task LLM adjudication.** Last, not first: it is the judgment-residual lever, for what neither better substrate nor projection reaches.
+- **(c) v3 narrow-task LLM adjudication.** Last, not first: it is the judgment-residual lever, for what neither better substrate nor projection reaches.
 
-Pipeline context: `v0 source → v1 treebank clause-atoms → v1.5 binding rules → v2 narrow-task LLM adjudication (optional) → v3 editorial review → deploy`; stage detail in [`toolset-architecture.md`](toolset-architecture.md). All deployed readers run the v1.5 binding-rule stage; there is no v4 (retired 2026-05-22). Hebrew sits at F1 85–91% on boundaries with 5–25% absorption depending on genre. Live per-reader state is [`../2-evidence/deployment-status.md`](../2-evidence/deployment-status.md) — the single source of truth; never infer deploy state from a stale per-repo doc.
+Pipeline context: `v0 source → v1 treebank clause-atoms → v2 binding rules → v3 narrow-task LLM adjudication (optional) → v4 editorial review → deploy`; stage detail in [`toolset-architecture.md`](toolset-architecture.md). All deployed readers run the v2 binding-rule stage; there is no v4 (retired 2026-05-22). Hebrew sits at F1 85–91% on boundaries with 5–25% absorption depending on genre. Live per-reader state is [`../2-evidence/deployment-status.md`](../2-evidence/deployment-status.md) — the single source of truth; never infer deploy state from a stale per-repo doc.
 
 ## 2. Fabric-parity tiers (per corpus)
 
@@ -70,13 +70,13 @@ acquiring existing gold (Vulgate-NT, LXX-morph were already out there, scattered
 ## 6. BoFM as the worked example (2026-05-27)
 
 BoFM is below parity (no gold treebank; Stanza mis-parses EModE). The deployed reader (bomreader.com,
-mechanical v1.5) is nonetheless **mostly correct** *(TEMPERED 2026-05-28: mostly correct on simple verses, with defects in both directions on complex ones — measure against the gold yardstick rather than repeat this)* — the "over-split dominant ~15:1" diagnostic was
+mechanical v2 binding layer) is nonetheless **mostly correct** *(TEMPERED 2026-05-28: mostly correct on simple verses, with defects in both directions on complex ones — measure against the gold yardstick rather than repeat this)* — the "over-split dominant ~15:1" diagnostic was
 **inflated** by counting genuine parallel cola as over-splits (the not-a-defect exemplar is 2 Ne 4:26 —
 distinct overt subjects per colon). Genuine residuals: independent-predication **interjections** (a
 self-contained clause interrupting a host → detach; 6 deployed via v2 overrides 2026-05-27, incl. 3 Ne 19:4,
-Alma 32:24, Alma 46:29, Ether 10:1), protasis-severing (narrow mechanical), complement-severing (→ v2 LLM,
+Alma 32:24, Alma 46:29, Ether 10:1), protasis-severing (narrow mechanical), complement-severing (→ v3 LLM,
 needs deixis).
-**Chosen fix: v2 LLM-adjudication of judgment-residuals over the mechanical v1** (not more mechanical
+**Chosen fix: v3 LLM-adjudication of judgment-residuals over the mechanical v1** (not more mechanical
 rules). BoFM's own substrate upgrade = a free, no-LDC EModE treebank-build (PCEEC + EarlyPrint/MorphAdorner +
 a UD parser; PPCEME/LDC optional gold-validation) — `reference_emode_substrate`. This makes BoFM's substrate
 the same *kind* as Tanakh/GNT, strengthening the cross-corpus ATU-convergence thesis.
@@ -85,7 +85,7 @@ the same *kind* as Tanakh/GNT, strengthening the cross-corpus ATU-convergence th
 
 The doctrine, instantiated. Two tracks ran:
 
-**(a) v2 LLM-adjudication of the complement-vs-quote class — SHIPPED to bomreader.com, gate-clean.**
+**(a) v3 LLM-adjudication of the complement-vs-quote class — SHIPPED to bomreader.com, gate-clean.**
 The discourse-voice axis is the residual the mechanical layer can't reach (it needs deixis). Two systematic
 sprays (not per-verse swatting), each parity-safe (text identical, only breaks move):
 - **frame|quote BREAK** (214 verdicts): detach a speech frame from a direct quote that has its own deictic
@@ -148,7 +148,7 @@ the convergence-track contract; none are "asserted-and-ignored"):
 | 2 | **Cross-corpus "convergence" is file-format only, not query-schema** (BoFM `pos`/`deprel` vs BHSA `sp`/`function` vs N1904 `role`/`O2CL`) | LOAD | **harmonization contract**: expose canonical `upos` + `udrel` on EVERY corpus TF; one golden cross-corpus query as a regression test | convergence track |
 | 3 | contiguous-span `atu` model breaks on **discontiguous interjection-split hosts**, nested, cross-verse; silent "last line absorbs drift" | LOAD | fail-LOUD ATU-count-identity check now; non-contiguous `atu` nodes (explicit slot-set assignment) at v0.2 | builder (now) + v0.2 |
 | 4 | `.tfx` cache serves **stale syntax** on in-place v0.1→v0.2 rewrite | LOAD | **never rewrite in place** — v0.2 = a NEW module dir (`data/tf/0.2/`), version bumped; structure stays in 0.1 as base; add a `parser` provenance value | v0.2 |
-| 5 | no per-token **provenance/confidence** (doctrine §4 mandates it) | MOD | `atu`: `boundary_source` (mechanical-v1 / v2-llm / editorial) + `confidence`; slot: `syn_source` | builder (now) |
+| 5 | no per-token **provenance/confidence** (doctrine §4 mandates it) | MOD | `atu`: `boundary_source` (mechanical-v1 / v3-llm / editorial) + `confidence`; slot: `syn_source` | builder (now) |
 | 6 | punctuation-as-slots distorts proximity queries + differs from BHSA (no punct slots) | MOD | corpus-wide convention: keep punct slots but `pos=PUNCT` so queries exclude via `pos#PUNCT`; document in the harmonization contract | contract |
 | 7 | `atu` not a section/structure → can't `T.text` it; `otext` trailing-space won't reproduce the colometric lines | MOD | add TF `structureTypes`/`structureFeatures` for `atu`; round-trip-text test | builder (now) |
 | 8 | Unicode normalization unspecified (bites Hebrew/Greek/Latin cross-corpus matching) | MOD | mandate **NFC** at ingest for every corpus; assert it | builder (now) |
@@ -179,7 +179,7 @@ directly serve the ATU lens has shared vocabulary.
   per-corpus fabric-parity tiers). The substrate is lens-neutral.
 - **Lens** — a deterministic function `lens(substrate) → segments` whose
   output is a corpus-wide rendered representation. The **ATU lens** is
-  the v0 → v1 → v1.5 (→ v2 → v3) pipeline ([`framework.md` §3](<../1-method/framework.md#§3 Architecture — mechanical-first>)); the
+  the v0 → v1 → v2 (→ v3 → v4 → v5) pipeline ([`framework.md` §3](<../1-method/framework.md#§3 Architecture — mechanical-first>)); the
   bidirectional test is **the ATU lens's** sole arbiter. That sole-arbiter
   contract belongs to the ATU lens, not to every lens.
 
