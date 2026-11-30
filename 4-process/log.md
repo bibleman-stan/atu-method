@@ -15,6 +15,18 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | 1-method: mechanical fixes from the R3 review (cross-references, paths, counts)
+
+`81a980b`
+
+## [2026-11-30] — | 3-implementation: stale deploy state, dead paths and wrong facts (R3 review)
+
+`45566aa`
+
+## [2026-11-30] — | requirements-phase finding pinned (m20); PROJECT-BRIEF record bannered with the corrected figures
+
+`09a0ea9`
+
 ## [2026-11-30] traceability | re-pin Jouon receipts to the complete export; 156a is p.551, 159e is p.566
 
 `a0e8a05`
@@ -322,15 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-11] measure | the data plane and the requirements phase are one hole
 
 `75033da`
-
-## [2026-08-11] measure | point traceability at the restored catalog; curate grounding in a sidecar
-
-`06e2e6d`
-
-## [2026-08-11] measure | Tanakh traceability -- the grounding is orphaned, not missing
-
-`c71cca8`
-
-## [2026-08-11] lessons | a zero from an uncalibrated probe is not evidence of absence
-
-`7cc1d68`

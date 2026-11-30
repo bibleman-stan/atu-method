@@ -15,6 +15,8 @@ metadata:
 - When Stan says to look at his notes: `sync_vault.py` (no flags) lists every NOTES file with line numbers and the note text.
 - First run 2026-11-30 found **8 vault files stale** (atu-method files edited that day, never re-copied) — the failure this exists to prevent. Refreshed.
 
+**The vault is the conversation (Stan, 2026-11-30):** *"obsidian is the back-and-forth (my responses, your responses to my responses)."* So Claude's answers to his notes go **into the vault**, as a response file beside the work (first instance: `2-evidence/framework-notes-answers-2026-11-30.md`, copied to the same path in the vault), not only into chat. When an annotated file is then changed in the repo, Claude **archives the annotated vault copy verbatim** to `atu-method/.archive/vault-notes/<file>-annotated-<date>.md` and **overwrites** the vault copy with the new repo version (`sync_vault.py --push`) — Stan confirmed: *"you'll just over-write it, right?"* The notes survive in the archive and are answered in the response file.
+
 **How to apply:**
 - **The repo is the source of truth; the vault is Stan's reading-and-markup copy.** Never edit the vault to change content; never treat a vault-only edit as canon until it is carried into the repo.
 - **Only examine the vault for annotations when Stan says to.** Then: diff vault vs repo per file with line endings normalised (`scratchpad`-style `difflib`, not a byte compare — the vault copies are CRLF), list each difference, and separate **Stan's ALL-CAPS notes** from any other drift.
