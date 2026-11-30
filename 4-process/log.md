@@ -15,6 +15,22 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] queue | file the re-orientation findings after the 108-day dormancy
+
+`8d66056`
+
+## [2026-08-13] hooks | scope loop_health to its own repo family
+
+`8bd3cfc`
+
+## [2026-08-12] loops | count retraction sub-patterns cross-corpus — one promotion is due
+
+`830bd47`
+
+## [2026-08-12] loops | retire Current-Tasks.md; give the hub a retraction log
+
+`ee02ab5`
+
 ## [2026-08-11] grounding | JM156-casus-pendens is the best-warranted row yet; JM125 cautioned
 
 `ccb0645`
@@ -318,19 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-07] — | tooling+docs: move-count audit trigger; audits must revise improvement-loops
 
 `8e96136`
-
-## [2026-08-07] build | repoint readers-bofm paths after its Stage-A reorg
-
-`1768053`
-
-## [2026-08-07] schema | decisions need recommendation + why + CONS, not just a pick
-
-`634b47a`
-
-## [2026-08-07] build | revise improvement-loops.md against the 2026-08-07 hostile audit
-
-`e666a2f`
-
-## [2026-08-07] tooling | loop_health.py — mechanical staleness checks across all stakeholders
-
-`6cc509a`

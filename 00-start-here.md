@@ -2,7 +2,7 @@
 
 **This is the front door.** Everything in the repo is reachable from here in one or two clicks. Organised by *what you are trying to do*, not by where the files happen to sit.
 
-> **If you are opening this to see where things stand, go to [[Current-Tasks.md]].** That is the in-flight board. This file is the map; that one is the state.
+> **If you are opening this to see where things stand, go to the [colometry-project board](https://github.com/users/bibleman-stan/projects/1).** That is the in-flight state. This file is the map; the board is the state. ([[Current-Tasks.md]] was retired into it 2026-08-11.)
 
 ---
 
@@ -10,7 +10,7 @@
 
 | | |
 |---|---|
-| [[Current-Tasks.md]] | **What is in flight**, organised by what unblocks it: waiting on you / ruled-but-gated / mine / known-broken. |
+| [colometry-project board](https://github.com/users/bibleman-stan/projects/1) | **What is in flight** — every item whose status changes, across all repos. |
 | [[Pending-Decisions.md]] | **What needs your ruling**, one entry per decision with a recommendation, why that one, and its cons. |
 
 ---

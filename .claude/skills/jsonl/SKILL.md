@@ -30,17 +30,21 @@ file on disk — read it, never reconstruct it.
 ## Do this
 
 ```
-py -3 5-machinery/scripts/dump_session_tail.py atu-method            # last 12 exchanges
-py -3 5-machinery/scripts/dump_session_tail.py meta-wiki 8 3000      # 8 exchanges, 3000-char cap
-py -3 5-machinery/scripts/dump_session_tail.py --list                # what workspaces exist
-py -3 5-machinery/scripts/dump_session_tail.py --path <file.jsonl>   # an exact transcript
+py -3 .claude/skills/jsonl/read_jsonl.py repos-atu-method                       # last exchanges
+py -3 .claude/skills/jsonl/read_jsonl.py meta-wiki --turns 8 --max-chars 3000   # 8 exchanges, capped
+py -3 .claude/skills/jsonl/read_jsonl.py bofm --list                            # its transcripts
+py -3 .claude/skills/jsonl/read_jsonl.py bofm --session <uuid-prefix>           # an exact transcript
+py -3 .claude/skills/jsonl/read_jsonl.py bofm --grep marschall                  # search one
 ```
 
-`5-machinery/scripts/dump_session_tail.py` lives in this repo and travels with it. A copy of
-the equivalent (`read_jsonl.py`) sits beside this file. Either fuzzy-matches the
-workspace name, picks the most recently modified transcript, and emits only
-user/assistant prose — tool calls, tool results, command echoes and system
-reminders are stripped, because they are noise when reconstructing a conversation.
+Set `PYTHONIOENCODING=utf-8` first on Windows, or Greek/Hebrew/§ in the output raises.
+
+`read_jsonl.py` sits beside this file and travels with the repo. (This repo has no
+`5-machinery/scripts/dump_session_tail.py`; that older equivalent lives in
+`readers-bofm`.) It fuzzy-matches the workspace name, picks the most recently
+modified transcript, and emits only user/assistant prose — tool calls, tool
+results, command echoes and system reminders are stripped, because they are noise
+when reconstructing a conversation.
 
 ## Reading it well
 
