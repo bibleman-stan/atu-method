@@ -117,3 +117,4 @@ The biblical-reader methodology + cross-corpus durable rules live at `~/repos/at
 - `~/repos/atu-method/memories/` — 32 cross-corpus rules (rule_proposal_gates, atu_test_is_bidirectional, principle_vs_mechanical_coverage, etc.) — read on trigger from biblical-reader work
 
 The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on biblical-reader triggers.
+- [reference_grammar_shelf.md](reference_grammar_shelf.md) — where each reference grammar is, which Joüon is complete, when to render pages (vision) instead of extracting text

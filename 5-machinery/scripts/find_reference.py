@@ -35,7 +35,9 @@ def files():
         if not shelf.exists():
             continue
         for p in shelf.rglob("*"):
-            if p.suffix.lower() in EXT and not SKIP.search(str(p)) and p.is_file():
+            # .txt counts only on raw/ shelves (public-domain grammars are fetched as text there)
+            ok_ext = p.suffix.lower() in EXT or (p.suffix.lower() == ".txt" and "raw" in p.parts)
+            if ok_ext and not SKIP.search(str(p)) and p.is_file():
                 key = (p.name.lower(), p.stat().st_size)
                 yield p, key in seen
                 seen.add(key)
