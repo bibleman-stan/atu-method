@@ -396,7 +396,12 @@ merge-rule is also firing. The N=2 vs. N=3+ cliff is principled: two items invit
 reading); three or more invite cataloguing (series reading).
 
 **Scope of the N=3+ cliff.** Applies to coordinate **predications** (compound verbs under shared
-auxiliary, coordinate that-clauses, coordinate finite clauses). Does NOT apply to coordinate
+auxiliary, coordinate that-clauses, coordinate finite clauses) whose members each pass `framework.md`
+§2.1. A bare member never splits off: a series under one shared auxiliary or modal in which any member
+is bare stays on one line (`framework.md` §2.1, m37 (c) — Mosiah 2:21 "may live and move and do";
+Helaman 3:16's "murdered, plundered, and hunted, … and slain" is one line live for the same reason).
+For a run of independently finite clauses the cliff still holds: a bare member joins only the verb
+before it (m37 audit round 3). Does NOT apply to coordinate
 **objects** under a single shared verb — those are governed by J1's compound-list-break-signals
 sub-rule.
 
