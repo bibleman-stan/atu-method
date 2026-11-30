@@ -30,10 +30,79 @@ precedence claim about the methodology.
 - ~~**[2026-08-09] Do not architect from an uninventoried system**~~ → CLAUDE.md #7 (same amendment), 2026-08-09
 - ~~**[2026-08-09] A detector is a claim — assert both poles in the script**~~ → CLAUDE.md #6, 2026-08-09
 - ~~**[2026-08-09] Write the thing, not about the thing**~~ → `loop_health.py check_lessons()`, 2026-08-09
+- ~~**[2026-08-11] A zero from an uncalibrated probe is not evidence of absence**~~ → CLAUDE.md #6 (one clause), 2026-11-30, decision m23
+- ~~**[2026-08-09] I built a detector after promoting "calibrate detectors" — and did not calibrate it**~~ → mechanism: the scheduled health run tests every checker first (m21), 2026-11-30, decision m25
+- ~~**[2026-08-09] The COUNTS-HEADLINE gate reads a year as a count**~~ → fixed in the hook with both poles, 2026-11-30, decision m26
+- ~~**[2026-08-09] A multi-path `git add` fails atomically**~~ → **retired, not promoted** (one occurrence; the habit is practised), 2026-11-30, decision m24
 
 ---
 
 ## Open — captured, not yet promoted
+
+### [2026-11-30] Editing a live guard piece by piece locked out its own repair
+
+Applying m26 (the COUNTS-HEADLINE year fix) to `~/.claude/hooks/_check_bash_discipline_biblical.py` as three separate `Edit` calls: the second landed and the third had not, leaving a `break` outside its loop — a syntax error. That file is the **PreToolUse guard on Edit and Write**, so from that moment every `Edit` and `Write` was blocked by the guard's own crash, including the edit that would have fixed it. Recovered only because the PowerShell tool was not guarded: an exact-anchor script, a compile check, then the hook's self-test (5/5) and a pass-through smoke test.
+
+This is meta-wiki's recorded failure, verbatim: *"A mechanism can block… the repair of its own defect"* (`policy-without-mechanism.md:77`; its fix #79 is **stage and swap**). The audit that recommended against adopting meta-wiki's guard machinery cited exactly this risk — and the same session then reproduced it while editing a guard it *already had*.
+
+**Candidate guard:** never edit a live guard in place in more than one step. Write the whole new version to a staging copy, compile-check and self-test the copy, then swap it in with one operation (and keep the old file to swap back).
+
+---
+
+## Archive — the captures behind the 2026-08-09 promotions
+
+### [2026-08-09] Proxy-trust — verify the artifact, never a stand-in for it
+
+Four of five errors in one session shared one cause: trusting a proxy instead of
+the artifact. A shell loop's `echo` instead of `git log`. A grep over prose
+instead of the structured field sitting right there. A written command instead of
+a run one. My reading of an instruction instead of naming that it had two
+readings.
+
+**Candidate rule:** any state-claim about disk, git, or a live site requires a
+fresh in-turn read of the artifact itself.
+
+### [2026-08-09] A detector is a claim — assert both poles *in* the script
+
+Four miscalibrated detectors in one day. The wikilink checker reported 0 while
+the editor flagged links. The link-density metric penalised the comparator's link
+style, inverting the conclusion. A USFM scan "found" 28,829 markers that were
+`\n` and `\f` regex escapes matching newlines. And an audit dispatched to enforce
+this very discipline reproduced that last one.
+
+**Candidate rule:** no checker may report unless a known-good it must find and a
+known-bad it must not are asserted in the file and pass. Implemented in
+`5-machinery/scripts/decision_log.py`; not yet general.
+
+### [2026-08-09] Do not propose what the repo has already tried
+
+I proposed cross-corpus rule porting as "the single most informative experiment
+available." It was run 2026-05-30 and failed — cardinality 44.1% → 44.7%, mean
+Jaccard 0.6958 → 0.6879 — and recorded in [[1-method/binding-rules-lxx.md|binding-rules-lxx.md]], a file the
+proposal cited and I had not read to the end.
+
+**Candidate rule:** before proposing an experiment, grep the canon for its name.
+
+### [2026-08-09] Do not architect from an uninventoried system
+
+[[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]] was withdrawn with eight false inventory claims,
+including measuring HTML renderers and calling them rule code, and proposing to
+design a spec system that already exists — 62 YAML specs plus `spec_runner.py`.
+
+**Candidate rule:** an architecture claim about a component requires opening that
+component in the same turn.
+
+### [2026-08-09] Write the thing, not about the thing
+
+Seven documents discussed "the decision record." Zero implemented one, until Stan
+pointed out he had asked for exactly that days earlier.
+
+**Candidate rule:** when a component has been described twice without being built,
+the next turn builds the smallest working version.
+
+---
+
+## Archive — the captures ruled in the 2026-11-30 sitting (m23–m26)
 
 ### [2026-08-11] A zero from an uncalibrated probe is not evidence of absence
 
@@ -111,54 +180,3 @@ The `Stop` discipline hook blocked an outgoing message for *"a bare integer 2023
 ---
 
 *(The five captures below were promoted 2026-08-09 and are kept as the record of what the amendments were derived from.)*
-
-## Archive — the captures behind the 2026-08-09 promotions
-
-### [2026-08-09] Proxy-trust — verify the artifact, never a stand-in for it
-
-Four of five errors in one session shared one cause: trusting a proxy instead of
-the artifact. A shell loop's `echo` instead of `git log`. A grep over prose
-instead of the structured field sitting right there. A written command instead of
-a run one. My reading of an instruction instead of naming that it had two
-readings.
-
-**Candidate rule:** any state-claim about disk, git, or a live site requires a
-fresh in-turn read of the artifact itself.
-
-### [2026-08-09] A detector is a claim — assert both poles *in* the script
-
-Four miscalibrated detectors in one day. The wikilink checker reported 0 while
-the editor flagged links. The link-density metric penalised the comparator's link
-style, inverting the conclusion. A USFM scan "found" 28,829 markers that were
-`\n` and `\f` regex escapes matching newlines. And an audit dispatched to enforce
-this very discipline reproduced that last one.
-
-**Candidate rule:** no checker may report unless a known-good it must find and a
-known-bad it must not are asserted in the file and pass. Implemented in
-`5-machinery/scripts/decision_log.py`; not yet general.
-
-### [2026-08-09] Do not propose what the repo has already tried
-
-I proposed cross-corpus rule porting as "the single most informative experiment
-available." It was run 2026-05-30 and failed — cardinality 44.1% → 44.7%, mean
-Jaccard 0.6958 → 0.6879 — and recorded in [[1-method/binding-rules-lxx.md|binding-rules-lxx.md]], a file the
-proposal cited and I had not read to the end.
-
-**Candidate rule:** before proposing an experiment, grep the canon for its name.
-
-### [2026-08-09] Do not architect from an uninventoried system
-
-[[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]] was withdrawn with eight false inventory claims,
-including measuring HTML renderers and calling them rule code, and proposing to
-design a spec system that already exists — 62 YAML specs plus `spec_runner.py`.
-
-**Candidate rule:** an architecture claim about a component requires opening that
-component in the same turn.
-
-### [2026-08-09] Write the thing, not about the thing
-
-Seven documents discussed "the decision record." Zero implemented one, until Stan
-pointed out he had asked for exactly that days earlier.
-
-**Candidate rule:** when a component has been described twice without being built,
-the next turn builds the smallest working version.
