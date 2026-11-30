@@ -219,8 +219,8 @@ judgment decides.
 describe cases where an apparent split-trigger is itself overridden — returning the members to one
 line. Under framework §2 (m35) a licensed, guarded break is taken by default, so a merge-override is legitimate
 only as a §2.1 guard failure (the fragment cannot stand) or as a ratified per-corpus join-default (§2 step 3).
-*(Until 2026-11-30 this section named KEEP-AS-IS as the default.)* M1's "shared rhetorical weight" test
-conflicts with m27 (a cue never joins) and is pending decision m37 (h).
+*(Until 2026-11-30 this section named KEEP-AS-IS as the default.)* M1 stands only where a lone member would fail §2.1;
+its former "shared rhetorical weight" test was a cue joining, against m27, and is dropped (m37 (h)).
 
 **Generating principle.** Even when a line passes the structural prong (formal markers present),
 merge wins when the resulting fragments would fail on more basic grounds — the chunk is not
@@ -248,8 +248,10 @@ The list is extensible only by worked corpus example + adversarial validation un
 as a single unified hendiadys or bonded rhetorical image — not two independent propositions. Even
 under formal coordination (which would normally trigger J1), if the pair is bonded, merge.
 
-**Test.** Can the two members be paraphrased as a single unified image or hendiadys? Do they carry
-shared rhetorical weight without independent predicative force?
+**Test.** Can the two members be paraphrased as a single unified image or hendiadys — one act or thing
+named twice — such that either member alone would fail `framework.md` §2.1 (no predicative force of its
+own)? *(The former second question, "do they carry shared rhetorical weight", is dropped: a rhetorical cue
+never joins — m27; m37 (h), 2026-11-30.)*
 
 **N=2-only caveat.** M1 fires ONLY on N=2 coordinate pairs. It does NOT fire on:
 
@@ -272,7 +274,7 @@ recognizable rhetorical figure.
 
 - Each member has a distinct non-synonymous finite verb → J1 wins (SPLIT).
 - Members are semantically synonymous, cognate, or intensification variants → M1 wins (MERGE).
-- Bonded-pair nouns/adjectives with unified rhetorical weight → M1 wins (MERGE).
+- Bonded-pair nouns/adjectives forming one hendiadys, where a lone member fails §2.1 → M1 wins (MERGE).
 
 This tie-breaker is the canonical specific case of the cross-cutting **N=2 Adjudication Principle**
 ([§1.9](<#§1.9 N=2 Adjudication Principle + N=3+ cliff>)).

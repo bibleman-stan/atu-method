@@ -15,6 +15,38 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | proposal m14 C.3: m22 stamp blocked on readers-bofm a13 pin format (criterion field requested)
+
+`be2a42f`
+
+## [2026-11-30] memories | record readers-bofm a5 - length is a detector, never a break criterion
+
+`ee95167`
+
+## [2026-11-30] — | m14 audit round 2: reconcile canon with ratified m35; queue new rules as m37
+
+`4178705`
+
+## [2026-11-30] — | framework §1-§2: the m14 amendment v2 applied (Stan ratified; m35) -- m11 closed
+
+`2f92981`
+
+## [2026-11-30] deployment-status | BoFM pins 911 -> 507 (a13 pin sort, readers-bofm 66c9e61); regeneration recorded
+
+`439a24b`
+
+## [2026-11-30] — | m14 amendment v2: §7.3 audit round 1 taken in (over-merge + atomicity lenses)
+
+`6f5dd18`
+
+## [2026-11-30] memories | correct two stale operational memories (push, handoffs, wrap-calls)
+
+`21b9739`
+
+## [2026-11-30] — | m20 pins: substrate-loop finding and reader-observations pinned to readers-bofm on their writing dates
+
+`7da8e76`
+
 ## [2026-11-30] canon-index | last 'v1.6' label replaced (cross-verse continuity)
 
 `9e13f8e`
@@ -302,35 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] decisions | m17-m20 from the meta-wiki audit go to the top of the queue, not just the finding and the board
 
 `d87995c`
-
-## [2026-11-30] finding | meta-wiki adoption audit (3 readers + 2 critics) — adopt no new wiki machinery; real failures are dead safeguards (GNT gate blind since May, resume hook injects nothing), stale reader CLAUDE.md stubs, unratified promotions; m16 queued
-
-`f1f5afc`
-
-## [2026-11-30] — | sync_vault.py: keep the yogurt-vaults annotation copy in step with the repos without overwriting Stan's [CAPS] notes; flags STALE / STALE+NOTES (first run: 8 stale files, refreshed)
-
-`aee11d2`
-
-## [2026-11-30] schema | the yogurt-vaults annotation workflow (ALL-CAPS notes in a vault copy; repo stays source of truth; carry in only when Stan says)
-
-`0038fd2`
-
-## [2026-11-30] decisions | open-only queue with permanent m-IDs + Decision-Log.md (Stan's readers-bofm convention); m1-m8 closed with evidence, m9-m15 open (m14 criterion, m15 regenerate are new); correct CLAUDE.md line count and the missing SessionStart hook
-
-`3e8023e`
-
-## [2026-11-30] pages | all five sites publish only their guest list (verified); record the 1.5 GB audio warning and the Node 20 action deprecation
-
-`b995494`
-
-## [2026-11-30] — | audit 2026-11-30 (after 108 days dormant): loop_health gains an environment check and finds baselines again; two memories indexed; Pending-Decisions status table (4 resolved, 7 stalled named); improvement-loops Loop 4 + History
-
-`e926d68`
-
-## [2026-11-30] — | verify_pages_site.py: retry transient 5xx/network errors (a 503 among 970 fetches read as 'missing' and rolled tanakh back)
-
-`0fe50ab`
-
-## [2026-11-30] — | verify_pages_site.py: live domain serves exactly its guest list (byte-match vs committed HEAD; non-site sample must 404; both poles calibrated in-run)
-
-`82312d9`
