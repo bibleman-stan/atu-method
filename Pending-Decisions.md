@@ -11,7 +11,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **To close one, say so by ID:** *"close m11: new core"*.
 - **When closed, it leaves this file** and is entered in the log under the same ID.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m28**).
+  (next: **m29**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -21,6 +21,14 @@ this is a decisions document; the resolved should be in a log somewhere."*
 ---
 
 ## Open
+
+### m28 — [2026-11-30] Allow `--no-verify` for two `readers-bofm` commits that only change paths?
+
+**The ask.** Two finished fixes sit uncommitted in `readers-bofm` because its pre-commit gate blocks any commit touching `5-machinery/validators/` while the four known regressions (rule_12 +2, rule_15 +3, rule_19 +10, rule_29 +1 — m2) are above the stale baseline. Neither fix touches a rule, a validator's logic, or the corpus:
+1. **Hooks:** `5-machinery/validators/hooks/{pre-commit,commit-msg}` call `py -3` instead of `python3` (the Microsoft Store stub on this machine) and carry the post-reorg paths the installed copy already had. Already installed and working locally.
+2. **Validator paths:** 14 validators defaulted to this laptop's absolute path (`c:/Users/bibleman/repos/readers-bofm/data/text-files/v2`), so they could only ever run on this one machine — found by the new GitHub health run (m21), where all 14 reported PARSE-FAIL. Now repo-relative (`data/text-files/v2`). **Verified:** the full suite gives identical counts before and after on all 41 validators.
+
+**Recommendation: allow it, for exactly these two commits.** Each changes paths only, and the second is what lets the weekly health run check the BoFM validators at all. **Cons:** a `--no-verify` is a gate bypass; the alternative is to wait for m2 (the per-violation set-diff), which has stalled since August — and until one of the two happens, the weekly health email will report the BoFM validators as unable to run.
 
 ### m27 — Retraction sub-pattern "rhetorical-figure smuggling" (3 strikes) — promote?
 
