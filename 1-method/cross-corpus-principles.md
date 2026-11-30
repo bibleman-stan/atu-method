@@ -3,7 +3,7 @@
 **Canonical companion to [`framework.md`](framework.md).** Hosts the cross-corpus universal principles that are not
 break-licensors (so they are not in the scope of [`framework.md` §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>) / §2.2) but operate at the
 methodology layer ABOVE per-corpus rule catalogs. Per-corpus canons (`readers-bofm` /
-`readers-gnt` / `readers-tanakh` `private/01-method/colometry-canon.md`) INSTANTIATE these principles
+`readers-gnt` / `readers-tanakh` `private/01-method/colometry-canon.md`; BoFM's is public at `readers-bofm/1-method/colometry-canon.md`) INSTANTIATE these principles
 in corpus-specific rule entries; they do NOT duplicate the prose here.
 
 Per-corpus canons reference this document by stable section ID
@@ -314,8 +314,8 @@ that pass via a structural justification's cognitive prong are not merge-overrid
 structural justification wins.
 
 **Per-corpus instantiations.** BoFM M4-BoFM-1 (Subject-Orphan Predicate Completion) in
-`readers-bofm/2-evidence/scholarship/M4-BoFM-1.md` + BoFM canon §5; GNT M4-GNT-1 (Subject-Orphan Predicate
-Completion) in `readers-gnt/2-evidence/scholarship/M4-GNT-1.md` + GNT canon §3.18.
+`atu-method/2-evidence/scholarship/bofm/M4-BoFM-1.md` + BoFM canon §5; GNT M4-GNT-1 (Subject-Orphan Predicate
+Completion) in `atu-method/2-evidence/scholarship/gnt/M4-GNT-1.md` + GNT canon §3.18.
 
 ---
 

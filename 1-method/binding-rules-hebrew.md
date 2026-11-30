@@ -1,6 +1,6 @@
 # Hebrew Binding Rules Catalog
 
-Catalog of the 14 mechanical binding rules that transform BHSA clause-atoms into ATU candidate groups for Hebrew (Tanakh).
+Catalog of the 14 numbered mechanical binding rules (13 live; B4 removed) that transform BHSA clause-atoms into ATU candidate groups for Hebrew (Tanakh).
 
 Each rule:
 - Fires based on BHSA-derived features (clause type, head verb lemma, text-prefix after pointing-strip)
@@ -139,8 +139,9 @@ A new binding rule MUST:
 2. Have a one-paragraph justification tracing to the bidirectional test
 3. Have at least one canonical positive example
 4. Have at least one canonical counter-example (or "always fires" note)
-5. Be added to `v1_5_apply_bindings.py:should_bind()` in the correct evaluation order
+5. Be added to the live engine's `should_bind()` — `readers-tanakh/5-machinery/scripts/atu_pipeline_v2/binding_rules.py` — in the correct evaluation order (the pilot copy at `readers-tanakh/2-evidence/atu-pilot-mechanical-first/v1_5_apply_bindings.py` is the historical reference)
 6. Be retested against the validated chapter set (Gen 22 / Psalm 1 / Isaiah 53 / Lev 11). No regression in cold-eye match or boundary F1 on prior chapters.
+7. Pass the framework §7.3 adversarial audit (over-merge and atomicity lenses) before commit — a new named rule is a mandatory §7.3 trigger.
 
 A new rule that produces a regression on one of the validated chapters MUST be either revised or rejected, not committed.
 

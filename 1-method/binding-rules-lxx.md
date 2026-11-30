@@ -1,5 +1,7 @@
 # LXX Greek Binding Rules Catalog
 
+> **Status update 2026-11-30:** the LXX **projection pipeline is live** — Exodus–Malachi on silver BHSA→CATSS→Greek projection (`readers-lxx/5-machinery/scripts/pipeline_scale.py`; `2-evidence/deployment-status.md`). **This rule catalog is still not wired into it** (`pipeline_scale.py` has no `should_bind`). Its test data also carries known errors (Gen 22:5, 22:7, the 22:1 vocative atom) — a board item, audit-gated.
+>
 > **Status (2026-06-06): smoke-test artifact — pipeline PARKED 2026-05-27.** The rule
 > designs in this catalog were drafted against the UD_Ancient_Greek-PTNK gold (Gen+Ruth,
 > the only available gold LXX syntax treebank) but the live LXX pipeline
@@ -142,7 +144,7 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 | Trigger (v1 backstop, no morph available) | curr line, in its first 4 tokens, contains a token ending in one of `{-οντος, -οντων, -ουσης, -ουσων, -σαντος, -σαντων, -σασης, -σασων, -νθεντος, -θεντος, -θεντων, -θεισης, -μενου, -μενων, -μενης}`. NOTE: this surface form mis-fires on substantival participles + non-participle words sharing those endings; retained only as fallback. |
 | Action | BIND backward |
 | Justification | Greek-original construction with no Hebrew analog (Hebrew has no participle-case morphology; renders as a finite temporal clause). Genitive absolutes are circumstantial / temporal modifiers of the main clause: "while X was doing Y, …". They fail standalone backward containment under the bidirectional test — they're adverbial dependents of the matrix. Confirmed by GNT-side audit (`5-machinery/scripts/audit_anaphoric_gen_abs_macula.py` in readers-gnt: genitive absolutes consistently bind to their matrix). |
-| Provenance | Greek-original (NOT a Hebrew port). Confirmed in `readers-gnt/scripts/sweep_r19_genabs.py` for the GNT side. |
+| Provenance | Greek-original (NOT a Hebrew port). Confirmed in `readers-gnt/5-machinery/scripts/sweep_r19_genabs.py` for the GNT side. |
 | Confidence | HIGH on the morph-gated trigger (v2). The substantival-participle false-positive class — every v1 hurt was a substantival use under a GEN article (e.g. Gen 1:26 `τῶν ἑρπόντων`, Ruth 2:16 `τῶν βεβουνισμένων`, Ruth 4:4 `τῶν καθημένων`) — is eliminated by the no-preceding-GEN-article gate. |
 | Risk lens | Over-merge risk: low. Genitive absolutes never stand alone as ATUs under the bidirectional test. One v2 over-merge residual (Gen 25:6 `ἔτι ζῶντος αὐτοῦ`) is methodologically defensible — gold treats the gen-abs as its own ATU but framework §2 wants it bound; this is a `conformance ≠ correctness` case, not a rule failure. |
 | Test cases | Gen 18:1 `ὤφθη δὲ αὐτῷ ὁ θεὸς… καθημένου αὐτοῦ ἐπὶ τῆς θύρας τῆς σκηνῆς` — the genitive absolute `καθημένου αὐτοῦ` (V.PMPGSM + `αὐτοῦ` GEN) binds to the main clause. Gen 24:30 `τῆς ἀδελφῆς αὐτοῦ λεγούσης οὕτως` (V.PAPGSF gen-abs). Gen 25:6 `ἔτι ζῶντος αὐτοῦ`. Gen 44:14 `ἔτι αὐτοῦ ὄντος ἐκεῖ`. Counter-test (must NOT fire): Ruth 4:4 `ἐναντίον τῶν καθημένων` — preceded by GEN article `τῶν`, substantival use, blocked. |
@@ -210,7 +212,7 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 | Provenance | Hebrew B9 (ne'um formula) |
 | Confidence | HIGH — narrow trigger, classic formula. |
 | Risk lens | Over-merge risk: very low. The trigger is a fixed phrase; the speech-verb-of-divine-utterance + κύριος combination is overwhelmingly a quoting tag, not an independent matrix clause. |
-| Test cases | Isaiah 1:11 `λέγει κύριος` after content — bind. Gen 22:16 `νְאֻם־יְהוָה` projects to `λέγει κύριος` in LXX (cf. CATSS) — bind. |
+| Test cases | Isaiah 1:11 `λέγει κύριος` after content — bind. Gen 22:16 `נְאֻם־יְהוָה` projects to `λέγει κύριος` in LXX (cf. CATSS) — bind. |
 
 ### LXX-B13 — Participial attribute with εἰμί (Hebrew B13 analog)
 
@@ -286,7 +288,7 @@ audit can scrutinize.
 
 ## Smoke-test results (2026-05-30 — v1 initial port)
 
-Applier: `C:/tmp/lxx_binding/apply_binding_rules.py`
+Applier: `C:/tmp/lxx_binding/apply_binding_rules.py` *(scratch path — no longer on disk, checked 2026-11-30)*
 Substrate: `C:/tmp/lxx_projection/verse_scores.json` → re-exported to
 `C:/tmp/lxx_binding/full_verse_data.json` (1547 verses Gen + Ruth, all with
 projected partition + UD-PTNK gold partition).

@@ -1,6 +1,8 @@
 # Glossary — Universal Defined Terms
 
-This document defines terms used universally across all atu-method reader editions. Project-specific terms (te'amim for Tanakh, periphrastic for GNT, EME swap-list for BoFM, etc.) are defined in each per-repo canon's glossary.
+This document defines terms used universally across all atu-method reader editions. Project-specific terms (te'amim for Tanakh, periphrastic for GNT, EME swap-list for BoFM, etc.) are defined in each per-repo canon (only `readers-bofm` keeps a separate glossary, `3-project/07-glossary.md`).
+
+> **⚠ Amendment pending (m14 (b), 2026-11-30).** Entries that define the bidirectional test as *the* criterion, and the explicit-marker registry's condition (ii) (see readers-bofm a1), will be restated with the m14 §2 amendment. Until then read them with m14 (b): grammar licenses, the test guards, a read-aloud test activates, outside witnesses measure.
 
 Reference convention: term names are bolded in source documents; first use in any document SHOULD link to this glossary.
 
@@ -8,9 +10,9 @@ Reference convention: term names are bolded in source documents; first use in an
 
 ## A
 
-- **Anaphoric failure** — a line whose referents depend on prior context not present on the line (pronouns without antecedent, deictic demonstratives like "these things" / "that day," discourse-anaphoric particles like "therefore" / `לָכֵן` / causal `כִּי`); fails backward referential self-containment. See `[framework.md](framework.md) §1.2`.
+- **Anaphoric failure** — a line whose referents depend on prior context not present on the line (pronouns without antecedent, deictic demonstratives like "these things" / "that day," discourse-anaphoric particles like "therefore" / `לָכֵן` / causal `כִּי`); fails backward referential self-containment. See [framework.md](framework.md) §2.1 ("Asymmetry").
 - **ATU** (atomic thought unit) — a span of text the reader can take in as a single complete unit of meaning without needing the next line to resolve it. One ATU per line in the rendered output. A line qualifies if it satisfies EITHER the **bidirectional test** (primary) OR the **explicit-marker license** (secondary). Note: the unit is the atomic *thought*, not the atomic predication — grammatical closure is a proxy for thought, completed by the marker license where the proxy under-captures. See `[framework.md §2](<framework.md#§2 The criterion — what licenses a standalone ATU>)`.
-- **Audit-then-apply discipline** — the workflow rule that distinguishes proposing a change (audit gate) from applying it (commit). See `change-protocol.md`.
+- **Audit-then-apply discipline** — the workflow rule that distinguishes proposing a change (audit gate) from applying it (commit). See [framework.md](framework.md) §7 (the retired `change-protocol.md` was folded into it).
 
 ## B
 
@@ -51,7 +53,7 @@ Reference convention: term names are bolded in source documents; first use in an
 
 ## R
 
-- **Restrictive relative clause binding** — restrictive (defining) relative clauses bind to their head noun and cannot stand as separate ATUs. Universal across Hebrew `אֲשֶׁר`, Greek `ὅς` / `ὅστις` / `ὅπου`, EME English "which" / "who" / "that." See `[framework.md](framework.md) §1.3`.
+- **Restrictive relative clause binding** — restrictive (defining) relative clauses bind to their head noun and cannot stand as separate ATUs. Universal across Hebrew `אֲשֶׁר`, Greek `ὅς` / `ὅστις` / `ὅπου`, EME English "which" / "who" / "that." See [framework.md](framework.md) §2.1 ("Restrictive relative clause binding").
 
 ## S
 
@@ -68,5 +70,5 @@ Reference convention: term names are bolded in source documents; first use in an
 
 ## V
 
-- **v2-mine / v2-he / v2-greek** — per-repo rendered-corpus directories holding the current state of the colometric edition.
+- **Rendered-corpus layers** — the per-repo directories holding the live colometric edition: Tanakh `v2/heb/`, BoFM `v2/`, GNT `v1.5/grk/`, LXX `v1.5/`, Vulgate `v1.5/` (see `2-evidence/deployment-status.md`). The older names `v2-mine` / `v2-he` / `v2-greek` are retired.
 - **Violation report** — *(RETIRED 2026-05-18)* output of the retired Stage-2 constraint audit. In mechanical-first, the per-repo validator baseline-check plays the analogous audit-gate role: it flags deviations for editorial review and does NOT auto-correct.
