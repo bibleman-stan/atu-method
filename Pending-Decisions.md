@@ -11,7 +11,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **To close one, say so by ID:** *"close m11: new core"*.
 - **When closed, it leaves this file** and is entered in the log under the same ID.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m17**).
+  (next: **m21**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -21,6 +21,38 @@ this is a decisions document; the resolved should be in a log somewhere."*
 ---
 
 ## Open
+
+> **m17–m20 and m16 come from the 2026-11-30 meta-wiki audit.** Its answer: adopt no new wiki machinery; fix the safeguards that are installed but not firing. Evidence: [[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding-meta-wiki-adoption-2026-11-30.md]].
+
+### m17 — [2026-11-30] Fix the three safeguards that look installed but don't run, and the four stale reader CLAUDE.md files?
+
+**The ask.** Approve Claude doing four repairs (all verified 2026-11-30):
+1. **GNT's commit gate is blind.** Every corpus trigger in `readers-gnt`'s pre-commit hook matches `data/text-files/v4/…`, which has not existed since 2026-05-24 (`b3e2547c`); 11 commits to the live Greek text since then were never gated. Fix: repoint to `v1.5/`, in the tracked copy and the installed copy.
+2. **The four quieter reader CLAUDE.md files** (tanakh, gnt, lxx, vulgate) tell every session to "hand off" to an orchestrator that no longer exists, and cite `~/repos/atu-method/docs/`, which is gone. Fix: rewrite on `readers-bofm`'s "Work here. Do not hand off." pattern, keeping lxx/vulgate's "fabric first" status lines verbatim.
+3. **The pointer lint can't see the reader repos** — `check_broken_pointers.py` skips `readers-` / `repos/` / `~` paths. Fix: widen it to reader CLAUDE.md files and indexes, with a calibration pole that must catch a `~/repos/atu-method/docs/` path.
+4. **Nothing checks that a hook still fires.** Fix: a hook-wiring check in `loop_health.py` — installed hook == tracked hook; every path a hook gates exists — with both poles.
+
+**Recommendation: approve all four.** They repair, they add no new process surface, and 3–4 make sure 1–2 can't silently recur.
+**Cons.** Fix 1 has a consequence: once the GNT gate can see `v1.5/`, it will run GNT's validators on the next corpus commit — and their baseline is stale (`loop_health`), so it may start **blocking** GNT commits until the baseline question is settled (the same situation as `readers-bofm` a7 / m2).
+
+### m18 — [2026-11-30] Two user-level hook settings — apply them, or let Claude?
+
+**The ask.** Both live in machine-wide settings outside any repo, where Claude's edit was **blocked by the permission system**:
+1. **Restore the `loop_health` SessionStart hook** (lost in the 2026-08-16 reinstall): add to `~/.claude/settings.json` → `hooks.SessionStart` an entry with matcher `startup|resume|compact` and command `py -3 C:/Users/bibleman/repos/atu-method/5-machinery/scripts/loop_health.py --brief`. Scoping verified: silent outside the project family, reports inside it.
+2. **Repoint `~/.claude/hooks/inject_standing_defaults.py`** — it reads `"## STANDING BEHAVIORAL DEFAULTS"` from `~/.claude/CLAUDE.md`, where that section no longer exists (it is in `atu-method/CLAUDE.md`), so it exits silently on every resume.
+
+**Options.** (a) Stan pastes them in himself. (b) Stan grants Claude permission for these two edits. (c) Move both into git-tracked project settings (`atu-method/.claude/settings.json`) so they survive the next reinstall — but then they fire only in atu-method sessions, not the reader repos.
+**Recommendation: (b), with the hook's file path kept as-is.** One approval, and Claude verifies both fire. **Cons:** machine-local state is exactly what the reinstall wiped; (c) survives that and (a)/(b) do not — record it in the fresh-machine setup list either way.
+
+### m19 — [2026-11-30] Plant known over-merges in every over-merge audit? (after m14)
+
+**The ask.** Over-merge is the red line, and *"No validator detects over-merge"* (`readers-bofm/CLAUDE.md`) — only the adversarial audits see it. But today a clean audit cannot be told apart from a blind auditor. Meta-wiki's fault injection (TESTED there, 4/4 and 5/5 plants caught): seed 2–3 known-bad merges, drawn from Stan's own past rulings, into each audit batch; a clean verdict counts only if every plant is caught. This is CLAUDE.md #6 (calibrate every detector) applied to the audits.
+**Recommendation: yes, after m14** — the plants must come from rulings that survive the criterion decision. **Cons:** medium build; Stan approves the seed set once; plants that are too obvious teach nothing, so they rotate.
+
+### m20 — [2026-11-30] Pin each measurement to the corpus version it was taken on?
+
+**The ask.** Figures quoted in CLAUDE.md files (e.g. BoFM F1 ≈ 0.67, *"never re-run"*) carry no record of which corpus they measured, so nothing says when they went stale. Record the commit each `2-evidence/` measurement used; report staleness as "N files changed since" (`git diff <sha>..HEAD`) instead of file age. The one practice from the code-repo field reports with no precedent here.
+**Recommendation: yes, small.** **Cons:** in an active corpus the number is never zero — it reports how far a figure has drifted, not pass/fail.
 
 ### m16 — [2026-11-30] Clear the promotion backlog in one sitting, or retire the loop?
 
