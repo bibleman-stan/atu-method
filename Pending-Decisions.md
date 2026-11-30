@@ -113,3 +113,23 @@ Worked out in the atu-nlp-wiki session 2026-08-08 and originally **recorded here
 **Recommendation: ratify, then execute 1–5 in that order.** *Why:* it dissolves a constitutional problem rather than patching it, assigns the one edge that had no owner, and keeps the wiki's trust anchor intact. *Cons:* the wiki and atu-method will diverge on purpose — the wiki's thesis page will keep saying the grain is right while this repo knows the deployed grain runs coarse — and someone must keep straight which layer is which. It also leaves the wiki showing **no** field evidence until something graduates, which is honest but looks empty.
 
 **Also:** that session cites `atu-method/docs/04-process/improvement-loops.md`; there is no `docs/` since the 2026-08-07 reorg. Tell them.
+
+### m10 — [2026-08-07] Count retraction strikes by distinct events, not log entries?
+
+> **2026-11-30 — narrowed.** The promotion this entry held back is done: Stan promoted *rhetorical-figure smuggling* as m27 ("cues activate, grammar licenses"), and the strikes were counted exactly as proposed here — distinct events, not log rows. **What is still open is only the counting rule itself**: amend `4-process/retraction-log-protocol.md` so a strike is a distinct retraction event (date + retracted claim), not a log entry. **Recommendation: adopt** — m27 already relied on it. **Cons:** none new; the rule only stops one cascaded mistake counting as three.
+
+**The ask.** Surfaced while drafting the first promotions (closed as m3). The protocol
+([[4-process/retraction-log-protocol.md|retraction-log-protocol.md]]) says *"the 3 strikes
+need not all come from one repo"* — but a cascaded canon change is logged in every repo by
+design, so pooling counts log entries and can triple one mistake. **Proposed amendment:**
+strikes count distinct retraction events (date + retracted claim).
+
+**Why it is still live.** The 2026-08-12 recount, applying exactly that rule, found one
+sub-pattern at threshold — `rhetorical-figure smuggling` (breath-tests retired 2026-04-19,
+stab-commata withdrawn 2026-04-23, three §3.7 subsections 2026-04-25). It was not re-queued.
+It now collides with m14: promoting it would harden the rejection of breath at the moment
+breath is being reconsidered.
+
+**Recommendation:** adopt the distinct-events amendment; **hold** the promotion until m14 is
+decided. **Cons:** holding a due promotion is the stall this loop already suffers from — it
+needs a date, not an indefinite wait.
