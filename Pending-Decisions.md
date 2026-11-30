@@ -11,7 +11,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **To close one, say so by ID:** *"close m11: new core"*.
 - **When closed, it leaves this file** and is entered in the log under the same ID.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m21**).
+  (next: **m23**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -21,6 +21,20 @@ this is a decisions document; the resolved should be in a log somewhere."*
 ---
 
 ## Open
+
+### m21 — [2026-11-30] Run the health checks on GitHub on a schedule, so they reach Stan without a session?
+
+**The ask.** Today every check (`loop_health.py`, the pointer lint, the validators, `verify_pages_site.py`, the reproducibility gate) runs only when a session starts or someone remembers — so during the 108-day dormancy nothing ran, and today three safeguards were found dead **by hand**. Meta-wiki has the same hole (*"Nothing schedules it"*, catalog #55). What changed on 2026-11-30: every reader repo now publishes through GitHub Actions and `gh` is signed in, so a check can run on GitHub's machines on a timer, and **a failed scheduled run emails Stan** — the report reaches him during a dormancy instead of sitting in a file.
+
+**Proposal.** One `health.yml` workflow per repo, weekly + on every push, **report-only** (it never blocks a deploy): run each checker's `--calibrate` first (detector-of-detectors — a checker whose poles fail fails the run), then the checks that need only the repo — pointer lint, hook-wiring (installed-vs-tracked can't run in CI, but *"every path a hook gates exists"* can), validators vs baseline, live-site guest-list check, decision-queue age. Machine-local checks (junctions, global hooks) stay in `loop_health`.
+
+**Recommendation: yes, start with atu-method + readers-bofm.** It is the missing piece of Loop 4 (`4-process/improvement-loops.md`: *"an out-of-session scheduler… that fires into silence"*), and the email answers that document's objection that *"a scheduler firing into genuine dormancy produces reports nobody reads"*. **Cons:** a check that fails every week for a known reason (e.g. the stale baselines, m2) teaches Stan to ignore the emails — so each known failure needs an explicit, dated waiver in the repo, not silence; and it is one more moving part Stan can't diagnose himself (`2-evidence/external-practice.md:99`).
+
+### m22 — [2026-11-30] Make "every ruling becomes a test case" the compounding loop?
+
+**The ask.** The program's loops are **additive, not compounding** (`4-process/improvement-loops.md`, Summary): closing one class does not make the next cheaper, findings never become rules, and 911 BoFM overrides are bare lists with no reasons. In a normative, authored canon the compounding mechanism is not a wiki's cross-links — it is **replay**: each of Stan's rulings recorded as a case (verse, what the rules give, what he wants, why), and every rule change re-run against all of them before it ships, so each ruling makes the next rule change safer and cheaper. The pieces already exist but are unconnected: `readers-bofm` **a13** (pins carry reasons; check all 911 once), the ID'd Decision-Logs (a-, m-), `2-evidence/decision-log.jsonl` (437 unreviewed cases), and `proposal-loop-3.md`'s case ledger (never built).
+
+**Recommendation: yes — adopt a13 as the first instance, then extend the same case format to every corpus.** **Cons:** the ledger *"may make the past authoritative"* (`proposal-loop-3.md:341`) — a ruling made under the old criterion would block a change m14 wants, so cases need a criterion-version stamp and m14 should land first; and it adds a record Stan's rulings must flow into.
 
 > **m17–m20 and m16 come from the 2026-11-30 meta-wiki audit.** Its answer: adopt no new wiki machinery; fix the safeguards that are installed but not firing. Evidence: [[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding-meta-wiki-adoption-2026-11-30.md]].
 
