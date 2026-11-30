@@ -32,7 +32,7 @@ this is a decisions document; the resolved should be in a log somewhere."*
 **The ask, corrected** — searched across every shelf with `find_reference.py`; only these are genuinely absent:
 - ~~**Joüon, the sections the current export skips**~~ — **resolved 2026-11-30:** Stan's new export (`Desktop\jouon.pdf`, 9:47) is the complete grammar, 2,798 pages with a text layer; the older `atu-nlp-wiki/raw/Jouon-2006.pdf` is the partial one. (Its Hebrew extracts in a legacy font encoding, so Hebrew quotations are still checked against the rendered page.)
 - **Early Modern English:** Barber, *Early Modern English*, or Görlach — none on disk; the framework's English claims currently rest on Present-Day English (Quirk).
-- **Langacker,** *Foundations of Cognitive Grammar* (1987). Zotero holds only a 94-page excerpt of his 2013 *Essentials*; check whether that suffices before buying.
+- **Langacker,** *Foundations of Cognitive Grammar* — **if one volume, Vol. II, *Descriptive Application* (1991)**: clause structure, the auxiliary as grounding, complex sentences — the grammar the framework actually argues about. Vol. I, *Theoretical Prerequisites* (1987), backs only the "units as conventional packagings" framing, which the Zotero excerpt of his 2013 *Essentials* may already cover. Also worth having: "Discourse in Cognitive Grammar," *Cognitive Linguistics* 12 (2001), the most direct on discourse units. Zotero holds only a 94-page excerpt of his 2013 *Essentials*; check whether that suffices before buying.
 - **Smyth** (classical Greek) — not on disk; optional, since BDF/Wallace cover Koine.
 - **Latin:** Allen & Greenough is public domain (1903); Claude fetches it — not part of this ask.
 
