@@ -213,10 +213,136 @@ def resolve(ref: str, source: Path):
     return None
 
 
+# ---------------------------------------------------------------------------
+# READER PASS (added 2026-11-30, atu-method m17).
+#
+# Everything above skips "readers-", "repos/", "~" and scans only this hub, so
+# a dead cross-repo pointer in a READER repo was invisible by construction —
+# exactly the class that left four reader CLAUDE.md files sending every session
+# to a retired orchestrator and a deleted `~/repos/atu-method/docs/` for months.
+# The file-path regex above also cannot see a backticked DIRECTORY, which is
+# what that dead pointer was. This pass reads each reader's orientation files
+# (CLAUDE.md + 3-project/00-index.md) and resolves every path they name —
+# files and folders, relative, `~/`, cross-repo, absolute — against disk.
+# ---------------------------------------------------------------------------
+REPOS_DIR = REPO_ROOT.parent
+HOME = Path.home()
+READERS = ["readers-bofm", "readers-tanakh", "readers-gnt", "readers-lxx", "readers-vulgate"]
+READER_FILES = ["CLAUDE.md", "3-project/00-index.md"]
+TICKED_RE = re.compile(r"`([^`\s<>*|]+)`")      # any backticked token without spaces
+LINKED_RE = re.compile(r"\]\(<?([^)>#\s]+)")       # markdown link destinations
+
+
+def looks_like_path(tok: str) -> bool:
+    tok = tok.rstrip(".,;:")
+    if tok.startswith(("http", "mailto", "--", "#", "§")) or "=" in tok or "(" in tok:
+        return False
+    if re.search(r"\.(md|py|json|txt|html|js|yml|yaml|cff|ps1|sh|csv|jsonl|conllu)$", tok):
+        return True
+    return "/" in tok and tok.endswith("/")          # a folder: `x/y/`
+
+
+_NAME_INDEX = {}
+_INDEX_SKIP = {".git", ".venv", "node_modules", "private", "audio", "_archive",
+               "__pycache__", ".obsidian", "parses"}
+
+
+def name_index(root: Path) -> set:
+    """Every file and folder basename under root (heavy/vendored dirs skipped).
+    Orientation files cite tier contents bare — `06-skills.md` under a
+    `4-process/` heading, `scripts/` inside a `5-machinery/` sentence — so a
+    bare name is resolved if it exists anywhere in the repo or in atu-method.
+    First run without this reported 48 'broken' pointers, mostly these."""
+    if root not in _NAME_INDEX:
+        import os
+        names = set()
+        for dirpath, dirnames, filenames in os.walk(root):
+            dirnames[:] = [d for d in dirnames if d not in _INDEX_SKIP]
+            names.update(d + "/" for d in dirnames)
+            names.update(filenames)
+        _NAME_INDEX[root] = names
+    return _NAME_INDEX[root]
+
+
+def reader_resolve(tok: str, source: Path, repo: Path):
+    t = tok.rstrip(".,;:").replace("\\", "/")
+    bare = t.rstrip("/").count("/") == 0
+    if bare and not t.startswith("~") and (
+            t in name_index(repo) or t in name_index(REPOS_DIR / "atu-method")):
+        return repo
+    cands = []
+    if t.startswith("~/"):
+        cands.append(HOME / t[2:])
+    elif re.match(r"^[A-Za-z]:/", t):
+        cands.append(Path(t))
+    else:
+        cands += [source.parent / t, repo / t, REPOS_DIR / t, HOME / t,
+                  repo / "5-machinery" / "scripts" / t]
+        if t.startswith("repos/"):
+            cands.append(HOME / t)
+    return next((c for c in cands if c.exists()), None)
+
+
+HISTORY_START_RE = re.compile(r"^#{1,6}\s+update protocol", re.I)
+
+
+def scan_reader_pointers(files_by_repo) -> list:
+    broken = []
+    for repo, files in files_by_repo:
+        for f in files:
+            in_fence = False
+            for i, line in enumerate(f.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+                # Below an index's "Update protocol" heading sit dated, append-only
+                # history blocks ("Never overwrite history — always append"); a
+                # file name there records what existed THEN and is not a pointer.
+                if HISTORY_START_RE.match(line):
+                    break
+                if FENCE_RE.match(line):
+                    in_fence = not in_fence
+                    continue
+                if in_fence:
+                    continue
+                for rx in (TICKED_RE, LINKED_RE):
+                    for m in rx.finditer(line):
+                        tok = m.group(1)
+                        name = tok.rstrip(".,;:").replace("\\", "/").rstrip("/").split("/")[-1]
+                        if name in SKIP_PATHS or name in RETIRED_DOCS:   # same retired list as the hub pass
+                            continue
+                        if looks_like_path(tok) and reader_resolve(tok, f, repo) is None:
+                            broken.append((repo.name, f, i, tok.rstrip(".,;:")))
+    return broken
+
+
+def calibrate_reader_pass() -> bool:
+    """Both poles, asserted every run. Refuse to report if either fails."""
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        repo = Path(td) / "readers-fake"
+        repo.mkdir()
+        f = repo / "CLAUDE.md"
+        f.write_text("Canon: `~/repos/atu-method/docs/` and `atu-method/00-start-here.md`.\n",
+                     encoding="utf-8")
+        hits = {tok for _, _, _, tok in scan_reader_pointers([(repo, [f])])}
+    must_find = "~/repos/atu-method/docs/" in hits
+    must_pass = "atu-method/00-start-here.md" not in hits
+    print(f"  [{'PASS' if must_find else 'FAIL'}] dead folder `~/repos/atu-method/docs/` is reported")
+    print(f"  [{'PASS' if must_pass else 'FAIL'}] live `atu-method/00-start-here.md` resolves")
+    return must_find and must_pass
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--verbose", action="store_true")
     args = ap.parse_args()
+
+    print("reader-pass calibration")
+    if not calibrate_reader_pass():
+        print("MISCALIBRATED — refusing to report")
+        return 1
+    reader_files = [(REPOS_DIR / r, [REPOS_DIR / r / x for x in READER_FILES
+                                     if (REPOS_DIR / r / x).exists()])
+                    for r in READERS if (REPOS_DIR / r).exists()]
+    reader_broken = scan_reader_pointers(reader_files)
 
     files = scan_paths()
     broken_paths, broken_anchors, advisory, broken_wiki = [], [], [], []
@@ -339,7 +465,14 @@ def main() -> int:
             if not args.verbose and len(hits) > 3:
                 print(f"    ... +{len(hits) - 3} more")
 
-    if broken_paths or broken_anchors or broken_wiki:
+    n_reader_files = sum(len(fs) for _, fs in reader_files)
+    print(f"\nREADER ORIENTATION FILES — {n_reader_files} scanned "
+          f"(CLAUDE.md + 3-project/00-index.md in {len(reader_files)} reader repos)")
+    print(f"  broken reader pointers: {len(reader_broken)}")
+    for repo_name, f, line, tok in reader_broken:
+        print(f"  {repo_name}/{f.relative_to(REPOS_DIR / repo_name).as_posix()}:{line}  {tok}")
+
+    if broken_paths or broken_anchors or broken_wiki or reader_broken:
         print("\nFix the pointer, or add a genuinely-external ref to SKIP_PATHS /"
               " SKIP_PREFIXES.")
         return 1
