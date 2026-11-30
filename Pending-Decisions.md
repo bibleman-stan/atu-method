@@ -222,6 +222,8 @@ The project number from its URL (`/users/bibleman-stan/projects/N`). If you late
 
 ### [2026-08-09] DO THIS FIRST — the reproducibility gate (supersedes the architecture question)
 
+> **RUN 2026-11-30** — [[2-evidence/finding-bofm-reproducibility-2026-11-30.md|result]]: **437 of 6,604 BoFM verses diverge**; Alma + Words of Mormon reproduce exactly. The gate now exists and is repeatable. What remains is the decision it was built to inform: regenerate the 13 stale books (a deploy — 152 verses move toward merging, so audit-gated), or adjudicate first. GNT/Tanakh/LXX/Vulgate have no regen command wired yet.
+
 **Four audits converged on the same conclusion: the architecture decision cannot be made yet, because we cannot regenerate what is deployed.** The migration-cost audit ran the current BoFM generator over all 15 books and diffed against the live corpus:
 
 - **789 of 23,112 deployed lines are not reproduced by the current code**, divergence running both directions.

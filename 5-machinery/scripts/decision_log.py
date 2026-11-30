@@ -45,6 +45,7 @@ them. If they fail, the tool refuses to report.
 
 import argparse
 import json
+import os
 import re
 import subprocess
 import sys
@@ -79,7 +80,8 @@ CORPORA = {
     "bofm": {
         "repo": "readers-bofm",
         "deployed": "data/text-files/v2",
-        "regen": ["python", "5-machinery/scripts/bofm_generate.py"],
+        # Writes to a temp dir passed as the last argument; never into v2/.
+        "regen": [".venv/Scripts/python.exe", "5-machinery/scripts/regen_to_dir.py", "."],
         "ref_re": re.compile(r"^(\d+):(\d+)$"),
     },
     "gnt": {
@@ -264,14 +266,29 @@ def main() -> int:
             print(f"SKIPPED {args.corpus}: no regeneration command known. "
                   f"A gate that cannot run is not a gate that passed.")
             return 0
-        print(f"regenerating {args.corpus} ...")
-        r = subprocess.run(spec["regen"], cwd=root, capture_output=True,
-                           text=True, encoding="utf-8", errors="replace")
+        # Regenerate into a FRESH directory, never in place. The 2026-08 version
+        # regenerated over the deployed tree and then set regen_dir =
+        # deployed_dir, so it compared the corpus with itself (always 0) while
+        # overwriting the live text. None of the calibration poles reached this
+        # branch, which is how a gate with passing calibration could be wrong.
+        regen_dir = Path(tempfile.mkdtemp(prefix=f"regen-{args.corpus}-"))
+        print(f"regenerating {args.corpus} -> {regen_dir} ...")
+        env = dict(os.environ, PYTHONPATH=str(REPO), PYTHONIOENCODING="utf-8")
+        # Windows resolves a relative executable against the CALLER's cwd, not
+        # `cwd=`, so anchor it on the corpus repo explicitly.
+        exe = spec["regen"][0]
+        if not Path(exe).is_absolute() and (root / exe).exists():
+            exe = str(root / exe)
+        r = subprocess.run([exe] + spec["regen"][1:] + [str(regen_dir)], cwd=root,
+                           capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", env=env)
         if r.returncode != 0:
             print(f"SKIPPED {args.corpus}: regeneration failed\n"
-                  f"{(r.stderr or r.stdout)[:400]}")
+                  f"{(r.stderr or r.stdout)[-400:]}")
             return 0
-        regen_dir = deployed_dir
+        if regen_dir.resolve() == deployed_dir.resolve():
+            print("REFUSED: regenerated tree is the deployed tree", file=sys.stderr)
+            return 1
     else:
         ap.error("need --against <dir> or --regenerate")
 
