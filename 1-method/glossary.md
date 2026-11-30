@@ -1,6 +1,6 @@
 # Glossary — Universal Defined Terms
 
-This document defines terms used universally across all atu-method reader editions. Project-specific terms (te'amim for Tanakh, periphrastic for GNT, EME swap-list for BoFM, etc.) are defined in each per-repo canon (only `readers-bofm` keeps a separate glossary, `3-project/07-glossary.md`).
+This document defines terms used universally across all atu-method reader editions. Project-specific terms (te'amim for Tanakh, periphrastic for GNT, EME swap-list for BoFM, etc.) are defined in each per-repo canon (only `readers-bofm` keeps a separate glossary, `readers-bofm/3-project/07-glossary.md`).
 
 > **⚠ Amendment pending (m14 (b), 2026-11-30).** Entries that define the bidirectional test as *the* criterion, and the explicit-marker registry's condition (ii) (see readers-bofm a1), will be restated with the m14 §2 amendment. Until then read them with m14 (b): grammar licenses, the test guards, a read-aloud test activates, outside witnesses measure.
 
