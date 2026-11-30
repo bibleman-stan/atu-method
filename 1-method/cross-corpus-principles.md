@@ -1,7 +1,7 @@
 # Cross-Corpus Principles — companion to framework.md
 
 **Canonical companion to [`framework.md`](framework.md).** Hosts the cross-corpus universal principles that are not
-break-licensors (so they are not in the scope of [`framework.md` §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>) / §2.2) but operate at the
+break-licensors (so they are not in the scope of [`framework.md` §2.1](<framework.md#§2.1 The bidirectional test (the guard)>) / §2.2) but operate at the
 methodology layer ABOVE per-corpus rule catalogs. Per-corpus canons (`readers-bofm` /
 `readers-gnt` / `readers-tanakh` `private/01-method/colometry-canon.md`; BoFM's is public at `readers-bofm/1-method/colometry-canon.md`) INSTANTIATE these principles
 in corpus-specific rule entries; they do NOT duplicate the prose here.
@@ -18,8 +18,8 @@ Normative keywords (MUST, MUST NOT, SHALL, SHOULD, MAY) follow RFC 2119.
 ### §0.1 Lens scope — ATU vs. rhetorical/discourse structure
 
 The apparatus's primary criterion is the **ATU lens**: the smallest cognitive unit the reader can
-process before needing the next. ATUs are determined by `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`'s bidirectional test
-and `[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (secondary criterion)>)`'s explicit-marker license.
+process before needing the next. ATUs are determined by `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`'s bidirectional test
+and `[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>)`'s explicit-marker license.
 
 The apparatus ALSO recognizes a **rhetorical/discourse lens**: how the author organizes argument,
 contrast, climax, parallelism, periodic structure, chiasmus, etc. Rhetorical structure is a
@@ -39,16 +39,16 @@ for the full statement + future-paper framing.
 
 **This document HOSTS:**
 - The candidate-ATU substrate ([§1.1](<#§1.1 Generative principle — candidate-ATU substrate>)) on which all per-corpus rules operate
-- The closed-list of structural justifications J1–J5 that license break-treatment beyond the bidirectional test (J3 delegated to `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`; J1/J2/J4/J5 here)
-- The closed-list of merge-overrides M1–M4 (M2 delegated to `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`; M3 retired 2026-06-06; M1/M4 here)
+- The closed-list of structural justifications J1–J5 that license break-treatment beyond the bidirectional test (J3 delegated to `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`; J1/J2/J4/J5 here)
+- The closed-list of merge-overrides M1–M4 (M2 delegated to `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`; M3 retired 2026-06-06; M1/M4 here)
 - The cross-cutting principles [§1.3a](<#§1.3a Rhetoric figures constrain — figures CONSTRAIN, atomic-thought DETERMINES>) (rhetoric figures constrain), [§1.8](<#§1.8 Application order — explicit step-by-step>) (application order), [§1.9](<#§1.9 N=2 Adjudication Principle + N=3+ cliff>) (N=2 adjudication + N=3+ cliff)
 
 **This document DOES NOT HOST** (live in their authoritative homes elsewhere):
-- The bidirectional test (forward closure + backward containment): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`
-- The explicit-marker license (closed-registry author-placed tokens): `[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (secondary criterion)>)`
-- Complement-integrity / M2 (clausal complement → matrix binds): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` paragraph 4
-- Speech-act announcement / J3 (quotative frame stands as own ATU): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` paragraph 4
-- Punctuation-not-a-signal: `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` final paragraph
+- The bidirectional test (forward closure + backward containment): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`
+- The explicit-marker license (closed-registry author-placed tokens): `[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>)`
+- Complement-integrity / M2 (clausal complement → matrix binds): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` paragraph 4
+- Speech-act announcement / J3 (quotative frame stands as own ATU): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` paragraph 4
+- Punctuation-not-a-signal: `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` final paragraph
 - Versification-not-a-signal: `[framework.md §3](<framework.md#§3 Architecture — mechanical-first>)` cross-verse continuity (a v4 editorial rule)
 - Authorial asymmetry (§1.13 old): per-corpus — `BoFM canon §1` Tier 0 + `GNT canon §3.7` R28
 - Parallel-List Uniformity (§1.12 old): per-corpus — `BoFM canon §1` Tier 0 (Moroni 10:8-17 canonical case)
@@ -64,14 +64,14 @@ for the full statement + future-paper framing.
 
 **Every complete predication is a CANDIDATE ATU.** A complete predication is the prototypical unit
 of cognitive content the methodology operates on: subject + finite verb + obligatory complement
-(with pro-drop, ellipsis-restoration, and verbless-predicate cases handled per `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`).
+(with pro-drop, ellipsis-restoration, and verbless-predicate cases handled per `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`).
 
-The live default for adjacent candidate predications is **KEEP-AS-IS** (`[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (secondary criterion)>):116`).
+The live default for adjacent candidate predications is **KEEP-AS-IS** (`[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>):116`).
 A break between adjacent candidate predications is licensed only by:
 
-- **(A)** the bidirectional test (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`) — both lines independently pass forward
+- **(A)** the bidirectional test (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`) — both lines independently pass forward
   grammatical closure AND backward referential self-containment;
-- **(B)** the explicit-marker license (`[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (secondary criterion)>)`) — the colon opens with a registered
+- **(B)** the explicit-marker license (`[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>)`) — the colon opens with a registered
   author-placed boundary token from the per-corpus Marker Registry.
 
 The methodology's rule families operate on the candidate-predication substrate:
@@ -94,8 +94,8 @@ substrate, not to import a default direction.
 **Principle.** Rhetorical figures (hendiadys, merism, parallelism, chiasm, anaphora, climax, etc.)
 have DEFAULT ATU dispositions that flow from their referential structure — but they NEVER
 independently DETERMINE ATU boundaries. Each figure CONSTRAINS the candidate space; the
-bidirectional test (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`) determines the answer. This is the same asymmetry as
-`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`'s grammar-constrains framing: rhetoric is a second constraint layer over the
+bidirectional test (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`) determines the answer. This is the same asymmetry as
+`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`'s grammar-constrains framing: rhetoric is a second constraint layer over the
 same determination engine.
 
 **Default dispositions (figure → predicted disposition, not determinant):**
@@ -131,9 +131,9 @@ The list is extensible only by worked corpus example + adversarial validation un
 of the same generating principle, and (b) that it survives adversarial challenge.
 
 **Closed-list integrity note.** The historical "five structural justifications" preserves J1, J2,
-J4, J5 here; J3 (speech-act announcement) is now at `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` paragraph 4 (quotative-frame
+J4, J5 here; J3 (speech-act announcement) is now at `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` paragraph 4 (quotative-frame
 cataphoric announcement). Per-corpus citers may refer to "J3" — that citation resolves to
-`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`.
+`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`.
 
 ### §1.4 J1 — Formally-marked parallel series
 
@@ -203,7 +203,7 @@ preposition / fixed MWPP (e.g., `even from`, `notwithstanding`, `according to`) 
   proposition that should cluster onto 1–2 lines.
 
 **Application.** Mixed-type matrix-cumulation does NOT mechanically force a merge — apply the
-bidirectional test (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`) to confirm whether the cluster reads as one claim with its
+bidirectional test (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`) to confirm whether the cluster reads as one claim with its
 qualifications or as N independent beats. The diagnostic surfaces candidates; semantic-content
 judgment decides.
 
@@ -212,7 +212,7 @@ judgment decides.
 ## §1.5 Merge-Override Conditions (M1, M4 — closed list; M2 lives at `framework.md §2.1`; M3 retired 2026-06-06)
 
 **Symmetric counterpart to structural justifications.** Where J1–J5 describe cases where the
-default (KEEP-AS-IS per `[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (secondary criterion)>):116`) is overridden to produce a split, merge-overrides
+default (KEEP-AS-IS per `[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>):116`) is overridden to produce a split, merge-overrides
 describe cases where an apparent split-trigger is itself overridden — returning the members to one
 line. The default is still KEEP-AS-IS; these overrides catch cases where naive application of
 split-triggers would fragment a unit that should stay whole.
@@ -224,14 +224,14 @@ atomic thought, or the cognitive prong itself fails.
 
 **Strict-application caveat — rejection ≠ split license.** When a merge-override does NOT apply to
 a given case, that does NOT automatically mean the case should split. It just means THAT override
-doesn't fire. The default behavior is still KEEP-AS-IS and is determined by `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`'s
+doesn't fire. The default behavior is still KEEP-AS-IS and is determined by `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`'s
 bidirectional test and other applicable rules.
 
 **Closed-list integrity note.** The historical "four merge-overrides" preserves M1 and M4 here. M2
-(verb-object clause-nucleus bond) is at `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` paragraph 4 — per-corpus rules
-implementing complement integrity (BoFM R17, GNT R8, Tanakh H7) cite `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` as their
+(verb-object clause-nucleus bond) is at `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` paragraph 4 — per-corpus rules
+implementing complement integrity (BoFM R17, GNT R8, Tanakh H7) cite `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` as their
 universal anchor. M3 (bare-governor indivisibility) was retired 2026-06-06; the general
-bare-governor case is subsumed by `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`'s bidirectional test. Per-corpus citers
+bare-governor case is subsumed by `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`'s bidirectional test. Per-corpus citers
 referring to "M3" must update — see [[canon-index.md]].
 
 The list is extensible only by worked corpus example + adversarial validation under `[framework.md](framework.md)
@@ -308,8 +308,8 @@ cognitive prong does NOT fail. Specifically:
 - **J5 substantive adjuncts** (year-formulas, proper-noun entities, institutional bodies) earn own
   lines. M4 does NOT fire on J5 cases.
 
-**Unified principle.** Merge-overrides (M1, M4 here; M2 at `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`) block split-triggers
-ONLY when splitting would produce true atomic-thought failure under `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`. Fragments
+**Unified principle.** Merge-overrides (M1, M4 here; M2 at `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`) block split-triggers
+ONLY when splitting would produce true atomic-thought failure under `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`. Fragments
 that pass via a structural justification's cognitive prong are not merge-override fragments; the
 structural justification wins.
 
@@ -326,26 +326,26 @@ bidirectional test + explicit-marker license). This section makes the rule-firin
 deterministic so two appliers following the canon converge on the same output regardless of which
 rule they check first within a step.
 
-**Step 0 — Input filter.** Punctuation is never a break signal (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` final
+**Step 0 — Input filter.** Punctuation is never a break signal (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` final
 paragraph). Versification is never a break signal (`[framework.md §3](<framework.md#§3 Architecture — mechanical-first>)`, cross-verse continuity). Per-corpus authorial
 asymmetry rules (BoFM canon §1 Tier 0; GNT canon §3.7 R28) govern batch-sweep discipline — they
 filter what counts as a candidate signal *before* generative evaluation begins. None operate within
 the per-location procedure; they operate upstream of it.
 
 **Step 1 — Syntax veto.** Layer 1 mid-phrase prohibitions (per-corpus break-legality tables) +
-Layer 3 complement integrity (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` paragraph 4 = M2) + Layer 3 formula integrity
+Layer 3 complement integrity (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` paragraph 4 = M2) + Layer 3 formula integrity
 (per-corpus closed-list formulae). At most one fires per location. When both a Layer 1 and a Layer
 3 rule could apply, Layer 1 wins. Intra-Layer-3 precedence conflicts are adjudicated by per-corpus
 canon §3.5 precedence hierarchies.
 
-**Step 2 — Split-trigger (generative).** Bidirectional-test license (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` =
+**Step 2 — Split-trigger (generative).** Bidirectional-test license (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` =
 proposition boundary + each line passes both directions), plus structural justifications J1, J2,
-J4, J5 (this companion); J3 → `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` paragraph 4 (quotative frame). **Multiple
+J4, J5 (this companion); J3 → `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` paragraph 4 (quotative frame). **Multiple
 justifications firing are co-compatible — they all agree on SPLIT; no adjudication needed.** N=2
 Adjudication Principle governs coordinate-pair cases ([§1.9](<#§1.9 N=2 Adjudication Principle + N=3+ cliff>)). The N=3+ cliff governs N≥3 (J1 wins
 over merge-rules at N≥3 for coordinate predications).
 
-**Step 3 — Merge-override (subtractive).** M1 + M4 (this companion); M2 → `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)`
+**Step 3 — Merge-override (subtractive).** M1 + M4 (this companion); M2 → `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`
 paragraph 4; per-corpus specialized merge rules. **Multiple merge-overrides firing are co-compatible
 — they all agree on MERGE; no adjudication needed.** M4's precedence refinements govern M4 vs. J1
 N≥3 and M4 vs. J5. Step 3 wins over Step 2 when both fire on the same location.

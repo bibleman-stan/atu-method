@@ -15,6 +15,86 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] canon-index | last 'v1.6' label replaced (cross-verse continuity)
+
+`9e13f8e`
+
+## [2026-11-30] — | drop the 'v1.6' label: cross-verse continuity was never a stage (Stan)
+
+`0e55793`
+
+## [2026-11-30] propose | the m14 section-2 amendment (draft for 7.3 audit, then Stan's ratification)
+
+`46f2bab`
+
+## [2026-11-30] — | m34 (a): pipeline stages renumbered v0-v5 in the documents (stan-authorized)
+
+`611ffee`
+
+## [2026-11-30] — | sync_vault --push archives a vault copy holding notes before overwriting it; m34 ruled
+
+`c34434f`
+
+## [2026-11-30] — | Decision-Log m33: readers-bofm a33 (scripture citation counts as quotation) recorded for the m14 wording
+
+`85d0454`
+
+## [2026-11-30] — | m31 commit 1 complete: BoFM-worked allowances moved verbatim to readers-bofm canon F
+
+`4923b20`
+
+## [2026-11-30] — | health waivers: the four BoFM validator regressions are cleared by the a7 re-baseline (7041a6d)
+
+`60e1989`
+
+## [2026-11-30] binding-rules-lxx | flag two test examples the Greek text contradicts (Gen 22:5, 22:7)
+
+`f6ac61a`
+
+## [2026-11-30] — | BoFM regeneration shipped (readers-bofm 7041a6d): m15 and m2 carried out; m11 trigger fired; m34 queued
+
+`f5d6676`
+
+## [2026-11-30] checkers | calibrated code is now the reporting code (R5 CR-2, SC-RT-2/3)
+
+`ce42a54`
+
+## [2026-11-30] — | framework note 3: Greek pro-drop sourced (BDF 277(1), p.145)
+
+`238f585`
+
+## [2026-11-30] — | framework footnotes: numbered 1-13 in order of appearance; Latin and Greek pages filled
+
+`ab1eeb6`
+
+## [2026-11-30] — | Decision-Log m31: step 1 and the Greek half of commit 1 done
+
+`74b6b65`
+
+## [2026-11-30] — | framework 1-2: Stan's vault notes answered in the document -- 13 footnotes
+
+`0a72bc6`
+
+## [2026-11-30] glossary | readers-bofm glossary path needs its repo prefix (health run NEW since 81a980b)
+
+`510b400`
+
+## [2026-11-30] — | m31 commit 1 (Greek part): Macula tests moved verbatim to binding-rules-greek.md
+
+`df42567`
+
+## [2026-11-30] — | m31 step 1: answers to Stan's eight vault notes on framework 1-2
+
+`9c34295`
+
+## [2026-11-30] — | board_add.py: add a board item with fields, quote-safe, idempotent by title
+
+`737ca8c`
+
+## [2026-11-30] — | BoFM parse state: Stan's hand work, the live parse, 106 damaged trees
+
+`31f5764`
+
 ## [2026-11-30] — | 1-method: mechanical fixes from the R3 review (cross-references, paths, counts)
 
 `81a980b`
@@ -254,83 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | verify_pages_site.py: live domain serves exactly its guest list (byte-match vs committed HEAD; non-site sample must 404; both poles calibrated in-run)
 
 `82312d9`
-
-## [2026-11-30] queue | GitHub sign-in done; push + board edits now work from the shell
-
-`163f764`
-
-## [2026-11-30] — | reproducibility gate, first real run: 437 of 6,604 BoFM verses diverge (Alma + WoM exact); fix --regenerate, which overwrote v2/ and compared it with itself
-
-`32a5494`
-
-## [2026-11-30] pointers | deployment-status gains lxx + vulgate rows; start-here points at the board; jsonl skill runs the script that exists; queue corrects the private/ junction finding
-
-`b522464`
-
-## [2026-11-30] metadata | drop the email from license, citation, package and profile (2026-08-15 scrub, committed 2026-11-30)
-
-`6898496`
-
-## [2026-11-30] queue | file the re-orientation findings after the 108-day dormancy
-
-`8d66056`
-
-## [2026-08-13] hooks | scope loop_health to its own repo family
-
-`8bd3cfc`
-
-## [2026-08-12] loops | count retraction sub-patterns cross-corpus — one promotion is due
-
-`830bd47`
-
-## [2026-08-12] loops | retire Current-Tasks.md; give the hub a retraction log
-
-`ee02ab5`
-
-## [2026-08-11] grounding | JM156-casus-pendens is the best-warranted row yet; JM125 cautioned
-
-`ccb0645`
-
-## [2026-08-11] grounding | JM159e miscited — §159 is Circumstantial, not Conditional
-
-`bb406ce`
-
-## [2026-08-11] grounding | first row verified against the source — JM129-construct-chain
-
-`3543b75`
-
-## [2026-08-11] correction | the Joüon check was edition-specific and the catalog names no edition
-
-`7b6cd2d`
-
-## [2026-08-11] measure | five Joüon citations falsified by the printed TOC alone
-
-`dbfbdcb`
-
-## [2026-08-11] measure | verify the Givon quote against the PDF; establish the citation protocol
-
-`d3be2e6`
-
-## [2026-08-11] measure | claim #4 is grounded -- the inventory and the grounding never met
-
-`daf5de2`
-
-## [2026-08-11] measure | claim #6 measured -- the marker license produces 1.16% of lines
-
-`6ab51b4`
-
-## [2026-08-11] build | restore nouns the reorg turned into paths (prose only)
-
-`68e5a2d`
-
-## [2026-08-11] build | restore nouns the reorg turned into paths (atu-method, prose only)
-
-`9d7c9b2`
-
-## [2026-08-11] machinery | detect and fix reorg word-boundary damage
-
-`423157d`
-
-## [2026-08-11] measure | the data plane and the requirements phase are one hole
-
-`75033da`

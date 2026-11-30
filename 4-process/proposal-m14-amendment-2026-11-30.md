@@ -1,6 +1,6 @@
 # Proposal — the m14 §2 amendment (framework §1–§2) — v2, after audit round 1
 
-**Status: revised after the §7.3 audit; awaiting Stan's ratification of the open items.** Nothing here is in `1-method/framework.md` yet. This is m31's commit 2; commit 1, the relocation, landed as `df42567` and `4923b20`.
+**Status: RATIFIED by Stan 2026-11-30 (*"we'll go w/your recommendations"*) — Q1–Q4 as recommended, Q5 left open — and APPLIED to `1-method/framework.md` the same day (decision m35).** Audit round 2 runs on the applied text. This is m31's commit 2; commit 1, the relocation, landed as `df42567` and `4923b20`.
 
 **Implements:**
 - **m14 (b):** grammar licenses, the test guards, a read-aloud test activates, outside witnesses measure.
@@ -11,7 +11,7 @@
 - **readers-bofm a5:** length is a detector only.
 - **The 2026-11-30 review findings,** plus Stan's framework notes 9–11.
 
-**Audit round 1 (2026-11-30)** ran two parallel adversarial lenses, read-only, with verse receipts. The reports are at `.archive/reviews-2026-11-30/R9-m14-audit-overmerge.md` (over-merge) and `R10-m14-audit-atomicity.md` (atomicity). **Section D lists every finding and how it was resolved.** Claude spot-checked the key verse evidence against the live files.
+**Audit round 1 (2026-11-30)** ran two parallel adversarial lenses, read-only, with verse receipts. The reports are at `.archive/reviews-2026-11-30/R9-m14-audit-overmerge.md` (over-merge) and `.archive/reviews-2026-11-30/R10-m14-audit-atomicity.md` (atomicity). **Section D lists every finding and how it was resolved.** Claude spot-checked the key verse evidence against the live files.
 
 **The two structural lessons:**
 1. **The default must not merge breaks that pass the test today.** The current text says a break that passes the test is licensed, and therefore taken.

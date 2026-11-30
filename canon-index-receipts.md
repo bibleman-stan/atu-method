@@ -1122,7 +1122,7 @@ Additional unsolicited: §1.2.3 also at `R1.md:17` ("syntax-veto case under fram
 - `atu-method/memories/feedback_punctuation_not_evidence.md`: file exists (Glob verified); is the named feedback memory carrying the same principle.
 
 **Consumers (FLAGGED):**
-- BoFM canon:34 + GNT canon:48 pointer blocks still cite [[1-method/framework.md#§1 Purpose|framework.md §1]] umbrella rather than [[1-method/framework.md#§2.1 The bidirectional test (primary criterion)|framework.md §2.1]] — content survives via umbrella, but if §1 umbrella is later restructured these pointers will rot.
+- BoFM canon:34 + GNT canon:48 pointer blocks still cite [[1-method/framework.md#§1 Purpose|framework.md §1]] umbrella rather than [[1-method/framework.md#§2.1 The bidirectional test (the guard)|framework.md §2.1]] — content survives via umbrella, but if §1 umbrella is later restructured these pointers will rot.
 
 ---
 
@@ -1427,7 +1427,7 @@ BoFM canon hits (Dropbox/bom-reader-private/01-method/colometry-canon.md): lines
 
 ## §1.10 — Punctuation is not a break signal
 
-- BoFM canon:34 + GNT canon:48 pointer blocks still cite [[1-method/framework.md#§1 Purpose|framework.md §1]] umbrella rather than [[1-method/framework.md#§2.1 The bidirectional test (primary criterion)|framework.md §2.1]] — content survives via umbrella, but if §1 umbrella is later restructured these pointers will rot.
+- BoFM canon:34 + GNT canon:48 pointer blocks still cite [[1-method/framework.md#§1 Purpose|framework.md §1]] umbrella rather than [[1-method/framework.md#§2.1 The bidirectional test (the guard)|framework.md §2.1]] — content survives via umbrella, but if §1 umbrella is later restructured these pointers will rot.
 
 ## §1.11 — Versification is not a break signal
 

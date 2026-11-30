@@ -39,7 +39,7 @@ For each Hebrew token in v2/heb, the universal algorithm finds the KJV words in 
 same verse whose Strong's match, distributes them to the right ATU cola
 ```
 
-The cola are **atu-method's own binding-rule output over `v2/heb`**. So the oracle compares atu-method-on-BoFM against atu-method-on-Tanakh. Same criterion ([[1-method/framework.md#§2.1 The bidirectional test (primary criterion)|framework.md §2.1]]), same rule family, same author — *different substrate*. What the oracle isolates is a **parse-quality differential**, which is real and useful, and is not an external arbiter.
+The cola are **atu-method's own binding-rule output over `v2/heb`**. So the oracle compares atu-method-on-BoFM against atu-method-on-Tanakh. Same criterion ([[1-method/framework.md#§2.1 The bidirectional test (the guard)|framework.md §2.1]]), same rule family, same author — *different substrate*. What the oracle isolates is a **parse-quality differential**, which is real and useful, and is not an external arbiter.
 
 Held against the source Loop 1 cites for the requirement:
 

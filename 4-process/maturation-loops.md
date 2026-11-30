@@ -277,7 +277,7 @@ flowchart LR
 
 The dashed edge back to SCHOLARSHIP is the second break, identified by Stan 2026-08-07: the theory has never been audited against the sources the wiki was built from. Both breaks are upstream of every rule we have.
 
-**The forward arc is evidenced.** Theory becomes specification becomes deployed edition: [[1-method/framework.md#§2.1 The bidirectional test (primary criterion)|framework.md §2.1]]'s bidirectional test is operationalised as per-corpus binding rules and runs live on three reader sites ([[2-evidence/deployment-status.md|deployment-status.md]]).
+**The forward arc is evidenced.** Theory becomes specification becomes deployed edition: [[1-method/framework.md#§2.1 The bidirectional test (the guard)|framework.md §2.1]]'s bidirectional test is operationalised as per-corpus binding rules and runs live on three reader sites ([[2-evidence/deployment-status.md|deployment-status.md]]).
 
 **The return arc runs too — but it discharges into the wrong reservoir.** Two real instances:
 
