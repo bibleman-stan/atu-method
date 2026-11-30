@@ -22,7 +22,7 @@ Grepped 2026-08-06 across [[1-method/framework.md|framework.md]], [[1-method/cro
 | "the participial-predication allowance" | `framework.md:56`, `:63` | **nowhere** |
 | "the existing legal-casuistic protasis carve-out" | `framework.md:63` | **nowhere** |
 
-Both are invoked in the grammatical voice of settled canon — "satisfied under the participial-predication allowance", "extending the *existing* legal-casuistic protasis carve-out". Neither has a definition, a worked example, or an audit trail. This is the phantom class [`canon-index.md`](../../canon-index.md) tracks, and the failure shape `feedback_canon_citation_requires_verbatim_read` was written for.
+Both are invoked in the grammatical voice of settled canon — "satisfied under the participial-predication allowance", "extending the *existing* legal-casuistic protasis carve-out". Neither has a definition, a worked example, or an audit trail. This is the phantom class [`canon-index.md`](../canon-index.md) tracks, and the failure shape `feedback_canon_citation_requires_verbatim_read` was written for.
 
 It matters because **forward closure is exactly what non-finite material lacks**. A participial phrase is not grammatically complete on its own terms; that is the whole difficulty. Three allowances resolve that difficulty by appeal to a carve-out that does not exist.
 

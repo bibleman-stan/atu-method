@@ -17,8 +17,9 @@ walks used by files nested one deeper (`validators/syntax/check_r2.py`). Guessin
 a uniform depth is the same mistake twice, so this computes the REQUIRED depth
 from each file's own position and compares it to what the file actually does.
 
-    python scripts/check_root_resolution.py readers-gnt
-    python scripts/check_root_resolution.py readers-gnt --fix
+    python 5-machinery/scripts/check_root_resolution.py readers-gnt
+    python 5-machinery/scripts/check_root_resolution.py readers-gnt --fix
+    python 5-machinery/scripts/check_root_resolution.py --calibrate
 """
 
 import argparse

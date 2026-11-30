@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Loop health — mechanical staleness checks across the improvement loops.
+"""Loop health — mechanical staleness checks across the maturation loops.
 
 This is the automation half of the audit tier. The tier as first written was a
 note asking a future session to remember to run something, which is the exact
@@ -7,20 +7,18 @@ failure that lost the memory namespace: the tool existed, no cadence ran it. A
 hook runs this; nobody has to remember.
 
 Every check answers "is a loop still turning?" with a date or a count, never an
-opinion. Fast by design (no repo walks beyond globs) so it can fire at
-SessionStart without being felt.
+opinion. Meant to be quick enough to fire at SessionStart without being felt,
+though it now shells out to check_broken_pointers.py, build_log.py and git.
 
-Checks:
-  1. Retraction->promotion loop  — per reader repo: log present? last entry?
-                                   any DISCIPLINE PROMOTED block ever?
-  2. Validator baselines         — baseline older than the newest corpus/parse
-                                   commit means the gate has stopped controlling.
-  3. Gold yardstick age          — the only outcome instrument; if it is stale,
-                                   no loop can be shown to improve anything.
-  4. File-back loop              — docs/synthesis/ empty means default #5(c) has
-                                   never executed.
-  5. Deferred-queue stalls       — items flagged pending for too long.
-  6. Pointer integrity           — delegates to check_broken_pointers.py.
+Sections, in run order (main()):
+  environment, hook wiring, dormancy, full-audit due, retraction -> promotion,
+  validator baselines, gold yardstick age, evidence pins (m20), file-back
+  (2-evidence/), private/ tracking, deferred queue, current-tasks board,
+  log (derived), lessons <- capture, lessons -> promotion, pointer integrity.
+  Only check_hooks and check_evidence_pins assert their own poles so far.
+
+WRITES: touches `.loop-health-last-run` (the dormancy stamp) and regenerates
+`4-process/log.md` via build_log.py on every run.
 
 Exit code is always 0: this reports, it does not block. Blocking belongs to
 pre-commit gates, which sit next to the corpus they protect.
@@ -367,7 +365,8 @@ DAYS_DUE = 7
 def check_audit_due() -> list:
     """Move-count trigger for the full audit (Stan's call, 2026-08-07).
 
-    Preferred over an out-of-session scheduler. A scheduled task firing into
+    Chosen 2026-08-07 over an out-of-session scheduler (m21 later added a weekly
+    GitHub run, health_ci.py, for the checks that can run off this machine). A scheduled task firing into
     genuine dormancy produces reports nobody reads until someone returns — at
     which point check_dormancy() surfaces the gap anyway. The scheduler buys an
     earlier timestamp, not earlier action. Counting moves instead fires in
@@ -420,7 +419,8 @@ def check_dormancy() -> list:
     This does not fix that. What it does is make the silence VISIBLE at the
     moment it ends: the first session back learns how long nothing was checked,
     which is the signal that was missing in June-July. A true calendar trigger
-    needs an out-of-session scheduler.
+    needs an out-of-session scheduler; health_ci.py on GitHub (m21) is one, but
+    it cannot see this machine's stamp, so dormancy is still measured only here.
     """
     out = []
     now = _dt.datetime.now()
@@ -571,14 +571,12 @@ def check_lessons() -> list:
     age = _days_since(_git(REPO, "log", "-1", "--format=%ad", "--date=short",
                            "--", "4-process/lessons.md"))
     flag = "WARN" if (open_n >= 5 or (age or 0) > 14) else "ok"
-    return [(flag, f"lessons.md: {open_n} captured, 0 promoted"
+    return [(flag, f"lessons.md: {open_n} captured, not yet promoted"
                    f"{f' (oldest touch {age}d ago)' if age is not None else ''}"
                    f"{' — promotion has no trigger; run the audit' if flag == 'WARN' else ''}")]
 
 
 def check_pointers() -> list:
-    # 5-machinery/ is readers-bofm's layout, not this repo's; the path was
-    # copied across and reported "missing" against a script that exists.
     script = REPO / "5-machinery/scripts" / "check_broken_pointers.py"
     if not script.exists():
         return [("WARN", f"{script.relative_to(REPO).as_posix()} missing")]
@@ -742,7 +740,7 @@ def main() -> int:
         return 0
 
     print("=" * 72)
-    print("Loop health — are the improvement loops still turning?")
+    print("Loop health — are the maturation loops still turning?")
     print("=" * 72)
     for title, rows in findings:
         print(f"\n{title}")

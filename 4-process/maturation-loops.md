@@ -7,13 +7,13 @@ cssclasses:
 
 > **Renamed 2026-11-30 from "Improvement Loops" (Stan, decision m12).** *Improvement* implies monotonic accretion; the thesis matures by narrowing, retracting, and letting go. Several loops below are still reported broken — that is maturation, not improvement. Old links resolve through a stub at `4-process/improvement-loops.md`.
 
-> **Plain-language version.** This document asks one question of six different feedback loops: *is it actually running?* A loop here means "we notice a problem → we fix the thing that caused it → the fix makes the next round better." Most of ours are not running. One has never run at all, one runs but files its results in the wrong place, one is overdue by its own rules, and one — the loop that would tell us whether real readers are helped — does not exist. Each section below opens with a plain summary of what the loop is for, whether it works, and what breaks when it doesn't.
+> **Plain-language version.** This document asks one question of six different feedback loops: *is it actually running?* A loop here means "we notice a problem → we fix the thing that caused it → the fix makes the next round better." As of 2026-11-30: the canon-amendment loop runs; the retraction loop has fired once after six months of capture; the file-back loop captures findings but nothing yet consumes them; the audit runs at every session start and partly on a weekly GitHub schedule; the theory loop was redrawn with this repo as the loop-closer; and the loop that would tell us whether real readers are helped has a capture point and nothing more. Each section below opens with a plain summary of what the loop is for, whether it works, and what breaks when it doesn't.
 
-**Summary**: The feedback loops by which this program is supposed to get better at its own work — four internal to this repo, one (loop 5, Stan's framing) spanning wiki → spec → readers → wiki, and one (loop 6) that ought to exist and doesn't — and their actual, unequal states. Only ONE is demonstrably turning: the **canon-amendment loop** (friction → proposal → §7 gate → canon), evidenced in git. The **retraction→promotion loop** is built and stalled: 31 logged retractions across three reader repos, **zero** promotions ever recorded, all logs frozen since 2026-05-17, and no log at this hub at all. The **file-back loop** and the **audit loop** were both closed on paper on 2026-08-06 and have never run. The shape is **additive, not compounding** — closing one rule-class does not make the next cheaper — with one unmeasured channel (cross-corpus porting) that might. Whether any of this measurably improves output is **unmeasured** (see Gap).
+**Summary**: The feedback loops by which this program is supposed to get better at its own work — four internal to this repo, one (loop 5, Stan's framing) spanning wiki → spec → readers → wiki, and one (loop 6) that ought to exist and doesn't — and their actual, unequal states. **Status as of 2026-11-30.** Loop 1 (**canon amendment**) runs, evidenced in git, though its audit gate is self-declared on only 24% of canon-touching commits. Loop 2 (**retraction → promotion**) has **fired once** — *rhetorical-figure smuggling*, promoted as m27 — after six months of capture only. Loop 3 (**file-back**) runs as capture: findings land in `2-evidence/`, but none has yet been carried into a rule. Loop 4 (**audit**) is partial: a weekly GitHub run (m21) covers pointers, the reader sites, readers-bofm's validators and checker calibration, while `loop_health.py`'s own staleness checks still run only at session start. Loop 5 (**theory ↔ experiment**) was redrawn under m12, with atu-method as loop-closer. Loop 6 (**reader experience**) has a capture point and no return edge. The shape is **additive, not compounding** — closing one rule-class does not make the next cheaper — with one unmeasured channel (cross-corpus porting) that might. Whether any of this measurably improves output is **unmeasured** (see Gap).
 
 **Sources**: [`framework.md`](../1-method/framework.md) §7.0–§7.9 (change discipline); [`retraction-log-protocol.md`](retraction-log-protocol.md) (3-recurrence threshold); [`../CLAUDE.md`](../CLAUDE.md) (8 standing defaults, audit tier, file-back); `git log` of this repo (108 commits) and of `readers-bofm` / `readers-gnt` / `readers-tanakh` retraction logs; the 2026-08-06 memory-loss incident recorded in [`../.archive/_WAKEUP-DIRECTIVE-2026-08-06.md`](../.archive/_WAKEUP-DIRECTIVE-2026-08-06.md). Form (per-loop frames, failure branches, explicit Gap-marking) is borrowed from the meta-wiki's `meta-wiki/wiki/compounding-artifact.md` and `meta-wiki/wiki/ops-improvement-loop.md`; the content is not.
 
-**Last updated**: 2026-08-06
+**Last updated**: 2026-11-30
 
 ---
 
@@ -33,17 +33,15 @@ flowchart LR
     C -->|"③ floor rises"| W
     W -->|"④ measure / consult"| EV["2-evidence/<br/>findings + observations"]
     W -.->|"retraction"| L["per-repo logs"]
-    L -.->|"3× threshold<br/>NEVER FIRED"| C
+    L -.->|"3× threshold<br/>fired once (m27)"| C
     EV -.->|"⑤ nothing carries a<br/>finding into a rule"| C
     C -->|"⑥ loop_health<br/>every session"| A["lint result"]
-    A -.->|"hostile half<br/>never run"| C
+    A -.->|"hostile half<br/>run 2026-11-30"| C
     linkStyle 0,1,2,3,7 stroke:#26A69A,stroke-width:2px
     linkStyle 4,5,6,8 stroke:#E57373,stroke-width:2px
 ```
 
-Colour key — **teal** runs; **red** is built and not turning. Edges ① ② ③ are the canon-amendment loop, the only one with a track record, though ② is self-declared on just 24% of canon-touching commits. ④ now runs: `2-evidence/` received its first file-backs on 2026-08-07. ⑤ is the break Stan identified — a measurement sitting in evidence never becomes a rule proposal, and nothing carries it. ⑥ runs mechanically at every session start; the hostile half of the audit has still never been performed.
-
-Colour key — **teal**: the one loop that demonstrably turns; **red**: the built-but-stalled retraction loop; **grey dashed**: the two loops adopted 2026-08-06 that have never executed a cycle.
+Colour key — **teal** runs; **red** is built and not turning. Edges ① ② ③ are the canon-amendment loop, the only one with a track record, though ② is self-declared on just 24% of canon-touching commits. ④ now runs: `2-evidence/` received its first file-backs on 2026-08-07. ⑤ is the break Stan identified — a measurement sitting in evidence never becomes a rule proposal, and nothing carries it. ⑥ runs mechanically at every session start, and in part weekly on GitHub (m21); the hostile half ran once, in the 2026-11-30 full audit. The retraction edge fired once (m27); one firing is not yet a track record, so it stays red.
 
 ```
                   ┌────────── ③ floor rises ↑ ──────────┐
@@ -54,13 +52,13 @@ Colour key — **teal**: the one loop that demonstrably turns; **red**: the buil
    └────┬─────┘                                    ▲    ▲     ▲
         ┊ retraction                               ┊    ┊     ┊
         ▼                                          ┊    ┊     ┊
-   [per-repo logs] ┄ 3× threshold: NEVER FIRED ┄┄┄┄┘    ┊     ┊
-   31 entries, 0 promotions, frozen 2026-05-17          ┊     ┊
+   [per-repo logs] ┄ 3× threshold: FIRED ONCE ┄┄┄┄┄┘    ┊     ┊
+   1 promotion (m27, 2026-11-30)                        ┊     ┊
                                                         ┊     ┊
    [2-evidence/]  ── ④ file-back RUNS (2 entries, 2026-08-07) ──┘     ┊
         ┊ ⑤ but nothing carries a finding into a rule proposal       ┊
    [loop_health] ── ⑥ mechanical lint every session ────────────────┘
-                    hostile half still never run
+                    hostile half run 2026-11-30
 ```
 
 ## Loop 1 — Canon amendment (RUNS, but the evidence is weaker than first claimed)
@@ -142,6 +140,8 @@ flowchart LR
 | `whole-framework supersession` | **1** (one canon rewrite, logged in 3 repos) | no |
 | `"more elaboration assumed = more quality"` | **1** (one retraction, logged in 3 repos) | no |
 
+*Superseded by the 2026-08-12 recount and by the deduplicating counter (`5-machinery/scripts/retraction_threshold.py`, m10): `rhetorical-figure smuggling` reaches 3 (promoted as m27); `new-rule reflex` counts 2, plus 1 more logged under the longer name `new-rule reflex over uniform-application`, which the counter does not merge. Whether those are one sub-pattern has not been ruled.*
+
 **Two sub-patterns have crossed the three-strike threshold and not one promotion fired.** The taxonomy is not the bug — the threshold is reachable, was reached, and nobody evaluated it.
 
 **Corrected 2026-08-07 (same day, before acting).** The first count here said *four*, from grepping sub-pattern strings and pooling across repos as the protocol permits. Extracting the actual `Sub-pattern:` fields showed two of those four were **one event logged three times**: all three `whole-framework supersession` entries share a date and title and cite the *same* atu-method commits (`f6e834a`, `82e20b8`), differing only in which repo's CLAUDE.md was trimmed.
@@ -150,7 +150,7 @@ flowchart LR
 
 Nothing in the repo records a decision to stop; the logs simply stop on the day all three were last touched.
 
-## Loop 3 — Consult → file-back (ADOPTED 2026-08-06, NEVER RUN)
+## Loop 3 — Consult → file-back (RUNS — capture only; nothing consumes what it files)
 
 ```mermaid
 %%{init: {"flowchart": {"useMaxWidth": true}} }%%
@@ -177,7 +177,7 @@ flowchart LR
 
 **What is still open is the same edge Loop 5 is missing:** a filed answer is durable, but nothing consumes it. Neither entry has produced a rule proposal. Capture works; integration does not.
 
-## Loop 4 — Audit (PARTIALLY IMPLEMENTED — session-triggered; the calendar trigger is still absent)
+## Loop 4 — Audit (PARTIAL — a weekly GitHub run covers pointers, sites, bofm validators and checker calibration; loop_health's own checks are still session-triggered)
 
 > **In plain terms.** Something should check periodically that the machinery still works, *especially when nobody is using it*. We built the checker and wired it to run whenever a session starts. That is useful, but it is not what this loop needs: a session-start check can only fire when someone is already working, and the failure it exists to catch happens when nobody is.
 
@@ -216,7 +216,9 @@ So the honest status is *partially implemented*. What exists:
 
 What is still missing: an **out-of-session scheduler** (Windows Task Scheduler or equivalent) that fires into silence and leaves its report where the next session reads it. Until that exists, this loop degrades from "periodic audit" to "audit at the end of a dormancy," which is better than nothing and is not what the loop claims.
 
-**Second dormancy, 2026-08-13 → 2026-11-30 (108 days) — the prediction held, and a new failure class appeared.** The dormancy stamp worked exactly as designed: the first session back opened on *"108 days since the last loop-health run."* And the audit itself ran **zero** times in those 108 days, as this section predicted. Nothing new there. What *is* new: **the audit machinery depends on its environment, and when the environment broke, the checks went quiet instead of failing.** The laptop was freshly installed on 2026-08-16. Git disappeared from PATH, so every `_git()` call returned an empty string and `loop_health.py` printed `"never committed yet"`, `"last touched unknown"`, `"full audit never recorded"` — the first re-orientation relayed some of those as findings before the cause was found. Separately, `check_baselines()` had been printing **nothing at all** since the 2026-08-08 reorg moved `validators/` to `5-machinery/validators/`: a silent zero, read as "nothing to report." Both fixed 2026-11-30: an `environment` section now runs first and **FAILs** when git is missing, a `private/` junction is empty, or `atu_method` is not importable (both poles calibrated: normal run → ok; git stripped from PATH → FAIL), and baselines are looked for in both homes. **Lesson for this loop:** a checker that cannot run must say so; an empty answer from a dead probe is indistinguishable from a clean bill of health. Status unchanged — still *partially implemented*; the scheduler is still absent.
+**Second dormancy, 2026-08-13 → 2026-11-30 (108 days) — the prediction held, and a new failure class appeared.** The dormancy stamp worked exactly as designed: the first session back opened on *"108 days since the last loop-health run."* And the audit itself ran **zero** times in those 108 days, as this section predicted. Nothing new there. What *is* new: **the audit machinery depends on its environment, and when the environment broke, the checks went quiet instead of failing.** The laptop was freshly installed on 2026-08-16. Git disappeared from PATH, so every `_git()` call returned an empty string and `loop_health.py` printed `"never committed yet"`, `"last touched unknown"`, `"full audit never recorded"` — the first re-orientation relayed some of those as findings before the cause was found. Separately, `check_baselines()` had been printing **nothing at all** since the 2026-08-08 reorg moved `validators/` to `5-machinery/validators/`: a silent zero, read as "nothing to report." Both fixed 2026-11-30: an `environment` section now runs first and **FAILs** when git is missing, a `private/` junction is empty, or `atu_method` is not importable (both poles calibrated: normal run → ok; git stripped from PATH → FAIL), and baselines are looked for in both homes. **Lesson for this loop:** a checker that cannot run must say so; an empty answer from a dead probe is indistinguishable from a clean bill of health. Status at that point unchanged — still *partially implemented*; the scheduler arrived later the same day (below).
+
+**Update 2026-11-30 (m21) — a scheduler now exists, and it covers only part of this loop.** `.github/workflows/health.yml` runs `health_ci.py` weekly, on every push to atu-method and on demand, and emails Stan on any failure not already waived: pointer integrity across the hub and the reader orientation files, the five reader sites, readers-bofm's validators against their baseline, the calibration of every registered checker, and every guard's self-test. It does **not** run `loop_health.py`, which reads machine-local state (the `private/` junctions, the installed hooks, the dormancy stamp) and stays session-triggered through the restored SessionStart hook (m18). So the dormancy, retraction-log, baseline-age, yardstick-age and audit-due checks still have no out-of-session trigger.
 
 ## Loop 5 — Theory ↔ experiment (REDRAWN 2026-11-30, decision m12 — atu-method is the loop-closer)
 
@@ -325,7 +327,7 @@ flowchart LR
 
 **Status update 2026-08-07 — capture edge OPENED.** [`../2-evidence/reader-observations.md`](../2-evidence/reader-observations.md) now exists and holds the first two entries, both Stan's: long AICTP passages reading as wrong, and 1 Ne 3:4 wanting a break at each predication. Four instruments that do not read — Skousen, cross-corpus words-per-line, Marschall's bands, our own Hebrew Isaiah — agree in direction with the one that does. The **return edge is still open**: nothing converts a cluster of observations into a rule proposal, and nothing measures whether a change improved the reading. That is the same shape Loop 5 was in before its first cycle.
 
-**Why it still counts as the loop whose absence costs most.** The substrate loop (Gap 3 below) governs how good the parse *can* be; this one governs whether the product is doing its job. Building it need not be elaborate — a durable place to record reader-side observations against verse references, so that n=1 can become n=many, would be a start and does not exist today.
+**Why it still counts as the loop whose absence costs most.** The substrate loop (Gap 3 below) governs how good the parse *can* be; this one governs whether the product is doing its job. Building it need not be elaborate. The capture point now exists (`reader-observations.md`, above); what is missing is the return edge — something that turns a cluster of observations into a rule proposal and measures whether the change helped.
 
 ## The shape — additive, with one unmeasured channel
 
@@ -337,7 +339,7 @@ One channel might genuinely compound, and it is named here precisely so it is no
 
 **Gap 1 — no instrument for "does this improve output."** No metric here connects loop activity to segmentation quality. The one real yardstick that exists (`bofm-atu-gold-yardstick.json`, 33 stratified verses, F1 ≈ 0.67 at 2026-05-28) measures the *product*, not the loops, and has not been re-run since. Nothing in this repo would currently detect a loop that ran faithfully and produced no improvement.
 
-**Gap 2 — three of four loops have no track record at all.** Loops 3 and 4 are one day old; loop 2 has a track record and it is a record of not running. Only loop 1 has evidence of turning, and even there the evidence is *procedural* (audit declarations present in commits), not *outcome* evidence.
+**Gap 2 — the track records are thin.** As of 2026-11-30: loop 2 has fired once (m27) after six months of capture; loop 3 has filed findings since August, and the edge that would turn one into a rule (Loop 5 edge f) got an owner only on 2026-11-30 (m12); loop 4's weekly GitHub run is days old. Only loop 1 has evidence of turning, and even there the evidence is *procedural* (audit declarations present in commits), not *outcome* evidence.
 
 **Gap 3 — two loops are missing, not "maybe one."** The original text hedged that a substrate loop "may be the most important missing loop." That undersold it twice over.
 
@@ -351,10 +353,11 @@ And there is **no reader loop** — now written up as loop 6 above, because a mi
 
 **Every audit revises this file** (Stan, 2026-08-07). An audit that finds a loop weaker, stronger, or differently-shaped than recorded here, and leaves this file unchanged, has produced a private observation rather than a correction — and the next reader inherits the stale status. Statuses move in both directions: on 2026-08-07 Loop 5 was upgraded after completing its first cycle while Loops 1 and 4 were downgraded on the same pass.
 
-The mechanical trigger for the next audit is a **move count**, not a calendar: `loop_health.py` reports the audit due after 20 commits across the tracked repos or 7 days, whichever comes first, and the audit records its own mark. That choice is deliberate — a scheduler firing into genuine dormancy produces reports nobody reads until someone returns, at which point the dormancy check surfaces the gap anyway. It buys an earlier timestamp, not earlier action.
+The mechanical trigger for the next audit is a **move count**, not a calendar: `loop_health.py` reports the audit due after 20 commits across the tracked repos or 7 days, whichever comes first, and the audit records its own mark. That choice is deliberate — a scheduler firing into genuine dormancy produces reports nobody reads until someone returns, at which point the dormancy check surfaces the gap anyway. It buys an earlier timestamp, not earlier action. *(2026-11-30: m21 added a weekly GitHub run alongside the move count. It emails Stan on a new failure, which answers "reports nobody reads" for the checks it covers; see Loop 4.)*
 
 ## History
 
+- [2026-11-30, docs review] **Current-state pass.** A read-only review of `4-process/` and `5-machinery/` found the Summary, the diagrams, the Loop 3 and Loop 4 headings and Gap 2 still describing the August state; the day's upgrades had gone only into History. Rewritten to the current statuses. Loop 4's heading now says what the GitHub schedule covers and what it does not (`loop_health.py` does not run there). The Loop 2 table carries a footnote with the deduplicated counts. No status was upgraded or downgraded by this pass.
 - [2026-11-30, m12] **Renamed Improvement → Maturation Loops; Loop 5 redrawn.** The wiki's findings→theory edge is removed (the wiki is write-protected from the field); atu-method recorded as loop-closer (edge f: findings → rule proposals / m22 cases); a Stan-gated `raw/`-graduation edge (g) added; the re-adjudication obligation added — and flagged as due now, because m14 (b) moved the thesis lens. F-001 received into `2-evidence/` as a pinned pointer.
 - [2026-11-30, later] **Loop 2 upgraded: fired once.** The m16 sitting put the four open lessons and the one due retraction sub-pattern to Stan as yes/no items; he promoted *rhetorical-figure smuggling* (m27, narrowed to "cues activate, grammar licenses"), promoted two lessons (m23 into CLAUDE.md #6; m25 as a mechanism in the health run), fixed one (m26) and retired one (m24). Evidence the bottleneck was ratification, not detection: every item had been flagged by `loop_health` since August. **Loop 4 upgraded in part:** the out-of-session scheduler now exists — `.github/workflows/health.yml` (m21) runs weekly on GitHub and emails on failure; the SessionStart hook was restored (m18).
 - [2026-11-30] First full audit after a 108-day dormancy (`atu-audit-tier`). **Loop 4:** status unchanged (partially implemented); added the environment-dependence finding above and the `check_environment()` + `check_baselines()` repairs to `loop_health.py`. **Loop 2:** unchanged — still stalled, 0 promotions in any repo, retraction logs last touched 2026-08-10/11; the one sub-pattern the 2026-08-12 recount found due (`rhetorical-figure smuggling`) counts *breath-tests retired* among its three strikes, which now collides with Stan's 2026-11-30 breath-criterion proposal — surfaced in `Pending-Decisions.md`, not decided here. **Loop 6:** unchanged, still missing. **Mechanical lint:** 0 broken anchors, 62 broken doc paths (baseline 61), 4 broken wikilinks — stable; most unresolved targets are pages in sibling wiki repos this hub cannot see. **Indexes:** two memories existed unindexed (`feedback_skills_live_in_the_project.md`, `feedback_walkthroughs_are_one_step_at_a_time.md`) — indexed. **Pending-Decisions:** every entry >3 months old and none ever closed. Converted the same day to Stan's `readers-bofm` convention — open-only queue with permanent IDs (`m`-prefix), closed decisions to a new `Decision-Log.md`: eight closed (m1–m8, each verified against files), seven open (m9–m15, two of them decisions that had existed only in chat). **CLAUDE.md:** 20,150 bytes / 134 lines (first recorded here as 90 — that count skipped blank lines; corrected by the same day's inventory agent) — inside the ~150–200-line budget; no byte budget is defined, so the byte check cannot be scored. **The SessionStart hook is gone:** the 2026-08-16 reinstall rebuilt `~/.claude/settings.json` without the `loop_health.py --brief` registration, so this loop currently has *no* automatic trigger at all — it runs only by hand. Restoring it was blocked by the permission system (a user-level settings edit); it is Stan's to restore.
@@ -367,6 +370,6 @@ The mechanical trigger for the next audit is a **move count**, not a calendar: `
 ## Related
 
 - [`framework.md`](../1-method/framework.md) §7 — the change discipline loop 1 runs on
-- [`retraction-log-protocol.md`](retraction-log-protocol.md) — the mechanism loop 2 stalled on
+- [`retraction-log-protocol.md`](retraction-log-protocol.md) — the mechanism loop 2 runs on (fired once, m27)
 - [`../CLAUDE.md`](../CLAUDE.md) — audit tier (loop 4) and standing default #5c (loop 3)
 - [`substrate.md`](../3-implementation/substrate.md) — the substrate ceiling named in Gap 3

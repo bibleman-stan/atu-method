@@ -1,5 +1,5 @@
 ---
-status: DRAFT — for Stan's review. Nothing here is applied.
+status: RECORD — both promotions denied (m3); the protocol amendment adopted as m10; a narrowed form of Promotion 1 promoted as m27 (2026-11-30).
 ---
 
 # Draft promotions — the retraction loop's first firing

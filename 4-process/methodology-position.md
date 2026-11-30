@@ -13,7 +13,7 @@ This document specifies the relationship between the ATU apparatus and adjacent 
 - Where the apparatus's output diverges from LDHB, the divergence is either:
   - **Methodological** — the apparatus chooses a different granularity than LDHB intentionally (e.g., absorbing speech-margin + vocative into one ATU where LDHB tags two SENTENCEs)
   - **Architectural** — a known gap ([`framework.md` §6](<../1-method/framework.md#§6 Known gaps>)) that future v2 LLM adjudication or editorial review handles
-  - **Calibration** — LDHB surfaces a case the apparatus had missed, and the apparatus is refined (e.g., B8 hineh-presentative + ZQt0 attribute was added after LDHB tagging revealed the pattern)
+  - **Calibration** — LDHB surfaces a case the apparatus had missed, and the apparatus is refined (e.g., B8 — a הנה/והנה nominal clause followed by a clause of BHSA type `ZQt0` — was added after LDHB tagging revealed the pattern)
 
 ## Why this position
 
@@ -39,11 +39,11 @@ Three program-level framing decisions (made 2026-05-24; recorded canonically in 
 
 - **Validation comparisons** in the pilot (`v3_three_way_compare.py`): pipeline / cold-eye / LDHB three-way.
 - **Calibration during rule development**: when a chapter's pipeline output diverged from LDHB, the divergence was investigated and either (a) a new binding rule was added that traces to the bidirectional test, or (b) the divergence was documented as a known methodological choice.
-- **Methodology-paper citations**: the apparatus may cite van der Merwe / Bailey / Westbury as influences and as calibration witnesses, without depending on LDHB at runtime.
+- **Methodology-paper citations**: the apparatus may cite Runge / Westbury (LDHB's editors) / van der Merwe / Bailey as influences and as calibration witnesses, without depending on LDHB at runtime.
 
 ## Where LDHB is NOT used
 
-- **Runtime pipeline input**: no LDHB markup is read by `v1_extract_clauses.py`, `v1_5_apply_bindings.py`, `v2_llm_atu_judgments.py`, or downstream rendering.
+- **Runtime pipeline input**: no LDHB markup is read by the pilot pipeline (`readers-tanakh/2-evidence/atu-pilot-mechanical-first/`): `v1_extract_clauses.py`, `v1_5_apply_bindings.py`, `v2_llm_atu_judgments.py`, or downstream rendering.
 - **Distributed apparatus output**: the apparatus's `data/text-files/v2/` output is ATU-segmented text, not LDHB tags.
 
 ## Granularity relationship
@@ -66,12 +66,13 @@ If at some future point the apparatus is to be distributed AS a Lexham-derivativ
 
 ## Citations
 
-- Christo van der Merwe (ed.), *Lexham Hebrew-English Interlinear Bible* (Bellingham, WA: Lexham Press, 2004) — discourse-tagged Hebrew Bible.
-- Steven E. Runge, *Discourse Grammar of the Greek New Testament* (Bellingham, WA: Lexham Press, 2010).
+- Steven E. Runge and Joshua R. Westbury, eds., *The Lexham Discourse Hebrew Bible* (Bellingham, WA: Lexham Press, 2012) — discourse-tagged Hebrew Bible (LDHB). *(Corrected 2026-11-30: this line previously cited van der Merwe's 2004 Lexham Hebrew-English Interlinear, a different and non-discourse-tagged work.)*
+- Steven E. Runge, *The Lexham Discourse Greek New Testament* (Bellingham, WA: Lexham Press, 2008) — discourse-tagged Greek NT (LDGNT).
+- Steven E. Runge, *Discourse Grammar of the Greek New Testament: A Practical Introduction for Teaching and Exegesis*, Lexham Bible Reference Series (Peabody, MA: Hendrickson, 2010; Logos edition, Bellingham, WA: Lexham Press, 2010).
 - van der Merwe, Naudé & Kroeze, *A Biblical Hebrew Reference Grammar* (2nd ed., Bloomsbury 2017) — discourse-linguistic Hebrew reference; same author school as LDHB.
-- Niccacci, *The Syntax of the Verb in Classical Hebrew Prose* — textlinguistic theory of Hebrew verbs; cited as influence on the wayhi macrosyntactic-frame rule (B5).
+- Alviero Niccacci, *The Syntax of the Verb in Classical Hebrew Prose*, trans. W. G. E. Watson, JSOTSup 86 (Sheffield: JSOT Press, 1990) — textlinguistic theory of Hebrew verbs; cited as influence on the wayhi macrosyntactic-frame rule (B5).
 - Korpel, Marjo C.A., and Josef M. Oesch, eds., *Delimitation Criticism: A New Tool in Biblical Scholarship* (Pericope series; Assen: Van Gorcum / Leiden: Brill, 2000–) — the founding field this program generalizes (forward/prescriptive/cross-corpus).
 - Langacker, Ronald W., *Foundations of Cognitive Grammar* (Stanford UP, 1987/1991) and "Discourse in Cognitive Grammar," *Cognitive Linguistics* 12 (2001) — primary grounding for the conceptual unit (conceptualization).
-- Givón, T., *Topic Continuity in Discourse* (Benjamins, 1983) — co-anchor (information flow, topic continuity).
+- Givón, T., ed., *Topic Continuity in Discourse: A Quantitative Cross-Language Study*, Typological Studies in Language 3 (Amsterdam: John Benjamins, 1983) — co-anchor (information flow, topic continuity).
 
 These references are consulted as scholarship, not embedded in the pipeline.

@@ -23,7 +23,8 @@ vault file is classified against the CURRENT repo file (working tree):
 
 Brackets alone cannot identify Stan's notes — repo text already contains 168
 `[OURS]`/`[UNPROVEN]`/`[MECHANICAL]`-style labels — so a note is defined as
-text present in the vault and absent from the repo, with no lowercase letters.
+text present in the vault and absent from the repo that is mostly upper-case
+(>=80% of its letters; see mostly_caps).
 
     python sync_vault.py              # check everything, change nothing
     python sync_vault.py --refresh    # copy repo -> vault ONLY for STALE files without notes
@@ -161,6 +162,9 @@ def scan():
 
 
 def calibrate() -> bool:
+    if not shutil.which("git"):
+        print("MISCALIBRATED: git is not on PATH, so the calibration cannot build its test repo")
+        return False
     ok = True
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)

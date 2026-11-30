@@ -72,7 +72,12 @@ def parse(repo: str):
         # "rhetorical-figure smuggling" and "rhetorical-figure smuggling
         # (treating a rhetorical pattern...)" count as two different sub-patterns
         # and the tally reports 0 at threshold. With it, they are one pattern at
-        # 3. Same for "new-rule reflex". The glosses are commentary, not
+        # 3. It does NOT merge different names: "new-rule reflex" (2) and
+        # "new-rule reflex over uniform-application" (1) stay separate, as do
+        # "grammatical-pattern-as-rule-source" and "... compression". Whether
+        # those are one sub-pattern is a judgment, not normalisation. (Corrected
+        # 2026-11-30; this comment used to claim new-rule reflex merged to 3.)
+        # The glosses are commentary, not
         # identity, so they are stripped -- but a reader should know the count is
         # sensitive to this and check the names below before trusting a promotion.
         sub = re.split(r"\s+—\s+", sub)[0].strip()

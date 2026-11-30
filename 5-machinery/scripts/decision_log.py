@@ -19,8 +19,10 @@ question is settled:
   1. REPRODUCIBILITY GATE — "can we still produce what we ship?" One integer per
      corpus that should be zero. The migration audit found 789 divergent lines
      in BoFM this way; Alma and Words of Mormon are clean because they are the
-     only books regenerated since 2026-06-03.
-  2. LOG (component 9) — append-only JSONL, so history is never rewritten and a
+     only books regenerated since 2026-06-03. The first real run (2026-11-30,
+     Decision-Log m7) measured 437 of 6,604 verses.
+  2. LOG (component 9) — append-only JSONL at 2-evidence/decision-log.jsonl,
+     written ONLY with --record (otherwise findings are printed, not kept), so history is never rewritten and a
      later run can be scoped to what changed.
   3. SEED OF CASES (component 4) — every row lands `status: unreviewed`. It
      carries the WHAT (verdict pending) even though the WHY of past adjudications
@@ -39,7 +41,7 @@ them. If they fail, the tool refuses to report.
 
     python 5-machinery/scripts/decision_log.py --calibrate
     python 5-machinery/scripts/decision_log.py --corpus bofm --against <regenerated-dir>
-    python 5-machinery/scripts/decision_log.py --corpus bofm --regenerate
+    python 5-machinery/scripts/decision_log.py --corpus bofm --regenerate [--record]
     python 5-machinery/scripts/decision_log.py --report
 """
 

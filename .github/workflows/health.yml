@@ -1,6 +1,6 @@
 name: Health
 
-# The scheduled health run (Pending-Decisions m21, with m25 built in).
+# The scheduled health run (Decision-Log m21, with m25 built in).
 # Report-only: it never blocks a deploy. A failed run emails Stan, so a finding
 # reaches him while nobody is working. It fails only on something NEW — every
 # known failure is dated and explained in 5-machinery/health-waivers.json.

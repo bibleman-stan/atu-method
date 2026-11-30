@@ -7,7 +7,7 @@ cssclasses:
 
 > **Plain-language version.** Today you talk to three or four Claudes and carry messages between them. This document draws what happens if you talk to only two — the theory vault and this one — and the reader repos stop being conversation partners and become machines that this one drives. For each loop it says how it would work, what gets weaker, how to hold that weakness down, and what is simply lost.
 
-**Status: PROPOSAL.** Nothing here is adopted. Drawn 2026-08-08 at Stan's request after he named the real defect: *"you are, in effect, making me the messenger boy."*
+**Status: PROPOSAL.** Nothing here is adopted *as a whole*. *(2026-11-30: two parts were since adopted separately — atu-method as loop-closer (m12) and distinct-event counting of retractions (m10).)* Drawn 2026-08-08 at Stan's request after he named the real defect: *"you are, in effect, making me the messenger boy."*
 
 ---
 
@@ -149,6 +149,6 @@ If the gates thin along with everything else, the model has one node writing the
 
 ## Related
 
-- [`improvement-loops.md`](improvement-loops.md) — the current six loops and their measured status
+- [`maturation-loops.md`](maturation-loops.md) — the current six loops and their measured status
 - [`../Pending-Decisions.md`](../Pending-Decisions.md) — the cross-repo design this depends on
-- [`01-pipeline-and-gates`](../2-evidence/deployment-status.md) — gate inventory lives with each reader
+- [`deployment-status.md`](../2-evidence/deployment-status.md) — gate inventory lives with each reader

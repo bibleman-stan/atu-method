@@ -7,7 +7,7 @@ Target shape, agreed 2026-08-09:
     2-evidence/   measurements, findings, draft corpora
     3-project/    deployment status, build plans, inventories
     4-process/    loops, protocols, retraction-log
-    5-machinery/  5-machinery/scripts, validators, 5-machinery/tests
+    5-machinery/  scripts, validators, tests
     private/      gitignored — substrate, licensed sources
     books/ data/ index.html sw.js CNAME   ← the SERVED SITE, deliberately unnumbered
 
@@ -16,7 +16,7 @@ site files must stay where they are. Numbering them would break four live
 domains.
 
 WHY A SCRIPT AND NOT git mv BY HAND: the moves are the easy part. The cascade is
-the path references — 12 tracked files in readers-vulgate alone name `5-machinery/scripts/`
+the path references — 12 tracked files in readers-vulgate alone name `scripts/`
 or `research/`. Hand-moving produced 103 dangling citations the last time this
 was attempted repo-wide, so every run repoints references and then VERIFIES no
 old path survives.

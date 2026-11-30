@@ -13,7 +13,8 @@ regenerable, which is the property the hand-written one never had.
 Operation type comes from the commit-subject prefix, which is already how the
 messages are written (`fix:`, `check:`, `evidence:` …). Unmapped prefixes pass
 through as themselves rather than being forced into a bucket — an honest
-"unknown" beats a wrong classification.
+"unknown" beats a wrong classification. Commits with no prefix render as `—`.
+Only the most recent 80 commits are listed (commits(limit=80)).
 
 Called by loop_health.py, which runs from the SessionStart hook. No new hook,
 no new thing to remember.
@@ -70,8 +71,8 @@ records what happened, so a log that reads from git cannot fall behind. The
 operation type comes from the commit-subject prefix; unmapped prefixes pass
 through as themselves rather than being guessed at.
 
-Distinct from its two neighbours: `2-evidence/approval-log.jsonl` records what
-the **system** decided, `4-process/lessons.md` records **corrections** awaiting
+Distinct from its two neighbours: `2-evidence/decision-log.jsonl` records where
+the deployed text diverges from what the code now produces, `4-process/lessons.md` records **corrections** awaiting
 promotion. This records what **we did**.
 
 ---

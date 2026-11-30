@@ -82,6 +82,7 @@ Procedure invoked *sometimes* lives in `./.claude/skills/<name>/SKILL.md` **insi
 | `atu-compaction-resume` | "This session is being continued…", `isCompactSummary: true`, degraded context, or "continue \<named arc\>". Read the JSONL, re-enumerate from git, don't re-litigate settled decisions. |
 | `jsonl` | "JSONL: \<workspace\>" — read back another workspace's recent session verbatim. |
 | `repoint-paths-safely` | Any path change: moving a doc, renaming a folder, relocating canon. |
+| `colometry-board` | "Add this to the board", "update the board", "what's on the board" — any request to track work in the GitHub Project. |
 
 ---
 

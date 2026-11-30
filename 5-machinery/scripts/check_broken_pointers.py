@@ -5,9 +5,11 @@
 # (private/01-method/, handoffs/, REPO_ROOT=parents[2]) to this hub. Original
 # recovered text is in git history at commit 3920810.
 """
-Detect broken pointers in atu-method canon, memories, scholarship, and CLAUDE.md.
+Detect broken pointers in atu-method canon, memories, scholarship and CLAUDE.md,
+plus each reader repo's orientation files (CLAUDE.md, 3-project/00-index.md;
+m17) — that reader pass asserts its own poles and refuses to report on failure.
 
-Two failure classes, both of which have actually bitten this repo:
+Three failure classes, all of which have actually bitten this repo:
 
   1. BROKEN PATH — a cited file that does not exist. Origin: the 2026-04-27
      detritus audit found ~12 references to `10-colometry.md` after the
@@ -40,6 +42,7 @@ Exit code: 0 clean, 1 if anything is broken.
 Usage:
     python 5-machinery/scripts/check_broken_pointers.py
     python 5-machinery/scripts/check_broken_pointers.py --verbose
+    python 5-machinery/scripts/check_broken_pointers.py --json OUT   # also WRITES OUT
 """
 
 import argparse

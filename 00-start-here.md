@@ -55,7 +55,7 @@ Findings live here, filed in the same turn they are produced (standing default #
 
 ## 4-process — how the work governs itself
 
-- [[4-process/maturation-loops.md|maturation-loops.md]] — **the six loops and their measured status.** Four of six are reported broken. Read this before proposing process changes.
+- [[4-process/maturation-loops.md|maturation-loops.md]] — **the six loops and their measured status.** Loop 1 runs; Loop 2 has fired once (m27); Loop 3 captures but nothing yet consumes it; Loop 4 is partial; Loop 5 was redrawn (m12); Loop 6 has a capture point only. Read this before proposing process changes.
 - [[4-process/collapsed-maturation-loops.md|collapsed-maturation-loops.md]] — **PROPOSAL.** What the topology looks like with two conversation partners instead of four, drawn loop by loop with what is lost and how to hold it down.
 - [[4-process/retraction-log-protocol.md|retraction-log-protocol.md]] — per-repo retraction-log spec: format, the 3-strike promotion threshold, what counts as a retraction.
 - [[4-process/draft-promotions-2026-08-07.md|draft-promotions-2026-08-07.md]] — the two drafted promotions (**both denied**), the corrected count, and the protocol defect that fell out of it.
@@ -77,11 +77,12 @@ Scripts live in [`5-machinery/scripts/`](5-machinery/scripts/). The ones that ma
 
 | Script | What it does |
 |---|---|
-| `loop_health.py` | Mechanical staleness check across every loop; warns, never blocks. Meant to run on session start via a user-level `SessionStart` hook — **not registered on this machine since the 2026-08-16 reinstall** (verified 2026-11-30); run it by hand until restored. |
+| `loop_health.py` | Mechanical staleness check across every loop; warns, never blocks. Runs at every session start through a user-level `SessionStart` hook (restored 2026-11-30, m18), and rewrites `4-process/log.md` as it does. Machine-local, so the weekly GitHub run does not run it. |
+| `health_ci.py` | The weekly GitHub health run (m21): checker calibration and guard self-tests, pointers, the five reader sites, readers-bofm's validators. Fails only on something not already listed in `5-machinery/health-waivers.json`, and emails Stan when it does. |
 | `check_broken_pointers.py` | Pointer integrity — broken doc paths, broken anchors, broken wikilinks. |
 | `add_wikilinks.py` | Turns unlinked `doc.md §N` mentions into clickable wikilinks. Idempotent; dry-run by default. |
 
-Skills live in [`.claude/skills/`](.claude/skills/) — `atu-audit-tier`, `atu-compaction-resume`, `jsonl`. **Project skills belong in this folder**, never the global bucket, so they travel with the repo.
+Skills live in [`.claude/skills/`](.claude/skills/) — `atu-audit-tier`, `atu-compaction-resume`, `colometry-board`, `jsonl`, `repoint-paths-safely`. **Project skills belong in this folder**, never the global bucket, so they travel with the repo.
 
 ---
 

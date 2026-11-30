@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Turn plain-text canon cross-references into clickable markdown links.
 
+RETIRED 2026-11-30: DOCS points at docs/, which the 2026-08-07 reorganisation
+split into the tier folders, so --apply had silently processed nothing since.
+Superseded by add_wikilinks.py. main() now refuses to run instead of no-opping.
+
 Navigation-only transform: display text is preserved VERBATIM, only wrapped in a
 link. No citation is ever repointed — an unresolvable section-ID is REPORTED, not
 guessed at (silent repointing is the failure mode the canon-xref arc exists to fix).
@@ -110,6 +114,10 @@ def in_protected(start: int, end: int, spans: list) -> bool:
 
 
 def main() -> int:
+    if not DOCS.is_dir():
+        print(f"RETIRED: {DOCS} does not exist (docs/ was split into the tier folders "
+              "on 2026-08-07). Use add_wikilinks.py.")
+        return 1
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--anchor-style", choices=["obsidian", "github", "none"],

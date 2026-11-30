@@ -9,11 +9,23 @@ records what happened, so a log that reads from git cannot fall behind. The
 operation type comes from the commit-subject prefix; unmapped prefixes pass
 through as themselves rather than being guessed at.
 
-Distinct from its two neighbours: `2-evidence/approval-log.jsonl` records what
-the **system** decided, `4-process/lessons.md` records **corrections** awaiting
+Distinct from its two neighbours: `2-evidence/decision-log.jsonl` records where
+the deployed text diverges from what the code now produces, `4-process/lessons.md` records **corrections** awaiting
 promotion. This records what **we did**.
 
 ---
+
+## [2026-11-30] lessons | a stated blocker is a claim - test it before scheduling around it
+
+`3c793d3`
+
+## [2026-11-30] — | health waivers: re-key the known _LOOP-AUDIT pointer to maturation-loops.md (m12 rename); drop 5 waivers whose pointers are now fixed
+
+`5b754fb`
+
+## [2026-11-30] — | m10 + m12 carried out; m11 deferred until a bofm regeneration runs through the new machinery
+
+`b66c4d9`
 
 ## [2026-11-30] — | revert the m10 closure: the protocol edit it depended on was denied (Stan ruled m9, not m10), and the previous commit message wrongly said the protocol had been changed. m10 is open again, unchanged.
 
@@ -322,15 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-09] propose | name the board colometry-project — and what that fixes
 
 `9bad956`
-
-## [2026-08-09] schema | the retraction->promotion loop fires for the first time in the program
-
-`a487b2b`
-
-## [2026-08-09] build | collapse eight hiding places into one list
-
-`e2c6cc7`
-
-## [2026-08-09] fix | staleness check was calibrated to nothing — drift, not days
-
-`9eeebcc`

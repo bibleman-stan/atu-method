@@ -5,7 +5,7 @@ happen; **only a periodic audit promotes one into [[CLAUDE.md]] or a guard, and 
 Stan ratifies.** That promotion step is the bearing — without it this file becomes
 worry-beads, which is the documented failure mode of exactly this pattern.
 
-Promoted entries move to [[CLAUDE.md]] or `5-machinery/lint/` and are struck through
+Promoted entries move to [[CLAUDE.md]], a guard in `5-machinery/hooks/`, or a check in `5-machinery/scripts/`, and are struck through
 here with the date and destination.
 
 **Promotion audit run 2026-08-09** — the first time this loop has fired in the
@@ -34,7 +34,7 @@ precedence claim about the methodology.
 - ~~**[2026-08-09] I built a detector after promoting "calibrate detectors" — and did not calibrate it**~~ → mechanism: the scheduled health run tests every checker first (m21), 2026-11-30, decision m25
 - ~~**[2026-08-09] The COUNTS-HEADLINE gate reads a year as a count**~~ → fixed in the hook with both poles, 2026-11-30, decision m26
 - ~~**[2026-08-09] A multi-path `git add` fails atomically**~~ → **retired, not promoted** (one occurrence; the habit is practised), 2026-11-30, decision m24
-- ~~**[2026-11-30] Editing a live guard piece by piece locked out its own repair**~~ → **mechanism**, same day, at Stan's request (*"write a skill or hook or something so you stop making the same mistakes?"*): `5-machinery/hooks/session_pitfalls.py` P4 refuses in-place edits of any guard file and points to `5-machinery/scripts/swap_guard.py` (compile → self-test → backup → one-step swap). The same hook blocks the day's three repeated PowerShell traps: P1 BOM-writing `-Encoding utf8`, P2 JSON piped into Python, P3 `gh run watch` fed from `ConvertFrom-Json`. Self-test 10/10; live probe refused; registered with the weekly health run (m25).
+- ~~**[2026-11-30] Editing a live guard piece by piece locked out its own repair**~~ → **mechanism**, same day, at Stan's request (*"write a skill or hook or something so you stop making the same mistakes?"*): `5-machinery/hooks/session_pitfalls.py` P4 refuses in-place edits of any guard file and points to `5-machinery/scripts/swap_guard.py` (compile → self-test → backup → one-step swap). The same hook blocks the day's three repeated PowerShell traps: P1 BOM-writing `-Encoding utf8`, P2 JSON piped into Python, P3 `gh run watch` fed from `ConvertFrom-Json`. Self-test 13/13; live probe refused; registered with the weekly health run (m25).
 
 ---
 
@@ -45,14 +45,6 @@ precedence claim about the methodology.
 Six review agents stopped with a 5-hour usage-limit error that named a reset time (1 pm). I scheduled their resume for 1:07 pm and told Stan to wait — while I was still replying to him, which was itself proof that requests were going through. Stan: *"resume the reviews; the fact we're talking should have clued you in."* Resuming them immediately worked.
 
 Same family as standing default #7 (verify the artifact, not a stand-in): an error message's "resets at" is a stand-in for the current state. **Candidate guard:** when work stops on a quota or rate limit, make one cheap attempt to resume before scheduling or reporting a wait.
-
-### [2026-11-30] Editing a live guard piece by piece locked out its own repair
-
-Applying m26 (the COUNTS-HEADLINE year fix) to `~/.claude/hooks/_check_bash_discipline_biblical.py` as three separate `Edit` calls: the second landed and the third had not, leaving a `break` outside its loop — a syntax error. That file is the **PreToolUse guard on Edit and Write**, so from that moment every `Edit` and `Write` was blocked by the guard's own crash, including the edit that would have fixed it. Recovered only because the PowerShell tool was not guarded: an exact-anchor script, a compile check, then the hook's self-test (5/5) and a pass-through smoke test.
-
-This is meta-wiki's recorded failure, verbatim: *"A mechanism can block… the repair of its own defect"* (`policy-without-mechanism.md:77`; its fix #79 is **stage and swap**). The audit that recommended against adopting meta-wiki's guard machinery cited exactly this risk — and the same session then reproduced it while editing a guard it *already had*.
-
-**Candidate guard:** never edit a live guard in place in more than one step. Write the whole new version to a staging copy, compile-check and self-test the copy, then swap it in with one operation (and keep the old file to swap back).
 
 ---
 
@@ -109,7 +101,15 @@ the next turn builds the smallest working version.
 
 ---
 
-## Archive — the captures ruled in the 2026-11-30 sitting (m23–m26)
+## Archive — the captures ruled in the 2026-11-30 sitting (m23–m26), and the same day's guard-editing capture
+
+### [2026-11-30] Editing a live guard piece by piece locked out its own repair
+
+Applying m26 (the COUNTS-HEADLINE year fix) to `~/.claude/hooks/_check_bash_discipline_biblical.py` as three separate `Edit` calls: the second landed and the third had not, leaving a `break` outside its loop — a syntax error. That file is the **PreToolUse guard on Edit and Write**, so from that moment every `Edit` and `Write` was blocked by the guard's own crash, including the edit that would have fixed it. Recovered only because the PowerShell tool was not guarded: an exact-anchor script, a compile check, then the hook's self-test (5/5) and a pass-through smoke test.
+
+This is meta-wiki's recorded failure, verbatim: *"A mechanism can block… the repair of its own defect"* (`policy-without-mechanism.md:77`; its fix #79 is **stage and swap**). The audit that recommended against adopting meta-wiki's guard machinery cited exactly this risk — and the same session then reproduced it while editing a guard it *already had*.
+
+**Candidate guard:** never edit a live guard in place in more than one step. Write the whole new version to a staging copy, compile-check and self-test the copy, then swap it in with one operation (and keep the old file to swap back).
 
 ### [2026-08-11] A zero from an uncalibrated probe is not evidence of absence
 
@@ -183,7 +183,3 @@ The `Stop` discipline hook blocked an outgoing message for *"a bare integer 2023
 **Candidate fix:** exempt four-digit integers in `19xx`/`20xx` range, and integers immediately preceded or followed by a date-shaped token. Then assert both poles in the hook: a genuine count-headline must trigger; "a 2023 transcript" must not.
 
 **Blast radius: hook.** Per the sequencing rule this is the tier that can block every session, so it gets fixed carefully and tested, not patched in passing. The hook also lives in `~/.claude/hooks/` — the global bucket — so the fix does not travel with the repo, which is the same defect already flagged for Gate 10.
-
----
-
-*(The five captures below were promoted 2026-08-09 and are kept as the record of what the amendments were derived from.)*

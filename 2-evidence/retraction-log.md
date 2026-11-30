@@ -16,7 +16,7 @@ Each entry: what was claimed, where it was published, what falsified it, what re
 
 Retractions are supposed to accumulate until a *pattern* earns a standing rule — the same shape as [[4-process/lessons.md]] → the standing defaults in [[CLAUDE.md]], which fired on 2026-08-09.
 
-**That promotion has never fired for retractions.** As of 2026-08-11: **31 entries across three repos, zero promotions, corpus-wide.** `loop_health.py` reports it every session.
+**As of 2026-08-11 that promotion had never fired for retractions:** **31 entries across three repos, zero promotions, corpus-wide.** `loop_health.py` reports it every session.
 
 Two readings, and they need different responses:
 
@@ -25,9 +25,11 @@ Two readings, and they need different responses:
 
 The count alone cannot distinguish these, and guessing would be worse than waiting. **Open for Stan.**
 
+**Update 2026-11-30 — Stan ruled.** A strike is a distinct event, not a log entry (m10), and the first promotion fired: *rhetorical-figure smuggling*, narrowed to "cues activate, grammar licenses" (m27), recorded as a `DISCIPLINE PROMOTED` block in `readers-bofm/2-evidence/retraction-log.md` and `readers-gnt/2-evidence/retraction-log.md`. For every other sub-pattern reading 2 held: none has reached three distinct events (`5-machinery/scripts/retraction_threshold.py`).
+
 ---
 
-## Entries
+## Retractions
 
 *(none yet — the hub has made no retraction since this log was created)*
 

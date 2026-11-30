@@ -17,13 +17,14 @@ WHAT IT RUNS
   1. checker audit (m25) — every checker-shaped script in 5-machinery/scripts
      must be registered below with how its calibration runs; an unregistered
      checker, or one whose calibration fails, FAILS the run (meta-wiki's
-     "detector of detectors").
+     "detector of detectors"). Also runs every 5-machinery/hooks/*.py
+     --selftest: guards are checkers too.
   2. pointers — check_broken_pointers.py (hub + reader orientation files),
      compared against the waiver list.
   3. --sites — the five reader domains publish exactly their guest list
      (verify_pages_site.py). Network-heavy; scheduled/manual runs only.
   4. --bofm-validators — readers-bofm's validator suite vs its baseline; a
-     regression is waived only up to its recorded count (Pending-Decisions m2:
+     regression is waived only up to its recorded count (Decision-Log m2:
      the per-violation set-diff that would replace counts is still unbuilt).
 
     python health_ci.py --calibrate
@@ -65,7 +66,7 @@ CHECKERS = {
     "swap_guard.py": "in-run",              # refuses a staged copy that won't compile or fails its self-test; restores the backup
     "check_broken_pointers.py": "in-run",   # reader-pass poles; prints MISCALIBRATED and exits 1
     "verify_pages_site.py": "in-run",       # index.html must be served, asserted every run
-    "loop_health.py": "in-run",             # check_hooks poles; machine-local, not run on GitHub
+    "loop_health.py": "in-run",             # PARTIAL: only check_hooks and check_evidence_pins carry poles; machine-local, not run on GitHub
 }
 CHECKER_NAME = re.compile(r"^(check_|verify_|validate_|detect_|decision_log|sync_vault|loop_health|health_|swap_guard)")
 SITES = [("readers-lxx", "lxx-reader.com"), ("readers-vulgate", "vulgate-reader.com"),
@@ -215,7 +216,7 @@ def bofm_validators(report: list, waivers: dict, write: bool) -> bool:
     if write:
         today = _dt.date.today().isoformat()
         waivers["bofm_validators"] = {n: {"max": c, "since": today,
-                                          "why": "known regression above the 2026-05-29 baseline; Pending-Decisions m2 (set-diff first, never --update-baseline)"}
+                                          "why": "known regression above the 2026-05-29 baseline; Decision-Log m2 (set-diff first, never --update-baseline)"}
                                       for n, c in regs.items()}
     w = waivers.get("bofm_validators", {})
     new = [f"{n}: {c} (waived max {w[n]['max']})" if n in w else f"{n}: {c} (not waived)"
