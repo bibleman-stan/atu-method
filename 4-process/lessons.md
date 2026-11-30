@@ -40,6 +40,12 @@ precedence claim about the methodology.
 
 ## Open — captured, not yet promoted
 
+### [2026-11-30] A stated blocker is a claim — test it before scheduling around it
+
+Six review agents stopped with a 5-hour usage-limit error that named a reset time (1 pm). I scheduled their resume for 1:07 pm and told Stan to wait — while I was still replying to him, which was itself proof that requests were going through. Stan: *"resume the reviews; the fact we're talking should have clued you in."* Resuming them immediately worked.
+
+Same family as standing default #7 (verify the artifact, not a stand-in): an error message's "resets at" is a stand-in for the current state. **Candidate guard:** when work stops on a quota or rate limit, make one cheap attempt to resume before scheduling or reporting a wait.
+
 ### [2026-11-30] Editing a live guard piece by piece locked out its own repair
 
 Applying m26 (the COUNTS-HEADLINE year fix) to `~/.claude/hooks/_check_bash_discipline_biblical.py` as three separate `Edit` calls: the second landed and the third had not, leaving a `break` outside its loop — a syntax error. That file is the **PreToolUse guard on Edit and Write**, so from that moment every `Edit` and `Write` was blocked by the guard's own crash, including the edit that would have fixed it. Recovered only because the PowerShell tool was not guarded: an exact-anchor script, a compile check, then the hook's self-test (5/5) and a pass-through smoke test.
