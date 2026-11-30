@@ -58,8 +58,10 @@ real gold?* If no → it stays parked.
 - **Each project's data lives in its own repo's `private/substrate/`.** Done; don't re-ask placement.
 - **Genre is NEVER an ATU criterion — only the bidirectional test.** No "prophetic oracle"-type holds,
   ever. (A genre label is not a reason to withhold or apply a break.)
-- **Private method canon is untracked from the public remotes** (bofm/gnt). Still in git *history*;
-  scrub history only if pre-publication cleanliness matters — otherwise leave it.
+- **Method canon on public remotes — settled 2026-11-30 (Stan, decision m13: "if it is moot, it is moot").**
+  `readers-bofm`'s rulebook has been public at HEAD since the 2026-08-07 reorg (`1-method/`), and `readers-tanakh`'s
+  2026-05-18 rulebook is public under `_archive/`; `readers-gnt`'s stays in its private Dropbox junction. **No git-history
+  rewrite.** Do not re-raise purging history; the reader *sites* publish only their guest lists (since 2026-11-30).
 
 ## HOW TO PROCEED (standing)
 
