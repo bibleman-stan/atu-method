@@ -24,12 +24,12 @@
 
 ## Constraints
 
-*Grounding judged: **5/26**. Curated in `2-evidence/traceability-grounding.json`, merged at build time so regenerating never discards it.*
+*Grounding judged: **9/26**. Curated in `2-evidence/traceability-grounding.json`, merged at build time so regenerating never discards it.*
 
 | Constraint | Source (scholarship) | Validator | Grounding |
 |---|---|---|---|
 | `JM13-maqqef-group` | Joüon §13; Layer 1 hebrew-break-legality.md row H1 | `validate_maqqef_integrity` | `UNVERIFIED` |
-| `JM103-proclitic-stranding` | Joüon §103 (prepositions), §137 (conjunction waw), §125 (object marker), §160 (negation) | **— none —** | `UNVERIFIED` |
+| `JM103-proclitic-stranding` | Joüon §103 (prepositions), §137 (conjunction waw), §125 (object marker), §160 (negation) | **— none —** | `UNVERIFIED` ✓2026-11-30 — Partly miscited: of the four sections cited (§103, §137, §125, §160), §137 is 'Determination and indetermination: the article' (printed p. 473), not the conjunction waw — that is §104 'Conjunction' (p. 319). The other three are not yet read, so the row stays UNVERIFIED. |
 | `JM103e-compound-prep-object` | Joüon §103e | `validate_compound_preposition_object` | `UNVERIFIED` |
 | `JM129-construct-chain` | Joüon §129; WO §9.3, §9.5; canon H2 | `validate_construct_chain`<br>`validate_bare_construct_head` | `DESCRIBED` ✓2026-08-11 — strongest DESCRIBED in the catalog — Joüon asserts the construct chain is indissoluble in the language's own terms, but never addresses line boundaries; converting syntactic inseparability into a segmentation rule is our step |
 | `JM125-verb-object-bond` | Joüon §125; WO §10.2.1; canon M2 | `validate_verb_object_bond` | `UNVERIFIED` ✓2026-08-11 — PARTIAL — adjacent evidence found that CAUTIONS against a strong bond; §125 itself not yet read in full |
@@ -42,17 +42,17 @@
 | `JM155-discourse-particle` | Joüon §155; AC §4.5; canon H14 + M3 | `validate_bare_discourse_particle` | `UNVERIFIED` |
 | `JM161-interrogative-particle` | Joüon §161; canon M3 | `validate_interrogative_clause`<br>`validate_bare_discourse_particle` | `UNVERIFIED` |
 | `JM156-casus-pendens` | Joüon §156; WO §4.7; canon H15 | **— none —** | `DESCRIBED` ✓2026-08-11 — best-warranted DESCRIBED so far — Joüon asserts DETACHMENT ('stand aloof', 'suspended'), which is the direction a SPLIT rule needs, but still says nothing about line boundaries |
-| `JM-oath-formula` | Joüon §147 (oaths and adjurations); canon M4 + §1 formula integrity | `validate_oath_formula` | `UNVERIFIED` |
+| `JM-oath-formula` | Joüon §147 (oaths and adjurations); canon M4 + §1 formula integrity | `validate_oath_formula` | `MISCITED` ✓2026-11-30 — Cites Joüon §147 for oaths and adjurations; §147 is 'Pronominal substitutions'. The oath section is §165 ('Clause of curse and oath', printed p. 582), which the catalog already cites correctly elsewhere — a transcription slip. |
 | `JM-cross-verse-continuity` | Canon H10; §1 versification-is-not-a-break-signal | `validate_cross_verse_continuity` | `PROJECT` — cites only Canon H10 and our own §1; the JM prefix implies Joüon but no section is given |
 | `JM-wayehi-fef-protasis` | Joüon §155 / WO §33.1.1c; canon H16 | `validate_wayehi_protasis` | `UNVERIFIED` |
 | `JM158-restrictive-relative` | Joüon §158; WO §19.1 | **— none —** | `UNVERIFIED` |
 | `JM158-nonrestrictive-relative` | Joüon §158; WO §19.3 | **— none —** | `UNVERIFIED` |
 | `JM168-purpose-clause` | Joüon §168; WO §36.2.2; canon H7 extension | **— none —** | `UNVERIFIED` |
 | `JM159e-conditional-protasis` | Joüon §159e; WO §38.1 | `validate_wayehi_protasis` | `MISCITED` ✓2026-08-11 — §159 is 'Circumstantial clause'; conditional clauses are §167. Verified against the 2006 text, not just the TOC. |
-| `JM174-gapped-verb` | Joüon §174 (gapping); WO §8.3.2 | `validate_verb_object_bond` | `UNVERIFIED` |
+| `JM174-gapped-verb` | Joüon §174 (gapping); WO §8.3.2 | `validate_verb_object_bond` | `MISCITED` ✓2026-11-30 — Cites Joüon §174 for gapping; §174 is 'Comparative clause'. finding-claim4-is-grounded.md proposes §125x (omission of the object from a second verb) — not yet read. |
 | `JM157-ki-recitativum` | Joüon §157.3; WO §39.3.4; canon H7 complement integrity | **— none —** | `UNVERIFIED` |
 | `JM123-inf-abs-predicate` | Joüon §123; WO §35.3 | **— none —** | `UNVERIFIED` |
-| `JM147-vocative-extraclausal` | Joüon §147 (vocative and extra-clausal elements); WO §4.7; canon H4 | **— none —** | `UNVERIFIED` |
+| `JM147-vocative-extraclausal` | Joüon §147 (vocative and extra-clausal elements); WO §4.7; canon H4 | **— none —** | `MISCITED` ✓2026-11-30 — Cites Joüon §147 for the vocative and extra-clausal elements; §147 is 'Pronominal substitutions'. The vocative is treated under the article, §137 (§137g per finding-claim4-is-grounded.md — that sub-section not yet read). |
 | `JM160-negation-scope` | Joüon §160 (לֹא / אַל / אֵין); WO §39.3.3 | **— none —** | `UNVERIFIED` |
 
 ## Verified against the source
@@ -102,6 +102,50 @@ Citation is correct: §156 is 'APPENDIX: Casus pendens before a nominal or verba
 - **Checked**: 2026-08-11
 
 The citation is CORRECT and the support is strong. §129 is 'Genitive and construct state' as cited, and §129a states that a nomen regens separated from its nomen rectum would stand 'in cantilever' with no resting point — an assertion of impossibility, not merely of cohesion. §129c independently confirms the edge case the constraint handles: chains run to 4 nouns (Gn 41.10) and 6 (Is 21.17), and all levels hold together. §129d calls them 'two mutually dependent nouns'. WHY NOT GROUNDED: Joüon describes SYNTACTIC inseparability — you cannot construct the phrase otherwise, you cannot insert material between the terms. He nowhere discusses where a line ends in a written edition. Our rule converts 'cannot stand alone syntactically' into 'must not be divided by a line break', and that inference is ours. Note also that Joüon himself uses 'break' for a syntactic alternative — 'sometimes a ל can break the chain of genitives' (§129c, §130c) — which is a different operation from a typographic break and should not be read as licence for one.
+
+### JM-oath-formula — `MISCITED`
+
+> § 147. Pronominal substitutions
+
+- **Page**: 511 (§147 heading)
+- **Edition**: Joüon–Muraoka, A Grammar of Biblical Hebrew, revised English edition, Roma: Pontificio Istituto Biblico, 2006
+- **Receipt**: `~/Desktop/jouon.pdf (Stan's complete export, 2026-11-30) PDF p.2046; English text layer`
+- **Checked**: 2026-11-30
+
+Defect in the citation, not a verdict on the rule. Correct target: §165 Clause of curse and oath (p. 582).
+
+### JM147-vocative-extraclausal — `MISCITED`
+
+> § 147. Pronominal substitutions
+
+- **Page**: 511 (§147 heading)
+- **Edition**: Joüon–Muraoka, A Grammar of Biblical Hebrew, revised English edition, Roma: Pontificio Istituto Biblico, 2006
+- **Receipt**: `~/Desktop/jouon.pdf (Stan's complete export, 2026-11-30) PDF p.2046; English text layer`
+- **Checked**: 2026-11-30
+
+Defect in the citation, not a verdict on the rule. Candidate target §137g is unverified until read.
+
+### JM174-gapped-verb — `MISCITED`
+
+> § 174. Comparative clause
+
+- **Page**: 604 (§174 heading)
+- **Edition**: Joüon–Muraoka, A Grammar of Biblical Hebrew, revised English edition, Roma: Pontificio Istituto Biblico, 2006
+- **Receipt**: `~/Desktop/jouon.pdf (Stan's complete export, 2026-11-30) PDF p.2406; English text layer`
+- **Checked**: 2026-11-30
+
+Defect in the citation, not a verdict on the rule.
+
+### JM103-proclitic-stranding — `UNVERIFIED`
+
+> § 137. Determination and indetermination: the article
+
+- **Page**: 473 (§137 heading)
+- **Edition**: Joüon–Muraoka, A Grammar of Biblical Hebrew, revised English edition, Roma: Pontificio Istituto Biblico, 2006
+- **Receipt**: `~/Desktop/jouon.pdf (Stan's complete export, 2026-11-30) PDF p.1899; English text layer`
+- **Checked**: 2026-11-30
+
+Repoint the waw citation to §104; then read §103/§125/§160 before judging the row.
 
 
 ## Validators with no matching constraint
