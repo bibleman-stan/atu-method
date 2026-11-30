@@ -42,7 +42,7 @@ All currently-Active rules in BoFM canon §5 have scholarship companions:
 | EP-5 | [`EP-5.md`](EP-5.md) | Virtue/vice lists |
 | M4-BoFM-1 | [`M4-BoFM-1.md`](M4-BoFM-1.md) | Subject-orphan predicate completion |
 
-Each file follows the structure described in [`../_index.md`](../../00-start-here.md): Statement / Rationale / Grammatical grounding / Empirical evidence / Intellectual lineage / Adversarial history / Future work.
+Each file follows the structure described in [`../_index.md`](../_index.md): Statement / Rationale / Grammatical grounding / Empirical evidence / Intellectual lineage / Adversarial history / Future work.
 
 ## Cross-references
 
@@ -50,4 +50,4 @@ When a per-rule scholarship file cites a universal cross-cutting concept (M1 bon
 
 When a per-rule scholarship file cites another BoFM rule, it uses stable rule ID (R7, R17, R26, etc.). Section-position citations are forbidden.
 
-The operational canon entry for each rule lives in `readers-bofm/1-method/colometry-canon.md §5` and is the single source of truth for WHAT/HOW. The migration that consolidated the 25 operational drafts into the canon §5 entries completed 2026-05-04 (commit `a474fa1` in readers-bofm).
+The operational canon entry for each rule lives in `readers-bofm/1-method/colometry-canon.md §5` and is the single source of truth for WHAT/HOW. The migration that consolidated the 25 operational drafts into the canon §5 entries completed 2026-05-11 (commit `a474fa1` in readers-bofm).

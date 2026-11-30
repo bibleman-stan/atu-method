@@ -2,7 +2,7 @@
 
 **What this is.** The only place in the program where *reading the edition* counts as evidence. Every other instrument compares our method to another method — Skousen's judgment, Marschall's criteriology, our own Hebrew edition, a gold yardstick. Those measure consistency with a comparandum. None of them involves anyone reading, so none can say whether a line lands.
 
-This file exists because `4-process/improvement-loops.md` records Loop 6 as MISSING and because the observations were accumulating in conversation, where they decay to anecdote. **Created 2026-08-07.**
+This file exists because `4-process/maturation-loops.md` records Loop 6 as MISSING and because the observations were accumulating in conversation, where they decay to anecdote. **Created 2026-08-07.**
 
 ## How to record
 
@@ -40,9 +40,9 @@ Four instruments, none of which reads, agreeing in direction with one that does.
 **Class:** granularity — a specific verse.
 **Scope:** 1 Ne 3:4.
 
-**Independent agreement:** the Marschall instrument flags this same verse as the worst violation in the chapter (42 syllables against a 35-syllable Law), selected mechanically and without reference to Stan's reading. Two instruments that could not have influenced each other picked the same line.
+**Independent agreement:** the Marschall instrument flags this same verse as one of the chapter's seven L2 violations (42 syllables against a 35-syllable Law; 3:20 at 60 and 3:24 at 59 are worse, and 3:7 ties at 42 — `readers-bofm/2-evidence/research-marschall-1ne3.md`; corrected 2026-11-30 from "the worst violation"), selected mechanically and without reference to Stan's reading. Two instruments that could not have influenced each other picked the same line.
 
-**Canon status:** the break Stan's eye wants is currently *forbidden* — it needs a shared subject and modal restored, which `1-method/framework.md` §2.2(ii) permits only for a gapped finite verb. Ruling to relax that was given 2026-08-07 and is gated in `../Pending-Decisions.md`.
+**Canon status:** the break Stan's eye wants is currently *forbidden* — it needs a shared subject and modal restored, which `1-method/framework.md` §2.2(ii) permits only for a gapped finite verb. Ruling to relax that was given 2026-08-07 (m1, `../Decision-Log.md`); its §7.3 audit is still to run.
 
 ---
 

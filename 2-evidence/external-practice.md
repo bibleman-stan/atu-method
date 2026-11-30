@@ -80,7 +80,7 @@ Azure Architecture Center and AWS Prescriptive Guidance both document it; **Micr
 | The polyrepo case is **almost entirely organisational** — worth ~nothing for one developer | Nx, LogRocket, Buildkite; Potvin & Levenberg, *CACM* 2016 |
 | Deploy health has a standard measurement vocabulary | DORA — <https://dora.dev/insights/dora-metrics-history/> |
 
-**What this changes.** Confirms `sites/` must be build output published by Actions rather than a served repo root — which simultaneously fixes the `private/` and [[CLAUDE.md]] exposure — and confirms consolidation is right for a one-developer estate. The 1.5 GB of tracked audio **already exceeds the documented ceiling** and needs its own answer (release assets, external host, or LFS) that no proposal has yet given.
+**What this changes.** Confirms `sites/` must be build output published by Actions rather than a served repo root — which simultaneously fixes the `private/` and [[CLAUDE.md]] exposure — and confirms consolidation is right for a one-developer estate. The 1.5 GB of tracked audio **already exceeds the documented ceiling** and needs its own answer (release assets, external host, or LFS) that no proposal has yet given. *(2026-11-30: sites now publish only their guest list via Actions, so the limit applies to the published artifact — and bomreader.com's artifact, audio included, is 1,457,147,200 bytes, which GitHub warned exceeds the 1 GB limit. Still open; board item.)*
 
 ## 8. Segmentation evaluation — we have no real metric
 

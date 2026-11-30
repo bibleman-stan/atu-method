@@ -2,7 +2,7 @@
 
 **Diagnosed 2026-08-08**, in answer to Stan's question: *"tell me about the substrate loop that is still missing."*
 
-[[4-process/improvement-loops.md|improvement-loops.md]] Gap 3 says there is **no substrate loop**: "UD corrections happen in waves when somebody runs one, not as a cycle with a trigger and a measure." That is true about the *cadence* and wrong about the *cause*. The measure exists, it was built, it produced a hard number, and Stan correctly demoted it — and the one thing needed to make it usable was never built. Naming the missing part precisely is the difference between a buildable loop and a wish.
+[[4-process/maturation-loops.md|maturation-loops.md]] Gap 3 says there is **no substrate loop**: "UD corrections happen in waves when somebody runs one, not as a cycle with a trigger and a measure." That is true about the *cadence* and wrong about the *cause*. The measure exists, it was built, it produced a hard number, and Stan correctly demoted it — and the one thing needed to make it usable was never built. Naming the missing part precisely is the difference between a buildable loop and a wish.
 
 ---
 
@@ -81,7 +81,7 @@ Concretely: for each of the ~503 candidate over-merges, apply the §2.1/§2.2 bi
 
 ## Related
 
-- [`improvement-loops.md`](../4-process/improvement-loops.md) — Gap 3, which this corrects
+- [`maturation-loops.md`](../4-process/maturation-loops.md) — Gap 3, which this corrects
 - [`substrate.md`](../3-implementation/substrate.md) — §1 the ceiling, §1a the three levers
 - [`finding-isaiah-cross-corpus-divergence.md`](finding-isaiah-cross-corpus-divergence.md) — the August re-derivation
 - `memories/operational/project_bofm_substrate_quality.md` — the May measurement and the GIGO correction

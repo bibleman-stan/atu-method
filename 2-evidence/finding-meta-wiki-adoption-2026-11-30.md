@@ -21,6 +21,8 @@
 3. **Promotion waits on Stan and nothing puts the backlog in front of him** — retractions and lessons are captured and detected (`loop_health` already prints *"promotion has no trigger"*) but never ratified. Pending-Decisions **m16**.
 4. **Machine-local state is unrecorded**, so a reinstall breaks things silently (junctions, `pip install -e`, stanza models, global hooks).
 
+> **Status later the same day (2026-11-30).** 1a fixed — GNT's gate repointed to `v1.5/` (`readers-gnt` `3d73a245`); 1b and 1c fixed — the resume hook reads atu-method's CLAUDE.md and the `loop_health` SessionStart hook is registered again (m18); 2 fixed — the four reader CLAUDE.md files rewritten (m17) and the pointer lint now scans reader orientation files; 3 — the promotion backlog went to Stan and fired (m16, m27); 4 — recorded as reinstall notes in `memories/operational/_deferred_queue.md`.
+
 ## Recommended, in order
 
 | # | Action | Kind | Cost |

@@ -24,7 +24,7 @@ Named sources: Langacker, *Foundations of Cognitive Grammar* (1987/1991) and "Di
 
 > **VERIFIED AGAINST THE PRIMARY SOURCE, 2026-08-11.** The Givón-1983 quote below was checked against `atu-nlp-wiki/raw/Givon-1983.pdf`, book page 7 (PDF page 3 — the scan carries a 4-page front-matter offset), section *"2. The 'paragraph' strand: Macro traditions"*. It matches verbatim, page number included. The wiki's paraphrase of pp.7–8 is also accurate: p.8 has *"the grammar/syntax, which is primarily (though not exclusively) a clause-level coding instrument."*
 >
-> This check was run because a quote relayed from a wiki page is a second-hand citation, and second-hand citations are where hallucination hides. **The receipt store makes the check cheap: 77 PDFs in `raw/`, including Givón 1975/1983/1984/1995, Chafe ×2, Lambrecht, Scheppers, Quirk, Shopen, Jurafsky, Louw.** Of the nine sources cited on the clause page, eight have a receipt; only Hiippala does not.
+> This check was run because a quote relayed from a wiki page is a second-hand citation, and second-hand citations are where hallucination hides. **The receipt store makes the check cheap: 77 PDFs in `raw/` (79 by 2026-11-30), including Givón 1975/1983/1984/1995, Chafe ×2, Lambrecht, Scheppers, Quirk, Shopen, Jurafsky, Louw.** Of the nine sources cited on the clause page, eight have a receipt; only Hiippala does not.
 
 > "The clause ('sentence') is the basic information processing unit in human discourse. A word may have 'meaning', but only the proposition — grammaticalized as clause — carries information." — Givón-1983, p.7
 
@@ -66,7 +66,7 @@ The infrastructure for that already exists and was unused. `atu-nlp-wiki/raw/` h
 
 A citation relayed from a wiki page is second-hand, and second-hand is exactly where a fabricated page number survives unchallenged. The check costs one `Read` call. **The Givón quote above went through it; every row in the traceability tables should too.**
 
-Where no receipt exists — Hiippala on the clause page, and every Joüon/Waltke-O'Connor citation in `constraint_catalog_v1.md`, none of which have a PDF in `raw/` — the claim is **unverified**, and should be labelled that way rather than silently trusted because it looks like a citation.
+Where no receipt exists — Hiippala on the clause page, and every Joüon/Waltke-O'Connor citation in `constraint_catalog_v1.md`, none of which had a PDF in `raw/` when this was written *(since then: partial Joüon and Waltke exports reached `raw/` on 2026-08-11/12, and Stan's complete Joüon export is at `~/Desktop/jouon.pdf` as of 2026-11-30 — see `memories/operational/reference_grammar_shelf.md`)* — the claim is **unverified**, and should be labelled that way rather than silently trusted because it looks like a citation.
 
 ## The live challenger, which matters more than the support
 

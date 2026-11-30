@@ -1,6 +1,6 @@
 # Scholarship — Per-Rule Rationale Companions
 
-This directory holds **rationale, grammatical grounding, empirical evidence, and intellectual lineage** for each rule in each per-corpus canon. It is the companion document to the per-repo `private/01-method/colometry-canon.md` §5 (Rule Detail).
+This directory holds **rationale, grammatical grounding, empirical evidence, and intellectual lineage** for each rule in each per-corpus canon. It is the companion document to each corpus canon's §5 (Rule Detail) — for BoFM the public `readers-bofm/1-method/colometry-canon.md`; for GNT and Tanakh still `private/01-method/colometry-canon.md`.
 
 The audience for this directory is the **scholar** — reviewer, peer, dissertation reader, future researcher applying the apparatus to a new corpus. The audience for the operational canon is the **robot** (LLM agent, validator code, fresh-session Claude doing the work). The two audiences have zero overlap in needs:
 
@@ -11,7 +11,7 @@ The audience for this directory is the **scholar** — reviewer, peer, dissertat
 
 ---
 
-**Status: SCAFFOLD** — to be populated by extraction from per-repo canon rule entries (the "Grammatical basis", "WHY", "HOW WE KNOW", "Corpus empirics", "Grammatical grounding" content currently embedded inside §5 rule bodies).
+**Status (2026-11-30): partly populated** — `bofm/` holds 27 rule notes, `gnt/` 4, `tanakh/` none yet, `methodology/` only its index. Originally a scaffold, to be populated by extraction from per-repo canon rule entries (the "Grammatical basis", "WHY", "HOW WE KNOW", "Corpus empirics", "Grammatical grounding" content currently embedded inside §5 rule bodies).
 
 ---
 
@@ -51,7 +51,7 @@ Scholarship entries are dense — ~50–200 lines per rule — and version slowl
 
 ## Universal scholarship (not per-rule)
 
-Cross-cutting methodology essays live in `2-evidence/scholarship/methodology/`:
+Cross-cutting methodology essays are **planned** for `2-evidence/scholarship/methodology/` — none of the five below has been written yet (2026-11-30):
 
 - `methodology/framework.md` — the WHY behind §1 (proposition-first, structural justifications, merge-overrides).
 - `methodology/categories.md` — the WHY behind §2 Category A/B/C.

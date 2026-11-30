@@ -28,7 +28,7 @@ Three planes line up with three phases closely enough to mislead:
 | **Data** | **— none —** |
 | **— none —** | **requirements** |
 
-The two gaps are not two problems. **The requirements phase is the phase that operates on the data plane** — it defines what correct output *is*, measured against gold. The architecture document's DATA plane lists source texts, parsed corpora, rendered corpora, transaction logs, and source-text anchoring. It lists **no gold, no yardstick, no acceptance criteria**. The BoFM gold yardstick exists on disk and is registered nowhere.
+The two gaps are not two problems. **The requirements phase is the phase that operates on the data plane** — it defines what correct output *is*, measured against gold. The architecture document's DATA plane lists source texts, parsed corpora, rendered corpora, transaction logs, and source-text anchoring. It lists **no gold, no yardstick, no acceptance criteria**. The BoFM gold yardstick exists on disk and is registered nowhere. *(2026-11-30: atu-method `CLAUDE.md` now registers its path — `readers-bofm/private/substrate/emode-substrate/bofm-atu-gold-yardstick.json`, 177 verses — but no gate reads it yet.)*
 
 So the requirements phase has no home because the data plane has no acceptance-criteria component. One hole, seen from two sides.
 
