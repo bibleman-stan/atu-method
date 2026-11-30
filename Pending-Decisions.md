@@ -23,36 +23,7 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ## Open
 
-*m29–m33 come from the seven 2026-11-30 reviews (raw reports: `.archive/reviews-2026-11-30/`). Everything those reviews found that does **not** need a ruling (wrong counts, dead paths, stale status lines, miscitations) is Claude's to fix and is being fixed, not queued here.*
-
-### m29 — [2026-11-30] Make the docs easier to navigate without moving folders (the IA review's "Option A")?
-
-**The ask.** You asked whether there is a smarter way to organise things. The review's answer: the folders are fine; what loses you is the *content* — pending work spread over about seven places, Claude's working files mixed into your reading, and stale lines on the front pages. Option A fixes those surfaces and moves no folders:
-1. **One rule for "what's waiting":** the board holds work, Pending-Decisions holds your rulings, and nothing else does. The live items in `memories/operational/_deferred_queue.md` and the decided-but-not-built rulings (m1, m2, m15, m19, m22) go onto the board; `readers-bofm/4-process/05-pending-tasks.md` becomes a pointer.
-2. **The start page gets two new sections:** *"For Claude — you can skip these"* (`memories/`, `canon-index*`, `PROJECT-BRIEF`, `log.md`, `CLAUDE.md`, `.claude/`, `_old/`, `.archive/`) and *"Past proposals and audits (history)"*.
-3. **Your vault stops mirroring Claude's folders:** `.archive/`, `.claude/`, `_old/`, `memories/`. Nothing changes in the repos. None of those vault copies carries notes today (`sync_vault.py`: the only annotated file is `framework.md`).
-4. Remove the two memory files that exist twice (after comparing them), and give `readers-bofm` a root start page pointing to its index.
-
-**Recommendation: yes.** About a dozen edits, no moves, low risk.
-**Why:** the review measured the cost of moving folders — `framework.md` alone is cited by about 121 files, and section links by about 886 mentions — and found the payoff is in the surfaces, not the folder names.
-**Cons:** (a) you would no longer see `memories/` in the vault; if you read those, say so and that part is dropped. (b) The board becomes load-bearing; if it lapses, work goes invisible again. (c) It leaves `4-process/` cluttered with dated records — that is m30.
-
-### m30 — [2026-11-30] Move the dated proposals and audits out of `4-process/` into `4-process/records/`?
-
-**The ask.** `4-process/` holds 20 files; about 6 are live process documents. The rest are dated records: four audits, three master proposals, three proposal-loop files, the draft promotions, compounding-vs-additive — plus `2-evidence/PROJECT-BRIEF-2026-08-08.md`, which is written for an LLM. Moving those 13 files to `4-process/records/` shrinks the live folder to what is current.
-**Recommendation: yes, after m29.** **Why:** it is the one folder move whose payoff is clear, and its cost is bounded — about 25 citing files, repointed in one run of the `repoint-paths-safely` procedure, with the vault copies moved in the same step. `proposal-2026-08-06-criterion-reconstruction.md` stays put (it governs m1 until m14 lands).
-**Cons:** link churn in about 25 files; any outside bookmark to those files breaks; and records are "never rewritten", so their own internal links are repointed but their text is not.
-
-### m31 — [2026-11-30] Restructure framework.md together with the m14 amendment, in two commits?
-
-**The ask.** Three reviews agree, and so does your vault note at line 46 (*"THIS IS SPECIFIC TO THE GNT, RIGHT?"*): §2 is meant to apply to every corpus but carries Greek-only tests (the ὅτι / deixis machinery, lines 46–52, built on Macula features) and about 45 lines of Book of Mormon English patterns (lines 56–99). The proposal:
-1. **First, answer your eight vault notes on §1–§2** (the citation sweep has drafted answers; they are in m33 and the check-in).
-2. **Commit 1 — relocation only, meaning unchanged:** the Greek tests move to a Greek rules page (`1-method/binding-rules-greek.md`); the English patterns move to `readers-bofm/1-method/colometry-canon.md`, which already says it holds BoFM rule detail. §2 keeps one short example per language and links out.
-3. **Commit 2 — the m14 amendment itself**, through its §7.3 audit, small enough for the over-merge and atomicity audits to read closely.
-4. §2, §2.1, §2.2 and the §7 numbers **and their exact heading wording** stay as they are — hundreds of links point at the full heading text.
-
-**Recommendation: yes.** **Why:** the amendment is due anyway (m14, m9's §1 rewording, the re-adjudication obligation), and folding a relocation into it would make the audit unreadable; splitting it keeps each change checkable.
-**Cons:** the rule set ends up spread across more files, and each per-language page then needs the same §7 change discipline as the framework.
+*m32 comes from the seven 2026-11-30 reviews; m29–m31 and m33, from the same reviews, are decided — see the log (raw reports: `.archive/reviews-2026-11-30/`). Everything those reviews found that does **not** need a ruling (wrong counts, dead paths, stale status lines, miscitations) is Claude's to fix and is being fixed, not queued here.*
 
 ### m32 — [2026-11-30] Get the reference grammars the citation work needs?
 
@@ -67,20 +38,11 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 **Recommendation: yes, but small** — the Joüon sections and one EME grammar. The Greek work proceeds now on BDF and Wallace. **Cons:** your time in Logos; until then the affected footnotes read *[source needed]*.
 
-### m33 — [2026-11-30] Your note at framework line 46: how should quote-status count?
-
-Your note: *"IT SEEMS WISER TO SAY THAT IT SHOULD NOT BE THE ONLY REASON, BUT IT SHOULD BE TAKEN INTO ACCOUNT?"*
-- **(a) Recommended:** *"Quote-status is not sufficient by itself; it counts only when shown by a deictic shift"* — i.e., the quoted words have their own speaker, "I", "you", "here", "now".
-- **(b)** Your wording: quote-status is one factor among others, weighed but not decisive.
-
-**Why (a):** it is what the rule already does mechanically, and it is the one defensible ground. Both grammars on your shelf treat direct speech as the speech verb's *object* (Quirk §14.29, p. 1022: *"the structure is defective without the direct speech"*; Joüon §157b, p. 555), so "the frame stands, the quote is its own line" is not a grammar rule. It is ours, and its warrant is the deictic shift (Quirk §14.28–32). **(b)** gives quote-status weight with no stated mechanism, which the bidirectional test cannot apply consistently.
-**Cons of (a):** quote-status gets no independent weight. If what you were pushing against is exactly that, (b) is the honest choice, and the rule would then need a stated way to weigh it.
-
 ### m11 — [2026-08-08] Greenfield rebuild, or a new core with the old parts?
 
 > **Current status — DEFERRED by Stan 2026-11-30, with a trigger:** *"let's revisit after we see how the new rules/loops/etc. handle a bofm-reader regeneration."* Revisit when the `readers-bofm` regeneration under the ported a1–a23 rules (m15) has run through the new machinery — health run, pins, case ledger, guards. Until then no one argues it either way, and there is no pending recommendation.
 >
-> *Background for the revisit, oldest first:* (1) 2026-08-09 — the master proposal built on this entry was [[4-process/master-proposal-rebuild.md|WITHDRAWN]] (its inventory was wrong on eight counts, including missing the 62-spec YAML rule system in `readers-tanakh/validators/specs/`); the *question* stands, that framing does not. (2) 2026-11-30 — the reproducibility gate it waited on has run (m7); m14 (b) answered its arbiter question (outside witnesses measure); and part of the decision record it diagnosed now exists (the ID'd Decision-Logs, `2-evidence/decision-log.jsonl`, and m22, rulings as replayable cases). Before the deferral, Claude's view was "keep and repair"; it stays on record here, not as an open ask. The text below is the 2026-08-08 original.
+> *Background for the revisit, oldest first:* (1) 2026-08-09 — the master proposal built on this entry was [[4-process/records/master-proposal-rebuild.md|WITHDRAWN]] (its inventory was wrong on eight counts, including missing the 62-spec YAML rule system in `readers-tanakh/validators/specs/`); the *question* stands, that framing does not. (2) 2026-11-30 — the reproducibility gate it waited on has run (m7); m14 (b) answered its arbiter question (outside witnesses measure); and part of the decision record it diagnosed now exists (the ID'd Decision-Logs, `2-evidence/decision-log.jsonl`, and m22, rulings as replayable cases). Before the deferral, Claude's view was "keep and repair"; it stays on record here, not as an open ask. The text below is the 2026-08-08 original.
 
 Stan: *"I fear we need to blow up the current system and build a greenfield… the current system seems too complex and dysfunctional to maintain; there was not enough forethought given to the engineering design workflow; there are a lot of good pieces, but they might not be from the right LEGO sets, or at least not assembled correctly."*
 

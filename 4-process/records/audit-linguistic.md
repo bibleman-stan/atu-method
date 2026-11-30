@@ -5,7 +5,7 @@ cssclasses:
 
 # Audit — linguistic and computational-linguistic viability
 
-> **Hostile audit** of [[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]], commissioned 2026-08-09. Lens: linguistics and computational linguistics. The brief was to find where the proposal breaks on linguistic reality, not to improve it. Every file claim carries a pasted receipt; every scholarly claim carries a citation.
+> **Hostile audit** of [[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]], commissioned 2026-08-09. Lens: linguistics and computational linguistics. The brief was to find where the proposal breaks on linguistic reality, not to improve it. Every file claim carries a pasted receipt; every scholarly claim carries a citation.
 >
 > **Status: AUDIT FINDINGS. Nothing adopted, nothing changed.** No commit, no push.
 
@@ -44,10 +44,10 @@ Shared-line measurement script (`scratchpad/shared_lines.py`) — strips blanks,
 The proposal's single quantitative claim for its spine is Part 2 row 3 and Correction A:
 
 > `readers-tanakh/scripts/build_books.py` (540 lines) and `readers-gnt/scripts/build_books.py` (462 lines) share **31 identical non-trivial lines** — same name, same job, diverged.
-> — [[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]]:41
+> — [[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]]:41
 >
 > The 31-shared-lines measurement is the proof: two files with the same name doing the same job have almost nothing in common. **A rule must be one artifact, parameterised per corpus, executed by one engine.**
-> — [[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]]:88
+> — [[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]]:88
 
 **These two files contain no binding rules.** They are HTML renderers — component 7 in the proposal's own taxonomy, not component 3 or 5.
 
@@ -272,7 +272,7 @@ Linguistically the analogy is **partial and directionally misleading**:
 This is the load-bearing gate. The proposal:
 
 > **Gate 0 — the arbiter question. Nothing is built before this is answered.** Is there an external segmentation witness that our rules did not produce? Candidates: Masoretic **te'amim**, **Skousen's** manuscript-tradition lineation, **Marschall's** syllable bands. If none is adequate, **stop**.
-> — [[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]]:195-196
+> — [[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]]:195-196
 
 **My verdict: none of the three is an external witness to *idea-unit* segmentation. All three measure something else. The gate fails.** But it fails informatively, and Finding 4e below says what a real arbiter would have to look like.
 

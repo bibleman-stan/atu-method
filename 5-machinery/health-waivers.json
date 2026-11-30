@@ -72,103 +72,103 @@
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-1.md -> compounding-artifact.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> compounding-artifact.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-1.md -> drift.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> drift.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-1.md -> growth-curve.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> growth-curve.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-1.md -> lint-workflow.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> lint-workflow.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-1.md -> ops-improvement-loop.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> ops-improvement-loop.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-1.md -> schema-layer.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> schema-layer.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-2.md -> REPO/CLAUDE.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> REPO/CLAUDE.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-2.md -> compounding-artifact.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> compounding-artifact.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-2.md -> drift.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> drift.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-2.md -> growth-curve.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> growth-curve.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-2.md -> lint-workflow.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> lint-workflow.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-2.md -> ops-improvement-loop.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> ops-improvement-loop.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-2.md -> schema-layer.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> schema-layer.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-2.md -> three-layer-architecture.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> three-layer-architecture.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> Current-Docket.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> Current-Docket.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> compounding-artifact.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> compounding-artifact.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> drift.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> drift.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> emergent-structure.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> emergent-structure.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> growth-curve.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> growth-curve.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> index.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> index.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> interchange-vs-operation.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> interchange-vs-operation.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> lint-workflow.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> lint-workflow.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> ops-improvement-loop.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> ops-improvement-loop.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> schema-layer.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> schema-layer.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_doc_paths: 4-process/proposal-loop-3.md -> three-layer-architecture.md": {
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> three-layer-architecture.md": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
@@ -192,19 +192,19 @@
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_wikilinks: 4-process/compounding-vs-additive.md -> [[drift.md]]": {
+  "hub_wikilinks: 4-process/records/compounding-vs-additive.md -> [[drift.md]]": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_wikilinks: 4-process/compounding-vs-additive.md -> [[drift]]": {
+  "hub_wikilinks: 4-process/records/compounding-vs-additive.md -> [[drift]]": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_wikilinks: 4-process/proposal-loop-2.md -> [[drift.md]]": {
+  "hub_wikilinks: 4-process/records/proposal-loop-2.md -> [[drift.md]]": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "hub_wikilinks: 4-process/proposal-loop-2.md -> [[drift]]": {
+  "hub_wikilinks: 4-process/records/proposal-loop-2.md -> [[drift]]": {
    "since": "2026-11-30",
    "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },

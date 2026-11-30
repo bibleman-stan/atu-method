@@ -7,7 +7,7 @@ cssclasses:
 
 > **Plain-language version.** This is the third version, and the first one written *after* going and reading what the outside world knows. Four audits brought back 130 sources; the ones that change a decision here are logged in [[2-evidence/external-practice.md|external-practice.md]]. The recommendation is now **greenfield inside `atu-method`**: one repo, a designed baseplate, proven pieces copied in rather than rewritten, the reader repos retired, and the five live sites re-pointed as pure build output. Nothing carried over is treated as correct until it is re-derived.
 
-**Status: PROPOSAL. Nothing adopted.** 2026-08-09. Supersedes [[4-process/master-proposal-v2.md|v2]]; [[4-process/master-proposal-rebuild.md|v1 is withdrawn]].
+**Status: PROPOSAL. Nothing adopted.** 2026-08-09. Supersedes [[4-process/records/master-proposal-v2.md|v2]]; [[4-process/records/master-proposal-rebuild.md|v1 is withdrawn]].
 
 **What is new in v3, and it is the point:** v1 and v2 argued from my reasoning. v3 argues from **evidence the audits went and got**. Where the literature contradicts what I proposed, the literature wins and I say so.
 

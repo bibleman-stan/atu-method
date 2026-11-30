@@ -7,7 +7,7 @@ cssclasses:
 
 > **Plain-language version.** Four commissioned audits went and read the outside literature — 130 distinct sources. Leaving that in four audit files would be the same accumulate-don't-integrate failure this project keeps diagnosing, so this page pulls out what actually changes a decision here, organised by the decision it changes. Sources are cited so a claim can be checked rather than trusted.
 
-**Filed 2026-08-09** from [[4-process/audit-linguistic.md|audit-linguistic]], [[4-process/audit-repo-architecture.md|audit-repo-architecture]], [[4-process/audit-web-design.md|audit-web-design]], [[4-process/audit-migration-cost.md|audit-migration-cost]]. 130 unique URLs harvested; the ones below are those that bear on a live decision.
+**Filed 2026-08-09** from [[4-process/records/audit-linguistic.md|audit-linguistic]], [[4-process/records/audit-repo-architecture.md|audit-repo-architecture]], [[4-process/records/audit-web-design.md|audit-web-design]], [[4-process/records/audit-migration-cost.md|audit-migration-cost]]. 130 unique URLs harvested; the ones below are those that bear on a live decision.
 
 ---
 
@@ -98,7 +98,7 @@ The linguistic audit found the project uses `cardinality match`, which **scores 
 
 > *"The meta-repo, submodules, and scheduled GitHub Actions were advice for someone who can debug them at 11pm when they break. **Automation you can't diagnose isn't leverage — it's a new failure mode that stops your work cold.**"*
 
-**[[4-process/master-proposal-v3.md|v3]] proposes:** Actions-based deploys, content-hash lockfiles, a spec engine, a lint runner with calibration gates, an approval log with a review workflow, ADRs, DORA metrics, and WindowDiff. **That is a great deal of machinery Stan cannot diagnose**, and v3 never asks whether he can operate it. This is a genuine design defect, not a nuance.
+**[[4-process/records/master-proposal-v3.md|v3]] proposes:** Actions-based deploys, content-hash lockfiles, a spec engine, a lint runner with calibration gates, an approval log with a review workflow, ADRs, DORA metrics, and WindowDiff. **That is a great deal of machinery Stan cannot diagnose**, and v3 never asks whether he can operate it. This is a genuine design defect, not a nuance.
 
 ### The sequencing principle that fixes it
 
@@ -146,4 +146,4 @@ The consult recommends `claude plugin init`, which scaffolds into **`~/.claude/s
 
 ## What I have NOT verified
 
-Everything above is the auditors' sourcing. I verified the *repo-state* claims they made (see [[4-process/master-proposal-v2.md|master-proposal-v2]] §2) and **refuted one** of their findings. I have not independently re-read these external papers. They are recorded here as *reported*, with URLs so any of them can be checked before it is relied on.
+Everything above is the auditors' sourcing. I verified the *repo-state* claims they made (see [[4-process/records/master-proposal-v2.md|master-proposal-v2]] §2) and **refuted one** of their findings. I have not independently re-read these external papers. They are recorded here as *reported*, with URLs so any of them can be checked before it is relied on.

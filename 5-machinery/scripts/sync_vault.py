@@ -48,6 +48,12 @@ VAULT = Path(r"C:\yogurt-vaults\bom-reader")
 REPOS = Path(r"C:\Users\bibleman\repos")
 MIRRORED = ("atu-method", "readers-bofm")
 HISTORY_DEPTH = 40
+# m29 (Stan, 2026-11-30): Claude's working folders are not mirrored into Stan's
+# reading vault. A vault file under one of these is reported CLAUDE-ONLY (it
+# should not be there) and is never refreshed. The vault copies were moved out
+# to C:\yogurt-vaults\_removed-from-bom-reader-2026-11-30\ (not deleted).
+CLAUDE_ONLY = {"atu-method": (".archive", ".claude", "_old", "memories"),
+               "readers-bofm": (".claude", "_archive")}
 
 
 def norm(text: str) -> list:
@@ -156,6 +162,9 @@ def scan():
             if not vf.is_file() or ".obsidian" in vf.parts or vf.suffix.lower() not in (".md", ".txt", ".json", ".py", ".csv"):
                 continue
             rel = vf.relative_to(base).as_posix()
+            if rel.split("/", 1)[0] in CLAUDE_ONLY.get(name, ()):
+                rows.append((name, rel, "CLAUDE-ONLY", [], vf))
+                continue
             state, notes = classify(REPOS / name / rel, vf, REPOS / name, rel)
             rows.append((name, rel, state, notes, vf))
     return rows

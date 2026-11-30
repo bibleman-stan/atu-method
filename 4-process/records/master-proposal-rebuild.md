@@ -9,7 +9,7 @@ cssclasses:
 
 > # ⛔ WITHDRAWN AS A PLAN 2026-08-09 — retained as a record
 >
-> Four commissioned audits ([[4-process/audit-linguistic.md|linguistic]], [[4-process/audit-repo-architecture.md|repo-architecture]], [[4-process/audit-web-design.md|web]], [[4-process/audit-migration-cost.md|migration-cost]]) each independently found the proposal's evidence unsound. **Do not execute anything below.** Every claim listed here was verified by me before acceptance.
+> Four commissioned audits ([[4-process/records/audit-linguistic.md|linguistic]], [[4-process/records/audit-repo-architecture.md|repo-architecture]], [[4-process/records/audit-web-design.md|web]], [[4-process/records/audit-migration-cost.md|migration-cost]]) each independently found the proposal's evidence unsound. **Do not execute anything below.** Every claim listed here was verified by me before acceptance.
 >
 > | # | Claim in this document | What is actually true |
 > |---|---|---|
@@ -26,7 +26,7 @@ cssclasses:
 >
 > **What replaces it:** not a plan but a **next step** — the reproducibility gate in [[Pending-Decisions.md]]. It is path-independent, costs 1–2 days, and already found a live 789-line defect. The architecture decision should not be made until it reports.
 
-**Status: WITHDRAWN.** Written 2026-08-09, withdrawn the same day. Sits above [[4-process/proposal-loop-1.md|proposal-loop-1.md]], [[4-process/proposal-loop-2.md|proposal-loop-2.md]] and [[4-process/proposal-loop-3.md|proposal-loop-3.md]], which argued the *loop*. This argued the *structure the loop runs on*, and argued it from an inventory that was wrong.
+**Status: WITHDRAWN.** Written 2026-08-09, withdrawn the same day. Sits above [[4-process/records/proposal-loop-1.md|proposal-loop-1.md]], [[4-process/records/proposal-loop-2.md|proposal-loop-2.md]] and [[4-process/records/proposal-loop-3.md|proposal-loop-3.md]], which argued the *loop*. This argued the *structure the loop runs on*, and argued it from an inventory that was wrong.
 
 ---
 

@@ -7,7 +7,7 @@ cssclasses:
 
 > **Plain-language version.** Proposal 1 says: put everything in one store, and improvements spread because everything touches the store. This proposal says something different. The thing this project actually builds is not a library of writing — it is a *machine that cuts scripture into lines*. Machines get better the way software gets better: you keep a growing list of decided cases, and every time you change anything you re-run the whole list and look at what moved. That re-run is the loop. An improvement anywhere shows up as cases flipping, and you can count them. Nothing else here compounds; the list of decided cases does.
 
-**Status: PROPOSAL. Nothing adopted.** Written 2026-08-08. Companion to [[4-process/proposal-loop-1.md|proposal-loop-1.md]] and [[4-process/proposal-loop-2.md|proposal-loop-2.md]]. This one was written to a deliberate method: the literature and the `meta-wiki` corpus were read *first*, the design was written down before [[4-process/proposal-loop-1.md|proposal-loop-1.md]] or [[4-process/compounding-vs-additive.md|compounding-vs-additive.md]] were opened, and only then was it differentiated. Where it converges with Proposal 1 it says so out loud, because disguised agreement is worth nothing and convergence from an independent start is evidence.
+**Status: PROPOSAL. Nothing adopted.** Written 2026-08-08. Companion to [[4-process/records/proposal-loop-1.md|proposal-loop-1.md]] and [[4-process/records/proposal-loop-2.md|proposal-loop-2.md]]. This one was written to a deliberate method: the literature and the `meta-wiki` corpus were read *first*, the design was written down before [[4-process/records/proposal-loop-1.md|proposal-loop-1.md]] or [[4-process/records/compounding-vs-additive.md|compounding-vs-additive.md]] were opened, and only then was it differentiated. Where it converges with Proposal 1 it says so out loud, because disguised agreement is worth nothing and convergence from an independent start is evidence.
 
 ---
 
@@ -30,7 +30,7 @@ That is not what this program ships. This program ships a function. Its own cano
 
 A function does not compound through link density. It compounds through **a growing set of cases it is known to get right**, because that set is what makes every future change cheap to evaluate. Anthropic's own eval guidance states the mechanism plainly — "Their value compounds over the lifecycle of an agent… The value compounds, but only if you treat evals as a core component, not an afterthought," and "Converting user-reported failures into test cases ensures your suite reflects actual usage" (<https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents>). The corpus-linguistics version of the same loop is older and closer to home: Pustejovsky & Stubbs' **MAMA cycle** (Model → Annotate → Model → Annotate) inside the larger MATTER cycle, in which draft annotation guidelines are pilot-annotated, the disagreements are inspected, and the *guidelines* are revised — the annotation is not the by-product of the spec, it is the instrument that corrects the spec (<https://books.google.com/books/about/Natural_Language_Annotation_for_Machine.html?id=QtzmqamXxx4C>; overview in Ide & Pustejovsky, <https://arxiv.org/pdf/1602.05753>).
 
-This project is a MAMA cycle that has never closed. It has a model ([`framework.md`](../1-method/framework.md) §2.1/§2.2), it produces annotations at enormous scale, and it throws the annotations' *verdicts* away.
+This project is a MAMA cycle that has never closed. It has a model ([`framework.md`](../../1-method/framework.md) §2.1/§2.2), it produces annotations at enormous scale, and it throws the annotations' *verdicts* away.
 
 ## 2. The evidence that the verdicts are being thrown away
 
@@ -357,9 +357,9 @@ Four refusals is more complexity than Proposal 1's three organs. I think each ea
 
 ## Related
 
-- [[4-process/proposal-loop-1.md|proposal-loop-1.md]] — the design this one differs from
+- [[4-process/records/proposal-loop-1.md|proposal-loop-1.md]] — the design this one differs from
 - [[4-process/improvement-loops.md|improvement-loops.md]] — the six loops and their measured status; §7(a) here proposes the mechanical fix for Loop 2
-- [[4-process/compounding-vs-additive.md|compounding-vs-additive.md]] — the shape distinction, and the link-density instrument this proposal replaces
+- [[4-process/records/compounding-vs-additive.md|compounding-vs-additive.md]] — the shape distinction, and the link-density instrument this proposal replaces
 - [[2-evidence/finding-substrate-loop-diagnosis.md|finding-substrate-loop-diagnosis.md]] — the missing filter, here recast as the ledger's first docket
 - [[2-evidence/framework-claim-inventory.md|framework-claim-inventory.md]] — the 37 assertions that seed `claims.jsonl`
 - [[4-process/retraction-log-protocol.md|retraction-log-protocol.md]] — the `sub_pattern` taxonomy the case schema reuses verbatim

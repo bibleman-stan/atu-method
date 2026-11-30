@@ -35,4 +35,4 @@ The count alone cannot distinguish these, and guessing would be worse than waiti
 
 Prior withdrawals predating this file, recorded here as pointers rather than backdated entries:
 
-- **2026-08-08 — `4-process/master-proposal-rebuild.md`, WITHDRAWN.** Eight false claims, listed in a table in the document itself: it measured HTML renderers and called them rule code, proposed porting that the canon records as already tried and failed, scored a component absent when 62 YAML specs implement it, and counted 92 HTML files where there are 1,045. Withdrawn in place rather than deleted, so the reasoning stays inspectable. Superseded by [[4-process/master-proposal-v3.md]].
+- **2026-08-08 — `4-process/records/master-proposal-rebuild.md`, WITHDRAWN.** Eight false claims, listed in a table in the document itself: it measured HTML renderers and called them rule code, proposed porting that the canon records as already tried and failed, scored a component absent when 62 YAML specs implement it, and counted 92 HTML files where there are 1,045. Withdrawn in place rather than deleted, so the reasoning stays inspectable. Superseded by [[4-process/records/master-proposal-v3.md]].

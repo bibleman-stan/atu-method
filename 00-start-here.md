@@ -43,7 +43,9 @@ Findings live here, filed in the same turn they are produced (standing default #
 - [[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding-meta-wiki-adoption-2026-11-30.md]] — what the reader repos should take from meta-wiki / Karpathy's LLM-wiki model. **Answer: no new wiki machinery** — the transferable parts are already canon; the real failures are safeguards installed but not firing (GNT's commit gate blind since May), four stale reader CLAUDE.md files, and an unratified promotion backlog.
 - [[2-evidence/finding-bofm-reproducibility-2026-11-30.md|finding-bofm-reproducibility-2026-11-30.md]] — the reproducibility gate's first real run. **437 of 6,604 BoFM verses** are not what the current code produces; Alma and Words of Mormon reproduce exactly, so it is staleness in 13 books, not noise. Rows in `decision-log.jsonl`.
 - [[2-evidence/reader-observations.md|reader-observations.md]] — Loop 6 capture channel. Your observations against verse references, so n=1 can become n=many.
-- [[2-evidence/PROJECT-BRIEF-2026-08-08.md|PROJECT-BRIEF-2026-08-08.md]] — dense machine-facing system brief with provenance tags. Written for another Claude to consume, not for reading.
+- [[2-evidence/finding-claim4-is-grounded.md|finding-claim4-is-grounded.md]] — your question whether `[UNPROVEN]` on claim #4 makes the method circular. **Short answer: not circular** — the grounding exists; the claim inventory and the grounding work had never been connected.
+- [[2-evidence/external-practice.md|external-practice.md]] — what four audits brought back from the outside literature (130 sources), pulled into one page so it is integrated rather than buried in the audit files.
+- [[2-evidence/retraction-log.md|retraction-log.md]] — the hub's retraction log: methodology claims this repo made and withdrew.
 - [`2-evidence/scholarship/`](2-evidence/scholarship/) — the external literature, indexed at [`scholarship/_index.md`](2-evidence/scholarship/_index.md), with per-corpus subfolders (`bofm/`, `gnt/`, `methodology/`).
 
 ## 3-implementation — how it is actually built
@@ -58,17 +60,31 @@ Findings live here, filed in the same turn they are produced (standing default #
 - [[4-process/maturation-loops.md|maturation-loops.md]] — **the six loops and their measured status.** Loop 1 runs; Loop 2 has fired once (m27); Loop 3 captures but nothing yet consumes it; Loop 4 is partial; Loop 5 was redrawn (m12); Loop 6 has a capture point only. Read this before proposing process changes.
 - [[4-process/collapsed-maturation-loops.md|collapsed-maturation-loops.md]] — **PROPOSAL.** What the topology looks like with two conversation partners instead of four, drawn loop by loop with what is lost and how to hold it down.
 - [[4-process/retraction-log-protocol.md|retraction-log-protocol.md]] — per-repo retraction-log spec: format, the 3-strike promotion threshold, what counts as a retraction.
-- [[4-process/draft-promotions-2026-08-07.md|draft-promotions-2026-08-07.md]] — the two drafted promotions (**both denied**), the corrected count, and the protocol defect that fell out of it.
 - [[4-process/proposal-2026-08-06-criterion-reconstruction.md|proposal-2026-08-06-criterion-reconstruction.md]] — the §2.1 reconstruction; six allowances tested for derivability. Governs the non-finite-predication ruling.
 - [[4-process/methodology-position.md|methodology-position.md]] — relationship to LDHB and discourse-grammar references. Why the apparatus does not depend on LDHB at runtime.
 
-## Navigation and memory
+## Past proposals and audits — history
 
-- [[canon-index.md]] — **one row per §-anchor / concept / doc**, with status (live / archived / superseded / CONTESTED / phantom), live-successor, and every consumer. Use it to answer "where does §X.Y live, and who cites it?"
-- [[canon-index-receipts.md]] — the raw grep/Read output backing every claim in the index.
-- [`memories/`](memories/) — 36 cross-corpus methodology memories, indexed at [`memories/_index.md`](memories/_index.md).
-- [`memories/operational/`](memories/operational/) — 70 operational memories: north-star, deferred queue, named arcs, feedback disciplines. **Recovered 2026-08-06** from a deleted namespace; state as of 2026-06-15, so treat entries as possibly stale until re-verified.
-- [[CLAUDE.md]] — my operating instructions for this repo: standing behavioral defaults, closed routes, mandatory orientation reads.
+Dated records in [`4-process/records/`](4-process/records/) (moved there 2026-11-30, m30). **None is current policy**; each carries its own status line. Read them for how a decision was reached, not for what to do.
+
+- **The rebuild proposals (2026-08-08/09):** [[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]] (**WITHDRAWN** — wrong on eight counts), [[4-process/records/master-proposal-v2.md|master-proposal-v2.md]], [[4-process/records/master-proposal-v3.md|master-proposal-v3.md]] — both *proposals, nothing adopted*. The open question they argue is m11, deferred.
+- **The four hostile audits of the rebuild proposal:** [[4-process/records/audit-linguistic.md|linguistic]], [[4-process/records/audit-migration-cost.md|migration cost]], [[4-process/records/audit-repo-architecture.md|repo architecture]], [[4-process/records/audit-web-design.md|web design]]. Their outside sources are pulled together in `2-evidence/external-practice.md`.
+- **The loop-design round:** [[4-process/records/proposal-loop-1.md|proposal-loop-1.md]], its hostile critique [[4-process/records/proposal-loop-2.md|proposal-loop-2.md]], an independent alternative [[4-process/records/proposal-loop-3.md|proposal-loop-3.md]], and [[4-process/records/compounding-vs-additive.md|compounding-vs-additive.md]].
+- [[4-process/records/draft-promotions-2026-08-07.md|draft-promotions-2026-08-07.md]] — the retraction loop's first drafted promotions: both denied (m3); the protocol fix became m10; a narrowed form became m27.
+
+## For Claude — you can skip these
+
+Machine-facing material. It is kept in the repo for Claude and for the scripts; you do not need to read it, and it is **not mirrored into your vault** (m29).
+
+- [[CLAUDE.md]] and [`.claude/`](.claude/) — Claude's operating instructions and skills.
+- [`memories/`](memories/) — 34 cross-corpus methodology memories ([`_index.md`](memories/_index.md)); [`memories/operational/`](memories/operational/) — 72 operational memories. **Recovered 2026-08-06** from a deleted namespace; possibly stale until re-verified.
+- [[canon-index.md]] and [[canon-index-receipts.md]] — one row per §-anchor with every consumer, and the raw grep output behind it.
+- [[4-process/records/PROJECT-BRIEF-2026-08-08.md|PROJECT-BRIEF-2026-08-08.md]] — a dense system brief written for another LLM.
+- [[4-process/log.md|log.md]] — derived from git; regenerated every session. `2-evidence/decision-log.jsonl` — machine rows from the reproducibility check (not your rulings — those are [[Decision-Log.md]]).
+- [`_old/`](_old/) and [`.archive/`](.archive/) — prior versions and receipts (including the 2026-11-30 review reports).
+
+## Navigation
+
 - [`README.md`](README.md) · [[CHANGELOG.md]] — repo overview and change history. (`README.md` is a markdown link, not a wikilink: three files share that basename, so a wikilink cannot resolve it.)
 
 ## Tooling

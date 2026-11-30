@@ -7,7 +7,7 @@ cssclasses:
 
 > **Plain-language version.** Version 1 of this proposal was withdrawn because almost every fact I asserted about our own system turned out wrong. Four audits established what is actually there. The headline: **a correct rule system already exists in one corner of the estate** — 62 YAML rule specs driven by a shared runner in `readers-tanakh` — and the thing that is genuinely broken is a set of 17 hand-run scripts that edit the deployed text in place. So the move is neither "rebuild everything" nor "finish an abandoned direction." It is: **take the pattern that already works, propagate it, and delete the one that doesn't.**
 
-**Status: PROPOSAL. Nothing adopted.** Written 2026-08-09, replacing the withdrawn [[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]].
+**Status: PROPOSAL. Nothing adopted.** Written 2026-08-09, replacing the withdrawn [[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]].
 
 **Epistemic standing, stated up front because v1's failure was exactly this:** every factual claim below carries a source — either an audit receipt or a verification I ran this turn. I verified roughly eight of the audits' claims personally and **refuted one of them** (the USFM finding). Claims I did not verify are marked *[audit, unverified by me]*. v1 collapsed because I asserted an inventory I had not checked; v2's credibility rests on receipts, not on me.
 

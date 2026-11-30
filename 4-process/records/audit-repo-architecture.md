@@ -5,7 +5,7 @@ cssclasses:
 
 # Audit — repository architecture, git, and release engineering
 
-> **Hostile audit of [[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]]**, from a git / repo-architecture / release-engineering angle only. Run 2026-08-09. Every state claim carries a pasted receipt; every best-practice claim carries a URL. Nothing was committed or pushed. Read-only git plus live HTTP probes of the five production domains.
+> **Hostile audit of [[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]]**, from a git / repo-architecture / release-engineering angle only. Run 2026-08-09. Every state claim carries a pasted receipt; every best-practice claim carries a URL. Nothing was committed or pushed. Read-only git plus live HTTP probes of the five production domains.
 >
 > **Verdict in one line:** the *diagnosis* survives and is in places understated; the *publish-target mechanism* is unsound as specified and would destroy irreplaceable data on at least one repo; and the plan is missing the entire release-engineering layer — there is no CI anywhere, no dependency pinning anywhere, no release versioning anywhere, and the "engine" that is supposed to force-push cannot push at all.
 
@@ -315,7 +315,7 @@ Sources: [Strangler Fig pattern — Azure Architecture Center](https://learn.mic
 **Receipt — baselines dead, independently recorded in two places in this repo:**
 
 ```
-$ grep -rn "baseline" 4-process/improvement-loops.md 2-evidence/PROJECT-BRIEF-2026-08-08.md
+$ grep -rn "baseline" 4-process/improvement-loops.md 4-process/records/PROJECT-BRIEF-2026-08-08.md
 
 improvement-loops.md:210: every reader repo's validator baseline had gone stale against its own corpus
                           (bofm 2026-05-29 vs 2026-08-06; gnt 2026-05-21 vs 2026-06-13;
@@ -362,7 +362,7 @@ Sources: [Characterization test — Wikipedia](https://en.wikipedia.org/wiki/Cha
 
 ```
 $ for w in version rollback secret backup CI "GitHub Action" workflow reproduc lock tag release branch restore disaster; do
-    grep -ic -- "$w" 4-process/master-proposal-rebuild.md; done
+    grep -ic -- "$w" 4-process/records/master-proposal-rebuild.md; done
 
 version 3     ← all three are prose ("plain-language version", "versioned", "an earlier version")
 rollback 1    ← refers to tx_log, not deploy rollback

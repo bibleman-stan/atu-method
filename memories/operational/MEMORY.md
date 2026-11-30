@@ -101,7 +101,7 @@ Loaded into every conversation. Keep under 200 lines.
 - [feedback_compaction_resume_protocol.md](feedback_compaction_resume_protocol.md) — on compaction, FIRST tool call reads last 30-35 user/assistant turns from session JSONL verbatim (the harness summary is degraded)
 - [feedback_circling_back_thread_tracking.md](feedback_circling_back_thread_tracking.md) — hold open-threads across topic-shifts; lead with "circling back to X" when re-anchoring
 - [feedback_external_transcript_full_fidelity.md](feedback_external_transcript_full_fidelity.md) — brainstorm transcripts Stan shares ARE load-bearing program thinking; full inventory then filter; never skim-and-respond
-- [feedback_rhetoric_bandwagon.md](feedback_rhetoric_bandwagon.md) — scrutinize other-LLM-transcript flattery, authority-padded citations, framework-adoption pressure before propagating
+- [feedback_llm_transcript_contamination_filter.md](feedback_llm_transcript_contamination_filter.md) — *(renamed 2026-11-30 from a second `feedback_rhetoric_bandwagon.md`, m29; the discipline of that name is `../feedback_rhetoric_bandwagon.md`)* scrutinize other-LLM-transcript flattery, authority-padded citations, framework-adoption pressure before propagating
 - [feedback_stan_writes_claude_edits.md](feedback_stan_writes_claude_edits.md) — orientation docs + papers: Stan writes substantive prose; Claude shows typos/fixes mechanical errors/suggests organization
 
 ### Domain-specific (carried over from bibleman-home)

@@ -76,6 +76,7 @@ SCAN_GLOBS = [
     "2-evidence/*.md",
     "3-implementation/*.md",
     "4-process/*.md",
+    "4-process/records/*.md",   # m30, 2026-11-30: dated proposals/audits moved here
     "memories/*.md",
     "2-evidence/scholarship/*.md",
     "2-evidence/scholarship/*/*.md",
@@ -150,7 +151,7 @@ SKIP_PREFIXES = (
 # Memory files are cited bare by filename across the canon; they live in
 # memories/ or memories/operational/ and resolve() finds them there.
 SEARCH_SUBDIRS = ["", "1-method", "2-evidence", "3-implementation", "4-process",
-                  "memories", "memories/operational", "5-machinery/scripts",
+                  "4-process/records", "memories", "memories/operational", "5-machinery/scripts",
                   "2-evidence/scholarship", "2-evidence/scholarship/bofm",
                   "2-evidence/scholarship/gnt", "2-evidence/scholarship/methodology",
                   "data", "atu_method", "5-machinery/tests"]

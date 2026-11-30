@@ -7,7 +7,7 @@ cssclasses:
 
 > **Plain-language version.** The master proposal says the reading UI should live inside the engine as "one app, N corpora," because what differs between the four reader sites is configuration rather than code. I measured the four front-ends (plus a fifth the proposal doesn't mention). The claim is **about 75% true and 25% false, and the 25% is where all the cost is**. Four of the five sites really are near-clones — two of them are byte-for-byte the same function set — so unifying those is close to free. BoFM is not the same application by any measure, and it is the one the design docs call the reference implementation. Meanwhile the publish-target model in Part 5 would, if executed literally, destroy 1.5 GB of paid audio that no build can regenerate, and the site already exceeds GitHub's published-size limit. Separately, I found three live defects on lxx-reader.com that the audit turned up incidentally — one of which is the single best argument the proposal has.
 
-**Status: AUDIT. Adversarial by assignment.** Written 2026-08-09 against [[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]] Parts 4–5. Every file claim below carries a pasted receipt. Best-practice claims carry URLs. Findings are labelled **CONFIRMED** (I ran the check this turn) or **PLAUSIBLE** (reasoned, not measured), with severity **FATAL / SERIOUS / MINOR**.
+**Status: AUDIT. Adversarial by assignment.** Written 2026-08-09 against [[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]] Parts 4–5. Every file claim below carries a pasted receipt. Best-practice claims carry URLs. Findings are labelled **CONFIRMED** (I ran the check this turn) or **PLAUSIBLE** (reasoned, not measured), with severity **FATAL / SERIOUS / MINOR**.
 
 ---
 

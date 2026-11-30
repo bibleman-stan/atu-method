@@ -5,9 +5,9 @@ cssclasses:
 
 # Audit — migration cost, risk, and cognitive load
 
-> **Plain-language version.** This is a hostile audit of [[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]], commissioned to serve Stan's ability to push back rather than the author's convenience. It attacks five claims and answers seven questions. The headline: **the proposal's central de-risking move — "run the current system and capture every decision it makes" — cannot be executed on the corpus that needs it most, because the deployed Book of Mormon text is not the output of any program that can be run.** 789 of its 23,112 lines are not reproduced by the current generator, and the divergence has been sitting in production undetected for 65 days. Separately, the proposal proposes to build an executable-specification layer that **already exists, working, with 62 rules in it**, in `readers-tanakh`. And there is a third option the proposal never puts on the table: do almost nothing structural, and spend two days building the reproducibility gate that would have caught all of this.
+> **Plain-language version.** This is a hostile audit of [[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]], commissioned to serve Stan's ability to push back rather than the author's convenience. It attacks five claims and answers seven questions. The headline: **the proposal's central de-risking move — "run the current system and capture every decision it makes" — cannot be executed on the corpus that needs it most, because the deployed Book of Mormon text is not the output of any program that can be run.** 789 of its 23,112 lines are not reproduced by the current generator, and the divergence has been sitting in production undetected for 65 days. Separately, the proposal proposes to build an executable-specification layer that **already exists, working, with 62 rules in it**, in `readers-tanakh`. And there is a third option the proposal never puts on the table: do almost nothing structural, and spend two days building the reproducibility gate that would have caught all of this.
 
-**Status: AUDIT. Nothing adopted, nothing changed.** Written 2026-08-09 against [[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]] @ `abdad5d`. Every state claim below carries a pasted receipt; every practice claim carries a URL. Findings are labelled **CONFIRMED** (verified this turn) or **PLAUSIBLE** (inference), with severity **FATAL / SERIOUS / MINOR**.
+**Status: AUDIT. Nothing adopted, nothing changed.** Written 2026-08-09 against [[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]] @ `abdad5d`. Every state claim below carries a pasted receipt; every practice claim carries a URL. Findings are labelled **CONFIRMED** (verified this turn) or **PLAUSIBLE** (inference), with severity **FATAL / SERIOUS / MINOR**.
 
 ---
 
@@ -306,7 +306,7 @@ So the artefact's value ranges from *impossible* to *already free* across the fi
 
 **Three objections, in increasing order of severity.**
 
-**(a) It is not cheap, and the repo already has the evidence that it isn't.** Gate 0 is an open research question in Hebrew and Early-Modern-English textual scholarship, with no stated success criterion, no named evaluator, and no bar for "adequate." Questions of that shape do not resolve cheaply; they resolve into argument. And this one has already been asked once: the Isaiah oracle was run, produced F1 0.561, and then became a dispute about whether it counted as an arbiter at all — see [[4-process/compounding-vs-additive.md|compounding-vs-additive.md]] §2, which reopens a "considered judgment that a prior version of me made deliberately." **PLAUSIBLE → CONFIRMED by precedent: this question has consumed real time and produced a contested number, not a verdict.**
+**(a) It is not cheap, and the repo already has the evidence that it isn't.** Gate 0 is an open research question in Hebrew and Early-Modern-English textual scholarship, with no stated success criterion, no named evaluator, and no bar for "adequate." Questions of that shape do not resolve cheaply; they resolve into argument. And this one has already been asked once: the Isaiah oracle was run, produced F1 0.561, and then became a dispute about whether it counted as an arbiter at all — see [[4-process/records/compounding-vs-additive.md|compounding-vs-additive.md]] §2, which reopens a "considered judgment that a prior version of me made deliberately." **PLAUSIBLE → CONFIRMED by precedent: this question has consumed real time and produced a contested number, not a verdict.**
 
 **(b) It cannot terminate what actually hurts.** Gate 0 gates the *rebuild*. It does not gate:
 
@@ -801,7 +801,7 @@ Rules of evidence cut both ways, so: I rejected several widely-circulated figure
 
 ```
 $ grep -rn -iE 'freeze|do nothing|status quo|retire (a )?corpus|shrink scope|stop building' 4-process/*.md
-4-process/proposal-loop-3.md:242: [unrelated — "freeze a correct rule change"]
+4-process/records/proposal-loop-3.md:242: [unrelated — "freeze a correct rule change"]
 ```
 
 **CONFIRMED: no document in `4-process/` considers not restructuring.** The option set presented to Stan is {build A, build B}. Here are the missing ones, in increasing order of ambition.

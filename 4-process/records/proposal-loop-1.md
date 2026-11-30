@@ -7,9 +7,9 @@ cssclasses:
 
 > **Plain-language version.** This proposes what the whole system's feedback loop should be: where the theory wiki sits, where I sit, where sub-agents sit, where the reader repos sit. The design test it holds itself to is Stan's: **an improvement anywhere must make the whole loop better.** If a fix stays local, the design is wrong — that is the difference between a system that gets more reliable and one that gets smarter.
 
-**Status: PROPOSAL. Nothing adopted.** Written 2026-08-08 at Stan's request. Companions: [[4-process/proposal-loop-2.md|proposal-loop-2.md]] (adversarial critique of this) and [[4-process/proposal-loop-3.md|proposal-loop-3.md]] (an independently-derived alternative). Read all three before ruling.
+**Status: PROPOSAL. Nothing adopted.** Written 2026-08-08 at Stan's request. Companions: [[4-process/records/proposal-loop-2.md|proposal-loop-2.md]] (adversarial critique of this) and [[4-process/records/proposal-loop-3.md|proposal-loop-3.md]] (an independently-derived alternative). Read all three before ruling.
 
-Grounding: [[4-process/compounding-vs-additive.md|compounding-vs-additive.md]]; `meta-wiki/wiki/` — `compounding-artifact.md`, `ops-improvement-loop.md`, `lint-workflow.md`, `drift.md`, `schema-layer.md`, `growth-curve.md`.
+Grounding: [[4-process/records/compounding-vs-additive.md|compounding-vs-additive.md]]; `meta-wiki/wiki/` — `compounding-artifact.md`, `ops-improvement-loop.md`, `lint-workflow.md`, `drift.md`, `schema-layer.md`, `growth-curve.md`.
 
 ---
 
@@ -24,7 +24,7 @@ Karpathy's construction is three files and three verbs. That is not minimalism f
 - **Drop a part** when removing it loses nothing but the part.
 - **Keep a part** when removing it forces two genuinely different things to be treated as one.
 
-A design is finished when every remaining part fails the drop test — not when it is short. [[4-process/proposal-loop-2.md|proposal-loop-2.md]] should attack this page from *both* directions: what is decoration, and what did over-simplifying throw away.
+A design is finished when every remaining part fails the drop test — not when it is short. [[4-process/records/proposal-loop-2.md|proposal-loop-2.md]] should attack this page from *both* directions: what is decoration, and what did over-simplifying throw away.
 
 ---
 
@@ -71,7 +71,7 @@ flowchart LR
 
 > ### ⚠ CORRECTION 2026-08-08 — the RAW arbiter claim does not hold as written
 >
-> [[4-process/proposal-loop-2.md|proposal-loop-2.md]] found this and **I verified it independently before accepting it.** `readers-tanakh/scripts/regenerate_english.py` is the canonical English-layer generator, and its own docstring says it distributes KJV words "to the right ATU cola" over `v2/heb` — i.e. the English gold's *line breaks come from our own binding rules*. So the Isaiah oracle compares **atu-method-on-BoFM against atu-method-on-Tanakh**. The edge label "vs RAW, never canon-vs-canon" is unearned.
+> [[4-process/records/proposal-loop-2.md|proposal-loop-2.md]] found this and **I verified it independently before accepting it.** `readers-tanakh/scripts/regenerate_english.py` is the canonical English-layer generator, and its own docstring says it distributes KJV words "to the right ATU cola" over `v2/heb` — i.e. the English gold's *line breaks come from our own binding rules*. So the Isaiah oracle compares **atu-method-on-BoFM against atu-method-on-Tanakh**. The edge label "vs RAW, never canon-vs-canon" is unearned.
 >
 > **What the oracle still legitimately measures.** The two sides hold the *rules* roughly constant and vary the *substrate* — BHSA gold clause atoms on one side, Stanza EModE on the other. So it is a valid instrument for **substrate quality**, which is exactly how [[2-evidence/finding-substrate-loop-diagnosis.md|finding-substrate-loop-diagnosis.md]] used it. What it cannot do is arbitrate whether the **rules** are right: if a rule is wrong, both sides are wrong identically and the comparison is silent.
 >
@@ -132,7 +132,7 @@ This is the section the design lives or dies by. Four entry points, one shared s
 
 ## What changes, ranked by how far the improvement travels
 
-1. **Integration is part of filing.** A finding is not filed when a page appears in `2-evidence/`; it is filed when the pages it contradicts or refines have been revised in the same turn. *Travels furthest, costs nothing, and is the difference between depositing and earning.* Measured: **5.80 links per page against the meta-wiki's 12.84** — a neutral metric applied identically to both, after [[4-process/proposal-loop-2.md|proposal-loop-2.md]] correctly caught that the first figure (5.54) was stale *and* produced by a filter that penalised meta-wiki's link style. Under our own biased filter meta-wiki scored 3.96 and looked worse than us; under the neutral rule we are at **~45%** of their density, so the direction and rough magnitude survive but the original number did not deserve the confidence it was given.
+1. **Integration is part of filing.** A finding is not filed when a page appears in `2-evidence/`; it is filed when the pages it contradicts or refines have been revised in the same turn. *Travels furthest, costs nothing, and is the difference between depositing and earning.* Measured: **5.80 links per page against the meta-wiki's 12.84** — a neutral metric applied identically to both, after [[4-process/records/proposal-loop-2.md|proposal-loop-2.md]] correctly caught that the first figure (5.54) was stale *and* produced by a filter that penalised meta-wiki's link style. Under our own biased filter meta-wiki scored 3.96 and looked worse than us; under the neutral rule we are at **~45%** of their density, so the direction and rough magnitude survive but the original number did not deserve the confidence it was given.
 2. **Build the English bidirectional filter** — a `Workflow` over the ~503 Isaiah over-merge candidates. *Unstalls the only loop that can compound; fails cheap if the English test rejects most candidates.*
 3. **Scheduled independent semantic lint.** *The failure bearing. Cannot be me.*
 4. **Budget the schema; every amendment names what it displaces.** 18,410 chars against the meta-wiki's 9,497, growing monotonically. *It is the rate.*
@@ -144,7 +144,7 @@ This is the section the design lives or dies by. Four entry points, one shared s
 
 ## What this is most likely to have wrong
 
-Stated in advance, so [[4-process/proposal-loop-2.md|proposal-loop-2.md]] has somewhere to start — and because I was wrong once already today on this material.
+Stated in advance, so [[4-process/records/proposal-loop-2.md|proposal-loop-2.md]] has somewhere to start — and because I was wrong once already today on this material.
 
 - **"Our claims are checkable against sources" may be overstated.** The GIGO correction exists precisely because Hebrew-anchored gold is *not* English ground truth. If no adequate arbiter exists for English idea-units, CANON cannot compound and the prior no-ingest-loop ruling was right.
 - **Three organs may be too few** — the simplification could be hiding a real distinction, exactly as my two-loop draft hid one.

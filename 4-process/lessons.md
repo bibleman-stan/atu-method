@@ -90,7 +90,7 @@ proposal cited and I had not read to the end.
 
 ### [2026-08-09] Do not architect from an uninventoried system
 
-[[4-process/master-proposal-rebuild.md|master-proposal-rebuild.md]] was withdrawn with eight false inventory claims,
+[[4-process/records/master-proposal-rebuild.md|master-proposal-rebuild.md]] was withdrawn with eight false inventory claims,
 including measuring HTML renderers and calling them rule code, and proposing to
 design a spec system that already exists — 62 YAML specs plus `spec_runner.py`.
 

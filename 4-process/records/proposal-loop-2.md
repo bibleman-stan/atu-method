@@ -7,7 +7,7 @@ cssclasses:
 
 > **Plain-language version.** Loop 1 proposes a shape for the whole system and asks to be attacked from two sides: what is decoration, and what did over-simplifying throw away. This is that attack. The short answer: the *diagnosis* in Loop 1 is largely sound and mostly survives; the *design* does not, because the one thing it claims makes gains spread — a single store checked against immutable sources — is not true of this project. The instrument that is supposed to supply the outside check is our own output measured against our own output on a better parse. And the headline number that justifies its top-ranked change cannot be reproduced from the file it cites.
 
-**Status: CRITIQUE. Written 2026-08-08.** Target: [[4-process/proposal-loop-1.md|proposal-loop-1.md]] as committed at `cea9913`. Every claim below carries a pasted receipt or is labelled PLAUSIBLE.
+**Status: CRITIQUE. Written 2026-08-08.** Target: [[4-process/records/proposal-loop-1.md|proposal-loop-1.md]] as committed at `cea9913`. Every claim below carries a pasted receipt or is labelled PLAUSIBLE.
 
 **Labels.** CONFIRMED = I ran the command / read the line this turn. PLAUSIBLE = reasoned from confirmed facts, not directly observed.
 
@@ -17,7 +17,7 @@ cssclasses:
 
 Loop 1's diagram labels the LINT→CANON edge **"vs RAW, never canon-vs-canon"** (line 56) and rests its whole compounding claim on segmentation being checkable against sources. Its companion states the strong form:
 
-> `4-process/compounding-vs-additive.md:111` — "This is precisely why the Isaiah oracle matters: it is calibrated in Hebrew syntax, **outside our own judgment** — and precisely why the gold yardstick cannot referee, since it shares the bar's calibration."
+> `4-process/records/compounding-vs-additive.md:111` — "This is precisely why the Isaiah oracle matters: it is calibrated in Hebrew syntax, **outside our own judgment** — and precisely why the gold yardstick cannot referee, since it shares the bar's calibration."
 
 **CONFIRMED — the oracle's "gold" is our own published output, not a source.**
 
@@ -80,7 +80,7 @@ $ grep -in "isaiah" 3-implementation/substrate.md
 
 The Isaiah divergence finding (`2-evidence/finding-isaiah-cross-corpus-divergence.md`, present on disk, 4,055 bytes) has **zero** reach into the claim inventory and one unrelated mention in [[3-implementation/substrate.md|substrate.md]]. Both files are inside the single store. **Gains get trapped inside the one store**, which is precisely what line 18 says a single store makes impossible:
 
-> `4-process/proposal-loop-1.md:18` — "A loop with few parts and one shared store has nowhere for a gain to get trapped."
+> `4-process/records/proposal-loop-1.md:18` — "A loop with few parts and one shared store has nowhere for a gain to get trapped."
 
 **The circularity.** Propagation does not come from the topology; it comes from change #1 (mandatory same-turn cross-page revision). But change #1 is *ranked and justified by* the propagation table. The design's virtue is supplied by an added discipline, and the discipline is justified by the design. Remove #1 and the table is false — as demonstrated above, in this repo, today.
 
@@ -124,7 +124,7 @@ date,pages,words,links,links_per_page,words_per_page,targets,orphans,buffer_page
 2026-08-08,62,118130,356,5.74,1905,77,0,36,3.03,18410
 ```
 
-Recorded: **62 pages, 5.74, 1,905 words/page.** Prose (both in Loop 1 and in `compounding-vs-additive.md:70-77`): **61 pages, 5.54, 1,907**. Re-run now: **63 pages, 5.79** (and one orphan — [[4-process/proposal-loop-1.md|proposal-loop-1.md]] itself).
+Recorded: **62 pages, 5.74, 1,905 words/page.** Prose (both in Loop 1 and in `compounding-vs-additive.md:70-77`): **61 pages, 5.54, 1,907**. Re-run now: **63 pages, 5.79** (and one orphan — [[4-process/records/proposal-loop-1.md|proposal-loop-1.md]] itself).
 
 That is a small error. The next one is not.
 
@@ -200,7 +200,7 @@ ad09219 2026-06-02 Jacob book-audit — 15 ATU defects fixed
 **CONFIRMED — the cheap first step is absent from Loop 1:**
 
 ```
-$ grep -in "re-run\|re-measure\|rerun" 4-process/proposal-loop-1.md
+$ grep -in "re-run\|re-measure\|rerun" 4-process/records/proposal-loop-1.md
 exit=1
 ```
 
@@ -332,7 +332,7 @@ $ sed -n '9,11p' c:/Users/bibleman/work/atu-nlp-wiki/Pending-Decisions.md
 `findings/` is gone. `maturation-loops.md` exists. The wiki's pending question is the *resolved* one. Loop 1 cites neither file:
 
 ```
-$ grep -n "maturation-loops\|Pending-Decisions" 4-process/proposal-loop-1.md ; echo "exit=$?"
+$ grep -n "maturation-loops\|Pending-Decisions" 4-process/records/proposal-loop-1.md ; echo "exit=$?"
 exit=1
 ```
 
@@ -361,7 +361,7 @@ if [ -z "$RELEVANT" ]; then exit 0; fi
 
 It fires only on staged BoFM corpus/canon/validator paths and blocks only on validator-count regressions vs a baseline. It has **no** ability to see a dangling citation, and no jurisdiction in atu-method. "Gates I did not author catch me; gates I authored do not" is two unrelated events narrated as a controlled comparison.
 
-The 103 figure itself is CONFIRMED only as a repeated self-report — `collapsed-maturation-loops.md:77,126` and `2-evidence/PROJECT-BRIEF-2026-08-08.md:90`, all the same author, no primary artifact. Treat as PLAUSIBLE.
+The 103 figure itself is CONFIRMED only as a repeated self-report — `collapsed-maturation-loops.md:77,126` and `4-process/records/PROJECT-BRIEF-2026-08-08.md:90`, all the same author, no primary artifact. Treat as PLAUSIBLE.
 
 **And the load-bearing condition is already failing.** Running the LINT organ this turn:
 
@@ -423,7 +423,7 @@ Applying Loop 1's own drop test ("removing it loses nothing but the part"):
 - **§"The three organs — and the RAG connection" (lines 78-88).** Three paragraphs mapping the organs onto RAG's failures. Nothing downstream depends on them; every operational claim in them is restated in the propagation table. It is motivation, not mechanism. **Drop or demote to one line.**
 - **"One circulation. Three organs. One store."** Two of the three are false (F9, F12).
 - **Circled edge numerals ①-⑤ with `linkStyle` colour assignments.** Referenced exactly once, at line 116 ("I perform ①②④ and dispatch ⑤"). Naming the edges in prose costs less than a colour key.
-- **Its own broken links.** `python 5-machinery/scripts/check_broken_pointers.py` → 4 broken wikilinks, all in `proposal-loop-1.md:10,27,139`, to `proposal-loop-2.md` and [[4-process/proposal-loop-3.md|proposal-loop-3.md]]. Forward references to unwritten documents; -3 stays broken after this file lands.
+- **Its own broken links.** `python 5-machinery/scripts/check_broken_pointers.py` → 4 broken wikilinks, all in `proposal-loop-1.md:10,27,139`, to `proposal-loop-2.md` and [[4-process/records/proposal-loop-3.md|proposal-loop-3.md]]. Forward references to unwritten documents; -3 stays broken after this file lands.
 
 **What is NOT decoration and should be kept:** §"What this is most likely to have wrong." Pre-registering six falsifiers is the strongest thing in the document — four of them (F1, F4, F8, F3) turned out to be the real defects. Keep that section in every future proposal.
 
@@ -481,8 +481,8 @@ Stated honestly. These I could not knock down.
 
 ## Related
 
-- [[4-process/proposal-loop-1.md|proposal-loop-1.md]] — the target
-- [[4-process/compounding-vs-additive.md|compounding-vs-additive.md]] · [[4-process/improvement-loops.md|improvement-loops.md]] · [[4-process/collapsed-maturation-loops.md|collapsed-maturation-loops.md]] — the context it builds on
+- [[4-process/records/proposal-loop-1.md|proposal-loop-1.md]] — the target
+- [[4-process/records/compounding-vs-additive.md|compounding-vs-additive.md]] · [[4-process/improvement-loops.md|improvement-loops.md]] · [[4-process/collapsed-maturation-loops.md|collapsed-maturation-loops.md]] — the context it builds on
 - [[2-evidence/finding-substrate-loop-diagnosis.md|finding-substrate-loop-diagnosis.md]] — the source of the F1 0.561 chain
 - `atu-nlp-wiki/admin/maturation-loops.md`, `atu-nlp-wiki/Pending-Decisions.md` — the sibling design F10 shows was already adopted
 - `meta-wiki/wiki/` — `lint-workflow.md`, `drift.md`, `schema-layer.md`, `three-layer-architecture.md`, `ops-improvement-loop.md`, `growth-curve.md`, `compounding-artifact.md`
