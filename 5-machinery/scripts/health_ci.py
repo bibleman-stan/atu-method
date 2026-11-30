@@ -62,11 +62,12 @@ CHECKERS = {
     "detect_reorg_mangles.py": ["--calibrate"],
     "check_root_resolution.py": ["--calibrate"],
     "health_ci.py": ["--calibrate"],
+    "swap_guard.py": "in-run",              # refuses a staged copy that won't compile or fails its self-test; restores the backup
     "check_broken_pointers.py": "in-run",   # reader-pass poles; prints MISCALIBRATED and exits 1
     "verify_pages_site.py": "in-run",       # index.html must be served, asserted every run
     "loop_health.py": "in-run",             # check_hooks poles; machine-local, not run on GitHub
 }
-CHECKER_NAME = re.compile(r"^(check_|verify_|validate_|detect_|decision_log|sync_vault|loop_health|health_)")
+CHECKER_NAME = re.compile(r"^(check_|verify_|validate_|detect_|decision_log|sync_vault|loop_health|health_|swap_guard)")
 SITES = [("readers-lxx", "lxx-reader.com"), ("readers-vulgate", "vulgate-reader.com"),
          ("readers-gnt", "gnt-reader.com"), ("readers-tanakh", "tanakh-reader.com"),
          ("readers-bofm", "bomreader.com")]
@@ -143,6 +144,15 @@ def checker_audit(report: list) -> bool:
     for name in sorted(set(CHECKERS) - set(present)):
         report.append(f"FAIL registered checker `{name}` no longer exists — update CHECKERS")
         ok = False
+    # Guards are checkers too (m25): every tracked hook must carry a self-test.
+    hooks_dir = REPO / "5-machinery" / "hooks"
+    for hook in sorted(hooks_dir.glob("*.py")) if hooks_dir.is_dir() else []:
+        code, out = run([PY, str(hook), "--selftest"], cwd=REPO, timeout=300)
+        if code != 0:
+            report.append(f"FAIL guard `{hook.name} --selftest` exited {code}: {out.strip().splitlines()[-1:]}")
+            ok = False
+        else:
+            report.append(f"ok   guard `{hook.name}` self-test passes")
     return ok
 
 

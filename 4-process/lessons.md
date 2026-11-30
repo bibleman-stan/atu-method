@@ -34,6 +34,7 @@ precedence claim about the methodology.
 - ~~**[2026-08-09] I built a detector after promoting "calibrate detectors" — and did not calibrate it**~~ → mechanism: the scheduled health run tests every checker first (m21), 2026-11-30, decision m25
 - ~~**[2026-08-09] The COUNTS-HEADLINE gate reads a year as a count**~~ → fixed in the hook with both poles, 2026-11-30, decision m26
 - ~~**[2026-08-09] A multi-path `git add` fails atomically**~~ → **retired, not promoted** (one occurrence; the habit is practised), 2026-11-30, decision m24
+- ~~**[2026-11-30] Editing a live guard piece by piece locked out its own repair**~~ → **mechanism**, same day, at Stan's request (*"write a skill or hook or something so you stop making the same mistakes?"*): `5-machinery/hooks/session_pitfalls.py` P4 refuses in-place edits of any guard file and points to `5-machinery/scripts/swap_guard.py` (compile → self-test → backup → one-step swap). The same hook blocks the day's three repeated PowerShell traps: P1 BOM-writing `-Encoding utf8`, P2 JSON piped into Python, P3 `gh run watch` fed from `ConvertFrom-Json`. Self-test 10/10; live probe refused; registered with the weekly health run (m25).
 
 ---
 

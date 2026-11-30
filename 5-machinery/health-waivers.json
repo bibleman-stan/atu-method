@@ -253,6 +253,11 @@
    "max": 4,
    "since": "2026-11-30",
    "why": "known regression above the 2026-05-29 baseline; Pending-Decisions m2 (set-diff first, never --update-baseline)"
+  },
+  "validate_doc_pointers.py": {
+   "max": 3,
+   "since": "2026-11-30",
+   "why": "GitHub-only: 3 doc references to Parry data that is gitignored by design (readers-bofm .gitignore:65 and :107; CLAUDE.md third-party rule) - resolves on Stan's machine (0 there)"
   }
  }
 }
