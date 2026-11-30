@@ -54,11 +54,83 @@ def required_depth(py: Path, root: Path) -> int:
     return len(py.resolve().relative_to(root.resolve()).parts) - 1 + 1
 
 
+def calibrate() -> bool:
+    """Both poles (atu-method m25, 2026-11-30): a script that walks the right
+    number of parents MUST pass; one that walks one too few MUST be flagged —
+    for both idioms. Before this, the checker had never been shown to catch
+    anything."""
+    import tempfile
+    ok = True
+    with tempfile.TemporaryDirectory() as td:
+        root = Path(td) / "repo"
+        d = root / "5-machinery" / "scripts"
+        d.mkdir(parents=True)
+        cases = [
+            ("good_pathlib.py", "REPO_ROOT = Path(__file__).resolve().parent.parent.parent\n", 0),
+            ("bad_pathlib.py", "REPO_ROOT = Path(__file__).resolve().parent.parent\n", 1),
+            ("good_os.py", "_REPO_ROOT = os.path.dirname(os.path.dirname(_SCRIPT_DIR))\n", 0),
+            ("bad_os.py", "_REPO_ROOT = os.path.dirname(_SCRIPT_DIR)\n", 1),
+        ]
+        for name, body, _ in cases:
+            (d / name).write_text(body, encoding="utf-8")
+        wrong = {rel.split("/")[-1] for rel, *_ in scan(root, fix=False)[0]}
+        for name, _, want_flag in cases:
+            got = 1 if name in wrong else 0
+            good = got == want_flag
+            ok &= good
+            print(f"  [{'PASS' if good else 'FAIL'}] {name} {'flagged' if got else 'passes'} (want {'flagged' if want_flag else 'passes'})")
+    return ok
+
+
+def scan(root: Path, fix: bool):
+    wrong, checked, fixed = [], 0, 0
+    for py in sorted((root / "5-machinery").rglob("*.py")):
+        src = py.read_text(encoding="utf-8", errors="replace")
+        changed = False
+        rel = py.relative_to(root).as_posix()
+        need = required_depth(py, root)
+        for m in ROOT_ASSIGN.finditer(src):
+            checked += 1
+            have = m.group("walk").count(".parent")
+            if have == need:
+                continue
+            wrong.append((rel, m.group("name"), have, need))
+            if fix:
+                src = src.replace(m.group(0), f"{m.group('indent')}{m.group('name')} = "
+                                  f"Path(__file__).resolve()" + ".parent" * need)
+                changed = True
+        for m in DIRNAME_ASSIGN.finditer(src):
+            checked += 1
+            have = m.group("walk").count("os.path.dirname(")
+            want = need - 1
+            if have == want:
+                continue
+            wrong.append((rel, m.group("name"), have, want))
+            if fix:
+                src = src.replace(m.group(0), f"{m.group('indent')}{m.group('name')} = "
+                                  + "os.path.dirname(" * want + m.group("seed") + ")" * want)
+                changed = True
+        if changed:
+            py.write_text(src, encoding="utf-8", newline="\n")
+            fixed += 1
+    return wrong, checked, fixed
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("repo")
+    ap.add_argument("repo", nargs="?")
     ap.add_argument("--fix", action="store_true")
+    ap.add_argument("--calibrate", action="store_true")
     args = ap.parse_args()
+
+    print("calibration — both poles must pass before this tool may report")
+    if not calibrate():
+        print("MISCALIBRATED — refusing to report")
+        return 1
+    if args.calibrate:
+        return 0
+    if not args.repo:
+        ap.error("repo required (or --calibrate)")
 
     root = REPOS / args.repo
     if not (root / "5-machinery").exists():

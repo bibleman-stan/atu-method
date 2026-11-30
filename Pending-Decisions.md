@@ -25,42 +25,10 @@ this is a decisions document; the resolved should be in a log somewhere."*
 ### m27 — Retraction sub-pattern "rhetorical-figure smuggling" (3 strikes) — promote?
 
 **The pattern:** three times a rhetorical pattern was used as a break criterion and later withdrawn — breath-tests retired (2026-04-19), stab-commata withdrawn (2026-04-23), three §3.7 subsections (2026-04-25). Counted under m10's distinct-events rule.
-**Recommendation: hold — decide together with m14.** One of the three strikes is *breath*; promoting now would harden the rejection of breath at the moment m14 is reconsidering it. **Cons:** a due promotion left waiting is the stall m16 exists to end — so this one is tied to m14 by name, not left open-ended.
+**m14 was decided (b) on 2026-11-30 — so this is now due.** **Updated recommendation: promote, in a narrowed form** that m14 (b) itself implies: *"No rhetorical or prosodic cue may LICENSE a break; such cues may only ACTIVATE a break that grammar already licenses."* Read that way, the three strikes were one mistake made three times — a rhetorical pattern used as the *licensor* — not three rejections of rhetoric or breath as such; which is the false dichotomy Stan named. The promotion then protects m14 (b) instead of contradicting it. (Earlier recommendation, superseded: hold until m14.) **Cons:** a due promotion left waiting is the stall m16 exists to end — so this one is tied to m14 by name, not left open-ended.
 
 **Stan, 2026-11-30 — HOLD:** *"we could be creating false dichotomies at the very least."* The note is wider than this item: "rhetoric/breath **as** a criterion" vs "grammar **as** the criterion" may itself be the false dichotomy — which is exactly the shape of m14's option (b)/(c) (grammar licenses, other cues activate). Decide m27 *with* m14, and test whether the three strikes were really one mistake (rhetoric made *sole* licensor) rather than three rejections of rhetoric as such.
 
-
-### m14 — [2026-11-30] The method's criterion: is the bidirectional test the sole judge of a break?
-
-> **Stan, 2026-11-30 (on m27, applies here):** *"we could be creating false dichotomies at the very least."* Read the options below with that in mind — (a) vs (b)/(c) may be less a choice between criteria than a question of which cue *licenses* a break and which *activates* it. m27 is decided together with this.
-
-**The ask.** Four threads from August and today are one decision. (1) The board was named
-`colometry-project` because good line breaks are the deliverable and the ATU claim is
-unproven. (2) Gate 0 disqualified every outside yardstick (Skousen, te'amim, Marschall) for
-measuring line breaks rather than thought — which stops being a disqualification if line
-breaks are the product. (3) atu-nlp-wiki's AICTP ruling says a boundary is set by
-*"convergence of cues, never a single arbiter"*, while [[CLAUDE.md]] says the bidirectional
-test is the **sole arbiter**. (4) Stan's 2026-11-30 proposal: natural breath as a reason a
-break may be taken (not must be). `readers-bofm` is already ruling BoFM-level instances of
-this shape (a1–a5, a11, a12: "grammar says where a break is allowed, the reading decides
-whether to take it").
-
-**Options.**
-- (a) **Keep the test as sole arbiter** — breaks are licensed only by §2.1/§2.2.
-- (b) **Grammar decides where a break is allowed; the bidirectional test guards against
-  stranded fragments; a read-aloud test decides which allowed breaks to take**, and
-  success is measured against outside witnesses (Skousen lines, te'amim, the gold yardstick).
-- (c) Convergence of several cues with no fixed precedence.
-
-**Recommendation: (b).** It reconciles all four threads, turns "what is good colometry?"
-into something measurable, and matches what `readers-bofm` is already doing case by case.
-
-**Cons.** It reopens the method's central rule — a framework change under §7. Breath was
-retired 2026-04-19, and no program can check a breath judgment. *Rhetorical-figure
-smuggling* has been withdrawn three times (see m10), and *breath-tests retired* is one of
-those strikes. And the non-finite predication ruling (m1) becomes decisive, but is
-unexecuted. The `readers-bofm` Mosiah trial (a1–a4, a11, a12) is the evidence for this
-decision; deciding before it reports would be deciding blind.
 
 ### m15 — [2026-11-30] Regenerate the 13 BoFM books that lag the code?
 

@@ -105,7 +105,7 @@ Mechanical-first per `1-method/framework.md` §3. **Live state per reader = `2-e
 
 ## Methodology keystones (cross-corpus, load-bearing)
 
-- **Bidirectional ATU test is SOLE arbiter** — gold is candidate-source, not verdict; genre/punctuation/external units NEVER criteria. → [[memories/operational/feedback_external_unit_is_not_atu.md|feedback_external_unit_is_not_atu.md]]
+- **Bidirectional ATU test is SOLE arbiter** — gold is candidate-source, not verdict; genre/punctuation/external units NEVER criteria. **⚠ Superseded in direction by Stan's 2026-11-30 decision m14 (b)** (`Decision-Log.md`): grammar *licenses* where a break may fall; the bidirectional test *guards* against stranded fragments; a read-aloud test decides which licensed breaks to *take*; success is measured against outside witnesses. Framework amendment pending its §7.3 audit — until it lands, do not edit canon on either wording; flag conflicts. → [[memories/operational/feedback_external_unit_is_not_atu.md|feedback_external_unit_is_not_atu.md]]
 - **Conformance ≠ correctness** — reveal-by-reading on genre-spread sample; validator ticks are proxies, not regressions. → [[memories/operational/feedback_conformance_is_not_correctness.md|feedback_conformance_is_not_correctness.md]]
 - **Punctuation has ZERO force ALL corpora** — never split/bind on a mark; treat parataxis ≡ ccomp; punctuation is a symptom not cause.
 - **Doctrine is QUALITY CONSTRAINT, not sequencing** — ship deployed products before infrastructure for zero-user corpora.
