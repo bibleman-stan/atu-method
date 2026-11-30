@@ -72,6 +72,21 @@ SITES = [("readers-lxx", "lxx-reader.com"), ("readers-vulgate", "vulgate-reader.
          ("readers-bofm", "bomreader.com")]
 REGRESSION_RE = re.compile(r"^\s*(validate_\S+\.py): baseline=(\d+) -> current=(\d+)", re.M)
 
+# The coverage boundary of the GitHub run, stated rather than hidden (meta-wiki
+# #61: an exemption is a silent coverage boundary unless it is named and poled).
+# These exist only on Stan's machine — gitignored `private/` (a Dropbox
+# junction), untracked `research/` and staging folders, his home folder, and
+# repos the workflow does not check out — so on GitHub a pointer to them can
+# never resolve. They are still checked on his machine by check_broken_pointers.
+# First GitHub run, 2026-11-30: 19 such pointers reported as NEW; all of this kind.
+LOCAL_ONLY = re.compile(
+    r"-> (?:~/|.*\bprivate/|.*\bresearch/|.*\bbiblical-corpora/|.*\breaders-gnt-morph/|"
+    r".*\brev-reader/|.*data/text-files/v1-clause/|.*2-evidence/projection-v1/)")
+
+
+def is_local_only(finding: str) -> bool:
+    return bool(LOCAL_ONLY.search(finding))
+
 
 def run(args, cwd=None, timeout=1800):
     env = dict(os.environ, PYTHONIOENCODING="utf-8")
@@ -100,7 +115,12 @@ def calibrate() -> bool:
     m = REGRESSION_RE.findall("  validate_rule_12_compound_verb.py: baseline=1 -> current=3  (+2)\n")
     ok2 = m == [("validate_rule_12_compound_verb.py", "1", "3")]
     print(f"  [{'PASS' if ok2 else 'FAIL'}] validator regression line parses")
-    return ok and ok2
+    ok3 = (is_local_only("reader_pointers: readers-gnt/CLAUDE.md -> private/01-method/")
+           and is_local_only("reader_pointers: readers-tanakh/CLAUDE.md -> ~/repos/biblical-corpora/bhsa/")
+           and not is_local_only("reader_pointers: readers-gnt/CLAUDE.md -> 1-method/framework.md")
+           and not is_local_only("hub_doc_paths: 00-start-here.md -> 2-evidence/missing.md"))
+    print(f"  [{'PASS' if ok3 else 'FAIL'}] machine-local boundary: private/ and ~/ set aside on GitHub; repo paths still fail")
+    return ok and ok2 and ok3
 
 
 def checker_audit(report: list) -> bool:
@@ -140,10 +160,16 @@ def pointers(report: list, waivers: dict, write: bool) -> bool:
         today = _dt.date.today().isoformat()
         waivers["pointers"] = {f: {"since": today, "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"}
                                for f in sorted(found)}
-    new, stale = compare(found, waivers.get("pointers", {}))
-    report.append(f"{'ok  ' if not new else 'FAIL'} pointers: {len(found)} known-broken, {len(new)} NEW")
+    on_github = bool(os.environ.get("GITHUB_ACTIONS"))
+    local = sorted(f for f in found if is_local_only(f)) if on_github else []
+    new, stale = compare(found - set(local), waivers.get("pointers", {}))
+    report.append(f"{'ok  ' if not new else 'FAIL'} pointers: {len(found) - len(local)} checked, "
+                  f"{len(found) - len(local) - len(new)} known-broken (waived), {len(new)} NEW")
+    if local:
+        report.append(f"     {len(local)} machine-local pointer(s) not checkable on GitHub (private/, ~/, untracked) — "
+                      "checked on Stan's machine instead")
     report += [f"     NEW  {x}" for x in new]
-    report += [f"     fixed — remove waiver: {x}" for x in stale]
+    report += [f"     fixed — remove waiver: {x}" for x in stale if not (on_github and is_local_only(x))]
     return not new
 
 
