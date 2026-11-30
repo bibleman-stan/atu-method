@@ -122,7 +122,7 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 | Provenance | Hebrew B10 (purposive infinitive construct) |
 | Confidence | HIGH |
 | Risk lens | Over-merge risk: low. `τοῦ + INF` is unambiguously a non-finite construction; cannot stand alone as an independent ATU under the bidirectional test. |
-| Test cases | Ruth 1:1 `καὶ ἐπορεύθη ἀνὴρ ἀπὸ Βαιθλεεμ…` + `τοῦ παροικῆσαι ἐν ἀγρῷ Μωαβ` → one ATU. Gen 22:5 `… τοῦ προσκυνῆσαι` (purposive). |
+| Test cases | Ruth 1:1 `καὶ ἐπορεύθη ἀνὴρ ἀπὸ Βαιθλεεμ…` + `τοῦ παροικῆσαι ἐν ἀγρῷ Μωαβ` → one ATU. Gen 22:5 `… τοῦ προσκυνῆσαι` (purposive). **⚠ Wrong example (checked 2026-11-30 against `readers-lxx/data/text-files/v1.5/grk/01-genesis/genesis-22.txt`):** Gen 22:5 reads `καὶ προσκυνήσαντες ἀναστρέψωμεν` — an aorist participle, no τοῦ + infinitive. Replacement example to be chosen with the audit-gated fix. |
 
 ### LXX-B5 — Bare λέγων / εἶπεν speech-frame complement binds forward
 
@@ -188,7 +188,7 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 |---|---|
 | Trigger | (Hebrew side: `הִנֵּה X` + asyndetic-qatal attribute. Greek: `ἰδοὺ` + NP + verb.) |
 | Action | **PARTIALLY PORTED via LXX-B0** |
-| Justification | The Hebrew `הִנֵּה X` + descriptive attribute pattern (B8) renders into Greek as `ἰδοὺ X` + clause. Whether this is one ATU or two in Greek depends on whether CATSS aligned them to one MT atom; LXX-B0 collapses if so. Adding a Greek-side `ἰδοὺ`-trigger rule would risk over-merging the *common* case where `ἰδοὺ ἐγώ` ("here I am!") stands alone as a complete response (Gen 22:1, 22:7, 22:11 all have standalone `ἰδοὺ ἐγώ` as their own ATU per gold). **No clean Greek-surface rule needed — the few B8-pattern cases that survive LXX-B0 are exactly the ones the bidirectional test wants left split.** |
+| Justification | The Hebrew `הִנֵּה X` + descriptive attribute pattern (B8) renders into Greek as `ἰδοὺ X` + clause. Whether this is one ATU or two in Greek depends on whether CATSS aligned them to one MT atom; LXX-B0 collapses if so. Adding a Greek-side `ἰδοὺ`-trigger rule would risk over-merging the *common* case where `ἰδοὺ ἐγώ` ("here I am!") stands alone as a complete response (Gen 22:1, 22:7, 22:11 all have standalone `ἰδοὺ ἐγώ` as their own ATU per gold — **⚠ corrected 2026-11-30:** 22:7 has no `ἰδοὺ ἐγώ`; Abraham answers `τί ἐστιν, τέκνον;` — 22:1 confirmed in the live text). **No clean Greek-surface rule needed — the few B8-pattern cases that survive LXX-B0 are exactly the ones the bidirectional test wants left split.** |
 | Provenance | Hebrew B8 (hineh-presentative) |
 | Confidence | HIGH (explicitly non-ported with reasoning) |
 
