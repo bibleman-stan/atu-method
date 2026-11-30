@@ -98,7 +98,7 @@ Replaces lines 22–27; footnote 1 is kept:
 
 1. Apply A to `framework.md` (and glossary line 22), with the heading rename by script.
 2. ~~Run audit round 2 on the applied text~~ — **done 2026-11-30**; see Section E.
-3. Stamp each m22 case with "criterion: m14 (b)".
+3. Stamp each m22 case with "criterion: m14 (b)". *(Blocked, 2026-11-30: m22 is not built, and its case format is readers-bofm's a13 pin, whose file format changes only after the pin sort — `readers-bofm/data/text-files/v2-adjudicated/README.md`. The stamp is a `criterion` field in that new format; readers-bofm was asked to include it. Pins ruled before 2026-11-30 carry the pre-m14 criterion, "bidirectional test, sole arbiter".)*
 4. Re-adjudicate the deployed defects the audit found, below.
 
 ## D. Audit round 1 — every finding and its resolution
