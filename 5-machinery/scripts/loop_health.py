@@ -72,6 +72,39 @@ def _git(repo: Path, *args) -> str:
         return ""
 
 
+def check_environment() -> list:
+    """Is the machine able to run the other checks at all?
+
+    Added 2026-11-30 after a fresh OS install (2026-08-16) broke five things
+    silently: git off PATH (so every _git() call returned "" and several checks
+    below printed 'unknown' / 'never' as if those were findings), the
+    readers-bofm and readers-gnt private/ junctions into Dropbox replaced by
+    empty folders, `python3` resolving to the Microsoft Store stub, the
+    atu_method package uninstalled, and no stanza models. A check that cannot
+    run must say so, not report an empty answer.
+    """
+    import shutil
+    out = []
+    if shutil.which("git") is None:
+        out.append(("FAIL", "git is not on PATH — every git-derived result below "
+                            "(dates, ages, 'never committed') is MEANINGLESS"))
+    for name in ("readers-bofm", "readers-gnt"):
+        p = REPO.parent / name / "private"
+        if p.exists() and not any(p.iterdir()):
+            out.append(("FAIL", f"{name}/private/ is empty — the Dropbox junction is "
+                                f"missing (recreate per readers-gnt/4-process/03-architecture.md)"))
+    try:
+        import importlib.util
+        if importlib.util.find_spec("atu_method") is None:
+            out.append(("WARN", "atu_method not importable — reader-repo *_ud.py "
+                                "validators will PARSE-FAIL (pip install -e atu-method)"))
+    except Exception:
+        pass
+    if not out:
+        out.append(("ok", "git on PATH, private/ junctions populated, atu_method importable"))
+    return out
+
+
 def _days_since(stamp: str) -> int | None:
     try:
         d = _dt.date.fromisoformat(stamp[:10])
@@ -118,14 +151,21 @@ def check_retraction_logs() -> list:
 
 
 def check_baselines() -> list:
+    # Both homes: the 2026-08-08..10 reorg moved validators/ to
+    # 5-machinery/validators/. Looking only at the old path made this section
+    # print NOTHING for every repo — a silent zero that read as "nothing to
+    # report" for ~110 days. A repo with validators but no baseline is now said.
     out = []
     for name in SIBLINGS:
         repo = REPO.parent / name
-        base = repo / "validators" / ".baseline.json"
-        if not base.exists():
+        rel = next((r for r in ("5-machinery/validators/.baseline.json",
+                                "validators/.baseline.json")
+                    if (repo / r).exists()), None)
+        if rel is None:
+            if (repo / "5-machinery" / "validators").is_dir() or (repo / "validators").is_dir():
+                out.append(("WARN", f"{name}: validators exist but no .baseline.json"))
             continue
-        b_date = _git(repo, "log", "-1", "--format=%ad", "--date=short", "--",
-                      "validators/.baseline.json")
+        b_date = _git(repo, "log", "-1", "--format=%ad", "--date=short", "--", rel)
         c_date = _git(repo, "log", "-1", "--format=%ad", "--date=short", "--",
                       "data/")
         if b_date and c_date and b_date < c_date:
@@ -148,7 +188,8 @@ def check_yardstick() -> list:
         age = (_dt.date.today()
                - _dt.date.fromtimestamp(os.path.getmtime(h))).days
         flag = "WARN" if age > STALE_YARDSTICK_DAYS else "ok"
-        out.append((flag, f"{h.parent.parent.parent.name}: yardstick last "
+        repo_name = next((p for p in h.parts if p.startswith("readers-")), h.name)
+        out.append((flag, f"{repo_name}: yardstick last "
                           f"modified {age}d ago"))
     return out
 
@@ -536,6 +577,7 @@ def main() -> int:
         return 0
 
     sections = [
+        ("environment (can the checks below run at all?)", check_environment),
         ("dormancy since last check", check_dormancy),
         ("full-audit due? (move-count trigger)", check_audit_due),
         ("retraction -> promotion loop", check_retraction_logs),

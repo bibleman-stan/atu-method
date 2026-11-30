@@ -15,6 +15,30 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | verify_pages_site.py: retry transient 5xx/network errors (a 503 among 970 fetches read as 'missing' and rolled tanakh back)
+
+`0fe50ab`
+
+## [2026-11-30] — | verify_pages_site.py: live domain serves exactly its guest list (byte-match vs committed HEAD; non-site sample must 404; both poles calibrated in-run)
+
+`82312d9`
+
+## [2026-11-30] queue | GitHub sign-in done; push + board edits now work from the shell
+
+`163f764`
+
+## [2026-11-30] — | reproducibility gate, first real run: 437 of 6,604 BoFM verses diverge (Alma + WoM exact); fix --regenerate, which overwrote v2/ and compared it with itself
+
+`32a5494`
+
+## [2026-11-30] pointers | deployment-status gains lxx + vulgate rows; start-here points at the board; jsonl skill runs the script that exists; queue corrects the private/ junction finding
+
+`b522464`
+
+## [2026-11-30] metadata | drop the email from license, citation, package and profile (2026-08-15 scrub, committed 2026-11-30)
+
+`6898496`
+
 ## [2026-11-30] queue | file the re-orientation findings after the 108-day dormancy
 
 `8d66056`
@@ -310,27 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-07] build | findings are a node, not an arrow — redraw Loop 5's two return edges
 
 `6e0e3db`
-
-## [2026-08-07] propose | draft the first retraction promotions — and correct my own count
-
-`9ed76d6`
-
-## [2026-08-07] measure | open the reader-observation channel (Loop 6 capture edge)
-
-`bf7a0c0`
-
-## [2026-08-07] measure | same Isaiah, two editions, 34% apart — Stan's suspicion measured
-
-`be01284`
-
-## [2026-08-07] reorg | numbered purpose-first directories at the repo root
-
-`70f2a71`
-
-## [2026-08-07] build | add Pending-Decisions.md — decisions were living in chat
-
-`2c6de5e`
-
-## [2026-08-07] — | tooling+docs: move-count audit trigger; audits must revise improvement-loops
-
-`8e96136`

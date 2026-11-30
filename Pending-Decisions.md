@@ -14,6 +14,23 @@ Resolved entries move to the bottom with their date and outcome.
 
 ## Open
 
+> **Audit 2026-11-30 (atu-audit-tier, after 108 days dormant) — status of every entry below, verified this session.** Every entry is >3 months old; none had been moved to Resolved.
+>
+> | Entry | Status | Evidence |
+> |---|---|---|
+> | Hardy extractions (08-10) | **RESOLVED** | Removed from `readers-bofm` HEAD in `6014b49` (2026-08-11). Still in git history. |
+> | Name it `colometry-project` (08-09) | **RESOLVED** | Board exists: `@colometry-project`, 33 items. |
+> | Set up a GitHub Project (08-09) | **RESOLVED** | Same board; Claude can now edit it (`gh` signed in 2026-11-30). |
+> | 🔴 LIVE EXPOSURE (08-09) | **Steps 1–2 done; step 3 still yours** | Step 1: only `private/README.md` stubs tracked. Step 2: lxx, vulgate, gnt, tanakh publish only `.github/site-files.txt` via Actions as of 2026-11-30, verified with `5-machinery/scripts/verify_pages_site.py`; bomreader.com in progress. Step 3 (history rewrite) untouched. |
+> | Reproducibility gate (08-09) | **RUN** | 437 / 6,604 BoFM verses diverge — see the entry. |
+> | Greenfield vs new core (08-08) | **STALLED — Stan** | Gated on the criterion decision (re-orientation 2026-11-30). |
+> | Wiki `findings/` → atu-method loop-closer (08-08) | **STALLED — Stan** | Proposed, never ratified. |
+> | Framework §1 NOT-list (08-07) | **STALLED — Stan** | No ruling. |
+> | Non-finite predication (08-07) | **STALLED — ruled, never executed** | §7.3 audit + yardstick never run. Now central to the breath/clause criterion question. |
+> | Four bofm validator regressions (08-07) | **STALLED** | Per-violation set-diff "in progress" since 08-07; never landed. Still blocking the bofm hook commit (rule_12 +2, rule_15 +3, rule_19 +10, rule_29 +1). |
+> | Retraction promotions (08-07) | **STALLED — Stan** | Both drafts denied 08-07; the 08-12 recount found `rhetorical-figure smuggling` due again — and *breath-tests retired* is one of its three strikes, which collides with the current breath proposal. |
+> | Repo reorganization (08-07) | **RESOLVED** | Five-tier shape in all reader repos (commits 2026-08-08..10). |
+
 ### [2026-08-10] Publish the Hardy-derived extractions, or keep them local?
 
 Surfaced while narrowing the `research/` ignore in `readers-bofm`. That folder held our own analysis, two copyrighted PDFs, and a third class: **extractions derived from those PDFs.** Our own work moved into the tiers; the PDFs stay ignored forever. The derived set is the open question:
@@ -383,4 +400,9 @@ readers-bofm reorganized to numbered, purpose-first directories at the repo root
 
 ## Resolved
 
-*(none yet — entries move here with date and outcome)*
+*Bodies stay in place above so their reasoning is not lost; this list records the outcome.*
+
+- **[2026-08-10] Hardy extractions** — resolved 2026-08-11 by removal: `readers-bofm` `6014b49` dropped `hardy_intertext.json` + `hardy_phrase_index.json` and the layers that used them. History not rewritten.
+- **[2026-08-09] Name it `colometry-project`** — done; the board carries the name.
+- **[2026-08-09] Set up a GitHub Project** — done 2026-08-09; first verified-status pass 2026-11-30 (5 Done, 2 In Progress).
+- **[2026-08-07] Repo reorganization** — done: five-tier shape propagated to every reader repo 2026-08-08..10.
