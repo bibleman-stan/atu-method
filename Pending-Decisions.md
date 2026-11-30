@@ -24,6 +24,8 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ### m11 — [2026-08-08] Greenfield rebuild, or a new core with the old parts?
 
+> **2026-11-30 (later) — overtaken by events; recommend CLOSE as "repair in place".** Its precondition (the reproducibility gate) has run; the missing decision record it diagnosed now exists (the ID'd `Decision-Log.md` files, `2-evidence/decision-log.jsonl`, and approved m22 — rulings as replayable cases); the arbiter question is answered by m14's outside witnesses; and the 2026-11-30 work repaired the existing system rather than replacing it. **Recommendation: close as "keep and repair"; reopen only if the m14 amendment or m22 shows the current core cannot carry them.**
+
 > **⚠ 2026-08-09 — the master proposal built on this entry is [[4-process/master-proposal-rebuild.md|WITHDRAWN]].** Its inventory was wrong on eight counts, including that a 62-spec YAML rule system already exists in `readers-tanakh/validators/specs/`. This entry's *question* stands; its framing of what exists does not. **Decide the reproducibility gate above first.**
 
 Stan: *"I fear we need to blow up the current system and build a greenfield… the current system seems too complex and dysfunctional to maintain; there was not enough forethought given to the engineering design workflow; there are a lot of good pieces, but they might not be from the right LEGO sets, or at least not assembled correctly."*
@@ -86,6 +88,8 @@ Meanwhile the assets that look expensive are mostly **portable, not re-earned**:
 
 ### m13 — [2026-08-09] Rewrite git history to purge `private/` canon from the public repos?
 
+> **2026-11-30 — mostly moot; narrowed.** The 2026-08-07 reorg moved `readers-bofm`'s rulebook out of `private/` into tracked `1-method/`, so it is **public at HEAD**; `readers-tanakh` tracks its 2026-05-18 rulebook under `_archive/` — also public at HEAD (both checked with `git ls-files`). Rewriting history would hide nothing for those two. **Only `readers-gnt`'s rulebook and its eight `audit-trail` files remain private-only (in history).** Two questions remain: (1) **was the 2026-08-07 publication of the BoFM rulebook deliberate?** — it reverses `_north_star.md`'s "private method canon untracked from public remotes" — if yes, that line is stale and should be updated; (2) is GNT's history worth a force-push that breaks cited commit hashes? **Recommendation: (1) confirm deliberate and update the north star; (2) do not rewrite history.**
+
 > **2026-11-30 — only step 3 is still open.** Steps 1–2 are done: only `private/README.md` stubs are tracked, and all five sites now publish only their guest list via Actions (`CLAUDE.md` / `Pending-Decisions.md` → 404 on every domain; verified with `5-machinery/scripts/verify_pages_site.py`). The repos stay public, so history still holds `colometry-canon.md` and the GNT audit-trail files.
 
 **Stan asked whether `.gitignore` actually hid the `private/` folders. Verified this turn: the ignore rules are correct in all five reader repos, but `.gitignore` never untracks a file that was already committed — and files were.**
@@ -120,6 +124,8 @@ Meanwhile the assets that look expensive are mostly **portable, not re-earned**:
 
 ### m12 — [2026-08-08] Retire the wiki's `findings/`; make atu-method the loop-closer?
 
+> **2026-11-30 — still open; the heading above is stale** (it *is* filed — here). The wiki side is **done**: `atu-nlp-wiki/findings/` is gone and `admin/maturation-loops.md` exists (checked). **Our half is not:** F-001 has not been received into `2-evidence/`, and `4-process/improvement-loops.md` has not been renamed. Note the collision this entry's session found (wiki: *"convergence of cues, never a single arbiter"* vs. our "sole arbiter") is largely resolved by m14 (b). **Recommendation unchanged: ratify, then do steps 1–5.**
+
 Worked out in the atu-nlp-wiki session 2026-08-08 and originally **recorded here because it existed only in that session's transcript**.
 
 > **⚠ RE-VERIFIED 2026-08-08, later the same day — the paragraph below this one is now false and is kept only as a record of what changed.** The earlier text read: *"`findings/F-001-marschall-1ne3.md` is still present, `admin/maturation-loops.md` was never created."* Both clauses have since flipped. Re-checked in this turn: `ls -d findings` → **GONE**; `ls -la admin/maturation-loops.md` → **exists, 6,493 bytes, Aug 8 11:25**. The wiki session **executed D1 while this entry sat here claiming it hadn't.** Flagged independently by two sub-agents.
@@ -144,6 +150,8 @@ Worked out in the atu-nlp-wiki session 2026-08-08 and originally **recorded here
 **Also:** that session cites `atu-method/docs/04-process/improvement-loops.md`; there is no `docs/` since the 2026-08-07 reorg. Tell them.
 
 ### m9 — [2026-08-07] Framework §1's NOT-list — do the aural and rhetorical lenses stay excluded?
+
+> **2026-11-30 — answered in substance; recommend CLOSE.** Stan's m14 (b) and m27 rulings put the read-aloud test and rhetorical cues *in* scope — as cues that **activate** breaks grammar licenses, never as licensors. `framework.md` §1 still says the apparatus does NOT *"produce … oral-delivery markup"* or *"reveal rhetorical parallelism"* (lines 16–17), which now contradicts those rulings. Only the wording remains, and it belongs in the m14 amendment (one canon edit, one audit). **Recommendation: close m9 as answered by m14 + m27; the §1 rewording ships with the m14 amendment.**
 
 `1-method/framework.md` §1 says the apparatus does NOT "produce typography or oral-delivery markup" and does NOT "reveal rhetorical parallelism." Stan's 2026-08-06 correction — *"the whole point of colometry is to SHOW how the different types of cola (rhetorical, aural, cognitive) reveal the meaning and sense"* — names both of those as in scope.
 
