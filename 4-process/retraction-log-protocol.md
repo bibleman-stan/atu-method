@@ -28,6 +28,8 @@ No prose narration around entries. The compact format is the discipline.
 
 When **3 retractions share the same factor AND the same sub-pattern**, the sub-pattern is **promoted**:
 
+**A strike is a distinct retraction EVENT — one date and one retracted claim — not a log entry.** A cascaded canon change is logged in every repo it touches, by design; counting those rows would turn one mistake into three. (Adopted by Stan 2026-11-30, decision m10; first applied to the m27 promotion, whose three strikes were three separate events across `readers-bofm` and `readers-gnt`. Counter: `5-machinery/scripts/retraction_threshold.py`, which dedupes on date + title.)
+
 1. The sub-pattern is named explicitly in [`atu-method/memories/feedback_three_anti_default_factors.md`](../memories/feedback_three_anti_default_factors.md) under its factor; if substantial enough, a dedicated memory file is created and indexed.
 2. A corresponding rule-proposal gate refinement is added to [`atu-method/memories/feedback_rule_proposal_gates.md`](../memories/feedback_rule_proposal_gates.md) if the sub-pattern reveals a check the existing gates don't catch.
 3. The promotion is recorded as a `## YYYY-MM-DD — DISCIPLINE PROMOTED — <sub-pattern name>` block at the top of the log, citing the 3 triggering retractions.

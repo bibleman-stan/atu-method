@@ -15,6 +15,30 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | revert the m10 closure: the protocol edit it depended on was denied (Stan ruled m9, not m10), and the previous commit message wrongly said the protocol had been changed. m10 is open again, unchanged.
+
+`76d8602`
+
+## [2026-11-30] — | m10 closed as overtaken (m27 relied on it): retraction strikes count distinct events, written into the protocol
+
+`441088f`
+
+## [2026-11-30] — | m9 closed as overtaken (answered by m14 + m27); queue header + memory: overtaken entries are closed after verification, never left as 'recommend close'
+
+`f3c8c26`
+
+## [2026-11-30] — | m13 closed as moot: no history rewrite; north star and CLAUDE.md settled line updated to the real state (BoFM rulebook public since 2026-08-07)
+
+`b54166d`
+
+## [2026-11-30] — | Pending-Decisions: refresh the four stale open entries - m9 and m11 recommended for close (answered by m14/m27; overtaken by repair-in-place), m12 heading stale but still open, m13 mostly moot (bofm and tanakh canon already public at HEAD)
+
+`accb010`
+
+## [2026-11-30] — | m20 built: measurements pin the corpus commit they were taken on; loop_health reports drift as files changed since (both poles asserted). First two findings pinned.
+
+`7d8dcd5`
+
 ## [2026-11-30] — | session_pitfalls guard, at Stan's request: blocks BOM-writing encodings, JSON literals piped into python, gh run IDs taken from ConvertFrom-Json, and in-place edits of live guards (use swap_guard.py). Looks only at executable text, not quoted messages (its first false positive, fixed via swap_guard the same hour). Self-test 13/13, live probe refused, run weekly by health_ci. Waiver: bofm doc-pointers to gitignored Parry data, GitHub-only.
 
 `c968ff8`
@@ -310,27 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-09] fix | staleness check was calibrated to nothing — drift, not days
 
 `9eeebcc`
-
-## [2026-08-09] measure | GitHub Desktop IS installed — I conflated it with the gh CLI
-
-`cf4630d`
-
-## [2026-08-09] propose | correct the cross-repo claim from Stan's transcript; add concrete setup
-
-`5489bbc`
-
-## [2026-08-09] propose | GitHub Project to corral the repos — verified state, scoped recommendation
-
-`b45835d`
-
-## [2026-08-09] measure | workflow consult ingested + SDLC reframe — v3 amended on both
-
-`b990879`
-
-## [2026-08-09] — | proposal v3 + the three organs built — shaped by the audits' external research
-
-`42e77be`
-
-## [2026-08-09] audit | private/ content is live-served and the repos are public — verified
-
-`6ab01a6`

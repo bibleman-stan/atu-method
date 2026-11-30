@@ -39,6 +39,7 @@ Findings live here, filed in the same turn they are produced (standing default #
 - [[2-evidence/finding-licensor-share.md|finding-licensor-share.md]] — claim #6 measured. The §2.2 marker license generates **345 of 29,762** BoFM lines (**1.16%**); the quarantine holds and §2.1 is load-bearing. Four of five corpora have no §2.2 registry at all, so §2.1 is currently the only licensor outside BoFM.
 - [[2-evidence/finding-requirements-phase-hole.md|finding-requirements-phase-hole.md]] — the data plane has no gold and the SDLC has no requirements phase; these are one hole, not two. Why validators measure conformance while nothing measures correctness. Three axes — plane, audience, phase — and how they stack.
 - [[2-evidence/traceability-tanakh.md|traceability-tanakh.md]] — theory → rule → validator, one row per constraint. 26 constraints all carrying a Joüon/Waltke-O'Connor source; 17 with a validator; 14 validators with no constraint at all. Generated; grounding judgments curated in `traceability-grounding.json`.
+- [[2-evidence/finding-F-001-marschall-1ne3.md|finding-F-001-marschall-1ne3.md]] — F-001, the first experiment→theory record, received from the wiki (m12) as a pinned pointer to `readers-bofm/2-evidence/research-marschall-1ne3.md`.
 - [[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding-meta-wiki-adoption-2026-11-30.md]] — what the reader repos should take from meta-wiki / Karpathy's LLM-wiki model. **Answer: no new wiki machinery** — the transferable parts are already canon; the real failures are safeguards installed but not firing (GNT's commit gate blind since May), four stale reader CLAUDE.md files, and an unratified promotion backlog.
 - [[2-evidence/finding-bofm-reproducibility-2026-11-30.md|finding-bofm-reproducibility-2026-11-30.md]] — the reproducibility gate's first real run. **437 of 6,604 BoFM verses** are not what the current code produces; Alma and Words of Mormon reproduce exactly, so it is staleness in 13 books, not noise. Rows in `decision-log.jsonl`.
 - [[2-evidence/reader-observations.md|reader-observations.md]] — Loop 6 capture channel. Your observations against verse references, so n=1 can become n=many.
@@ -54,7 +55,7 @@ Findings live here, filed in the same turn they are produced (standing default #
 
 ## 4-process — how the work governs itself
 
-- [[4-process/improvement-loops.md|improvement-loops.md]] — **the six loops and their measured status.** Four of six are reported broken. Read this before proposing process changes.
+- [[4-process/maturation-loops.md|maturation-loops.md]] — **the six loops and their measured status.** Four of six are reported broken. Read this before proposing process changes.
 - [[4-process/collapsed-maturation-loops.md|collapsed-maturation-loops.md]] — **PROPOSAL.** What the topology looks like with two conversation partners instead of four, drawn loop by loop with what is lost and how to hold it down.
 - [[4-process/retraction-log-protocol.md|retraction-log-protocol.md]] — per-repo retraction-log spec: format, the 3-strike promotion threshold, what counts as a retraction.
 - [[4-process/draft-promotions-2026-08-07.md|draft-promotions-2026-08-07.md]] — the two drafted promotions (**both denied**), the corrected count, and the protocol defect that fell out of it.

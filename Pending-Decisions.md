@@ -25,6 +25,8 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ### m11 — [2026-08-08] Greenfield rebuild, or a new core with the old parts?
 
+> **Stan, 2026-11-30 — DEFERRED, with a trigger:** *"let's revisit after we see how the new rules/loops/etc. handle a bofm-reader regeneration."* Revisit when the `readers-bofm` regeneration under the ported a1–a23 rules (m15) has run through the new machinery — health run, pins, case ledger, guards. Until then this stays open, and no one argues it either way.
+
 > **2026-11-30 (later) — overtaken by events; recommend CLOSE as "repair in place".** Its precondition (the reproducibility gate) has run; the missing decision record it diagnosed now exists (the ID'd `Decision-Log.md` files, `2-evidence/decision-log.jsonl`, and approved m22 — rulings as replayable cases); the arbiter question is answered by m14's outside witnesses; and the 2026-11-30 work repaired the existing system rather than replacing it. **Recommendation: close as "keep and repair"; reopen only if the m14 amendment or m22 shows the current core cannot carry them.**
 
 > **⚠ 2026-08-09 — the master proposal built on this entry is [[4-process/master-proposal-rebuild.md|WITHDRAWN]].** Its inventory was wrong on eight counts, including that a 62-spec YAML rule system already exists in `readers-tanakh/validators/specs/`. This entry's *question* stands; its framing of what exists does not. **Decide the reproducibility gate above first.**
@@ -86,50 +88,3 @@ Meanwhile the assets that look expensive are mostly **portable, not re-earned**:
 - **A full greenfield has one advantage this forfeits**: it forces every convention to be re-justified, and some of ours — the five-tier scheme, per-repo naming drift, the memory namespace — have never been justified at all.
 
 > **2026-11-30 — now unblocked.** It was gated on m14, which Stan decided (b) the same day: grammar licenses, the bidirectional test guards, a read-aloud test activates, outside witnesses measure. A rebuilt core would implement *that*. Note that much of this entry's reasoning (the arbiter question, the decision record) has since moved: the arbiter question is answered by m14's outside witnesses, and the decision record is m22 (rulings as replayable cases) plus the ID'd Decision-Logs. Re-read it in that light before deciding.
-
-### m12 — [2026-08-08] Retire the wiki's `findings/`; make atu-method the loop-closer?
-
-> **2026-11-30 — still open; the heading above is stale** (it *is* filed — here). The wiki side is **done**: `atu-nlp-wiki/findings/` is gone and `admin/maturation-loops.md` exists (checked). **Our half is not:** F-001 has not been received into `2-evidence/`, and `4-process/improvement-loops.md` has not been renamed. Note the collision this entry's session found (wiki: *"convergence of cues, never a single arbiter"* vs. our "sole arbiter") is largely resolved by m14 (b). **Recommendation unchanged: ratify, then do steps 1–5.**
-
-Worked out in the atu-nlp-wiki session 2026-08-08 and originally **recorded here because it existed only in that session's transcript**.
-
-> **⚠ RE-VERIFIED 2026-08-08, later the same day — the paragraph below this one is now false and is kept only as a record of what changed.** The earlier text read: *"`findings/F-001-marschall-1ne3.md` is still present, `admin/maturation-loops.md` was never created."* Both clauses have since flipped. Re-checked in this turn: `ls -d findings` → **GONE**; `ls -la admin/maturation-loops.md` → **exists, 6,493 bytes, Aug 8 11:25**. The wiki session **executed D1 while this entry sat here claiming it hadn't.** Flagged independently by two sub-agents.
->
-> **What this means for the decision:** D1 is no longer a proposal awaiting ratification on the wiki side — it is already done there, and this repo has not caught up. What remains open is *our* half: receiving F-001 into `2-evidence/`, redrawing Loop 5, the improvement→maturation rename, recording the loop-closer role, and the re-adjudication obligation. **It also demonstrates the exact failure it describes**: a dated verification claim about another workspace went stale within hours, and nothing here would have noticed.
-
-**Stan's alternative, which that session judged better than its own proposal:** the wiki keeps improving from `raw/` alone and is **write-protected from the field entirely**; atu-method gets **read access** to the theory and becomes "the end of the loop on the measuring/modifying side." Two inputs to the wiki, no others: `raw/` (Stan curates) and synthesis grounded in `raw/`.
-
-**Why it beats the `findings/` exception:** self-containment is the wiki's trust anchor; `findings/` was a hole in it and ratifying it would have legalized the hole. This removes the hole instead. It also gives the orphaned **findings→canon** edge an owner — that session's words: atu-method "is the one layer with read access to both the theory and the measurements," so carrying a measurement into a rule change "is atu-method's job."
-
-**Third path, layered rather than competing:** a measurement that matures to publication rigor is admitted to `raw/` as an immutable source, needing no exception. Bar = the circularity guard: measured against an external standard, provenance-pinned and reproducible, scope-adequate, and **disconfirming findings admissible on equal footing**. F-001 fails it today (`status: pilot`, one chapter). Their framing: "a high bar with an empty shelf beats a low bar with a leak."
-
-**If ratified, what changes here:**
-1. Receive F-001 into `2-evidence/` (explicitly left for cross-repo coordination, i.e. this repo).
-2. Redraw Loop 5: the findings→theory edge **disappears** — field measurements never reach the wiki directly. Replaced by atu-method reading the wiki read-only and adjudicating locally, plus a `raw/`-graduation edge gated by Stan.
-3. Rename `4-process/improvement-loops.md` → maturation. *Improvement* implies monotonic accretion; the thesis matures by narrowing, retracting, and letting go, and the wiki's Purpose forbids the accretion reading ("adjudicate, **not** accrete support"). Four of six loops in that document are reported broken — that is maturation, not improvement.
-4. Record atu-method's assigned role as loop-closer.
-5. Add the **re-adjudication obligation**: a thesis-lens shift stales every adjudication made under the old lens. The wiki's version sweeps its Confirms/Collides; **ours is the rule-set audit** — rules derived under "syntactic closure is sole arbiter" go stale wholesale if the criterion moves to breath-bounded chunks. Same obligation, two sides.
-
-**Recommendation: ratify, then execute 1–5 in that order.** *Why:* it dissolves a constitutional problem rather than patching it, assigns the one edge that had no owner, and keeps the wiki's trust anchor intact. *Cons:* the wiki and atu-method will diverge on purpose — the wiki's thesis page will keep saying the grain is right while this repo knows the deployed grain runs coarse — and someone must keep straight which layer is which. It also leaves the wiki showing **no** field evidence until something graduates, which is honest but looks empty.
-
-**Also:** that session cites `atu-method/docs/04-process/improvement-loops.md`; there is no `docs/` since the 2026-08-07 reorg. Tell them.
-
-### m10 — [2026-08-07] Count retraction strikes by distinct events, not log entries?
-
-> **2026-11-30 — narrowed.** The promotion this entry held back is done: Stan promoted *rhetorical-figure smuggling* as m27 ("cues activate, grammar licenses"), and the strikes were counted exactly as proposed here — distinct events, not log rows. **What is still open is only the counting rule itself**: amend `4-process/retraction-log-protocol.md` so a strike is a distinct retraction event (date + retracted claim), not a log entry. **Recommendation: adopt** — m27 already relied on it. **Cons:** none new; the rule only stops one cascaded mistake counting as three.
-
-**The ask.** Surfaced while drafting the first promotions (closed as m3). The protocol
-([[4-process/retraction-log-protocol.md|retraction-log-protocol.md]]) says *"the 3 strikes
-need not all come from one repo"* — but a cascaded canon change is logged in every repo by
-design, so pooling counts log entries and can triple one mistake. **Proposed amendment:**
-strikes count distinct retraction events (date + retracted claim).
-
-**Why it is still live.** The 2026-08-12 recount, applying exactly that rule, found one
-sub-pattern at threshold — `rhetorical-figure smuggling` (breath-tests retired 2026-04-19,
-stab-commata withdrawn 2026-04-23, three §3.7 subsections 2026-04-25). It was not re-queued.
-It now collides with m14: promoting it would harden the rejection of breath at the moment
-breath is being reconsidered.
-
-**Recommendation:** adopt the distinct-events amendment; **hold** the promotion until m14 is
-decided. **Cons:** holding a due promotion is the stall this loop already suffers from — it
-needs a date, not an indefinite wait.

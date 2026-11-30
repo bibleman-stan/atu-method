@@ -8,7 +8,7 @@ Lives at `repos/atu-method/CLAUDE.md`. **Loads when cwd is `repos/atu-method/` O
 
 ## Identity
 
-Methodology canon + shared binding-engine + per-corpus state for the biblical-reader projects. Active reader-repos that consume this methodology: `readers-tanakh`, `readers-bofm`, `readers-gnt`, `readers-gnt-morph`, `readers-lxx`, `readers-vulgate`, `rev-reader`. Cross-repo coordination NO LONGER happens via a user-home orchestrator; each reader-repo will own its own CLAUDE.md and explicitly pull atu-method conventions where needed.
+Methodology canon + shared binding-engine + per-corpus state for the biblical-reader projects. **Loop-closer** (m12, 2026-11-30): reads `atu-nlp-wiki` read-only and carries measurements into rule changes — see `4-process/maturation-loops.md` Loop 5. Active reader-repos that consume this methodology: `readers-tanakh`, `readers-bofm`, `readers-gnt`, `readers-gnt-morph`, `readers-lxx`, `readers-vulgate`, `rev-reader`. Cross-repo coordination NO LONGER happens via a user-home orchestrator; each reader-repo will own its own CLAUDE.md and explicitly pull atu-method conventions where needed.
 
 ---
 
