@@ -11,7 +11,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **To close one, say so by ID:** *"close m11: new core"*.
 - **When closed, it leaves this file** and is entered in the log under the same ID.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m16**).
+  (next: **m17**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -21,6 +21,14 @@ this is a decisions document; the resolved should be in a log somewhere."*
 ---
 
 ## Open
+
+### m16 — [2026-11-30] Clear the promotion backlog in one sitting, or retire the loop?
+
+**The ask.** The capture-and-promote loops capture and never promote: **31 retractions, 0 promotions** across the reader repos; **4 lessons** open since 2026-08-09/11, each with a named candidate guard (`4-process/lessons.md`). The detectors work — `loop_health.py` already prints *"promotion has no trigger; run the audit"* — and Claude may not both count and promote (`4-process/collapsed-maturation-loops.md:68`). So the only missing step is Stan's ratification, and nothing puts the backlog in front of him. Surfaced by the meta-wiki audit ([[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding]]); both critics named it.
+
+**Options.** (a) **One sitting:** Claude prepares the four lessons and the one due retraction sub-pattern as yes/no items; Stan rules each. (b) **Retire** the retraction→promotion protocol formally — after ~6 months and 0 promotions, deleting a dead loop removes a surface (one field report did exactly this: *"I built that loop and deleted it whole. Not fabrication, dormancy"*). (c) Leave as is.
+
+**Recommendation: (a), then decide (b) on what the sitting shows.** If the sitting produces rules, the loop is worth a cadence; if not, retire it. **Cons:** a sitting costs Stan an hour; and the one due retraction item collides with m14 (it counts *breath-tests retired* as a strike), so it should wait for m14 — see m10.
 
 ### m14 — [2026-11-30] The method's criterion: is the bidirectional test the sole judge of a break?
 

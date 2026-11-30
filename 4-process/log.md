@@ -15,6 +15,14 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] pages | all five sites publish only their guest list (verified); record the 1.5 GB audio warning and the Node 20 action deprecation
+
+`b995494`
+
+## [2026-11-30] — | audit 2026-11-30 (after 108 days dormant): loop_health gains an environment check and finds baselines again; two memories indexed; Pending-Decisions status table (4 resolved, 7 stalled named); improvement-loops Loop 4 + History
+
+`e926d68`
+
 ## [2026-11-30] — | verify_pages_site.py: retry transient 5xx/network errors (a 503 among 970 fetches read as 'missing' and rolled tanakh back)
 
 `0fe50ab`
@@ -326,11 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-07] skills | move to the portfolio — skills are Claude's, not the project's
 
 `d6d71f1`
-
-## [2026-08-07] build | de-stale the loop overview — the drift document had drifted
-
-`4bc2b42`
-
-## [2026-08-07] build | findings are a node, not an arrow — redraw Loop 5's two return edges
-
-`6e0e3db`
