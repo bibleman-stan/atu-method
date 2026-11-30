@@ -15,6 +15,10 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | m17 carried out: loop_health check_hooks() (installed==tracked, every gated path exists, no python3 stub, resume-hook marker) - proven on GNT's pre-repair hook; m21 approved and logged (build next)
+
+`23a020f`
+
 ## [2026-11-30] — | check_broken_pointers: reader pass (m17) - resolves every path in each reader's CLAUDE.md + 3-project/00-index.md, folders included; calibrated both poles; first run found 13 real dead pointers, now repaired
 
 `f85377f`
@@ -330,7 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-08] vault | CSS snippet to render mermaid loop diagrams at full width
 
 `96e56c1`
-
-## [2026-08-08] build | wikilink sweep + Current-Tasks board + rebuilt vault map
-
-`f6e0e2b`

@@ -28,26 +28,7 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 **Recommendation: yes — treat a13's pin format as the case format, make "replay every case before a rule change ships" the gate, and extend it to every corpus.** **Cons:** the ledger *"may make the past authoritative"* (`proposal-loop-3.md:341`) — a ruling made under the old criterion would block a change m14 wants, so cases need a criterion-version stamp and m14 should land first; and it adds a record Stan's rulings must flow into.
 
-> **m17–m20 and m16 come from the 2026-11-30 meta-wiki audit.** Its answer: adopt no new wiki machinery; fix the safeguards that are installed but not firing. Evidence: [[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding-meta-wiki-adoption-2026-11-30.md]].
-
-### m18 — [2026-11-30] Two user-level hook settings — apply them, or let Claude?
-
-**The ask.** Both live in machine-wide settings outside any repo, where Claude's edit was **blocked by the permission system**:
-1. **Restore the `loop_health` SessionStart hook** (lost in the 2026-08-16 reinstall): add to `~/.claude/settings.json` → `hooks.SessionStart` an entry with matcher `startup|resume|compact` and command `py -3 C:/Users/bibleman/repos/atu-method/5-machinery/scripts/loop_health.py --brief`. Scoping verified: silent outside the project family, reports inside it.
-2. **Repoint `~/.claude/hooks/inject_standing_defaults.py`** — it reads `"## STANDING BEHAVIORAL DEFAULTS"` from `~/.claude/CLAUDE.md`, where that section no longer exists (it is in `atu-method/CLAUDE.md`), so it exits silently on every resume.
-
-**Options.** (a) Stan pastes them in himself. (b) Stan grants Claude permission for these two edits. (c) Move both into git-tracked project settings (`atu-method/.claude/settings.json`) so they survive the next reinstall — but then they fire only in atu-method sessions, not the reader repos.
-**Recommendation: (b), with the hook's file path kept as-is.** One approval, and Claude verifies both fire. **Cons:** machine-local state is exactly what the reinstall wiped; (c) survives that and (a)/(b) do not — record it in the fresh-machine setup list either way.
-
-### m19 — [2026-11-30] Plant known over-merges in every over-merge audit? (after m14)
-
-**The ask.** Over-merge is the red line, and *"No validator detects over-merge"* (`readers-bofm/CLAUDE.md`) — only the adversarial audits see it. But today a clean audit cannot be told apart from a blind auditor. Meta-wiki's fault injection (TESTED there, 4/4 and 5/5 plants caught): seed 2–3 known-bad merges, drawn from Stan's own past rulings, into each audit batch; a clean verdict counts only if every plant is caught. This is CLAUDE.md #6 (calibrate every detector) applied to the audits.
-**Recommendation: yes, after m14** — the plants must come from rulings that survive the criterion decision. **Cons:** medium build; Stan approves the seed set once; plants that are too obvious teach nothing, so they rotate.
-
-### m20 — [2026-11-30] Pin each measurement to the corpus version it was taken on?
-
-**The ask.** Figures quoted in CLAUDE.md files (e.g. BoFM F1 ≈ 0.67, *"never re-run"*) carry no record of which corpus they measured, so nothing says when they went stale. Record the commit each `2-evidence/` measurement used; report staleness as "N files changed since" (`git diff <sha>..HEAD`) instead of file age. The one practice from the code-repo field reports with no precedent here.
-**Recommendation: yes, small.** **Cons:** in an active corpus the number is never zero — it reports how far a figure has drifted, not pass/fail.
+> **m16 comes from the 2026-11-30 meta-wiki audit** (m17–m21 from the same audit are decided — see the log). Its answer: adopt no new wiki machinery; fix the safeguards that are installed but not firing. Evidence: [[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding-meta-wiki-adoption-2026-11-30.md]].
 
 ### m16 — [2026-11-30] Clear the promotion backlog in one sitting, or retire the loop?
 

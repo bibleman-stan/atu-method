@@ -170,15 +170,24 @@ def check_hooks() -> list:
                 out.append(("FAIL", f"{name} {hook.name}: " + "; ".join(problems)))
             else:
                 out.append(("ok", f"{name} {hook.name}: wired (tracked == installed, every gated path exists)"))
-    # User-level resume hook: does the section it injects still exist where it looks?
+    # User-level resume hook: verified by SIDE EFFECT, not by reading its source —
+    # run it with a family payload and require that it actually emits the
+    # standing defaults (meta-wiki #77: "an unverified hook is prose wearing a
+    # mechanism's name"). It silently emitted nothing 2026-06-28..2026-11-30.
     inj = Path.home() / ".claude" / "hooks" / "inject_standing_defaults.py"
     if inj.exists():
-        src = inj.read_text(encoding="utf-8", errors="replace")
-        marker = re.search(r'start_marker\s*=\s*"([^"]+)"', src)
-        target = Path.home() / ".claude" / "CLAUDE.md"
-        if marker and target.exists() and marker.group(1) not in target.read_text(encoding="utf-8", errors="replace"):
-            out.append(("FAIL", f"inject_standing_defaults.py looks for '{marker.group(1)}' in "
-                                f"~/.claude/CLAUDE.md, which no longer has it — it injects nothing (Pending-Decisions m18)"))
+        import json as _json
+        try:
+            r = subprocess.run([sys.executable, str(inj)], input=_json.dumps({"cwd": str(REPO)}),
+                               capture_output=True, text=True, encoding="utf-8", timeout=20)
+            ctx = _json.loads(r.stdout)["hookSpecificOutput"]["additionalContext"] if r.stdout.strip() else ""
+        except Exception as e:
+            ctx = ""
+        if "STANDING BEHAVIORAL DEFAULTS" in ctx:
+            out.append(("ok", "inject_standing_defaults.py: fired with a family payload and emitted the standing defaults"))
+        else:
+            out.append(("FAIL", "inject_standing_defaults.py ran but emitted no standing defaults — "
+                                "the resume hook injects nothing"))
     return out or [("ok", "no installed hooks found")]
 
 
