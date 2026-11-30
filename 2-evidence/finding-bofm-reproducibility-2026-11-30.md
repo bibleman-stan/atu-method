@@ -1,5 +1,7 @@
 # Finding — BoFM reproducibility gate, first real run
 
+**Measured at:** `readers-bofm@726fa3a` — `data/text-files/v2` *(the last commit to touch the deployed text; pin per decision m20)*
+
 **Date:** 2026-11-30. **Instrument:** `5-machinery/scripts/decision_log.py --corpus bofm --regenerate --record` (calibrated: all three poles PASS). **Raw rows:** [`decision-log.jsonl`](decision-log.jsonl), 437 rows, `status: unreviewed`.
 
 ## Result

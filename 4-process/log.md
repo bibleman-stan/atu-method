@@ -15,6 +15,26 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | session_pitfalls guard, at Stan's request: blocks BOM-writing encodings, JSON literals piped into python, gh run IDs taken from ConvertFrom-Json, and in-place edits of live guards (use swap_guard.py). Looks only at executable text, not quoted messages (its first false positive, fixed via swap_guard the same hour). Self-test 13/13, live probe refused, run weekly by health_ci. Waiver: bofm doc-pointers to gitignored Parry data, GitHub-only.
+
+`c968ff8`
+
+## [2026-11-30] — | health_ci: when a bofm validator regresses, show what it found, not just the count
+
+`73ee690`
+
+## [2026-11-30] — | m28 carried out (two path-only bofm commits), m15 (b) logged; m11 unblocked by m14; m10 narrowed to the counting rule
+
+`2543aca`
+
+## [2026-11-30] improvement-loops | Loop 2 fired once (m27); Loop 4 gains its out-of-session scheduler (m21) and its restored hook (m18)
+
+`7c208b3`
+
+## [2026-11-30] — | m27 promoted: rhetorical-figure smuggling -> 'cues activate, grammar licenses' (Factor A, Gate A, rhetoric memory); first promotion the retraction loop has produced
+
+`9c77169`
+
 ## [2026-11-30] log | m21 + m25 built and running on GitHub
 
 `be93db5`
@@ -314,23 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-09] audit | private/ content is live-served and the repos are public — verified
 
 `6ab01a6`
-
-## [2026-08-09] — | proposal v2 + the decision log, BUILT this time — and a recommendation flip
-
-`439c68b`
-
-## [2026-08-09] audit | migration cost — master proposal WITHDRAWN; reproducibility gate is the next step
-
-`32fedac`
-
-## [2026-08-09] audit | web/frontend — "one edit plus rebuild" has no build; one finding refuted
-
-`9c0baa9`
-
-## [2026-08-09] audit | repo architecture — publish-target mechanism fails; public exposure confirmed
-
-`24dc64d`
-
-## [2026-08-09] audit | linguistic viability — three load-bearing pieces of the master proposal fail
-
-`d96f307`

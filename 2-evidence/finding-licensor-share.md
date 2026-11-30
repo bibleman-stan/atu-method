@@ -1,5 +1,7 @@
 # Finding — claim #6 measured: the marker license produces 1.16% of lines
 
+**Measured at:** `readers-bofm@6014b49` — `data/text-files/v2` *(back-pinned 2026-11-30 under decision m20 to the readers-bofm commit current on the measurement date)*
+
 **Date:** 2026-08-11. Measured by `5-machinery/scripts/measure_licensor_share.py`.
 
 ## The claim

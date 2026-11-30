@@ -191,6 +191,45 @@ def check_hooks() -> list:
     return out or [("ok", "no installed hooks found")]
 
 
+_PIN_RE = re.compile(r"\*\*Measured at:\*\*\s*`?(readers-[\w-]+|atu-method)@([0-9a-f]{7,40})`?(?:\s*—\s*`?([\w./-]+)`?)?")
+
+
+def _pin_drift(repo: Path, sha: str, scope: str) -> str | None:
+    """'N files changed since <sha>' under scope, or None if the sha is unknown."""
+    if not _git(repo, "rev-parse", "--verify", "--quiet", sha + "^{commit}"):
+        return None
+    names = _git(repo, "diff", "--name-only", f"{sha}..HEAD", "--", scope)
+    return str(len([n for n in names.splitlines() if n.strip()]))
+
+
+def check_evidence_pins() -> list:
+    """Decision m20 (2026-11-30): a measurement records the corpus commit it was
+    taken on — `**Measured at:** readers-bofm@<sha> — data/text-files/v2` — and
+    staleness is reported as files changed since, not file age. In an active
+    corpus the number is never zero; it says how far a figure has drifted."""
+    # Calibrate both poles on this repo: HEAD has drifted by 0; the first commit by >0.
+    head = _git(REPO, "rev-parse", "--short", "HEAD")
+    first = _git(REPO, "rev-list", "--max-parents=0", "HEAD").splitlines()[-1:]
+    if not head or not first or _pin_drift(REPO, head, ".") != "0" or _pin_drift(REPO, first[0], ".") in (None, "0"):
+        return [("FAIL", "evidence-pin check MISCALIBRATED (HEAD must show 0 drift, the root commit >0) — not reporting")]
+    out = []
+    for root in [REPO] + [REPO.parent / s for s in SIBLINGS]:
+        ev = root / "2-evidence"
+        if not ev.is_dir():
+            continue
+        for f in sorted(ev.glob("*.md")):
+            for m in _PIN_RE.finditer(f.read_text(encoding="utf-8", errors="replace")):
+                repo_name, sha, scope = m.group(1), m.group(2), m.group(3) or "."
+                drift = _pin_drift(REPO.parent / repo_name, sha, scope)
+                where = f"{root.name}/2-evidence/{f.name}"
+                if drift is None:
+                    out.append(("WARN", f"{where}: pinned to {repo_name}@{sha}, which that repo does not have"))
+                else:
+                    out.append(("ok" if drift == "0" else "WARN",
+                                f"{where}: measured at {repo_name}@{sha[:9]}; {drift} file(s) under {scope} changed since"))
+    return out or [("WARN", "no pinned measurements yet (m20: add **Measured at:** repo@sha — scope)")]
+
+
 def _days_since(stamp: str) -> int | None:
     try:
         d = _dt.date.fromisoformat(stamp[:10])
@@ -670,6 +709,7 @@ def main() -> int:
         ("retraction -> promotion loop", check_retraction_logs),
         ("validator baselines", check_baselines),
         ("outcome instrument (gold yardstick)", check_yardstick),
+        ("evidence pins (m20: how far has each figure drifted?)", check_evidence_pins),
         ("file-back loop", check_fileback),
         ("private/ tracking", check_private_tracked),
         ("deferred queue", check_queue),
