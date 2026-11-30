@@ -14,4 +14,6 @@ What had happened: the finding file held the ranked fixes, the board got the tas
 - The finding file (`2-evidence/`) stays the evidence record (standing default #5c), and the board holds status-changing tasks — but neither is where Stan should have to look to find out what is waiting on him.
 - A chat message is never the only home of a decision (ops10: *"A decision raised only in conversation is not raised"*).
 
+**And the reverse — close what is already decided (Stan, 2026-11-30):** when an open entry is answered by a ruling Stan has already made, it is **overtaken**: verify against the files, then *close it and log it* in the same turn. Do not leave it open with "recommend CLOSE" or call it "mostly moot" — *"if it is moot, it is moot"*; *"answered in substance; recommend CLOSE — so why did you not close?"* Only a genuinely new question stays open for him.
+
 Related: [[feedback_no_silent_parking]], [[decisions-queue-and-log]].

@@ -10,6 +10,7 @@ entries, nothing is waiting on you. Decisions already made are in
 `readers-bofm` uses `a`, so two repos never both have an "a1").
 - **To close one, say so by ID:** *"close m11: new core"*.
 - **When closed, it leaves this file** and is entered in the log under the same ID.
+- **An entry already answered by a decision Stan has made is OVERTAKEN: Claude verifies that against the files, closes it, and logs it as overtaken — it is not left open with a "recommend close".** (Stan, readers-bofm 2026-11-30: *"if entries are overtaken, remove them"*; and here: *"if it is moot, it is moot"*.)
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
   (next: **m29**).
 
@@ -112,18 +113,6 @@ Worked out in the atu-nlp-wiki session 2026-08-08 and originally **recorded here
 **Recommendation: ratify, then execute 1–5 in that order.** *Why:* it dissolves a constitutional problem rather than patching it, assigns the one edge that had no owner, and keeps the wiki's trust anchor intact. *Cons:* the wiki and atu-method will diverge on purpose — the wiki's thesis page will keep saying the grain is right while this repo knows the deployed grain runs coarse — and someone must keep straight which layer is which. It also leaves the wiki showing **no** field evidence until something graduates, which is honest but looks empty.
 
 **Also:** that session cites `atu-method/docs/04-process/improvement-loops.md`; there is no `docs/` since the 2026-08-07 reorg. Tell them.
-
-### m9 — [2026-08-07] Framework §1's NOT-list — do the aural and rhetorical lenses stay excluded?
-
-> **2026-11-30 — answered in substance; recommend CLOSE.** Stan's m14 (b) and m27 rulings put the read-aloud test and rhetorical cues *in* scope — as cues that **activate** breaks grammar licenses, never as licensors. `framework.md` §1 still says the apparatus does NOT *"produce … oral-delivery markup"* or *"reveal rhetorical parallelism"* (lines 16–17), which now contradicts those rulings. Only the wording remains, and it belongs in the m14 amendment (one canon edit, one audit). **Recommendation: close m9 as answered by m14 + m27; the §1 rewording ships with the m14 amendment.**
-
-`1-method/framework.md` §1 says the apparatus does NOT "produce typography or oral-delivery markup" and does NOT "reveal rhetorical parallelism." Stan's 2026-08-06 correction — *"the whole point of colometry is to SHOW how the different types of cola (rhetorical, aural, cognitive) reveal the meaning and sense"* — names both of those as in scope.
-
-**Recommendation:** amend the NOT-list to distinguish *what the apparatus reveals* from *what licenses a break*.
-
-**Why:** the two lists are currently conflated. Rhetoric and prosody can be things the edition surfaces without being things that determine ATU boundaries — that is exactly the licensor / constraint / witness / candidate-generator distinction already in use for te'amim. Keeping the exclusion as written contradicts what Stan says the edition is for; deleting it wholesale would let rhetoric back in as a determinant, which the §2.2:116 firewall forbids for good reason.
-
-**Cons:** any edit to §1 is a scope claim, Category B by §7.0's own diagnostic, and §1 is cited from every reader repo's canon. It also risks reopening the "rhetoric bandwagon" failure the canon has fought repeatedly — a NOT-list is a cheap defence and a nuanced replacement is a more expensive one to maintain.
 
 ### m10 — [2026-08-07] Count retraction strikes by distinct events, not log entries?
 
