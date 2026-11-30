@@ -36,6 +36,7 @@ Comparison normalises line endings (vault copies may be CRLF, repo LF).
 """
 
 import argparse
+import datetime as _dt
 import difflib
 import re
 import shutil
@@ -231,7 +232,19 @@ def main() -> int:
         for name in MIRRORED:
             root = (REPOS / name).resolve()
             if root in p.parents:
+                rel = p.relative_to(root).as_posix()
                 dst = VAULT / name / p.relative_to(root)
+                # 2026-11-30 (phone sync): never overwrite something only the vault holds.
+                # A copy carrying notes or unexplained edits is archived verbatim first;
+                # a merely stale copy is just replaced.
+                if dst.exists():
+                    state, _ = classify(p, dst, root, rel)
+                    if state in ("NOTES", "STALE+NOTES", "DIFFERS"):
+                        stamp = _dt.datetime.now().strftime("%Y%m%d-%H%M%S")
+                        arch = REPOS / "atu-method" / ".archive" / "vault-notes" / name / f"{rel}.{stamp}.md"
+                        arch.parent.mkdir(parents=True, exist_ok=True)
+                        shutil.copy2(dst, arch)
+                        print(f"archived the vault copy first ({state}) -> {arch}")
                 dst.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(p, dst)
                 same = norm(p.read_text(encoding="utf-8", errors="replace")) == \
@@ -251,6 +264,9 @@ def main() -> int:
         if state == "IN-SYNC":
             continue
         print(f"\n  {state:12} {name}/{rel}")
+        if state == "REPO-MISSING" and re.search(r"conflict|\(\d+\)\.md$|copy\.md$", rel, re.I):
+            print("      ↳ looks like a SYNC CONFLICT COPY (phone/laptop edited the same file) — "
+                  "compare it with the original before deleting either")
         for line, text in notes:
             print(f"      {'line ' + str(line) + ': ' if line else ''}{text[:160]}")
 

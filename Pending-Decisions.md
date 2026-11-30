@@ -24,17 +24,6 @@ this is a decisions document; the resolved should be in a log somewhere."*
 ## Open
 
 
-### m34 — [2026-11-30] Rename the pipeline stages: sequential numbers, and a deployed folder named for what it is?
-
-**Your ask** (via the readers-bofm session): framework §3 labels the stages *v0 → v1 → v1.5 → v2 (optional LLM) → v3 (editorial)*, then says the final rendering is committed to `data/text-files/v2/`. You find that unintuitive — *"should it not be v0 → v5?"* — and there is a real collision: **"v2" names both the LLM-adjudication stage and the deployed folder**, and the folder names differ per repo (BoFM `v2/`, Tanakh `v2/heb/`, GNT, LXX and Vulgate `v1.5/`).
-
-- **(a) Recommended — renumber the stages in the documents now; rename folders later, separately.** Stages become **v0 source · v1 parse / clause atoms · v2 binding rules (was v1.5) · v3 LLM adjudication, optional (was v2) · v4 editorial review (was v3) · v5 published edition**, with a one-line old→new map in framework §3. The deployed folders get a name that says what they are (e.g. `data/text-files/edition/`) — **never a stage number again** — done as one cross-repo move later (builders, validators, Pages guest lists and the vault all name them).
-- **(b)** Do both now in one sweep.
-- **(c)** Keep the current labels and add only the old→new note.
-
-**Why (a):** the documents are cheap to change and the confusion is in the documents; folder renames touch every builder, validator, Pages guest list and the live sites, so they belong in one planned move (`repoint-paths-safely`), not bundled with a wording change. Naming the folder by role ends the collision for good.
-**Cons:** for a while the docs say "v5 published edition" while the folders still say `v2/` and `v1.5/` — the map in §3 has to carry that; and every older commit message and finding keeps using the old numbers.
-
 ### m11 — [2026-08-08] Greenfield rebuild, or a new core with the old parts?
 
 > **⚑ Your trigger has fired (2026-11-30, `readers-bofm` `7041a6d`) — this is ready for your ruling.** You deferred it *"after we see how the new rules/loops/etc. handle a bofm-reader regeneration."* What the regeneration showed:
