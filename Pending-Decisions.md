@@ -21,7 +21,7 @@ Resolved entries move to the bottom with their date and outcome.
 > | Hardy extractions (08-10) | **RESOLVED** | Removed from `readers-bofm` HEAD in `6014b49` (2026-08-11). Still in git history. |
 > | Name it `colometry-project` (08-09) | **RESOLVED** | Board exists: `@colometry-project`, 33 items. |
 > | Set up a GitHub Project (08-09) | **RESOLVED** | Same board; Claude can now edit it (`gh` signed in 2026-11-30). |
-> | 🔴 LIVE EXPOSURE (08-09) | **Steps 1–2 done; step 3 still yours** | Step 1: only `private/README.md` stubs tracked. Step 2: lxx, vulgate, gnt, tanakh publish only `.github/site-files.txt` via Actions as of 2026-11-30, verified with `5-machinery/scripts/verify_pages_site.py`; bomreader.com in progress. Step 3 (history rewrite) untouched. |
+> | 🔴 LIVE EXPOSURE (08-09) | **Steps 1–2 done; step 3 still yours** | Step 1: only `private/README.md` stubs tracked. Step 2: **all five sites** publish only `.github/site-files.txt` via Actions as of 2026-11-30, each verified with `5-machinery/scripts/verify_pages_site.py` (every guest-list file byte/size-matched, non-site sample 404, rendered landing identical in headless Chrome); `CLAUDE.md` / `Pending-Decisions.md` / `README.md` → 404 on every domain. Step 3 (history rewrite) untouched — the repos stay public, so these files remain readable on github.com. |
 > | Reproducibility gate (08-09) | **RUN** | 437 / 6,604 BoFM verses diverge — see the entry. |
 > | Greenfield vs new core (08-08) | **STALLED — Stan** | Gated on the criterion decision (re-orientation 2026-11-30). |
 > | Wiki `findings/` → atu-method loop-closer (08-08) | **STALLED — Stan** | Proposed, never ratified. |

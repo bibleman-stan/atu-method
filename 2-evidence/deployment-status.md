@@ -16,6 +16,8 @@ Every live edition is **mechanical-first method output** (v0 → v1 clause-atoms
 | **readers-lxx**    | lxx-reader.com    | `data/text-files/v1.5/` (+ Brenton English per ATU)             | **v1.5 LIVE, two tiers of warrant.** Genesis + Ruth on gold syntax (UD_Ancient_Greek-PTNK); Exodus–Malachi (37 books) on **silver Hebrew-projection** (BHSA→CATSS→Greek) — a candidate source per the GIGO guardrail, not gold. Built via `5-machinery/scripts/build_books.py`. Last corpus change 2026-05-30. | `f201d06` (Gen+Ruth), `b655507` (Exod–Mal)    |
 | **readers-vulgate**| vulgate-reader.com| `data/text-files/v1.5/` + `v1.5-adjudicated/` (Douay-Rheims English) | **NT v1.5 LIVE** on gold syntax (UD_Latin-PROIEL); OT not built (no gold — parked). First calibration overrides 2026-06-03 (Matthew, 7 survivors). Built via `5-machinery/scripts/build_books.py`. | `ef48066` (site), `9b8d9b6` (overrides)       |
 
+**How every site is published (since 2026-11-30):** GitHub Actions (`.github/workflows/pages.yml` in each repo) copies only the paths in `.github/site-files.txt` — the "guest list" — and publishes those. Notes, canon, scripts and working data are no longer served on the domains (they remain on public GitHub). A file the reader needs must be on its repo's guest list. Verify any site with `5-machinery/scripts/verify_pages_site.py <repo> <domain>`. Rollback per site: Settings → Pages → Source → "Deploy from a branch" (main, /).
+
 *LXX + Vulgate rows added 2026-11-30 from `git log -- data/text-files` in each repo; both repos' own `CLAUDE.md` stubs still say "no ATU work until fabric parity" and are stale on this point.*
 
 ## Pipeline stages (framework §3) — there is NO v4
