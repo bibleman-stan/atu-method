@@ -88,7 +88,7 @@ The mechanical signal should be the COARSEST reliable signal. Finer signals (te'
 
 | Signal | Role |
 |---|---|
-| Versification | Hard upper bound on ATU spans in the *mechanical* layer (no binding crosses a verse); the v4 editorial cross-verse exception (was "v1.6") is framework §3 |
+| Versification | Hard upper bound on ATU spans in the *mechanical* layer (no binding crosses a verse); the v4 editorial cross-verse exception is framework §3 |
 | Parse-derived clauses (BHSA / Macula / CoNLL-U) | Primary mechanical unit (clause-atom) |
 | Te'amim / cantillation | Informational (performance/breathing anchors, not cognitive) |
 | Editorial punctuation (KJV, Stephanus, Masoretic) | Calibration evidence at audit time only; not piped into pipeline |

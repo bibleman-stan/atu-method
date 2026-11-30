@@ -94,7 +94,7 @@ v5  Published edition — the deployed text each reader site is built from
 | v1 Parse-derived clauses | v1 | |
 | v2 Binding rules | **v1.5** | |
 | v3 LLM adjudication (optional) | **v2** | |
-| v4 Editorial review | **v3** | includes cross-verse continuity (was "v1.6") |
+| v4 Editorial review | **v3** | includes cross-verse continuity (an editorial rule, never a stage of its own) |
 | v5 Published edition | "Final ATU rendering" | |
 
 **Folder names still carry the old numbers** until the deployed folders are renamed by role (m34 (b)): the published edition lives in Tanakh `data/text-files/v2/heb/`, BoFM `data/text-files/v2/`, and GNT / LXX / Vulgate `data/text-files/v1.5/`. A folder called `v2/` is **not** stage v2. Older commits, findings and memories use the old stage numbers.
@@ -117,7 +117,7 @@ For Hebrew, the validated catalog is **14 numbered binding rules, 13 live** (B1�
 
 All bindings fire only **within a single verse**. The current architecture binds adjacent clauses (it does not split below clause-atom or bind across verse boundaries).
 
-### Cross-verse continuity — an editorial rule, applied at v4 (was "v1.6")
+### Cross-verse continuity — an editorial rule, applied at v4
 
 The mechanical binding fabric (v2) operates strictly within single verses by design — verse boundaries are versification artifacts, not parse-derivable features, so the mechanical layer cannot decide cross-verse merges without judgment input. But a real class of structural cases exists where **a single atomic thought spans a verse boundary** because LDS / MT / KJV versification chunked the source text in a way that breaks the structural thought-unit (e.g., a topic-fronted NP in verse N whose finite predication arrives in verse N+1; a subordinator at end-of-verse whose clause begins in the next).
 

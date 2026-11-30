@@ -49,7 +49,7 @@ for the full statement + future-paper framing.
 - Complement-integrity / M2 (clausal complement → matrix binds): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` paragraph 4
 - Speech-act announcement / J3 (quotative frame stands as own ATU): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` paragraph 4
 - Punctuation-not-a-signal: `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (primary criterion)>)` final paragraph
-- Versification-not-a-signal: `[framework.md §3](<framework.md#§3 Architecture — mechanical-first>)` cross-verse continuity (a v4 editorial rule; was "v1.6")
+- Versification-not-a-signal: `[framework.md §3](<framework.md#§3 Architecture — mechanical-first>)` cross-verse continuity (a v4 editorial rule)
 - Authorial asymmetry (§1.13 old): per-corpus — `BoFM canon §1` Tier 0 + `GNT canon §3.7` R28
 - Parallel-List Uniformity (§1.12 old): per-corpus — `BoFM canon §1` Tier 0 (Moroni 10:8-17 canonical case)
 - Categories A/B/C: `[framework.md §7.0](<framework.md#§7.0 Categories A / B / C>)`

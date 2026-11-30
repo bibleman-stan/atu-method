@@ -73,7 +73,7 @@ The `[CONVERGENT]` / `[SOURCED]` distinction is the safety-critical one. `feedba
 | # | Assertion | Type |
 |---|---|---|
 | 29–30 | v0→v3 staging; all bindings fire within a single verse | `[OURS]` design |
-| 31 | v1.6 cross-verse continuity: sense-line stays in the earlier verse's block | `[OURS]` |
+| 31 | Cross-verse continuity (an editorial rule at v4): sense-line stays in the earlier verse's block | `[OURS]` |
 | 32 | Petucha/setuma and per-language paragraph markers take precedence — never merge across an author-placed break | `[OURS]` policy *(retyped 2026-11-30 from `[SOURCED]`)* — the source contradicts "author-placed": Tov 2000 p. 323, *"All systems of dividing and subdividing the text are necessarily subjective and impressionistic"*; p. 336, *"very subjective, whether inserted by the first or subsequent scribes"*. Both petuchot and te'amim are scribal; the defensible difference is age (Qumran-era spacing vs. medieval accent codification), so honouring one and barring the other is a policy choice the framework must state. Rewording goes into the m14 amendment. |
 | 33 | "The framework is corpus-agnostic" | `[UNPROVEN]` — cross-corpus convergence is recorded elsewhere as *thesis, not result* |
 
