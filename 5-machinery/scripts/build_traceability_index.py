@@ -169,9 +169,14 @@ def main() -> int:
     print(f"- With a scholarly `Source`: **{cited}/{len(rows)}**")
     print(f"- With a name-matched validator: **{linked}/{len(rows)}**")
     print(f"- Validators with no matching constraint: **{len(unmatched_v)}**\n")
-    print("> The catalog is at `readers-tanakh/_archive/2026-05-18-mechanical-first-rewrite/`.\n"
-          "> It is **archived**, marked `Status: DRAFT`, and the six live files in\n"
-          "> `1-method/canon/constraints/` still point to it as their master index.\n")
+    # Corrected 2026-11-30: this used to say the catalog was archived. It was
+    # restored to the live canon by readers-tanakh a69b3a236 (2026-08-11), and
+    # CATALOG above already reads the live path.
+    print(f"> The catalog is `readers-tanakh/{os.path.relpath(CATALOG, os.path.join(REPOS, 'readers-tanakh')).replace(os.sep, '/')}` "
+          "(live canon; restored from `_archive/` by `a69b3a236`, 2026-08-11).\n"
+          "> Every entry is still `Status: DRAFT`, pending corpus-fixture validation.\n"
+          "> *Source count:* a constraint counts as sourced when it carries a `Source` line; "
+          "`JM-cross-verse-continuity` cites only project canon, so 25 rest on outside scholarship.\n")
     print("## Grounding vocabulary\n")
     print("| Value | Means |")
     print("|---|---|")

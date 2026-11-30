@@ -7,9 +7,9 @@
 - With a name-matched validator: **17/26**
 - Validators with no matching constraint: **14**
 
-> The catalog is at `readers-tanakh/_archive/2026-05-18-mechanical-first-rewrite/`.
-> It is **archived**, marked `Status: DRAFT`, and the six live files in
-> `1-method/canon/constraints/` still point to it as their master index.
+> The catalog is `readers-tanakh/1-method/canon/constraint_catalog_v1.md` (live canon; restored from `_archive/` by `a69b3a236`, 2026-08-11).
+> Every entry is still `Status: DRAFT`, pending corpus-fixture validation.
+> *Source count:* a constraint counts as sourced when it carries a `Source` line; `JM-cross-verse-continuity` cites only project canon, so 25 rest on outside scholarship.
 
 ## Grounding vocabulary
 
@@ -61,14 +61,14 @@ Each entry below was judged only after opening the receipt. Quote is verbatim; p
 
 ### JM125-verb-object-bond — `UNVERIFIED`
 
-> The cohesion between the verb and its internal or cognate object as in (1) שָׁמוֹעַ שָׁמַעְתִּי appears to be much less than that between the finite verb and the infinitive absolute, as in (2). This is shown by the fact that in (1) the two constituents are often separated by various elements, whereas in (2) such a separation occurs extremely rarely
+> The cohesion between the verb and its internal or cognate object as in (1) שְׁמוּעָה שָׁמַעְתִּי or שמעתי שמועה appears to be much less than that between the finite verb and the infinitive absolute, as in (2) שָׁמוֹעַ שָׁמַעְתִּי or שמעתי שמוע. This is shown by the fact that in (1) the two constituents are often separated by various elements, whereas in (2) such a separation occurs extremely rarely …
 
 - **Page**: 549 (§155o) — NOT §125, which is the cited section
 - **Edition**: Joüon–Muraoka, A Grammar of Biblical Hebrew, revised English edition, Roma: Pontificio Istituto Biblico, 2006
-- **Receipt**: `atu-nlp-wiki/raw/Jouon-2006.pdf (PDF p.202)`
+- **Receipt**: `~/Desktop/jouon.pdf (complete export) PDF pp.2185-2186, read as rendered page images 2026-11-30 (Hebrew stress marks omitted); also atu-nlp-wiki/raw/Jouon-2006.pdf PDF p.202. Corrected 2026-11-30: the earlier 'verbatim' quote put example (2)'s infinitive-absolute form into example (1) and dropped both unpointed alternants.`
 - **Checked**: 2026-08-11
 
-LEFT UNVERIFIED DELIBERATELY. The quote above is from §155o, not the cited §125, and it concerns the INTERNAL or COGNATE object (שָׁמוֹעַ שָׁמַעְתִּי), while the constraint targets the direct object resolved from Macula frame-arg A1. So it is adjacent evidence, not decisive — and typing the row off it would be exactly the sloppiness this column exists to prevent. It is recorded because it cuts AGAINST the rule: Joüon observes that verb and internal object are 'often separated by various elements', which is a poor foundation for a bind. Two things make that less alarming than it looks: the constraint is already demoted to ADVISORY (v1.1, per a §7.3 retroactive audit), and §125a — read at p.411 — does state that the accusative 'is subordinated to the verb', a genuine dependency claim. Resolving this needs §125 read through its object-order subsections (§125p-t) and the WO §10.2.1 half, for which there is no receipt.
+LEFT UNVERIFIED DELIBERATELY. The quote above is from §155o, not the cited §125, and it concerns the INTERNAL or COGNATE object (שְׁמוּעָה שָׁמַעְתִּי — which Joüon contrasts with the infinitive-absolute construction שָׁמוֹעַ שָׁמַעְתִּי), while the constraint targets the direct object resolved from Macula frame-arg A1. So it is adjacent evidence, not decisive — and typing the row off it would be exactly the sloppiness this column exists to prevent. It is recorded because it cuts AGAINST the rule: Joüon observes that verb and internal object are 'often separated by various elements', which is a poor foundation for a bind. Two things make that less alarming than it looks: the constraint is already demoted to ADVISORY (v1.1, per a §7.3 retroactive audit), and §125a — read at p.411 — does state that the accusative 'is subordinated to the verb', a genuine dependency claim. Resolving this needs §125 read through its object-order subsections (§125p-t) and the WO §10.2.1 half, for which there is no receipt.
 
 ### JM159e-conditional-protasis — `MISCITED`
 
