@@ -13,6 +13,8 @@ Am I citing a surface feature (UD signature, rhetorical figure, punctuation, lex
 - If yes: have I run the bidirectional atomic-thought test on the motivating case?
 - Have I verified the surface feature corresponds to atomic-thought-failure, not just to a salient grammatical pattern?
 
+- **License or activate?** *(added 2026-11-30, promoted sub-pattern, decision m27)* — does the proposed rule let a rhetorical or prosodic cue (breath, a figure, cadence, emphasis) **place a break grammar does not allow**? If yes, reject it. Such a cue may only *choose among* breaks grammar already licenses.
+
 A surface feature is a constraint, not a determination. See [`feedback_three_anti_default_factors.md`](feedback_three_anti_default_factors.md) Factor A.
 
 ## Gate B — Uniform-application check

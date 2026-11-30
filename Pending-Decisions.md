@@ -30,14 +30,6 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 **Recommendation: allow it, for exactly these two commits.** Each changes paths only, and the second is what lets the weekly health run check the BoFM validators at all. **Cons:** a `--no-verify` is a gate bypass; the alternative is to wait for m2 (the per-violation set-diff), which has stalled since August — and until one of the two happens, the weekly health email will report the BoFM validators as unable to run.
 
-### m27 — Retraction sub-pattern "rhetorical-figure smuggling" (3 strikes) — promote?
-
-**The pattern:** three times a rhetorical pattern was used as a break criterion and later withdrawn — breath-tests retired (2026-04-19), stab-commata withdrawn (2026-04-23), three §3.7 subsections (2026-04-25). Counted under m10's distinct-events rule.
-**m14 was decided (b) on 2026-11-30 — so this is now due.** **Updated recommendation: promote, in a narrowed form** that m14 (b) itself implies: *"No rhetorical or prosodic cue may LICENSE a break; such cues may only ACTIVATE a break that grammar already licenses."* Read that way, the three strikes were one mistake made three times — a rhetorical pattern used as the *licensor* — not three rejections of rhetoric or breath as such; which is the false dichotomy Stan named. The promotion then protects m14 (b) instead of contradicting it. (Earlier recommendation, superseded: hold until m14.) **Cons:** a due promotion left waiting is the stall m16 exists to end — so this one is tied to m14 by name, not left open-ended.
-
-**Stan, 2026-11-30 — HOLD:** *"we could be creating false dichotomies at the very least."* The note is wider than this item: "rhetoric/breath **as** a criterion" vs "grammar **as** the criterion" may itself be the false dichotomy — which is exactly the shape of m14's option (b)/(c) (grammar licenses, other cues activate). Decide m27 *with* m14, and test whether the three strikes were really one mistake (rhetoric made *sole* licensor) rather than three rejections of rhetoric as such.
-
-
 ### m15 — [2026-11-30] Regenerate the 13 BoFM books that lag the code?
 
 **The ask.** The reproducibility gate's first run

@@ -5,6 +5,8 @@ metadata:
   type: feedback
 ---
 
+> **Promoted 2026-11-30 (Stan, decision m27), and sharpened by m14 (b):** *no rhetorical or prosodic cue may LICENSE a break; such cues may only ACTIVATE a break that grammar already licenses.* This page's "constraint, not determinant" is the same principle; m14 (b) gives it its operational form — grammar licenses, a read-aloud test (breath, cadence, the figures below) activates. Where this page names "the bidirectional test" as the determination engine, read it per m14 (b) as the guard against stranded fragments; the framework §2 amendment is pending its §7.3 audit.
+
 **Principle.** Rhetorical figures of speech are CONSTRAINTS on the candidate-space of ATU breaks, NOT DETERMINANTS. Each figure has a default disposition that flows from its referential structure, but the atomic-thought test (§1.1, bidirectional) is the determination engine. Stan's verbatim 2026-05-13: *"this is a key insight: the interaction of rhetorical devices/figures of speech with ATUs."*
 
 **Default dispositions per figure (referential structure determines):**

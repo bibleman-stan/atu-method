@@ -10,6 +10,8 @@ The 7 recurring correction patterns identified in the 2026-05-15 retrospective c
 
 Patterns 1 (grammatical-pattern-as-rule-source), 2 (rhetorical-figure / camera-angle smuggling), 5 (punctuation-as-evidence) compress here. When a salient surface feature is present, Claude defaults to treating the feature as evidentially load-bearing rather than running the bidirectional atomic-thought test. **Surface features are CONSTRAINTS, not DETERMINATIONS.**
 
+**Promoted sub-pattern — rhetorical-figure smuggling (2026-11-30, Stan, decision m27):** *no rhetorical or prosodic cue may LICENSE a break; such cues may only ACTIVATE a break that grammar already licenses.* Three strikes, read as one mistake made three times — a rhetorical pattern used as the licensor: breath-tests retired (bofm, 2026-04-19), stab-commata withdrawn (bofm, 2026-04-23), Bonded-Beats subsections (gnt, 2026-04-25). Not a rejection of rhetoric or breath as such: under m14 (b) they are exactly the cues that *activate* licensed breaks. Stan, on why the narrow reading: *"we could be creating false dichotomies at the very least."*
+
 Source memories: [[memories/feedback_grammar_constrains_not_determines.md|feedback_grammar_constrains_not_determines.md]], [[memories/feedback_rhetoric_figures_constrain_atu.md|feedback_rhetoric_figures_constrain_atu.md]], [[memories/feedback_camera_angle_diagnostic_demote.md|feedback_camera_angle_diagnostic_demote.md]], [[memories/feedback_punctuation_not_evidence.md|feedback_punctuation_not_evidence.md]], `feedback_rhetoric_bandwagon.md`.
 
 ## Factor B — New-rule reflex over uniform-application

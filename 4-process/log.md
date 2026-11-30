@@ -15,6 +15,42 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] log | m21 + m25 built and running on GitHub
+
+`be93db5`
+
+## [2026-11-30] — | m28 queued: --no-verify for two path-only readers-bofm commits (hook interpreter; 14 validators hard-coded this laptop's path, found by the m21 health run)
+
+`9cb3097`
+
+## [2026-11-30] — | health_ci: when bofm validators can't run, re-run the first one alone and show its error
+
+`5b0e29d`
+
+## [2026-11-30] — | health_ci: on GitHub, pointers that only exist on Stan's machine (private/, ~/, untracked, repos not checked out) are reported as machine-local, not failures — boundary stated in the summary and poled
+
+`93ac810`
+
+## [2026-11-30] — | m21 + m25: scheduled health run on GitHub (weekly, on push, on demand; report-only; emails on failure). Fails only on NEW findings: 58 known-broken pointers + 4 known bofm validator regressions are dated waivers. Every checker must carry a calibration or the run fails. Both poles proven locally (an unwaived pointer and a worse regression each FAIL).
+
+`2d9993c`
+
+## [2026-11-30] — | m14 decided (b): grammar licenses, bidirectional test guards, read-aloud activates, outside witnesses measure; canon amendment pending §7.3; CLAUDE.md keystone flagged; m27 now due with a narrowed recommendation; check_root_resolution gains --calibrate (m25)
+
+`0ef9c3b`
+
+## [2026-11-30] — | sitting rulings: m23 promoted into CLAUDE.md #6 (a zero is a claim too); m24 retired; m25 -> mechanism in m21; m26 hook fixed (years not counts, self-test 5/5); m27 held with Stan's false-dichotomy note (cross-referenced on m14); m22 yes; new lesson: editing a live guard piecemeal locked out its own repair
+
+`f09e968`
+
+## [2026-11-30] — | m16 (a): the promotion sitting opens as m23-m27 (four lessons + one retraction sub-pattern), each with a recommendation
+
+`e52c01c`
+
+## [2026-11-30] — | m18 carried out (hooks restored + verified by behaviour; check_hooks runs the resume hook); m19 yes-after-m14 and m20 yes logged
+
+`58fcabf`
+
 ## [2026-11-30] — | m17 carried out: loop_health check_hooks() (installed==tracked, every gated path exists, no python3 stub, resume-hook marker) - proven on GNT's pre-repair hook; m21 approved and logged (build next)
 
 `23a020f`
@@ -298,39 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-09] audit | linguistic viability — three load-bearing pieces of the master proposal fail
 
 `d96f307`
-
-## [2026-08-09] propose | retract "materially cheaper" — it priced engineering cost as total cost
-
-`abdad5d`
-
-## [2026-08-09] propose | master rebuild onto a baseplate — deconstruct, then finish what was started
-
-`653e6dc`
-
-## [2026-08-08] propose | greenfield rebuild, or a new core with the old parts?
-
-`bff9b58`
-
-## [2026-08-08] propose | proposal-loop-3 (case ledger) + fix two stale cross-workspace claims
-
-`6d96a08`
-
-## [2026-08-08] audit | verify proposal-loop-2's findings; correct two confirmed errors in loop-1
-
-`7294d66`
-
-## [2026-08-08] propose | proposal-loop-1 — one loop, three organs
-
-`cea9913`
-
-## [2026-08-08] propose | fix the plain-language summary that still asserted the retracted claim
-
-`e8f24a7`
-
-## [2026-08-08] propose | compounding vs additive — what the meta-wiki actually says, and what we are
-
-`b44cc99`
-
-## [2026-08-08] vault | CSS snippet to render mermaid loop diagrams at full width
-
-`96e56c1`
