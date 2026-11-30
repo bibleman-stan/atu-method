@@ -11,7 +11,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **To close one, say so by ID:** *"close m11: new core"*.
 - **When closed, it leaves this file** and is entered in the log under the same ID.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m23**).
+  (next: **m28**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -22,21 +22,44 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ## Open
 
+> **The m16 sitting (opened 2026-11-30).** Five yes/no items — the four open lessons in `4-process/lessons.md` and the one retraction sub-pattern at threshold. Answer each by ID (*"m23 yes"*). A "yes" lands where the entry says; nothing is promoted without one.
+
+### m23 — Lesson: "A zero from an uncalibrated probe is not evidence of absence" — promote?
+
+**The lesson (2026-08-11):** six times in one session a throwaway search returned zero and the zero went straight into a claim (`cltype` was spelled `ClType`; a gitignored folder made a search return nothing). **Recurred today:** a file search for the gold yardstick returned "No files found" because the search tool skips gitignored folders — caught only because the same lesson was fresh.
+**Promotion:** one clause added to CLAUDE.md standing default #6 (*"a detector is a claim"*) — *"a zero is a claim too: before believing a probe found nothing, run it against something it must find."* Displaces nothing.
+**Recommendation: yes.** It is the mirror of #6, recurs, and has no mechanism that could replace it (ad-hoc searches are never scripts). **Cons:** prose — enforced by attention; the reason it's offered anyway is that it has already caught real errors when remembered.
+
+### m24 — Lesson: "A multi-path `git add` fails atomically — and the commit still succeeds" — promote?
+
+**The lesson (2026-08-09):** one bad path made `git add` stage nothing; the commit went through with the wrong contents and printed success.
+**Recommendation: no — retire it.** One occurrence in four months; the habit it asks for (check `git log -1 --stat` after committing) is already practised. **Cons:** if it recurs, it is silent by nature.
+
+### m25 — Lesson: "I built a detector after promoting 'calibrate detectors' — and did not calibrate it" — promote, as a mechanism?
+
+**The lesson (2026-08-09):** a new checker flagged deliberate publication choices as leaks because it was never tested on a known-good case.
+**Promotion:** not prose — a **mechanism inside m21**: the scheduled health run calls every checker's calibration first, and a checker with no calibration fails the run (meta-wiki's "detector-of-detectors"). **Evidence it pays:** every tool built 2026-11-30 carried both poles, and two of them caught their own bugs before reporting (`sync_vault.py`: a line-ending bug; the reader pointer pass: 48 "broken" that were really 13).
+**Recommendation: yes.** **Cons:** older checkers (the reader-repo validators) have no calibration and would fail it — so it applies to `5-machinery/scripts` checkers first, validators later (that is m20/m2 territory).
+
+### m26 — Lesson: "The COUNTS-HEADLINE gate reads a year as a count" — fix the hook?
+
+**The lesson (2026-08-09), still live — verified 2026-11-30:** the Stop hook (`~/.claude/hooks/_check_bash_discipline_biblical.py:489-591`) blocks any message whose first paragraph holds a bare integer ≥100 without a reference word after it, so *"a 2023 transcript"* is blocked as a "count headline".
+**Fix:** treat 1900–2099 as years unless followed by a count noun; assert both poles in the hook (*"a 2023 transcript"* must pass; *"Fixed 437 problems"* must still fire).
+**Recommendation: yes.** **Cons:** it's a global hook (machine-local, like m18) — Claude may need the same permission as m18(b); and a real count between 1900 and 2099 with no noun after it would slip through.
+
+### m27 — Retraction sub-pattern "rhetorical-figure smuggling" (3 strikes) — promote?
+
+**The pattern:** three times a rhetorical pattern was used as a break criterion and later withdrawn — breath-tests retired (2026-04-19), stab-commata withdrawn (2026-04-23), three §3.7 subsections (2026-04-25). Counted under m10's distinct-events rule.
+**Recommendation: hold — decide together with m14.** One of the three strikes is *breath*; promoting now would harden the rejection of breath at the moment m14 is reconsidering it. **Cons:** a due promotion left waiting is the stall m16 exists to end — so this one is tied to m14 by name, not left open-ended.
+
+
 ### m22 — [2026-11-30] Make "every ruling becomes a test case" the compounding loop?
 
 **The ask.** The program's loops are **additive, not compounding** (`4-process/improvement-loops.md`, Summary): closing one class does not make the next cheaper, findings never become rules, and 911 BoFM overrides are bare lists with no reasons. In a normative, authored canon the compounding mechanism is not a wiki's cross-links — it is **replay**: each of Stan's rulings recorded as a case (verse, what the rules give, what he wants, why), and every rule change re-run against all of them before it ships, so each ruling makes the next rule change safer and cheaper. The pieces already exist but are unconnected: `readers-bofm` **a13** — *already approved* 2026-11-30 in that repo's `Decision-Log.md` (every hand-pin records what the rules give, what we want, and why; check all 911 once) — the ID'd Decision-Logs (a-, m-), `2-evidence/decision-log.jsonl` (437 unreviewed cases), and `proposal-loop-3.md`'s case ledger (never built).
 
 **Recommendation: yes — treat a13's pin format as the case format, make "replay every case before a rule change ships" the gate, and extend it to every corpus.** **Cons:** the ledger *"may make the past authoritative"* (`proposal-loop-3.md:341`) — a ruling made under the old criterion would block a change m14 wants, so cases need a criterion-version stamp and m14 should land first; and it adds a record Stan's rulings must flow into.
 
-> **m16 comes from the 2026-11-30 meta-wiki audit** (m17–m21 from the same audit are decided — see the log). Its answer: adopt no new wiki machinery; fix the safeguards that are installed but not firing. Evidence: [[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding-meta-wiki-adoption-2026-11-30.md]].
-
-### m16 — [2026-11-30] Clear the promotion backlog in one sitting, or retire the loop?
-
-**The ask.** The capture-and-promote loops capture and never promote: **31 retractions, 0 promotions** across the reader repos; **4 lessons** open since 2026-08-09/11, each with a named candidate guard (`4-process/lessons.md`). The detectors work — `loop_health.py` already prints *"promotion has no trigger; run the audit"* — and Claude may not both count and promote (`4-process/collapsed-maturation-loops.md:68`). So the only missing step is Stan's ratification, and nothing puts the backlog in front of him. Surfaced by the meta-wiki audit ([[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding]]); both critics named it.
-
-**Options.** (a) **One sitting:** Claude prepares the four lessons and the one due retraction sub-pattern as yes/no items; Stan rules each. (b) **Retire** the retraction→promotion protocol formally — after ~6 months and 0 promotions, deleting a dead loop removes a surface (one field report did exactly this: *"I built that loop and deleted it whole. Not fabrication, dormancy"*). (c) Leave as is.
-
-**Recommendation: (a), then decide (b) on what the sitting shows.** If the sitting produces rules, the loop is worth a cadence; if not, retire it. **Cons:** a sitting costs Stan an hour; and the one due retraction item collides with m14 (it counts *breath-tests retired* as a strike), so it should wait for m14 — see m10.
+> m16–m21 came from the 2026-11-30 meta-wiki audit and are decided — see the log. Its answer: adopt no new wiki machinery; fix the safeguards that are installed but not firing. Evidence: [[2-evidence/finding-meta-wiki-adoption-2026-11-30.md|finding-meta-wiki-adoption-2026-11-30.md]].
 
 ### m14 — [2026-11-30] The method's criterion: is the bidirectional test the sole judge of a break?
 
