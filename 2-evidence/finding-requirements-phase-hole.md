@@ -1,5 +1,7 @@
 # Finding — the data plane and the requirements phase are the same hole
 
+**Measured at:** `readers-tanakh@02101c020` — `data/text-files/v2/heb` *(pinned 2026-11-30 under m20: readers-tanakh HEAD on the 2026-08-11 measurement date; the 4,422 / 2,036 / 13,635 figures are from that state)*
+
 **Date:** 2026-08-11. Arrived at from the question *"are the rules grounded in scholarship, or are they a self-licking ice cream cone?"*
 
 ## Three axes, not one taxonomy

@@ -15,6 +15,90 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] traceability | re-pin Jouon receipts to the complete export; 156a is p.551, 159e is p.566
+
+`a0e8a05`
+
+## [2026-11-30] traceability | 'judged' counts only rows actually typed (7/26), not every curated entry
+
+`79142f2`
+
+## [2026-11-30] traceability | three Joueon citations typed MISCITED against the complete text
+
+`fb648e7`
+
+## [2026-11-30] — | 2-evidence review fixes, batch 2 (each checked this turn)
+
+`58118c0`
+
+## [2026-11-30] — | claim inventory: retype #2 #4 #6 #19 #32 #37; "about half" OURS, not three quarters
+
+`a0d149c`
+
+## [2026-11-30] — | scholarship/bofm: three Quirk citations corrected; R6/R7 marked superseded by a21-a23
+
+`ad6a74e`
+
+## [2026-11-30] traceability | requote Jouon 155o exactly; catalog is live, not archived
+
+`7955139`
+
+## [2026-11-30] deployment-status | five readers; dates; adjudicated layers are deployed
+
+`238ece8`
+
+## [2026-11-30] — | Isaiah finding: 13 of 20 differ, BoFM coarser in 12 (not 14/13); pinned
+
+`cb0506b`
+
+## [2026-11-30] schema | Goerlach 1991 shelved as the primary EModE grammar
+
+`38b4902`
+
+## [2026-11-30] schema | reference_grammar_shelf -- Abbott row inside the table
+
+`44ddc56`
+
+## [2026-11-30] — | m32 closed as overtaken: every grammar needed is on disk
+
+`c0292bb`
+
+## [2026-11-30] — | reference shelf: Latin and LXX grammars fetched; Smyth out of scope
+
+`15f60cf`
+
+## [2026-11-30] — | m32: Langacker resolved -- Stan supplied Foundations Vol. II
+
+`c562fee`
+
+## [2026-11-30] — | m32: Langacker -- Vol. II (1991) if only one volume
+
+`5f8ade5`
+
+## [2026-11-30] — | m32: Joueon resolved -- Stan's new export is the complete grammar
+
+`b975c13`
+
+## [2026-11-30] — | m29 + m30 carried out; m31/m33 logged
+
+`54ed6d9`
+
+## [2026-11-30] — | m29 step 1 board sync; find_reference.py; m32 corrected (grammars were on disk)
+
+`fe54cb6`
+
+## [2026-11-30] — | licensor share: correct the denominator -- 2.08%, not 1.16%
+
+`f0879f5`
+
+## [2026-11-30] — | Pending-Decisions: queue m29-m33 from the 2026-11-30 reviews; m11 as one status
+
+`8df50e4`
+
+## [2026-11-30] — | docs review: bring 4-process/5-machinery up to the 2026-11-30 state; file the seven review reports
+
+`d75bf48`
+
 ## [2026-11-30] lessons | a stated blocker is a claim - test it before scheduling around it
 
 `3c793d3`
@@ -250,87 +334,3 @@ promotion. This records what **we did**.
 ## [2026-08-11] lessons | a zero from an uncalibrated probe is not evidence of absence
 
 `7cc1d68`
-
-## [2026-08-11] claude | split machine-local paths out of the tracked settings.json
-
-`28b5f78`
-
-## [2026-08-11] log | regenerate from git history
-
-`c167ff2`
-
-## [2026-08-11] decisions | ran the Hardy check -- no prose at risk, but no attribution either
-
-`b9b45ce`
-
-## [2026-08-10] decisions | Hardy-derived extractions -- publish or keep local
-
-`b61980e`
-
-## [2026-08-10] machinery | normalize_private_ignore.py -- track the stub, ignore the contents
-
-`af859b3`
-
-## [2026-08-10] build | per-violation set-diff for validator baselines — NOT yet wired, and why
-
-`672fe84`
-
-## [2026-08-10] schema | atu-method gains 5-machinery — the sixth and last repo
-
-`7aab681`
-
-## [2026-08-10] build | reorg_reader.py — five-tier normalization, calibrated
-
-`4619d71`
-
-## [2026-08-09] automate | derive the log from git; add a lessons CAPTURE trigger
-
-`e4a2e4f`
-
-## [2026-08-09] build | normalize the private/ ignore rule across readers
-
-`2a967c5`
-
-## [2026-08-09] fix | private/ check flagged a deliberate decision as a leak
-
-`e683cbb`
-
-## [2026-08-09] measure | fail if anything under private/ is tracked
-
-`47c5415`
-
-## [2026-08-09] build | single-selects sort by option order, not alphabetically (verified)
-
-`2302f07`
-
-## [2026-08-09] build | two new fields, all six filled across all 16 items
-
-`0d8bdfc`
-
-## [2026-08-09] build | seeded colometry-project with 16 items; corrected the skill on first use
-
-`9802691`
-
-## [2026-08-09] schema | walkthroughs are one step at a time, with acknowledgement
-
-`aa965e5`
-
-## [2026-08-09] fix | the lessons checker counted archived captures as open
-
-`b36747a`
-
-## [2026-08-09] lessons | the COUNTS-HEADLINE gate reads a year as a count — captured, not bypassed
-
-`e0d621c`
-
-## [2026-08-09] build | colometry-board — the operating contract, with what I have NOT verified marked
-
-`97bda59`
-
-## [2026-08-09] build | step-by-step setup for colometry-project, with the real backlog to seed it
-
-`536ccf1`
-
-## [2026-08-09] propose | name the board colometry-project — and what that fixes
-
-`9bad956`

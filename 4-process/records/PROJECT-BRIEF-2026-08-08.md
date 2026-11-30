@@ -1,5 +1,7 @@
 # ATU PROGRAM — SYSTEM BRIEF (2026-08-08)
 
+> **RECORD — dated 2026-08-08; figures since corrected (2026-11-30).** Kept as written. Do not quote from it: the (A)/(B) split is **97.92% / 2.08%** (`2-evidence/finding-licensor-share.md`), not 96.4/3.6; the Isaiah 9 comparison is **13 of 20 verses differ, BoFM coarser in 12**, not 14/13; Loop 2 has **fired once** (m27); open decisions 1 and 3 were closed as m9 and m10; `raw/` now holds 79 PDFs. Current state: `00-start-here.md`.
+
 Audience: an LLM asked to critique loops, structure, and alternative models/tools. Dense by intent. Claims marked [V]=verified on disk this session, [R]=reported by a sibling session, [U]=unverified/asserted.
 
 ## 1. GOAL
