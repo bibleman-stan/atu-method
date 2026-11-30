@@ -2,7 +2,7 @@
 
 This document defines terms used universally across all atu-method reader editions. Project-specific terms (te'amim for Tanakh, periphrastic for GNT, EME swap-list for BoFM, etc.) are defined in each per-repo canon (only `readers-bofm` keeps a separate glossary, `readers-bofm/3-project/07-glossary.md`).
 
-> **⚠ Amendment pending (m14 (b), 2026-11-30).** Entries that define the bidirectional test as *the* criterion, and the explicit-marker registry's condition (ii) (see readers-bofm a1), will be restated with the m14 §2 amendment. Until then read them with m14 (b): grammar licenses, the test guards, a read-aloud test activates, outside witnesses measure.
+> **Amendment applied (m35, 2026-11-30; m37, m38).** The criterion is framework §2: grammar licenses, the bidirectional test guards, activation decides (a licensed, guarded break is taken unless a ratified join-default affirmatively joins it), outside witnesses measure.
 
 Reference convention: term names are bolded in source documents; first use in any document SHOULD link to this glossary.
 
@@ -35,7 +35,7 @@ Reference convention: term names are bolded in source documents; first use in an
 
 ## F
 
-- **Forward grammatical closure** — the line is grammatically complete on its own terms in the target language (pro-drop OK for languages that license it; verbless predication OK for Hebrew / Greek; EME English requires overt copula). One half of the bidirectional test.
+- **Forward grammatical closure** — the line is grammatically complete on its own terms in the target language (pro-drop OK for languages that license it; verbless predication OK for Hebrew / Greek; EME English requires overt copula). A bare coordinated verb is a tail, not a line, and a gapped clause closes only with two remnants (framework §2.1, m37 (b)(c)). One half of the bidirectional test.
 
 ## L
 

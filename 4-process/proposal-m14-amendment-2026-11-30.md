@@ -162,3 +162,25 @@ Both lenses re-read the applied §2 and checked each round-1 "Adopted" against l
 **New rules — queued as m37, then ratified as recommended and applied the same day (Stan: *"for m36/37 we'll go w/your recs"*)** (`Pending-Decisions.md`): (a) gapped parallel cola — the §2.2 parenthetical lets a cue split where no grammatical licence exists, against m27; (b) a floor on what a gapped clause must keep (καὶ Ἕλληνι); (c) bare coordinated verbs in every corpus (Mark 5:23 καὶ ζήσῃ) and verb series (Mosiah 2:21); (d) verbless scripture citations (Gal 3:10, 3:13 — the ratified "complete finite clause" leaves Gal 3:10 merged); (e) guard-forced joins across independent sentences (Rom 9:16); (f) m33's edges — a narrator quoting himself (1 Ne 11:17) and quotations with no deictic marker (2 Kgs 9:13, Acts 19:28); (g) argumentative כִּי treated like γάρ (Gen 2:5 vs LXX οὐ γάρ); (h) cross-corpus M1's rhetorical-weight join.
 
 Audit reports: the round-2 agents' hand-backs in the 2026-11-30 session; scratch calibration scripts (each asserted a must-find and a must-skip before reporting) were not committed.
+
+## F. Audit round 3 (on the m37 text, `5ab6bdf`) — findings and resolutions
+
+Both lenses re-audited m37 against live text with calibrated scans; Claude spot-checked the cited lines (Matt 21:33, Gen 22:3, Gen 4:24, Gen 45:8, Mark 10:45, Heb 1:5, Matt 17:25, Matt 21:31, 1 Ne 4:21, 1 Ne 16:2, Mosiah 27:37, Exod 13:21) before anything changed.
+
+**Repaired** (text contradicting canon, or undefined):
+
+| Lens | Finding | Fix |
+|---|---|---|
+| over-merge | (c)'s "series" clause would collapse whole narrative chains (Gen 22:3, Job 1:20, Matt 21:33, Matt 8:4) — against the canon's own N=3+ cliff | Series limited to verbs under one shared auxiliary/modal; a run of ≥3 independently finite clauses keeps its lines, a bare member joining only the verb before it |
+| both | "remnant" undefined: one remnant + "also" (1 Ne 4:21), or a clause's own adjuncts (Exod 13:21), could pass the floor; adverb status unclear (Gen 4:24) | Remnant defined (contrasting argument, adjunct or adverb; not particles, negators, conjunctions, vocatives, inner modifiers); gapping only for a later conjoin |
+| atomicity | gapped speech frames (`καὶ πάλιν·`) vs the "frame is not bare" exemption | m38 (Stan): a frame whose speech verb is gapped joins its quotation |
+| atomicity | a bare speech verb could stand when its quotation cannot (Matt 17:25 λέγει· / Ναί) | the frame closes only where the words it introduces can stand |
+| atomicity | (f): one un-backshifted verb could split indirect speech (1 Ne 16:2) | any backshifted tense or person marks indirect speech, which binds |
+| atomicity | (d): Gal 3:10's truncated citation | the restrictive relative travels with the citation |
+| atomicity | hortatory δεῦτε / δεῦρο not covered | stays with the clause it opens |
+| over-merge | (e) not carried into step 2, the §2.2 Default action, cross-corpus §1.4 step 4 | carried into all three |
+| over-merge | M1 definition, tie-breaker and §1.9 still merged on synonymy alone | merge only where a lone member fails §2.1 |
+| atomicity | §2.2 still described gapped colons that (a) moved out; condition (ii) dead text | §2.2 opening and conditions (ii)/(iii) rewritten |
+| over-merge | glossary banner "amendment pending" stale; forward-closure entry lacked (b)/(c) | updated |
+
+**New questions → Stan (m39–m41):** a bare verb naming a new narrative event (Matt 21:39 καὶ ἀπέκτειναν); single heavy remnants in lists (Gen 45:8; Mark 10:45; up to ~975 live Tanakh lines, an agreement-based upper bound); what v2 prints while a case waits for v3/v4 (Rom 9:16).

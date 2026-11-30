@@ -246,10 +246,11 @@ The list is extensible only by worked corpus example + adversarial validation un
 
 **Definition.** N=2 coordinate members joined by a coordinating particle where the pair functions
 as a single unified hendiadys or bonded rhetorical image — not two independent propositions. Even
-under formal coordination (which would normally trigger J1), if the pair is bonded, merge.
+under formal coordination (which would normally trigger J1), if the pair is bonded and a lone member
+fails `framework.md` §2.1, merge (m37 (h)).
 
 **Test.** Can the two members be paraphrased as a single unified image or hendiadys — one act or thing
-named twice — such that either member alone would fail `framework.md` §2.1 (no predicative force of its
+named twice — such that each member alone would fail `framework.md` §2.1 (no predicative force of its
 own)? *(The former second question, "do they carry shared rhetorical weight", is dropped: a rhetorical cue
 never joins — m27; m37 (h), 2026-11-30.)*
 
@@ -273,7 +274,7 @@ recognizable rhetorical figure.
 **Tie-breaker when M1 and J1 both fire on the same N=2 pair:**
 
 - Each member has a distinct non-synonymous finite verb → J1 wins (SPLIT).
-- Members are semantically synonymous, cognate, or intensification variants → M1 wins (MERGE).
+- Members are semantically synonymous, cognate, or intensification variants **and a lone member fails §2.1** → M1 wins (MERGE).
 - Bonded-pair nouns/adjectives forming one hendiadys, where a lone member fails §2.1 → M1 wins (MERGE).
 
 This tie-breaker is the canonical specific case of the cross-cutting **N=2 Adjudication Principle**
@@ -360,7 +361,8 @@ N≥3 and M4 vs. J5. Step 3 wins over Step 2 when both fire on the same location
 **Step 4 — Final arbiter.** When Steps 1–3 leave ambiguity, the bidirectional test (`[framework.md](framework.md)
 §2.1`) is the final arbiter. The diagnostic question: does each candidate line independently pass
 forward grammatical closure AND backward referential self-containment? If yes → SPLIT licensed. If
-no → KEEP-AS-IS holds.
+no → KEEP-AS-IS holds — except that it never joins two independent sentences: a whole sentence that
+fails §2.1 goes to v3/v4 (`framework.md` §2.1, m37 (e)).
 
 ---
 
@@ -373,12 +375,13 @@ member earns its own atomic beat. At N=2 both rules can fire on the same constru
 **The principle.** When a merge-mandating rule and a split-mandating rule (J1) both fire on the
 same N=2 coordinate construction:
 
-- **Bonded / synonymous / cognate / intensification variants → merge wins.** The two members form a
-  single unified image, action, or proposition under one cognitive chunk.
+- **Bonded / synonymous / cognate / intensification variants, where a lone member fails `framework.md`
+  §2.1 → merge wins.** The two members form a single unified image, action, or proposition under one
+  cognitive chunk. (Two members that each pass §2.1 are never merged on meaning alone — m27, m37 (h).)
 - **Distinct non-synonymous → split wins.** Each member is its own atomic beat per J1.
 
 **Diagnostic.** Apply the M1 verb-synonymy test ([§1.5](<#§1.5 Merge-Override Conditions (M1, M4 — closed list; M2 lives at `framework.md §2.1`; M3 retired 2026-06-06)>) M1): *can the two members be paraphrased as a
-single unified image or proposition without loss of content?* If yes → merge. If the paraphrase
+single unified image or proposition without loss of content?* If yes, and a lone member fails §2.1 → merge. If the paraphrase
 requires dropping semantic content unique to one member → split.
 
 **Does NOT apply to appositional constructions.** Appositional rules (divine-title appositives,
