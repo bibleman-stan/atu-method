@@ -45,7 +45,7 @@ So the oracle was correctly demoted from deploy-template to **candidate-generato
 
 ## What went wrong in the meantime — three verified symptoms
 
-**1. The correction cadence died.** UD corrections to `v0-cache-conllu` ran 2026-06-01 through 2026-06-05 (482 gated edits, then waves of 334 / 327 / 216 / 131 / 42 / 37, then 150 lever-2 edits) and **stopped**. Nothing has touched substrate since. No trigger existed to fire a next round.
+**1. The correction cadence died.** UD corrections to the v0-cache parse (the JSON the generator reads, and its `v0-cache-conllu` export) ran 2026-06-01 through 2026-06-05 (482 gated edits, then waves of 334 / 327 / 216 / 131 / 42 / 37, then 150 lever-2 edits) and **stopped**. Nothing has touched substrate since. No trigger existed to fire a next round.
 
 **2. An entire chapter is missing from the gold set and nobody noticed.** 2 Nephi covers 12–18 and 20–24 — **19 is absent**, a hole in the middle of a contiguous run. Verified: `2nephi` chapter `19` **is present** in `kjv_diff_index.json`, so the input existed; the gold output has zero entries for it. Cause not determined (candidate: no tanakh-side gold for Isaiah 9, or a guard rejection). **The point is not the cause — it is that no coverage report exists, so a whole-chapter hole survived 73 days unreported.**
 

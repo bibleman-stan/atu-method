@@ -20,7 +20,7 @@ metadata:
 
 | Corpus | Live fabric reads | NOT (wrong layer) |
 |---|---|---|
-| BoFM | `data/parses/v0-cache-conllu/<book>.conllu` (lever-2-LLM-corrected) | `data/parses/ensemble/stanza/<book>.conllu` (raw Stanza ensemble) |
+| BoFM | `data/parses/v0-cache/<book>.json` (lever-2-LLM-corrected; `parse_repair.py` applied at load) — *corrected 2026-11-30; `v0-cache-conllu/` is its export and can drift* | `data/parses/ensemble/stanza/<book>.conllu` (raw Stanza ensemble); `data/parses/llm-direct/` (what the validators still read — a26) |
 | Tanakh | `data/text-files/v2/heb/` + BHSA via TF | (no second wrong-layer trap documented) |
 | GNT | `data/text-files/v1.5/grk/` + Macula at `readers-gnt/research/macula-greek/SBLGNT/lowfat/` | `biblical-corpora/.../sblgnt-lowfat/xml/` (lacks rich cltype/rule/role attributes per Pipeline B finding) |
 

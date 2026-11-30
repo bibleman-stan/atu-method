@@ -40,7 +40,7 @@ Pipeline context: `v0 source → v1 treebank clause-atoms → v1.5 binding rules
 | GNT (Greek) | Macula-greek → **CenterBLC/N1904 TF** | **GOLD available** (don't build) | hand-built LowFat syntax trees + morph + semantic-domain + `referent`/quotation, already serialized to TF by Clear Bible/CenterBLC (same group as our LXX TF) + tonyjurg/Nestle1904LFT. ACQUIRE + validate, not convert. |
 | Vulgate NT (Latin) | UD_Latin-PROIEL | **GOLD acquired** (2026-05-27) | all 27 books, Jerome's Vulgate; OT has no gold |
 | LXX (Greek) | CenterBLC/CATSS morph + UD-PTNK syntax | **PARTIAL** | gold morph corpus-wide; gold *syntax* = Gen+Ruth only |
-| BoFM (EModE) | Stanza parse, LLM-corrected ("lever 2") — live parse `data/parses/v0-cache-conllu/`; Carmack gold POS | **BELOW PARITY** | no gold treebank; build via free EModE stack (`reference_emode_substrate`) |
+| BoFM (EModE) | Stanza parse, LLM-corrected ("lever 2") — live parse `data/parses/v0-cache/<book>.json` (exported to `v0-cache-conllu/`); Carmack gold POS — **106 sentence trees damaged by lever 2** (`2-evidence/finding-bofm-parse-state-2026-11-30.md`) | **BELOW PARITY** | no gold treebank; build via free EModE stack (`reference_emode_substrate`) |
 | Quranic Arabic | — | OPEN | not investigated |
 
 ## 3. GIGO guardrail
@@ -97,7 +97,7 @@ sprays (not per-verse swatting), each parity-safe (text identical, only breaks m
 - **Gate:** an independent quality-meter (LLM adjudication of changed verses by arbiters not told the deploy
   direction) returned **47 improvement / 0 regression** — the over-merge meter the canon validators can't provide.
 
-> **⚠ CLOSED ROUTE — kept as the record.** The trained-parser plan in (b) below and in §8 lost a blind two-adjudicator gate to off-the-shelf Stanza **21–6** (§1a; CLAUDE.md "Closed routes"). Do not reopen it without genuinely new in-register gold. The live BoFM path is lever 2 (LLM-corrected UD in `v0-cache-conllu`) plus binding rules and overrides.
+> **⚠ CLOSED ROUTE — kept as the record.** The trained-parser plan in (b) below and in §8 lost a blind two-adjudicator gate to off-the-shelf Stanza **21–6** (§1a; CLAUDE.md "Closed routes"). Do not reopen it without genuinely new in-register gold. The live BoFM path is lever 2 (LLM-corrected UD in `v0-cache/<book>.json`) plus binding rules, `parse_repair.py` classes and overrides.
 
 **(b) The substrate upgrade — the "bug spray" for the bulk over-split classes (parse-quality-bound, not
 discourse-bound).** Pipeline: PCEEC gold EModE constituency (`pceec_to_conllu.py`, our own PPCHE-Penn→UD
