@@ -167,7 +167,7 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 |---|---|
 | Trigger | curr line begins with `δε`, `γαρ`, `μεν`, `ουν` |
 | Action | **NO-OP — never bind on this trigger alone.** |
-| Justification | Per [`framework.md` §2.2](<../1-method/framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>) Scope: clause-level connectives (Greek δέ/γάρ/μέν/οὖν; English "for") do NOT need explicit-marker (B). Each heads its own finite predication and already passes the bidirectional test. The KEEP-AS-IS default applies. This rule is documented to **prevent** a future implementer from adding a misguided "δέ/γάρ binds backward" rule. |
+| Justification | Per [`framework.md` §2.2](<../1-method/framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>) Scope: clause-level connectives (Greek δέ/γάρ/μέν/οὖν; English "for") do NOT need explicit-marker (B). Each heads its own finite predication and already passes the bidirectional test. The γάρ line stands (framework §2.1, reason clauses: no join-default reaches it). This rule is documented to **prevent** a future implementer from adding a misguided "δέ/γάρ binds backward" rule. |
 | Provenance | [`framework.md` §2.2](<../1-method/framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>) (negative rule — explicit prohibition) |
 | Confidence | HIGH (this is doctrine) |
 | Test cases | N/A — this rule never fires by design. |

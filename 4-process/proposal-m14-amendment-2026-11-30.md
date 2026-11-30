@@ -97,7 +97,7 @@ Replaces lines 22–27; footnote 1 is kept:
 ## C. After ratification
 
 1. Apply A to `framework.md` (and glossary line 22), with the heading rename by script.
-2. Run audit round 2 on the applied text: the same two lenses, plus a check that the guard and default wording matches §2.1's own text.
+2. ~~Run audit round 2 on the applied text~~ — **done 2026-11-30**; see Section E.
 3. Stamp each m22 case with "criterion: m14 (b)".
 4. Re-adjudicate the deployed defects the audit found, below.
 
@@ -131,4 +131,34 @@ Replaces lines 22–27; footnote 1 is kept:
   - **Matt 4:4** — `Οὐκ` stands alone.
 - **BoFM:**
   - **1 Ne 3:5** — Lehi's indirect speech is split.
-  - **Mosiah 28:3** — "yea, even the very thoughts" is stranded, and "could not bear / that…" is a complement cut off from its verb.
+  - **Mosiah 28:3** — "yea, even the very thoughts" is cut from its noun complement "that any soul should endure endless torment", and the subject "the very thoughts" from its verb "did cause". *(Corrected by audit round 2: "could not bear that any human soul should perish" is whole on its line.)*
+  - **Alma 24:10** — L3 ends on a stranded "…of these things, and also".
+- **Tanakh:**
+  - **Isa 9:1** — `הָעָם֙` stands alone, cut from its participle `הַהֹלְכִ֣ים`; it breaks exactly where the te'amim do, which the witness rule now scores as a defect, not a hit.
+
+## E. Audit round 2 (on the applied text, `2f92981`) — every finding and its resolution
+
+Both lenses re-read the applied §2 and checked each round-1 "Adopted" against live verses; every citation they gave was spot-checked by Claude in the live files before anything changed.
+
+**Reconciled now** — text that contradicted what m35 / m33 / m27 already ratify:
+
+| Lens | Finding | Fix applied |
+|---|---|---|
+| both | §2.2 "Default action" still defaulted to KEEP-AS-IS (merged), without "affirmatively" or "in doubt, take the break" — opposite of step 3 | Rewritten to step 3: a licensed, guarded break is taken; KEEP-AS-IS only where no licence exists or §2.1 fails |
+| both | footnote 12 still glossed m33 as "their own I/you", dropping "speaker" | Matches m33's wording |
+| atomicity | glossary still said a line qualifies by EITHER the test OR the marker (the round-1 waiver reading) | Glossary rewritten: the marker licenses a break, never excuses a line (a1 the only exception) |
+| atomicity | step 2, §2.1's "licence never a waiver" sentence and the Default action disagreed about the a1 verbless amplifier | a1 named as the single exception in all three |
+| over-merge | §1 says read-aloud cues never join; step 3 lets the read-aloud test join, with no independent-sentence cap | §1: the read-aloud test is not a cue; step 3's cap now covers the read-aloud test too |
+| both | step 3 used "activation default" beside "join-default" | One term: ratified join-default |
+| over-merge | step 3 cited a27 (pre-posed *if*-clauses) as a reason/purpose ruling | Example names *if*-clauses |
+| both | "sentence-opening *For*" read off the edition's full stop, against the punctuation firewall | Judged by job (a22), never by capital or stop; in doubt it stands. **The BoFM engine still tests the stop (`readers-bofm` `bofm_decisions.py:229`) — sent to readers-bofm.** |
+| atomicity | step 1 said a form of address "starts a line", but its own default (Gen 22:1) ends one | Reworded: the break before it is licensed; by default it stays on its frame's line |
+| atomicity | §2.2 condition (ii) justified itself by a §2 prohibition that no longer exists | Reason restated: it would let a bare remnant stand |
+| atomicity | witness rule left room to credit Isa 9:1's te'amim-matching break | An apparatus break the guard forbids is a defect even where a witness breaks |
+| atomicity | glossary and a memory file still listed causal כִּי as an anaphor | Both corrected to §2.1 |
+| over-merge | cross-corpus-principles (§1.1, §1.5) and binding-rules-lxx still named KEEP-AS-IS as the default | Restated to §2; M1's rhetorical-weight join flagged (m37 h) |
+| atomicity | Section D misdescribed Mosiah 28:3; missed Isa 9:1 and Alma 24:10 | Section D corrected |
+
+**New rules — not applied; queued for Stan as m37** (`Pending-Decisions.md`): (a) gapped parallel cola — the §2.2 parenthetical lets a cue split where no grammatical licence exists, against m27; (b) a floor on what a gapped clause must keep (καὶ Ἕλληνι); (c) bare coordinated verbs in every corpus (Mark 5:23 καὶ ζήσῃ) and verb series (Mosiah 2:21); (d) verbless scripture citations (Gal 3:10, 3:13 — the ratified "complete finite clause" leaves Gal 3:10 merged); (e) guard-forced joins across independent sentences (Rom 9:16); (f) m33's edges — a narrator quoting himself (1 Ne 11:17) and quotations with no deictic marker (2 Kgs 9:13, Acts 19:28); (g) argumentative כִּי treated like γάρ (Gen 2:5 vs LXX οὐ γάρ); (h) cross-corpus M1's rhetorical-weight join.
+
+Audit reports: the round-2 agents' hand-backs in the 2026-11-30 session; scratch calibration scripts (each asserted a must-find and a must-skip before reporting) were not committed.

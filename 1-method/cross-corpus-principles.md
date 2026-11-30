@@ -66,13 +66,16 @@ for the full statement + future-paper framing.
 of cognitive content the methodology operates on: subject + finite verb + obligatory complement
 (with pro-drop, ellipsis-restoration, and verbless-predicate cases handled per `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`).
 
-The live default for adjacent candidate predications is **KEEP-AS-IS** (`[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>):116`).
-A break between adjacent candidate predications is licensed only by:
+The live default for adjacent candidate predications is set by `[framework.md §2](<framework.md#§2 The criterion — what licenses a standalone ATU>)` (m35, 2026-11-30): a break that grammar
+licenses and that both lines survive under the guard **is taken**, unless a ratified per-corpus join-default or the
+read-aloud test affirmatively joins it; in doubt, the break is taken. KEEP-AS-IS (merged) holds only where no licence
+exists or the guard fails. *(Until 2026-11-30 this section made KEEP-AS-IS the default for every pair.)* Two tests bear
+on every such break:
 
-- **(A)** the bidirectional test (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`) — both lines independently pass forward
+- **(A)** the bidirectional test (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`) — the **guard**: both lines independently pass forward
   grammatical closure AND backward referential self-containment;
-- **(B)** the explicit-marker license (`[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>)`) — the colon opens with a registered
-  author-placed boundary token from the per-corpus Marker Registry.
+- **(B)** the explicit-marker license (`[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>)`) — a grammatical licence below clause level: the colon opens with a
+  registered author-placed boundary token from the per-corpus Marker Registry. It never excuses a line from (A).
 
 The methodology's rule families operate on the candidate-predication substrate:
 
@@ -81,7 +84,8 @@ The methodology's rule families operate on the candidate-predication substrate:
   framing names what these rules are operating on.
 - **Merge-direction rules** (M-series this companion, [§1.9](<#§1.9 N=2 Adjudication Principle + N=3+ cliff>) N=2 collision-adjudication, the
   per-corpus tier hierarchies) identify cases where adjacent candidate predications BIND despite
-  satisfying (A) — bonded-pair semantics, syntactic floor that defeats independent closure, etc.
+  satisfying (A) — bonded-pair semantics, syntactic floor that defeats independent closure, etc. Under framework §2
+  step 3 (m35) such a bind stands only as a guard failure or a ratified per-corpus join-default; a cue never joins (m27).
 
 The candidate-predication substrate is not a break licensor — it is the unit on which
 break-licensors and merge-direction rules both operate. Rules cite this section to anchor the
@@ -211,11 +215,12 @@ judgment decides.
 
 ## §1.5 Merge-Override Conditions (M1, M4 — closed list; M2 lives at `framework.md §2.1`; M3 retired 2026-06-06)
 
-**Symmetric counterpart to structural justifications.** Where J1–J5 describe cases where the
-default (KEEP-AS-IS per `[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>):116`) is overridden to produce a split, merge-overrides
+**Symmetric counterpart to structural justifications.** Where J1–J5 describe structural justifications for a split, merge-overrides
 describe cases where an apparent split-trigger is itself overridden — returning the members to one
-line. The default is still KEEP-AS-IS; these overrides catch cases where naive application of
-split-triggers would fragment a unit that should stay whole.
+line. Under framework §2 (m35) a licensed, guarded break is taken by default, so a merge-override is legitimate
+only as a §2.1 guard failure (the fragment cannot stand) or as a ratified per-corpus join-default (§2 step 3).
+*(Until 2026-11-30 this section named KEEP-AS-IS as the default.)* M1's "shared rhetorical weight" test
+conflicts with m27 (a cue never joins) and is pending decision m37 (h).
 
 **Generating principle.** Even when a line passes the structural prong (formal markers present),
 merge wins when the resulting fragments would fail on more basic grounds — the chunk is not
@@ -224,8 +229,8 @@ atomic thought, or the cognitive prong itself fails.
 
 **Strict-application caveat — rejection ≠ split license.** When a merge-override does NOT apply to
 a given case, that does NOT automatically mean the case should split. It just means THAT override
-doesn't fire. The default behavior is still KEEP-AS-IS and is determined by `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`'s
-bidirectional test and other applicable rules.
+doesn't fire. The default is the one framework §2 sets (a licensed, guarded break is taken; m35), applied through
+`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`'s bidirectional test and other applicable rules.
 
 **Closed-list integrity note.** The historical "four merge-overrides" preserves M1 and M4 here. M2
 (verb-object clause-nucleus bond) is at `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` paragraph 4 — per-corpus rules

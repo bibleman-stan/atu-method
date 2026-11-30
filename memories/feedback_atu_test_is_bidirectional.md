@@ -1,10 +1,10 @@
 ---
 name: ATU test is bidirectional
-description: The atomic-thought test ("can the reader take this in as a single complete unit of meaning?") is bidirectional, not just forward. ANAPHORIC unresolved-backward-dependence (deictic demonstratives like "these things", unresolved pronouns, discourse-anaphoric particles לָכֵן/עַל־כֵּן/causal כִּי) fails atomic-thought standing. CATAPHORIC forward-pointing reference (presentative הִנֵּה + indefinite NP) does NOT fail. This is a refinement of §1.1, not a new §1.5 merge-override.
+description: The atomic-thought test ("can the reader take this in as a single complete unit of meaning?") is bidirectional, not just forward. ANAPHORIC unresolved-backward-dependence (anaphoric demonstratives like "these things", unresolved pronouns, anaphoric pro-forms לָכֵן/עַל־כֵּן whose antecedent is not the line just before; a causal connective such as כִּי is not an anaphor — framework §2.1, 2026-11-30) fails atomic-thought standing. CATAPHORIC forward-pointing reference (presentative הִנֵּה + indefinite NP) does NOT fail. This is a refinement of §1.1, not a new §1.5 merge-override.
 type: feedback
 ---
 
-**Principle:** "Single cognitive bite" (framework §1.1) requires the line to stand on its own **referentially**, not just **grammatically**. A line whose content is anaphoric to prior context — pronouns without on-line antecedent, deictic demonstratives (*these things*, *that day*, *the same*), discourse-anaphoric particles (*therefore*, *thus*, *לָכֵן*, *עַל־כֵּן*, causal *כִּי*) — fails the atomic-thought test, even when it passes forward grammatical closure.
+**Principle:** "Single cognitive bite" (framework §1.1) requires the line to stand on its own **referentially**, not just **grammatically**. A line whose content is anaphoric to prior context — pronouns without on-line antecedent, anaphoric demonstratives (*these things*, *that day*, *the same*), anaphoric pro-forms (*therefore*, *thus*, *לָכֵן*, *עַל־כֵּן*) whose antecedent is not the line just before (a causal connective such as *כִּי* is not an anaphor — framework §2.1, corrected 2026-11-30) — fails the atomic-thought test, even when it passes forward grammatical closure.
 
 **The asymmetry:**
 - **Anaphoric failure (BLOCKS standalone-ATU status):** the line *requires* upstream content to be cognitively complete. Reading the line in isolation leaves a referential hole. Example: Gen 22:1 *wayehi achar ha-devarim ha-eleh* ("and it came to pass after these things") — *ha-devarim ha-eleh* points to undefined antecedent narrative; without the preceding chapters loaded, the line is content-incomplete.
@@ -25,9 +25,9 @@ The bidirectional test is **not** a precedence override. It does NOT adjudicate 
 1. **When evaluating a proposed line break:** run the bidirectional test, not just the forward one. Ask both (a) "is the proposition forward-closed on this line?" (existing §1.1) AND (b) "is this line referentially self-contained against upstream?" Both must pass for standalone-ATU status.
 
 2. **Diagnostic markers for anaphoric failure (Hebrew):**
-   - *הָאֵלֶּה* / *הַזֶּה* / *הַהוּא* (deictic demonstratives) on the line referencing offline antecedent
+   - *הָאֵלֶּה* / *הַזֶּה* / *הַהוּא* (anaphoric demonstratives) on the line referencing offline antecedent
    - 3-person pronouns / pronominal suffixes whose antecedent is upstream
-   - *לָכֵן* / *עַל־כֵּן* / *כִּי* (causal) / *אָז* (sequential-anaphoric) opening the line
+   - *לָכֵן* / *עַל־כֵּן* / *אָז* (sequential-anaphoric) opening the line, when the antecedent is not the line just before (causal *כִּי* is not an anaphor: framework §2.1, reason clauses)
    - Construct chains like *אַחַר הַדְּבָרִים הָאֵלֶּה* where the head genitive is deictic
 
 3. **Cataphoric structures that PASS the test (do not falsely flag):**
