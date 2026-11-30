@@ -4,7 +4,6 @@ type: software
 title: "ATU Method: Computational Colometry for Canonical Texts"
 authors:
   - name: "Stan the Bible Man"
-    email: "thebibleman77@gmail.com"
 version: 0.1.0
 date-released: "2026-05-10"
 repository-code: "https://github.com/bibleman-stan/atu-method"

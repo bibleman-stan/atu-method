@@ -9,7 +9,7 @@ description = "Computational colometry apparatus for revealing atomic thought un
 readme = "README.md"
 license = { text = "MIT" }
 authors = [
-    { name = "Stan the Bible Man", email = "thebibleman77@gmail.com" },
+    { name = "Stan the Bible Man", email = "bibleman-stan@users.noreply.github.com" },
 ]
 requires-python = ">=3.10"
 classifiers = [

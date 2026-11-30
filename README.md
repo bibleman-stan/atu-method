@@ -164,4 +164,4 @@ directly. Documentation cross-references rely on relative paths.
 
 ## Contact
 
-`thebibleman77@gmail.com`
+https://github.com/bibleman-stan

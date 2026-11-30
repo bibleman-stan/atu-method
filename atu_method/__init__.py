@@ -7,5 +7,5 @@ editions (readers-bofm, readers-gnt, readers-tanakh).
 
 __version__ = "0.1.0"
 __author__ = "Stan the Bible Man"
-__email__ = "thebibleman77@gmail.com"
+__email__ = "bibleman-stan@users.noreply.github.com"
 __license__ = "MIT (code) + CC-BY-4.0 (documentation)"
