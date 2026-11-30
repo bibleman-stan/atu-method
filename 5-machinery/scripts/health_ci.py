@@ -190,8 +190,16 @@ def bofm_validators(report: list, waivers: dict, write: bool) -> bool:
     bofm = REPOS / "readers-bofm"
     code, out = run([PY, "5-machinery/validators/run_all.py", "--baseline-check"], cwd=bofm, timeout=3000)
     if "PARSE-FAIL" in out or "Traceback" in out:
-        bad = [l.strip() for l in out.splitlines() if "PARSE-FAIL" in l or "Error" in l][:5]
-        report.append("FAIL bofm validators could not run (environment): " + " | ".join(bad))
+        failing = re.findall(r"(validate_\S+\.py)\s+PARSE-FAIL", out)
+        report.append(f"FAIL bofm validators could not run (environment): {len(failing)} PARSE-FAIL, e.g. "
+                      + ", ".join(failing[:3]))
+        # run_all.py swallows each validator's error, so re-run the first one
+        # alone and show WHY — otherwise the email says "broken" and nothing else.
+        if failing:
+            hit = next(iter(sorted((bofm / "5-machinery" / "validators").rglob(failing[0]))), None)
+            if hit:
+                _, err = run([PY, str(hit)], cwd=bofm, timeout=300)
+                report += [f"     {l}" for l in err.strip().splitlines()[-4:]]
         return False
     regs = {n: int(cur) for n, base, cur in REGRESSION_RE.findall(out)}
     if write:
