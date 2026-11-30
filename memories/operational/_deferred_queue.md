@@ -12,6 +12,17 @@ metadata:
 
 **The tracked queue of deferred/parked work.** Update as items start (move to in-flight) or land (delete). In-flight work is NOT here. Live deploy state = `atu-method/2-evidence/deployment-status.md`.
 
+## Re-orientation findings after the 108-day dormancy (verified 2026-11-30)
+All checked this turn against disk / git / live HEAD requests. Hygiene, not methodology.
+- **Pages still serves repo roots.** `bomreader.com/CLAUDE.md` and `bomreader.com/Pending-Decisions.md` → HTTP 200. The `private/` leak itself IS fixed (only `private/README.md` stubs tracked; `tanakh-reader.com/private/01-method/scholarship/README.md` → 404). Root-cause fix (Pages off repo root) still open — Pending-Decisions 2026-08-09 step 2.
+- **Substrate relocated to Dropbox; pointers not updated.** `readers-bofm/private/` and `readers-gnt/private/` are empty; the data lives at `Dropbox/bom-reader-private/substrate/emode-substrate/` (incl. `bofm-atu-gold-yardstick.json`) and `Dropbox/gnt-reader-private/substrate/N1904`. Stale: atu-method `CLAUDE.md` closed-routes yardstick path, `_north_star.md:31`, and `loop_health.py check_yardstick()` (reports "no gold yardstick found").
+- **`jsonl` skill cites a nonexistent script** — `.claude/skills/jsonl/SKILL.md` runs `5-machinery/scripts/dump_session_tail.py`, absent here; the sibling `read_jsonl.py` works.
+- **`00-start-here.md:5,13` still sends readers to `Current-Tasks.md` as the in-flight board** — retired 2026-08-11.
+- **`deployment-status.md` lists 3 readers;** lxx-reader.com and vulgate-reader.com are also live (200).
+- **Uncommitted since August:** the 2026-08-15 email scrub (atu-method ×7 files; `CITATION.cff` in tanakh/gnt/bofm); readers-bofm 25 dirty files + 3 `v0-cache.lever2-*-bak/` dirs + `data/text-files/v1-clause/`; readers-lxx 14 untracked Brenton-alignment scripts + `2-evidence/projection-v1/`; readers-vulgate 6 modified docs.
+- **Reproducibility gate built, never banked:** `5-machinery/scripts/decision_log.py` writes `2-evidence/decision-log.jsonl`, which does not exist.
+- **Git for Windows is gone from PATH;** only GitHub Desktop's bundled git (`AppData/Local/GitHubDesktop/app-3.7.1/resources/app/git/cmd/git.exe`) is available.
+
 ## Pointer-integrity findings — first run of the retargeted checker (2026-08-06)
 `5-machinery/scripts/check_broken_pointers.py` retargeted from its reader-repo layout to this hub + taught to validate link anchors. First run: 86 files, **0 broken anchors**, **57 broken doc paths**, 80 advisory non-`.md` (reader-repo scripts, not failures). Not fixed this turn — several sit inside Stan's in-flight `canon-index.md`. Ranked:
 - **`change-protocol.md` (7 citers) — the real one.** `00-start-here.md:53`, `1-method/glossary.md:13`, `4-process/retraction-log-protocol.md:56` + 4 more cite it, but the only copy is `_old/change-protocol.md`; §7 change-discipline was extracted into `framework.md` §7.0–§7.9 by commit 93d67f5. Citers need repointing to `framework.md §7.x`.
