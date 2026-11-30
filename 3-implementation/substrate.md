@@ -17,8 +17,8 @@ a parse cannot reliably make:
   editorial v3), NOT mechanical defects to fuse.
 - **shared-vs-distinct subject** in coordinate chains — ellipsis is a grammatical fact, not an ATU verdict.
 
-Past the ceiling the only two levers are **(a) better substrate** (a gold/near-gold treebank) and
-**(b) v2 narrow-task LLM adjudication** on the residuals. Adding more mechanical rules over a weak parse
+Past the ceiling, two of the levers are **(a) better substrate** (a gold/near-gold treebank) and
+**(b) v2 narrow-task LLM adjudication** on the residuals (§1a below lists all three). Adding more mechanical rules over a weak parse
 re-hits the same wall (proven on BoFM 2026-05-27: three rule-designs — a splitter, a blunt gold-POS
 re-parse, and a merger — were all reshaped/killed at the §7.3 audit gate *before* code).
 
@@ -40,7 +40,7 @@ Pipeline context: `v0 source → v1 treebank clause-atoms → v1.5 binding rules
 | GNT (Greek) | Macula-greek → **CenterBLC/N1904 TF** | **GOLD available** (don't build) | hand-built LowFat syntax trees + morph + semantic-domain + `referent`/quotation, already serialized to TF by Clear Bible/CenterBLC (same group as our LXX TF) + tonyjurg/Nestle1904LFT. ACQUIRE + validate, not convert. |
 | Vulgate NT (Latin) | UD_Latin-PROIEL | **GOLD acquired** (2026-05-27) | all 27 books, Jerome's Vulgate; OT has no gold |
 | LXX (Greek) | CenterBLC/CATSS morph + UD-PTNK syntax | **PARTIAL** | gold morph corpus-wide; gold *syntax* = Gen+Ruth only |
-| BoFM (EModE) | Stanza-parse + Carmack gold POS | **BELOW PARITY** | no gold treebank; build via free EModE stack (`reference_emode_substrate`) |
+| BoFM (EModE) | Stanza parse, LLM-corrected ("lever 2") — live parse `data/parses/v0-cache-conllu/`; Carmack gold POS | **BELOW PARITY** | no gold treebank; build via free EModE stack (`reference_emode_substrate`) |
 | Quranic Arabic | — | OPEN | not investigated |
 
 ## 3. GIGO guardrail
@@ -70,7 +70,7 @@ acquiring existing gold (Vulgate-NT, LXX-morph were already out there, scattered
 ## 6. BoFM as the worked example (2026-05-27)
 
 BoFM is below parity (no gold treebank; Stanza mis-parses EModE). The deployed reader (bomreader.com,
-mechanical v1.5) is nonetheless **mostly correct** — the "over-split dominant ~15:1" diagnostic was
+mechanical v1.5) is nonetheless **mostly correct** *(TEMPERED 2026-05-28: mostly correct on simple verses, with defects in both directions on complex ones — measure against the gold yardstick rather than repeat this)* — the "over-split dominant ~15:1" diagnostic was
 **inflated** by counting genuine parallel cola as over-splits (the not-a-defect exemplar is 2 Ne 4:26 —
 distinct overt subjects per colon). Genuine residuals: independent-predication **interjections** (a
 self-contained clause interrupting a host → detach; 6 deployed via v2 overrides 2026-05-27, incl. 3 Ne 19:4,
@@ -97,13 +97,15 @@ sprays (not per-verse swatting), each parity-safe (text identical, only breaks m
 - **Gate:** an independent quality-meter (LLM adjudication of changed verses by arbiters not told the deploy
   direction) returned **47 improvement / 0 regression** — the over-merge meter the canon validators can't provide.
 
+> **⚠ CLOSED ROUTE — kept as the record.** The trained-parser plan in (b) below and in §8 lost a blind two-adjudicator gate to off-the-shelf Stanza **21–6** (§1a; CLAUDE.md "Closed routes"). Do not reopen it without genuinely new in-register gold. The live BoFM path is lever 2 (LLM-corrected UD in `v0-cache-conllu`) plus binding rules and overrides.
+
 **(b) The substrate upgrade — the "bug spray" for the bulk over-split classes (parse-quality-bound, not
 discourse-bound).** Pipeline: PCEEC gold EModE constituency (`pceec_to_conllu.py`, our own PPCHE-Penn→UD
 converter — UDConverter is Icelandic-tuned and emitted 0 tokens on PCEEC) → **2.32M tokens of UD, 0 malformed
 trees** → train an in-domain EModE dependency parser → re-parse BoFM → swap its syntax into the fabric.
 
 **The unifying artifact = Text-Fabric.** BoFM now has a TF (`readers-bofm/data/tf/`, v0.1 built 2026-05-27):
-`book→chapter→verse→atu→word`, 302,624 word slots, 16,004 **atu** nodes (each spans one *deployed* ATU line,
+`book→chapter→verse→atu→word`, 302,624 word slots, 16,004 **atu** nodes (a count from TF v0.1, which predates later deploys; each spans one *deployed* ATU line,
 so the corpus is queryable **by atomic-thought-unit**). This is the BHSA-ecosystem format — the **Container**
 that makes BoFM structurally comparable to Tanakh/LXX/Vulgate (the cross-corpus convergence substrate). Its
 feature layers upgrade independently: v0.1 carries the *weak Stanza* `deprel`/`head` (provisional); the
@@ -113,6 +115,8 @@ is scripture-register — close, not identical; report the LAS, don't assume tra
 serialization target for LXX/Vulgate (CoNLL-U→TF is the only remaining build step there).
 
 ## 8. Gates + pitfalls for a TRAINED-parser substrate (BoFM-specific; the GNT analog is acquire-not-train)
+
+> **Historical — the BoFM parser-training route is CLOSED (21–6; see §1a).** Kept because its gates and pitfalls are the reason it closed.
 
 BoFM is the one corpus where we *train* a parser (no gold treebank exists). Greek/Hebrew/Latin all have
 hand-built treebanks — for those the move is **acquire + serialize/validate, never train** (the GNT gold TF
@@ -196,7 +200,7 @@ seven speculative entries.
 
 | Lens | Deployment evidence |
 |---|---|
-| **ATU** | Five reader sites named in the orientation repo map at `~/.claude/CLAUDE.md:101-105` (tanakh-reader.com, bomreader.com, gnt-reader.com, lxx-reader.com, vulgate-reader.com). The single-source-of-truth file `2-evidence/deployment-status.md:11-15` records only the first three rows; that file predates the LXX and Vulgate launches and is **stale**. Per standing rule 8 (external-state claims require fresh verification), the actual live-URL state at any given moment must be re-fetched, not inherited from this row. Open follow-up: update [`deployment-status.md`](../2-evidence/deployment-status.md) to add the missing rows and remove the staleness footnote here. |
+| **ATU** | Five reader sites — tanakh-reader.com, bomreader.com, gnt-reader.com, lxx-reader.com, vulgate-reader.com — each recorded with its live layer in [`deployment-status.md`](../2-evidence/deployment-status.md), the single source of truth (all five rows since 2026-11-30). Per standing default #7, verify live state by fetching, never by recall. |
 
 ### 10.4 Substrate-confirmed candidate lenses (none deployed)
 

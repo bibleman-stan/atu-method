@@ -12,10 +12,10 @@ ATU revelation, not invention. The apparatus exposes structure already present i
 
 ## Inputs
 
-- A **canonical source text** in the target language (2020 LDS Book of Mormon; SBLGNT for the Greek New Testament; Westminster Leningrad Codex for the Hebrew Bible).
+- A **canonical source text** in the target language (2020 LDS Book of Mormon; SBLGNT for the Greek New Testament; Westminster Leningrad Codex for the Hebrew Bible; Rahlfs-Hanhart for the Septuagint; the Stuttgart Vulgate).
 - A **parse layer** — BHSA via Text-Fabric for Hebrew; Macula Greek for Greek; Stanza CoNLL-U for EME English. Provides clause-atom-level syntactic structure over the source.
-- A **language-specific binding-rule catalog** — feature-driven rules that merge parse-derived clauses into ATU candidate groups (`docs/[binding-rules-hebrew.md](../1-method/binding-rules-hebrew.md)` for the validated Hebrew catalog).
-- A **shared methodology framework** — bidirectional test, mechanical-first pipeline, change discipline (this repository, `docs/[framework.md](../1-method/framework.md)`).
+- A **language-specific binding-rule catalog** — feature-driven rules that merge parse-derived clauses into ATU candidate groups ([`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md) for the validated Hebrew catalog).
+- A **shared methodology framework** — bidirectional test, mechanical-first pipeline, change discipline (this repository, [`framework.md`](../1-method/framework.md)).
 
 ## Outputs
 
@@ -24,7 +24,7 @@ ATU revelation, not invention. The apparatus exposes structure already present i
 
 ## What the reader sees (end-state per sibling)
 
-The apparatus produces three sibling readers sharing one design language. When complete, each shows source text broken into ATU lines with study layers stacked under each line. Switching between readers, the user recognizes the topbar, the modern-mode pill, the swap behavior; only the source-language layers differ.
+The apparatus produces five sibling readers sharing one design language. When complete, each shows source text broken into ATU lines with study layers stacked under each line. Switching between readers, the user recognizes the topbar, the modern-mode pill, the swap behavior; only the source-language layers differ.
 
 **readers-bofm** (reference implementation). Each English ATU line standalone. The modern-mode pill toggles archaic→modern in place: `hath`→`has`, `unto`→`to`, `thee`→`you`. Audio narration per chapter. The reference for all sibling UX behavior.
 
@@ -32,7 +32,7 @@ The apparatus produces three sibling readers sharing one design language. When c
 
 **readers-tanakh**. Each Hebrew ATU line with four layers stacked: Hebrew source (right-to-left, pointed) / transliteration (Latin phonetic) / interlinear morph+gloss (Macula-Hebrew structural) / KJV English (line-aligned). The modern-mode pill toggles the English layer only — Hebrew, transliteration, and interlinear layers don't move. Four-layer integrity is the single hardest invariant.
 
-**Cross-sibling unification.** KJV is the unifying English voice across NT (gnt-reader) and OT (tanakh-reader). The swap-system is the unifying accessibility layer across all three. The ATU break is the unifying reading rhythm. The topbar / pill / settings sheet UX is identical.
+**Cross-sibling unification.** KJV is the unifying English voice across NT (gnt-reader) and OT (tanakh-reader). The swap-system is the unifying accessibility layer across the English-bearing readers. The ATU break is the unifying reading rhythm. The topbar / pill / settings sheet UX is identical.
 
 ## How the KJV-anchored English layer is produced
 
@@ -65,7 +65,7 @@ Source-language token (TAGNT or TAHOT)  →  Strong's number(s)
 
 **Substrate components** (universal infrastructure at `atu-method/data/`):
 
-- `tagnt-source/` (in readers-gnt, CC BY 4.0) / `stepbible-tahot/` (in readers-tanakh, CC BY 4.0) — STEPBible's per-source-token Strong's tagging for Greek (TAGNT) and Hebrew (TAHOT).
+- `readers-gnt/data/text-files/tagnt-source/` (CC BY 4.0) / `readers-tanakh/research/stepbible-tahot/` (CC BY 4.0) — STEPBible's per-source-token Strong's tagging for Greek (TAGNT) and Hebrew (TAHOT).
 - `kjv-strongs/MetaV_*.csv` (viz.bible, CC-BY-SA 3.0) — per-KJV-word Strong's tagging + `Italic` flag for translator-supplied words.
 - `lexicons/TBESG.txt` + `TBESH.txt` (STEPBible, CC BY 4.0) — Strong's brief gloss lexicons.
 
@@ -78,12 +78,12 @@ Source-language token (TAGNT or TAHOT)  →  Strong's number(s)
 
 **Per-corpus consumers** (per-repo thin wrappers, ~50–200 lines each):
 
-- `readers-gnt/scripts/regenerate_english_kjv.py` — parses TAGNT, calls `align_verse()` per verse.
-- `readers-tanakh/scripts/regenerate_english_kjv.py` — parses TAHOT (with BHS-vs-English versification offset handling), calls `align_verse()` per cola.
+- `readers-gnt/5-machinery/scripts/regenerate_english.py` — parses TAGNT, calls `align_verse()` per verse.
+- `readers-tanakh/5-machinery/scripts/regenerate_english.py` — parses TAHOT (with BHS-vs-English versification offset handling), calls `align_verse()` per cola.
 
 **Why this works.** Strong's exhaustive concordance was compiled by indexing the KJV — every Strong's number is a pointer to a set of KJV English words. So per-source-token Strong's (STEPBible) + per-KJV-word Strong's (viz.bible MetaV) yields a deterministic per-source-token-to-KJV-word mapping. The KJV is the verbatim English; the Strong's index is the routing table. No statistical alignment, no editorial translation, no per-corpus retraining.
 
-**Why BoFM's swap-system carries over directly.** The BoFM uses KJV-style archaic English by construction (Skousen 2009, *The Earliest Text*). The BoFM `.swap` class system already modernizes BoFM's KJV-derivative archaisms. KJV NT and KJV OT share most of these archaisms with one corpus-specific extension each: KJV NT adds `begat`, `wist`, `holpen`; KJV OT adds `firmament`, `behold`, `peradventure`. Universal swap-lists at `atu-method/data/swaps/` with NT/OT-specific extensions.
+**Why BoFM's swap-system carries over directly.** The BoFM uses KJV-style archaic English by construction (Skousen 2009, *The Earliest Text*). The BoFM `.swap` class system already modernizes BoFM's KJV-derivative archaisms. KJV NT and KJV OT share most of these archaisms. The lists at `atu-method/data/swaps/` are `universal-kjv.json` (shared — e.g. `wist`, `peradventure`, `behold`) plus `nt-archaisms.json` (e.g. `holpen`) and `ot-archaisms.json` (e.g. `firmament`); `begat` is in both NT and OT lists. *(Corrected 2026-11-30 against the files.)*
 
 ## Mechanical-first architecture
 
@@ -93,7 +93,7 @@ The pipeline takes parse-derived clauses (BHSA clause-atoms for Hebrew; Macula c
 
 **Validated for Hebrew (Tanakh) across four chapters / four genres**: narrative+dialogue, wisdom poetic, prophetic poetic, casuistic legal. Boundary F1 against the Lexham Discourse Hebrew Bible stays in the 85-91% range; recall stays ≥ 80%. Pipeline output is an editorially-refinable draft, not a final rendering — but the editorial work shifts from hours-per-chapter to minutes-per-chapter.
 
-See [`framework.md`](../1-method/framework.md) for the methodology specification and [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md) for the validated 14-rule Hebrew catalog.
+See [`framework.md`](../1-method/framework.md) for the methodology specification and [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md) for the validated Hebrew catalog (13 live rules (B1–B14; B4 retired)).
 
 ## What the apparatus is NOT
 
@@ -104,9 +104,9 @@ See [`framework.md`](../1-method/framework.md) for the methodology specification
 
 ## Where to read next
 
-- [`deployment-status.md`](../2-evidence/deployment-status.md) — **What is LIVE per reader** (single source of truth; all three run mechanical-first). Read before asserting deployment state.
+- [`deployment-status.md`](../2-evidence/deployment-status.md) — **What is LIVE per reader** (single source of truth; all five run mechanical-first). Read before asserting deployment state.
 - [`framework.md`](../1-method/framework.md) — Methodology specification (bidirectional test, mechanical-first architecture).
-- [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md) — The 14 validated Hebrew binding rules.
+- [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md) — The 13 live rules (B1–B14; B4 retired).
 - [`toolset-architecture.md`](toolset-architecture.md) — Pipeline implementation (v0→v3 stages).
 - [`methodology-position.md`](../4-process/methodology-position.md) — Relationship to LDHB / discourse-grammar references.
 - [`glossary.md`](../1-method/glossary.md) — Defined terms.

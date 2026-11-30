@@ -4,7 +4,7 @@ The ATU apparatus separates concerns into four planes, not stacked layers. Each 
 
 This document is normative for any project consuming `atu-method`. Drift from this architecture indicates either a documentation gap or a design error.
 
-> **What is actually LIVE per reader** (which layer is deployed, on what method, anchoring commits) is recorded in **[`deployment-status.md`](../2-evidence/deployment-status.md)** — the single source of truth. Do NOT infer deployment state from a per-repo [[CLAUDE.md]]/README (those drift stale). All three readers run mechanical-first; the hand-edited editions were superseded and are not a "sacred" deploy oracle (the *source text* is sacred; the ATU segmentation is regenerable method output).
+> **What is actually LIVE per reader** (which layer is deployed, on what method, anchoring commits) is recorded in **[`deployment-status.md`](../2-evidence/deployment-status.md)** — the single source of truth. Do NOT infer deployment state from a per-repo [[CLAUDE.md]]/README (those drift stale). All five readers run mechanical-first; the hand-edited editions were superseded and are not a "sacred" deploy oracle (the *source text* is sacred; the ATU segmentation is regenerable method output).
 
 ---
 
@@ -15,7 +15,7 @@ This document is normative for any project consuming `atu-method`. Drift from th
 │ DATA PLANE                                                       │
 │   • Source texts (canonical, immutable, per-repo)                │
 │   • Parsed corpora (Macula / CoNLL-U — regenerable from source)  │
-│   • Rendered corpora (v2-mine / v2-he / v2-greek — committed via │
+│   • Rendered corpora (per repo; live layers in deployment-status)│
 │     git history)                                                 │
 │   • Transaction logs (TxLog files — append-only)                 │
 │   • Source-text anchoring (TAHOT, Strong's, Skousen)             │
@@ -23,8 +23,8 @@ This document is normative for any project consuming `atu-method`. Drift from th
                                 ↓
 ┌─────────────────────────────────────────────────────────────────┐
 │ SPECIFICATION PLANE                                              │
-│   • Framework — shared in atu-method/docs/                       │
-│   • Glossary (universal terms) — shared in atu-method/docs/      │
+│   • Framework — shared in atu-method/1-method/                   │
+│   • Glossary (universal terms) — shared in atu-method/1-method/  │
 │   • Cross-project discipline memories — shared in atu-method/    │
 │   • Binding-rule catalog — per-repo, language-specific           │
 │   • (optional) v2 adjudication prompts — per-repo, narrow-task   │
@@ -59,7 +59,7 @@ ORTHOGONAL: WORKFLOW
 
 ## Plane ownership: shared vs. per-repo
 
-| Plane component | Shared in atu-method | Per-repo (readers-{bofm,gnt,tanakh}) |
+| Plane component | Shared in atu-method | Per-repo (readers-{bofm,gnt,tanakh,lxx,vulgate}) |
 |---|---|---|
 | Source text | — | ✓ |
 | Parsed corpus | — | ✓ |
@@ -71,9 +71,9 @@ ORTHOGONAL: WORKFLOW
 | Discipline memories | ✓ | (referenced, not duplicated) |
 | Binding-rule catalog | (template + cross-corpus map) | ✓ (language-specific rules) |
 | v2 adjudication prompts (optional) | (cross-corpus template) | ✓ (per-language, narrow-task) |
-| Parse adapters | ✓ | (consumed) |
-| v1.5 binding-rule engine | ✓ (orchestration) | ✓ (rule implementations) |
-| v2 LLM adjudication (optional) | ✓ (orchestration) | ✓ (per-language adjudication calls) |
+| Parse adapters | *planned* — `atu_method/adapters/` is a stub today | ✓ (each repo parses its own) |
+| v1.5 binding-rule engine | *planned* (board: binding-engine extraction) | ✓ (rules **and** engine live in each repo today) |
+| v2 LLM adjudication (optional) | — | ✓ (per-repo override layers) |
 | Editorial review surface | (pattern) | ✓ (per-repo workflow) |
 | KJV-alignment subsystem | ✓ (full implementation) | (consumed via thin wrapper) |
 | Audit gates | ✓ | (wired per-repo) |
@@ -117,7 +117,7 @@ The audit-then-apply discipline operates across planes. It governs:
 - When constraint audit outputs (tooling plane) are application-ready vs. require manual review.
 - When data-plane mutations require baseline-check before commit.
 
-See [`framework.md`](../1-method/framework.md) §7 for the operational workflow (change discipline scoped to binding-rule changes).
+See [`framework.md`](../1-method/framework.md) §7 for the operational workflow (change discipline for every canon change, not only binding rules).
 
 ---
 
@@ -134,7 +134,7 @@ The Tooling plane subdivides into the mechanical-first pipeline stages, each fit
 
 These stages differ in cost profile, auditability, discipline requirements, and failure modes — distinctions that matter for system design and that the four-plane model alone does not surface.
 
-> **Note (2026-05-18 reconciliation):** a short-lived 2026-05-17 design made Stage 1 an *LLM-primary* identifier (LLM proposes the whole rendering; a constraint catalog audits it). That was retired the next day in favor of the mechanical-first pipeline above (see [`_index.md`](../00-start-here.md) and [`framework.md` §3](<../1-method/framework.md#§3 Architecture — mechanical-first>)). The LLM is now an *optional, narrow-task adjudicator on residuals*, not the primary identifier.
+> **Note (2026-05-18 reconciliation):** a short-lived 2026-05-17 design made Stage 1 an *LLM-primary* identifier (LLM proposes the whole rendering; a constraint catalog audits it). That was retired the next day in favor of the mechanical-first pipeline above (see [`00-start-here.md`](../00-start-here.md) and [`framework.md` §3](<../1-method/framework.md#§3 Architecture — mechanical-first>)). The LLM is now an *optional, narrow-task adjudicator on residuals*, not the primary identifier.
 
 For the substantive description of the stages, the bidirectional test, and the binding-rule catalog, see [`framework.md`](../1-method/framework.md) §3 and [`toolset-architecture.md`](toolset-architecture.md).
 
@@ -148,7 +148,7 @@ The four-plane architecture is durable only if drift is controlled:
 
 1. **Binding rules live in the canon, not in a separate audit-stage implementation** (the binding rules ARE the canon). When a rule changes, the canon catalog is the source of truth; the `should_bind()` implementation is updated to match, and the per-repo validator baseline-check provides the mechanical alignment check.
 
-2. **Framework material lives in atu-method/docs/, not in per-repo canons.** Per-repo canons reference framework sections by stable path. They do **not** duplicate framework prose.
+2. **Framework material lives in atu-method/1-method/, not in per-repo canons.** Per-repo canons reference framework sections by stable path. They do **not** duplicate framework prose.
 
 3. **Discipline memories live in atu-method/memories/, not in per-repo canons.** Per-repo canons reference memories by name. They do not restate the memory's content.
 

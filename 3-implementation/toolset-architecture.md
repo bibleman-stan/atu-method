@@ -13,10 +13,10 @@ Per-corpus canonical text with verse markers:
 | Corpus | Source | Path convention |
 |---|---|---|
 | Tanakh | Westminster Leningrad Codex (WLC) | `data/text-files/v0/prose/{book-folder}/{book-stem}.txt` |
-| GNT | SBLGNT | `data/text-files/v4/grk/{book-folder}/{book-stem}.txt` |
-| BoFM | 2020 LDS Book of Mormon | `data/text-files/v2-mine/{book-folder}/{book-stem}.txt` |
-| LXX (planned) | Rahlfs-Hanhart | TBD |
-| Vulgate (planned) | Stuttgart | TBD |
+| GNT | SBLGNT | `data/text-files/v1.5/grk/…` (live; the `v4` name was retired 2026-05-24) |
+| BoFM | 2020 LDS Book of Mormon | `data/text-files/v2/` (live, pure-method; `v2-mine` retired) |
+| LXX | Rahlfs-Hanhart | `data/text-files/v1.5/` (live) |
+| Vulgate | Stuttgart | `data/text-files/v1.5/` (NT live) |
 
 The v0 file is verse-level (one verse per paragraph, headed by `BB:NN` verse marker). No pre-applied segmentation.
 
@@ -29,13 +29,13 @@ Each language uses its own parse layer:
 | Hebrew | BHSA (ETCBC) | `clause_atom` | Text-Fabric |
 | Greek | Macula Greek (Clear-Bible) | clause node | XML / direct read |
 | EME English | Stanza CoNLL-U | sentence | parsed directly |
-| Latin (planned) | UD-Latin or LDT | clause | UD tools |
+| Latin | UD_Latin-PROIEL (NT gold) | clause | UD tools |
 
 For Hebrew specifically, v1 extracts each `clause_atom` with these features:
 - `cid` — BHSA node id
 - `verse` — chapter:verse
 - `typ` — clause type (Way0, WayX, WXQt, xQt0, Voct, Defc, NmCl, etc.)
-- `rela` — relation to mother clause (Cmpl, Attr, Adju, etc.)
+- `rela` — relation to mother clause (Cmpl, Attr, Adju, etc.) — *empty in every pilot extract (359 records checked 2026-11-30): BHSA stores `rela` on `clause`, not `clause_atom`*
 - `head_verb_lemma` — lemma of clause's predicating verb
 - `text` — pointed Hebrew text
 
@@ -49,7 +49,7 @@ A small catalog of binding rules merges adjacent v1 clauses into ATU candidate g
 - Is justified by the bidirectional test
 - Operates only within a single verse (no cross-verse binding)
 
-For Hebrew, see [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md) for the 14 validated rules (B1-B14, with B4 retired).
+For Hebrew, see [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md) for the 13 live rules (B1–B14; B4 retired).
 
 Output: JSONL with one record per ATU candidate group + binding-history per group.
 
@@ -58,7 +58,7 @@ Output: JSONL with one record per ATU candidate group + binding-history per grou
 When the mechanical layer's output diverges from editorial expectation on specific patterns (e.g., length-dependent restrictive ʾăšer), narrow LLM calls can adjudicate:
 
 - One call per ambiguous group, with 2-3 prior groups as context
-- Single yes/no question (e.g., "how many ATUs in this group, with which split points?")
+- One narrow question (e.g., "how many ATUs in this group, with which split points?")
 - 3 independent passes; aggregate to UNANIMOUS / MAJORITY / ALL-DISAGREE
 
 The LLM does **not** do chapter-level rendering. Its scope is narrow per-group adjudication on flagged residuals.
@@ -88,7 +88,7 @@ The mechanical signal should be the COARSEST reliable signal. Finer signals (te'
 
 | Signal | Role |
 |---|---|
-| Versification | Hard upper bound on ATU spans (no ATU crosses a verse) |
+| Versification | Hard upper bound on ATU spans in the *mechanical* layer (no binding crosses a verse); the v1.6 editorial cross-verse exception is framework §3 |
 | Parse-derived clauses (BHSA / Macula / CoNLL-U) | Primary mechanical unit (clause-atom) |
 | Te'amim / cantillation | Informational (performance/breathing anchors, not cognitive) |
 | Editorial punctuation (KJV, Stephanus, Masoretic) | Calibration evidence at audit time only; not piped into pipeline |
@@ -98,7 +98,7 @@ The mechanical signal should be the COARSEST reliable signal. Finer signals (te'
 
 ## Pilot artifacts
 
-The pilot scripts at `readers-tanakh/research/atu-pilot-mechanical-first/` are the reference implementation:
+The pilot scripts at `readers-tanakh/2-evidence/atu-pilot-mechanical-first/` are the reference implementation:
 
 | Script | Stage |
 |---|---|
@@ -123,13 +123,13 @@ The pilot scripts are research-quality. Productizing for full-corpus rendering r
 3. **Regression fixtures** — per-binding-rule test cases
 4. **Cost / time monitoring** — for any v2 LLM scale-up
 
-These are engineering moves, not methodology moves. The methodology is settled.
+These are engineering moves, not methodology moves. *(The criterion itself is under amendment — m14 (b), 2026-11-30.)*
 
 ---
 
 ## Cross-references
 
 - [`framework.md`](../1-method/framework.md) — methodology specification
-- [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md) — the 14 Hebrew binding rules
+- [`binding-rules-hebrew.md`](../1-method/binding-rules-hebrew.md) — the 13 live rules (B1–B14; B4 retired)
 - [`apparatus.md`](apparatus.md) — scope statement
 - [`methodology-position.md`](../4-process/methodology-position.md) — LDHB relationship
