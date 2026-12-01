@@ -25,6 +25,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 REPOS = Path(r"C:\Users\bibleman\repos")
 HUB = REPOS / "atu-method"

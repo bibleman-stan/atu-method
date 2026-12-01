@@ -44,6 +44,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 VAULT = Path(r"C:\yogurt-vaults\bom-reader")
 REPOS = Path(r"C:\Users\bibleman\repos")

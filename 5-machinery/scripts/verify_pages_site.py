@@ -33,6 +33,7 @@ import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 UA = {"User-Agent": "pages-site-verifier", "Accept-Encoding": "identity",
       "Cache-Control": "no-cache"}

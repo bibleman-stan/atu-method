@@ -8,6 +8,7 @@ board; reads the item back.
 import json
 import subprocess
 import sys
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 sys.path.insert(0, __file__.rsplit("\\", 1)[0].rsplit("/", 1)[0])
 from seed_board import GH, OWNER, PROJECT, PROJECT_ID, FIELDS, OPTIONS  # noqa: E402

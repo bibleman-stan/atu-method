@@ -22,6 +22,7 @@ import argparse
 import json
 import subprocess
 import sys
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 GH = r"C:\Program Files\GitHub CLI\gh.exe"
 PROJECT, OWNER = "1", "bibleman-stan"
