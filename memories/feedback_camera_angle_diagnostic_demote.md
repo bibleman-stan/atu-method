@@ -5,7 +5,7 @@ metadata:
   type: feedback
 ---
 
-> **2026-12-01 — superseded in part? (m43, pending).** readers-bofm a38 (Stan, 2026-11-30) adopts camera angle as an *activating* cue: it never rescues a §2.1 failure (this memory's red line holds), but it does override a join-default — so the "adds nothing" clause no longer holds under m14 (b)'s activation step. Awaiting Stan's ruling on m43; do not cite this memory against a38 until then.
+> **2026-12-01 — superseded in part (m43, Stan ratified).** readers-bofm a38 adopts camera angle as an *activating* cue: under m14 (b) it may activate a licensed, guarded break that a join-default holds (m27). This memory's red line stands — camera angle never rescues a §2.1 failure and never licenses a break. Only the "adds nothing" clause below is superseded.
 
 **Principle.** The "camera-angle shift" diagnostic — described in framework §1.3 as a TIEBREAKER alongside single-image (and listed in §1.6 precedence tier-matrix as DIAGNOSTIC) — has been used in session to JUSTIFY splits that would otherwise fail the atomic-thought test. Stan's verbatim 2026-05-13: *"the 'camera angle change' should probably either drop out or be caveated as 'when it is its own complete thought' — the more I see it at work, the less confident I am it's helpful."*
 
