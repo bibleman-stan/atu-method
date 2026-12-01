@@ -15,6 +15,14 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] — | audit 2026-12-01 (atu-audit-tier): m43 camera angle vs a38, m44 CLAUDE.md repairs; Loop 4 history
+
+`5b63d17`
+
+## [2026-12-01] — | m40 revised on readers-bofm a37 gold evidence (broad form 10-0 against; parallel heavy members only); log reader cross-corpus candidates (a37, a38, R-CROSS)
+
+`b568ce2`
+
 ## [2026-11-30] — | log.md regenerated (build_log.py)
 
 `f5f5bb3`
@@ -326,11 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | m28 carried out (two path-only bofm commits), m15 (b) logged; m11 unblocked by m14; m10 narrowed to the counting rule
 
 `2543aca`
-
-## [2026-11-30] improvement-loops | Loop 2 fired once (m27); Loop 4 gains its out-of-session scheduler (m21) and its restored hook (m18)
-
-`7c208b3`
-
-## [2026-11-30] — | m27 promoted: rhetorical-figure smuggling -> 'cues activate, grammar licenses' (Factor A, Gate A, rhetoric memory); first promotion the retraction loop has produced
-
-`9c77169`

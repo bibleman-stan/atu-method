@@ -12,7 +12,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **When closed, it leaves this file** and is entered in the log under the same ID.
 - **An entry already answered by a decision Stan has made is OVERTAKEN: Claude verifies that against the files, closes it, and logs it as overtaken — it is not left open with a "recommend close".** (Stan, readers-bofm 2026-11-30: *"if entries are overtaken, remove them"*; and here: *"if it is moot, it is moot"*.)
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m45**).
+  (next: **m46**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -22,6 +22,11 @@ this is a decisions document; the resolved should be in a log somewhere."*
 ---
 
 ## Open
+
+### m45 — [2026-12-01] readers-bofm a40: may a bare participial that describes a place or person just named take its own line?
+readers-bofm a40 (proposed, not built; `readers-bofm@564ff7e`) wants Mosiah 18's long lines opened: 18:4 "…to a place which was called Mormon, / having received its name from the king, / being in the borders of the land …". **Two of its three examples need no new canon:** 18:5 "there being near the water a thicket of small trees" and 18:12 "he being one of the first" are subject-bearing participial absolutes, which BoFM's active rule R21 already sets on their own line (finite paraphrase stands: "he was one of the first"); both are joined live, so that is an R21 implementation gap. **Only 18:4 is new:** a participial with *no subject of its own* describing a noun just named. R21 excludes it (routes to M3), and framework §2.1's serial-participial allowance (`readers-bofm/1-method/colometry-canon.md` §F) covers only ≥2 participials describing *the subject's* distinct activities. §F allowances hold in every corpus, so this would be a new cross-corpus allowance.
+**Recommendation:** treat it as a *reduced non-restrictive relative* (≈ "which had received its name from the king"): it may take its own line only when (i) the clause before it is finished, (ii) its head is the noun ending the line just before (backward containment by immediate chain-continuity), (iii) it carries its own complement, (iv) it describes rather than identifies (a restrictive, identifying participial binds like a restrictive relative), and (v) never inside a subject before its verb (18:1 "Alma, who had fled …, repented" stays whole). Before it enters canon: a §7.3 two-lens audit and a cross-corpus check (Greek attributive vs circumstantial participles; Hebrew participial clauses). BoFM may build it behind a flag and measure it on the gold yardstick; it does not ship until ruled. **Cons:** the identifying/describing call is per instance (lever-3 territory), and the participial line is verbless-finite, so it rests on the participial-predication allowance stretched from the subject to a just-named noun.
+
 
 ### m43 — [2026-12-01] Camera angle: does readers-bofm a38 supersede your 2026-05-13 demotion?
 On 2026-05-13 you demoted the "camera angle" diagnostic (*"should probably either drop out or be caveated as 'when it is its own complete thought'"*; `memories/feedback_camera_angle_diagnostic_demote.md`): it never rescues a line that fails the test, and when the test passes it "adds nothing". On 2026-11-30 you ruled readers-bofm a38: a camera-angle shift (Event Indexing Model: time, place, cause, intention, protagonist) **activates** a break grammar licenses and the guard passes, overriding a join-default. a38 keeps the May red line (never rescues a guard failure) but reverses "adds nothing" — under m14 (b) a licensed, guarded break that a join-default holds is exactly where an activating cue does work. a38 is built and switched off; a39 decides which sites ship.

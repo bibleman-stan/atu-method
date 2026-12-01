@@ -2,6 +2,10 @@
 
 Rulings and machinery a reader repo built for its own corpus that may matter to the framework or to another corpus. atu-method is the loop-closer (m12): each entry is logged here with its status, and moves into canon only through a decision. Newest first.
 
+## 2026-12-01 — from readers-bofm
+
+**a40 — descriptive participial asides** (proposed, not built; `readers-bofm@564ff7e`). Mosiah 18:4 / 18:5 / 18:12. **Status:** 18:5 and 18:12 are R21 participial absolutes already required on their own line (an R21 implementation gap, no ruling needed); 18:4's bare participial describing a just-named noun would be a new cross-corpus §2.1 allowance → **m45** (recommendation: a reduced non-restrictive relative under five conditions; §7.3 audit + cross-corpus check first; flag-built and gold-measured only).
+
 ## 2026-11-30 — from readers-bofm
 
 **a37 (b) — parallel heavy members take their own line.** Stan-ruled, shipped (`readers-bofm@416b464`). A coordinated phrase whose member carries a clause of its own takes its line from its connective, *only* when the member it is coordinated with also carries one (Mosiah 18:2). Broad form measured 10 gold verses against, 0 for. **Status:** needs m40 to conform to framework §2.1 (forward closure); its gold evidence revised the m40 recommendation (`Pending-Decisions.md`). BoFM keeps it live; it is ahead of canon until m40 is ruled.
