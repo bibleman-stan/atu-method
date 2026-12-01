@@ -4,6 +4,8 @@
 
 **Status:** ratified in principle by Stan 2026-12-01 (*"we'll go w/your recs on m39-m45"*); **enters `1-method/framework.md` only after** a §7.3 two-lens audit and a Greek/Hebrew check. Origin: readers-bofm a40 (`readers-bofm@564ff7e`), Mosiah 18.
 
+**Gate changed 2026-12-01 (atu-nlp-wiki w26):** the BoFM gold is retired as a yardstick. Wherever this proposal waits on a gold measurement, it waits instead — until a new gold exists (wiki w29) — on a self-consistency audit and an audit of its grounding. Gold numbers below read as agreement with a retired gold.
+
 ## The case
 
 Mosiah 18:4 (live, one line): "…did go forth to a place which was called Mormon, having received its name from the king, being in the borders of the land having been infested, by times or at seasons, by wild beasts."
