@@ -85,7 +85,8 @@ REGRESSION_RE = re.compile(r"^\s*(validate_\S+\.py): baseline=(\d+) -> current=(
 # First GitHub run, 2026-11-30: 19 such pointers reported as NEW; all of this kind.
 LOCAL_ONLY = re.compile(
     r"-> (?:~/|.*\bprivate/|.*\bresearch/|.*\bbiblical-corpora/|.*\breaders-gnt-morph/|"
-    r".*\brev-reader/|.*data/text-files/v1-clauses?/|.*2-evidence/projection-v1/)")
+    r".*\brev-reader/|.*data/text-files/v1-clauses?/)")
+# 2-evidence/projection-v1/ left this list 2026-12-01: readers-lxx now tracks it (17e9395).
 
 
 def is_local_only(finding: str) -> bool:
