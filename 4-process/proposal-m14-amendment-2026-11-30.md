@@ -1,5 +1,7 @@
 # Proposal — the m14 §2 amendment (framework §1–§2) — v2, after audit round 1
 
+**Decision:** m14, m35 — open while in `Pending-Decisions.md`, ruled once in `Decision-Log.md`.
+
 **Status: RATIFIED by Stan 2026-11-30 (*"we'll go w/your recommendations"*) — Q1–Q4 as recommended, Q5 then closed as **m36** (deferred: collect GNT/Tanakh cases; board item) — and APPLIED to `1-method/framework.md` the same day (decision m35).** Audit round 2 runs on the applied text. This is m31's commit 2; commit 1, the relocation, landed as `df42567` and `4923b20`.
 
 **Implements:**

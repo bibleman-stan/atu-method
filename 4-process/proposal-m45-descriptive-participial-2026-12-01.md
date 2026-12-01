@@ -1,5 +1,7 @@
 # Proposal m45 — descriptive participial asides (draft for §7.3 audit)
 
+**Decision:** m45 — open while in `Pending-Decisions.md`, ruled once in `Decision-Log.md`.
+
 **Status:** ratified in principle by Stan 2026-12-01 (*"we'll go w/your recs on m39-m45"*); **enters `1-method/framework.md` only after** a §7.3 two-lens audit and a Greek/Hebrew check. Origin: readers-bofm a40 (`readers-bofm@564ff7e`), Mosiah 18.
 
 ## The case

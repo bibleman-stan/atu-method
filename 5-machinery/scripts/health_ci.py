@@ -93,6 +93,25 @@ def is_local_only(finding: str) -> bool:
     return bool(LOCAL_ONLY.search(finding))
 
 
+# One door in, one door out for Stan's decisions (2026-12-01): every live
+# proposal names its ID on a **Decision:** line, and each ID is open in
+# Pending-Decisions.md or ruled in Decision-Log.md. 4-process/records/ is history.
+DECISION_LINE = re.compile(r"^\*\*Decision:\*\*(.*)$", re.M)
+
+
+def proposal_findings(texts: dict, pending: str, log: str) -> list:
+    known = (set(re.findall(r"^### (m\d+)\b", pending, re.M))
+             | set(re.findall(r"^\| \*\*(m\d+)\*\* \|", log, re.M)))
+    out = []
+    for name, t in sorted(texts.items()):
+        m = DECISION_LINE.search(t)
+        ids = re.findall(r"\bm\d+\b", m.group(1)) if m else []
+        if not ids:
+            out.append(f"{name}: no **Decision:** line naming an ID — enter it in Pending-Decisions.md")
+        out += [f"{name}: {i} is in neither Pending-Decisions.md nor Decision-Log.md" for i in ids if i not in known]
+    return out
+
+
 def run(args, cwd=None, timeout=1800):
     env = dict(os.environ, PYTHONIOENCODING="utf-8")
     r = subprocess.run(args, cwd=cwd, capture_output=True, text=True, encoding="utf-8",
@@ -125,7 +144,25 @@ def calibrate() -> bool:
            and not is_local_only("reader_pointers: readers-gnt/CLAUDE.md -> 1-method/framework.md")
            and not is_local_only("hub_doc_paths: 00-start-here.md -> 2-evidence/missing.md"))
     print(f"  [{'PASS' if ok3 else 'FAIL'}] machine-local boundary: private/ and ~/ set aside on GitHub; repo paths still fail")
-    return ok and ok2 and ok3
+    f = proposal_findings({"open.md": "**Decision:** m2 — x\n", "ruled.md": "**Decision:** m1, m2\n",
+                           "orphan.md": "**Status:** draft\n", "ghost.md": "**Decision:** m999\n"},
+                          "### m2 — [2026] open question\n", "| **m1** | 2026 | ruled |\n")
+    ok4 = (len(f) == 2 and f[0].startswith("ghost.md: m999") and f[1].startswith("orphan.md: no **Decision:**"))
+    print(f"  [{'PASS' if ok4 else 'FAIL'}] proposals: orphan and unknown ID flagged; open and ruled IDs pass ({f})")
+    return ok and ok2 and ok3 and ok4
+
+
+def proposals(report: list) -> bool:
+    files = sorted((REPO / "4-process").glob("proposal-*.md"))
+    if not files:  # a zero is a claim too: the glob must see the live proposals
+        report.append("FAIL proposals: glob found no 4-process/proposal-*.md — the check is blind")
+        return False
+    bad = proposal_findings({p.name: p.read_text(encoding="utf-8") for p in files},
+                            (REPO / "Pending-Decisions.md").read_text(encoding="utf-8"),
+                            (REPO / "Decision-Log.md").read_text(encoding="utf-8"))
+    report.append(f"{'ok  ' if not bad else 'FAIL'} proposals: {len(files)} checked, {len(bad)} without an open or ruled decision ID")
+    report += [f"     {x}" for x in bad]
+    return not bad
 
 
 def checker_audit(report: list) -> bool:
@@ -257,6 +294,7 @@ def main() -> int:
     report, ok = [], True
     ok &= checker_audit(report)
     ok &= pointers(report, waivers, a.write_waivers)
+    ok &= proposals(report)
     if a.sites:
         ok &= sites(report)
     if a.bofm_validators:

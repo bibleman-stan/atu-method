@@ -1,11 +1,13 @@
 ---
-status: PROPOSED — analysis only. No canon edited. Retiring live allowances is a
+status: RULED (m1, 2026-08-07); not executed. Retiring live allowances is a
   §7.3 trigger #5 event and MUST clear adversarial audit before any change.
 ---
 
 # Proposal — deconstruct and rebuild §2.1's allowance apparatus
 
 **Summary**: [`framework.md`](../1-method/framework.md) §2.1 is **18,828 bytes elaborating a 1,352-byte criterion** — roughly fourteen to one — and six of its named allowances landed in a single day (2026-06-02, commits `4413af1`, `5398066`, `be73423`, `d39999b`, plus the serial-circumstantial chain). This document tests each allowance against the question the criterion actually asks: *does it derive from (A) forward closure + backward containment, or from its siblings?* Result: **two derive, three do not, and one collides with a firewall**. The three that do not derive rest on two carve-outs — the "participial-predication allowance" and the "legal-casuistic protasis carve-out" — that are **cited as existing and defined nowhere**.
+
+**Decision:** m1 — open while in `Pending-Decisions.md`, ruled once in `Decision-Log.md`.
 
 **Status:** ruled as **m1** (`Decision-Log.md`, 2026-08-07); not executed: its §7.3 audit and gold measurement are the board item "m1: non-finite predication". *(The original 2026-08-06 status read "PROPOSED. Nothing here is applied.")* These allowances are deployed and generate live line breaks on three reader sites.
 
