@@ -25,10 +25,6 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ## Open
 
-### m59 — [2026-08-09] LXX and Vulgate: freeze them as deployed, or resume development?
-The August migration audit proposed freezing both (sites keep serving, development stops; records/audit-migration-cost.md:816). Their status lines still say 'NO ATU work until the fabric reaches parity' while v1.5 lines are live, and both CLAUDE.md files leave the choice to you (readers-lxx/CLAUDE.md:7-10, readers-vulgate/CLAUDE.md:7-10).
-**Recommendation:** Freeze both as deployed and rewrite each status line to say so. **Why:** The criterion rollout runs on BoFM, GNT and Tanakh; LXX syntax and Vulgate OT are already parked (_north_star), and two more sites in every cascade cost more than they give now. **Cons:** LXX Exodus–Malachi stays on unreviewed projected text while frozen.
-
 ### m60 — [2026-08-09] Build a shared template layer for the five reader sites?
 Recommended in the August web-design audit (records/audit-web-design.md:539: Jinja2 templates in atu_method/app, rendered per repo by a small build script); never ruled. No app/ package and no Jinja exist today.
 **Recommendation:** Not now; revisit if shared UI fixes keep having to be made five times. **Why:** Rewriting five ~5,000-line index.html files into templates is close to the rebuild m11 declined. **Cons:** Every shared UI fix (for example the lang attributes on the board) is made five times meanwhile.
