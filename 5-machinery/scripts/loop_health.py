@@ -15,7 +15,8 @@ Sections, in run order (main()):
   validator baselines, gold yardstick age, evidence pins (m20), file-back
   (2-evidence/), private/ tracking, deferred queue, current-tasks board,
   log (derived), lessons <- capture, lessons -> promotion, pointer integrity.
-  Only check_hooks and check_evidence_pins assert their own poles so far.
+  Only check_hooks, check_evidence_pins and check_retraction_logs (frozen-repo
+  test) assert their own poles so far.
 
 WRITES: touches `.loop-health-last-run` (the dormancy stamp) and regenerates
 `4-process/log.md` via build_log.py on every run.
@@ -254,11 +255,31 @@ def _days_since(stamp: str) -> int | None:
     return (_dt.date.today() - d).days
 
 
+_FROZEN_RE = re.compile(r"^\*\*STATUS: FROZEN\b", re.M)
+
+
+def _frozen(claude_md_text: str) -> bool:
+    """A repo Stan froze as deployed (atu-method m59, 2026-12-01: readers-lxx,
+    readers-vulgate) does no new work, so a missing retraction log there is
+    not a gap. The marker is the status line its CLAUDE.md opens with."""
+    return bool(_FROZEN_RE.search(claude_md_text))
+
+
 def check_retraction_logs() -> list:
+    # Both poles, asserted before reporting: the m59 status line MUST read as
+    # frozen; a line that merely mentions freezing MUST NOT.
+    pole_bad = _frozen("**STATUS: FROZEN as deployed** (Stan, 2026-12-01, atu-method m59)")
+    pole_good = _frozen("**STATUS:** live. Unfreezing LXX is a new decision; nothing is FROZEN here.")
+    if not pole_bad or pole_good:
+        return [("FAIL", f"frozen-repo test MISCALIBRATED (frozen={pole_bad}, live={pole_good}) — not reporting")]
     out = []
     for name in SIBLINGS:
         repo = REPO.parent / name
         if not repo.exists():
+            continue
+        cm = repo / "CLAUDE.md"
+        if cm.exists() and _frozen(cm.read_text(encoding="utf-8", errors="replace")):
+            out.append(("ok", f"{name}: frozen as deployed (m59) — no retraction log expected"))
             continue
         # The log's home keeps moving as repos reorganize: repo root originally,
         # docs/ on 2026-08-07 morning, 2-evidence/ by that afternoon. Hardcoding

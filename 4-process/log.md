@@ -15,6 +15,10 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] — | audit (atu-audit-tier, 73 moves): no loop status changed; board_add --batch; retire fixed waiver
+
+`81b4821`
+
 ## [2026-12-01] log | commit-log entries for m54-m61 session
 
 `785bf7a`
@@ -330,7 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | 3-implementation: stale deploy state, dead paths and wrong facts (R3 review)
 
 `45566aa`
-
-## [2026-11-30] — | requirements-phase finding pinned (m20); PROJECT-BRIEF record bannered with the corrected figures
-
-`09a0ea9`
