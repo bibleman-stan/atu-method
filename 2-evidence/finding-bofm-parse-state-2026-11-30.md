@@ -33,8 +33,8 @@
 
 **A — before the one rebuild (m15 (b)).** This is the readers-bofm session's work, since it owns the line-breaker.
 1. Repair the 106 trees: restore each sentence's pre-lever-2 version from `45278ed`, or re-attach its extra roots.
-2. Carry the Alma 34:7 fix into the JSON.
-3. Re-export `v0-cache-conllu` and point the checkers at it (a26).
+2. Carry the Alma 34:7 fix into the JSON. *(Done 2026-11-30, `readers-bofm@1214e48`: token 24 "words" → head 7 in `v0-cache/alma.json`; the re-export reproduces it; rendered text unchanged.)*
+3. Re-export `v0-cache-conllu` and point the checkers at it (a26). *(Export brought level with the live parse and committed in the same commit.)*
 
 This takes hours and is low-risk: the planned rebuild comparison and §7.3 audit will show every changed verse. It has to happen before the rebuild because m15 (b) says rebuild **once**.
 
