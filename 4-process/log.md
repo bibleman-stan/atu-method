@@ -15,6 +15,10 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | log.md regenerated (build_log.py)
+
+`f5f5bb3`
+
 ## [2026-11-30] — | finding bofm parse state: Alma 34:7 fix carried into the live JSON and export re-levelled (readers-bofm 1214e48)
 
 `5e4533e`
@@ -330,7 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | m27 promoted: rhetorical-figure smuggling -> 'cues activate, grammar licenses' (Factor A, Gate A, rhetoric memory); first promotion the retraction loop has produced
 
 `9c77169`
-
-## [2026-11-30] log | m21 + m25 built and running on GitHub
-
-`be93db5`
