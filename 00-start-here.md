@@ -33,6 +33,7 @@ The normative layer. Everything else is downstream of these.
 Findings live here, filed in the same turn they are produced (standing default #5(c)).
 
 - [[2-evidence/decision-index-2026-12-01/README.md|decision-index-2026-12-01/]] — every decision found in Stan's history, Mar–Dec 2026 (m54). **Not a decision log**: machine-extracted, audited 29–44% wrong; a row is a lead to check, never a ruling to cite.
+- [[2-evidence/rule-index.md|rule-index.md]] — **where every rule lives** (m61): 111 rules across Hebrew, Greek, LXX, BoFM, GNT and Tanakh, with definition `file:line` and validators. Generated; query one rule with `python 5-machinery/scripts/rule_index.py R28` (legacy aliases such as H18.1 resolve). All 16 IDs that BoFM and GNT share name different rules.
 - [[2-evidence/deployment-status.md|deployment-status.md]] — **the single source of truth for what is LIVE per reader edition.** Per-repo CLAUDE.mds and READMEs drift; this file does not. Never assert deployment state from anything else.
 - [[2-evidence/framework-claim-inventory.md|framework-claim-inventory.md]] — all 37 framework assertions typed as OURS / SOURCED / CONVERGENT / MEASURED / UNPROVEN / TUNED. The hinge claim — that grammatical closure proxies for thought — is currently unsupported.
 - [[2-evidence/finding-isaiah-cross-corpus-divergence.md|finding-isaiah-cross-corpus-divergence.md]] — the same Isaiah, two of our editions, 34% apart. Hebrew breaks more often on identical content; 13 of 20 verses differ, and BoFM is coarser in 12 of them.
