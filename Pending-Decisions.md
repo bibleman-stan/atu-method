@@ -84,7 +84,3 @@ rev-reader has 3 local commits and no remote (checked 2026-12-01); it is a two-v
 ### m75 — [2026-11-30] Has the CATSS courtesy declaration (Kraft/Tov/CCAT licence) been sent? (readers-lxx)
 The CATSS licence asks users to send a declaration; readers-lxx/CLAUDE.md:27-29 says nothing records whether you sent it and, if owed, it belongs here. No log mentions CATSS.
 **Recommendation:** If not sent, send it to the current CCAT steward (R. Kraft died 2023; confirm who) and reply 'sent'. **Why:** readers-lxx keeps a CATSS mirror under that licence. **Cons:** None beyond the email.
-
-### m77 — [2026-12-01] What form should the corpus prefix take? (cross; follows m76)
-m76 ruled that every rule ID carries its corpus, everywhere you read it. One form exists already: `LXX-B5` (binding-rules-lxx.md); two are suffixes (`R18a-GNT`, `M4-GNT-1`).
-**Recommendation:** Hyphen prefix, one short code per corpus — `BOFM-R11`, `GNT-R11`, `TNK-JM154` (Tanakh), `HEB-B5` (Hebrew binding rules), `GRK-G1` (Greek binding rules), `LXX-B5` unchanged; the suffix forms move to the front (`GNT-R18a`, `GNT-M4-1`). **Why:** It extends the one prefix form already in use, so nothing existing reads as the odd one out, and the corpus is the first thing your eye lands on. **Cons:** HEB/GRK name a language while BOFM/GNT/TNK name an edition — accurate (the binding rules span editions), but two kinds of code.
