@@ -15,6 +15,14 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] — | proposal m46/m47: full path for the wiki's boundary-scoring note (health_ci NEW)
+
+`234f712`
+
+## [2026-12-01] — | m46 + m47 ratified (wiki w9 complete parts, w7 register-weighted parallelism): draft proposal; audit + gold measurement before canon
+
+`51d094e`
+
 ## [2026-12-01] — | m46 (wiki w9: ATU = smallest complete part of a thought) and m47 (wiki w7: parallelism weighted by register) queued; Loop 5 edge b fired
 
 `de6a760`
@@ -326,11 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | revert the m10 closure: the protocol edit it depended on was denied (Stan ruled m9, not m10), and the previous commit message wrongly said the protocol had been changed. m10 is open again, unchanged.
 
 `76d8602`
-
-## [2026-11-30] — | m10 closed as overtaken (m27 relied on it): retraction strikes count distinct events, written into the protocol
-
-`441088f`
-
-## [2026-11-30] — | m9 closed as overtaken (answered by m14 + m27); queue header + memory: overtaken entries are closed after verification, never left as 'recommend close'
-
-`f3c8c26`
