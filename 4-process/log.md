@@ -15,6 +15,102 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] — | m59 freeze LXX and Vulgate as deployed: ruled by Stan, logged; deployment-status rows marked FROZEN
+
+`d5d0796`
+
+## [2026-12-01] — | m61 rule-ID resolver: ruled by Stan, logged, on the board
+
+`4b2c657`
+
+## [2026-12-01] — | m54 (a): historical decision index filed in 2-evidence as non-authoritative (audited 29-44% wrong); private sources in Dropbox
+
+`26a0ebb`
+
+## [2026-12-01] — | m58 port-vs-derive experiment: ruled by Stan, logged, on the board
+
+`be00be0`
+
+## [2026-12-01] — | m55 UD core, m56 wait, m57 parenthetical clause own line (after audit): ruled by Stan, logged
+
+`77e10ef`
+
+## [2026-12-01] — | CLAUDE.md: correct the false 'Firestore-PWA code purged' claim (leftovers still in readers-bofm; deletion is a49)
+
+`177a74c`
+
+## [2026-12-01] — | Pending-Decisions: m54 (how far to verify the historical register) + m55-m75, the open questions the decision sweep found
+
+`ea0c3ba`
+
+## [2026-12-01] — | framework 2.1: BoFM join-default for in-doubt quotes (readers-bofm a42) - indirect, binds; other corpora keep m37 (f) until their own evidence
+
+`d41fd42`
+
+## [2026-12-01] — | framework + proposals: the BoFM gold is retired as a yardstick (atu-nlp-wiki w26); gold numbers read as agreement with a retired gold
+
+`47bf483`
+
+## [2026-12-01] — | CLAUDE.md: lanes, no-decision-hides, concision (m52); m53 logged (tanakh baseline refreshed)
+
+`2e63a30`
+
+## [2026-12-01] framework | w20 boundary-decision matrix in section 2 step 3 (settles m50); w22 the unit is the line, "colon" always with its owner
+
+`a3d6802`
+
+## [2026-12-01] — | Pending header: name meta-wiki's registry without a repo-relative path (health_ci NEW pointer)
+
+`95036b5`
+
+## [2026-12-01] — | Decision IDs unique across all repos (health_ci enforces); no decision hides; m52, m53 filed
+
+`021afaa`
+
+## [2026-12-01] — | UTF-8 stdout guard: scripts no longer truncate silently on Windows (cp1252)
+
+`b2602bc`
+
+## [2026-12-01] — | m50 row: held-out F1 now pinned to readers-bofm c8656b6 (A 0.793, B 0.592, rules 0.779)
+
+`faa6148`
+
+## [2026-12-01] schema | Stan's concision rule (2026-12-01, general): cite the artifact, give the decision
+
+`e4948c4`
+
+## [2026-12-01] — | framework section 2: length is never a decider; it triggers two-tier scrutiny (atu-nlp-wiki w21, settles routed m49)
+
+`d023574`
+
+## [2026-12-01] — | m51 lanes: theory is ruled in atu-nlp-wiki, atu-method implements and syncs readers; m49 and m50 routed to wiki w20
+
+`7466065`
+
+## [2026-12-01] — | m49: add the wiki's w20 option 2b (length blocks a tail-join past the ceiling, never splits alone) as the middle option
+
+`3625537`
+
+## [2026-12-01] — | jsonl skill: UTF-8 stdout guard; the reader no longer truncates silently on Windows
+
+`f98d920`
+
+## [2026-12-01] — | atu-nlp-wiki sync: correct the m46/m47 sermon-series line; m50 gains the held-out F1 and the L7 counter-source; w8 on the board
+
+`32ddac7`
+
+## [2026-12-01] — | m49 (length as a weight) and m50 (may a41 weights join) opened; m46/m47 measure on the re-marked gold
+
+`e474131`
+
+## [2026-12-01] — | One door in, one door out: every proposal carries a decision ID, checked by health_ci; m48 ruled and executed
+
+`c3dca99`
+
+## [2026-12-01] — | Pending-Decisions is the only home of an open question; proposals hold argument, the board holds gated work
+
+`2584b2c`
+
 ## [2026-12-01] — | proposal m46/m47: full path for the wiki's boundary-scoring note (health_ci NEW)
 
 `234f712`
@@ -238,99 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] traceability | re-pin Jouon receipts to the complete export; 156a is p.551, 159e is p.566
 
 `a0e8a05`
-
-## [2026-11-30] traceability | 'judged' counts only rows actually typed (7/26), not every curated entry
-
-`79142f2`
-
-## [2026-11-30] traceability | three Joueon citations typed MISCITED against the complete text
-
-`fb648e7`
-
-## [2026-11-30] — | 2-evidence review fixes, batch 2 (each checked this turn)
-
-`58118c0`
-
-## [2026-11-30] — | claim inventory: retype #2 #4 #6 #19 #32 #37; "about half" OURS, not three quarters
-
-`a0d149c`
-
-## [2026-11-30] — | scholarship/bofm: three Quirk citations corrected; R6/R7 marked superseded by a21-a23
-
-`ad6a74e`
-
-## [2026-11-30] traceability | requote Jouon 155o exactly; catalog is live, not archived
-
-`7955139`
-
-## [2026-11-30] deployment-status | five readers; dates; adjudicated layers are deployed
-
-`238ece8`
-
-## [2026-11-30] — | Isaiah finding: 13 of 20 differ, BoFM coarser in 12 (not 14/13); pinned
-
-`cb0506b`
-
-## [2026-11-30] schema | Goerlach 1991 shelved as the primary EModE grammar
-
-`38b4902`
-
-## [2026-11-30] schema | reference_grammar_shelf -- Abbott row inside the table
-
-`44ddc56`
-
-## [2026-11-30] — | m32 closed as overtaken: every grammar needed is on disk
-
-`c0292bb`
-
-## [2026-11-30] — | reference shelf: Latin and LXX grammars fetched; Smyth out of scope
-
-`15f60cf`
-
-## [2026-11-30] — | m32: Langacker resolved -- Stan supplied Foundations Vol. II
-
-`c562fee`
-
-## [2026-11-30] — | m32: Langacker -- Vol. II (1991) if only one volume
-
-`5f8ade5`
-
-## [2026-11-30] — | m32: Joueon resolved -- Stan's new export is the complete grammar
-
-`b975c13`
-
-## [2026-11-30] — | m29 + m30 carried out; m31/m33 logged
-
-`54ed6d9`
-
-## [2026-11-30] — | m29 step 1 board sync; find_reference.py; m32 corrected (grammars were on disk)
-
-`fe54cb6`
-
-## [2026-11-30] — | licensor share: correct the denominator -- 2.08%, not 1.16%
-
-`f0879f5`
-
-## [2026-11-30] — | Pending-Decisions: queue m29-m33 from the 2026-11-30 reviews; m11 as one status
-
-`8df50e4`
-
-## [2026-11-30] — | docs review: bring 4-process/5-machinery up to the 2026-11-30 state; file the seven review reports
-
-`d75bf48`
-
-## [2026-11-30] lessons | a stated blocker is a claim - test it before scheduling around it
-
-`3c793d3`
-
-## [2026-11-30] — | health waivers: re-key the known _LOOP-AUDIT pointer to maturation-loops.md (m12 rename); drop 5 waivers whose pointers are now fixed
-
-`5b754fb`
-
-## [2026-11-30] — | m10 + m12 carried out; m11 deferred until a bofm regeneration runs through the new machinery
-
-`b66c4d9`
-
-## [2026-11-30] — | revert the m10 closure: the protocol edit it depended on was denied (Stan ruled m9, not m10), and the previous commit message wrongly said the protocol had been changed. m10 is open again, unchanged.
-
-`76d8602`
