@@ -12,7 +12,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **When closed, it leaves this file** and is entered in the log under the same ID.
 - **An entry already answered by a decision Stan has made is OVERTAKEN: Claude verifies that against the files, closes it, and logs it as overtaken — it is not left open with a "recommend close".** (Stan, readers-bofm 2026-11-30: *"if entries are overtaken, remove them"*; and here: *"if it is moot, it is moot"*.)
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m42**).
+  (next: **m43**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
