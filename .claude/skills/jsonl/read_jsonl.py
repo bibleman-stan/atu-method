@@ -110,6 +110,11 @@ def turns(path: Path) -> list:
 
 
 def main() -> int:
+    # Windows consoles default to cp1252: without this, the first non-Latin-1
+    # character kills the run mid-transcript and the traceback goes to stderr,
+    # so the output just looks like a short transcript (atu-nlp-wiki, 2026-12-01).
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
     ap.add_argument("workspace")
     # 12, not 30: these files run to tens of megabytes, and a wide dump buries
