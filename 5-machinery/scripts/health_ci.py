@@ -41,6 +41,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 
 def _root() -> Path:
@@ -112,6 +113,23 @@ def proposal_findings(texts: dict, pending: str, log: str) -> list:
     return out
 
 
+def id_findings(pending: str, log: str) -> list:
+    """Every decision has a permanent ID (Stan, 2026-12-01): each m-ID is open
+    once or logged once, never both, and the next-ID counter is above them all."""
+    opened = re.findall(r"^### (m\d+)\b", pending, re.M)
+    logged = re.findall(r"^\| \*\*(m\d+)\*\* \|", log, re.M)
+    out = [f"{i} opened {opened.count(i)} times" for i in sorted(set(opened)) if opened.count(i) > 1]
+    out += [f"{i} logged {logged.count(i)} times" for i in sorted(set(logged)) if logged.count(i) > 1]
+    out += [f"{i} is both open and logged" for i in sorted(set(opened) & set(logged))]
+    nxt = re.search(r"\(next: \*\*m(\d+)\*\*\)", pending)
+    top = max((int(i[1:]) for i in opened + logged), default=0)
+    if not nxt:
+        out.append("Pending-Decisions.md has no '(next: **mN**)' counter")
+    elif int(nxt.group(1)) <= top:
+        out.append(f"next-ID counter m{nxt.group(1)} would reuse an ID (highest used: m{top})")
+    return out
+
+
 def run(args, cwd=None, timeout=1800):
     env = dict(os.environ, PYTHONIOENCODING="utf-8")
     r = subprocess.run(args, cwd=cwd, capture_output=True, text=True, encoding="utf-8",
@@ -149,7 +167,19 @@ def calibrate() -> bool:
                           "### m2 — [2026] open question\n", "| **m1** | 2026 | ruled |\n")
     ok4 = (len(f) == 2 and f[0].startswith("ghost.md: m999") and f[1].startswith("orphan.md: no **Decision:**"))
     print(f"  [{'PASS' if ok4 else 'FAIL'}] proposals: orphan and unknown ID flagged; open and ruled IDs pass ({f})")
-    return ok and ok2 and ok3 and ok4
+    good = id_findings("### m3 — open\n(next: **m4**)\n", "| **m1** | x |\n| **m2** | y |\n")
+    bad = id_findings("### m2 — open\n### m3 — a\n### m3 — b\n(next: **m3**)\n", "| **m1** | x |\n| **m1** | y |\n| **m2** | z |\n")
+    ok5 = good == [] and len(bad) == 4
+    print(f"  [{'PASS' if ok5 else 'FAIL'}] decision IDs: clean set passes; reuse, double-open, open+logged, stale counter flagged ({bad})")
+    return ok and ok2 and ok3 and ok4 and ok5
+
+
+def decision_ids(report: list) -> bool:
+    bad = id_findings((REPO / "Pending-Decisions.md").read_text(encoding="utf-8"),
+                      (REPO / "Decision-Log.md").read_text(encoding="utf-8"))
+    report.append(f"{'ok  ' if not bad else 'FAIL'} decision IDs: {len(bad)} reuse or counter problem(s)")
+    report += [f"     {x}" for x in bad]
+    return not bad
 
 
 def proposals(report: list) -> bool:
@@ -295,6 +325,7 @@ def main() -> int:
     ok &= checker_audit(report)
     ok &= pointers(report, waivers, a.write_waivers)
     ok &= proposals(report)
+    ok &= decision_ids(report)
     if a.sites:
         ok &= sites(report)
     if a.bofm_validators:
