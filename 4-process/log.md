@@ -15,6 +15,14 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | finding bofm parse state: Alma 34:7 fix carried into the live JSON and export re-levelled (readers-bofm 1214e48)
+
+`5e4533e`
+
+## [2026-11-30] — | scan_gnt_lone_function_words: calibrate on a fixture, not on live text (the live must-find was the defect being fixed)
+
+`dfe72a0`
+
 ## [2026-11-30] — | repoint readers-bofm L4b: line_mapping.py usage example -> v5-published/04-enos-2020-sb-v5.txt (m42; readers-bofm 387b213)
 
 `0c4a4fb`
@@ -326,11 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] log | m21 + m25 built and running on GitHub
 
 `be93db5`
-
-## [2026-11-30] — | m28 queued: --no-verify for two path-only readers-bofm commits (hook interpreter; 14 validators hard-coded this laptop's path, found by the m21 health run)
-
-`9cb3097`
-
-## [2026-11-30] — | health_ci: when bofm validators can't run, re-run the first one alone and show its error
-
-`5b0e29d`
