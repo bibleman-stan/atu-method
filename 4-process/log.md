@@ -15,6 +15,10 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] log | commit-log entries for m54-m61 session
+
+`785bf7a`
+
 ## [2026-12-01] — | m59 freeze LXX and Vulgate as deployed: ruled by Stan, logged; deployment-status rows marked FROZEN
 
 `d5d0796`
@@ -330,7 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | requirements-phase finding pinned (m20); PROJECT-BRIEF record bannered with the corrected figures
 
 `09a0ea9`
-
-## [2026-11-30] traceability | re-pin Jouon receipts to the complete export; 156a is p.551, 159e is p.566
-
-`a0e8a05`

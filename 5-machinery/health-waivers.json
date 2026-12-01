@@ -64,10 +64,6 @@
       "since": "2026-11-30",
       "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
     },
-    "hub_doc_paths: 4-process/log.md -> 3-project/00-index.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
     "hub_doc_paths: 4-process/methodology-position.md -> vaults-nano/my_brain/10_Projects/Readers/00-ATU-research-program.md": {
       "since": "2026-11-30",
       "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
