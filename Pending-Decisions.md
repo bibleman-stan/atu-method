@@ -33,10 +33,6 @@ The August migration audit proposed freezing both (sites keep serving, developme
 Recommended in the August web-design audit (records/audit-web-design.md:539: Jinja2 templates in atu_method/app, rendered per repo by a small build script); never ruled. No app/ package and no Jinja exist today.
 **Recommendation:** Not now; revisit if shared UI fixes keep having to be made five times. **Why:** Rewriting five ~5,000-line index.html files into templates is close to the rebuild m11 declined. **Cons:** Every shared UI fix (for example the lang attributes on the board) is made five times meanwhile.
 
-### m61 — [2026-08-13] Adopt corpus-prefixed rule IDs, with a generated ID resolver first?
-Stan 2026-08-13: "we need some sort of a better system that makes transparent where the rules and framework core components like this are located." Proposed: corpus-prefixed IDs (e.g. HEB.R.B5), § only for external sources, a generated resolver first and renames later. Not built; R28 still names two different BoFM rules (colometry-canon.md:91, :116).
-**Recommendation:** Build the generated resolver now; decide on renaming after you have used it. **Why:** The resolver answers 'where does this live' without breaking a single existing citation. **Cons:** Collisions such as R28 stand until a rename.
-
 ### m62 — [2026-08-16] What to do with the private bibleman-orchestration GitHub repo?
 Raised 2026-08-16 (home session 03; Stan: "i don't know that i really want bibleman-orchestration anymore"): keep and scrub, retire the remote, or delete and repush clean. Verified 2026-12-01: ~/.claude is no longer a git repository; GitHub still holds the private repo, last updated 2026-06-06.
 **Recommendation:** Archive it on GitHub (read-only); do not delete. **Why:** Nothing pushes to it now, and archiving keeps its history (old memories, hooks) recoverable at no risk. **Cons:** A private copy of old settings and CLAUDE.md stays on GitHub.
