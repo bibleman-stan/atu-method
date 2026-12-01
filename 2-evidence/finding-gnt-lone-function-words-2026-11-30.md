@@ -5,7 +5,7 @@
 
 ## What it found
 
-**75 deployed GNT lines consist of one closed-class word with no predicate:** οὐ 27 · οὐκ 19 · οὐχ 9 · μή 7 · ὡς 7 · καί 3 · αἵ 1 · οὐαί 1 · ἀμήν 1.
+**82 deployed GNT lines consist of one closed-class word with no predicate:** οὐ 27 · οὐκ 19 · οὐχ 9 · μή 7 · ὡς 7 · οὐχί 5 · καί 3 · αἵ 1 · οὐαί 1 · οὐκέτι 1 · μηκέτι 1 · ἀμήν 1. *(First count 75 — the scan's word list lacked οὐχί, οὐκέτι, μηκέτι; corrected the same day when the engine test surfaced them.)*
 
 Each fails framework §2.1 forward closure: a line with no predication is not a line. Matt 4:4 `Οὐκ`, already on the board as an m14-audit defect, is one instance of this class, not a one-off.
 
@@ -22,4 +22,15 @@ Each fails framework §2.1 forward closure: a line with no predication is not a 
 
 **(a) deterministic rule.** One rule decides every instance: a line consisting only of a closed-class word fails §2.1, so it joins the line after it. A negator, subordinator, conjunction or relative belongs with the clause it heads; an interjection joins its frame. The fix belongs in the GNT engine — likely the break emitted before a correlative `ἀλλά` or a following clause — not in 75 hand-pins. The Rom 16:24 `Ἀμήν` case is the single judgment call.
 
-Board: "GNT: 75 lines that are a single function word (Matt 4:4 class)". Re-run the scan after the engine fix; it must report 0, or only `Ἀμήν`.
+Board: "GNT: 75 lines (82 after the scan fix) that are a single function word (Matt 4:4 class)". Re-run the scan after the engine fix; it must report 0, or only `Ἀμήν`.
+
+## Diagnosis (same day) — the cause is one guard in the generator
+
+`readers-gnt/5-machinery/scripts/sblgnt_generate.py:648–660`, `merge_line_end_leaders` → `is_stranded_neg` (rule R4: a line ending on a negator merges forward into the clause it negates). Line 652 reads `if not is_neg or len(ws) == 1: return False` — **a negator that is the whole line is exempted from the rule written to catch it.** The exemption protects nothing: a one-word answer such as `Οὔ.` is already skipped by Filter A (sentence-terminal), two lines below.
+
+**Test (no repo file written):** the generator was run over all 260 chapters twice, as is and with `or len(ws) == 1` removed (`scratchpad/gnt_r4_test.py`).
+- Current generator reproduces live exactly in 248 chapters; 12 differ (john-04, john-09, acts-14/17/20/21/28, rom-09, gal-02, heb-03, jas-02, 1john-05).
+- The fix changes **58 chapters**, every change the same shape: a lone negator joins the clause it negates — Matt 4:4 `Οὐκ ἐπʼ ἄρτῳ μόνῳ ζήσεται ὁ ἄνθρωπος,`; Matt 5:17 `οὐκ ἦλθον καταλῦσαι`; John 1:8 `οὐκ ἦν ἐκεῖνος τὸ φῶς,`; John 19:21 `Μὴ γράφε·`; Luke 1:60 `Οὐχί, ἀλλὰ κληθήσεται Ἰωάννης.` All 58 diffs read by Claude; no other change.
+- **All 69 lone-negator lines are cleared.** The 13 left are the other shapes: ὡς ×7, καί ×3, αἵ, οὐαί, ἀμήν — a second rule (or per-instance), not this fix.
+
+**To ship (needs Stan's go — a push to readers-gnt publishes the site):** apply the one-line fix; regenerate the 57 patched chapters that reproduce exactly; hand-join the one line in John 9 (live differs from the generator by 194 lines there, so it must not be regenerated); regenerate the KJV English for the affected books (`regenerate_english.py --book …`, which aligns English line-for-line to the Greek) and confirm only the changed chapters move; run readers-gnt's gates and `build_books.py`; push; verify the live site.
