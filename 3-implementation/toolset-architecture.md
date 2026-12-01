@@ -14,7 +14,7 @@ Per-corpus canonical text with verse markers:
 |---|---|---|
 | Tanakh | Westminster Leningrad Codex (WLC) | `data/text-files/v0/prose/{book-folder}/{book-stem}.txt` |
 | GNT | SBLGNT | `data/text-files/v1.5/grk/…` (live; the `v4` name was retired 2026-05-24) |
-| BoFM | 2020 LDS Book of Mormon | `data/text-files/v2/` (live, pure-method; `v2-mine` retired) |
+| BoFM | 2020 LDS Book of Mormon | `data/text-files/v5-published/` (live, pure-method; was `v2/`, m42) |
 | LXX | Rahlfs-Hanhart | `data/text-files/v1.5/` (live) |
 | Vulgate | Stuttgart | `data/text-files/v1.5/` (NT live) |
 
@@ -76,7 +76,7 @@ The editor sees:
 - Any v3 LLM verdicts on residuals
 - Flagged-uncertain cases
 
-Editor produces the final ATU rendering, committed to the corpus's `data/text-files/v2/` (or equivalent).
+Editor produces the final ATU rendering, committed to the corpus's published folder (`data/text-files/v5-published/` in BoFM; the others keep their current names until renamed under m42).
 
 For chapters where the editor has produced a hand-validated rendering, v0-v2 serve as a comparison cross-check (see `v3_three_way_compare.py` in the pilot).
 

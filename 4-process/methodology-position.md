@@ -44,7 +44,7 @@ Three program-level framing decisions (made 2026-05-24; recorded canonically in 
 ## Where LDHB is NOT used
 
 - **Runtime pipeline input**: no LDHB markup is read by the pilot pipeline (`readers-tanakh/2-evidence/atu-pilot-mechanical-first/`): `v1_extract_clauses.py`, `v1_5_apply_bindings.py`, `v2_llm_atu_judgments.py`, or downstream rendering.
-- **Distributed apparatus output**: the apparatus's `data/text-files/v2/` output is ATU-segmented text, not LDHB tags.
+- **Distributed apparatus output**: the apparatus's published-edition output (BoFM `data/text-files/v5-published/`) is ATU-segmented text, not LDHB tags.
 
 ## Granularity relationship
 

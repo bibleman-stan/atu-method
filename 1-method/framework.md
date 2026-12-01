@@ -103,7 +103,7 @@ v5  Published edition — the deployed text each reader site is built from
 | v4 Editorial review | **v3** | includes cross-verse continuity (an editorial rule, never a stage of its own) |
 | v5 Published edition | "Final ATU rendering" | |
 
-**Folder names still carry the old numbers** until the deployed folders are renamed by role (m34 (b)): the published edition lives in Tanakh `data/text-files/v2/heb/`, BoFM `data/text-files/v2/`, and GNT / LXX / Vulgate `data/text-files/v1.5/`. A folder called `v2/` is **not** stage v2. Older commits, findings and memories use the old stage numbers.
+**Folder names are being renamed to stage number + role** (m34 (b), m42: `v1-clauses/`, `v4-editorial/`, `v5-published/`; a number is never reassigned and a retired name never reused). BoFM is done — its published edition is `data/text-files/v5-published/`; elsewhere the published edition still lives in Tanakh `data/text-files/v2/heb/` and GNT / LXX / Vulgate `data/text-files/v1.5/`. A folder still called `v2/` is **not** stage v2. Older commits, findings and memories use the old stage numbers.
 
 ### v1 — Parse-derived clauses
 

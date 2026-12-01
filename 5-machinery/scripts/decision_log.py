@@ -81,8 +81,8 @@ LOG = REPO / "2-evidence" / "decision-log.jsonl"
 CORPORA = {
     "bofm": {
         "repo": "readers-bofm",
-        "deployed": "data/text-files/v2",
-        # Writes to a temp dir passed as the last argument; never into v2/.
+        "deployed": "data/text-files/v5-published",   # was v2/ (m42)
+        # Writes to a temp dir passed as the last argument; never into v5-published/.
         "regen": [".venv/Scripts/python.exe", "5-machinery/scripts/regen_to_dir.py", "."],
         "ref_re": re.compile(r"^(\d+):(\d+)$"),
     },

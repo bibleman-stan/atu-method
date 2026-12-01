@@ -172,7 +172,7 @@ If any of (a)/(b)/(c) is missing → the rule does NOT get written to disk, NOT 
 - **Directive verb / fix-request** matching `\b(split|merge|restructure|fix|do it|needs?\s+a|should\s+(split|merge|break|be)|wrong|broken|feels\s+like|appears\s+to\s+(be|need)|cleanup|clean\s+up|address|handle)\b` (case-insensitive)
 
 **Gate:** If BOTH match → the next sequence of tool calls MUST be (in order):
-1. `Read` the cited verse + ±2 verses from `readers-bofm/data/text-files/v2/` (or the corpus-appropriate live source file)
+1. `Read` the cited verse + ±2 verses from `readers-bofm/data/text-files/v5-published/` (or the corpus-appropriate live source file)
 2. `Read` `~/repos/atu-method/1-method/framework.md` covering §2.1 + §2.2 + Registry discipline firewall (lines 80-150 minimum)
 3. A response containing a literal block beginning `Bidirectional walkthrough:` with line-by-line forward-closure + backward-containment assessments and VERBATIM block-quote (`> ` prefixed) of the §2.1 / §2.2 / firewall clauses invoked
 

@@ -192,12 +192,29 @@ def check_hooks() -> list:
 _PIN_RE = re.compile(r"\*\*Measured at:\*\*\s*`?(readers-[\w-]+|atu-method)@([0-9a-f]{7,40})`?(?:\s*—\s*`?([\w./-]+)`?)?")
 
 
+# m42 (2026-11-30): deployed folders renamed by stage number + role. A pin keeps the
+# name it was measured under (m42 guard 2); drift follows the folder to its successor,
+# and a pure rename (git R100) is not drift. Keyed by repo: readers-tanakh's own
+# data/text-files/v2/ is NOT renamed and must not be redirected.
+_RENAMED = {
+    ("readers-bofm", "data/text-files/v2"): "data/text-files/v5-published",
+    ("readers-bofm", "data/text-files/v2-adjudicated"): "data/text-files/v4-editorial",
+    ("readers-bofm", "data/text-files/v1-clause"): "data/text-files/v1-clauses",
+}
+
+
 def _pin_drift(repo: Path, sha: str, scope: str) -> str | None:
-    """'N files changed since <sha>' under scope, or None if the sha is unknown."""
+    """'N files changed since <sha>' under scope, or None if the sha is unknown.
+    Follows an m42 folder rename; pure renames are not counted as change."""
     if not _git(repo, "rev-parse", "--verify", "--quiet", sha + "^{commit}"):
         return None
-    names = _git(repo, "diff", "--name-only", f"{sha}..HEAD", "--", scope)
-    return str(len([n for n in names.splitlines() if n.strip()]))
+    scopes = [scope]
+    succ = _RENAMED.get((Path(repo).name, scope.rstrip("/")))
+    if succ:
+        scopes.append(succ)
+    status = _git(repo, "diff", "-M", "--name-status", f"{sha}..HEAD", "--", *scopes)
+    changed = [ln for ln in status.splitlines() if ln.strip() and not ln.startswith("R100")]
+    return str(len(changed))
 
 
 def check_evidence_pins() -> list:
