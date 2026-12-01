@@ -15,6 +15,42 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | finding GNT lone function words: cause found (sblgnt_generate.py:652 exempts a one-word negator line from R4); fix tested on all 260 chapters; scan word list + count corrected (75 -> 82)
+
+`d66b2cf`
+
+## [2026-11-30] — | repoint readers-bofm L3: v2-adjudicated/ -> v4-editorial/ (m42; readers-bofm d56df92)
+
+`a8a7b95`
+
+## [2026-11-30] — | health_ci LOCAL_ONLY: follow readers-bofm L2 rename v1-clause/ -> v1-clauses/ (m42)
+
+`e18cf99`
+
+## [2026-11-30] — | Decision-Log m42: m34 (b) folder names = stage number + role word, never renumbered or reused (Stan)
+
+`2ea98fa`
+
+## [2026-11-30] — | cross-corpus §1.9: N=3+ cliff applies to members that pass §2.1; a bare member never splits off (m37 (c))
+
+`0019f8d`
+
+## [2026-11-30] — | m37 audit round 3: repairs applied, m38 wording in, m39-m41 queued
+
+`349c723`
+
+## [2026-11-30] — | Decision-Log m38: gapped speech frames join their quotations (Stan; m37 round-3 atomicity F2)
+
+`3708a64`
+
+## [2026-11-30] — | framework §2 step 3: independence of a sentence is judged by job, never by the stop (reading for readers-bofm a36)
+
+`1fad339`
+
+## [2026-11-30] — | m36 + m37 ratified as recommended and applied; GNT lone-function-word finding
+
+`5ab6bdf`
+
 ## [2026-11-30] — | proposal m14 C.3: m22 stamp blocked on readers-bofm a13 pin format (criterion field requested)
 
 `be2a42f`
@@ -298,39 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | m21 + m25: scheduled health run on GitHub (weekly, on push, on demand; report-only; emails on failure). Fails only on NEW findings: 58 known-broken pointers + 4 known bofm validator regressions are dated waivers. Every checker must carry a calibration or the run fails. Both poles proven locally (an unwaived pointer and a worse regression each FAIL).
 
 `2d9993c`
-
-## [2026-11-30] — | m14 decided (b): grammar licenses, bidirectional test guards, read-aloud activates, outside witnesses measure; canon amendment pending §7.3; CLAUDE.md keystone flagged; m27 now due with a narrowed recommendation; check_root_resolution gains --calibrate (m25)
-
-`0ef9c3b`
-
-## [2026-11-30] — | sitting rulings: m23 promoted into CLAUDE.md #6 (a zero is a claim too); m24 retired; m25 -> mechanism in m21; m26 hook fixed (years not counts, self-test 5/5); m27 held with Stan's false-dichotomy note (cross-referenced on m14); m22 yes; new lesson: editing a live guard piecemeal locked out its own repair
-
-`f09e968`
-
-## [2026-11-30] — | m16 (a): the promotion sitting opens as m23-m27 (four lessons + one retraction sub-pattern), each with a recommendation
-
-`e52c01c`
-
-## [2026-11-30] — | m18 carried out (hooks restored + verified by behaviour; check_hooks runs the resume hook); m19 yes-after-m14 and m20 yes logged
-
-`58fcabf`
-
-## [2026-11-30] — | m17 carried out: loop_health check_hooks() (installed==tracked, every gated path exists, no python3 stub, resume-hook marker) - proven on GNT's pre-repair hook; m21 approved and logged (build next)
-
-`23a020f`
-
-## [2026-11-30] — | check_broken_pointers: reader pass (m17) - resolves every path in each reader's CLAUDE.md + 3-project/00-index.md, folders included; calibrated both poles; first run found 13 real dead pointers, now repaired
-
-`f85377f`
-
-## [2026-11-30] decisions | m21 (scheduled health checks on GitHub that email Stan) and m22 (rulings-as-replayable-cases as the compounding loop)
-
-`61bdf62`
-
-## [2026-11-30] schema | an audit's asks go to the top of Pending-Decisions, one ID each, same turn
-
-`a10a697`
-
-## [2026-11-30] decisions | m17-m20 from the meta-wiki audit go to the top of the queue, not just the finding and the board
-
-`d87995c`
