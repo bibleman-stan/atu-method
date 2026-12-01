@@ -88,6 +88,7 @@ Loaded into every conversation. Keep under 200 lines.
 ### Style & framing
 - [feedback_no_correction_preamble.md](feedback_no_correction_preamble.md) — no "you're right" / "let me reset" — just deliver corrected substance
 - [feedback_doc_rewrite_no_preamble.md](feedback_doc_rewrite_no_preamble.md) — rewriting a methodology/spec doc: present current state cleanly; NO version preambles, NO "what it was before" headers
+- [feedback_concise_cite_and_decide.md](feedback_concise_cite_and_decide.md) — Stan 2026-12-01, general: clear and concise; cite the artifact, give the decision
 - [feedback_no_handwave_in_precision_artifacts.md](feedback_no_handwave_in_precision_artifacts.md) — banned in trigger messages / directives / design docs / sub-agent prompts: "or whatever", "or similar", "TBD", "discover from", "figure out"
 - [feedback_lean_entry_points.md](feedback_lean_entry_points.md) — CLAUDE.md is read every wake; keep it lean (~150-200 lines); detail goes to atu-method/docs + memories
 - [feedback_session_bookend_protocol.md](feedback_session_bookend_protocol.md) — no session-bookend artifacts; JSONL is the verbatim record
