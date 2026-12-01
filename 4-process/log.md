@@ -15,6 +15,14 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-11-30] — | repoint readers-bofm L4b: line_mapping.py usage example -> v5-published/04-enos-2020-sb-v5.txt (m42; readers-bofm 387b213)
+
+`0c4a4fb`
+
+## [2026-11-30] — | repoint readers-bofm L4a: data/text-files/v2/ -> v5-published/ (m42; readers-bofm 1dcc99c); loop_health pin drift follows m42 renames
+
+`cc69164`
+
 ## [2026-11-30] — | finding GNT lone function words: cause found (sblgnt_generate.py:652 exempts a one-word negator line from R4); fix tested on all 260 chapters; scan word list + count corrected (75 -> 82)
 
 `d66b2cf`
@@ -326,11 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | health_ci: when bofm validators can't run, re-run the first one alone and show its error
 
 `5b0e29d`
-
-## [2026-11-30] — | health_ci: on GitHub, pointers that only exist on Stan's machine (private/, ~/, untracked, repos not checked out) are reported as machine-local, not failures — boundary stated in the summary and poled
-
-`93ac810`
-
-## [2026-11-30] — | m21 + m25: scheduled health run on GitHub (weekly, on push, on demand; report-only; emails on failure). Fails only on NEW findings: 58 known-broken pointers + 4 known bofm validator regressions are dated waivers. Every checker must carry a calibration or the run fails. Both poles proven locally (an unwaived pointer and a worse regression each FAIL).
-
-`2d9993c`

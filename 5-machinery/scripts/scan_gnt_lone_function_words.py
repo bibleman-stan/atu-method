@@ -37,12 +37,19 @@ def scan():
     return hits
 
 
+def is_hit(line):
+    b = SIGNS.sub("", line).strip()
+    return bool(b) and not re.fullmatch(r"\d+:\d+", b) and len(b.split()) == 1 and strip_acc(b) in CLOSED
+
+
 def main():
+    # Calibrate on a FIXTURE, not on live text: the live must-find (Matt 4:4 'Οὐκ')
+    # was itself the defect, and fixing it (readers-gnt R4, 2026-11-30) made a
+    # live-anchored calibration fail. The fixture is the pre-fix Matt 4:4 shape.
+    ok_find = is_hit("Οὐκ") and is_hit("⸀οὐ") and is_hit("Οὐχί,")
+    ok_skip = not is_hit("Γέγραπται·") and not is_hit("4:4") and not is_hit("οὐκ ἦλθον καταλῦσαι")
     hits = scan()
-    keys = {(h[0], h[1]) for h in hits}
-    ok_find = ("01-matt/matt-04.txt", 15) in keys
-    ok_skip = ("01-matt/matt-04.txt", 14) not in keys
-    print(f"calibration: must-find Matt 4:4 L15 {'PASS' if ok_find else 'FAIL'}; must-skip L14 {'PASS' if ok_skip else 'FAIL'}")
+    print(f"calibration (fixture): must-find lone negators {'PASS' if ok_find else 'FAIL'}; must-skip verb / ref / clause {'PASS' if ok_skip else 'FAIL'}")
     if not (ok_find and ok_skip):
         sys.exit("MISCALIBRATED — refusing to report")
     print(f"closed-class single-word lines: {len(hits)}")
