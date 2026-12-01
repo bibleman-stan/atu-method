@@ -79,7 +79,7 @@ Source-language token (TAGNT or TAHOT)  →  Strong's number(s)
 **Per-corpus consumers** (per-repo thin wrappers, ~50–200 lines each):
 
 - `readers-gnt/5-machinery/scripts/regenerate_english.py` — parses TAGNT, calls `align_verse()` per verse.
-- `readers-tanakh/5-machinery/scripts/regenerate_english.py` — parses TAHOT (with BHS-vs-English versification offset handling), calls `align_verse()` per cola.
+- `readers-tanakh/5-machinery/scripts/regenerate_english.py` — parses TAHOT (with BHS-vs-English versification offset handling), calls `align_verse()` per line.
 
 **Why this works.** Strong's exhaustive concordance was compiled by indexing the KJV — every Strong's number is a pointer to a set of KJV English words. So per-source-token Strong's (STEPBible) + per-KJV-word Strong's (viz.bible MetaV) yields a deterministic per-source-token-to-KJV-word mapping. The KJV is the verbatim English; the Strong's index is the routing table. No statistical alignment, no editorial translation, no per-corpus retraining.
 
@@ -97,7 +97,7 @@ See [`framework.md`](../1-method/framework.md) for the methodology specification
 
 ## What the apparatus is NOT
 
-- **Not a rhetorical-parallelism analyzer.** Parallelism (Lowth, Kugel, Berlin, Watson, Parry) is a separate scholarly layer that may overlap with ATU revelation but is not the apparatus's target. Parallel cola where each colon independently passes the bidirectional test are separate ATUs regardless of whether the parallelism is synonymous, antithetic, or synthetic.
+- **Not a rhetorical-parallelism analyzer.** Parallelism (Lowth, Kugel, Berlin, Watson, Parry) is a separate scholarly layer that may overlap with ATU revelation but is not the apparatus's target. Parallel members where each member independently passes the bidirectional test are separate ATUs regardless of whether the parallelism is synonymous, antithetic, or synthetic.
 - **Not a critical text-edition tool.** The apparatus takes canonical text as a fixed input; textual criticism happens upstream.
 - **Not a translation tool.** The English layer in non-English readers is KJV verbatim text (1769 Cambridge edition, public domain) distributed per source-language ATU line via Strong's-number matching — with swap-system modernization, not generated translation.
 - **Not a deterministic prior on editorial overlays.** Te'amim, NA28 paragraph structure, BHS sifrei emet layout, ancient codex colometric arrangements are calibration evidence consulted at audit time only, never piped into the candidate-generation pipeline as adjudicators.

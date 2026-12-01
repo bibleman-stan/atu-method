@@ -74,7 +74,7 @@ on every such break:
 
 - **(A)** the bidirectional test (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`) — the **guard**: both lines independently pass forward
   grammatical closure AND backward referential self-containment;
-- **(B)** the explicit-marker license (`[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>)`) — a grammatical licence below clause level: the colon opens with a
+- **(B)** the explicit-marker license (`[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>)`) — a grammatical licence below clause level: the candidate line opens with a
   registered author-placed boundary token from the per-corpus Marker Registry. It never excuses a line from (A).
 
 The methodology's rule families operate on the candidate-predication substrate:

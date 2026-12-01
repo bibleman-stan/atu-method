@@ -13,7 +13,7 @@ a parse cannot reliably make:
 - **complement-vs-quote** — a finite complement BINDS (shared deictic center) vs. re-performed direct
   discourse STANDS (own deictic center). Needs participant/deixis tracking (Macula `referent`/`subjref`);
   absent on thin substrates.
-- **parallel-cola-vs-overspilt** — coordinate cola with distinct subjects are separate ATUs (KEEP-AS-IS,
+- **parallel-cola-vs-overspilt** — coordinate clauses with distinct subjects are separate ATUs (KEEP-AS-IS,
   editorial v3), NOT mechanical defects to fuse.
 - **shared-vs-distinct subject** in coordinate chains — ellipsis is a grammatical fact, not an ATU verdict.
 
@@ -71,8 +71,8 @@ acquiring existing gold (Vulgate-NT, LXX-morph were already out there, scattered
 
 BoFM is below parity (no gold treebank; Stanza mis-parses EModE). The deployed reader (bomreader.com,
 mechanical v2 binding layer) is nonetheless **mostly correct** *(TEMPERED 2026-05-28: mostly correct on simple verses, with defects in both directions on complex ones — measure against the gold yardstick rather than repeat this)* — the "over-split dominant ~15:1" diagnostic was
-**inflated** by counting genuine parallel cola as over-splits (the not-a-defect exemplar is 2 Ne 4:26 —
-distinct overt subjects per colon). Genuine residuals: independent-predication **interjections** (a
+**inflated** by counting genuine parallel members as over-splits (the not-a-defect exemplar is 2 Ne 4:26 —
+distinct overt subjects per member). Genuine residuals: independent-predication **interjections** (a
 self-contained clause interrupting a host → detach; 6 deployed via v2 overrides 2026-05-27, incl. 3 Ne 19:4,
 Alma 32:24, Alma 46:29, Ether 10:1), protasis-severing (narrow mechanical), complement-severing (→ v3 LLM,
 needs deixis).
