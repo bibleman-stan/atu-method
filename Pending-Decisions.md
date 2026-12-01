@@ -12,7 +12,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **When closed, it leaves this file** and is entered in the log under the same ID.
 - **An entry already answered by a decision Stan has made is OVERTAKEN: Claude verifies that against the files, closes it, and logs it as overtaken — it is not left open with a "recommend close".** (Stan, readers-bofm 2026-11-30: *"if entries are overtaken, remove them"*; and here: *"if it is moot, it is moot"*.)
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m43**).
+  (next: **m45**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -22,6 +22,15 @@ this is a decisions document; the resolved should be in a log somewhere."*
 ---
 
 ## Open
+
+### m43 — [2026-12-01] Camera angle: does readers-bofm a38 supersede your 2026-05-13 demotion?
+On 2026-05-13 you demoted the "camera angle" diagnostic (*"should probably either drop out or be caveated as 'when it is its own complete thought'"*; `memories/feedback_camera_angle_diagnostic_demote.md`): it never rescues a line that fails the test, and when the test passes it "adds nothing". On 2026-11-30 you ruled readers-bofm a38: a camera-angle shift (Event Indexing Model: time, place, cause, intention, protagonist) **activates** a break grammar licenses and the guard passes, overriding a join-default. a38 keeps the May red line (never rescues a guard failure) but reverses "adds nothing" — under m14 (b) a licensed, guarded break that a join-default holds is exactly where an activating cue does work. a38 is built and switched off; a39 decides which sites ship.
+**Recommendation:** confirm a38 as superseding the May demotion *in part*: camera angle may only activate (m27) and never rescues a §2.1 failure; the May memory is annotated, not deleted. **Cons:** reopens a channel you closed because it carried aesthetic reasoning; the new operationalisation (a new protagonist = a named subject not already in the sentence; pronouns never count) is mechanical, which is the safeguard.
+
+### m44 — [2026-12-01] CLAUDE.md: three repairs the audit found (your file — not edited)
+(a) **Standing default #2 requires a `Workflow` tool this environment does not have**; the m14 and m37 audits therefore ran as background `Agent` calls launched together, with receipts required — the shape #2 asks for, minus the tool. (b) **Over its budget by bytes:** 21,538 bytes in 91 lines (`feedback_lean_entry_points.md` sets ~150–200 lines, but the per-wake cost is bytes; long lines hide the size). (c) **Line 33 (standing default #8) names retired folders** — `v2-adjudicated/` → `v4-editorial/`, `v2/` → `v5-published/` (m42).
+**Recommendation:** (a) reword #2 to "a `Workflow` script where the tool exists; otherwise one message launching the parallel `Agent` calls, each with required receipts"; (b) move the "Closed routes" detail and the repo map into an on-demand skill, leaving one-line pointers; (c) repoint line 33. **Cons:** (b) is the largest edit to the constitution since the 2026-06-28 split.
+
 
 ### m39 — [2026-11-30] A bare verb that names a new event in a narrative: tail or its own line?
 m37 (c) makes a bare coordinated verb a tail. In narrative that also catches a distinct new act: Matt 21:39 `καὶ ἀπέκτειναν.` ("and killed him"), Matt 13:25 `καὶ ἀπῆλθεν.`, Gen 27:38 `וַיֵּבְךְּ`. Up to 181 GNT and 689 Tanakh lines stand alone like this today (auditor's upper bounds; 27 of 30 hand-checked held). Many are fine to join (Matt 14:20 "ate and were filled"). cross-corpus M1 says sequential distinct actions split.
