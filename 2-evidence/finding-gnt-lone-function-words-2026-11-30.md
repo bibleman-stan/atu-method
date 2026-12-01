@@ -34,3 +34,11 @@ Board: "GNT: 75 lines (82 after the scan fix) that are a single function word (M
 - **All 69 lone-negator lines are cleared.** The 13 left are the other shapes: ὡς ×7, καί ×3, αἵ, οὐαί, ἀμήν — a second rule (or per-instance), not this fix.
 
 **To ship (needs Stan's go — a push to readers-gnt publishes the site):** apply the one-line fix; regenerate the 57 patched chapters that reproduce exactly; hand-join the one line in John 9 (live differs from the generator by 194 lines there, so it must not be regenerated); regenerate the KJV English for the affected books (`regenerate_english.py --book …`, which aligns English line-for-line to the Greek) and confirm only the changed chapters move; run readers-gnt's gates and `build_books.py`; push; verify the live site.
+
+## Shipped (2026-12-01)
+
+**Live on gnt-reader.com** (`readers-gnt@49d050ad`; Stan: *"ship it"*, then *"refresh the GNT baseline"*). All 69 lone-negator lines joined. The KJV English was kept in step by a verse-level splice: regenerated English only for the 69 verses whose Greek changed, each with English lines equal to Greek lines and the same English words; 46 of them regain the KJV word order the old lone "not" line had broken (Matt 4:4 "Man shall not live by bread alone,").
+
+The validator baseline was first refreshed at HEAD as its own commit (`readers-gnt@05a914fd`; drift from the months the gate was blind). Against it the fix moved exactly one count: M4-GNT-1 +1, a review flag on Gal 3:16 — a pre-existing frame + verbless-citation bind that the joined negator made visible (on the board, not hand-patched). Pages verified: 30/30 guest-list files byte-match the commit, 11/11 non-site files return 404, Matt 4:4 live in Greek and English.
+
+**Still open:** the 13 non-negator lone lines (ὡς ×7, καί ×3, αἵ, οὐαί, ἀμήν) — a second rule (board).
