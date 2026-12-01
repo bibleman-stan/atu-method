@@ -15,6 +15,14 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] — | m39-m45 ratified as recommended and applied; m45 drafted for audit
+
+`929dfe4`
+
+## [2026-12-01] — | m45 queued: readers-bofm a40 (descriptive participial asides) - 18:5/18:12 already R21, 18:4 a new cross-corpus allowance
+
+`e977e63`
+
 ## [2026-12-01] — | audit 2026-12-01 (atu-audit-tier): m43 camera angle vs a38, m44 CLAUDE.md repairs; Loop 4 history
 
 `5b63d17`
@@ -326,11 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | session_pitfalls guard, at Stan's request: blocks BOM-writing encodings, JSON literals piped into python, gh run IDs taken from ConvertFrom-Json, and in-place edits of live guards (use swap_guard.py). Looks only at executable text, not quoted messages (its first false positive, fixed via swap_guard the same hour). Self-test 13/13, live probe refused, run weekly by health_ci. Waiver: bofm doc-pointers to gitignored Parry data, GitHub-only.
 
 `c968ff8`
-
-## [2026-11-30] — | health_ci: when a bofm validator regresses, show what it found, not just the count
-
-`73ee690`
-
-## [2026-11-30] — | m28 carried out (two path-only bofm commits), m15 (b) logged; m11 unblocked by m14; m10 narrowed to the counting rule
-
-`2543aca`
