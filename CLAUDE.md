@@ -8,7 +8,7 @@ Lives at `repos/atu-method/CLAUDE.md`. **Loads when cwd is `repos/atu-method/` O
 
 ## Identity
 
-Methodology canon + shared binding-engine + per-corpus state for the biblical-reader projects. **Loop-closer** (m12, 2026-11-30): reads `atu-nlp-wiki` read-only and carries measurements into rule changes — see `4-process/maturation-loops.md` Loop 5. Active reader-repos that consume this methodology: `readers-tanakh`, `readers-bofm`, `readers-gnt`, `readers-gnt-morph`, `readers-lxx`, `readers-vulgate`, `rev-reader`. Cross-repo coordination NO LONGER happens via a user-home orchestrator; each reader-repo will own its own CLAUDE.md and explicitly pull atu-method conventions where needed.
+Methodology canon + shared binding-engine + per-corpus state for the biblical-reader projects. **Loop-closer** (m12, 2026-11-30): reads `atu-nlp-wiki` read-only and carries measurements into rule changes — see `4-process/maturation-loops.md` Loop 5. **Lanes (m51, Stan):** atu-nlp-wiki is the sole arbiter of theory, grounding and how success is measured; atu-method implements that broadly and keeps the readers in sync; each reader works its own corpus; meta-wiki only shares lessons across the wikis. A theory question goes to the wiki, never into this repo's queue. Active reader-repos that consume this methodology: `readers-tanakh`, `readers-bofm`, `readers-gnt`, `readers-gnt-morph`, `readers-lxx`, `readers-vulgate`, `rev-reader`. Cross-repo coordination NO LONGER happens via a user-home orchestrator; each reader-repo will own its own CLAUDE.md and explicitly pull atu-method conventions where needed.
 
 ---
 
@@ -106,6 +106,8 @@ Mechanical-first per `1-method/framework.md` §3. **Live state per reader = `2-e
 
 | Decision | Standing answer |
 |---|---|
+| **Any open decision** | **No decision hides** (Stan): it enters `Pending-Decisions.md` with a permanent, family-unique ID the moment it exists — never only in a proposal, board card or chat — and leaves for `Decision-Log.md` when ruled. `health_ci.py` checks proposals and IDs. |
+| Writing to Stan | Clear and concise: cite the artifact, give the decision; no recaps, no hedges on verified claims (`memories/operational/feedback_concise_cite_and_decide.md`). |
 | New binding rule | `1-method/binding-rules-hebrew.md` §"Adding a rule"; retest validated set; no regression = ship. |
 | Adversarial audit on non-trivial work | **Two lenses in parallel — over-merge + atomicity** (a `Workflow` where available; else both `Agent` calls in one message, receipts required). Override with `# audit-skippable: <reason>` only. |
 | Applying a BIND / merge | Over-merge = Stan's RED LINE; validators are BLIND to it. ≥2 parallel adversarial audits (over-merge + atomicity lenses) BEFORE applying — launched together per default #2; ship only survivors of BOTH; when in doubt KEEP separate. |

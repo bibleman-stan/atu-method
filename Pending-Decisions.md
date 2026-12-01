@@ -24,13 +24,3 @@ this is a decisions document; the resolved should be in a log somewhere."*
 ---
 
 ## Open
-
-### m53 — [2026-12-01] Refresh the readers-tanakh validator baseline?
-readers-tanakh's pre-commit gate refuses every commit: four validators count more findings than its 2026-08-10 baseline — `validate_bare_construct_head` 69 → 361, `validate_line_final_tokens` 22 → 221, `validate_compound_preposition_object` 1 → 162, `validate_complement_integrity` 14 → 44. The same counts appear with today's changes stashed, so the drift predates them (loop-health has flagged the stale baseline since August). Blocked behind it: the UTF-8 stdout guard for 69 tanakh scripts and the repair of two files that did not compile (`measure_validator_fp_rate.py`, `atu_pipeline/checks_bound_nominals.py`).
-**Recommendation:** refresh the baseline (as you did for GNT today), and put the four increases on the board for triage — they are findings to read, not noise to hide. **Cons:** until triaged, a real regression inside those +682 findings is invisible to the gate.
-
-
-### m52 — [2026-12-01] Add three of your rulings to atu-method's CLAUDE.md?
-Three rulings of yours from today live only in this repo's Decision-Log and memory, not in the file every session loads: the **lanes** (m51: the wiki rules theory, atu-method implements and keeps readers in sync), **concision** (`memories/operational/feedback_concise_cite_and_decide.md`: cite the artifact, give the decision), and **no decision hides** (this file's header). They reached this session through other sessions, so CLAUDE.md was not edited without your word. The wiki has the same question open as its w25.
-**Recommendation:** yes — one line each in CLAUDE.md's Identity and standing defaults, about 600 bytes (file is 18,826 bytes today; m44 cut it from 21,403). **Cons:** always-loaded size grows with nothing displaced.
-
