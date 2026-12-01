@@ -15,6 +15,22 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] — | m46 (wiki w9: ATU = smallest complete part of a thought) and m47 (wiki w7: parallelism weighted by register) queued; Loop 5 edge b fired
+
+`de6a760`
+
+## [2026-12-01] — | health_ci LOCAL_ONLY: drop 2-evidence/projection-v1/ (readers-lxx now tracks it, 17e9395)
+
+`49fcfee`
+
+## [2026-12-01] — | finding GNT lone function words: shipped live (readers-gnt 49d050ad; Pages verified 30/30); remaining 13 non-negator lines and Gal 3:16 on the board
+
+`89bb639`
+
+## [2026-12-01] — | finding GNT lone function words: shipped live (readers-gnt 49d050ad; Pages verified 30/30); remaining 13 non-negator lines and Gal 3:16 on the board
+
+`3150290`
+
 ## [2026-12-01] — | m39-m45 ratified as recommended and applied; m45 drafted for audit
 
 `929dfe4`
@@ -318,19 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | m9 closed as overtaken (answered by m14 + m27); queue header + memory: overtaken entries are closed after verification, never left as 'recommend close'
 
 `f3c8c26`
-
-## [2026-11-30] — | m13 closed as moot: no history rewrite; north star and CLAUDE.md settled line updated to the real state (BoFM rulebook public since 2026-08-07)
-
-`b54166d`
-
-## [2026-11-30] — | Pending-Decisions: refresh the four stale open entries - m9 and m11 recommended for close (answered by m14/m27; overtaken by repair-in-place), m12 heading stale but still open, m13 mostly moot (bofm and tanakh canon already public at HEAD)
-
-`accb010`
-
-## [2026-11-30] — | m20 built: measurements pin the corpus commit they were taken on; loop_health reports drift as files changed since (both poles asserted). First two findings pinned.
-
-`7d8dcd5`
-
-## [2026-11-30] — | session_pitfalls guard, at Stan's request: blocks BOM-writing encodings, JSON literals piped into python, gh run IDs taken from ConvertFrom-Json, and in-place edits of live guards (use swap_guard.py). Looks only at executable text, not quoted messages (its first false positive, fixed via swap_guard the same hour). Self-test 13/13, live probe refused, run weekly by health_ci. Waiver: bofm doc-pointers to gitignored Parry data, GitHub-only.
-
-`c968ff8`
