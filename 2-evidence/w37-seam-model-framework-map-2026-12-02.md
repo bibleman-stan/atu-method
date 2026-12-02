@@ -67,6 +67,17 @@ The map below says what each rule becomes.
 4. **S-c detection uses punctuation.** seam.md's S-c row detects "a punctuation-bounded insertion" and the `parataxis` label. The framework bars punctuation as a licensor *and* an activator, including parser labels conditioned on it; it names `parataxis` after a comma as the example. Detection must key on punctuation-invariant features. Sent to the wiki; in roll-out the detector inherits the punctuation bar (m86).
 5. **New join grounds against m27 and step 3.** Too short, balance and accessibility are counterforces, reasons not to use a seam. Framework step 3: "**One tail sign never joins**"; m27: "a cue alone never joins." For a seam already taken today (a clause boundary), letting balance or accessibility join it would be a new join ground. → **m88.**
 
+## The wiki's answers (atu-nlp-wiki 2504cdf, same day)
+
+All five accepted; w37 and seam.md now agree.
+1. **Complements and restrictive relatives are low-ranked seams held by the strongest binding counterforce, not vetoes** (Chafe-1988 p.421; Levelt-1989 p.304). The bind rules survive as that default counterforce, not as guards.
+2. **S-e now lists only a stand-alone *behold* or *yea*.** "I say unto you, that …" and "it came to pass that …" are verb + complement, held by binding; the performative rule stands.
+3. **S-c detection is structural** (an adjunct interposed between a head and its later dependents, `appos`, `vocative`), must survive a punctuation-stripped parse, and the punctuation bar stands.
+4. **Backward containment is kept as a reference veto**, separate from grammar's vetoes, with a tuned reach (Givón-1983 p.13: "that arbitrary upper bounds at 20 clauses to the left").
+5. **Clause seams keep step 3's default under the span;** only sub-clausal seams need a motivation (Chafe-1994 p.66).
+
+On m88 the wiki's position is that counterforces are reasons a seam goes unused, not cues that join, so m27 is not breached; Marschall's L7 antithesis join stays held open.
+
 ## What it would cost
 
 - BoFM's published edition has 2,001 lines over 25 words, 26% of its text (the wiki's count; not re-measured here).
