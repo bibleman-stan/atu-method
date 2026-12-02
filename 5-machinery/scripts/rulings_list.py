@@ -57,7 +57,7 @@ ID = r"\b([maw]\d{1,3})\b"
 ACTIVE = [  # verb in a later row -> status of the ID it names
     (r"supersedes", "superseded"), (r"replaces", "superseded"),
     (r"reverses", "reversed"), (r"amends", "amended"),
-    (r"retires", "retired"), (r"in place of", "amended"),
+    (r"retires", "retired"), (r"in place of", "amended"), (r"narrows", "amended"),
 ]
 PASSIVE = re.compile(r"\b(superseded|reversed|retired|amended|replaced)\b[^.;|]{0,40}?\bby\s+(?:atu-method |readers-bofm |atu-nlp-wiki )?" + ID, re.I)
 OPENING = re.compile(r"^\W*(overtaken|withdrawn|deferred|retired|rejected|merged)", re.I)
@@ -104,6 +104,7 @@ def calibrate():
     expect("whole ruling superseded", links_in("Supersedes m12 entirely.", "m55"), [("m12", "superseded")])
     expect("partial supersession = amended (w7 on w4)", links_in("Supersedes the parallelism half of **w4**; with w9", "w7"), [("w4", "amended")])
     expect("not carried out = pending (w2)", bool(PENDING.search("**not carried out:** the page was never drafted; applied elsewhere")), True)
+    expect("narrows = amended (a63 on m40)", links_in("m40, a ruling, is what bars it, and this narrows m40. Grounding", "a63"), [("m40", "amended")])
     expect("not built = pending (m22)", bool(PENDING.search("design adopted; not built; applied to nothing yet")), True)
     expect("passive by", passive_in("**Approved.** Reversed the same day by a17: the formula", "a2"), [("a17", "reversed")])
     # known-bad: must not find

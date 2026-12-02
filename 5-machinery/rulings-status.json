@@ -72,8 +72,7 @@
   },
   "a20": {
     "status": "amended",
-    "by": "amended by a48 (BOFM-M4-1, which a20 excepts from, is superseded)",
-    "note": "a20 now stands against the guard itself; readers-bofm a63 (open) recommends keeping it as a named class via m46/m81 (Mosiah 2:26)"
+    "by": "amended by a48 (BOFM-M4-1, which a20 excepted from, is superseded); kept by a63 as a named exception to m40 (candidate class, framework §2.1)"
   },
   "a21": {
     "status": "amended",
