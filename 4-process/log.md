@@ -15,6 +15,18 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] — | claim inventory: count line notes #38-#40 (m46) sit outside the 2026-11-30 count
+
+`d070402`
+
+## [2026-12-01] — | m81 ruled (Stan: "Yes"); m46 + m45 enter framework §2/§2.1 (m80 step 2)
+
+`81801c5`
+
+## [2026-12-01] — | m46 §7.3 audit: FAIL as drafted, PASS with changes; revised text in the proposal; m81 filed for Stan
+
+`f90f7cb`
+
 ## [2026-12-01] — | m80 ruled (Stan: "order of work approved"): m45 revised text adopted; order m46 audit -> framework -> BoFM detector -> Hebrew guard
 
 `e2d1ca0`
@@ -322,15 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | Decision-Log m33: readers-bofm a33 (scripture citation counts as quotation) recorded for the m14 wording
 
 `85d0454`
-
-## [2026-11-30] — | m31 commit 1 complete: BoFM-worked allowances moved verbatim to readers-bofm canon F
-
-`4923b20`
-
-## [2026-11-30] — | health waivers: the four BoFM validator regressions are cleared by the a7 re-baseline (7041a6d)
-
-`60e1989`
-
-## [2026-11-30] binding-rules-lxx | flag two test examples the Greek text contradicts (Gen 22:5, 22:7)
-
-`f6ac61a`
