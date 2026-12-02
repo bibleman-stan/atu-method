@@ -25,21 +25,9 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ## Open
 
-### m60 — [2026-08-09] Build a shared template layer for the five reader sites?
-Recommended in the August web-design audit (records/audit-web-design.md:539: Jinja2 templates in atu_method/app, rendered per repo by a small build script); never ruled. No app/ package and no Jinja exist today.
-**Recommendation:** Not now; revisit if shared UI fixes keep having to be made five times. **Why:** Rewriting five ~5,000-line index.html files into templates is close to the rebuild m11 declined. **Cons:** Every shared UI fix (for example the lang attributes on the board) is made five times meanwhile.
-
-### m62 — [2026-08-16] What to do with the private bibleman-orchestration GitHub repo?
-Raised 2026-08-16 (home session 03; Stan: "i don't know that i really want bibleman-orchestration anymore"): keep and scrub, retire the remote, or delete and repush clean. Verified 2026-12-01: ~/.claude is no longer a git repository; GitHub still holds the private repo, last updated 2026-06-06.
-**Recommendation:** Archive it on GitHub (read-only); do not delete. **Why:** Nothing pushes to it now, and archiving keeps its history (old memories, hooks) recoverable at no risk. **Cons:** A private copy of old settings and CLAUDE.md stays on GitHub.
-
-### m63 — [2026-11-30] Ratify guard: on a quota or rate-limit stop, try one cheap resume first?
-Captured 2026-11-30 after six review agents were scheduled for a 1 pm reset while requests were going through (Stan: "the fact we're talking should have clued you in"); 4-process/lessons.md:51, not yet promoted.
-**Recommendation:** Yes. **Why:** An error's 'resets at' stands in for the current state, the same family as default #7. **Cons:** Occasionally one wasted retry.
-
-### m64 — [2026-11-30] Ratify guard: source-seeking sub-agents must return find_reference.py output?
-Captured 2026-11-30 after agents searched one folder, reported grammars 'not on disk', and that entered m32 (Stan: "this is very tedious if they're already there"); 4-process/lessons.md:47, not yet promoted.
-**Recommendation:** Yes. **Why:** The step that failed is the relay; a required receipt makes the relay checkable. **Cons:** One more line in every source-seeking spec.
+### m60 — [2026-08-09] Build a shared template layer for the reader sites?
+Recommended in the August web-design audit (records/audit-web-design.md:539: Jinja2 templates in atu_method/app, rendered per repo by a small build script); never ruled. No app/ package and no Jinja exist today. **Measured 2026-12-02** (index.html, non-blank lines; share = lines also found in the other file): GNT, LXX and Vulgate are 90–96% the same as each other, and Tanakh is 85% the same as them. BoFM shares only ~30% with any of them, and rev-reader 10–19%. Sizes are 3,155–5,126 lines, not five ~5,000-line files as this entry first said. index.html commits since 2026-08-09: BoFM 4, Tanakh 1, GNT 1, LXX 0, Vulgate 0; since 2026-05-01: Tanakh 16, BoFM 15, GNT 11, LXX 4, Vulgate 4. Stan (2026-12-02): *"it's really 'take a little time now to save a lot of time later,' no?"*
+**Recommendation:** Yes, for the near-copy family; not for BoFM or rev-reader. Template GNT, LXX and Vulgate first (one base plus a per-corpus config), gated on rendering each live index.html unchanged; then fold in Tanakh. **Why:** across three files that are ~93% one file, a template is small work and stops silent drift (a fix landing in one copy only). The August "wrong abstraction" caution fits BoFM's 30%, not these. **Cons:** UI change is slow right now (2 commits across the four since August), so the time saved comes only when site work resumes; Tanakh's extra 15% may be corpus-specific and need per-corpus blocks.
 
 ### m65 — [2026-11-30] May a bare address that is a whole speech turn stand alone (Gen 22:1)?
 Framework §2 step 1 (framework.md:24) keeps a form of address on its frame's line 'even where it is a whole speech turn (Gen 22:1 אַבְרָהָם), unless a ruling admits such a turn alone (open case)'. No ruling in any log.

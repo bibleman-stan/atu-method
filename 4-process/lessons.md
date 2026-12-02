@@ -35,22 +35,14 @@ precedence claim about the methodology.
 - ~~**[2026-08-09] The COUNTS-HEADLINE gate reads a year as a count**~~ → fixed in the hook with both poles, 2026-11-30, decision m26
 - ~~**[2026-08-09] A multi-path `git add` fails atomically**~~ → **retired, not promoted** (one occurrence; the habit is practised), 2026-11-30, decision m24
 - ~~**[2026-11-30] Editing a live guard piece by piece locked out its own repair**~~ → **mechanism**, same day, at Stan's request (*"write a skill or hook or something so you stop making the same mistakes?"*): `5-machinery/hooks/session_pitfalls.py` P4 refuses in-place edits of any guard file and points to `5-machinery/scripts/swap_guard.py` (compile → self-test → backup → one-step swap). The same hook blocks the day's three repeated PowerShell traps: P1 BOM-writing `-Encoding utf8`, P2 JSON piped into Python, P3 `gh run watch` fed from `ConvertFrom-Json`. Self-test 13/13; live probe refused; registered with the weekly health run (m25).
+- ~~**[2026-11-30] A stated blocker is a claim — test it before scheduling around it**~~ → CLAUDE.md #7 (one clause), 2026-12-02, decision m63. Incident: six review agents stopped on a usage-limit error naming a 1 pm reset; I scheduled their resume and told Stan to wait while requests were plainly going through (Stan: *"the fact we're talking should have clued you in"*); resuming immediately worked.
+- ~~**[2026-11-30] A one-folder search became "not on disk", and Stan paid for it**~~ → CLAUDE.md #2 (one clause), 2026-12-02, decision m64; mechanism `5-machinery/scripts/find_reference.py` (built 2026-11-30, 19 shelves, calibrated on BDF and Quirk). Incident: three review agents searched only `atu-nlp-wiki/raw/`, reported no Greek or Latin grammar on disk, and I relayed it into m32; BDF, Wallace, Robertson and Porter were in `work/koine-greek/raw/`, Runge in Dropbox (Stan: *"this is very tedious if they're already there and you were just lazy"*).
 
 ---
 
 ## Open — captured, not yet promoted
 
-### [2026-11-30] A one-folder search became "not on disk", and Stan paid for it
-
-Three review agents reported "no Greek or Latin reference grammar on disk" after searching only `atu-nlp-wiki/raw/`. I relayed that into decision m32 without checking. BDF, Wallace, Robertson and Porter were in `work/koine-greek/raw/`, and Runge was in Dropbox. Stan started re-supplying books he already had: *"this is very tedious if they're already there and you were just lazy."*
-
-This is the m23 rule (*a zero is a claim too*), promoted into CLAUDE.md #6 **the same morning**. A prose rule did not stop it, because the zero came from a sub-agent and the check that fails is mine: the relay step. **Mechanism built the same turn:** `5-machinery/scripts/find_reference.py` searches every shelf (all `work/*/raw`, Zotero, Dropbox, Desktop, Documents, Downloads, the vaults — 19 in all) and is calibrated to find BDF and Quirk. **Candidate guard for ratification:** any sub-agent spec that cites or seeks a source must require `find_reference.py` output as its receipt, and a "not on disk" claim without that receipt is not relayed.
-
-### [2026-11-30] A stated blocker is a claim — test it before scheduling around it
-
-Six review agents stopped with a 5-hour usage-limit error that named a reset time (1 pm). I scheduled their resume for 1:07 pm and told Stan to wait — while I was still replying to him, which was itself proof that requests were going through. Stan: *"resume the reviews; the fact we're talking should have clued you in."* Resuming them immediately worked.
-
-Same family as standing default #7 (verify the artifact, not a stand-in): an error message's "resets at" is a stand-in for the current state. **Candidate guard:** when work stops on a quota or rate limit, make one cheap attempt to resume before scheduling or reporting a wait.
+*(none)*
 
 ---
 
