@@ -35,7 +35,7 @@ Reference convention: term names are bolded in source documents; first use in an
 
 ## F
 
-- **Forward grammatical closure** — the line is grammatically complete on its own terms in the target language (pro-drop OK for languages that license it; verbless predication OK for Hebrew / Greek; EME English requires overt copula). A bare coordinated verb is a tail, not a line, and a gapped clause closes only with two remnants (framework §2.1, m37 (b)(c)). One half of the bidirectional test.
+- **Forward grammatical closure** — the line is grammatically complete on its own terms in the target language (pro-drop OK for languages that license it; verbless predication OK for Hebrew / Greek; EME English needs an overt copula by working default, not grammar fact — framework §2.1 n. 5). A bare coordinated verb is a tail, not a line, and a gapped clause closes only with two remnants (framework §2.1, m37 (b)(c)). One half of the bidirectional test.
 
 ## L
 

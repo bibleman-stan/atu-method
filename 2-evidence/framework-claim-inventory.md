@@ -44,7 +44,7 @@ The `[CONVERGENT]` / `[SOURCED]` distinction is the safety-critical one. `feedba
 | # | Assertion | Type |
 |---|---|---|
 | 7 | Pro-drop licensed for morphologically-encoded-subject languages | `[SOURCED]` — standard reference grammars |
-| 8 | Verbless/nominal predicates count as closed (Heb, Grk); EME English requires overt copula | `[SOURCED]` for Hebrew and Greek; `[UNPROVEN]` for EME English *(retyped 2026-12-01)* — its one candidate source contradicts it for Shakespeare — mostly verse, one prose example (Abbott 1884 §403, p. 290, "Ellipsis of It is, There is, Is"; Hen. V iv.1.197); KJV/BoM prose untested; ground open in atu-nlp-wiki w34. Framework footnote 5. |
+| 8 | Verbless/nominal predicates count as closed (Heb, Grk); EME English requires overt copula | `[SOURCED]` for Hebrew and Greek; `[UNPROVEN]` for EME English *(retyped 2026-12-01)* — its one candidate source contradicts it for Shakespeare — mostly verse, one prose example (Abbott 1884 §403, p. 290, "Ellipsis of It is, There is, Is"; Hen. V iv.1.197); KJV/BoM prose untested. Since w34 (a) the framework states it as a working default, not a grammar fact (`[OURS]`). Framework footnote 5. |
 | 9 | Ellipsis-restoration is permitted | `[OURS]` methodological choice |
 | 10 | Valency: a transitive verb missing its obligatory complement is not forward-closed | `[SOURCED]` valency theory |
 | 11 | Antecedents more than **one ATU** back without chain-continuity fail backward containment | `[TUNED]` — the distance is a parameter with no stated derivation |
