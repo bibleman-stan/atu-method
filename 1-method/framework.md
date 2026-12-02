@@ -40,7 +40,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
 >     - It describes when its head is a name or is otherwise unique, with no *that* / *those* / *such* ahead, or when it is a perfective participle on a noun (Mosiah 18:4 "the land / having been infested", which settles class 1's nested-aside doubt there).
 >     - It defines when it is a *that* or zero relative, a *when* / *where* relative, or on a head led by *that* / *those* / *such*.
 >     - Cases the cues leave open → v3/v4.
->     - w47's third cue, a comma in the edition, is **not** adopted, since punctuation has zero force (below; m94).
+>     - w47's third cue, a comma in the edition, is **not** adopted, since punctuation has zero force (below; m94). The wiki withdrew it the same day (atu-nlp-wiki eaa07e5), so Mosiah 18:2 "the redemption of the people / which was to be brought to pass" is a review case (v3/v4).
 >   - **Series (w48, `[ours]`).** Once a series of three or more is broken, every member is weighted to break alike.
 >   - **m40's subject bar (m93).** It holds between two coordinated members and before a bare member inside a subject. At an apposition, a describing relative or between members of a series of three or more, it is the w46 weight.
 
