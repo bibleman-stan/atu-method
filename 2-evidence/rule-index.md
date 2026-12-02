@@ -138,33 +138,36 @@ These IDs name a rule in more than one corpus; the titles show whether it is the
 | **R28-ext** | Speech-Act Announcement After Frame | `readers-gnt/private/01-method/colometry-canon.md:675` | `readers-gnt/5-machinery/validators/colometry/check_r28_speech_act_frame.py` |
 | **R25** | ὥστε Short-Consecutive-Result Binding | `readers-gnt/private/01-method/colometry-canon.md:1159` | `readers-gnt/5-machinery/validators/colometry/check_r25_hoste_consecutive_result.py` |
 
-## tanakh (23)
+## tanakh (26)
 
 | ID | Title | Defined at | Validators |
 |---|---|---|---|
-| **JM13-maqqef-group** | Maqqef-group indivisibility (Prec 1, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:140` | `readers-tanakh/5-machinery/validators/syntax/validate_maqqef_integrity.py` |
-| **JM103-proclitic-stranding** | Proclitic line-final stranding (Prec 1, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:161` | `readers-tanakh/5-machinery/validators/syntax/validate_line_final_tokens.py` |
-| **JM103e-compound-prep-object** | Compound-preposition object stranding (Prec 1, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:182` | `readers-tanakh/5-machinery/validators/syntax/validate_compound_preposition_object.py` |
-| **JM129-construct-chain** | Construct-chain integrity (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:204` | `readers-tanakh/5-machinery/validators/colometry/validate_construct_chain.py`<br>`readers-tanakh/5-machinery/validators/colometry/validate_bare_construct_head.py` |
-| **JM125-verb-object-bond** | Verb–direct-object nucleus bond (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:225` | `readers-tanakh/5-machinery/validators/syntax/validate_verb_object_bond.py` |
-| **JM125-coordinated-objects** | Coordinated direct-object integrity (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:246` | `readers-tanakh/5-machinery/validators/colometry/validate_coordinated_object.py` |
-| **JM157-complement-integrity** | Obligatory-complement integrity (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:267` | `readers-tanakh/5-machinery/validators/colometry/validate_complement_integrity.py` |
-| **JM177-bonded-pair** | Bonded pair hendiadys/merism (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:288` | `readers-tanakh/5-machinery/validators/colometry/validate_bonded_pair.py` |
-| **JM154-verbless-clause-nucleus** (alias H18.1) | Verbless-clause nucleus integrity (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:309` | `readers-tanakh/5-machinery/validators/colometry/validate_clause_nucleus_split.py` |
-| **JM121-participial-predicate** (alias H18.2) | Participial-predicate nucleus integrity (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:330` | `readers-tanakh/5-machinery/validators/colometry/validate_clause_nucleus_split.py` |
-| **JM133-verb-pp-complement** (alias H18.3) | Verb–PP complement bond (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:351` | `readers-tanakh/5-machinery/validators/colometry/validate_clause_nucleus_split.py` |
-| **JM155-discourse-particle** | Bare discourse-particle indivisibility (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:372` | `readers-tanakh/5-machinery/validators/colometry/validate_bare_discourse_particle.py` |
-| **JM161-interrogative-particle** | Bare interrogative-particle indivisibility (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:393` | `readers-tanakh/5-machinery/validators/colometry/validate_interrogative_clause.py` |
-| **JM156-casus-pendens** | Casus pendens own-line (Prec 3, HARD, SPLIT) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:414` | `readers-tanakh/5-machinery/validators/colometry/validate_clause_nucleus_split.py` |
-| **JM158-restrictive-relative** | Restrictive relative-clause binding (Prec 5, ADVISORY, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:502` | `validate_restrictive_relative_binding.py (not on disk) (PROPOSED)` |
-| **JM158-nonrestrictive-relative** | Non-restrictive relative-clause licensing (Prec 7, ADVISORY, INFORM) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:523` | — |
-| **JM168-purpose-clause** | Purpose-clause infinitive binding (Prec 5, ADVISORY, JUDGMENT-REQUIRED) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:544` | `validate_purpose_clause_binding.py (not on disk) (PROPOSED)` |
-| **JM159e-conditional-protasis** | Conditional protasis–apodosis integrity (Prec 5, ADVISORY, JUDGMENT-REQUIRED) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:565` | `validate_conditional_protasis_apodosis.py (not on disk) (PROPOSED)` |
-| **JM174-gapped-verb** | Gapped finite verb in parallel bicolon (Prec 6, ADVISORY, INFORM) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:586` | `validate_gapped_verb_parallel.py (not on disk) (PROPOSED)` |
-| **JM157-ki-recitativum** | כִּי recitativum vs. causal disambiguation (Prec 5, ADVISORY, JUDGMENT-REQUIRED) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:607` | `readers-tanakh/5-machinery/validators/colometry/validate_causal_ki.py` |
-| **JM123-inf-abs-predicate** | Infinitive absolute as predicate binding (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:628` | — |
-| **JM147-vocative-extraclausal** (alias H4) | Vocative and extra-clausal element placement (Prec 6, ADVISORY, INFORM) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:652` | — |
-| **JM160-negation-scope** | Negation-particle scope binding (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:673` | `readers-tanakh/5-machinery/validators/syntax/validate_line_final_tokens.py` |
+| **TNK-JM13-maqqef-group** | Maqqef-group indivisibility (Prec 1, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:140` | `readers-tanakh/5-machinery/validators/syntax/validate_maqqef_integrity.py` |
+| **TNK-JM103-proclitic-stranding** | Proclitic line-final stranding (Prec 1, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:161` | `readers-tanakh/5-machinery/validators/syntax/validate_line_final_tokens.py` |
+| **TNK-JM103e-compound-prep-object** | Compound-preposition object stranding (Prec 1, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:182` | `readers-tanakh/5-machinery/validators/syntax/validate_compound_preposition_object.py` |
+| **TNK-JM129-construct-chain** | Construct-chain integrity (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:204` | `readers-tanakh/5-machinery/validators/colometry/validate_construct_chain.py`<br>`readers-tanakh/5-machinery/validators/colometry/validate_bare_construct_head.py` |
+| **TNK-JM125-verb-object-bond** | Verb–direct-object nucleus bond (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:225` | `readers-tanakh/5-machinery/validators/syntax/validate_verb_object_bond.py` |
+| **TNK-JM125-coordinated-objects** | Coordinated direct-object integrity (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:246` | `readers-tanakh/5-machinery/validators/colometry/validate_coordinated_object.py` |
+| **TNK-JM157-complement-integrity** | Obligatory-complement integrity (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:267` | `readers-tanakh/5-machinery/validators/colometry/validate_complement_integrity.py` |
+| **TNK-JM177-bonded-pair** | Bonded pair hendiadys/merism (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:288` | `readers-tanakh/5-machinery/validators/colometry/validate_bonded_pair.py` |
+| **TNK-JM154-verbless-clause-nucleus** (alias H18.1) | Verbless-clause nucleus integrity (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:309` | `readers-tanakh/5-machinery/validators/colometry/validate_clause_nucleus_split.py` |
+| **TNK-JM121-participial-predicate** (alias H18.2) | Participial-predicate nucleus integrity (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:330` | `readers-tanakh/5-machinery/validators/colometry/validate_clause_nucleus_split.py` |
+| **TNK-JM133-verb-pp-complement** (alias H18.3) | Verb–PP complement bond (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:351` | `readers-tanakh/5-machinery/validators/colometry/validate_clause_nucleus_split.py` |
+| **TNK-JM155-discourse-particle** | Bare discourse-particle indivisibility (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:372` | `readers-tanakh/5-machinery/validators/colometry/validate_bare_discourse_particle.py` |
+| **TNK-JM161-interrogative-particle** | Bare interrogative-particle indivisibility (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:393` | `readers-tanakh/5-machinery/validators/colometry/validate_interrogative_clause.py` |
+| **TNK-JM156-casus-pendens** | Casus pendens own-line (Prec 3, HARD, SPLIT) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:414` | `readers-tanakh/5-machinery/validators/colometry/validate_clause_nucleus_split.py` |
+| **TNK-JM-oath-formula** | Oath-formula integrity (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:435` | — |
+| **TNK-JM-cross-verse-continuity** | Cross-verse grammatical-unit continuity (Prec 4, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:456` | — |
+| **TNK-JM-wayehi-fef-protasis** | Wayehi-FEF protasis integrity (Prec 4, HARD, BIND/SPLIT) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:481` | — |
+| **TNK-JM158-restrictive-relative** | Restrictive relative-clause binding (Prec 5, ADVISORY, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:502` | `validate_restrictive_relative_binding.py (not on disk) (PROPOSED)` |
+| **TNK-JM158-nonrestrictive-relative** | Non-restrictive relative-clause licensing (Prec 7, ADVISORY, INFORM) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:523` | — |
+| **TNK-JM168-purpose-clause** | Purpose-clause infinitive binding (Prec 5, ADVISORY, JUDGMENT-REQUIRED) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:544` | `validate_purpose_clause_binding.py (not on disk) (PROPOSED)` |
+| **TNK-JM159e-conditional-protasis** | Conditional protasis–apodosis integrity (Prec 5, ADVISORY, JUDGMENT-REQUIRED) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:565` | `validate_conditional_protasis_apodosis.py (not on disk) (PROPOSED)` |
+| **TNK-JM174-gapped-verb** | Gapped finite verb in parallel bicolon (Prec 6, ADVISORY, INFORM) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:586` | `validate_gapped_verb_parallel.py (not on disk) (PROPOSED)` |
+| **TNK-JM157-ki-recitativum** | כִּי recitativum vs. causal disambiguation (Prec 5, ADVISORY, JUDGMENT-REQUIRED) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:607` | `readers-tanakh/5-machinery/validators/colometry/validate_causal_ki.py` |
+| **TNK-JM123-inf-abs-predicate** | Infinitive absolute as predicate binding (Prec 3, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:628` | — |
+| **TNK-JM147-vocative-extraclausal** (alias H4) | Vocative and extra-clausal element placement (Prec 6, ADVISORY, INFORM) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:652` | — |
+| **TNK-JM160-negation-scope** | Negation-particle scope binding (Prec 2, HARD, BIND) | `readers-tanakh/1-method/canon/constraint_catalog_v1.md:673` | `readers-tanakh/5-machinery/validators/syntax/validate_line_final_tokens.py` |
 
 ## Validators naming a rule with no definition heading (0)
 

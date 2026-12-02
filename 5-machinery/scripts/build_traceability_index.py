@@ -57,7 +57,7 @@ GROUNDING = os.path.join(os.path.dirname(os.path.dirname(
 # interesting rows, not the least -- a JM prefix with no Joüon section is
 # exactly the shape of a constraint that looks cited and is not. One of the
 # three cites only our own canon.
-ENTRY = re.compile(r"^### ((?:JM|SJ|M|H)\d*[a-z]?-[a-z0-9-]+)", re.M)
+ENTRY = re.compile(r"^### (?:TNK-)?((?:JM|SJ|M|H)\d*[a-z]?-[a-z0-9-]+)", re.M)
 SOURCE = re.compile(r"^\s*-?\s*\*\*Source\*\*:\s*(.+)$", re.M)
 
 # Tokens too generic to carry a match on their own. Without this, "clause"
@@ -215,7 +215,7 @@ def main() -> int:
         # can never resolve — it emitted 26 broken pointers on 2026-08-11 and
         # the checker caught every one. A code span says "identifier" without
         # promising a target.
-        print(f"| `{cid}` | {src or '**— none —**'} | {v} | {g} |")
+        print(f"| `TNK-{cid}` | {src or '**— none —**'} | {v} | {g} |")
 
     # A judged row carrying the five protocol fields is a CHECKED citation; a
     # judged row without them is an opinion. The distinction is the whole point,
@@ -227,7 +227,7 @@ def main() -> int:
         print("Each entry below was judged only after opening the receipt. "
               "Quote is verbatim; page is as printed in the source, not the PDF page.\n")
         for cid, c in verified:
-            print(f"### {cid} — `{c['grounding']}`\n")
+            print(f"### TNK-{cid} — `{c['grounding']}`\n")
             print(f"> {c['quote']}\n")
             print(f"- **Page**: {c.get('page','?')}")
             print(f"- **Edition**: {c.get('edition','— not recorded —')}")

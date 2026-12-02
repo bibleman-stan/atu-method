@@ -119,13 +119,13 @@ produces five discrepancies.
 
 | Constraint | Cited as | §  actually covers | Probable correct § |
 |---|---|---|---|
-| `JM-oath-formula` | Joüon §147 "oaths and adjurations" | **Pronominal substitutions** | **§165** Clause of curse and oath |
-| `JM147-vocative-extraclausal` | Joüon §147 "vocative and extra-clausal elements" | **Pronominal substitutions** | **§137g** Vocative |
-| `JM103-proclitic-stranding` | §137 "conjunction waw" | **Determination / the article** | **§104** Conjunction |
-| `JM174-gapped-verb` | Joüon §174 "gapping" | **Comparative clause** | **§125x** "Omission of the object from a second verb" |
-| `JM159e-conditional-protasis` | Joüon §159e | **§159 = Circumstantial clause** | **§167** Conditional clause |
+| `TNK-JM-oath-formula` | Joüon §147 "oaths and adjurations" | **Pronominal substitutions** | **§165** Clause of curse and oath |
+| `TNK-JM147-vocative-extraclausal` | Joüon §147 "vocative and extra-clausal elements" | **Pronominal substitutions** | **§137g** Vocative |
+| `TNK-JM103-proclitic-stranding` | §137 "conjunction waw" | **Determination / the article** | **§104** Conjunction |
+| `TNK-JM174-gapped-verb` | Joüon §174 "gapping" | **Comparative clause** | **§125x** "Omission of the object from a second verb" |
+| `TNK-JM159e-conditional-protasis` | Joüon §159e | **§159 = Circumstantial clause** | **§167** Conditional clause |
 
-Note `JM-oath-formula` and `JM165` both appear: the catalog already cites §165
+Note `TNK-JM-oath-formula` and `TNK-JM165` both appear: the catalog already cites §165
 correctly elsewhere, so §147 there is a transcription slip rather than a
 misunderstanding.
 

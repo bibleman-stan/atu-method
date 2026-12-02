@@ -58,13 +58,13 @@ ID = r"§?(?:[A-Z]{2,4}-)?[A-Z]{1,2}\d{1,3}[a-z]?(?:-[A-Za-z]+(?:-\d+)?)?(?:\.\d
 HEADING = re.compile(
     r"^(?P<h>#{2,4})\s+(?:\d+(?:\.\d+)*[a-z]?\s+)?\**(?P<id>" + ID + r")\**"
     r"\s*(?:[—–:]|-\s|$)\s*(?P<title>.*?)\s*$")
-JM_HEADING = re.compile(r"^#{2,4}\s+(?P<id>JM\d+[a-z]?-[a-z0-9-]+)\s*$")
+JM_HEADING = re.compile(r"^#{2,4}\s+(?P<id>(?:TNK-)?JM(?:\d+[a-z]?)?-[a-z0-9-]+)\s*$")
 # A rule-registry table row (readers-gnt canon: "| R2 | Never dangle a conjunction | Layer 1 | ..."):
 # the ID alone in the first cell, a title in the second.
 REGISTRY_ROW = re.compile(
     r"^\|\s*\**(?P<id>R\d{1,2}[a-z]?(?:-[A-Za-z]+(?:-\d+)?)?|M\d-[A-Za-z]+-\d)\**\s*\|"
     r"\s*\**(?P<title>[A-Za-z(][^|]*?)\**\s*\|")
-JM_BULLET = re.compile(r"^- \*\*(?P<id>JM\d+[a-z]?-[a-z0-9-]+)\*\*\s*[—–-]\s*(?P<title>.+)$")
+JM_BULLET = re.compile(r"^- \*\*(?P<id>(?:TNK-)?JM(?:\d+[a-z]?)?-[a-z0-9-]+)\*\*\s*[—–-]\s*(?P<title>.+)$")
 FENCE = re.compile(r"^\s*(```|~~~)")
 STATUS_WORDS = re.compile(r"SUBSUMED|RETIRED|RETRACTED|SUPERSEDED|DEPRECATED", re.I)
 VALIDATOR_ID = re.compile(r"(?:check|validate)_(?P<id>m\d_[a-z]+_\d|[rbh]\d{1,2}[a-z]?)(?=_|\.py$)")
@@ -91,7 +91,9 @@ def parse(lines):
 
 
 # Tanakh constraint sub-files: "| JM154-verbless-clause-nucleus | validate_x.py (H18.1) | ..."
-TABLE_ROW = re.compile(r"^\|\s*(?P<key>JM\d+[a-z]?(?:-[a-z-]+)?)\s*\|\s*(?P<cell>[^|]*)\|")
+TABLE_ROW = re.compile(r"^\|\s*(?P<key>(?:TNK-)?JM\d+[a-z]?(?:-[a-z-]+)?)\s*\|\s*(?P<cell>[^|]*)\|")
+# m77 corpus prefixes; a query may give the bare ID or the prefixed one
+CORPUS_PREFIX = re.compile(r"^(?:BOFM|GNT|TNK|HEB|GRK|LXX)-", re.I)
 PY = re.compile(r"\b\w+\.py\b")
 ALIAS = re.compile(r"\((?P<alias>H\d+(?:\.\d+)?)\)")
 
@@ -125,9 +127,15 @@ def calibrate():
         "### §G1 — Causal ὅτι",
         "- **JM125-verb-object-bond** — Verb–direct-object nucleus bond (Prec 2, HARD, BIND)",
         "### JM13-maqqef-group",
+        "### TNK-JM154-verbless-clause-nucleus",                       # m77 prefixed forms
+        "- **TNK-JM103e-compound-prep-object** — Compound-preposition object stranding",
+        "### TNK-JM-oath-formula",
+        "### GNT-R11 — Direct Speech Introduction",
     ]
     want = ["R28", "B5", "LXX-B5", "R28-ext", "M4-GNT-1", "R18a-GNT", "G1",
-            "JM125-verb-object-bond", "JM13-maqqef-group"]
+            "JM125-verb-object-bond", "JM13-maqqef-group",
+            "TNK-JM154-verbless-clause-nucleus", "TNK-JM103e-compound-prep-object",
+            "TNK-JM-oath-formula", "GNT-R11"]
     bad = [
         "```", "# R11 — Direct speech introduction (canon §3.6)", "```",  # inside a fence
         "### H1. The 2026-04-30 cascade-on-main-thread anti-pattern",       # numbered list, not a rule
@@ -268,7 +276,11 @@ def vals_for(r, validators):
 
 def query(rid, rules, validators):
     q = rid.lower().lstrip("§")
-    hits = [r for r in rules if r["id"].lower() == q or r["id"].lower().startswith(q + "-")
+
+    def forms(r):
+        i = r["id"].lower()
+        return {i, CORPUS_PREFIX.sub("", i)}
+    hits = [r for r in rules if any(f == q or f.startswith(q + "-") for f in forms(r))
             or q in (a.lower() for a in r["aliases"])]
     for r in hits:
         alias = f"  (alias {', '.join(r['aliases'])})" if r["aliases"] else ""
