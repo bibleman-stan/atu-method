@@ -25,7 +25,5 @@
   "a30": {"status": "amended", "by": "amended by a54 (scope widened to heightened speech spans)"},
   "a33": {"status": "amended", "by": "amended by a52 (word-for-word citations only)"},
   "a40": {"status": "amended", "by": "amended by m80 and m81 (seven conditions; gold gate replaced)"},
-  "a41": {"status": "amended", "by": "amended by w21, then w37 (length's role)"},
-  "w7": {"status": "amended", "by": "amended by w37 (D4 in every register, against w7's narrative-summation exclusion)", "note": "silent: w37 does not name w7; atu-nlp-wiki boundary-decision-matrix.md:161 and :171 still rest on w7"},
-  "w20": {"status": "amended", "by": "amended by w37 (over-span threshold 1); m88 keeps under-span joins"}
+  "a41": {"status": "amended", "by": "amended by w21, then w37 (length's role)"}
 }
