@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 147, amended 30, overtaken 7, superseded 3, retired 2, merged 2, reversed 1, obsolete 1, withdrawn 1; total 194.
+Counts: in force 148, amended 30, overtaken 7, superseded 3, retired 2, merged 2, reversed 1, obsolete 1, withdrawn 1; total 195.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -197,11 +197,12 @@ Counts: in force 147, amended 30, overtaken 7, superseded 3, retired 2, merged 2
 | 184 | 2026-12-02 | **a64** (readers-bofm) | (a): repair the parse's broken structure, measured in scratch first . Malformed trees and mis-addressed heads from June's lever-2 waves, found by the lever-2 review and … | in force | - |  |
 | 185 | 2026-12-02 | **a65** (readers-bofm) | (c): keep a June sentence merge only where the later piece cannot stand alone on its words - speech after a frame ("saying:"), a clause opening with a subordinator … | in force | - |  |
 | 186 | 2026-12-02 | **a66** (readers-bofm) | (a): the parse follows UD's convention for a series - a series hangs on its first member; June's "flat sibling" relabels return to UD, and the line rules read the chain … | in force | - |  |
-| 187 | 2026-12-02 | **w37** (atu-nlp-wiki) | Ruled (b): adopt the size-first architecture in principle; nothing is published until a simulation has been judged. (1) Size sets the pressure in two bands: oral … | in force | - | superseded w36; amended w21 |
-| 188 | 2026-12-02 | **w38** (atu-nlp-wiki) | Merged into w37, not ruled. Opened the same day (register: may a narrator's own prophecy count as heightened?). Stan: "you're swatting individual mosquitoes when i'm … | merged | - |  |
-| 189 | 2026-12-02 | **w39** (atu-nlp-wiki) | Merged into w37, not ruled. Opened the same day (may the guard read through an interruption?). Folded into w37's veto list: an interrupted clause resumes legally after … | merged | - |  |
-| 190 | 2026-12-02 | **w40** (atu-nlp-wiki) | Ruled: "for now, i envision our primary target audience as children/non-native english readers; we can modify that subsequently, but for this initial effort, that's what … | in force | applied |  |
-| 191 | 2026-12-02 | **w41** (atu-nlp-wiki) | Ruled: Stan supplied the venue: "Sanders, T. J. M. (2005). Coherence, Causality and Cognitive Complexity in Discourse. In Proceedings of SEM-05." Claude identified … | in force | - |  |
-| 192 | 2026-12-02 | **w43** (atu-nlp-wiki) | Ruled (c): "let's do c; these are dynamic and should be updated as part of ingests/audits/lints/etc. well-structured and inter-connected pages are the whole point and … | in force | - |  |
-| 193 | 2026-12-02 | **w44** (atu-nlp-wiki) | Ruled: CLAUDE.md § Front door is replaced by § Front door, catalog and routes (three surfaces, three jobs). § Structure gains the catalog and route files. § Session … | in force | - |  |
-| 194 | 2026-12-02 | **w46** (atu-nlp-wiki) | Ruled (a′): "w46: a′". Only rules the audit grades GRAMMAR stay hard bars in §2.1: pro-drop and verbless closure, gapping restoration, a verb with its required … | in force | - |  |
+| 187 | 2026-12-02 | **a67** (readers-bofm) | Decided through atu-nlp-wiki w46 (a′) . A coordinated verb that shares its subject and carries its own new idea ("and said unto them: Be comforted", Alma 17:10) is a … | in force | applied |  |
+| 188 | 2026-12-02 | **w37** (atu-nlp-wiki) | Ruled (b): adopt the size-first architecture in principle; nothing is published until a simulation has been judged. (1) Size sets the pressure in two bands: oral … | in force | - | superseded w36; amended w21 |
+| 189 | 2026-12-02 | **w38** (atu-nlp-wiki) | Merged into w37, not ruled. Opened the same day (register: may a narrator's own prophecy count as heightened?). Stan: "you're swatting individual mosquitoes when i'm … | merged | - |  |
+| 190 | 2026-12-02 | **w39** (atu-nlp-wiki) | Merged into w37, not ruled. Opened the same day (may the guard read through an interruption?). Folded into w37's veto list: an interrupted clause resumes legally after … | merged | - |  |
+| 191 | 2026-12-02 | **w40** (atu-nlp-wiki) | Ruled: "for now, i envision our primary target audience as children/non-native english readers; we can modify that subsequently, but for this initial effort, that's what … | in force | applied |  |
+| 192 | 2026-12-02 | **w41** (atu-nlp-wiki) | Ruled: Stan supplied the venue: "Sanders, T. J. M. (2005). Coherence, Causality and Cognitive Complexity in Discourse. In Proceedings of SEM-05." Claude identified … | in force | - |  |
+| 193 | 2026-12-02 | **w43** (atu-nlp-wiki) | Ruled (c): "let's do c; these are dynamic and should be updated as part of ingests/audits/lints/etc. well-structured and inter-connected pages are the whole point and … | in force | - |  |
+| 194 | 2026-12-02 | **w44** (atu-nlp-wiki) | Ruled: CLAUDE.md § Front door is replaced by § Front door, catalog and routes (three surfaces, three jobs). § Structure gains the catalog and route files. § Session … | in force | - |  |
+| 195 | 2026-12-02 | **w46** (atu-nlp-wiki) | Ruled (a′): "w46: a′". Only rules the audit grades GRAMMAR stay hard bars in §2.1: pro-drop and verbless closure, gapping restoration, a verb with its required … | in force | - |  |
