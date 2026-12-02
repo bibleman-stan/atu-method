@@ -60,6 +60,21 @@ Re-running `pipeline_scale.py` unchanged reproduces the live rate exactly (5,153
 
 The fix is real but partial. Psalms and Jeremiah do not improve: their problems are numbering and order, since no MT↔LXX numbering table exists (README :207). Even fixed, projection is about six times worse than gold syntax on the same books. The rest comes from counting rather than matching words, and from taking a CATSS line's clause from its first MT word.
 
+## What shipped (m85, readers-lxx e089e63, live 2026-12-02)
+
+Psalms came in last: Ps 1 was acceptable with defects, Ps 50 POOR. The fix was then re-read on all five samples. For the Hebrew side, the filter had to keep Michigan-Claremont consonants such as `$`, `#`, `(` and `)`: `)$` "fire" is a word.
+
+| Sample | Fixed vs live |
+|---|---|
+| Exodus 14 | better: 28 vs ~57 lines flagged on one reader's criteria; no new over-merge, one mild merge (14:13) |
+| 2 Kings 5 | better: 59 vs ~68; no regression |
+| Daniel 3:24–90 | same or marginally better |
+| Psalm 1 | identical |
+| Psalm 50 | **worse**: 84% vs 73% flagged; new two-clause lines in 50:6, 50:11, 50:13, 50:17, 50:20 |
+| Jeremiah 38 | **worse**: about a dozen verses regress |
+
+So the fix shipped only to the 22 books whose rate dropped by more than 0.2 points. Psalms, Jeremiah, Proverbs and Daniel (numbering-divergent), Ezra, Lamentations, Jonah and Micah (rate rose) and seven unchanged books stay as deployed on 2026-05-30. Every projected book now opens with a note that its breaks are a rough projection. The live site was fetched: the new cache version, the note on Exodus and not on Genesis, and Exod 14:15 now `εἶπεν δὲ κύριος πρὸς Μωυσῆν / τί βοᾷς πρός με / λάλησον τοῖς υἱοῖς Ισραηλ / καὶ ἀναζευξάτωσαν`.
+
 ## What this does not settle
 
 The rate is a detector, not a verdict: a line ending on καί is sometimes a style choice. The verdicts above are from reading. LXX clause syntax is a **parked** route (atu-settled-routes), so this finding does not reopen it.

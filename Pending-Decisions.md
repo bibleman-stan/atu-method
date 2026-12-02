@@ -25,10 +25,6 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ## Open
 
-### m60 — [2026-08-09] Build a shared template layer for the reader sites?
-Recommended in the August web-design audit (records/audit-web-design.md:539: Jinja2 templates in atu_method/app, rendered per repo by a small build script); never ruled. No app/ package and no Jinja exist today. **Measured 2026-12-02** (index.html, non-blank lines; share = lines also found in the other file): GNT, LXX and Vulgate are 90–96% the same as each other, and Tanakh is 85% the same as them. BoFM shares only ~30% with any of them, and rev-reader 10–19%. Sizes are 3,155–5,126 lines, not five ~5,000-line files as this entry first said. index.html commits since 2026-08-09: BoFM 4, Tanakh 1, GNT 1, LXX 0, Vulgate 0; since 2026-05-01: Tanakh 16, BoFM 15, GNT 11, LXX 4, Vulgate 4. Stan (2026-12-02): *"it's really 'take a little time now to save a lot of time later,' no?"*
-**Recommendation:** Yes, for the near-copy family; not for BoFM or rev-reader. Template GNT, LXX and Vulgate first (one base plus a per-corpus config), gated on rendering each live index.html unchanged; then fold in Tanakh. **Why:** across three files that are ~93% one file, a template is small work and stops silent drift (a fix landing in one copy only). The August "wrong abstraction" caution fits BoFM's 30%, not these. **Cons:** UI change is slow right now (2 commits across the four since August), so the time saved comes only when site work resumes; Tanakh's extra 15% may be corpus-specific and need per-corpus blocks.
-
 ### m66 — [2026-04-18] Where to publish a paper on the visual morphology method? (readers-gnt-morph)
 Stan 2026-04-18 asked about "some SLA journal"; Claude suggested SBL, JOSS, TCL or a digital-humanities venue, METHOD.md first. No METHOD.md exists yet (readers-gnt-morph).
 **Deferred** by Stan 2026-12-02 (*"m66 - defer that for a month"*): revisit on or after 2027-01-02.
@@ -41,10 +37,6 @@ Accessibility finding (readers-gnt-morph/FINDINGS-2026-06-06.md:68): case and ge
 ### m72 — [2026-06-06] How much to invest in the morphology gloss validator? (readers-gnt-morph)
 FINDINGS-2026-06-06.md:71 (readers-gnt-morph): the ANTI_PATTERNS whitelist holds about 17 strings and the test set covers 1.9%; expanding it is open-ended.
 **Recommendation:** Minimal: grow it only from gloss errors that readers or reviewers actually report. **Why:** Reader-facing work (accessibility, the deeper reviewer passes) buys more per hour. **Cons:** Systematic gloss errors stay hidden until someone notices one.
-
-### m73 — [2026-06-06] Morphology build gate: should a failing chapter block the write or only warn? (readers-gnt-morph)
-FINDINGS-2026-06-06.md:74 (readers-gnt-morph): nothing runs validate_chapter automatically; wiring it into bulk_generate / sync_senselines is mechanical, the failure policy is the choice. Still unwired.
-**Recommendation:** Block, with a dated per-chapter waiver list. **Why:** A warning in a bulk run goes unread; the health run already uses dated waivers (m21). **Cons:** A false positive stops a bulk build until it is waived.
 
 ### m74 — [2026-08-11] Give rev-reader a GitHub remote? (rev-reader)
 rev-reader has 3 local commits and no remote (checked 2026-12-01); it is a two-verse proof of concept (rev-reader/CLAUDE.md:9), so a disk failure loses it.
