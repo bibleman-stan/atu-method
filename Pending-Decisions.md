@@ -14,7 +14,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **No decision hides** (Stan, 2026-12-01, for every repo: *"no decisions hide; everything is documented/metnioned in pending decisions until they're closed"*). **This file is the ONLY home of a question waiting on Stan.** **A proposal is a decision in draft** (Stan, 2026-12-01: *"proposals are really just decisions as well, right, so there should be no proposals floating out there w/o an entry in pending decisions; that ensures there's a single point of entry/exit on the human's decisions"*): every `4-process/proposal-*.md` names its ID on a `**Decision:**` line; the ID is entered here when the proposal is written and leaves for the Decision-Log when ruled. Any further question a proposal raises gets its own ID here in the same commit. **A theory question — grounding, what counts as evidence, how success is measured — is not queued here: it is ruled in atu-nlp-wiki (w-IDs), and this file carries only how atu-method implements and rolls it out (m51).** `5-machinery/scripts/health_ci.py` fails any proposal whose ID is in neither file. (`4-process/records/` holds superseded proposals as history and is out of scope.) Work already decided but waiting on an audit or measurement lives on the board, one item per gate. A proposal's status line points to the Decision-Log row and the board item; it never carries status of its own. (Stan, 2026-12-01: *"do you think it's a good idea or bad one to hide things in proposals multiple places instead of keeping a pending decisions ONE place"*.)
 - **IDs are unique across all of Stan's repos** (Stan, 2026-12-01: *"decisions should get permanent unique IDS (UID)"*): the letter names the repo and is registered once — **m** atu-method, **a** readers-bofm, **w** atu-nlp-wiki, **t** meta-wiki, **y** lyt-theme-fork (it held `l` briefly on 2026-12-01; `l` is retired, as it reads like `1`), **u** turkish-tools — the registry is the decision-ID registry in meta-wiki's admin folder; a letter is taken only once listed there. The other readers (tanakh, gnt, gnt-morph, lxx, vulgate, rev-reader) keep no decision log of their own; their decisions are queued here as m-IDs. A new repo takes an unused letter there before its first ID. Cite across repos by the bare ID (m51, a41, w21). `5-machinery/scripts/health_ci.py` fails a reused ID or a stale next-ID counter.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m91**).
+  (next: **m95**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -22,6 +22,15 @@ decisions w/o ambiguity"* and *"pending-decisions doesn't get a 'resolved' secti
 this is a decisions document; the resolved should be in a log somewhere."*
 
 ---
+
+## Decided under Stan's delegation (2026-12-02) — standing unless Stan overrules by ID
+
+Stan: *"Make the correct decisions on anything open on your side (including m90) in light of that objective, record them in Pending-Decisions.md, and proceed."* The objective is finer splits in Mosiah 18, consistent with the wiki's rulings. These decisions are made and logged; they are listed here so each can be overruled by its ID. The full text is in the Decision-Log.
+- **m91**: the framework §2 / §2.1 rewrite goes ahead now, tested on Mosiah 18. This lifts m86's wait on the whole a59 sheet. Nothing is published until the simulation is judged (w37).
+- **m92**: the oral-band calibration is fitted to Stan's own lines first. A clause seam past about 6 words is taken unless a ratified join-default or a grammar bar holds (m87). Where that leaves the numbers free, the finer setting is taken.
+- **m93**: m40's subject bar stays a bar between pairs and bare members. It is a weight at an apposition, at a describing relative (w47) and in a series of three or more (w48).
+- **m94**: w47 and w48 are adopted, except w47's comma cue, which collides with the punctuation ruling. That cue goes back to the wiki.
+- **m90**: already closed by Stan's ruling of w46 (a′) (commit ffcd661). It is not reopened, since backward containment can only remove breaks. Its reach is fitted to m92's target.
 
 ## Open
 

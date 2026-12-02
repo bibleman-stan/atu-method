@@ -30,11 +30,19 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
 
 ### §2.1 The bidirectional test (the guard)
 
-> **Status of each rule below, per Stan's ruling of atu-nlp-wiki w46 (a′)** (2026-12-02, *"w46: a′"*; grounded in `atu-nlp-wiki/wiki/guard-grounding-audit.md`). The text below is unchanged until the rewrite that comes with m86's, after readers-bofm's a59 simulation sheet. Until then, read each rule with this status:
+> **Status of each rule below, per Stan's ruling of atu-nlp-wiki w46 (a′)** (2026-12-02, *"w46: a′"*; grounded in `atu-nlp-wiki/wiki/guard-grounding-audit.md`). The text below is unchanged until the rewrite that comes with m86's, now under way and tested on Mosiah 18 (m91). Until then, read each rule with this status:
 > - **Hard bars (GRAMMAR):** pro-drop and verbless closure; gapping restoration; a verb with its required complement; a restrictive relative with its head; the backshift definitions; deixis to the speech situation.
 > - **Weights in the matrix (TENDENCY), not bars:** reason clauses breaking; one main clause per line (m37 (e)); m40's heavy parallel members; a coordinated verb with its own new idea (readers-bofm a67); the appositive subject (a63); the rhetorical-period member (m84).
 > - **Rulings tagged `[ours]`, tested in the a59 simulation:** m1's subject-and-modal restoration; m39's same-event test (narrowed to lexicalized or given pairs); m40's subject bar; the N=3+ cliff; the remnant definition; m38; the parse-substrate equivalence; un-backshifted anchoring.
 > - **Exception:** backward containment stays a guard (m86), tagged `[ours]`, with its reach tuned in the simulation (m90).
+> - **Since w46** (2026-12-02, decided under Stan's delegation for finer Mosiah 18 splits; m93, m94):
+>   - **Relatives and participles on a noun (atu-nlp-wiki w47).** Grammar's own cues decide whether a relative *describes*, which makes a seam, or *defines*, which makes the restrictive-relative bar.
+>     - It describes when its head is a name or is otherwise unique, with no *that* / *those* / *such* ahead, or when it is a perfective participle on a noun (Mosiah 18:4 "the land / having been infested", which settles class 1's nested-aside doubt there).
+>     - It defines when it is a *that* or zero relative, a *when* / *where* relative, or on a head led by *that* / *those* / *such*.
+>     - Cases the cues leave open → v3/v4.
+>     - w47's third cue, a comma in the edition, is **not** adopted, since punctuation has zero force (below; m94).
+>   - **Series (w48, `[ours]`).** Once a series of three or more is broken, every member is weighted to break alike.
+>   - **m40's subject bar (m93).** It holds between two coordinated members and before a bare member inside a subject. At an apposition, a describing relative or between members of a series of three or more, it is the w46 weight.
 
 A line passes the bidirectional test if and only if BOTH:
 

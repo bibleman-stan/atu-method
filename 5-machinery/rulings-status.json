@@ -115,6 +115,10 @@
   },
   "m40": {
     "status": "amended",
-    "by": "amended by w46 (a′): heavy parallel members become a weight; the subject bar is tagged [ours] and tested in the a59 simulation"
+    "by": "amended by w46 (a′): heavy parallel members become a weight; the subject bar is tagged [ours] and tested in the a59 simulation; narrowed by m93: a weight at an apposition, a describing relative (w47) or a series of three or more (w48)"
+  },
+  "m86": {
+    "status": "amended",
+    "by": "amended by m91: its gate (no §2 / §2.1 edit before the a59 sheet) lifted; the rewrite proceeds, tested on Mosiah 18"
   }
 }
