@@ -4,7 +4,7 @@ Rulings and machinery a reader repo built for its own corpus that may matter to 
 
 ## 2026-12-01 — from readers-bofm
 
-**a40 — descriptive participial asides** (proposed, not built; `readers-bofm@564ff7e`). Mosiah 18:4 / 18:5 / 18:12. **Status:** 18:5 and 18:12 are R21 participial absolutes already required on their own line (an R21 implementation gap, no ruling needed); 18:4's bare participial describing a just-named noun would be a new cross-corpus §2.1 allowance → **m45** ratified 2026-12-01 as recommended (reduced non-restrictive relative, five conditions); enters canon after its §7.3 audit + Greek/Hebrew check; flag-built and gold-measured only until then.
+**a40 — descriptive participial asides** (proposed, not built; `readers-bofm@564ff7e`). Mosiah 18:4 / 18:5 / 18:12. **Status:** 18:5 and 18:12 are BOFM-R21 participial absolutes already required on their own line (a BOFM-R21 implementation gap, no ruling needed); 18:4's bare participial describing a just-named noun would be a new cross-corpus §2.1 allowance → **m45** ratified 2026-12-01 as recommended (reduced non-restrictive relative, five conditions); enters canon after its §7.3 audit + Greek/Hebrew check; flag-built and gold-measured only until then.
 
 ## 2026-11-30 — from readers-bofm
 

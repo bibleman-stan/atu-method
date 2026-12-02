@@ -77,7 +77,7 @@ Concretely: for each of the ~503 candidate over-merges, apply the §2.1/§2.2 bi
 - The filter's judge is the same instrument whose calibration is in question. Mitigation is that it adjudicates *English* against a *Hebrew-derived* candidate — two different bases — but this is genuinely weaker than an independent judge, and the residual should be sampled by Stan.
 - ~503 candidates is real adjudication cost, and dispatched agents have been wrong before.
 - The 2 Nephi 19 hole means coverage is not what the file names claim; a coverage report is a prerequisite, not an afterthought.
-- Success creates a methodology fork Stan already flagged and held: whether BoFM poetic quotations inherit Hebrew-anchored colometry, which the ~44 structural divergences (R5/R10/R17/R19 in poetry contexts) would force to a decision. **That ratification is his, not mine.**
+- Success creates a methodology fork Stan already flagged and held: whether BoFM poetic quotations inherit Hebrew-anchored colometry, which the ~44 structural divergences (BOFM-R5/BOFM-R10/BOFM-R17/BOFM-R19 in poetry contexts) would force to a decision. **That ratification is his, not mine.**
 
 ---
 

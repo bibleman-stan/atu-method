@@ -50,7 +50,7 @@ for the full statement + future-paper framing.
 - Speech-act announcement / J3 (quotative frame stands as own ATU): `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` paragraph 4
 - Punctuation-not-a-signal: `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` final paragraph
 - Versification-not-a-signal: `[framework.md §3](<framework.md#§3 Architecture — mechanical-first>)` cross-verse continuity (a v4 editorial rule)
-- Authorial asymmetry (§1.13 old): per-corpus — `BoFM canon §1` Tier 0 + `GNT canon §3.7` R28
+- Authorial asymmetry (§1.13 old): per-corpus — `BoFM canon §1` Tier 0 + `GNT canon §3.7` GNT-R28
 - Parallel-List Uniformity (§1.12 old): per-corpus — `BoFM canon §1` Tier 0 (Moroni 10:8-17 canonical case)
 - Categories A/B/C: `[framework.md §7.0](<framework.md#§7.0 Categories A / B / C>)`
 
@@ -234,7 +234,7 @@ doesn't fire. The default is the one framework §2 sets (a licensed, guarded bre
 
 **Closed-list integrity note.** The historical "four merge-overrides" preserves M1 and M4 here. M2
 (verb-object clause-nucleus bond) is at `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` paragraph 4 — per-corpus rules
-implementing complement integrity (BoFM R17, GNT R8, Tanakh H7) cite `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` as their
+implementing complement integrity (BOFM-R17, GNT-R8, Tanakh H7) cite `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` as their
 universal anchor. M3 (bare-governor indivisibility) was retired 2026-06-06; the general
 bare-governor case is subsumed by `[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)`'s bidirectional test. Per-corpus citers
 referring to "M3" must update — see [[canon-index.md]].
@@ -321,8 +321,8 @@ ONLY when splitting would produce true atomic-thought failure under `[framework.
 that pass via a structural justification's cognitive prong are not merge-override fragments; the
 structural justification wins.
 
-**Per-corpus instantiations.** BoFM M4-BoFM-1 (Subject-Orphan Predicate Completion) in
-`atu-method/2-evidence/scholarship/bofm/M4-BoFM-1.md` + BoFM canon §5; GNT M4-GNT-1 (Subject-Orphan Predicate
+**Per-corpus instantiations.** BOFM-M4-1 (Subject-Orphan Predicate Completion) in
+`atu-method/2-evidence/scholarship/bofm/M4-BoFM-1.md` + BoFM canon §5; GNT-M4-1 (Subject-Orphan Predicate
 Completion) in `atu-method/2-evidence/scholarship/gnt/M4-GNT-1.md` + GNT canon §3.18.
 
 ---
@@ -336,7 +336,7 @@ rule they check first within a step.
 
 **Step 0 — Input filter.** Punctuation is never a break signal (`[framework.md §2.1](<framework.md#§2.1 The bidirectional test (the guard)>)` final
 paragraph). Versification is never a break signal (`[framework.md §3](<framework.md#§3 Architecture — mechanical-first>)`, cross-verse continuity). Per-corpus authorial
-asymmetry rules (BoFM canon §1 Tier 0; GNT canon §3.7 R28) govern batch-sweep discipline — they
+asymmetry rules (BoFM canon §1 Tier 0; GNT canon §3.7 GNT-R28) govern batch-sweep discipline — they
 filter what counts as a candidate signal *before* generative evaluation begins. None operate within
 the per-location procedure; they operate upstream of it.
 

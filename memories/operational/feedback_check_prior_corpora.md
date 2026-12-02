@@ -22,7 +22,7 @@ Before treating a problem in a new corpus (GNT, LXX, Vulgate, BoM) as novel, ASK
 **The proven wheel (Tanakh → GNT → BoFM, mechanical-first):**
 0. **v0** = source versification / display text.
 1. **v1** = treebank/UD clause-atoms (BHSA · sblgnt-lowfat · own stanza UD-parse, CACHED). Clause-atoms keyed off clause-head deprels; **surface-order emit** so rendered text == source word order.
-2. **v2** = the language's binding-rule catalog (Hebrew B1–B14 · Greek R-cat · BoFM R1–R29) applied via clause-head selection + post-passes. Catalogs mirror across languages (convergence — earn it).
+2. **v2** = the language's binding-rule catalog (Hebrew B1–B14 · Greek R-cat · BOFM-R1–BOFM-R29) applied via clause-head selection + post-passes. Catalogs mirror across languages (convergence — earn it).
 3. **MEASURE by canon-conformance** (`run_all` validators), **NOT** by matching hand-edits.
 4. **TIGHTEN the deterministic (Category-A) rules to ~85–90%** by running the validated appliers (build appliers for gaps). The MECHANICAL layer does the bulk; proven live this session: BoFM 1648→1061 violations from 7 appliers, no rebuild.
 5. **v3 (LLM adjudication) / v4 (editorial)** polish ONLY the residual Category-B judgment (synonymy, discourse), **bounded to the flagged classes**.
