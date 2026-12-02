@@ -66,13 +66,14 @@ CHECKERS = {
     "retraction_threshold.py": ["--calibrate"],
     "measure_licensor_share.py": ["--calibrate"],  # ATU-line denominator poles; refuses partial runs  # normaliser + event dedupe + known-bad merge guard
     "health_ci.py": ["--calibrate"],
-    "rule_index.py": ["--calibrate"],      # m61 resolver: heading/registry/table parsing, collision and validator-match poles
+    "rule_index.py": ["--calibrate"],
+    "rulings_list.py": ["--calibrate"],   # master rulings list (Stan 2026-12-02): supersession-link detector poles      # m61 resolver: heading/registry/table parsing, collision and validator-match poles
     "swap_guard.py": "in-run",              # refuses a staged copy that won't compile or fails its self-test; restores the backup
     "check_broken_pointers.py": "in-run",   # reader-pass poles; prints MISCALIBRATED and exits 1
     "verify_pages_site.py": "in-run",       # index.html must be served, asserted every run
     "loop_health.py": "in-run",             # PARTIAL: only check_hooks and check_evidence_pins carry poles; machine-local, not run on GitHub
 }
-CHECKER_NAME = re.compile(r"^(check_|verify_|validate_|detect_|decision_log|sync_vault|loop_health|health_|swap_guard|retraction_threshold|measure_|rule_index)")
+CHECKER_NAME = re.compile(r"^(check_|verify_|validate_|detect_|decision_log|sync_vault|loop_health|health_|swap_guard|retraction_threshold|measure_|rule_index|rulings_list)")
 SITES = [("readers-lxx", "lxx-reader.com"), ("readers-vulgate", "vulgate-reader.com"),
          ("readers-gnt", "gnt-reader.com"), ("readers-tanakh", "tanakh-reader.com"),
          ("readers-bofm", "bomreader.com")]
