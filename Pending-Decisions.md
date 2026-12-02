@@ -14,7 +14,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **No decision hides** (Stan, 2026-12-01, for every repo: *"no decisions hide; everything is documented/metnioned in pending decisions until they're closed"*). **This file is the ONLY home of a question waiting on Stan.** **A proposal is a decision in draft** (Stan, 2026-12-01: *"proposals are really just decisions as well, right, so there should be no proposals floating out there w/o an entry in pending decisions; that ensures there's a single point of entry/exit on the human's decisions"*): every `4-process/proposal-*.md` names its ID on a `**Decision:**` line; the ID is entered here when the proposal is written and leaves for the Decision-Log when ruled. Any further question a proposal raises gets its own ID here in the same commit. **A theory question — grounding, what counts as evidence, how success is measured — is not queued here: it is ruled in atu-nlp-wiki (w-IDs), and this file carries only how atu-method implements and rolls it out (m51).** `5-machinery/scripts/health_ci.py` fails any proposal whose ID is in neither file. (`4-process/records/` holds superseded proposals as history and is out of scope.) Work already decided but waiting on an audit or measurement lives on the board, one item per gate. A proposal's status line points to the Decision-Log row and the board item; it never carries status of its own. (Stan, 2026-12-01: *"do you think it's a good idea or bad one to hide things in proposals multiple places instead of keeping a pending decisions ONE place"*.)
 - **IDs are unique across all of Stan's repos** (Stan, 2026-12-01: *"decisions should get permanent unique IDS (UID)"*): the letter names the repo and is registered once — **m** atu-method, **a** readers-bofm, **w** atu-nlp-wiki, **t** meta-wiki, **l** lyt-theme-fork, **u** turkish-tools — the registry is the decision-ID registry in meta-wiki's admin folder; a letter is taken only once listed there. The other readers (tanakh, gnt, gnt-morph, lxx, vulgate, rev-reader) keep no decision log of their own; their decisions are queued here as m-IDs. A new repo takes an unused letter there before its first ID. Cite across repos by the bare ID (m51, a41, w21). `5-machinery/scripts/health_ci.py` fails a reused ID or a stale next-ID counter.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m90**).
+  (next: **m91**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -41,3 +41,24 @@ FINDINGS-2026-06-06.md:71 (readers-gnt-morph): the ANTI_PATTERNS whitelist holds
 ### m74 — [2026-08-11] Give rev-reader a GitHub remote? (rev-reader)
 rev-reader has 3 local commits and no remote (checked 2026-12-01); it is a two-verse proof of concept (rev-reader/CLAUDE.md:9), so a disk failure loses it.
 **Recommendation:** Yes, a private remote. **Why:** It is the only reader with no off-machine copy, and a private repo costs nothing. **Cons:** One more repo for the health checks and CLAUDE.md upkeep.
+
+### m90 — [2026-12-02] If atu-nlp-wiki w46 (a) is ruled, does backward containment stay a hard ban, as m86 ruled, or become a weight? (cross; follows w46, m86)
+atu-nlp-wiki's guard grounding audit (`atu-nlp-wiki/wiki/guard-grounding-audit.md`, d9008d1; a reviewer and a hostile verifier, both shown) sorts each §2.1 rule by what the sources in `raw/` say. Its theory question is **w46**, which is the wiki's (m51).
+- **GRAMMAR:** pro-drop and verbless closure, gapping, a verb with its required complement, a restrictive relative with its head, backshift.
+- **TENDENCY:** backward containment, reason clauses, one main clause per line, m40's heavy members, a67, a63, m84.
+- **OURS:** m1, m39's same-event test, the one-line reach, m40's subject bar, the N=3+ cliff, the performative bind (partly grounded).
+
+w46 (a) keeps only the GRAMMAR rules as hard bars; TENDENCY rules become weights in the matrix; OURS rules stay as rulings tagged `[ours]` until the simulation tests them.
+
+**The clash:** m86 (2026-12-02) kept "§2.1 item 2 (backward containment) as a guard". Under w46 (a) it becomes a weight. The rest of m86's hard list is safe under (a):
+- complements and restrictive relatives are GRAMMAR;
+- the speech frame and m40's subject bar are OURS, so they stay as rulings (only the label "grammar" changes);
+- correlatives and clefts were not in the audited text.
+
+The citation corrections the audit found are already applied (framework fn 5, fn 9, line 50, the m84 notes, the a63 entry); they do not depend on w46.
+
+**Recommendation:** on w46 (a), keep backward containment a ruling, tagged `[ours]` for its one-line reach, with the audit's TENDENCY grounding cited (Lambrecht p. 108, hedged "in English"; Givón-1995 p. 329). It becomes a weight only if readers-bofm's simulation shows the ban costs lines a reader wants. Then roll w46 out with m86's rewrite, after the a59 sheet: tag the OURS rules, and move the TENDENCY rules to the matrix as weights.
+
+**Why:** you kept the ban in m86 today, and turning it into a weight lets a line open on "these things" two lines from what it refers to whenever other weights outvote it. That is the stranded fragment the guard exists to stop. Keeping it as a ruling is what (a) already does for OURS rules, so it is a narrow exception, not a new kind of rule.
+
+**Cons:** a rule the sources call a tendency is kept as a ban, and the one-line reach is our own number. The sources count clauses: an unstressed pronoun at a mean of 1.0, a stressed one at 2–3 (Givón-1995 p. 329).
