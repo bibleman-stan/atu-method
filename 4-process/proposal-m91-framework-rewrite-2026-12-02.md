@@ -127,6 +127,11 @@
 
 > *Status (m86, m91):* §2.2 is no longer the only licence below the clause, since the seam list licenses those breaks. Its closed Marker Registry is now the closed list of the D5 motivation (§2 step 3). The firewall stays: no analyst overlay, and keys are discrete author lexemes, never inferred parallelism, accentuation or genre. Seams are structural; motivations are closed lists. The a1 verbless amplifier keeps its guard exception under the conditions below.
 
+
+## Punctuation paragraph: one sentence added (m95)
+
+> Appended after "… laundered through the parser.": **The same holds for a v3 reader:** an adjudication that decides a break is made on punctuation-stripped text, and a verdict reached on punctuated text stands only where a stripped rerun agrees (m95).
+
 ## Mosiah 18 against this text (the test passage)
 
 The following were read on readers-bofm's sheet (826ae4c); each is a break the text above licenses, guards and activates:
