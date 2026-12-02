@@ -2,7 +2,9 @@
 
 **Decision:** m91 (Decision-Log): decided by Claude under Stan's delegation, 2026-12-02. It applies m86, m87, m88, m92, m93, m94, m95, m96 and m97, and atu-nlp-wiki w37 (b), w40, w46 (a′), w47, w48, w49 and w50.
 
-**Status:** revision 4. Round 3 (on revision 3's changed sentences): over-merge PASS-WITH-FIXES (blocker R3-B1), atomicity PASS-WITH-FIXES. Revision 4 takes those fixes.
+**Status:** revision 5.
+- **Round 4** (on revision 4's changed sentences): atomicity PASS; over-merge PASS-WITH-FIXES (R4-F1, R4-F2, no blocker). Revision 5 takes those fixes.
+- It also takes wiki w50 as narrowed (atu-nlp-wiki 58368cb): a finite exception clause is a clause seam.
 - **Round 1** of the §7.3 two-lens audit: over-merge PASS-WITH-FIXES, atomicity FAIL. Revision 2 took those fixes.
 - **Round 2**, on the changed sentences: over-merge PASS-WITH-FIXES (blockers R1, R2), atomicity FAIL (blocker R1). Revision 3 takes those fixes.
 
@@ -19,6 +21,8 @@ Every response is listed in "Audit response" at the end. `1-method/framework.md`
   - The length paragraph becomes a size paragraph.
   - One sentence is added to the punctuation paragraph (m95).
   - The correlative bar now covers *so … that* and *such … that* (m86's "correlative pairs"), which the current text licenses. No published line changes: Mosiah 24:10 is already whole.
+  - A w47 defining cue (a head led by *that* / *those* / *such*) now outranks class 1's meaning-based "describes" call. readers-bofm's published lines have no class 1 aside on such a head.
+  - No published line changes automatically under any of this (m41).
   - Status lines head §2.1, its named classes and §2.2.
 - **Unchanged text:** §2's definition paragraph, step 4, the detailed rules of §2.1, the punctuation paragraph's existing text, and §2.2's body. Each is read under the status key at the head of §2.1, and where a status line names a sentence as superseded, the status line governs. Rewording them is later work, one rule at a time.
 - **Not changed:** any reader's engine or published line, and any number. Publication stays gated by w37.
@@ -45,10 +49,10 @@ Every response is listed in "Audit response" at the end. `1-method/framework.md`
 >    - separate an auxiliary or copula from its verb, even across the subject ("did my brother Laman / stir up"), or a bare verb from the auxiliary or modal it shares with the verbs before it (Mosiah 2:21 "may live and move and do"; m37 (c); the grounding audit's "GRAMMAR support");
 >    - separate a verb from a complement it requires. That covers its object, a fronted object excepted (S-d), an obligatory prepositional complement, a clausal object or subject, an open complement (a participle that is a perception verb's predicative complement included: 1 Ne 11:24), a verb chain ("brought to pass"), and a performative or speech frame and a content clause it takes as complement ("I say unto you [that] …", indirect speech). A quotative frame before distinct direct discourse is not barred: the frame stands by the cataphoric carve-out (§2.1 complement-vs-quote; m33). A break between coordinated complements, with the first kept on its head's line, is an S-b seam, not a cut of the head from its complement (class 0's cognition-frame allowance, Alma 33:1; §2.2's parallel subordinator-stacks). The other bars still apply: the noun-phrase bar below, and m97 inside a fronted object. The valency note (§2.1) does not apply to a verb whose object is fronted onto the line before (m96; w49);
 >    - separate an adjective from its complement ("desirous to know");
->    - separate the first term of a correlative from its second (*so many … as*, *better … than*, *so … that*, *such … that*; m86's "correlative pairs"); separate an absolute head (*nothing, none, no man, all, any, every*) from an exception **phrase** (*save*, *except* or *but* + a noun or prepositional phrase), even when it is postponed to the clause's end (w50; Quirk §9.58, "in postmodifying phrases"). An exception used as a disjunct is a seam. An exceptive **clause** with its own finite verb ("save it were his family", 1 Ne 2:4) is held: whether w50 reaches it is with the wiki, and published lines are kept meanwhile in both directions (m41); or end a line on *save*, *except*, *than*, *as*, *if* or *lest*;
+>    - separate the first term of a correlative from its second (*so many … as*, *better … than*, *so … that*, *such … that*; m86's "correlative pairs"); separate an absolute head (*nothing, none, no man, all, any, every*) from an exception **phrase** (*save*, *except* or *but* + a noun or prepositional phrase), even when it is postponed to the clause's end (w50; Quirk §9.58, "in postmodifying phrases"). An exception used as a disjunct is a seam. An exceptive **clause** with its own subject and finite verb ("save it were his family", 1 Ne 2:4) is an adverbial clause of exception and an S-a seam, as an *unless* clause is (w50 as narrowed, atu-nlp-wiki 58368cb; Quirk §15.44 pp.1102–03). The bars on "save it / were" (S-g) and on a line ending on *save* still apply; or end a line on *save*, *except*, *than*, *as*, *if* or *lest*;
 >    - cut a cleft;
 >    - cut a noun phrase inside itself, either a prenominal modifier from its noun ("the plain / and most precious parts") or a member that shares the first member's determiner or postmodifier ("the power, and sufferings, / and death of Christ");
->    - separate a noun or pronoun from a relative, participle or infinitive that defines it, or from a complement clause of the noun ("a covenant / to serve him"), or from a relative or participle that w47's cues leave unclassified. The engine does not split unclassified cases; it lists them for v3/v4 (w47; m86; m41). A participle that meets class 1's conditions (i)–(vii) is classed as describing for this bar (m80). Class 1's conditions add a "describes" call only where w47's cues are silent. A w47 defining cue is never overridden. Outside class 1, the automatic pipeline may add a bind and never releases one. At v3/v4, a reader judging punctuation-stripped text (m95) may class an unclassified relative or participle as describing. Where the corollary's condition holds (neither line carries a constituent of the other's phrase; Gen 22:2), the break is then licensed as S-c, and step 3 decides it (§2.1 restrictive-relative corollary).
+>    - separate a noun or pronoun from a relative, participle or infinitive that defines it, or from a complement clause of the noun ("a covenant / to serve him"), or from a relative or participle that w47's cues leave unclassified. The engine does not split unclassified cases; it lists them for v3/v4 (w47; m86; m41). A participle that meets class 1's conditions (i)–(vii) is classed as describing for this bar (m80). Class 1's conditions add a "describes" call only where w47's cues are silent. A w47 defining cue is never overridden. Outside class 1, the automatic pipeline may add a bind and never releases one. At v3/v4, a reader judging punctuation-stripped text (m95) may class an unclassified relative or participle as describing. Where the corollary's condition holds (neither line carries a constituent of the other's phrase; Gen 22:2), the break is then licensed as S-c and keeps the clause default (step 3; m88; §2.1 restrictive-relative corollary).
 >
 >    The closure tests that are grammar also bar: pro-drop and verbless closure, gapping restoration, the backshift definitions, and deixis to the speech situation.
 >
@@ -67,7 +71,8 @@ Every response is listed in "Audit response" at the end. `1-method/framework.md`
 >    - a §2.2 registry marker;
 >    - the line of a named class under its own licence (class 0, class 1);
 >    - the whole-turn form of address (m33, m65);
->    - a §2.2 parallel subordinator-stack.
+>    - a §2.2 parallel subordinator-stack;
+>    - a break before a describing or released relative clause with its own finite verb, a clause boundary under the licence before this rewrite (Alma 10:19 "well did Mosiah say, / who was our last king").
 >
 >    Where a line qualifies as S-a, S-a's default governs, whatever lower seam it also is.
 >    - **Motivations** (seam.md):
@@ -135,7 +140,7 @@ Every response is listed in "Audit response" at the end. `1-method/framework.md`
 > - Each class is now the BoFM calibration of a seam: class 0's allowances and class 1 calibrate S-a non-finite and S-c seams; the m84 and a63 candidates calibrate S-b and S-c. The gate (a)–(g) is the protocol for calibrating a sub-clausal seam in a corpus. The conditions below stay in force as those calibrations until each is redrafted.
 > - A break a class licenses today keeps the clause default (§2 step 3).
 > - m96, as this rewrite applies it, narrows class 1 (ii) and (v), and the serial-participial two-member minimum for a participle on the subject: a participle w47 classes as describing may stand inside a subject, weighted, when its head is not a bare pronoun.
-> - A class's conditions bar only the lines its own licence admitted before this rewrite. For a seam-licensed line they are calibration weights. Class 1 (vii) is the exception, and it bars every S-c aside: an aside broken off before it is broken off after it too, unless it ends its sentence, and neither line may carry a constituent of the other's phrase (m80; Ether 2:1).
+> - A class's conditions bar only the lines its own licence admitted before this rewrite. For a seam-licensed line they are calibration weights. Class 1 (vii) is the exception, and it bars every S-c aside as m80 states it: the aside ends its sentence or ends at a licensed, guarded break, whether or not step 3 takes that break, and neither line carries a constituent of the other's phrase (m80; Ether 2:1). Where (vii) fails for an aside the current text breaks off, the case goes to v3/v4, with published lines kept (m41).
 > - The cataphoric carve-out, listed in class 0, is not a calibration. It is the limit of the speech-frame bar (§2 step 2) and stays as stated.
 
 ## §2.2: status line (prefixed to its first paragraph)
@@ -153,6 +158,7 @@ Licensed, guarded and activated by this text:
 - 18:7 "after many days / there were …" (an S-d frame, then S-a);
 - 18:13 "as a testimony …" and "until you are dead …" (S-a);
 - 18:18 "even one priest to every fifty of their number / did he ordain" (S-d, a fronted object; m96, w49);
+- 18:19 "they should teach nothing / save it were the things …" (S-a, a clause of exception; w50 as narrowed);
 - 18:2 "the redemption of the people / which was to be brought to pass": taken at v3. readers-bofm's stripped rerun classes it as describing, with all 4 readers agreeing (00cfb4c; m95);
 - 18:21 "having one faith …" and "having their hearts knit …" (S-a, non-finite);
 - 18:27 "every one according to that which he had" (S-c);
@@ -162,7 +168,7 @@ Barred by this text:
 - 18:2 "the power, and sufferings, / and death of Christ" (a noun phrase cut inside itself). Stan's own line keeps it whole.
 - 18:13 "a covenant / to serve him" (a noun's defining infinitive). The sheet keeps it whole.
 - 18:13 "Helam, / I baptize thee" (a vocative inside a longer turn).
-- 18:19 "teach nothing / save it were …": kept whole, as published. w50 ruled this case barred; whether its bar reaches a finite exceptive clause is back with the wiki (m41).
+- (18:19 "teach nothing / save it were …" is no longer barred: w50, as narrowed, makes a finite exception clause an S-a seam. See the licensed list.)
 - 18:13 "Christ, whom / he has prepared" and 18:19 "the things which / he had taught" (a relative word cannot end a line).
 
 To review (v3/v4):
@@ -170,7 +176,7 @@ To review (v3/v4):
 
 Answered by the wiki (atu-nlp-wiki 9b7b9a8):
 - w49 confirms the fronted object.
-- w50 bars the exceptive and confirms that each line answers the bars as it stands.
+- w50 bars an exception phrase and, as narrowed (58368cb), makes an exception clause a seam. It also confirms that each line answers the bars as it stands.
 
 ## Audit response (revision 1 → 2)
 
@@ -233,3 +239,13 @@ Answered by the wiki (atu-nlp-wiki 9b7b9a8):
 | Atomicity F4: coordinated complements against the noun-phrase bar | Adopted |
 | Atomicity F5: the m96 citation | Adopted ("as this rewrite applies it") |
 | Atomicity N1, N2 | Adopted |
+
+**Round 4 (revision 4 → 5)**
+
+| Finding | Response |
+|---|---|
+| Atomicity: PASS. The engine should detect an exceptive clause from the word, not the parse label | Passed to readers-bofm |
+| Over-merge R4-F1: the new (vii) required the break after an aside to be taken | Adopted: m80's own wording (licensed and guarded), with v3/v4 for an aside the current text breaks off |
+| Over-merge R4-F2: describing finite relatives were left out of the list of breaks kept from today | Adopted: added to step 3's list; the corollary's release keeps the clause default |
+| Over-merge N-1 to N-3 | Adopted ("no published line changes automatically"; w47's precedence listed under What changes). N-2 is superseded: w50 as narrowed makes the exception clause a seam, so nothing is held |
+| Wiki w50 narrowed (58368cb) | Adopted. The roughly 17 published exception-clause breaks stand; 18:19 can split |
