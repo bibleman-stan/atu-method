@@ -2,7 +2,7 @@
 
 **Decision:** m91 (Decision-Log): decided by Claude under Stan's delegation, 2026-12-02. It applies m86, m87, m88, m92, m93, m94, m95, m96 and m97, and atu-nlp-wiki w37 (b), w40, w46 (a′), w47, w48, w49 and w50.
 
-**Status:** revision 5.
+**Status:** revision 5, **APPLIED** to `1-method/framework.md` on 2026-12-02. Final confirm round: over-merge PASS, atomicity PASS. The history below is kept as the audit record.
 - **Round 4** (on revision 4's changed sentences): atomicity PASS; over-merge PASS-WITH-FIXES (R4-F1, R4-F2, no blocker). Revision 5 takes those fixes.
 - It also takes wiki w50 as narrowed (atu-nlp-wiki 58368cb): a finite exception clause is a clause seam.
 - **Round 1** of the §7.3 two-lens audit: over-merge PASS-WITH-FIXES, atomicity FAIL. Revision 2 took those fixes.
