@@ -15,6 +15,42 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] — | m76: the 2026-11-30 review-report IDs in the m14 proposal read REVIEW-R1..R10, so they are not taken for BoFM/GNT rules (Stan: "Is this an r1/r7 that should have been converted to a name prefix?")
+
+`be20eec`
+
+## [2026-12-01] — | rule_index: registry rows accept the m76/m77 prefix (9 GNT rules had gone invisible after the GNT relabel); index regenerated; m83 filed (GNT §3.16 parallel members vs m27)
+
+`880d79e`
+
+## [2026-12-01] — | m76 atu-method slice 2: mixed live docs carry corpus prefixes (canon-index, cross-corpus-principles, framework class 1, m45 proposal, two evidence files)
+
+`2e11c42`
+
+## [2026-12-01] — | framework fn 15 and the class-2 candidate: carry atu-nlp-wiki's correction (5bba3d6) - clause-level "one focus" is the wiki's reading of Chafe, not Chafe's sense; T3(b) is a tendency, its use Claude's design
+
+`c01ce35`
+
+## [2026-12-01] — | m76 atu-method slice 1: scholarship/bofm and scholarship/gnt carry BOFM-/GNT- prefixes; tool masks filenames
+
+`7f767fa`
+
+## [2026-12-01] — | m82: Hebrew laken/al-ken as reported by the wiki (Waltke p.666, Jouon §170o; not yet re-read here); recommendation now one ground for both languages - the reach of the relation
+
+`69462f3`
+
+## [2026-12-01] — | framework §2: length amended by atu-nlp-wiki w36 (b) - past the ceiling it lowers the join-default split threshold; never licenses, joins, or acts at bare/embedded/guard-failed sites
+
+`4af2c0d`
+
+## [2026-12-01] — | m45 class 1 measured on BoFM (2 licensed, 202 to v3/v4) filed back; fn 9: Halliday & Hasan file "therefore" under conjunction (w35 a); m82 filed
+
+`d034cce`
+
+## [2026-12-01] — | Full audit (third, 2026-12-01): Loop 5 edges b and f fired (w9 -> m46, a40 -> m45, wiki round-trip 889b2ca); stale finding pins converted to a board card
+
+`cc2fd04`
+
 ## [2026-12-01] — | claim inventory: count line notes #38-#40 (m46) sit outside the 2026-11-30 count
 
 `d070402`
@@ -298,39 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] deployment-status | BoFM pins 911 -> 507 (a13 pin sort, readers-bofm 66c9e61); regeneration recorded
 
 `439a24b`
-
-## [2026-11-30] — | m14 amendment v2: §7.3 audit round 1 taken in (over-merge + atomicity lenses)
-
-`6f5dd18`
-
-## [2026-11-30] memories | correct two stale operational memories (push, handoffs, wrap-calls)
-
-`21b9739`
-
-## [2026-11-30] — | m20 pins: substrate-loop finding and reader-observations pinned to readers-bofm on their writing dates
-
-`7da8e76`
-
-## [2026-11-30] canon-index | last 'v1.6' label replaced (cross-verse continuity)
-
-`9e13f8e`
-
-## [2026-11-30] — | drop the 'v1.6' label: cross-verse continuity was never a stage (Stan)
-
-`0e55793`
-
-## [2026-11-30] propose | the m14 section-2 amendment (draft for 7.3 audit, then Stan's ratification)
-
-`46f2bab`
-
-## [2026-11-30] — | m34 (a): pipeline stages renumbered v0-v5 in the documents (stan-authorized)
-
-`611ffee`
-
-## [2026-11-30] — | sync_vault --push archives a vault copy holding notes before overwriting it; m34 ruled
-
-`c34434f`
-
-## [2026-11-30] — | Decision-Log m33: readers-bofm a33 (scripture citation counts as quotation) recorded for the m14 wording
-
-`85d0454`
