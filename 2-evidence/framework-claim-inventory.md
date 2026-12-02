@@ -91,7 +91,7 @@ The `[CONVERGENT]` / `[SOURCED]` distinction is the safety-critical one. `feedba
 
 ## What the inventory shows
 
-**About half of the load-bearing assertions are `[OURS]`** — 16 of 37 purely, 20 with an `[OURS]` component *(corrected 2026-11-30; this line said "roughly three quarters")*. That is the correct shape for a normative specification and should be stated as a feature, not repaired. The deliverable of the citation project is therefore *labeling* — and an honest `[OURS]` is worth more than a found citation, because it makes the framework's actual claim to originality visible and defensible.
+**About half of the load-bearing assertions are `[OURS]`** — 16 of 37 purely, 20 with an `[OURS]` component *(corrected 2026-11-30; this line said "roughly three quarters"; counted over #1–#37 — #38–#40, added 2026-12-01 for m46, all carry an `[OURS]` component, #40 purely)*. That is the correct shape for a normative specification and should be stated as a feature, not repaired. The deliverable of the citation project is therefore *labeling* — and an honest `[OURS]` is worth more than a found citation, because it makes the framework's actual claim to originality visible and defensible.
 
 **The four highest-value targets, ranked — none of which look uncited at a glance:**
 
