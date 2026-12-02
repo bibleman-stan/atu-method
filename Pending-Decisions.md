@@ -29,24 +29,3 @@ this is a decisions document; the resolved should be in a log somewhere."*
 Stan 2026-04-18 asked about "some SLA journal"; Claude suggested SBL, JOSS, TCL or a digital-humanities venue, METHOD.md first. No METHOD.md exists yet (readers-gnt-morph).
 **Deferred** by Stan 2026-12-02 (*"m66 - defer that for a month"*): revisit on or after 2027-01-02.
 **Recommendation:** A language-pedagogy journal for the method, with JOSS for the software. **Why:** Your own framing is language learning, and JOSS gives the code a citable record cheaply. **Cons:** Pedagogy journals expect learner data, which the project does not have yet.
-
-### m90 — [2026-12-02] If atu-nlp-wiki w46 (a) is ruled, does backward containment stay a hard ban, as m86 ruled, or become a weight? (cross; follows w46, m86)
-atu-nlp-wiki's guard grounding audit (`atu-nlp-wiki/wiki/guard-grounding-audit.md`, d9008d1; a reviewer and a hostile verifier, both shown) sorts each §2.1 rule by what the sources in `raw/` say. Its theory question is **w46**, which is the wiki's (m51).
-- **GRAMMAR:** pro-drop and verbless closure, gapping, a verb with its required complement, a restrictive relative with its head, backshift.
-- **TENDENCY:** backward containment, reason clauses, one main clause per line, m40's heavy members, a67, a63, m84.
-- **OURS:** m1, m39's same-event test, the one-line reach, m40's subject bar, the N=3+ cliff, the performative bind (partly grounded).
-
-w46 (a) keeps only the GRAMMAR rules as hard bars; TENDENCY rules become weights in the matrix; OURS rules stay as rulings tagged `[ours]` until the simulation tests them.
-
-**The clash:** m86 (2026-12-02) kept "§2.1 item 2 (backward containment) as a guard". Under w46 (a) it becomes a weight. The rest of m86's hard list is safe under (a):
-- complements and restrictive relatives are GRAMMAR;
-- the speech frame and m40's subject bar are OURS, so they stay as rulings (only the label "grammar" changes);
-- correlatives and clefts were not in the audited text.
-
-The citation corrections the audit found are already applied (framework fn 5, fn 9, line 50, the m84 notes, the a63 entry); they do not depend on w46.
-
-**Recommendation:** on w46 (a), keep backward containment a ruling, tagged `[ours]` for its one-line reach, with the audit's TENDENCY grounding cited (Lambrecht p. 108, hedged "in English"; Givón-1995 p. 329). It becomes a weight only if readers-bofm's simulation shows the ban costs lines a reader wants. Then roll w46 out with m86's rewrite, after the a59 sheet: tag the OURS rules, and move the TENDENCY rules to the matrix as weights.
-
-**Why:** you kept the ban in m86 today, and turning it into a weight lets a line open on "these things" two lines from what it refers to whenever other weights outvote it. That is the stranded fragment the guard exists to stop. Keeping it as a ruling is what (a) already does for OURS rules, so it is a narrow exception, not a new kind of rule.
-
-**Cons:** a rule the sources call a tendency is kept as a ban, and the one-line reach is our own number. The sources count clauses: an unstressed pronoun at a mean of 1.0, a stressed one at 2–3 (Givón-1995 p. 329).

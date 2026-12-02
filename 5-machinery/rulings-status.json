@@ -1,7 +1,8 @@
 {
   "_readme": "Hand-kept status for Rulings.md: judgments a keyword cannot find (flawed logic, obsolete, superseded without saying so). Key = ruling ID. Fields: status (in force | amended | superseded | reversed | retired | obsolete), by, note (with the evidence). Wins over the keyword pass. 'silent' in a note = the later ruling changes this one without naming it (the class m89's tests exist to catch). Entries below: 2026-12-02 review, three Sonnet reviewers per log, every item re-read by a hostile Opus check (26 confirmed, 4 rejected); statuses as corrected by that check.",
   "m1": {
-    "status": "in force",
+    "status": "amended",
+    "by": "amended by w46 (a′): tagged [ours] and tested in the a59 simulation",
     "note": "its follow-up 'gold-yardstick measurement still to run' is moot: the gold is retired (w26, a43)"
   },
   "m14": {
@@ -18,7 +19,7 @@
   },
   "m37": {
     "status": "amended",
-    "by": "amended by m39 (part c) and m40 (part b)",
+    "by": "amended by m39 (part c) and m40 (part b); by w46 (a′) ((c) narrowed with m39; (e) one main clause per line becomes a weight)",
     "note": "m84's amendment of (b) is ruled but not yet admitted"
   },
   "m45": {
@@ -107,5 +108,13 @@
   "a41": {
     "status": "amended",
     "by": "amended by w21, then w37 (length's role)"
+  },
+  "m39": {
+    "status": "amended",
+    "by": "amended by w46 (a′): the same-event test is [ours], narrowed to lexicalized or given pairs"
+  },
+  "m40": {
+    "status": "amended",
+    "by": "amended by w46 (a′): heavy parallel members become a weight; the subject bar is tagged [ours] and tested in the a59 simulation"
   }
 }
