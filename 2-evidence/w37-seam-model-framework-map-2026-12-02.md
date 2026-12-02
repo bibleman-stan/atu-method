@@ -76,6 +76,23 @@ All five accepted; w37 and seam.md now agree.
 4. **Backward containment is kept as a reference veto**, separate from grammar's vetoes, with a tuned reach (Givón-1983 p.13: "that arbitrary upper bounds at 20 clauses to the left").
 5. **Clause seams keep step 3's default under the span;** only sub-clausal seams need a motivation (Chafe-1994 p.66).
 
+**Answer 1 is withdrawn (same day).** Stan, in readers-bofm (2026-12-02 17:30, from that session's transcript): "grammar and syntax should absolutely remain on the matrix and can't be broken; my fear is we were claiming breaks were ungrammatical, when in reality we were using a "only split at obvious clauses" rule". The wiki corrected seam.md, the matrix and w37 (atu-nlp-wiki 7e780de). The grammatical binds stay **guards**, not counterforces:
+- restrictive relatives;
+- first and required complements, verb chains included;
+- the speech frame with its content;
+- the bare-verb tail.
+
+They are joined by these bars:
+- adjective + complement;
+- clefts;
+- correlative pairs;
+- postposed negators;
+- line-final *save* / *except* / *than* / *as* / *if* / *lest*;
+- inside a subject (m40);
+- an unclassifiable relative, which goes to v4.
+
+The "Becomes a counterforce" rows above for complements, restrictive relatives, the valency note, the bare coordinated verb and Mosiah 2:21 are therefore superseded: these stay §2.1 guards. **What w37 changes is the licence, not the guard:** seams S-a to S-g replace "only split at obvious clauses". Chafe-1988 p.421 (verb broken from object) is held open, not adopted. readers-bofm's simulation applies this (`seam_sim.py`, `grammar_bar`).
+
 On m88 the wiki's position is that counterforces are reasons a seam goes unused, not cues that join, so m27 is not breached; Marschall's L7 antithesis join stays held open.
 
 ## What it would cost
