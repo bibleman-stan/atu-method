@@ -15,6 +15,54 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] — | m45 §7.3 audit: FAIL as drafted, PASS with changes; revised text in the proposal; m80 filed for Stan
+
+`e4656a0`
+
+## [2026-12-01] — | framework §2.1: EME overt copula reworded as a working default, not a grammar fact (wiki w34 (a) item 7); m79 filed (rule families)
+
+`dfc9262`
+
+## [2026-12-01] — | framework fn 5: Abbott §403 contradicts the EME copula claim for Shakespeare in prose too (Hen. V iv.1.197), not only verse
+
+`27810b1`
+
+## [2026-12-01] — | m76/m77 binding rules: Hebrew B -> HEB-B, Greek §G -> GRK-G; LXX file's own-rule mentions -> LXX-B
+
+`2c5dff4`
+
+## [2026-12-01] — | rule index after readers-bofm m76/m77 (53d61ba): BOFM- prefixes read; m78 filed (parse-repair labels)
+
+`3403a59`
+
+## [2026-12-01] — | framework fn 5: EME overt-copula claim is contradicted in verse (Abbott 1884 §403) - footnote, claim inventory, notes-answers corrected
+
+`6b232bb`
+
+## [2026-12-01] — | m76: Tanakh code follows canon - traceability builder and grounding JSON carry TNK- IDs; m76 row corrected
+
+`7a0108a`
+
+## [2026-12-01] — | m76/m77 Tanakh slice: prefix_rule_ids.py; traceability, resolver and one finding carry TNK-
+
+`c5d39ce`
+
+## [2026-12-01] — | m77 ruled: hyphen corpus prefix (BOFM-R11, GNT-R11, TNK-JM154, HEB-B5, GRK-G1, LXX-B5)
+
+`6670782`
+
+## [2026-12-01] — | m76 ruled against the recommendation: corpus prefix on rule IDs everywhere Stan reads, canons included; m77 filed (prefix form)
+
+`aed1e31`
+
+## [2026-12-01] — | m61 rule-ID resolver built: rule_index.py -> 2-evidence/rule-index.md; m76 filed (corpus prefixes)
+
+`27c6f9f`
+
+## [2026-12-01] — | loop_health: frozen repos (m59: readers-lxx, readers-vulgate) need no retraction log
+
+`f8fe5e1`
+
 ## [2026-12-01] — | audit (atu-audit-tier, 73 moves): no loop status changed; board_add --batch; retire fixed waiver
 
 `81b4821`
@@ -286,51 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] — | BoFM regeneration shipped (readers-bofm 7041a6d): m15 and m2 carried out; m11 trigger fired; m34 queued
 
 `f5d6676`
-
-## [2026-11-30] checkers | calibrated code is now the reporting code (R5 CR-2, SC-RT-2/3)
-
-`ce42a54`
-
-## [2026-11-30] — | framework note 3: Greek pro-drop sourced (BDF 277(1), p.145)
-
-`238f585`
-
-## [2026-11-30] — | framework footnotes: numbered 1-13 in order of appearance; Latin and Greek pages filled
-
-`ab1eeb6`
-
-## [2026-11-30] — | Decision-Log m31: step 1 and the Greek half of commit 1 done
-
-`74b6b65`
-
-## [2026-11-30] — | framework 1-2: Stan's vault notes answered in the document -- 13 footnotes
-
-`0a72bc6`
-
-## [2026-11-30] glossary | readers-bofm glossary path needs its repo prefix (health run NEW since 81a980b)
-
-`510b400`
-
-## [2026-11-30] — | m31 commit 1 (Greek part): Macula tests moved verbatim to binding-rules-greek.md
-
-`df42567`
-
-## [2026-11-30] — | m31 step 1: answers to Stan's eight vault notes on framework 1-2
-
-`9c34295`
-
-## [2026-11-30] — | board_add.py: add a board item with fields, quote-safe, idempotent by title
-
-`737ca8c`
-
-## [2026-11-30] — | BoFM parse state: Stan's hand work, the live parse, 106 damaged trees
-
-`31f5764`
-
-## [2026-11-30] — | 1-method: mechanical fixes from the R3 review (cross-references, paths, counts)
-
-`81a980b`
-
-## [2026-11-30] — | 3-implementation: stale deploy state, dead paths and wrong facts (R3 review)
-
-`45566aa`

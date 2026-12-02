@@ -40,20 +40,51 @@ FAMILIES = {
 GRK = re.compile(r"(?<![\w./\\-])§G(?=\d{1,2}(?![\w]))")
 FENCE = re.compile(r"^\s*(```|~~~)")
 
+# GNT (ported from readers-bofm prefix_bofm_rule_ids.py, 53d61ba): the R family
+# is shared with BoFM, so a line that names another corpus is HELD for a hand
+# call, never changed. Suffix forms move to the front.
+GNT_SUFFIX = [
+    (re.compile(r"(?<![\w./\\-])M4-GNT-(\d+)(?![\w-])"), r"GNT-M4-\1"),
+    (re.compile(r"(?<![\w./\\-])R(\d{1,2}[a-z]?)-GNT(?![\w-])"), r"GNT-R\1"),
+    (re.compile(r"(?<![\w./\\-])R28-?ext(?![\w-])"), r"GNT-R28-ext"),
+]
+GNT_R = re.compile(r"(?<![\w./\\-])R(\d{1,2}[a-z]?)(?![\w-])")
+GNT_OTHER = re.compile(r"\b(BoFM|BOFM|Book of Mormon|Hebrew|Tanakh|TNK|LXX|Vulgate|Latin|readers-bofm|"
+                       r"readers-tanakh|bofm|tanakh|Nephi|Ne|Alma|Mosiah|Hel|Helaman|Ether|Moroni|Mormon|"
+                       r"Jacob|Enos|Jarom|Omni|EME|KJV)\b")
 
-def prefix_text(text, family):
+
+def gnt_line(line):
+    new, k = line, 0
+    for rx, rep in GNT_SUFFIX:
+        new, j = rx.subn(rep, new)
+        k += j
+    new, j = GNT_R.subn(r"GNT-R\1", new)
+    return new, k + j
+
+
+def prefix_text(text, family, held=None):
     if family == "grk":
         rx, pre = GRK, "GRK-G"
-    else:
+    elif family != "gnt":
         rx, pre = FAMILIES[family]
     out, n, in_fence = [], 0, False
-    for line in text.split("\n"):
+    for i, line in enumerate(text.split("\n"), 1):
         if FENCE.match(line):
             in_fence = not in_fence
             out.append(line)
             continue
         if in_fence:
             out.append(line)
+            continue
+        if family == "gnt":
+            new, k = gnt_line(line)
+            if k and GNT_OTHER.search(line):
+                if held is not None:
+                    held.append((i, line))
+                new, k = line, 0
+            out.append(new)
+            n += k
             continue
         new, k = rx.subn(pre, line)
         if family == "heb":
@@ -85,6 +116,14 @@ def calibrate():
         ("grk", "binding-rules-greek.md §G1–§G3", "binding-rules-greek.md GRK-G1–GRK-G3"),
         ("grk", "### §G2 — Deixis test", "### GRK-G2 — Deixis test"),
         ("grk", "G1 gate and G9 label stay", "G1 gate and G9 label stay"),      # plain G-labels are not rules
+        ("gnt", "### 3.6 R11 — Direct Speech Introduction", "### 3.6 GNT-R11 — Direct Speech Introduction"),
+        ("gnt", 'RULE_ID = "R10"', 'RULE_ID = "GNT-R10"'),
+        ("gnt", '"R28ext": 177, "M4-GNT-1": 317,', '"GNT-R28-ext": 177, "GNT-M4-1": 317,'),
+        ("gnt", "### 3.9a R18a-GNT — Triad; see R28-ext", "### 3.9a GNT-R18a — Triad; see GNT-R28-ext"),
+        ("gnt", "check_r11_speech_intro.py, R-REL, GNT-R9, R100 stay",
+                "check_r11_speech_intro.py, R-REL, GNT-R9, R100 stay"),          # filename, other label, prefixed, non-ID
+        ("gnt", "the BoFM R20 analog of R1", "the BoFM R20 analog of R1"),       # names another corpus: HELD
+        ("gnt", "M1 and J3 are cross-corpus principles", "M1 and J3 are cross-corpus principles"),
     ]
     ok = True
     for fam, src, want in cases:
@@ -92,13 +131,18 @@ def calibrate():
         good = got == want
         ok &= good
         print(f"  [{'PASS' if good else 'FAIL'}] {src.splitlines()[0][:50]!r} -> {got.splitlines()[-1][:60]!r}")
+    held = []
+    prefix_text("x\nthe BoFM R20 analog of R1", "gnt", held)
+    h_ok = held == [(2, "the BoFM R20 analog of R1")]
+    ok &= h_ok
+    print(f"  [{'PASS' if h_ok else 'FAIL'}] a mixed-corpus GNT line is reported as held ({held})")
     return ok
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("paths", nargs="*")
-    ap.add_argument("--family", choices=sorted(FAMILIES) + ["grk"])
+    ap.add_argument("--family", choices=sorted(FAMILIES) + ["grk", "gnt"])
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--calibrate", action="store_true")
     a = ap.parse_args()
@@ -115,7 +159,10 @@ def main():
         raw = Path(f).read_bytes().decode("utf-8")
         crlf = "\r\n" in raw
         text = raw.replace("\r\n", "\n")
-        new, n = prefix_text(text, a.family)
+        held = []
+        new, n = prefix_text(text, a.family, held)
+        for i, line in held:
+            print(f"   HELD {f}:{i}: {line.strip()[:170]}")
         if not n:
             continue
         total += n
