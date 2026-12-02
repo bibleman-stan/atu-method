@@ -234,7 +234,7 @@ def main():
     pub = render(rows, full=False)
     if a.check:
         cur = OUT_PUBLIC.read_text(encoding="utf-8") if OUT_PUBLIC.exists() else ""
-        if cur != pub:
+        if cur.replace("\r\n", "\n") != pub:
             print("Rulings.md is stale: run rulings_list.py")
             sys.exit(1)
         print("Rulings.md is current")
