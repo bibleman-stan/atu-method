@@ -50,29 +50,31 @@ Replaces lines 22–27; footnote 1 is kept:
 
 ### §2.1 — changes inside the test
 
+*Sources:* `REVIEW-R1`…`REVIEW-R10` are the ten review reports of 2026-11-30 (`.archive/reviews-2026-11-30/`, e.g. REVIEW-R7 = `.archive/reviews-2026-11-30/R7-citation-sweep.md`), with their finding codes (C1, G7); they are reviews, not rules — relabelled 2026-12-01 so they are not read as BoFM or GNT rule IDs (m76).
+
 | # | Where | Change (v2) | Source |
 |---|---|---|---|
-| 1 | Forward closure, ellipsis sentence | Add: *"A shared subject **together with** a shared modal auxiliary (may, might, shall, should, will, would, can, could, must), taken from the immediately prior clause — or along an unbroken chain of such restorations — may be restored, as a gapped verb may. This applies only when the restored line carries its own complement or adjunct. A bare coordinated verb never closes this way (Mosiah 2:21 'and move')."* | m1; R10; R9 |
-| 2 | Line 37 | "…is licensed if and only if both lines independently satisfy these two conditions" → "A grammatically licensed break **may be taken only if** both lines independently pass §2.1". Replace the parenthetical "(or one is licensed under §2.2)" with: ***"§2.2 is a licence, never a waiver: the line on the other side of a marker-licensed break must still pass §2.1."*** | m14 (b); R10 |
-| 3 | Asymmetry, anaphoric failure | "deictic demonstratives" → "**anaphoric** demonstratives (pointing to the speech situation does not fail)". | R2 G7; note 9 |
-| 4 | Cataphoric carve-out (line 42) | Delete `ἀμὴν λέγω ὑμῖν` from the frames that stand. Line 44 and a17 bind it. | R1 C1 |
-| 5 | Line 42 | Delete "parataxis" as a signal to stand. The deixis test discriminates. Make the same fix in glossary line 22. | R1 C2 |
-| 6 | Quote-status paragraph | **m33 (a), as worded in the ruling:** *"Quote-status is not sufficient by itself. It counts when a deictic shift shows it: the quoted words have their own **speaker**, shown by person, address, mood (imperative, jussive, vocative) or anchoring to that speaker's 'here' / 'now' — never by a first- or second-person form that belongs to the frame speaker himself (1 Ne 3:5 'I' is Lehi's, Rom 8:16 ἐσμέν is Paul's: no shift)."* Plus Q2. | m33; R9; R10 |
-| 7 | Restrictive relatives (line 48) | Drop "Universal across…". *"Restrictiveness is semantic and judged per instance (Quirk §17.3; Joüon §158a — אֲשֶׁר marks both kinds). Per-instance judgment may **add** a bind the relativizer rule misses. It releases a relative that the rule binds only when neither line would then carry a constituent of the other's phrase (Gen 22:2: the appositive אֶת־יִצְחָק keeps the bind). In doubt → v3/v4, not a default bind."* | R2 G14; R10; R9 |
-| 8 | Punctuation paragraph | Add: *"The te'amim and Skousen's lines are barred as licensors **and as activators**; they are admitted only as outside witnesses (step 4)."* | m14 (b); R10 |
+| 1 | Forward closure, ellipsis sentence | Add: *"A shared subject **together with** a shared modal auxiliary (may, might, shall, should, will, would, can, could, must), taken from the immediately prior clause — or along an unbroken chain of such restorations — may be restored, as a gapped verb may. This applies only when the restored line carries its own complement or adjunct. A bare coordinated verb never closes this way (Mosiah 2:21 'and move')."* | m1; REVIEW-R10; REVIEW-R9 |
+| 2 | Line 37 | "…is licensed if and only if both lines independently satisfy these two conditions" → "A grammatically licensed break **may be taken only if** both lines independently pass §2.1". Replace the parenthetical "(or one is licensed under §2.2)" with: ***"§2.2 is a licence, never a waiver: the line on the other side of a marker-licensed break must still pass §2.1."*** | m14 (b); REVIEW-R10 |
+| 3 | Asymmetry, anaphoric failure | "deictic demonstratives" → "**anaphoric** demonstratives (pointing to the speech situation does not fail)". | REVIEW-R2 G7; note 9 |
+| 4 | Cataphoric carve-out (line 42) | Delete `ἀμὴν λέγω ὑμῖν` from the frames that stand. Line 44 and a17 bind it. | REVIEW-R1 C1 |
+| 5 | Line 42 | Delete "parataxis" as a signal to stand. The deixis test discriminates. Make the same fix in glossary line 22. | REVIEW-R1 C2 |
+| 6 | Quote-status paragraph | **m33 (a), as worded in the ruling:** *"Quote-status is not sufficient by itself. It counts when a deictic shift shows it: the quoted words have their own **speaker**, shown by person, address, mood (imperative, jussive, vocative) or anchoring to that speaker's 'here' / 'now' — never by a first- or second-person form that belongs to the frame speaker himself (1 Ne 3:5 'I' is Lehi's, Rom 8:16 ἐσμέν is Paul's: no shift)."* Plus Q2. | m33; REVIEW-R9; REVIEW-R10 |
+| 7 | Restrictive relatives (line 48) | Drop "Universal across…". *"Restrictiveness is semantic and judged per instance (Quirk §17.3; Joüon §158a — אֲשֶׁר marks both kinds). Per-instance judgment may **add** a bind the relativizer rule misses. It releases a relative that the rule binds only when neither line would then carry a constituent of the other's phrase (Gen 22:2: the appositive אֶת־יִצְחָק keeps the bind). In doubt → v3/v4, not a default bind."* | REVIEW-R2 G14; REVIEW-R10; REVIEW-R9 |
+| 8 | Punctuation paragraph | Add: *"The te'amim and Skousen's lines are barred as licensors **and as activators**; they are admitted only as outside witnesses (step 4)."* | m14 (b); REVIEW-R10 |
 
 ### §2.2
 
 | # | Change (v2) | Source |
 |---|---|---|
-| 9 | **a1 as a narrow BoFM registry exception to condition (ii), not a restatement of it:** *"A verbless amplifier (BoFM `yea`) starts a new line only when it is the **last constituent of its clause**. The line before it must pass §2.1 without it, and nothing after it may depend on it or on the line before. That rules out a complement of the amplified noun, a verb it is the subject or object of, and a further coordinate of it."* Live counter-examples this excludes: Mosiah 28:3, Alma 13:27, Alma 24:10, 2 Ne 23:5. | a1; R10 (blocked the v1 wording) |
-| 10 | Keep "γάρ / English 'for' already pass (A)", **restricted to their sentence-opening use**. | R9; a22 |
+| 9 | **a1 as a narrow BoFM registry exception to condition (ii), not a restatement of it:** *"A verbless amplifier (BoFM `yea`) starts a new line only when it is the **last constituent of its clause**. The line before it must pass §2.1 without it, and nothing after it may depend on it or on the line before. That rules out a complement of the amplified noun, a verb it is the subject or object of, and a further coordinate of it."* Live counter-examples this excludes: Mosiah 28:3, Alma 13:27, Alma 24:10, 2 Ne 23:5. | a1; REVIEW-R10 (blocked the v1 wording) |
+| 10 | Keep "γάρ / English 'for' already pass (A)", **restricted to their sentence-opening use**. | REVIEW-R9; a22 |
 
 ### §3
 
 | # | Change (v2) | Source |
 |---|---|---|
-| 11 | *"Never merge across a **source-edition paragraph break**: Hebrew petucha / setuma (scribal — Tov 2000, pp. 323, 336), Greek editorial paragraph breaks, BoFM chapter and section breaks. This is a MUST-NOT policy guard against over-merge, not a claim of authorial intent."* | R7; R9 |
+| 11 | *"Never merge across a **source-edition paragraph break**: Hebrew petucha / setuma (scribal — Tov 2000, pp. 323, 336), Greek editorial paragraph breaks, BoFM chapter and section breaks. This is a MUST-NOT policy guard against over-merge, not a claim of authorial intent."* | REVIEW-R7; REVIEW-R9 |
 
 ---
 
