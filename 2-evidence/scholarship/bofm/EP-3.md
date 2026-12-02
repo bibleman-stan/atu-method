@@ -51,7 +51,7 @@ Preliminary corpus inspection of v2-mine surfaces predicate-fronted copular cons
 - **Beatitudes** — the densest concentration is the Sermon-at-Bountiful beatitude chain (3 Nephi 12:3-11), modeled on the Matthew 5 Sermon-on-the-Mount KJV beatitudes; ~9 consecutive *"Blessed are…"* constructions. The chain itself is a J1 N≥3 case (governed by Tier 5 stack-uniformity, not EP-3 per-member). Other beatitude clusters include Helaman 13:14-19 (woe-counterpart series) and scattered single-instance beatitudes throughout (Helaman 12:1, 3 Nephi 18:7, 3 Nephi 20:26).
 - **Prophetic curses** — *"Cursed is/are…"* patterns in Helaman 13:20-22 (treasure-curse formula cluster), 2 Nephi 28:15-16, and scattered single instances. These exhibit the same marked-focus rhetorical structure as beatitudes; EP-3 fires.
 - **Exclamatory "Great is…"** patterns — *"great is my joy"* (1 Nephi 8:12 and variants), *"great are the reasons"* (Mosiah 4:5), *"great are the works of the Lord"* (1 Nephi 14:7), *"great were the trials"* (formulaic, multiple instances). These cluster in first-person testimony and third-person exclamatory narration.
-- **Divine-attribute inversions** — *"holy is the name of the Lord"*, *"marvelous are thy works"*, *"mighty is the Lord"*. Densest in Nephi-Jacob (2 Nephi) and in 3 Nephi's risen-Lord discourse. These typically appear within or adjacent to vocative environments, where R15 vocative integrity wins at Tier 2 and EP-3 does not reach the construction.
+- **Divine-attribute inversions** — *"holy is the name of the Lord"*, *"marvelous are thy works"*, *"mighty is the Lord"*. Densest in Nephi-Jacob (2 Nephi) and in 3 Nephi's risen-Lord discourse. These typically appear within or adjacent to vocative environments, where BOFM-R15 vocative integrity wins at Tier 2 and EP-3 does not reach the construction.
 
 The 2026-04-13 grep-survey of fronted-predicate-+-copula patterns across 6 books (1 Nephi, 2 Nephi, Mosiah, Alma, Helaman, 3 Nephi) returned ~18 matches on the strict pattern *"^(great|blessed|cursed|holy|mighty|awful|marvelous|wonderful|long|greater|better) (is|are|was|were|art) "* (predicate-fronted at line start). The strict-pattern count under-represents the construction's total corpus frequency — the survey only catches line-initial occurrences and a closed inventory of formulaic predicate adjectives. A loose-pattern survey (any predicate ADJ + copula + nsubj UD signature) would surface substantially more candidates, including non-formulaic single-instance inversions and inverted-NOUN-predicate cases (*"a great prophet was he"*, *"a man of God was Alma"*).
 
@@ -73,9 +73,9 @@ The Sermon-at-Bountiful beatitudes (3 Nephi 12:3-11, 9 members) and the parallel
 
 This interaction was confirmed during the 2026-05-10 UD-detector-framework session's §3.5 precedence draft — beatitude chains are tagged J1 stack candidates, not EP-3 candidates, even though each member meets EP-3's surface pattern.
 
-### Vocative-environment interaction with R15
+### Vocative-environment interaction with BOFM-R15
 
-Divine-attribute inversions in vocative context (*"O Lord God, holy is thy name"*) interact with R15 (vocative indivisibility). The vocative-+-attribution-clause is one R15 unit at Tier 2; EP-3 at Tier 7 does not reach it. This is the precedence ordering most likely to be tested in adversarial audit — a future audit may surface edge cases where the vocative is short and the attribution-clause is long, raising the question of whether R15 properly bonds them or whether a separate own-line treatment for the attribution would be preferable. The current canon stance is R15 wins; pending re-examination if corpus evidence accumulates.
+Divine-attribute inversions in vocative context (*"O Lord God, holy is thy name"*) interact with BOFM-R15 (vocative indivisibility). The vocative-+-attribution-clause is one BOFM-R15 unit at Tier 2; EP-3 at Tier 7 does not reach it. This is the precedence ordering most likely to be tested in adversarial audit — a future audit may surface edge cases where the vocative is short and the attribution-clause is long, raising the question of whether BOFM-R15 properly bonds them or whether a separate own-line treatment for the attribution would be preferable. The current canon stance is BOFM-R15 wins; pending re-examination if corpus evidence accumulates.
 
 ## Intellectual lineage
 
@@ -118,15 +118,15 @@ Adversarial pushback during codification raised:
 
 - **Risk: rule is over-broad — every copular inversion would be flagged.** Resolution: the rule is explicitly bounded to *marked* rhetorical inversions; grammatically-forced inversions (interrogative, presentational, conditional protasis) are excluded. Without this exclusion, EP-3 would over-fire on thousands of corpus instances.
 - **Risk: rule may import wholesale rhetorical-theory framework (anastrophe/hyperbaton classical taxonomy).** Resolution: EP-3's grounding is psycholinguistic-functional (marked focus is one cognitive chunk), not rhetorical-theoretical. Classical taxonomy is intellectual context, not normative apparatus. The rule's normative bite comes from the atomic-thought test applied to marked-focus constructions, not from formal classical-rhetoric category-membership.
-- **Risk: the rule may collide with R15 (vocative) and R1 (AICTP) in formulaic-divine-attribution contexts.** Resolution: explicit Tier-7 precedence means EP-3 yields to all higher-tier rules. Vocative wins, AICTP wins, formula wins — EP-3 only fires when these have not already settled the break.
+- **Risk: the rule may collide with BOFM-R15 (vocative) and BOFM-R1 (AICTP) in formulaic-divine-attribution contexts.** Resolution: explicit Tier-7 precedence means EP-3 yields to all higher-tier rules. Vocative wins, AICTP wins, formula wins — EP-3 only fires when these have not already settled the break.
 
 ### 2. Tier-7 precedence formalization (2026-05-10)
 
 EP-3's Tier-7 placement was confirmed during the 2026-05-10 UD-detector-framework session (see `readers-bofm/private/2026-05-10-ud-detector-framework-and-corpus-sweep/canon-3.5-draft.md`). The session formalized the BoFM canon §3.5 precedence hierarchy and placed all EP-rules at Tier 7 as post-hoc editorial tiebreakers. The key adversarial verification:
 
 - **Beatitude-chain ambiguity.** A 9-member beatitude chain (3 Nephi 12:3-11) could in principle be claimed by either EP-3 (per-member inverted-predicate own-line) or J1 (Tier 5 stack-uniformity at N≥3). The audit confirmed J1 wins at Tier 5 before EP-3 is consulted at Tier 7; the outcome is identical but the precedence path is J1, not EP-3.
-- **Vocative interaction.** Divine-attribute inversions in vocative context (*"O Lord God, holy is thy name"*) yield to R15. The audit confirmed R15 at Tier 2 wins before EP-3 at Tier 7.
-- **AICTP interaction.** Inverted predicates inside AICTP formula spans (e.g., *"And it came to pass that great were the trials"*) yield to R1. The audit confirmed R1 at Tier 2 wins before EP-3 at Tier 7.
+- **Vocative interaction.** Divine-attribute inversions in vocative context (*"O Lord God, holy is thy name"*) yield to BOFM-R15. The audit confirmed BOFM-R15 at Tier 2 wins before EP-3 at Tier 7.
+- **AICTP interaction.** Inverted predicates inside AICTP formula spans (e.g., *"And it came to pass that great were the trials"*) yield to BOFM-R1. The audit confirmed BOFM-R1 at Tier 2 wins before EP-3 at Tier 7.
 
 No retirement or material rescoping has occurred since 2026-05-10. The rule is stable as currently scoped.
 

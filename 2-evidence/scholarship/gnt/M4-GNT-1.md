@@ -1,24 +1,24 @@
-# M4-GNT-1: Subject-Orphan Predicate Completion (Greek Instantiation) — Scholarship Companion
+# GNT-M4-1: Subject-Orphan Predicate Completion (Greek Instantiation) — Scholarship Companion
 
-**Operational entry:** see `readers-gnt/private/01-method/colometry-canon.md §3.18 M4-GNT-1`.
+**Operational entry:** see `readers-gnt/private/01-method/colometry-canon.md §3.18 GNT-M4-1`.
 
 **Codification date:** 2026-05-11. Commits: `001604d` (initial GNT canon §3.18 entry + 11 Cat A corpus merges; audit task `a0d7d74092a145179`).
 
-**Status:** This is the scholarship companion documenting WHY M4-GNT-1 exists, HOW we know it is correctly framed, and what intellectual and empirical history grounds its current shape. The operational canon entry says WHAT the rule does; this document says why.
+**Status:** This is the scholarship companion documenting WHY GNT-M4-1 exists, HOW we know it is correctly framed, and what intellectual and empirical history grounds its current shape. The operational canon entry says WHAT the rule does; this document says why.
 
 ---
 
 ## Statement
 
-M4-GNT-1 (Subject-Orphan Predicate Completion, Greek Instantiation) requires that a v4-editorial line whose content is a subject NP of one of the closed-list-eligible shapes be merged with the bare finite predicate on the immediately-following line. A subject NP terminating at a line boundary — with its matrix predicate exiled to the next line — fails the atomic-thought test: the subject-line is not a proposition (no predication), the predicate-line is not a proposition (no anchor), and the merged subject+predicate is one proposition (one image, one cognitive frame). Merge is therefore mandatory.
+GNT-M4-1 (Subject-Orphan Predicate Completion, Greek Instantiation) requires that a v4-editorial line whose content is a subject NP of one of the closed-list-eligible shapes be merged with the bare finite predicate on the immediately-following line. A subject NP terminating at a line boundary — with its matrix predicate exiled to the next line — fails the atomic-thought test: the subject-line is not a proposition (no predication), the predicate-line is not a proposition (no anchor), and the merged subject+predicate is one proposition (one image, one cognitive frame). Merge is therefore mandatory.
 
-The rule is the **predicate-side dual of R10** (Complement Integrity) in the GNT canon. R10 protects the predicate→complement bond (ὅτι-clauses and their equivalents); M4-GNT-1 protects the subject→predicate bond. Together they close the subject–predicate–complement triad that constitutes a complete syntactic clause. The rule is the Greek-corpus instantiation of the same principle that drives M4-BoFM-1 in the BoFM apparatus, adapted for Koine Greek's distinct morphosyntax: synthetic verb agreement, pro-drop, and the household-code parenesis genre that generates the rule's densest cluster.
+The rule is the **predicate-side dual of GNT-R10** (Complement Integrity) in the GNT canon. GNT-R10 protects the predicate→complement bond (ὅτι-clauses and their equivalents); GNT-M4-1 protects the subject→predicate bond. Together they close the subject–predicate–complement triad that constitutes a complete syntactic clause. The rule is the Greek-corpus instantiation of the same principle that drives BOFM-M4-1 in the BoFM apparatus, adapted for Koine Greek's distinct morphosyntax: synthetic verb agreement, pro-drop, and the household-code parenesis genre that generates the rule's densest cluster.
 
 ## Rationale
 
 ### The architectural gap
 
-Before 2026-05-11, the GNT operational canon contained rules that were predominantly **prohibitive** (Layer 1 vetoes) and **protective** (formula integrity; complement integrity R10; participial discipline R20; genitive-absolute R19). The apparatus had been refined primarily by applying these subtractive and boundary-preservation constraints. What it lacked was a corresponding affirmative rule codifying the positive direction of the merge-override principle: *when splitting a span produces fragments that individually fail the atomic-thought test, merge*.
+Before 2026-05-11, the GNT operational canon contained rules that were predominantly **prohibitive** (Layer 1 vetoes) and **protective** (formula integrity; complement integrity GNT-R10; participial discipline GNT-R20; genitive-absolute GNT-R19). The apparatus had been refined primarily by applying these subtractive and boundary-preservation constraints. What it lacked was a corresponding affirmative rule codifying the positive direction of the merge-override principle: *when splitting a span produces fragments that individually fail the atomic-thought test, merge*.
 
 Framework §1.5 M4 (Fragmented atomic thought-unit) stated this principle at the universal level. Per-corpus instantiation of M4 as a mechanical rule with a validator had not been done for the GNT. The principle was enforced editorially — by Stan's eye catching orphaned predicates on review — but not by the apparatus's mechanical pipeline. This created a gap between the framework's stated merge-override and its operational teeth.
 
@@ -26,14 +26,14 @@ The gap was not random. The GNT's household-code parenesis genre (Colossians 3, 
 
 ### The predicate→complement dual
 
-R10's protective logic is symmetrical: a matrix verb governing an obligatory ὅτι-clausal complement must keep that complement resolvable within the ATU, because the matrix without its complement is propositionally incomplete. The same logic applies one layer out: a subject NP that requires a matrix predicate for propositional completeness must keep that predicate on the same line, because the subject alone is not a proposition.
+GNT-R10's protective logic is symmetrical: a matrix verb governing an obligatory ὅτι-clausal complement must keep that complement resolvable within the ATU, because the matrix without its complement is propositionally incomplete. The same logic applies one layer out: a subject NP that requires a matrix predicate for propositional completeness must keep that predicate on the same line, because the subject alone is not a proposition.
 
 The parallelism is exact:
 
 | Relation | Fragment A alone | Fragment B alone | Merged |
 |---|---|---|---|
-| Subject → Predicate (M4-GNT-1) | Subject NP (no predication) | Bare predicate (no subject) | One proposition |
-| Predicate → Complement (R10) | Matrix verb (no complement) | Complement clause (no matrix) | One proposition |
+| Subject → Predicate (GNT-M4-1) | Subject NP (no predication) | Bare predicate (no subject) | One proposition |
+| Predicate → Complement (GNT-R10) | Matrix verb (no complement) | Complement clause (no matrix) | One proposition |
 
 In both cases, splitting a bond that the atomic-thought test requires to remain whole produces two non-atomic fragments. In both cases, the apparatus's answer is the same: the bond is the ATU.
 
@@ -94,7 +94,7 @@ The five Greek-specific G-exclusions correctly discriminated non-firing cases in
 - **G2 (verbless nominal sentence)**: Luke 1:38 — `Ἰδοὺ ἡ δούλη κυρίου·` ends in `·` (Greek high stop = sentence boundary), confirming a complete verbless clause by Greek copula ellipsis. The following `γένοιτό μοι κατὰ τὸ ῥῆμά σου.` is Mary's response as a separate proposition.
 - **G3 (periphrastic)**: no corpus instances requiring G3 exclusion emerged in the sweep; the exclusion is pre-emptive for constructions identifiable at Stage 2 UD parse.
 - **G4 (doxological vocative + infinitival complement)**: Revelation `Ἄξιος εἶ` constructions correctly excluded; the doxological address units are complete predicative formulas, not orphaned subjects.
-- **G5 (participial-only line A)**: Matt 1:19 — confirmed that `δίκαιος ὢν καὶ μὴ θέλων` are circumstantial participles, not finite predicates; the subject NP `Ἰωσὴφ δὲ ὁ ἀνὴρ αὐτῆς` is genuinely orphaned from its finite predicate `ἐβουλήθη`. G5 override correctly fires M4-GNT-1 here.
+- **G5 (participial-only line A)**: Matt 1:19 — confirmed that `δίκαιος ὢν καὶ μὴ θέλων` are circumstantial participles, not finite predicates; the subject NP `Ἰωσὴφ δὲ ὁ ἀνὴρ αὐτῆς` is genuinely orphaned from its finite predicate `ἐβουλήθη`. G5 override correctly fires GNT-M4-1 here.
 
 Zero false-negative exclusions were found: no case was excluded that should have merged, and no case was merged that should have been excluded.
 
@@ -102,35 +102,35 @@ Zero false-negative exclusions were found: no case was excluded that should have
 
 ### Framework M4 as the universal anchor
 
-Framework §1.5 M4 (Fragmented atomic thought-unit) states: if splitting would produce fragments that individually fail the atomic-thought test, merge. M4-GNT-1 is the corpus-specific instantiation of this universal principle for the GNT's attested subject-shape inventory. The framework principle is abstract; the per-corpus rule is what gives it mechanical teeth in the GNT editorial apparatus.
+Framework §1.5 M4 (Fragmented atomic thought-unit) states: if splitting would produce fragments that individually fail the atomic-thought test, merge. GNT-M4-1 is the corpus-specific instantiation of this universal principle for the GNT's attested subject-shape inventory. The framework principle is abstract; the per-corpus rule is what gives it mechanical teeth in the GNT editorial apparatus.
 
 ### M4-BoFM-1 as the sister codification
 
-M4-BoFM-1 (BoFM instantiation, codified 2026-05-11, commit `45ff06b`) is the closest precedent and structural template for M4-GNT-1. Both rules operationalize the same underlying principle (subject NP + bare predicate = one ATU) and share the same R10/R17 dual framing, the same closed-list architecture, and the same length-backstop heuristic. The key structural differences between the two instantiations are entirely corpus-driven:
+BOFM-M4-1 (BoFM instantiation, codified 2026-05-11, commit `45ff06b`) is the closest precedent and structural template for GNT-M4-1. Both rules operationalize the same underlying principle (subject NP + bare predicate = one ATU) and share the same GNT-R10/BOFM-R17 dual framing, the same closed-list architecture, and the same length-backstop heuristic. The key structural differences between the two instantiations are entirely corpus-driven:
 
-| Dimension | M4-BoFM-1 | M4-GNT-1 |
+| Dimension | BOFM-M4-1 | GNT-M4-1 |
 |---|---|---|
 | Subject shapes | A1 triad, A2 AICTP-head-NP, B1–B5 | C1 vocative-address NP, C2 NP-with-appositive, C3 NP-with-participial, C4 NP-with-relcl, C5 biographical-intro |
 | Greek-specific exclusions | None (English morphology) | G1–G5 (Greek participle morphology, verbless-nominal ellipsis, periphrastic) |
 | Primary genre cluster | Alma narrative; prophetic citation chains | Pauline household-code parenesis (Col, Eph, 1 Pet) |
 | Corpus size | ~27 pre-codification violations / 11 books | ~11 clean Cat A / 27 books (denser exclusion filtering required) |
 
-The G-exclusion architecture is M4-GNT-1's principal architectural contribution beyond M4-BoFM-1: five Greek-specific patterns had to be explicitly enumerated and closed because Koine Greek's morphosyntax generates surface lookalikes that English does not. This required a finer-grained exclusion apparatus and motivates the MorphGNT-aware Stage 2 filter in the validator.
+The G-exclusion architecture is GNT-M4-1's principal architectural contribution beyond BOFM-M4-1: five Greek-specific patterns had to be explicitly enumerated and closed because Koine Greek's morphosyntax generates surface lookalikes that English does not. This required a finer-grained exclusion apparatus and motivates the MorphGNT-aware Stage 2 filter in the validator.
 
 ### Pauline household-code parenesis tradition
 
-The household-code genre (Haustafeln) is a well-documented NT form, studied in NT scholarship as a distinct literary-social genre (Balch 1981, Crouch 1972, Yoder Neufeld 1997). Its syntactic regularity — nominative addressee NP → imperative directive → motivational clause — is precisely what made the household-code cluster the most systematic and highest-confidence application of M4-GNT-1. The genre's structure is not the reason the rule applies (the atomic-thought test is), but it explains why the rule's application is genre-systematic rather than dispersed across idiosyncratic occurrences.
+The household-code genre (Haustafeln) is a well-documented NT form, studied in NT scholarship as a distinct literary-social genre (Balch 1981, Crouch 1972, Yoder Neufeld 1997). Its syntactic regularity — nominative addressee NP → imperative directive → motivational clause — is precisely what made the household-code cluster the most systematic and highest-confidence application of GNT-M4-1. The genre's structure is not the reason the rule applies (the atomic-thought test is), but it explains why the rule's application is genre-systematic rather than dispersed across idiosyncratic occurrences.
 
-### R10 as the predicate→complement dual
+### GNT-R10 as the predicate→complement dual
 
-R10 (Complement Integrity) in the GNT canon is the operational analog of R17 in the BoFM canon. Its logic: a matrix verb and its obligatory clausal complement form one cognitive frame. M4-GNT-1 instantiates the structurally symmetric logic one level up: subject NP + matrix predicate = one cognitive frame (the proposition). The apparatus now has both halves of the clause-integrity principle:
+GNT-R10 (Complement Integrity) in the GNT canon is the operational analog of BOFM-R17 in the BoFM canon. Its logic: a matrix verb and its obligatory clausal complement form one cognitive frame. GNT-M4-1 instantiates the structurally symmetric logic one level up: subject NP + matrix predicate = one cognitive frame (the proposition). The apparatus now has both halves of the clause-integrity principle:
 
-- **Subjectward (M4-GNT-1):** subject + predicate = one ATU
-- **Complementward (R10):** predicate + complement = one ATU
+- **Subjectward (GNT-M4-1):** subject + predicate = one ATU
+- **Complementward (GNT-R10):** predicate + complement = one ATU
 
 ### Cross-corpus tri-finding: the Tanakh asymmetry
 
-The sweep audit that produced M4-GNT-1 was designed as a cross-corpus comparison: does the subject-orphan-predicate failure mode arise in the Hebrew Bible in a way requiring an analogous M4-TNK-1 rule? The answer is **no**, and the reason is architecturally significant:
+The sweep audit that produced GNT-M4-1 was designed as a cross-corpus comparison: does the subject-orphan-predicate failure mode arise in the Hebrew Bible in a way requiring an analogous M4-TNK-1 rule? The answer is **no**, and the reason is architecturally significant:
 
 Biblical Hebrew's verb-subject (VS) and subject-verb (SV) ordering options, combined with extensive pro-drop morphology, make the explicit-subject-NP-then-orphaned-predicate failure mode structurally rare. In Hebrew:
 - Finite verbs carry person/number/gender agreement, effectively encoding the subject in the morphology; explicit subject NPs are already marked-constructions (topicalization, contrast, emphasis).
@@ -141,7 +141,7 @@ The audit task `a535fcbcc01012e3c` (Tanakh M4 audit, 2026-05-11) confirmed: **no
 
 The tri-finding:
 - BoFM (English-archaic SVO, explicit subjects): M4-BoFM-1 required, codified.
-- GNT (Koine Greek SVO-flexible, explicit subjects present as marked constructions): M4-GNT-1 required, codified.
+- GNT (Koine Greek SVO-flexible, explicit subjects present as marked constructions): GNT-M4-1 required, codified.
 - Tanakh (Biblical Hebrew VSO+pro-drop+casus-pendens): M4-TNK-1 **not required** — the structural conditions for the failure mode are absent.
 
 ## Adversarial history
@@ -160,7 +160,7 @@ The audit was dispatched 2026-05-11 as a corpus-wide sweep with explicit scope: 
 - Acts 19:24 (G1): `ποιῶν` was initially flagged as a potential bare-predicate lead. Structural analysis confirmed it is an attributive participle in a post-posed modifier construction common in Greek relative-clause equivalents. Merge would have misread a modifier as a predicate — a semantically harmful error. G1 exclusion correctly catches this class.
 - Luke 1:38 (G2): `Ἰδοὺ ἡ δούλη κυρίου·` was initially flagged. The high-stop `·` marker and the verbless nominal structure (`ἡ δούλη` as predicate nominative with implied `εἰμί`) confirm a complete verbless clause. G2 exclusion correctly catches the Greek-ellipsis completeness pattern.
 
-**Cross-corpus Tanakh audit (task `a535fcbcc01012e3c`).** A parallel audit of the Tanakh corpus confirmed the VSO/pro-drop asymmetry. The audit's negative result — no M4-TNK-1 needed — is itself evidence for the correct framing of M4-GNT-1: it validates that the subject-orphan failure mode is a property of the GNT's morphosyntax, not a universal feature of all corpora the ATU apparatus processes.
+**Cross-corpus Tanakh audit (task `a535fcbcc01012e3c`).** A parallel audit of the Tanakh corpus confirmed the VSO/pro-drop asymmetry. The audit's negative result — no M4-TNK-1 needed — is itself evidence for the correct framing of GNT-M4-1: it validates that the subject-orphan failure mode is a property of the GNT's morphosyntax, not a universal feature of all corpora the ATU apparatus processes.
 
 **Verdict.** The audit confirmed the five Greek-specific G-exclusion categories, the five closed-list subject shapes, the 11 non-overlapping exclusion conditions, and the 11 clean Cat A merges. Zero hostile counter-examples were found that required rule revision after audit. The rule proceeds to application-ready status without revision.
 
@@ -186,9 +186,9 @@ Any future corpus added to the ATU apparatus (a readers-LXX, a readers-Josephus,
 
 *References:*
 
-- Operational canon entry: `readers-gnt/private/01-method/colometry-canon.md §3.18 M4-GNT-1` (codified 2026-05-11, commit `001604d`)
+- Operational canon entry: `readers-gnt/private/01-method/colometry-canon.md §3.18 GNT-M4-1` (codified 2026-05-11, commit `001604d`)
 - Universal framework: [`../../1-method/framework.md`](../../1-method/framework.md) §1.5 M4 (fragmented atomic thought-unit)
-- Sister rule (predicate→complement): GNT canon §3.5 R10 (Complement Integrity / ὅτι-clause integrity)
+- Sister rule (predicate→complement): GNT canon §3.5 GNT-R10 (Complement Integrity / ὅτι-clause integrity)
 - Sister corpus rule: [`../bofm/M4-BoFM-1.md`](../bofm/M4-BoFM-1.md) (BoFM instantiation, codified 2026-05-11)
 - M4-TNK-1 deliberately NOT codified: Tanakh audit task `a535fcbcc01012e3c` confirmed Hebrew VSO+pro-drop+casus-pendens makes the subject-orphan failure mode structurally rare; no rule needed.
 - Validator: `readers-gnt/validators/colometry/check_m4_gnt_1_subject_orphan.py`

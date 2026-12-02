@@ -63,10 +63,58 @@ def gnt_line(line):
     return new, k + j
 
 
+# BoFM, the mirror of GNT (m76 atu-method slice): for a file whose folder names
+# BoFM (2-evidence/scholarship/bofm/). Suffix forms that carry their own corpus
+# convert anywhere; a bare R gets BOFM-; a line naming another corpus is HELD.
+BOFM_SUFFIX = [(re.compile(r"(?<![\w./\\-])M4-BoFM-(\d+)(?![\w-])"), r"BOFM-M4-\1"),
+               (re.compile(r"(?<![\w./\\-])R(\d{1,2}[a-z]?)-BoFM(?![\w-])"), r"BOFM-R\1")] + GNT_SUFFIX
+BOFM_OTHER = re.compile(r"\b(GNT|Greek|readers-gnt|Macula|SBLGNT|N1904|Hebrew|Tanakh|TNK|LXX|Vulgate|Latin|"
+                        r"readers-tanakh|Matt|Mark|Luke|John|Acts|Rom|Cor|Gal|Eph|Phil|Col|Heb|Jas|Rev)\b"
+                        r"|[Ͱ-Ͽἀ-῿֐-׿]")
+
+
+def bofm_line(line):
+    new, k = line, 0
+    for rx, rep in BOFM_SUFFIX:
+        new, j = rx.subn(rep, new)
+        k += j
+    new, j = GNT_R.subn(r"BOFM-R\1", new)
+    return new, k + j
+
+
+# A filename is never an ID (2026-12-01: "[R1.md](R1.md)" became "BOFM-R1.md",
+# breaking links): every filename token is masked before a family runs.
+FILENAME = re.compile(r"[\w.\-]+\.(?:md|py|json|ya?ml|txt|csv|html)\b")
+
+
+def _mask(line):
+    names = []
+
+    def keep(m):
+        names.append(m.group(0))
+        return f"\x00{len(names) - 1}\x00"
+    return FILENAME.sub(keep, line), names
+
+
+def _unmask(line, names):
+    return re.sub(r"\x00(\d+)\x00", lambda m: names[int(m.group(1))], line)
+
+
 def prefix_text(text, family, held=None):
+    lines = text.split("\n")
+    masked = [_mask(l) for l in lines]
+    new_text, n = _prefix_text(
+        "\n".join(m for m, _ in masked), family, held)
+    out = [_unmask(l, names) for l, (_, names) in zip(new_text.split("\n"), masked)]
+    if held is not None:
+        held[:] = [(i, _unmask(l, masked[i - 1][1])) for i, l in held]
+    return "\n".join(out), n
+
+
+def _prefix_text(text, family, held=None):
     if family == "grk":
         rx, pre = GRK, "GRK-G"
-    elif family != "gnt":
+    elif family not in ("gnt", "bofm"):
         rx, pre = FAMILIES[family]
     out, n, in_fence = [], 0, False
     for i, line in enumerate(text.split("\n"), 1):
@@ -77,9 +125,9 @@ def prefix_text(text, family, held=None):
         if in_fence:
             out.append(line)
             continue
-        if family == "gnt":
-            new, k = gnt_line(line)
-            if k and GNT_OTHER.search(line):
+        if family in ("gnt", "bofm"):
+            new, k = (gnt_line if family == "gnt" else bofm_line)(line)
+            if k and (GNT_OTHER if family == "gnt" else BOFM_OTHER).search(line):
                 if held is not None:
                     held.append((i, line))
                 new, k = line, 0
@@ -124,6 +172,15 @@ def calibrate():
                 "check_r11_speech_intro.py, R-REL, GNT-R9, R100 stay"),          # filename, other label, prefixed, non-ID
         ("gnt", "the BoFM R20 analog of R1", "the BoFM R20 analog of R1"),       # names another corpus: HELD
         ("gnt", "M1 and J3 are cross-corpus principles", "M1 and J3 are cross-corpus principles"),
+        ("bofm", "# R26 — Vocative scope; see R6 and R18a", "# BOFM-R26 — Vocative scope; see BOFM-R6 and BOFM-R18a"),
+        ("bofm", "M4-BoFM-1 governs; R13a stays a sub-rule", "BOFM-M4-1 governs; BOFM-R13a stays a sub-rule"),
+        ("bofm", "the GNT analog of R7 is R18a-GNT", "the GNT analog of R7 is R18a-GNT"),          # names GNT: HELD
+        ("bofm", "Alma 32:28 under R15 (Moroni 7)", "Alma 32:28 under BOFM-R15 (Moroni 7)"),    # BoFM refs are not other corpora
+        ("bofm", "compare Matt 5:3 for R6", "compare Matt 5:3 for R6"),                       # NT book: HELD
+        ("bofm", "R-INV, BOFM-R9, scholarship/bofm/R17.md stay", "R-INV, BOFM-R9, scholarship/bofm/R17.md stay"),
+        ("bofm", "| R1 | [`R1.md`](R1.md) | see M4-BoFM-1.md |", "| BOFM-R1 | [`R1.md`](R1.md) | see M4-BoFM-1.md |"),  # filenames kept
+        ("gnt", "[R18a-GNT](R18a-GNT.md) and R28-ext.md", "[GNT-R18a](R18a-GNT.md) and R28-ext.md"),
+        ("tnk", "see `JM154.md` for JM154", "see `JM154.md` for TNK-JM154"),
     ]
     ok = True
     for fam, src, want in cases:
@@ -142,7 +199,7 @@ def calibrate():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("paths", nargs="*")
-    ap.add_argument("--family", choices=sorted(FAMILIES) + ["grk", "gnt"])
+    ap.add_argument("--family", choices=sorted(FAMILIES) + ["grk", "gnt", "bofm"])
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--calibrate", action="store_true")
     a = ap.parse_args()

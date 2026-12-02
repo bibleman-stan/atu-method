@@ -68,7 +68,7 @@ The reclassification did not change EP-4's operational direction (merge title + 
 
 ### Tier 7 ordering precedent
 
-EP-4's Tier-7 placement was confirmed during the 2026-05-10 UD-detector-framework session (see `readers-bofm/private/2026-05-10-ud-detector-framework-and-corpus-sweep/canon-3.5-draft.md`). The session formalized the BoFM canon §3.5 precedence hierarchy and placed all EP-rules at Tier 7 as post-hoc editorial tiebreakers — they fire only when Tiers 1-6 leave a candidate boundary unresolved. This means EP-4 NEVER overrides a J5 substantive-adjunct split (Tier 5), an R15 vocative integrity merge (Tier 2), or an R1 AICTP integrity span (Tier 2); it operates strictly in the residual decision space.
+EP-4's Tier-7 placement was confirmed during the 2026-05-10 UD-detector-framework session (see `readers-bofm/private/2026-05-10-ud-detector-framework-and-corpus-sweep/canon-3.5-draft.md`). The session formalized the BoFM canon §3.5 precedence hierarchy and placed all EP-rules at Tier 7 as post-hoc editorial tiebreakers — they fire only when Tiers 1-6 leave a candidate boundary unresolved. This means EP-4 NEVER overrides a J5 substantive-adjunct split (Tier 5), an BOFM-R15 vocative integrity merge (Tier 2), or an BOFM-R1 AICTP integrity span (Tier 2); it operates strictly in the residual decision space.
 
 ### Pending: post-codification corpus-fit verification
 
@@ -118,7 +118,7 @@ The three-layer architecture restructuring session codified EP-4 alongside EP-1,
 
 - **Risk: the rule may over-merge by treating every nmod PP as domain-defining.** Resolution: scope the rule to a closed list of relational title nouns (`TITLE_ROLE_LEMMAS_EP4`) rather than all NOUN heads. The closed list filters out non-relational nouns where the nmod PP may genuinely be a separable modifier or J5 frame.
 - **Risk: the rule may conflict with J5 substantive-adjunct splits.** Resolution: explicit Tier-7 placement after J5 (Tier 5). When a PP simultaneously names a domain AND functions as a substantive when/where/why frame, J5 wins by precedence; EP-4 fires only on the residual cases where the PP is purely domain-defining.
-- **Risk: the rule may collide with Rule 22 divine-title appositives.** Resolution: R22 governs the appositive (title applied to a named referent), while EP-4 governs the title's bond with its own domain PP within that appositive line. The two rules operate on different structural elements and do not conflict.
+- **Risk: the rule may collide with Rule 22 divine-title appositives.** Resolution: BOFM-R22 governs the appositive (title applied to a named referent), while EP-4 governs the title's bond with its own domain PP within that appositive line. The two rules operate on different structural elements and do not conflict.
 
 The audit confirmed that the rule is well-grounded grammatically (CGEL Ch. 5 §17 on relational nouns) and that the editorial-judgment requirement is irreducible at the J5-interaction edge.
 
@@ -160,9 +160,9 @@ When the apparatus extends to GNT, a sister rule (provisional GNT EP-4) would in
 
 ### Interaction with Rule 22 divine-title appositives
 
-A future audit could clarify the operational boundary between EP-4 and Rule 22 (divine title appositives). R22 governs the appositive shape (title applied to a named referent in INTRODUCING vs. REFERENCING context); EP-4 governs the title's bond with its own domain PP. The interaction shape:
+A future audit could clarify the operational boundary between EP-4 and Rule 22 (divine title appositives). BOFM-R22 governs the appositive shape (title applied to a named referent in INTRODUCING vs. REFERENCING context); EP-4 governs the title's bond with its own domain PP. The interaction shape:
 
-- *"Alma, the high priest over the church of God, said..."* — R22 INTRODUCING appositive (title applied to named Alma); EP-4 governs the bond between *high priest* and *over the church of God* within the appositive line.
+- *"Alma, the high priest over the church of God, said..."* — BOFM-R22 INTRODUCING appositive (title applied to named Alma); EP-4 governs the bond between *high priest* and *over the church of God* within the appositive line.
 
 The two rules operate on different structural elements and should not conflict, but a corpus-wide test would confirm this empirically.
 
