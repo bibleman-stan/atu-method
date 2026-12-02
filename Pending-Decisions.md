@@ -29,25 +29,10 @@ this is a decisions document; the resolved should be in a log somewhere."*
 Recommended in the August web-design audit (records/audit-web-design.md:539: Jinja2 templates in atu_method/app, rendered per repo by a small build script); never ruled. No app/ package and no Jinja exist today. **Measured 2026-12-02** (index.html, non-blank lines; share = lines also found in the other file): GNT, LXX and Vulgate are 90–96% the same as each other, and Tanakh is 85% the same as them. BoFM shares only ~30% with any of them, and rev-reader 10–19%. Sizes are 3,155–5,126 lines, not five ~5,000-line files as this entry first said. index.html commits since 2026-08-09: BoFM 4, Tanakh 1, GNT 1, LXX 0, Vulgate 0; since 2026-05-01: Tanakh 16, BoFM 15, GNT 11, LXX 4, Vulgate 4. Stan (2026-12-02): *"it's really 'take a little time now to save a lot of time later,' no?"*
 **Recommendation:** Yes, for the near-copy family; not for BoFM or rev-reader. Template GNT, LXX and Vulgate first (one base plus a per-corpus config), gated on rendering each live index.html unchanged; then fold in Tanakh. **Why:** across three files that are ~93% one file, a template is small work and stops silent drift (a fix landing in one copy only). The August "wrong abstraction" caution fits BoFM's 30%, not these. **Cons:** UI change is slow right now (2 commits across the four since August), so the time saved comes only when site work resumes; Tanakh's extra 15% may be corpus-specific and need per-corpus blocks.
 
-### m65 — [2026-11-30] May a bare address that is a whole speech turn stand alone (Gen 22:1)?
-Framework §2 step 1 (framework.md:24) keeps a form of address on its frame's line 'even where it is a whole speech turn (Gen 22:1 אַבְרָהָם), unless a ruling admits such a turn alone (open case)'. No ruling in any log.
-**Recommendation:** Admit it: an address that is the quoted speaker's whole turn starts its own line; inside a longer turn it stays with its clause. **Why:** It is then the whole quotation, and a quotation with its own speaker starts a new line (m33). **Cons:** One-word lines in call-and-answer scenes (Gen 22:1, 22:11).
-
 ### m66 — [2026-04-18] Where to publish a paper on the visual morphology method? (readers-gnt-morph)
 Stan 2026-04-18 asked about "some SLA journal"; Claude suggested SBL, JOSS, TCL or a digital-humanities venue, METHOD.md first. No METHOD.md exists yet (readers-gnt-morph).
+**Deferred** by Stan 2026-12-02 (*"m66 - defer that for a month"*): revisit on or after 2027-01-02.
 **Recommendation:** A language-pedagogy journal for the method, with JOSS for the software. **Why:** Your own framing is language learning, and JOSS gives the code a citable record cheaply. **Cons:** Pedagogy journals expect learner data, which the project does not have yet.
-
-### m67 — [2026-05-11] Show the 17 TR/Byzantine-only verses (Matt 17:21, Acts 8:37 ...) in the GNT reader? (readers-gnt)
-Extracted from STEPBible TAGNT (CC BY 4.0) to data/text-files/tagnt-source/gap-fill.json (readers-gnt@97441c4e, 2026-05-11); neither the Greek nor the KJV layer shows them (matt-17 runs 17:20 to 17:22).
-**Recommendation:** Show them, marked as not in SBLGNT, line-broken by the engine. **Why:** Readers who know the KJV look for these verses, and today they simply vanish. **Cons:** Mixes text traditions inside an SBLGNT edition; the marking must be unmistakable.
-
-### m68 — [2026-05-16] Add the hoy woe-series to the Tanakh list-formula closed list? (readers-tanakh)
-Held as STAN-DECISION DEFERRED 2026-05-16 (readers-tanakh@1d49cfe00): adding הוי (Isa 5:20-22, 45:9-10, Zech 2:10-11) to LIST_FORMULA_PEERS is a closed-list expansion that trips §7.3 triggers 1-2. The list still holds only ארור, ברוך, אשרי (validate_list_formula_uniformity.py:103-107).
-**Recommendation:** Yes, after the §7.3 audit. **Why:** The woe series has the same list shape as the curse and blessing series. **Cons:** BoFM's 'wo unto' ruling (a4) is not Tanakh evidence (§7.3 #11); the audit must find the case in the Hebrew.
-
-### m69 — [2026-05-16] Ratify three Tanakh retraction entries (H19, te'amim retirement, Exo 2:6)? (readers-tanakh)
-Drafted 2026-05-16 (readers-tanakh session 03); Stan: "keep on hold; I'll signal when ready to verify the 3 entries." None is in readers-tanakh/2-evidence/retraction-log.md, whose five entries are all 2026-05-17 seeds.
-**Recommendation:** Verify the dates and factors, then enter all three. **Why:** The 3-strike promotion counter (m10) can only count what is in the log. **Cons:** A read of three drafts that now live only in the May session record.
 
 ### m70 — [2026-05-30] Spot-check the projected LXX Exodus–Malachi before it counts as promoted? (readers-lxx)
 readers-lxx/2-evidence/projection-v1/README.md:200 sets a gate: you spot-check a Pentateuch chapter, a Samuel/Kings chapter, two Psalms, a late Jeremiah chapter and Daniel 3:24-90. The text has been live since 2026-05-30 without it; the Psalms/Jeremiah/Proverbs numbering tables are still deferred (:207).

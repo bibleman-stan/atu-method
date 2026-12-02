@@ -16,7 +16,8 @@ The catalog was validated across four chapters spanning four genres (Gen 22 / Ps
 
 | Trigger | `curr.typ == "Voct"` |
 | Justification | Vocative-only clauses fail the bidirectional test on their own (no predication, no closure). MUST bind to preceding speech-margin or NP. |
-| Example | Gen 22:1 `וַיֹּאמֶר אֵלָיו` + `אַבְרָהָם` → one ATU |
+| Example | Gen 22:1 `וַיֹּאמֶר אֵלָיו` + `אַבְרָהָם` → one ATU *(reversed by m65, 2026-12-02)* |
+| Narrowed (m65) | **Ruled 2026-12-02, not yet in the engine:** a vocative that is the quoted speaker's whole turn starts its own line (Gen 22:1 `וַיֹּאמֶר אֵלָיו` / `אַבְרָהָם`; 22:11 `אַבְרָהָם אַבְרָהָם`); inside a longer turn it still binds. framework §2 step 1. The engine keeps binding until the two-lens audit runs and the lines it changes are measured. |
 
 ## HEB-B2 — Appositive (object-marker check)
 

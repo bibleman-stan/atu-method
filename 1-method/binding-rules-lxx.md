@@ -84,6 +84,7 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 | Confidence | HIGH |
 | Risk lens | Over-merge risk: low. The only false positive would be a proper-noun-only utterance standing alone as its own narrative move ("Then: Abraham." — vanishingly rare in LXX prose). |
 | Test cases | Gen 22:1 `Ἁβραάμ Ἁβραάμ` after `καὶ εἶπεν πρὸς αὐτόν` — bind (combined with LXX-B0, same atom). Gen 22:11 vocative `Ἁβραάμ Ἁβραάμ` — bind to preceding speech frame. |
+| Narrowed (m65) | **Ruled 2026-12-02, not yet in the engine:** an address that is the quoted speaker's whole turn starts its own line, which reverses both test cases above. Inside a longer turn it still binds. framework §2 step 1; follows HEB-B1. LXX is parked, so this lands only with LXX's own audit (§7.3 #11). |
 
 ### LXX-B2 — Restrictive ὅς / ὅστις binds backward
 
