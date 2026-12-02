@@ -9,15 +9,28 @@
 
 None.
 
-## Same ID, different corpora (16)
+## Same number, different corpora (29)
 
-These IDs name a rule in more than one corpus; the titles show whether it is the same rule. Corpus-prefixed renames (e.g. HEB.R.B5) were deferred by m61 until this index has been used.
+These rule numbers exist in more than one corpus; the titles show whether it is the same rule. Since m76/m77 each carries its corpus prefix (BOFM-R11, GNT-R11) wherever it is written.
 
+- **B1**: hebrew (cross): *Vocative binds backward* · lxx: *Vocative nominative-of-address binds backward*
+- **B2**: hebrew (cross): *Appositive (object-marker check)* · lxx: *Restrictive ὅς / ὅστις binds backward*
+- **B3**: hebrew (cross): *Restrictive ʾăšer binds backward* · lxx: *καὶ ἐγένετο + temporal anchor binds forward — DEFAULT-D*
+- **B4**: hebrew (cross): *REMOVED* · lxx: *Purposive τοῦ + infinitive binds backward*
+- **B5**: hebrew (cross): *Wayhi temporal frame binds forward* · lxx: *Bare λέγων / εἶπεν speech-frame complement binds forwar*
+- **B6**: hebrew (cross): *Casus pendens resumption* · lxx: *Genitive absolute binds backward (Greek-original)*
+- **B7**: hebrew (cross): *Bare wayyiqtol pair (hendiadys-like)* · lxx: *ὅτι complement of cognition / perception binds backward*
+- **B8**: hebrew (cross): *Hineh-presentative + asyndetic-qatal attribute* · lxx: *Discourse particle δέ / γάρ / μέν / οὖν: NO-OP (clarifi*
+- **B9**: hebrew (cross): *Ne'um authenticating formula* · lxx: *Asyndetic predicate (Hebrew B14 analog): NOT PORTED*
 - **R1**: bofm: *AICTP Formula Integrity* · gnt: *No-Anchor Rule*
 - **R5**: bofm: *Equivalence "Or" as Appositive* · gnt: *Never split periphrastic construction*
 - **R6**: bofm: *Causal Clauses Break* · gnt: *Fixed phrases stay together*
 - **R7**: bofm: *Purpose Clauses Break* · gnt: *Vocative units indivisible*
 - **R9**: bofm: *Never End a Line on a Conjunction* · gnt: *Subordinate Clause Binds to Its Matrix*
+- **B10**: hebrew (cross): *Purposive infinitive construct* · lxx: *Hineh-presentative (Hebrew B8): partially ported via LX*
+- **B11**: hebrew (cross): *Verb-of-cognition + ki-complement* · lxx: *Casus pendens (Hebrew B6): NOT PORTED*
+- **B12**: hebrew (cross): *Reop forward-binding* · lxx: *Ne'um authenticating formula (Hebrew B9): partially por*
+- **B13**: hebrew (cross): *Participial attribute (refined)* · lxx: *Participial attribute with εἰμί (Hebrew B13 analog)*
 - **R10**: bofm: *Never Split Verb from Direct Object* · gnt: *Complementizer hoti — cognition vs. speech*
 - **R11**: bofm: *Never End a Line on an Article (Determiner)* · gnt: *Direct Speech Introduction*
 - **R12**: bofm: *Never Split Auxiliary from Main Verb* · gnt: *Parallel Stacking*
@@ -68,34 +81,38 @@ These IDs name a rule in more than one corpus; the titles show whether it is the
 | **LXX-B12** | Ne'um authenticating formula (Hebrew B9): partially ported | `atu-method/1-method/binding-rules-lxx.md:205` | — |
 | **LXX-B13** | Participial attribute with εἰμί (Hebrew B13 analog) | `atu-method/1-method/binding-rules-lxx.md:217` | — |
 
-## bofm (24)
+## bofm (28)
 
 | ID | Title | Defined at | Validators |
 |---|---|---|---|
-| **R1** | AICTP Formula Integrity | `readers-bofm/1-method/colometry-canon.md:386` | — |
-| **R5** | Equivalence "Or" as Appositive | `readers-bofm/1-method/colometry-canon.md:437` | — |
-| **R6** | Causal Clauses Break | `readers-bofm/1-method/colometry-canon.md:514` | — |
-| **R7** | Purpose Clauses Break | `readers-bofm/1-method/colometry-canon.md:579` | — |
-| **R9** | Never End a Line on a Conjunction | `readers-bofm/1-method/colometry-canon.md:662` | — |
-| **R10** | Never Split Verb from Direct Object | `readers-bofm/1-method/colometry-canon.md:699` | — |
-| **R11** | Never End a Line on an Article (Determiner) | `readers-bofm/1-method/colometry-canon.md:771` | — |
-| **R12** | Never Split Auxiliary from Main Verb | `readers-bofm/1-method/colometry-canon.md:808` | — |
-| **R13a** | Never End a Line on a Preposition Seeking Its Object | `readers-bofm/1-method/colometry-canon.md:925` | — |
-| **R15** | Vocative Units Are Indivisible | `readers-bofm/1-method/colometry-canon.md:964` | — |
-| **R16** | Dangling "That" After AICTP | `readers-bofm/1-method/colometry-canon.md:1049` | — |
-| **R17** | Complement Integrity | `readers-bofm/1-method/colometry-canon.md:1102` | — |
-| **R18** | Fixed Idiom Integrity | `readers-bofm/1-method/colometry-canon.md:1201` | — |
-| **R18a** | Patriarch-Deity-Triad Fixed Formula | `readers-bofm/1-method/colometry-canon.md:1265` | — |
-| **R19** | Cataphoric "That"/Relative Clauses Break; Anaphoric Merge | `readers-bofm/1-method/colometry-canon.md:1331` | — |
-| **R20** | No-Anchor Rule | `readers-bofm/1-method/colometry-canon.md:1435` | — |
-| **R21** | Participial Absolute Integrity | `readers-bofm/1-method/colometry-canon.md:1548` | — |
-| **R22** | Divine Title Appositives | `readers-bofm/1-method/colometry-canon.md:1607` | — |
-| **R23** | Date Colophon Integrity | `readers-bofm/1-method/colometry-canon.md:1740` | — |
-| **R26** | Adjective (or NOUN-as-Predicate) + "That" Complement Stays Together | `readers-bofm/1-method/colometry-canon.md:1872` | — |
-| **R28** | Speech-Act Announcement After Frame | `readers-bofm/1-method/colometry-canon.md:2087` | — |
-| **R29** | Bare Infinitival Orphan Integrity | `readers-bofm/1-method/colometry-canon.md:2170` | — |
-| **M4-BoFM-1** | Subject-Orphan Predicate Completion | `readers-bofm/1-method/colometry-canon.md:2647` | `readers-bofm/5-machinery/validators/colometry/validate_m4_bofm_1_subject_orphan.py` |
-| **R27** | "Insomuch That" Binding | `readers-bofm/1-method/colometry-canon.md:1952` | — |
+| **BOFM-R1** | AICTP Formula Integrity | `readers-bofm/1-method/colometry-canon.md:386` | — |
+| **BOFM-R5** | Equivalence "Or" as Appositive | `readers-bofm/1-method/colometry-canon.md:437` | — |
+| **BOFM-R6** | Causal Clauses Break | `readers-bofm/1-method/colometry-canon.md:514` | — |
+| **BOFM-R7** | Purpose Clauses Break | `readers-bofm/1-method/colometry-canon.md:579` | — |
+| **BOFM-R9** | Never End a Line on a Conjunction | `readers-bofm/1-method/colometry-canon.md:662` | — |
+| **BOFM-R10** | Never Split Verb from Direct Object | `readers-bofm/1-method/colometry-canon.md:699` | — |
+| **BOFM-R11** | Never End a Line on an Article (Determiner) | `readers-bofm/1-method/colometry-canon.md:771` | — |
+| **BOFM-R12** | Never Split Auxiliary from Main Verb | `readers-bofm/1-method/colometry-canon.md:808` | — |
+| **BOFM-R13a** | Never End a Line on a Preposition Seeking Its Object | `readers-bofm/1-method/colometry-canon.md:925` | — |
+| **BOFM-R15** | Vocative Units Are Indivisible | `readers-bofm/1-method/colometry-canon.md:964` | — |
+| **BOFM-R16** | Dangling "That" After AICTP | `readers-bofm/1-method/colometry-canon.md:1049` | — |
+| **BOFM-R17** | Complement Integrity | `readers-bofm/1-method/colometry-canon.md:1102` | — |
+| **BOFM-R18** | Fixed Idiom Integrity | `readers-bofm/1-method/colometry-canon.md:1201` | — |
+| **BOFM-R18a** | Patriarch-Deity-Triad Fixed Formula | `readers-bofm/1-method/colometry-canon.md:1265` | — |
+| **BOFM-R19** | Cataphoric "That"/Relative Clauses Break; Anaphoric Merge | `readers-bofm/1-method/colometry-canon.md:1331` | — |
+| **BOFM-R20** | No-Anchor Rule | `readers-bofm/1-method/colometry-canon.md:1435` | — |
+| **BOFM-R21** | Participial Absolute Integrity | `readers-bofm/1-method/colometry-canon.md:1548` | — |
+| **BOFM-R22** | Divine Title Appositives | `readers-bofm/1-method/colometry-canon.md:1607` | — |
+| **BOFM-R23** | Date Colophon Integrity | `readers-bofm/1-method/colometry-canon.md:1740` | — |
+| **BOFM-R26** | Adjective (or NOUN-as-Predicate) + "That" Complement Stays Together | `readers-bofm/1-method/colometry-canon.md:1872` | — |
+| **BOFM-R27** | "Insomuch That" Binding | `readers-bofm/1-method/colometry-canon.md:1952` | — |
+| **BOFM-R28** | Speech-Act Announcement After Frame | `readers-bofm/1-method/colometry-canon.md:2087` | — |
+| **BOFM-R29** | Bare Infinitival Orphan Integrity | `readers-bofm/1-method/colometry-canon.md:2170` | — |
+| **BOFM-EP-1** | "According To" Manner vs. Source | `readers-bofm/1-method/colometry-canon.md:2240` | — |
+| **BOFM-EP-3** | Inverted Predicate | `readers-bofm/1-method/colometry-canon.md:2334` | — |
+| **BOFM-EP-4** | Title/Role Stays With Its Domain | `readers-bofm/1-method/colometry-canon.md:2430` | — |
+| **BOFM-EP-5** | Virtue/Vice Lists | `readers-bofm/1-method/colometry-canon.md:2527` | — |
+| **BOFM-M4-1** | Subject-Orphan Predicate Completion | `readers-bofm/1-method/colometry-canon.md:2647` | `readers-bofm/5-machinery/validators/colometry/validate_m4_bofm_1_subject_orphan.py` |
 
 ## gnt (36)
 

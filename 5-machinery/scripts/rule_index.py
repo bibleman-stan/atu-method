@@ -54,7 +54,10 @@ VALIDATOR_DIRS = {
 
 # A rule ID: optional corpus prefix (LXX-), optional §, letter(s) + number,
 # optional sub-letter, optional -suffix (-ext, -GNT, -BoFM-1), optional .N
-ID = r"§?(?:[A-Z]{2,4}-)?[A-Z]{1,2}\d{1,3}[a-z]?(?:-[A-Za-z]+(?:-\d+)?)?(?:\.\d+)?"
+# base: R11, R18a, M4, G1, or EP-1 (letters-hyphen-number); then optional
+# -GNT / -ext suffix and/or -N (M4-GNT-1, BOFM-M4-1); optional .N (H18.1)
+ID = (r"§?(?:[A-Z]{2,4}-)?[A-Z]{1,2}(?:\d{1,3}[a-z]?|-\d{1,2})"
+      r"(?:-[A-Za-z]+)?(?:-\d+)?(?:\.\d+)?")
 HEADING = re.compile(
     r"^(?P<h>#{2,4})\s+(?:\d+(?:\.\d+)*[a-z]?\s+)?\**(?P<id>" + ID + r")\**"
     r"\s*(?:[—–:]|-\s|$)\s*(?P<title>.*?)\s*$")
@@ -131,11 +134,13 @@ def calibrate():
         "- **TNK-JM103e-compound-prep-object** — Compound-preposition object stranding",
         "### TNK-JM-oath-formula",
         "### GNT-R11 — Direct Speech Introduction",
+        "### BOFM-EP-1: \"According To\" Manner vs. Source",
+        "### BOFM-M4-1: Subject-Orphan Predicate Completion",
     ]
     want = ["R28", "B5", "LXX-B5", "R28-ext", "M4-GNT-1", "R18a-GNT", "G1",
             "JM125-verb-object-bond", "JM13-maqqef-group",
             "TNK-JM154-verbless-clause-nucleus", "TNK-JM103e-compound-prep-object",
-            "TNK-JM-oath-formula", "GNT-R11"]
+            "TNK-JM-oath-formula", "GNT-R11", "BOFM-EP-1", "BOFM-M4-1"]
     bad = [
         "```", "# R11 — Direct speech introduction (canon §3.6)", "```",  # inside a fence
         "### H1. The 2026-04-30 cascade-on-main-thread anti-pattern",       # numbered list, not a rule
@@ -176,8 +181,11 @@ def calibrate():
     vm = (vid_matches(("bofm", "M4-BOFM-1"), mk("M4-BoFM-1", "bofm", "")),
           vid_matches(("gnt", "R18a"), mk("R18a-GNT", "gnt", "")),
           vid_matches(("gnt", "R1"), mk("R18", "gnt", "")),
-          vid_matches(("gnt", "R11"), mk("R11", "bofm", "")))
-    vm_ok = vm == (True, True, False, False)
+          vid_matches(("gnt", "R11"), mk("R11", "bofm", "")),
+          vid_matches(("bofm", "M4-BOFM-1"), mk("BOFM-M4-1", "bofm", "")),   # m77 prefixed canon, bare filename
+          vid_matches(("gnt", "R11"), mk("GNT-R11", "gnt", "")),
+          vid_matches(("bofm", "R1"), mk("BOFM-R18", "bofm", "")))
+    vm_ok = vm == (True, True, False, False, True, True, False)
     print(f"  [{'PASS' if vm_ok else 'FAIL'}] validator->rule: case and suffix tolerant; R1 not R18; corpus kept ({vm})")
     ok = got == want and not stray and v_ok and t_ok and km_ok and c_ok and r_ok and vm_ok
     print(f"  [{'PASS' if got == want else 'FAIL'}] must-find: {got}")
@@ -263,7 +271,13 @@ def vid_matches(vkey, rule):
     """A validator key (corpus, ID-from-filename) belongs to a rule in the same
     corpus with the same ID ignoring case, or a suffixed form (r18a -> R18a-GNT)."""
     corpus, vid = vkey
-    return corpus == rule["corpus"].split()[0] and key_matches(vid.lower(), rule["id"].lower())
+    if corpus != rule["corpus"].split()[0]:
+        return False
+    # m77: canon IDs carry a corpus prefix (BOFM-M4-1) while validator filenames
+    # stay bare and may carry the corpus mid-name (validate_m4_bofm_1)
+    vforms = {vid.lower(), re.sub(r"^(m\d)-[a-z]+-(\d)$", r"\1-\2", vid.lower())}
+    rforms = {rule["id"].lower(), CORPUS_PREFIX.sub("", rule["id"]).lower()}
+    return any(key_matches(v, r) for v in vforms for r in rforms)
 
 
 def vals_for(r, validators):
@@ -330,11 +344,11 @@ def write(rules, validators, missing):
     out.append("")
     shared = {}
     for r in rules:
-        shared.setdefault(r["id"], {}).setdefault(r["corpus"], r["title"])
+        shared.setdefault(CORPUS_PREFIX.sub("", r["id"]), {}).setdefault(r["corpus"], r["title"])
     shared = {i: c for i, c in shared.items() if len(c) > 1}
-    out += [f"## Same ID, different corpora ({len(shared)})", "",
-            "These IDs name a rule in more than one corpus; the titles show whether it is the same rule. "
-            "Corpus-prefixed renames (e.g. HEB.R.B5) were deferred by m61 until this index has been used.", ""]
+    out += [f"## Same number, different corpora ({len(shared)})", "",
+            "These rule numbers exist in more than one corpus; the titles show whether it is the same rule. "
+            "Since m76/m77 each carries its corpus prefix (BOFM-R11, GNT-R11) wherever it is written.", ""]
     for i, c in sorted(shared.items(), key=lambda x: (len(x[0]), x[0])):
         out.append(f"- **{i}**: " + " · ".join(f"{k}: *{t[:55]}*" for k, t in c.items()))
     out.append("")
