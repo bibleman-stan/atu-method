@@ -1,160 +1,193 @@
-# Proposal: framework §2 / §2.1 rewritten for the seam model (m86–m88, w46–w48, m91–m94)
+# Proposal: framework §2 / §2.1 rewritten for the seam model (m86–m88, w46–w48, m91–m96)
 
-**Decision:** m91 (Decision-Log): decided by Claude under Stan's delegation, 2026-12-02. It applies m86, m87, m88, m92, m93 and m94, and atu-nlp-wiki w37 (b), w40, w46 (a′), w47 and w48.
-**Status:** draft for the §7.3 two-lens audit (over-merge and atomicity). Nothing in `1-method/framework.md` changes until both audits pass.
-**Test passage:** Mosiah 18 (Stan: *"I will not be happy until I see better, more granular splits in Mosiah 18"*). readers-bofm's sheet: `readers-bofm/2-evidence/mosiah-18-w46-sim-2026-12-02.md` (826ae4c).
+**Decision:** m91 (Decision-Log): decided by Claude under Stan's delegation, 2026-12-02. It applies m86, m87, m88, m92, m93, m94, m95 and m96, and atu-nlp-wiki w37 (b), w40, w46 (a′), w47 and w48.
+
+**Status:** revision 2, after the §7.3 two-lens audit of revision 1 (2026-12-02). Over-merge returned PASS-WITH-FIXES (blockers B1–B3). Atomicity returned FAIL (blockers A1–A4). Every fix is listed in "Audit response" at the end. The changed sentences go back to both auditors. `1-method/framework.md` does not change until both pass.
+
+**Test passage:** Mosiah 18 (Stan: *"I will not be happy until I see better, more granular splits in Mosiah 18"*). readers-bofm's sheet: `readers-bofm/2-evidence/mosiah-18-w46-sim-2026-12-02.md` (4f9448c).
 
 ## What changes, and what does not
 
 - **Changes:**
   - §2 step 1: the licence becomes the seam list.
   - §2 step 2: the guard is named rule by rule.
-  - §2 step 3: activation is a weighing with the clause default kept.
+  - §2 step 3: activation becomes a weighing, with the clause default kept and every break taken today kept.
   - The length paragraph becomes a size paragraph.
+  - One sentence is added to the punctuation paragraph (m95).
   - Status lines head §2.1, its named classes and §2.2.
-- **Unchanged text:**
-  - §2's definition paragraph;
-  - step 4;
-  - the detailed rules of §2.1: closure tests, valency, complement-vs-quote, citations, restrictive relatives, reason clauses, the six allowances, the named classes;
-  - the punctuation paragraph;
-  - §2.2's body.
-  
-  Each of these is read under the status key at the head of §2.1. Rewording them is later work, one rule at a time.
-- **Not changed by this proposal:**
-  - any reader's engine or published line;
-  - any number (spans, weights, thresholds stay per-corpus calibration).
-  
-  Publication stays gated by w37: "nothing is published until a simulation has been judged".
+- **Unchanged text:** §2's definition paragraph, step 4, the detailed rules of §2.1, the punctuation paragraph's existing text, and §2.2's body. Each is read under the status key at the head of §2.1, and where a status line names a sentence as superseded, the status line governs. Rewording them is later work, one rule at a time.
+- **Not changed:** any reader's engine or published line, and any number. Publication stays gated by w37.
 
-## §2 step 1: current text
+## §2 step 1: proposed (replaces step 1's first sentence; the form-of-address text after it is unchanged)
 
-> 1. **Grammar licenses** where a break *may* fall: between clauses (main or subordinate — a later conjoin whose verb is gapped from the conjoin before it is an elliptical clause and counts, within §2.1's gapping floor; m37 (a)); before an interjection or a form of address **that opens a clause**; at the explicit author markers of §2.2; and before a line of a named class whose own ruling grants it a licence limited to that class (§2.1, named classes; m46). The break before an interjection or a form of address is licensed, but it does not stand as a line by itself: … [form-of-address text, unchanged below]
-
-## §2 step 1: proposed
-
-> 1. **Grammar licenses where a break *may* fall: at a seam** (atu-nlp-wiki w37 (b), `atu-nlp-wiki/wiki/seam.md`; m86). The licence is wider than the clause. Clause boundaries stay the first seam to use, and the old habit of splitting only there is what w37 corrects. Seams are ranked after Levelt-1989 p.304: the end of a clause, then the end of a sentence constituent, then the end of a phrase.
->    - **S-a clause-like:** between clauses, main or subordinate, and before a non-finite clause with dependents of its own. A later conjoin whose verb is gapped from the conjoin before it is an elliptical clause and counts, within §2.1's gapping floor (m37 (a)). Highest rank.
->    - **S-g after a heavy subject:** between a subject and its predicate. Second rank.
->    - **S-b member:** between coordinated members (*either … or* included) and after the shared head of a series.
->    - **S-c non-integrated:** around an apposition, a vocative, a disjunct or conjunct set between a head and its later dependents, and before a relative or participle that describes rather than defines (w47; §2.1).
->    - **S-d fronted:** after a fronted element (a topic, a fronted adverbial or clause, a discourse marker).
->    - **S-e regulatory:** around a stand-alone *behold* or *yea*, from a closed per-corpus list. A frame that takes a complement ("I say unto you, that …", "it came to pass that …") is a verb with its complement, not S-e.
->    - **S-f resumption:** where an interrupted clause resumes after an aside. The resumed piece is tested together with the piece before the aside, as one clause.
+> 1. **Grammar licenses where a break *may* fall: at a seam** (atu-nlp-wiki w37 (b), `atu-nlp-wiki/wiki/seam.md`; m86). The licence is wider than the clause. Clause boundaries stay the first seam to use; what w37 corrects is the old habit of splitting only there. Seams are ranked after Levelt-1989 p.304: the end of a clause, then the end of a sentence constituent, then the end of a phrase.
+>    - **S-a clause-like:** between clauses, main or subordinate, and before a non-finite clause with dependents of its own that is not a complement its verb or adjective requires. A later conjoin whose verb is gapped from the conjoin before it is an elliptical clause and counts, within §2.1's gapping floor (m37 (a)). A relative clause or participle on a noun is a seam only as S-c, when it describes; otherwise it is no seam (step 2). Highest rank.
+>    - **S-g after a heavy subject:** between a subject and its predicate, when the subject is heavy, or short but wholly new information (seam.md S-g). Never after a bare pronoun subject, and never inside a subordinate clause between its subject and its verb ("save it / were"). Second rank.
+>    - **S-b member:** between coordinated members (*either … or*, *both … and* included), and after the shared head of a series, unless that head is a verb or preposition whose complement the series is.
+>    - **S-c non-integrated:** around an apposition, or a disjunct or conjunct set between a head and its later dependents, and before a relative or participle that describes rather than defines (w47; step 2). It is also the seam before a vocative, but the vocative stays on its clause's line, as the form-of-address rule below says (m65).
+>    - **S-d fronted:** after a fronted element: a topic, including a fronted object waiting for its verb (m96), a fronted adverbial or clause, or a discourse marker. A one-word discourse marker stays on the line of the clause it opens.
+>    - **S-e regulatory:** before or after a stand-alone *behold* or *yea*, from a closed per-corpus list. The word stays on the line of the clause it opens. A frame that takes a complement ("I say unto you, that …") is a verb with its complement, not S-e. BoFM's "And it came to pass" frame line is readers-bofm's ruling a51.
+>    - **S-f resumption:** where an interrupted clause resumes after an aside. The resumed piece is tested together with the piece before the aside, as one clause. Every line still answers the grammar bars as it stands: an aside never leaves at the end of a line an auxiliary, a preposition, a subordinator, a coordinator, or a verb whose required complement lies past the aside.
 >
->    Every seam detector keys on punctuation-invariant structure; the punctuation bar (below) governs every one (m86; m94). Two kinds of break that the old licence granted separately are now seams: §2.2's markers (now a motivation in step 3) and the named classes of §2.1 (whose gate becomes the per-corpus protocol for calibrating a sub-clausal seam, m86). [form-of-address text, unchanged: "The break before an interjection or a form of address is licensed, but it does not stand as a line by itself: … (Matt 21:38 δεῦτε / ἀποκτείνωμεν αὐτόν)."]
+>    Every seam detector keys on punctuation-invariant structure. The punctuation bar (below) governs each one (m86, m94, m95). §2.2's markers become a motivation in step 3, and the named classes of §2.1 become calibrations of these seams. Their gate becomes the per-corpus protocol for calibrating a sub-clausal seam (m86).
 
-## §2 step 2: current text
+## §2 step 2: proposed (replaces step 2)
 
-> 2. **The bidirectional test guards — §2.1 in full**: the two closure conditions with the valency note, the complement-vs-quote rule, the reason-clause rule and the restrictive-relative corollary. A licensed break may be taken only if **both** resulting lines pass it — the one exception is §2.2's BoFM a1 verbless amplifier, under the conditions stated there. A guard failure never joins two independent sentences: that case goes to v3/v4 (§2.1, m37 (e)).
-
-## §2 step 2: proposed
-
-> 2. **The guard: §2.1.** A licensed break may be taken only if **both** resulting lines pass §2.1. The one exception is §2.2's BoFM a1 verbless amplifier, under the conditions stated there. Only two kinds of rule are guards, and nothing in step 3 overrides either:
->    - **The grammar bars**, the rules the guard grounding audit grades GRAMMAR (w46 (a′); `atu-nlp-wiki/wiki/guard-grounding-audit.md`).
->      - A line may not end right after a preposition, a determiner or an auxiliary.
->      - It may not separate an auxiliary or copula from its verb, even across the subject ("did my brother Laman / stir up").
->      - It may not separate a verb from a complement it requires: a clausal object or subject, an open complement, a verb chain ("brought to pass"), or a speech or performative frame and its content.
->      - It may not separate an adjective from its complement ("desirous to know").
->      - It may not separate a comparative or subordinating head from what it requires, and no line ends on *save*, *except*, *than*, *as*, *if* or *lest*.
->      - It may not cut a cleft.
->      - It may not separate a noun from a relative or participle that defines it (w47 decides which ones define; §2.1).
->      - The closure tests that are grammar also bar: pro-drop and verbless closure, gapping restoration, the backshift definitions, and deixis to the speech situation.
->    - **Backward containment**, `[ours]`, which stays a guard (m86, m90). Its reach is a tuned number.
+> 2. **The guard: §2.1.** A licensed break may be taken only if **both** resulting lines pass §2.1. The a1 verbless amplifier is excepted from the closure tests only, under §2.2's conditions. It answers every grammar bar and backward containment. Three kinds of rule are guards, and nothing in step 3 overrides any of them.
 >
->    **Two rulings also bar.**
->    - m40's subject bar holds between two coordinated members and before a bare member inside a subject (m93).
->    - A bare function word, or a postposed negator, never stands alone.
+>    **(a) The grammar bars** (m86; seam.md § "Not a seam"; the dependencies the guard grounding audit grades GRAMMAR, with the line bar itself `[ours]`; w46 (a′)). A break may not:
+>    - end a line right after a preposition, a determiner, an auxiliary, a subordinator, a coordinator, a focusing word (*also*, *even*) or the infinitive *to*, or cut a coordinator from its member with an aside;
+>    - separate an auxiliary or copula from its verb, even across the subject ("did my brother Laman / stir up"), or a bare verb from the auxiliary or modal it shares with the verbs before it (Mosiah 2:21 "may live and move and do"; m37 (c); the grounding audit's "GRAMMAR support");
+>    - separate a verb from a complement it requires. That covers its object, a fronted object excepted (S-d), an obligatory prepositional complement, a clausal object or subject, an open complement (a participle that is a perception verb's predicative complement included: 1 Ne 11:24), a verb chain ("brought to pass"), and a performative or speech frame and a content clause it takes as complement ("I say unto you [that] …", indirect speech). A quotative frame before distinct direct discourse is not barred: the frame stands by the cataphoric carve-out (§2.1 complement-vs-quote; m33);
+>    - separate an adjective from its complement ("desirous to know");
+>    - separate the first term of a correlative from its second (*so many … as*, *better … than*, *so … that*, *such … that*), or end a line on *save*, *except*, *than*, *as*, *if* or *lest*;
+>    - cut a cleft;
+>    - cut a noun phrase inside itself, either a prenominal modifier from its noun ("the plain / and most precious parts") or a member that shares the first member's determiner or postmodifier ("the power, and sufferings, / and death of Christ");
+>    - separate a noun or pronoun from a relative, participle or infinitive that defines it, or from a complement clause of the noun ("a covenant / to serve him"), or from a relative or participle that w47's cues leave unclassified. Unclassified cases are not split; they are listed for v3/v4 (w47; m86; m41). Per-instance judgment may add a bind and never releases one (§2.1 restrictive-relative corollary; class 1 (iv), (vi)).
 >
->    Every other rule of §2.1 is a weight in step 3 or a ruling tagged `[ours]` (the status key at the head of §2.1). A guard failure never joins two independent sentences: that case goes to v3/v4 (§2.1, m37 (e)).
+>    The closure tests that are grammar also bar: pro-drop and verbless closure, gapping restoration, the backshift definitions, and deixis to the speech situation.
+>
+>    **(b) Backward containment** (`[ours]`) stays a guard (m86, m90). Its reach is a tuned number.
+>
+>    **(c) Rulings that bar:**
+>    - m40's subject bar: no break inside a subject before its verb (m86). It is a weight, not a bar, only at the sites m93 and m96 name: an apposition, a relative or participle w47 classes as describing, and between members of a series of three or more.
+>    - A bare function word, an interjection, a hortatory particle or a form of address never stands as a line by itself, save m65's whole-turn address (step 1), and a postposed negator is never stranded.
+>    - Every ruling tagged `[ours]` in the status key keeps its force as ruled until the simulation tests it (w46: OURS rules "stay as rulings"; for example m38, a gapped speech frame joins its quotation). Only the weights listed in step 3 are weights.
+>
+>    A guard failure never joins two independent sentences: that case goes to v3/v4 (§2.1, m37 (e)).
 
-## §2 step 3: current text (first sentence, then the rest unchanged)
+## §2 step 3: proposed (inserted before "The **read-aloud test** asks …"; the rest of step 3 is unchanged except the one parenthesis named below)
 
-> 3. **Activation.** A break that is licensed and guarded **is taken**, unless a ratified join-default or the read-aloud test affirmatively joins it. …
-
-## §2 step 3: proposed (inserted before "The **read-aloud test** asks …"; the rest of step 3 unchanged)
-
-> 3. **Activation.** **At a clause seam (S-a)**, a break that is licensed and guarded **is taken**, unless a ratified join-default or the read-aloud test affirmatively joins it (m87). This holds in a line of any length (m92). **At a seam below the clause (S-b to S-g)**, the break is taken only when a motivation or size pressure (below) carries it past the corpus's threshold (m87).
->    - **Motivations** (`atu-nlp-wiki/wiki/seam.md`):
+> 3. **Activation.** **At a clause seam (S-a)**, a break that is licensed and guarded **is taken**, unless a ratified join-default or the read-aloud test affirmatively joins it (m87 under the span; m92 (2) past it). No weight, `[ours]` weight or counterforce joins at a clause seam. Weights act there only as positive signs at a ratified join-default site. Everywhere else, the default and the both-tail-signs rule decide (m87, m88). **At a seam below the clause (S-b to S-g)**, a break is taken when a motivation or size pressure carries it past the corpus's threshold (m87), with one exception, which keeps every break taken before this rewrite. A break below the clause that the text before this rewrite takes keeps the clause default: taken unless a ratified join-default or the read-aloud test joins it (m88). That covers:
+>    - a §2.2 registry marker;
+>    - the line of a named class under its own licence (class 0, class 1);
+>    - m33's whole-turn form of address.
+>
+>    Where a line qualifies as S-a, S-a's default governs, whatever lower seam it also is.
+>    - **Motivations** (seam.md):
 >      - discontinuity of time, place, participant or action (matrix D3);
 >      - a series of three or more members, in any register (D4). Once such a series is broken, every member is weighted to break alike (w48, `[ours]`);
->      - an author marker, i.e. §2.2's registry (D5);
+>      - an author marker from §2.2's closed registry (D5);
 >      - an interruption or its resumption (S-c, S-f);
 >      - a new referent.
->    - **Weights**, the rules w46 (a′) grades TENDENCY:
+>    - **Weights**, the rules w46 (a′) grades TENDENCY. Each adds to a break or holds one only below the clause:
 >      - a reason clause breaking;
->      - one main clause per line (m37 (e));
+>      - one main clause per line. This weight only adds to a break; m37 (e)'s rule that nothing joins two independent sentences stands (step 2);
 >      - heavy parallel members (m40);
 >      - a coordinated verb with its own new idea (readers-bofm a67);
 >      - an appositive subject (a63);
 >      - a rhetorical-period member (m84).
 >    - **Weights tagged `[ours]`:**
->      - the bare coordinated member (m37 (c) / m39, narrowed to lexicalized or given pairs);
+>      - the bare same-event coordinated verb (m37 (c)'s first sentence and m39, narrowed to lexicalized or given pairs). A shared-auxiliary series is a grammar bar (step 2);
 >      - the N=3+ cliff;
->      - m40's subject bar at an apposition, a describing relative or a series of three or more (m93).
->    - **Counterforces:** continuity, too short, balance, accessibility. Too short, balance and accessibility decide only among seams that w37 newly opens; they never join a seam step 3 takes today (m88). One tail sign never joins (m27).
+>      - m40's subject bar at the sites m93 and m96 name.
+>    - **Counterforces:**
+>      - continuity, which joins only when both tail signs hold: the same referents **and** the same event or its result, with nothing positive beyond its own clause. One tail sign never joins (w20 matrix; m88);
+>      - too short;
+>      - balance;
+>      - accessibility.
 >
->    Weights, curve and threshold are per-corpus calibration starting points (m86: m46/m81's gate is the calibration protocol). The BoFM fit is to Stan's own lines first; where they leave the numbers free, the finer setting is taken (m92). The **read-aloud test** asks … [unchanged from here]
-
-## Length paragraph: current text
-
-> **Line length is a detector, and past the ceiling an activating cue only** — … [the whole paragraph from "Line length is a detector" to "(§7.3 #11)."]
+>      Too short, balance and accessibility decide only among seams that w37 newly opens; they never join a seam step 3 takes today (m88). A cue alone never joins (m27).
+>
+>    Weights, curve and threshold are per-corpus calibration starting points (m86: m46/m81's gate is the calibration protocol). The BoFM fit is to Stan's own lines first; where they leave the numbers free, the finer setting is taken (m92). [In the unchanged remainder, "(lowered inside a line past its corpus's ceiling: length, below; w36)" becomes "(lowered inside a line past its governing band's span: size, below; w37)".] The **read-aloud test** asks … [unchanged from here]
 
 ## Size paragraph: proposed (replaces the whole length paragraph; the closing sentence on (A) and (B) is kept)
 
-> **Size sets the pressure; it never creates a seam, never crosses a guard and never joins** (atu-nlp-wiki w37 (b) (1), which amends w21 and replaces w36's lowered threshold).
+> **Size sets the pressure. It never creates a seam, never crosses a guard and never joins** (atu-nlp-wiki w37 (b) (1). This amends w21 and moves w36's lowered threshold from the 14-word ceiling to the governing band's span.)
 > - There are two bands: oral (Chafe-1988 p.407, about 4.5–6.6 words per unit) and silent (p.411, about 9.4–10.6).
 > - Pressure begins past the governing band's span, stays weak through the silent band, and grows past it.
+> - **At a ratified join-default site**, inside a line past the governing band's span, the positive signs need reach only 1 instead of 2 (`atu-nlp-wiki/wiki/boundary-decision-matrix.md` § Size; w37, replacing w36's ceiling). Size pressure never raises a threshold.
 > - **Which band governs is an audience question.** The BoFM's initial edition is built for children and second-language readers, so the oral band governs there, with pressure from about 6 words (w40). A fluent-reader level is deferred.
-> - **Past the outer bound** (Marschall L2, 35 syllables, about 25 English words), a line must split at its best licensed, guarded seam, whether or not a motivation is present. A line past the bound with no such seam goes to v3/v4 (m41).
-> - **Scrutiny stays in two tiers:**
+> - **Past the outer bound** (Marschall L2, 35 syllables, about 25 English words), a line must split at its best licensed, guarded seam, whether or not a motivation is present.
+> - **Scrutiny keeps two tiers:**
 >   1. Automatic: a line past its band's span is re-examined, and every licensed, guarded seam in it is reported with its reasons.
->   2. Human review: a line past the outer bound with no seam, or one whose inner seam came close, goes to the v3/v4 queue, with published lines kept meanwhile (m41).
+>   2. Human review: these go to the v3/v4 queue, with published lines kept meanwhile (m41):
+>      - a line past the silent band (about 13 words) that keeps a licensed, guarded seam unused, or that no seam could shorten;
+>      - a line past the outer bound with no seam;
+>      - a line whose inner seam came within one point of the decision.
 > - Spans and bounds are per language and are the wiki's to ground. Each corpus calibrates on its own witness (§7.3 #11).
 >
 > In the text below, **(A)** means passing the bidirectional test (§2.1) and **(B)** the explicit-marker licence (§2.2).
 
+## Punctuation paragraph: one sentence added (m95)
+
+> Appended after "… laundered through the parser.": **The same holds for a v3 reader.** An adjudication that decides a break is made on punctuation-stripped text. A verdict reached on punctuated text stands only where a stripped rerun agrees (m95).
+
 ## §2.1: the status key's lead (replaces the blockquote's first sentence)
 
-> **Status of each rule below** (Stan's ruling of atu-nlp-wiki w46 (a′), 2026-12-02, *"w46: a′"*; w47 and w48; m93, m94). **Under the seam licence (§2 step 1), forward closure is the grammar bars.** A line at a licensed seam need not be a clause: an S-b member, an S-c aside, an S-d frame or an S-g subject may stand. The closure tests below still decide two things: whether a break crosses a grammar bar, and, where the line is a clause, whether it closes. Read each rule with this status:
+> **Status of each rule below** (Stan's ruling of atu-nlp-wiki w46 (a′), 2026-12-02, *"w46: a′"*; w47 and w48; m93–m96). **Under the seam licence (§2 step 1), a line bounded by licensed seams may stand unless a grammar bar, a ruling that bars, or backward containment forbids it (§2 step 2).** It need not be a clause: an S-b member, an S-c aside, an S-d frame or an S-g subject may stand. The closure tests below decide whether a bar is crossed. Read each rule with this status:
 
 (The status bullets that follow are kept as they stand after m94.)
 
 ## Named classes: status line (prefixed to "**Named classes** (m46; ruled as m81 …")
 
-> *Status (m86, m91):* under the seam licence a line below the clause no longer needs a named class to exist. Each class is now the BoFM calibration of a seam: class 0's allowances and class 1 calibrate S-a non-finite and S-c seams, and the m84 and a63 candidates calibrate S-b and S-c. The gate (a)–(g) is the protocol for calibrating a sub-clausal seam in a corpus. The conditions below stay in force as those calibrations until each is redrafted.
+> *Status (m86, m91):*
+> - Under the seam licence a line below the clause no longer needs a named class to exist. This paragraph's sentences "A line that is not grammatically complete is forward-closed only through a named class" and "A line that fails the grammatical tests and is in no named class stays joined" are superseded by §2 steps 1 and 2.
+> - Each class is now the BoFM calibration of a seam: class 0's allowances and class 1 calibrate S-a non-finite and S-c seams; the m84 and a63 candidates calibrate S-b and S-c. The gate (a)–(g) is the protocol for calibrating a sub-clausal seam in a corpus. The conditions below stay in force as those calibrations until each is redrafted.
+> - A break a class licenses today keeps the clause default (§2 step 3).
+> - Class 1 (v) is narrowed by m96: a participle w47 classes as describing may stand inside a subject, weighted.
+> - The cataphoric carve-out, listed in class 0, is not a calibration. It is the limit of the speech-frame bar (§2 step 2) and stays as stated.
 
 ## §2.2: status line (prefixed to its first paragraph)
 
-> *Status (m86, m91):* §2.2 is no longer the only licence below the clause, since the seam list licenses those breaks. Its closed Marker Registry is now the closed list of the D5 motivation (§2 step 3). The firewall stays: no analyst overlay, and keys are discrete author lexemes, never inferred parallelism, accentuation or genre. Seams are structural; motivations are closed lists. The a1 verbless amplifier keeps its guard exception under the conditions below.
+> *Status (m86, m91):*
+> - §2.2 is no longer the only licence below the clause; the seam list licenses those breaks. A marker never licenses a break where no seam is.
+> - Its closed Marker Registry is now the closed list of the D5 motivation (§2 step 3). A break at a registry marker that §2.2 takes today keeps the default action below (§2 step 3).
+> - The firewall stays: no analyst overlay, and the markers are discrete author lexemes, never inferred parallelism, accentuation or genre.
+> - The a1 verbless amplifier is excepted from the closure tests only. It answers every grammar bar and backward containment.
 
+## Mosiah 18 against this text (readers-bofm sheet at 4f9448c)
 
-## Punctuation paragraph: one sentence added (m95)
+Licensed, guarded and activated by this text:
+- 18:2 "and the redemption of the people," and "and his resurrection …" (S-b members, D4);
+- 18:7 "after many days / there were …" (an S-d frame, then S-a);
+- 18:13 "as a testimony …" and "until you are dead …" (S-a);
+- 18:18 "even one priest to every fifty of their number / did he ordain" (S-d, a fronted object; m96);
+- 18:21 "having one faith …" and "having their hearts knit …" (S-a, non-finite);
+- 18:27 "every one according to that which he had" (S-c);
+- 18:32 "the king, / having discovered a movement among the people, sent …" (S-c, a perfective participle w47 classes as describing, inside a subject; m96).
 
-> Appended after "… laundered through the parser.": **The same holds for a v3 reader:** an adjudication that decides a break is made on punctuation-stripped text, and a verdict reached on punctuated text stands only where a stripped rerun agrees (m95).
+Barred by this text:
+- 18:2 "the power, and sufferings, / and death of Christ" (a noun phrase cut inside itself). Stan's own line keeps it whole.
+- 18:13 "a covenant / to serve him" (a noun's defining infinitive). The sheet keeps it whole.
+- 18:13 "Helam, / I baptize thee" (a vocative inside a longer turn).
 
-## Mosiah 18 against this text (the test passage)
+To review (v3/v4):
+- 18:2 "the redemption of the people / which was to be brought to pass": no punctuation-free cue classes it (w47). readers-bofm's a70 readers judged it describing, but on punctuated text. It stands only if their stripped rerun agrees (m95).
+- 18:24 "priests / whom he had ordained" and 18:32 "day / that they were assembling" (w47: unclassified).
 
-The following were read on readers-bofm's sheet (826ae4c); each is a break the text above licenses, guards and activates:
-- 18:2 "and the redemption of the people," and "and his resurrection …": S-b members, D4.
-- 18:7 "after many days / there were …": an S-d frame, then S-a.
-- 18:13 "as a testimony …" and "until you are dead …": S-a, the second with a fronted time frame.
-- 18:21 "having one faith …" and "having their hearts knit …": S-a non-finite.
-- 18:27 "every one according to that which he had": S-c.
+Sent to the wiki, not decided here:
+- 18:19 "teach nothing / save it were …": whether exceptive *nothing … save* is a correlative bar.
+- Whether S-f's "each line answers the bars as it stands" needs a theory ruling beyond w39.
 
-Two things the text leaves open:
-- **18:2 "which was to be brought to pass"** goes to review (v3/v4). w47's unique-head cue does not class "the redemption of the people", and its comma cue is withdrawn (m94; atu-nlp-wiki eaa07e5). Stan's own line is the review's answer.
-- **18:9 "at all times / and in all things, and in all places"** is an uneven break of a three-member series. Under w48 the weight goes to breaking every member alike.
+## Audit response (revision 1 → 2)
 
-One thing this text forbids:
-- **18:2 "and death of Christ"** under one determiner ("the power, and sufferings, and death of Christ") is one noun phrase, a grammar bar in readers-bofm's simulation. Stan's own line keeps it whole, so text and anchor agree.
-
-## Audit questions
-
-- **Over-merge lens.** Does any proposed sentence join, or let a counterforce or weight join, a break the current text takes? Check:
-  - step 3's clause default;
-  - m88;
-  - "a guard failure never joins two independent sentences".
-- **Atomicity lens.** Does any proposed sentence license a break that strands a fragment? That is, a break that crosses a grammar bar, cuts a defining relative or a required complement, or leaves a function word line-final. Is the guard list complete against `atu-nlp-wiki/wiki/seam.md` § "Not a seam (the veto list)" and m86's list?
-- **Both lenses:**
-  - every rule cited matches its Decision-Log or wiki Decision-Log row;
-  - nothing here contradicts a ruling of Stan's (the punctuation bar in particular).
+| Finding | Response |
+|---|---|
+| Over-merge B1, the speech-frame bar would join quotative frames | Adopted: the bar covers a content clause taken as complement; a quotative frame before direct discourse stands (step 2 (a)) |
+| B2, w36's lowered threshold dropped | Adopted: kept and moved to the band span (size paragraph), with step 3's parenthesis updated |
+| B3, breaks taken today below the clause would be threshold-gated | Adopted: they keep the clause default (step 3; named-class and §2.2 status lines) |
+| F1, weights at clause seams | Adopted |
+| F2, tail signs credited to m27 | Adopted: credited to the w20 matrix and m88; m27 kept for "a cue alone never joins" |
+| F3, m37 (e) as a weight | Adopted: the weight only adds; m37 (e)'s no-join rule stands |
+| F4, human-review tier | Adopted (matrix § Size wording) |
+| N1–N3 | Adopted (N3: 18:2 to review) |
+| Atomicity A1, an unclassified relative falls through to a break | Adopted |
+| A2, the verb's object | Adopted for the object, prepositional complement and S-b shared head. **Rejected for a fronted object (S-d), now m96:** seam.md:57 says a subject waiting for its verb "is the clause's own division, not an open slot", since a test against open slots "would forbid S-g itself". A fronted topic waiting for its verb is the same shape, and Scheppers lists "topic NPs" among fronted cola (seam.md S-d). The wiki is asked to confirm |
+| A3, a noun phrase cut inside itself | Adopted, so the 18:2 "and death of Christ" claim now holds |
+| A4, a lone vocative or interjection | Adopted |
+| A5, the shared-auxiliary series | Adopted as a grammar bar |
+| A6, pronoun heads | Adopted |
+| A7, a noun's complement infinitive or clause | Adopted |
+| A8, m40 beyond m93 | Adopted as wording. Widening to a describing participle is the new decision m96, which narrows class 1 (v) (18:32) |
+| A9, S-g's "heavy" | Adopted |
+| A10, stranded function words | Adopted |
+| A11, correlatives | Adopted. Exceptive *nothing … save* (18:19) is sent to the wiki |
+| A12, perception-verb complements | Adopted |
+| A13, an aside leaving a head open | Adopted as S-f's last sentence; the wiki is asked whether it needs a theory ruling |
+| A14, the a1 exception | Adopted |
+| A15 (a)–(d), status-line consistency | Adopted |
+| A16, the force of `[ours]` rulings | Adopted |
+| A17, the "grades GRAMMAR" citation | Adopted |
+| A18, "it came to pass that" vs a51 | Adopted: example dropped, a51 cited |
+| Nits N1–N5 | Adopted |
