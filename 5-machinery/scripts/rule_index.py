@@ -62,6 +62,8 @@ HEADING = re.compile(
     r"^(?P<h>#{2,4})\s+(?:\d+(?:\.\d+)*[a-z]?\s+)?\**(?P<id>" + ID + r")\**"
     r"\s*(?:[—–:]|-\s|$)\s*(?P<title>.*?)\s*$")
 JM_HEADING = re.compile(r"^#{2,4}\s+(?P<id>(?:TNK-)?JM(?:\d+[a-z]?)?-[a-z0-9-]+)\s*$")
+# Greek binding rules: "## GRK-G1 Object-slot test" (ID, space, title; no dash)
+GRK_HEADING = re.compile(r"^#{2,4}\s+(?P<id>GRK-G\d{1,2})\s+(?P<title>[A-Z].*?)\s*$")
 # A rule-registry table row (readers-gnt canon: "| R2 | Never dangle a conjunction | Layer 1 | ..."):
 # the ID alone in the first cell, a title in the second.
 REGISTRY_ROW = re.compile(
@@ -82,7 +84,7 @@ def parse(lines):
             continue
         if in_fence:
             continue
-        m = HEADING.match(line) or JM_HEADING.match(line)
+        m = HEADING.match(line) or JM_HEADING.match(line) or GRK_HEADING.match(line)
         kind = "heading"
         if not m:
             m, kind = REGISTRY_ROW.match(line), "registry"
@@ -136,11 +138,12 @@ def calibrate():
         "### GNT-R11 — Direct Speech Introduction",
         "### BOFM-EP-1: \"According To\" Manner vs. Source",
         "### BOFM-M4-1: Subject-Orphan Predicate Completion",
+        "## GRK-G1 Object-slot test[^1]",
     ]
     want = ["R28", "B5", "LXX-B5", "R28-ext", "M4-GNT-1", "R18a-GNT", "G1",
             "JM125-verb-object-bond", "JM13-maqqef-group",
             "TNK-JM154-verbless-clause-nucleus", "TNK-JM103e-compound-prep-object",
-            "TNK-JM-oath-formula", "GNT-R11", "BOFM-EP-1", "BOFM-M4-1"]
+            "TNK-JM-oath-formula", "GNT-R11", "BOFM-EP-1", "BOFM-M4-1", "GRK-G1"]
     bad = [
         "```", "# R11 — Direct speech introduction (canon §3.6)", "```",  # inside a fence
         "### H1. The 2026-04-30 cascade-on-main-thread anti-pattern",       # numbered list, not a rule

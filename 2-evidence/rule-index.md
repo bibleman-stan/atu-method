@@ -21,16 +21,16 @@ These rule numbers exist in more than one corpus; the titles show whether it is 
 - **B6**: hebrew (cross): *Casus pendens resumption* · lxx: *Genitive absolute binds backward (Greek-original)*
 - **B7**: hebrew (cross): *Bare wayyiqtol pair (hendiadys-like)* · lxx: *ὅτι complement of cognition / perception binds backward*
 - **B8**: hebrew (cross): *Hineh-presentative + asyndetic-qatal attribute* · lxx: *Discourse particle δέ / γάρ / μέν / οὖν: NO-OP (clarifi*
-- **B9**: hebrew (cross): *Ne'um authenticating formula* · lxx: *Asyndetic predicate (Hebrew B14 analog): NOT PORTED*
+- **B9**: hebrew (cross): *Ne'um authenticating formula* · lxx: *Asyndetic predicate (Hebrew HEB-B14 analog): NOT PORTED*
 - **R1**: bofm: *AICTP Formula Integrity* · gnt: *No-Anchor Rule*
 - **R5**: bofm: *Equivalence "Or" as Appositive* · gnt: *Never split periphrastic construction*
 - **R6**: bofm: *Causal Clauses Break* · gnt: *Fixed phrases stay together*
 - **R7**: bofm: *Purpose Clauses Break* · gnt: *Vocative units indivisible*
 - **R9**: bofm: *Never End a Line on a Conjunction* · gnt: *Subordinate Clause Binds to Its Matrix*
-- **B10**: hebrew (cross): *Purposive infinitive construct* · lxx: *Hineh-presentative (Hebrew B8): partially ported via LX*
-- **B11**: hebrew (cross): *Verb-of-cognition + ki-complement* · lxx: *Casus pendens (Hebrew B6): NOT PORTED*
-- **B12**: hebrew (cross): *Reop forward-binding* · lxx: *Ne'um authenticating formula (Hebrew B9): partially por*
-- **B13**: hebrew (cross): *Participial attribute (refined)* · lxx: *Participial attribute with εἰμί (Hebrew B13 analog)*
+- **B10**: hebrew (cross): *Purposive infinitive construct* · lxx: *Hineh-presentative (Hebrew HEB-B8): partially ported vi*
+- **B11**: hebrew (cross): *Verb-of-cognition + ki-complement* · lxx: *Casus pendens (Hebrew HEB-B6): NOT PORTED*
+- **B12**: hebrew (cross): *Reop forward-binding* · lxx: *Ne'um authenticating formula (Hebrew HEB-B9): partially*
+- **B13**: hebrew (cross): *Participial attribute (refined)* · lxx: *Participial attribute with εἰμί (Hebrew HEB-B13 analog)*
 - **R10**: bofm: *Never Split Verb from Direct Object* · gnt: *Complementizer hoti — cognition vs. speech*
 - **R11**: bofm: *Never End a Line on an Article (Determiner)* · gnt: *Direct Speech Introduction*
 - **R12**: bofm: *Never Split Auxiliary from Main Verb* · gnt: *Parallel Stacking*
@@ -47,20 +47,28 @@ These rule numbers exist in more than one corpus; the titles show whether it is 
 
 | ID | Title | Defined at | Validators |
 |---|---|---|---|
-| **B1** | Vocative binds backward | `atu-method/1-method/binding-rules-hebrew.md:15` | — |
-| **B2** | Appositive (object-marker check) | `atu-method/1-method/binding-rules-hebrew.md:21` | — |
-| **B3** | Restrictive ʾăšer binds backward | `atu-method/1-method/binding-rules-hebrew.md:28` | — |
-| **B4** | REMOVED | `atu-method/1-method/binding-rules-hebrew.md:36` | — |
-| **B5** | Wayhi temporal frame binds forward | `atu-method/1-method/binding-rules-hebrew.md:42` | — |
-| **B6** | Casus pendens resumption | `atu-method/1-method/binding-rules-hebrew.md:48` | — |
-| **B7** | Bare wayyiqtol pair (hendiadys-like) | `atu-method/1-method/binding-rules-hebrew.md:54` | — |
-| **B8** | Hineh-presentative + asyndetic-qatal attribute | `atu-method/1-method/binding-rules-hebrew.md:60` | — |
-| **B9** | Ne'um authenticating formula | `atu-method/1-method/binding-rules-hebrew.md:66` | — |
-| **B10** | Purposive infinitive construct | `atu-method/1-method/binding-rules-hebrew.md:72` | — |
-| **B11** | Verb-of-cognition + ki-complement | `atu-method/1-method/binding-rules-hebrew.md:78` | — |
-| **B12** | Reop forward-binding | `atu-method/1-method/binding-rules-hebrew.md:84` | — |
-| **B13** | Participial attribute (refined) | `atu-method/1-method/binding-rules-hebrew.md:90` | — |
-| **B14** | Asyndetic predicate (yiqtol / qatal without waw) | `atu-method/1-method/binding-rules-hebrew.md:97` | — |
+| **HEB-B1** | Vocative binds backward | `atu-method/1-method/binding-rules-hebrew.md:15` | — |
+| **HEB-B2** | Appositive (object-marker check) | `atu-method/1-method/binding-rules-hebrew.md:21` | — |
+| **HEB-B3** | Restrictive ʾăšer binds backward | `atu-method/1-method/binding-rules-hebrew.md:28` | — |
+| **HEB-B4** | REMOVED | `atu-method/1-method/binding-rules-hebrew.md:36` | — |
+| **HEB-B5** | Wayhi temporal frame binds forward | `atu-method/1-method/binding-rules-hebrew.md:42` | — |
+| **HEB-B6** | Casus pendens resumption | `atu-method/1-method/binding-rules-hebrew.md:48` | — |
+| **HEB-B7** | Bare wayyiqtol pair (hendiadys-like) | `atu-method/1-method/binding-rules-hebrew.md:54` | — |
+| **HEB-B8** | Hineh-presentative + asyndetic-qatal attribute | `atu-method/1-method/binding-rules-hebrew.md:60` | — |
+| **HEB-B9** | Ne'um authenticating formula | `atu-method/1-method/binding-rules-hebrew.md:66` | — |
+| **HEB-B10** | Purposive infinitive construct | `atu-method/1-method/binding-rules-hebrew.md:72` | — |
+| **HEB-B11** | Verb-of-cognition + ki-complement | `atu-method/1-method/binding-rules-hebrew.md:78` | — |
+| **HEB-B12** | Reop forward-binding | `atu-method/1-method/binding-rules-hebrew.md:84` | — |
+| **HEB-B13** | Participial attribute (refined) | `atu-method/1-method/binding-rules-hebrew.md:90` | — |
+| **HEB-B14** | Asyndetic predicate (yiqtol / qatal without waw) | `atu-method/1-method/binding-rules-hebrew.md:97` | — |
+
+## greek (cross) (3)
+
+| ID | Title | Defined at | Validators |
+|---|---|---|---|
+| **GRK-G1** | Object-slot test[^1] | `atu-method/1-method/binding-rules-greek.md:11` | — |
+| **GRK-G2** | Deixis test | `atu-method/1-method/binding-rules-greek.md:15` | — |
+| **GRK-G3** | Status of the bind/stand rates | `atu-method/1-method/binding-rules-greek.md:19` | — |
 
 ## lxx (14)
 
@@ -75,11 +83,11 @@ These rule numbers exist in more than one corpus; the titles show whether it is 
 | **LXX-B6** | Genitive absolute binds backward (Greek-original) | `atu-method/1-method/binding-rules-lxx.md:139` | — |
 | **LXX-B7** | ὅτι complement of cognition / perception binds backward | `atu-method/1-method/binding-rules-lxx.md:152` | — |
 | **LXX-B8** | Discourse particle δέ / γάρ / μέν / οὖν: NO-OP (clarification rule) | `atu-method/1-method/binding-rules-lxx.md:164` | — |
-| **LXX-B9** | Asyndetic predicate (Hebrew B14 analog): NOT PORTED | `atu-method/1-method/binding-rules-lxx.md:175` | — |
-| **LXX-B10** | Hineh-presentative (Hebrew B8): partially ported via LXX-B0 | `atu-method/1-method/binding-rules-lxx.md:185` | — |
-| **LXX-B11** | Casus pendens (Hebrew B6): NOT PORTED | `atu-method/1-method/binding-rules-lxx.md:195` | — |
-| **LXX-B12** | Ne'um authenticating formula (Hebrew B9): partially ported | `atu-method/1-method/binding-rules-lxx.md:205` | — |
-| **LXX-B13** | Participial attribute with εἰμί (Hebrew B13 analog) | `atu-method/1-method/binding-rules-lxx.md:217` | — |
+| **LXX-B9** | Asyndetic predicate (Hebrew HEB-B14 analog): NOT PORTED | `atu-method/1-method/binding-rules-lxx.md:175` | — |
+| **LXX-B10** | Hineh-presentative (Hebrew HEB-B8): partially ported via LXX-B0 | `atu-method/1-method/binding-rules-lxx.md:185` | — |
+| **LXX-B11** | Casus pendens (Hebrew HEB-B6): NOT PORTED | `atu-method/1-method/binding-rules-lxx.md:195` | — |
+| **LXX-B12** | Ne'um authenticating formula (Hebrew HEB-B9): partially ported | `atu-method/1-method/binding-rules-lxx.md:205` | — |
+| **LXX-B13** | Participial attribute with εἰμί (Hebrew HEB-B13 analog) | `atu-method/1-method/binding-rules-lxx.md:217` | — |
 
 ## bofm (28)
 

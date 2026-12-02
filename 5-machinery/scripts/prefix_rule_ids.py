@@ -29,12 +29,23 @@ if hasattr(sys.stdout, "reconfigure"):
 FAMILIES = {
     # (?<![\w./-]) : not already prefixed (TNK-JM), not inside a path or word
     "tnk": (re.compile(r"(?<![\w./\\-])(?=JM(?:\d{1,3}[a-z]?(?![A-Za-z])|-[a-z]))"), "TNK-"),
+    # Hebrew binding rules B1-B15+. NOT unambiguous corpus-wide (B1-B5 also name
+    # M4 subject shapes and canon-index work items): run it only on files whose
+    # bare B-IDs are all Hebrew rules, and hand-correct any line that is not.
+    "heb": (re.compile(r"(?<![\w./\\§-])(?=B\d{1,2}(?![\w]))"), "HEB-"),
 }
+# Greek binding rules are written §G1; the § is part of the old spelling and is
+# replaced, not kept (§G1 -> GRK-G1). Plain G1 names other things (Tanakh
+# backward-compat labels, BoFM gates) and is never touched.
+GRK = re.compile(r"(?<![\w./\\-])§G(?=\d{1,2}(?![\w]))")
 FENCE = re.compile(r"^\s*(```|~~~)")
 
 
 def prefix_text(text, family):
-    rx, pre = FAMILIES[family]
+    if family == "grk":
+        rx, pre = GRK, "GRK-G"
+    else:
+        rx, pre = FAMILIES[family]
     out, n, in_fence = [], 0, False
     for line in text.split("\n"):
         if FENCE.match(line):
@@ -45,6 +56,11 @@ def prefix_text(text, family):
             out.append(line)
             continue
         new, k = rx.subn(pre, line)
+        if family == "heb":
+            # a hyphen range B1-B14 leaves its second half bare (a preceding
+            # hyphen reads as "already prefixed"): write it HEB-B1–HEB-B14
+            new, k2 = re.subn(r"\bHEB-B(\d{1,2})-B(\d{1,2})\b", r"HEB-B\1–HEB-B\2", new)
+            k += k2
         out.append(new)
         n += k
     return "\n".join(out), n
@@ -60,9 +76,19 @@ def calibrate():
         ("JMX and JMP are not IDs", "JMX and JMP are not IDs"),           # not the family
         ("```\n### JM13-maqqef-group\n```", "```\n### JM13-maqqef-group\n```"),  # fenced code
     ]
+    cases = [("tnk", s, w) for s, w in cases] + [
+        ("heb", "## B5 — Wayhi temporal frame binds forward", "## HEB-B5 — Wayhi temporal frame binds forward"),
+        ("heb", "Hebrew B1–B14; new rules use B15+", "Hebrew HEB-B1–HEB-B14; new rules use HEB-B15+"),
+        ("heb", "the 14 rules (B1-B14, B4 retired)", "the 14 rules (HEB-B1–HEB-B14, HEB-B4 retired)"),
+        ("heb", "LXX-B5 and HEB-B5 stay", "LXX-B5 and HEB-B5 stay"),            # already prefixed, either corpus
+        ("heb", "BHSA B5x BB5 B100 §B2 stay", "BHSA B5x BB5 B100 §B2 stay"),     # not the family
+        ("grk", "binding-rules-greek.md §G1–§G3", "binding-rules-greek.md GRK-G1–GRK-G3"),
+        ("grk", "### §G2 — Deixis test", "### GRK-G2 — Deixis test"),
+        ("grk", "G1 gate and G9 label stay", "G1 gate and G9 label stay"),      # plain G-labels are not rules
+    ]
     ok = True
-    for src, want in cases:
-        got, _ = prefix_text(src, "tnk")
+    for fam, src, want in cases:
+        got, _ = prefix_text(src, fam)
         good = got == want
         ok &= good
         print(f"  [{'PASS' if good else 'FAIL'}] {src.splitlines()[0][:50]!r} -> {got.splitlines()[-1][:60]!r}")
@@ -72,7 +98,7 @@ def calibrate():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("paths", nargs="*")
-    ap.add_argument("--family", choices=sorted(FAMILIES))
+    ap.add_argument("--family", choices=sorted(FAMILIES) + ["grk"])
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--calibrate", action="store_true")
     a = ap.parse_args()

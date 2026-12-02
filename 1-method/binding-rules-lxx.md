@@ -43,7 +43,7 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
    biggest source of over-split in the projection-v1 substrate, and the LXX-B0 rule
    (below) collapses it deterministically.
 
-2. **Greek surface features differ.** Hebrew B5 (wayhi temporal frame) is keyed on the
+2. **Greek surface features differ.** Hebrew HEB-B5 (wayhi temporal frame) is keyed on the
    `ויהי` consonants; the LXX renders this as `καὶ ἐγένετο` + temporal phrase. The
    trigger has to be re-keyed on Greek surface forms.
 
@@ -52,7 +52,7 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
    constructions (often projecting from a Hebrew infinitive construct or temporal
    clause). Needs a Greek-original rule.
 
-4. **No Greek vocative-case marker.** Hebrew B1 (Voct clause type from BHSA) does not
+4. **No Greek vocative-case marker.** Hebrew HEB-B1 (Voct clause type from BHSA) does not
    port: BHSA has a clause-type tag for vocative clauses; the LXX projection doesn't
    carry that. We approximate via Greek nominative-of-address / vocative-case
    morphology when available, otherwise rely on LXX-B0.
@@ -79,8 +79,8 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 |---|---|
 | Trigger | curr line is morphologically a vocative or nominative-of-address (single proper noun, or proper noun + repeated proper noun: `Αβρααμ`, `Αβρααμ Αβρααμ`, `Σαμουηλ Σαμουηλ`); detected via: line consists only of tokens with `upos == "PROPN"` (or a 1–2-word line whose tokens are all proper nouns), no finite verb in the line. |
 | Action | BIND backward |
-| Justification | Direct port of Hebrew B1 (Voct → bind). A vocative-only line fails forward grammatical closure (no predication) and fails backward containment (its referent is the addressee just named/about-to-act). The previous speech-frame supplies what it needs. Same bidirectional-test result as Hebrew. |
-| Provenance | Hebrew B1 (vocative-only clause binds backward) |
+| Justification | Direct port of Hebrew HEB-B1 (Voct → bind). A vocative-only line fails forward grammatical closure (no predication) and fails backward containment (its referent is the addressee just named/about-to-act). The previous speech-frame supplies what it needs. Same bidirectional-test result as Hebrew. |
+| Provenance | Hebrew HEB-B1 (vocative-only clause binds backward) |
 | Confidence | HIGH |
 | Risk lens | Over-merge risk: low. The only false positive would be a proper-noun-only utterance standing alone as its own narrative move ("Then: Abraham." — vanishingly rare in LXX prose). |
 | Test cases | Gen 22:1 `Ἁβραάμ Ἁβραάμ` after `καὶ εἶπεν πρὸς αὐτόν` — bind (combined with LXX-B0, same atom). Gen 22:11 vocative `Ἁβραάμ Ἁβραάμ` — bind to preceding speech frame. |
@@ -92,9 +92,9 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 | Trigger (v2, morph-gated) | curr line's first token has CenterBLC TF morph code beginning with `RR` (=`pronoun, relative`). This cleanly admits ὅς / ὅστις / ὅσπερ in any case-number-gender and cleanly excludes (a) the article ὁ (`RA.*`), (b) the conjunction ὡς (lex='os', morph `C`), and (c) the adverb οὗ "where" (lex='os', morph `D`) — all of which lex-only or surface-only triggers wrongly admit. |
 | Trigger (v1 backstop, no morph available) | curr line's first token (after diacritic-strip + lowercase) is in `{ος, ον, ο, οι, η, αι, ων, ω, ους, οις, ας, αις, ης, ηι, ωι}` (forms of relative pronoun ὅς) OR in `{οστις, οντινα, ωτινι, ηντινα, αιτινες, οιτινες, ητις}` (ὅστις). NOTE: this v1 form has documented collisions and is retained only as fallback. |
 | Action | BIND backward |
-| Justification | Direct port of Hebrew B3 (אֲשֶׁר → bind). Restrictive relative clauses bind to their head noun regardless of internal completeness — removing them leaves the head not uniquely identified ([`framework.md` §2.1](<../1-method/framework.md#§2.1 The bidirectional test (the guard)>), "Restrictive relative clause binding"). Universal across Hebrew אֲשֶׁר / Greek ὅς-ὅστις / EME English which-who-that. |
-| Provenance | Hebrew B3 (restrictive ʾăšer binds backward) |
-| Confidence | MEDIUM — heads the same known limitation as B3 (length-dependent over-binding on propositionally weighty relatives). LXX adds a second risk: Greek often uses ὅς for non-restrictive relatives too, which are NOT bindable. The morph gate (RR) eliminates the homograph noise but cannot distinguish restrictive vs. non-restrictive use; that residual is deferred to v2 LLM. |
+| Justification | Direct port of Hebrew HEB-B3 (אֲשֶׁר → bind). Restrictive relative clauses bind to their head noun regardless of internal completeness — removing them leaves the head not uniquely identified ([`framework.md` §2.1](<../1-method/framework.md#§2.1 The bidirectional test (the guard)>), "Restrictive relative clause binding"). Universal across Hebrew אֲשֶׁר / Greek ὅς-ὅστις / EME English which-who-that. |
+| Provenance | Hebrew HEB-B3 (restrictive ʾăšer binds backward) |
+| Confidence | MEDIUM — heads the same known limitation as HEB-B3 (length-dependent over-binding on propositionally weighty relatives). LXX adds a second risk: Greek often uses ὅς for non-restrictive relatives too, which are NOT bindable. The morph gate (RR) eliminates the homograph noise but cannot distinguish restrictive vs. non-restrictive use; that residual is deferred to v2 LLM. |
 | Risk lens | **Over-merge risk: medium** for long ὅς clauses. The Hebrew known-gap applies; the Greek non-restrictive ὅς extends it. Morph gating REMOVED the v1 article-ὁ / conjunction-ὡς / adverb-οὗ false-positive class entirely. |
 | Test cases | Gen 1:7 `ὃ ἦν ὑποκάτω τοῦ στερεώματος` (gold-attached as a relative modifier of `ὕδατος`). Gen 22:2 `ὃν ἠγάπησας` (restrictive on `υἱόν σου`). Counter-test (must NOT fire): Gen 22:7 `ὁ δὲ εἶπεν` — article ὁ, morph RA.NSM, blocked. |
 
@@ -105,8 +105,8 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 | Status (v2, 2026-05-30) | **DEFAULT-DISABLED** via module-top feature flag `ENABLE_KAI_EGENETO=False` in the applier. Rule definition retained for future testing / narrowing experiments. |
 | Trigger (when enabled) | prev line text (diacritic-stripped, lowercased, first 30 chars) begins with `και εγενετο` AND prev line continues with a temporal anchor token from `{εν τω, μετα, οτε, ως, ως δε, ηνικα, εν τη ημερα, εν εκειναις, εν ταις ημεραις, μετα τα ρηματα, μετα ταυτα}` |
 | Action (when enabled) | BIND forward (next line binds to prev) |
-| Justification | Direct port of Hebrew B5 (wayhi temporal frame). Hebrew `וַיְהִי` + temporal anchor renders into Koine as `καὶ ἐγένετο` + temporal phrase. The frame is anaphoric to prior narrative (deictic backward) and fails standalone backward containment; binds forward to the main clause it frames. Same pattern Stan recognized in BoFM "and it came to pass" (AICTP) frames. |
-| Provenance | Hebrew B5 (wayhi temporal frame) |
+| Justification | Direct port of Hebrew HEB-B5 (wayhi temporal frame). Hebrew `וַיְהִי` + temporal anchor renders into Koine as `καὶ ἐγένετο` + temporal phrase. The frame is anaphoric to prior narrative (deictic backward) and fails standalone backward containment; binds forward to the main clause it frames. Same pattern Stan recognized in BoFM "and it came to pass" (AICTP) frames. |
+| Provenance | Hebrew HEB-B5 (wayhi temporal frame) |
 | Confidence | HIGH on the trigger-pattern in Hebrew; the v1 smoke test demonstrated it does NOT transfer cleanly to UD-PTNK gold Greek. |
 | Risk lens | **Over-merge risk: HIGH against UD-PTNK gold.** v1 smoke (2026-05-30) had 2 helped / 16 hurt; gold treats the wayhi-frame as its own ATU even when temporally anchored. Analysis of the 2 helps (Gen 24:45 `πρὸ τοῦ συντελέσαι`, Gen 31:10 `ἡνίκα ἐνεκίσσων`) vs the 16 hurts (e.g. Gen 6:1 `ἡνίκα ἤρξαντο`, Gen 11:2 `ἐν τῷ κινῆσαι`, Gen 19:29 `ἐν τῷ ἐκτρῖψαι`, Gen 22:1 `μετὰ τὰ ῥήματα ταῦτα` — the *canonical* anchor!) revealed **no Greek-surface pattern that separates helps from hurts cleanly** — the same anchor tokens appear in both groups. Per [[memories/operational/feedback_conformance_is_not_correctness.md|feedback_conformance_is_not_correctness.md]], this may reflect the gold-segmenter's behavior rather than methodological truth; revisit when v2 LLM adjudication is available. |
 | Test cases (when re-enabled) | Gen 24:45 (helped in v1). Gen 31:10 (helped in v1). |
@@ -118,8 +118,8 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 |---|---|
 | Trigger | curr line begins (diacritic-stripped, lowercased) with `του ` followed by a token that ends in `-ειν`, `-σαι`, `-ναι`, `-σθαι`, `-εσθαι`, `-σθηναι` (Greek infinitive endings) within the first 3 tokens |
 | Action | BIND backward |
-| Justification | Port of Hebrew B10 (purposive InfC). The Greek genitive-articular infinitive (`τοῦ + INF`) expresses purpose, tightly bound to the main verb. Fails standalone backward containment (the agent is supplied by the main verb). The Hebrew `לִ + InfC` and Greek `τοῦ + INF` are translation-equivalents; the bind decision carries through. |
-| Provenance | Hebrew B10 (purposive infinitive construct) |
+| Justification | Port of Hebrew HEB-B10 (purposive InfC). The Greek genitive-articular infinitive (`τοῦ + INF`) expresses purpose, tightly bound to the main verb. Fails standalone backward containment (the agent is supplied by the main verb). The Hebrew `לִ + InfC` and Greek `τοῦ + INF` are translation-equivalents; the bind decision carries through. |
+| Provenance | Hebrew HEB-B10 (purposive infinitive construct) |
 | Confidence | HIGH |
 | Risk lens | Over-merge risk: low. `τοῦ + INF` is unambiguously a non-finite construction; cannot stand alone as an independent ATU under the bidirectional test. |
 | Test cases | Ruth 1:1 `καὶ ἐπορεύθη ἀνὴρ ἀπὸ Βαιθλεεμ…` + `τοῦ παροικῆσαι ἐν ἀγρῷ Μωαβ` → one ATU. Gen 22:5 `… τοῦ προσκυνῆσαι` (purposive). **⚠ Wrong example (checked 2026-11-30 against `readers-lxx/data/text-files/v1.5/grk/01-genesis/genesis-22.txt`):** Gen 22:5 reads `καὶ προσκυνήσαντες ἀναστρέψωμεν` — an aorist participle, no τοῦ + infinitive. Replacement example to be chosen with the audit-gated fix. |
@@ -130,8 +130,8 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 |---|---|
 | Trigger | prev line ends with a participial speech verb (`λεγων`, `λεγουσα`, `λεγοντες`, `λεγουσαι`, `λεγουσιν`) or a single-token finite speech verb (`ειπεν`, `ειπαν`, `ειπον`, `ελαλησεν`, `εκαλεσεν`) AND prev line is ≤ 3 Greek tokens |
 | Action | BIND forward only if the *Hebrew source atom* of the speech-frame line is the same as the *Hebrew source atom* of the curr line — this is effectively a refinement of LXX-B0 on the speech-frame edge. |
-| Justification | Cross-references [`framework.md` §2.1](<../1-method/framework.md#§2.1 The bidirectional test (the guard)>): "Speech-margin (`וַיֹּאמֶר`) is its own ATU IF AND ONLY IF the following speech can stand alone by the bidirectional test." Greek speech frames behave identically. A *bare single-token* `εἶπεν` or trailing `λέγων` is closer to a single-token wayyiqtol (Hebrew B7 pattern) and tends to bind into the speech act. When Hebrew said it's one atom, we follow. |
-| Provenance | Hybrid: Hebrew B7 (bare wayyiqtol pair) for the single-token-prev signal + LXX-B0 atom-trace for the safety check. NOT a port of Hebrew B4 (which was retired). |
+| Justification | Cross-references [`framework.md` §2.1](<../1-method/framework.md#§2.1 The bidirectional test (the guard)>): "Speech-margin (`וַיֹּאמֶר`) is its own ATU IF AND ONLY IF the following speech can stand alone by the bidirectional test." Greek speech frames behave identically. A *bare single-token* `εἶπεν` or trailing `λέγων` is closer to a single-token wayyiqtol (Hebrew HEB-B7 pattern) and tends to bind into the speech act. When Hebrew said it's one atom, we follow. |
+| Provenance | Hybrid: Hebrew HEB-B7 (bare wayyiqtol pair) for the single-token-prev signal + LXX-B0 atom-trace for the safety check. NOT a port of Hebrew HEB-B4 (which was retired). |
 | Confidence | MEDIUM — Stan's red line is over-merge of speech-frame + content (the framework §2.1 carve-out). Strictly gated on LXX-B0 trace. |
 | Risk lens | **Over-merge risk: HIGH** if applied without the LXX-B0 atom-trace gate. With the gate, risk drops to the LXX-B0 risk profile. |
 | Test cases | Gen 22:1 — `καὶ εἶπεν πρὸς αὐτόν` is its own CATSS line projecting to the `וַיֹּאמֶר` atom; the next line `Ἁβραάμ Ἁβραάμ` projects to the same atom (LXX-B0 already binds it). LXX-B5 would only redundantly confirm. Gen 22:7 short `εἶπεν δέ` + content — bind. |
@@ -155,8 +155,8 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 |---|---|
 | Trigger | prev line's head verb lemma (or last verbal token's lemma) is in `{οιδα, γινωσκω, βλεπω, οραω, ειδω, ακουω, αισθανομαι, μιμνησκομαι, νοεω}` (cognition / perception verbs) AND curr line begins (diacritic-stripped, lowercased) with `οτι ` (followed by anything other than direct-discourse quote markers — the recitative ὅτι discriminator is a v2 task) |
 | Action | BIND backward |
-| Justification | Port of Hebrew B11 (cognition + ki-complement). The ὅτι-clause is the OBJECT of the cognition (a complement, not a separate assertion). Translates directly: Hebrew `יָדַעְתִּי כִּי` → Greek `ἔγνωκα ὅτι`. |
-| Provenance | Hebrew B11 (cognition + ki-complement) |
+| Justification | Port of Hebrew HEB-B11 (cognition + ki-complement). The ὅτι-clause is the OBJECT of the cognition (a complement, not a separate assertion). Translates directly: Hebrew `יָדַעְתִּי כִּי` → Greek `ἔγνωκα ὅτι`. |
+| Provenance | Hebrew HEB-B11 (cognition + ki-complement) |
 | Confidence | MEDIUM — this rule fires on lemma-list cognition without the Macula `that-VP` / `sub-CL` discriminator (framework §2.1 explicitly warns this can over-bind causal ὅτι: Matt 5:36, John 2:18, 1Cor 3:13 are the GNT counter-cases). LXX gold (UD-PTNK) does not expose the role/rule features; we cannot distinguish complement vs. causal ὅτι mechanically here. Deferred to v2 LLM. |
 | Risk lens | **Over-merge risk: medium** — causal-ὅτι false positives possible. KEEP-SEPARATE doctrine ("when in doubt KEEP separate" — [[CLAUDE.md]]) argues for either limiting the lemma list aggressively or punting this rule entirely. **Current default: rule is OFF in the applier (commented out) pending CenterBLC `that-VP`/`sub-CL` projection.** |
 | Test cases | Gen 8:11 `ἔγνω Νωε ὅτι κεκόπακεν τὸ ὕδωρ` — bind. Counter: Gen 1:4 `καὶ εἶδεν ὁ θεὸς τὸ φῶς` + `ὅτι καλόν` — the gold partitions this as ONE atom (so binding gives the right answer here); but `… οὐ φοβῇ τὸν θεόν, ὅτι …` (causal "because") would be over-bound. |
@@ -172,58 +172,58 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 | Confidence | HIGH (this is doctrine) |
 | Test cases | N/A — this rule never fires by design. |
 
-### LXX-B9 — Asyndetic predicate (Hebrew B14 analog): NOT PORTED
+### LXX-B9 — Asyndetic predicate (Hebrew HEB-B14 analog): NOT PORTED
 
 | | |
 |---|---|
 | Trigger | (would be: curr line is a finite verb clause with no leading conjunction) |
 | Action | **NOT PORTED** |
-| Justification | Hebrew B14 (`ZYq0` / `ZQt0`: asyndetic yiqtol/qatal predicate) targets BHSA's clause-type signature for subject-NP + asyndetic-verb that split across two clause-atoms. The LXX projection inherits the Hebrew atom assignment through CATSS; LXX-B0 already collapses these where the projection emits two lines that share an MT atom. Adding a Greek-surface asyndetic-predicate rule would either duplicate LXX-B0 or — worse — fire on genuinely independent Greek asyndetic clauses (e.g. paratactic narrative: "He went. He saw."), which the framework §2.1 commitment to "punctuation has ZERO force; treat parataxis ≡ ccomp" means we must NOT bind. **No Greek analog needed — Hebrew construction is preserved by LXX-B0 trace.** |
-| Provenance | Hebrew B14 (asyndetic predicate) |
+| Justification | Hebrew HEB-B14 (`ZYq0` / `ZQt0`: asyndetic yiqtol/qatal predicate) targets BHSA's clause-type signature for subject-NP + asyndetic-verb that split across two clause-atoms. The LXX projection inherits the Hebrew atom assignment through CATSS; LXX-B0 already collapses these where the projection emits two lines that share an MT atom. Adding a Greek-surface asyndetic-predicate rule would either duplicate LXX-B0 or — worse — fire on genuinely independent Greek asyndetic clauses (e.g. paratactic narrative: "He went. He saw."), which the framework §2.1 commitment to "punctuation has ZERO force; treat parataxis ≡ ccomp" means we must NOT bind. **No Greek analog needed — Hebrew construction is preserved by LXX-B0 trace.** |
+| Provenance | Hebrew HEB-B14 (asyndetic predicate) |
 | Confidence | HIGH (explicitly non-ported with reasoning) |
 
-### LXX-B10 — Hineh-presentative (Hebrew B8): partially ported via LXX-B0
+### LXX-B10 — Hineh-presentative (Hebrew HEB-B8): partially ported via LXX-B0
 
 | | |
 |---|---|
 | Trigger | (Hebrew side: `הִנֵּה X` + asyndetic-qatal attribute. Greek: `ἰδοὺ` + NP + verb.) |
 | Action | **PARTIALLY PORTED via LXX-B0** |
-| Justification | The Hebrew `הִנֵּה X` + descriptive attribute pattern (B8) renders into Greek as `ἰδοὺ X` + clause. Whether this is one ATU or two in Greek depends on whether CATSS aligned them to one MT atom; LXX-B0 collapses if so. Adding a Greek-side `ἰδοὺ`-trigger rule would risk over-merging the *common* case where `ἰδοὺ ἐγώ` ("here I am!") stands alone as a complete response (Gen 22:1, 22:7, 22:11 all have standalone `ἰδοὺ ἐγώ` as their own ATU per gold — **⚠ corrected 2026-11-30:** 22:7 has no `ἰδοὺ ἐγώ`; Abraham answers `τί ἐστιν, τέκνον;` — 22:1 confirmed in the live text). **No clean Greek-surface rule needed — the few B8-pattern cases that survive LXX-B0 are exactly the ones the bidirectional test wants left split.** |
-| Provenance | Hebrew B8 (hineh-presentative) |
+| Justification | The Hebrew `הִנֵּה X` + descriptive attribute pattern (HEB-B8) renders into Greek as `ἰδοὺ X` + clause. Whether this is one ATU or two in Greek depends on whether CATSS aligned them to one MT atom; LXX-B0 collapses if so. Adding a Greek-side `ἰδοὺ`-trigger rule would risk over-merging the *common* case where `ἰδοὺ ἐγώ` ("here I am!") stands alone as a complete response (Gen 22:1, 22:7, 22:11 all have standalone `ἰδοὺ ἐγώ` as their own ATU per gold — **⚠ corrected 2026-11-30:** 22:7 has no `ἰδοὺ ἐγώ`; Abraham answers `τί ἐστιν, τέκνον;` — 22:1 confirmed in the live text). **No clean Greek-surface rule needed — the few HEB-B8-pattern cases that survive LXX-B0 are exactly the ones the bidirectional test wants left split.** |
+| Provenance | Hebrew HEB-B8 (hineh-presentative) |
 | Confidence | HIGH (explicitly non-ported with reasoning) |
 
-### LXX-B11 — Casus pendens (Hebrew B6): NOT PORTED
+### LXX-B11 — Casus pendens (Hebrew HEB-B6): NOT PORTED
 
 | | |
 |---|---|
 | Trigger | (Hebrew: `prev.typ == "CPen"` — left-dislocated topic) |
 | Action | **NOT PORTED** |
-| Justification | Hebrew B6 keys on BHSA's `CPen` clause-type tag, which is a parser-tagged left-dislocation diagnosis. No equivalent tag exists in the LXX projection: CATSS does not parse the Greek, CenterBLC carries only morphology, UD-PTNK gold covers only Gen+Ruth and Stanza-UD doesn't distinguish left-dislocation from topicalized subject. LXX-B0 handles the cases where Hebrew CPen → projected-Greek dislocation if CATSS rolls both lines into one MT atom (which is the typical case). The residual is a v2 task. **No clean Greek mechanical analog available.** |
-| Provenance | Hebrew B6 (casus pendens resumption) |
+| Justification | Hebrew HEB-B6 keys on BHSA's `CPen` clause-type tag, which is a parser-tagged left-dislocation diagnosis. No equivalent tag exists in the LXX projection: CATSS does not parse the Greek, CenterBLC carries only morphology, UD-PTNK gold covers only Gen+Ruth and Stanza-UD doesn't distinguish left-dislocation from topicalized subject. LXX-B0 handles the cases where Hebrew CPen → projected-Greek dislocation if CATSS rolls both lines into one MT atom (which is the typical case). The residual is a v2 task. **No clean Greek mechanical analog available.** |
+| Provenance | Hebrew HEB-B6 (casus pendens resumption) |
 | Confidence | HIGH (explicitly non-ported with reasoning) |
 
-### LXX-B12 — Ne'um authenticating formula (Hebrew B9): partially ported
+### LXX-B12 — Ne'um authenticating formula (Hebrew HEB-B9): partially ported
 
 | | |
 |---|---|
 | Trigger | curr line begins (diacritic-stripped) with `λεγει κυριος`, `φησιν κυριος`, `οραμα` (in oracle headers) |
 | Action | BIND backward |
-| Justification | Direct port of Hebrew B9 (נְאֻם־יהוה). The LXX consistently renders `נְאֻם־יהוה` as `λέγει κύριος` (or `φησὶν κύριος` in some books). The authenticating tag binds to its preceding oath/speech content. |
-| Provenance | Hebrew B9 (ne'um formula) |
+| Justification | Direct port of Hebrew HEB-B9 (נְאֻם־יהוה). The LXX consistently renders `נְאֻם־יהוה` as `λέγει κύριος` (or `φησὶν κύριος` in some books). The authenticating tag binds to its preceding oath/speech content. |
+| Provenance | Hebrew HEB-B9 (ne'um formula) |
 | Confidence | HIGH — narrow trigger, classic formula. |
 | Risk lens | Over-merge risk: very low. The trigger is a fixed phrase; the speech-verb-of-divine-utterance + κύριος combination is overwhelmingly a quoting tag, not an independent matrix clause. |
 | Test cases | Isaiah 1:11 `λέγει κύριος` after content — bind. Gen 22:16 `נְאֻם־יְהוָה` projects to `λέγει κύριος` in LXX (cf. CATSS) — bind. |
 
-### LXX-B13 — Participial attribute with εἰμί (Hebrew B13 analog)
+### LXX-B13 — Participial attribute with εἰμί (Hebrew HEB-B13 analog)
 
 | | |
 |---|---|
 | Trigger | prev line's head verb lemma is `ειμι` (any form of εἰμί) AND curr line begins with a participle (token ending in `-ων`, `-ουσα`, `-ον`, `-σας`, etc., morphological gating preferable when available) |
 | Action | BIND backward |
-| Justification | Port of Hebrew B13. The Hebrew "vehayah + participial attribute" pattern (Ps 1:3 `וְהָיָה כְּעֵץ` + `שָׁתוּל`) translates into LXX as a copula + attributive participle: "ἔσται ὡς ξύλον / πεφυτευμένον…". The attributive participle modifies the predicate NP introduced by εἰμί and is not its own ATU. |
-| Provenance | Hebrew B13 (participial attribute with היה) |
+| Justification | Port of Hebrew HEB-B13. The Hebrew "vehayah + participial attribute" pattern (Ps 1:3 `וְהָיָה כְּעֵץ` + `שָׁתוּל`) translates into LXX as a copula + attributive participle: "ἔσται ὡς ξύλον / πεφυτευμένον…". The attributive participle modifies the predicate NP introduced by εἰμί and is not its own ATU. |
+| Provenance | Hebrew HEB-B13 (participial attribute with היה) |
 | Confidence | MEDIUM — participle morphology detection via suffix is imperfect; better with full morph passed through projection-v1. |
-| Risk lens | Over-merge risk: medium. Predicative participles WITH their own subject should NOT bind (same caveat as Hebrew B13). The gating on prev being εἰμί catches most attributive cases but not all. |
+| Risk lens | Over-merge risk: medium. Predicative participles WITH their own subject should NOT bind (same caveat as Hebrew HEB-B13). The gating on prev being εἰμί catches most attributive cases but not all. |
 | Test cases | Ps 1:3 LXX `καὶ ἔσται ὡς τὸ ξύλον` + `τὸ πεφυτευμένον παρὰ τὰς διεξόδους τῶν ὑδάτων` — bind. |
 
 ---
@@ -232,13 +232,13 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 
 | Hebrew rule | LXX status | Reason |
 |---|---|---|
-| B2 (Defc + et-marker appositive) | **NOT PORTED** | Greek has no et-marker; the appositional / object-marker continuation maps to bare accusative apposition, which is already handled by Hebrew clause-atom unity and propagates through LXX-B0. |
-| B4 (retired) | n/a | Retired in Hebrew catalog; framework §2.1 supersedes. |
-| B6 (casus pendens) | **NOT PORTED** | See LXX-B11. No equivalent Greek surface signal; LXX-B0 covers the projection-mechanical residual. |
-| B7 (bare wayyiqtol pair) | Partially absorbed into LXX-B5 | The bare-single-token-prev signal lives inside LXX-B5; not a standalone rule. |
-| B8 (hineh-presentative) | **NOT PORTED** | See LXX-B10. The bidirectional test wants the residual cases split. |
-| B12 (Reop) | **NOT PORTED** | BHSA-specific clause-type tag, no Greek analog and no LXX projection signal. |
-| B14 (asyndetic predicate) | **NOT PORTED** | See LXX-B9. LXX-B0 covers the projection-mechanical residual; Greek-surface analog would over-merge paratactic narrative. |
+| HEB-B2 (Defc + et-marker appositive) | **NOT PORTED** | Greek has no et-marker; the appositional / object-marker continuation maps to bare accusative apposition, which is already handled by Hebrew clause-atom unity and propagates through LXX-B0. |
+| HEB-B4 (retired) | n/a | Retired in Hebrew catalog; framework §2.1 supersedes. |
+| HEB-B6 (casus pendens) | **NOT PORTED** | See LXX-B11. No equivalent Greek surface signal; LXX-B0 covers the projection-mechanical residual. |
+| HEB-B7 (bare wayyiqtol pair) | Partially absorbed into LXX-B5 | The bare-single-token-prev signal lives inside LXX-B5; not a standalone rule. |
+| HEB-B8 (hineh-presentative) | **NOT PORTED** | See LXX-B10. The bidirectional test wants the residual cases split. |
+| HEB-B12 (Reop) | **NOT PORTED** | BHSA-specific clause-type tag, no Greek analog and no LXX projection signal. |
+| HEB-B14 (asyndetic predicate) | **NOT PORTED** | See LXX-B9. LXX-B0 covers the projection-mechanical residual; Greek-surface analog would over-merge paratactic narrative. |
 
 ---
 
@@ -265,7 +265,7 @@ binding across verse boundaries.
 
 Order rationale: LXX-B0 is substrate-deterministic and confidence-HIGH, so it runs first to
 absorb the projection-mechanical cases. Pattern-rules with low over-merge risk run next.
-Length-dependent / discriminator-sensitive rules (B2 relative, B7 cognition-ὅτι) run last.
+Length-dependent / discriminator-sensitive rules (LXX-B2 relative, LXX-B7 cognition-ὅτι) run last.
 
 ---
 
@@ -292,7 +292,7 @@ Applier: `C:/tmp/lxx_binding/apply_binding_rules.py` *(scratch path — no longe
 Substrate: `C:/tmp/lxx_projection/verse_scores.json` → re-exported to
 `C:/tmp/lxx_binding/full_verse_data.json` (1547 verses Gen + Ruth, all with
 projected partition + UD-PTNK gold partition).
-Catalog enabled: LXX-B0–B6 + B12 + B13 (B7 disabled per risk lens; B8/B9–B11 not ported).
+Catalog enabled: LXX-B0–LXX-B6 + LXX-B12 + LXX-B13 (LXX-B7 disabled per risk lens; LXX-B8/LXX-B9–LXX-B11 not ported).
 
 ### Aggregate (v1)
 
@@ -317,7 +317,7 @@ Net cardinality-match +9 verses, mean-Jaccard −0.008.
 ### Red-line (over-merge) monitor (v1)
 
 - **Pure over-merges from card-match** (verses that started at delta 0, ended at delta < 0): **39** — Stan's red line.
-- Rules implicated: B2: 20, B3: 11, B4: 4, B1: 3, B6: 2, B13: 2.
+- Rules implicated: HEB-B2: 20, HEB-B3: 11, HEB-B4: 4, HEB-B1: 3, HEB-B6: 2, HEB-B13: 2.
 
 ---
 
@@ -330,8 +330,8 @@ CenterBLC LXX TF Rahlfs-1935 at
 `readers-lxx/private/substrate/centerblc-lxx/tf/1935/`).
 v2 output: `C:/tmp/lxx_binding/post_binding_scores_v2.json` (with per-verse
 `diff_from_v1` field).
-Catalog enabled: LXX-B0–B2 + B4–B6 + B12 + B13 (B3 default-disabled; B7 still
-OFF; B8/B9–B11 not ported).
+Catalog enabled: LXX-B0–HEB-B2 + HEB-B4–HEB-B6 + HEB-B12 + HEB-B13 (HEB-B3 default-disabled; HEB-B7 still
+OFF; HEB-B8/B9–HEB-B11 not ported).
 
 ### Aggregate (v2)
 
@@ -342,7 +342,7 @@ OFF; B8/B9–B11 not ported).
 | Pure over-merges from card-match | — | 39 | **11** | — | −28 (fixed) |
 
 v2 hit the +14 card-match-delta target floor (catalog goal was "≥ +20"; we
-landed at +14 — the +20 target assumed v1's diacritic-collision-driven B2
+landed at +14 — the +20 target assumed v1's diacritic-collision-driven HEB-B2
 helps were real, which they mostly weren't). Mean Jaccard delta returned to
 near-flat (−0.0012, vs v1 −0.008 and vs the absolute target ≥ 0).
 
@@ -360,31 +360,31 @@ near-flat (−0.0012, vs v1 −0.008 and vs the absolute target ≥ 0).
 ### Red-line (over-merge) monitor (v2)
 
 - **Pure over-merges from card-match**: **11** (v1: 39). Rules implicated:
-  B4: 5, B1: 3, B13: 2, B6: 1.
+  HEB-B4: 5, HEB-B1: 3, HEB-B13: 2, HEB-B6: 1.
 - **NEW v2 pure over-merges not in v1**: 1 — `Gen 25:6` `ἔτι ζῶντος αὐτοῦ`
   (a genuine genitive absolute that gold treats as its own ATU). Per
   [[memories/operational/feedback_conformance_is_not_correctness.md|feedback_conformance_is_not_correctness.md]], framework §2 wants this
   bound (gen-abs is adverbial to matrix); UD-PTNK gold-segmenter splits it.
   Not a rule failure; documented as the residual.
 - **Fixed v1 pure over-merges**: 29 (out of v1's 39). The 10 still-persistent
-  ones are all from rules NOT in scope for this refinement (B1: 3, B4: 4,
-  B13: 2, plus Ruth 1:1 via B4).
+  ones are all from rules NOT in scope for this refinement (HEB-B1: 3, HEB-B4: 4,
+  HEB-B13: 2, plus Ruth 1:1 via HEB-B4).
 
 ### Recommendations from smoke test (v2 update)
 
-1. **B2 + B6 morph-gating is shippable** at this confidence level. Both
+1. **HEB-B2 + HEB-B6 morph-gating is shippable** at this confidence level. Both
    rules went from net-negative or net-near-zero to net-positive with no
    new over-merge class introduced.
 
-2. **B3 stays off** until (a) v2 LLM can adjudicate the Greek wayhi-frame
+2. **HEB-B3 stays off** until (a) v2 LLM can adjudicate the Greek wayhi-frame
    semantically, or (b) gold-substrate analysis reveals a separating
    sub-pattern (none found in surface lexis).
 
-3. **B4 (τοῦ + INF) is the next refinement candidate.** v1: 11/6, v2: 11/7
+3. **HEB-B4 (τοῦ + INF) is the next refinement candidate.** v1: 11/6, v2: 11/7
    — unchanged at 5 of the 11 persistent over-merges. The catalog risk
    lens predicts "low" over-merge but the data says otherwise. Hurts
    cluster on long τοῦ-INF clauses gold treats as standalone (the
-   length-dependent issue Hebrew B3 has too). Same fix path: morph + clause
+   length-dependent issue Hebrew HEB-B3 has too). Same fix path: morph + clause
    structure beyond surface suffix.
 
 4. **The 11-pure-over-merge floor is the audit-target** if this catalog moves
