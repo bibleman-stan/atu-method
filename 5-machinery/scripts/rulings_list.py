@@ -61,7 +61,8 @@ ACTIVE = [  # verb in a later row -> status of the ID it names
 ]
 PASSIVE = re.compile(r"\b(superseded|reversed|retired|amended|replaced)\b[^.;|]{0,40}?\bby\s+(?:atu-method |readers-bofm |atu-nlp-wiki )?" + ID, re.I)
 OPENING = re.compile(r"^\W*(overtaken|withdrawn|deferred|retired|rejected|merged)", re.I)
-PENDING = re.compile(r"not executed|not yet|\bwaits?\b|\bgated\b|still to run|to be run", re.I)
+PARTIAL = re.compile(r"\b(half|part|parts|in part|clause|item)\b of|\bin part\b", re.I)
+PENDING = re.compile(r"not executed|not carried out|not yet|\bwaits?\b|\bgated\b|still to run|to be run", re.I)
 APPLIED = re.compile(r"\bapplied\b|\bshipped\b|\blive\b|\bdone\b|\blanded\b|\bbuilt\b", re.I)
 
 
@@ -72,9 +73,12 @@ def links_in(text, self_id):
     for verb, status in ACTIVE:
         for m in re.finditer(r"\b" + verb + r"\b", text, re.I):
             clause = re.split(r"[.;:|]", text[m.end():m.end() + 60], maxsplit=1)[0]
+            partial = bool(PARTIAL.search(clause))
             for t in re.findall(ID, clause):
-                if t != self_id and (t, status) not in out:
-                    out.append((t, status))
+                # "m34's 'never a stage number'" names a part of the ruling, not the ruling
+                st = "amended" if partial or re.search(re.escape(t) + r"['’]s\b", clause) else status
+                if t != self_id and (t, st) not in out:
+                    out.append((t, st))
     return out
 
 
@@ -96,7 +100,10 @@ def calibrate():
     expect("in place of, two IDs (m84)", links_in("**The loosening, V2** ... in place of m37 (b)'s two-remnant floor and m40: each member", "m84"),
            [("m37", "amended"), ("m40", "amended")])
     expect("Reverses (a17)", links_in("**Reverses a3:** the formula frames", "a17"), [("a3", "reversed")])
-    expect("Supersedes possessive", links_in("Supersedes m34's \"never a stage number\"", "m55"), [("m34", "superseded")])
+    expect("possessive = a part of the ruling", links_in("Supersedes m34's \"never a stage number\"", "m55"), [("m34", "amended")])
+    expect("whole ruling superseded", links_in("Supersedes m12 entirely.", "m55"), [("m12", "superseded")])
+    expect("partial supersession = amended (w7 on w4)", links_in("Supersedes the parallelism half of **w4**; with w9", "w7"), [("w4", "amended")])
+    expect("not carried out = pending (w2)", bool(PENDING.search("**not carried out:** the page was never drafted; applied elsewhere")), True)
     expect("passive by", passive_in("**Approved.** Reversed the same day by a17: the formula", "a2"), [("a17", "reversed")])
     # known-bad: must not find
     expect("bare citation", links_in("follows m40; Unblocks: m27 (now due), m19", "m30"), [])
