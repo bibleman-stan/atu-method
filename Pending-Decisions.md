@@ -30,18 +30,6 @@ Stan 2026-04-18 asked about "some SLA journal"; Claude suggested SBL, JOSS, TCL 
 **Deferred** by Stan 2026-12-02 (*"m66 - defer that for a month"*): revisit on or after 2027-01-02.
 **Recommendation:** A language-pedagogy journal for the method, with JOSS for the software. **Why:** Your own framing is language learning, and JOSS gives the code a citable record cheaply. **Cons:** Pedagogy journals expect learner data, which the project does not have yet.
 
-### m71 — [2026-06-06] Add a non-colour channel for case and gender in the morphology reader? (readers-gnt-morph)
-Accessibility finding (readers-gnt-morph/FINDINGS-2026-06-06.md:68): case and gender are encoded by colour alone; underline styles or glyph affixes would change the visual design. Still open.
-**Recommendation:** Yes: one subtle underline style per case, colours unchanged. **Why:** Readers who cannot rely on colour lose the encoding entirely, and a teaching method needs to reach them. **Cons:** A busier page, and the visual vocabulary must document a second channel.
-
-### m72 — [2026-06-06] How much to invest in the morphology gloss validator? (readers-gnt-morph)
-FINDINGS-2026-06-06.md:71 (readers-gnt-morph): the ANTI_PATTERNS whitelist holds about 17 strings and the test set covers 1.9%; expanding it is open-ended.
-**Recommendation:** Minimal: grow it only from gloss errors that readers or reviewers actually report. **Why:** Reader-facing work (accessibility, the deeper reviewer passes) buys more per hour. **Cons:** Systematic gloss errors stay hidden until someone notices one.
-
-### m74 — [2026-08-11] Give rev-reader a GitHub remote? (rev-reader)
-rev-reader has 3 local commits and no remote (checked 2026-12-01); it is a two-verse proof of concept (rev-reader/CLAUDE.md:9), so a disk failure loses it.
-**Recommendation:** Yes, a private remote. **Why:** It is the only reader with no off-machine copy, and a private repo costs nothing. **Cons:** One more repo for the health checks and CLAUDE.md upkeep.
-
 ### m90 — [2026-12-02] If atu-nlp-wiki w46 (a) is ruled, does backward containment stay a hard ban, as m86 ruled, or become a weight? (cross; follows w46, m86)
 atu-nlp-wiki's guard grounding audit (`atu-nlp-wiki/wiki/guard-grounding-audit.md`, d9008d1; a reviewer and a hostile verifier, both shown) sorts each §2.1 rule by what the sources in `raw/` say. Its theory question is **w46**, which is the wiki's (m51).
 - **GRAMMAR:** pro-drop and verbless closure, gapping, a verb with its required complement, a restrictive relative with its head, backshift.
