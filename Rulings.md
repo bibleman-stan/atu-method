@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 157, overtaken 6, amended 5, superseded 4, retired 2, merged 2, reversed 1, withdrawn 1, deferred 1; total 179.
+Counts: in force 158, overtaken 6, amended 5, superseded 4, retired 2, merged 2, reversed 1, withdrawn 1, deferred 1; total 180.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -184,9 +184,10 @@ Counts: in force 157, overtaken 6, amended 5, superseded 4, retired 2, merged 2,
 | 171 | 2026-12-02 | **m86** (atu-method) | As recommended, revised on Stan's correction ; correction, readers-bofm 2026-12-02: "grammar and syntax should absolutely remain on the matrix and can't be broken; my … | in force | pending |  |
 | 172 | 2026-12-02 | **m87** (atu-method) | As recommended : under the span, S-a clause seams keep step 3's default (taken unless a ratified join-default or the read-aloud test joins; in doubt, take the break). … | in force | - |  |
 | 173 | 2026-12-02 | **m88** (atu-method) | As recommended : the new counterforces (too short, balance, accessibility) decide only among seams w37 newly opens (sub-clausal, or inside an over-span line). They never … | in force | - |  |
-| 174 | 2026-12-02 | **a59** (readers-bofm) | Decided through atu-nlp-wiki w37 (b) : the size-first architecture is adopted in principle, nothing is published until a simulation is judged, and readers-bofm builds it … | in force | - |  |
-| 175 | 2026-12-02 | **a62** (readers-bofm) | Carried by atu-method m89, not ruled here . Proposed: every standing ruling gets executable test verses, a shared index across the three decision logs, and a checker in … | in force | - |  |
-| 176 | 2026-12-02 | **w37** (atu-nlp-wiki) | Ruled (b): adopt the size-first architecture in principle; nothing is published until a simulation has been judged. (1) Size sets the pressure in two bands: oral … | in force | - | superseded w36; amended w21 |
-| 177 | 2026-12-02 | **w38** (atu-nlp-wiki) | Merged into w37, not ruled. Opened the same day (register: may a narrator's own prophecy count as heightened?). Stan: "you're swatting individual mosquitoes when i'm … | merged | - |  |
-| 178 | 2026-12-02 | **w39** (atu-nlp-wiki) | Merged into w37, not ruled. Opened the same day (may the guard read through an interruption?). Folded into w37's veto list: an interrupted clause resumes legally after … | merged | - |  |
-| 179 | 2026-12-02 | **w41** (atu-nlp-wiki) | Ruled: Stan supplied the venue: "Sanders, T. J. M. (2005). Coherence, Causality and Cognitive Complexity in Discourse. In Proceedings of SEM-05." Claude identified … | in force | - |  |
+| 174 | 2026-12-02 | **m89** (atu-method) | As recommended : one master list of standing rulings, and tests that catch a new ruling contradicting an old one, homed in atu-method. Every ruling that decides lines … | in force | pending |  |
+| 175 | 2026-12-02 | **a59** (readers-bofm) | Decided through atu-nlp-wiki w37 (b) : the size-first architecture is adopted in principle, nothing is published until a simulation is judged, and readers-bofm builds it … | in force | - |  |
+| 176 | 2026-12-02 | **a62** (readers-bofm) | Carried by atu-method m89, not ruled here . Proposed: every standing ruling gets executable test verses, a shared index across the three decision logs, and a checker in … | in force | - |  |
+| 177 | 2026-12-02 | **w37** (atu-nlp-wiki) | Ruled (b): adopt the size-first architecture in principle; nothing is published until a simulation has been judged. (1) Size sets the pressure in two bands: oral … | in force | - | superseded w36; amended w21 |
+| 178 | 2026-12-02 | **w38** (atu-nlp-wiki) | Merged into w37, not ruled. Opened the same day (register: may a narrator's own prophecy count as heightened?). Stan: "you're swatting individual mosquitoes when i'm … | merged | - |  |
+| 179 | 2026-12-02 | **w39** (atu-nlp-wiki) | Merged into w37, not ruled. Opened the same day (may the guard read through an interruption?). Folded into w37's veto list: an interrupted clause resumes legally after … | merged | - |  |
+| 180 | 2026-12-02 | **w41** (atu-nlp-wiki) | Ruled: Stan supplied the venue: "Sanders, T. J. M. (2005). Coherence, Causality and Cognitive Complexity in Discourse. In Proceedings of SEM-05." Claude identified … | in force | - |  |
