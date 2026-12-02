@@ -11,7 +11,8 @@ Reference convention: term names are bolded in source documents; first use in an
 ## A
 
 - **Anaphoric failure** — a line whose referents depend on prior context not present on the line (pronouns without antecedent, anaphoric demonstratives like "these things" / "that day" — pointing to the speech situation does not fail — and anaphoric pro-forms like "therefore" / `לָכֵן` whose antecedent is not the line just before); fails backward referential self-containment. A causal connective (`כִּי`, γάρ, "for", "because") is not an anaphor. See [framework.md](framework.md) §2.1 ("Asymmetry").
-- **ATU** (atomic thought unit) — a span of text the reader can take in as a single complete unit of meaning without needing the next line to resolve it. One ATU per line in the rendered output. A line qualifies only if it passes the **bidirectional test** (the guard); the **explicit-marker licence** can license a break between lines but never excuses a line from the test (single exception: the BoFM a1 verbless amplifier, under §2.2's own conditions). Note: the unit is the atomic *thought*, not the atomic predication — grammatical closure is a proxy for thought, completed by the marker license where the proxy under-captures. See `[framework.md §2](<framework.md#§2 The criterion — what licenses a standalone ATU>)`.
+- **Arc** — a reading unit above the line: a few ATUs that combine into a larger thought, bounded by working memory and breath (atu-nlp-wiki w9). The arc places no break and removes none, and its bound is never a count that joins or splits lines (framework §2, m46).
+- **ATU** (atomic thought unit) — the smallest complete part of a thought: one focus, whole within its own limits, whether a complete thought or a complete part of one (atu-nlp-wiki w9; framework §2, m46) — a span the reader can take in as a single complete unit without needing the next line to resolve it. The definition describes the unit and is never a test: whether a line is a complete part is decided by §2.1, by its grammatical tests or a **named class**. One ATU per line in the rendered output. A line qualifies only if it passes the **bidirectional test** (the guard); the **explicit-marker licence** can license a break between lines but never excuses a line from the test (single exception: the BoFM a1 verbless amplifier, under §2.2's own conditions). Note: the unit is the atomic *thought*, not the atomic predication — grammatical closure is a proxy for thought, completed by the marker license where the proxy under-captures. See `[framework.md §2](<framework.md#§2 The criterion — what licenses a standalone ATU>)`.
 - **Audit-then-apply discipline** — the workflow rule that distinguishes proposing a change (audit gate) from applying it (commit). See [framework.md](framework.md) §7 (the retired `change-protocol.md` was folded into it).
 
 ## B
@@ -35,7 +36,7 @@ Reference convention: term names are bolded in source documents; first use in an
 
 ## F
 
-- **Forward grammatical closure** — the line is grammatically complete on its own terms in the target language (pro-drop OK for languages that license it; verbless predication OK for Hebrew / Greek; EME English needs an overt copula by working default, not grammar fact — framework §2.1 n. 5). A bare coordinated verb is a tail, not a line, and a gapped clause closes only with two remnants (framework §2.1, m37 (b)(c)). One half of the bidirectional test.
+- **Forward grammatical closure** — the line is grammatically complete on its own terms in the target language (pro-drop OK for languages that license it; verbless predication OK for Hebrew / Greek; EME English needs an overt copula by working default, not grammar fact — framework §2.1 n. 5). A bare coordinated verb is a tail, not a line, and a gapped clause closes only with two remnants (framework §2.1, m37 (b)(c)). A line that is not grammatically complete is forward-closed only through a **named class** (m46). One half of the bidirectional test.
 
 ## L
 
@@ -46,6 +47,10 @@ Reference convention: term names are bolded in source documents; first use in an
 
 - **Marker Registry** — the closed, per-corpus, audited list of explicit author-placed boundary tokens that trigger the **explicit-marker license** (§2.2). A token enters only if (i) it is an explicit source lexeme, (ii) the clause it heads is propositionally complete minus the marker (or a shared element), and (iii) it is not already covered by the bidirectional test. Adding a marker is a §7.3 closed-list-extension audit trigger. See `[framework.md §2.2](<framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>)`.
 - **Minimal rubric** — *(RETIRED 2026-05-18)* the LLM-primary identification prompt from the 2026-05-17 design (bidirectional test + restrictive-relative binding + small constraint set + default KEEP-AS-IS). Retired with that architecture; the optional v3 adjudication uses narrow per-group yes/no prompts instead.
+
+## N
+
+- **Named class** — a kind of line admitted to forward closure by ruling although it is not grammatically complete (framework §2.1, m46). Each is admitted only after its own §7.3 audit and states its conditions, its break licence (limited to the class, or none), the break after it, its scope per corpus, its precedence, its in-doubt routing and its grounding; none is keyed to rhetoric, register or genre (m27). In force: class 0 (the grounds admitted before m46 — the six BoFM §F allowances, m40's parallel heavy members, the cataphoric carve-out — each owing a re-audit) and class 1 (descriptive participial asides, m45). Forward closure is not a licence.
 
 ## P
 

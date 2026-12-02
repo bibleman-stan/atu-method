@@ -376,7 +376,7 @@ member earns its own atomic beat. At N=2 both rules can fire on the same constru
 same N=2 coordinate construction:
 
 - **Bonded / synonymous / cognate / intensification variants, where a lone member fails `framework.md`
-  §2.1 → merge wins.** The two members form a single unified image, action, or proposition under one
+  §2.1 (by its grammatical tests and by every named class, m46) → merge wins.** The two members form a single unified image, action, or proposition under one
   cognitive chunk. (Two members that each pass §2.1 are never merged on meaning alone — m27, m37 (h).)
 - **Distinct non-synonymous → split wins.** Each member is its own atomic beat per J1.
 

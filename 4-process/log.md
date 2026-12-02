@@ -15,6 +15,10 @@ promotion. This records what **we did**.
 
 ---
 
+## [2026-12-01] — | m80 ruled (Stan: "order of work approved"): m45 revised text adopted; order m46 audit -> framework -> BoFM detector -> Hebrew guard
+
+`e2d1ca0`
+
 ## [2026-12-01] — | m45 §7.3 audit: FAIL as drafted, PASS with changes; revised text in the proposal; m80 filed for Stan
 
 `e4656a0`
@@ -330,7 +334,3 @@ promotion. This records what **we did**.
 ## [2026-11-30] binding-rules-lxx | flag two test examples the Greek text contradicts (Gen 22:5, 22:7)
 
 `f6ac61a`
-
-## [2026-11-30] — | BoFM regeneration shipped (readers-bofm 7041a6d): m15 and m2 carried out; m11 trigger fired; m34 queued
-
-`f5d6676`

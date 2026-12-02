@@ -36,7 +36,9 @@ The `[CONVERGENT]` / `[SOURCED]` distinction is the safety-critical one. `feedba
 |---|---|---|
 | 3 | The unit is the atomic *thought* unit, not the atomic predication | `[OURS]` core commitment |
 | 4 | **Grammatical closure is a *proxy* for thought** | `[CONVERGENT]` *(retyped 2026-11-30 from `[UNPROVEN]`)* — Givón 1983 p. 7: *"The clause ('sentence') is the basic information processing unit in human discourse"*; Givón 1995 p. 379 (stated as a working assumption: *"I will take it for granted that the clause is the minimal unit…"*); Chafe 1994 pp. 65–66 (about 60% of substantive intonation units are single clauses). **Dissent:** Scheppers 2011 p. 38 (the clause as *"a post hoc phenomenon"*). Still the most load-bearing claim in the document; see `finding-claim4-is-grounded.md`. Under m14 (b) closure *licenses* and the test *guards*, so the claim now carries the licence, not the whole criterion. |
-| 5 | A line is an ATU if it satisfies EITHER (A) bidirectional test OR (B) marker license | `[OURS]` |
+| 5 | A line is an ATU when the breaks at its edges are licensed, guarded and not joined *(reworded 2026-12-01: the old "EITHER (A) OR (B)" was superseded by m14 (b); (B) licenses a break and never excuses a line from (A))* | `[OURS]` |
+| 38 | The unit aimed at is the smallest complete part of a thought — one focus, whole within its own limits; the definition is never a test (m46, m81) | `[OURS]` + `[CONVERGENT]` *(2026-12-01)* — the definition is atu-nlp-wiki w9; Demetrius's "a part of it, yet a complete part" (*Eloc.* 2–3; Marschall 2024 p. 65) is a comparison for the period's members, and "one focus" borrows Chafe 1994 pp. 65–69 for a spoken unit (framework fn 14, 15). |
+| 39 | Lines combine into arcs of a few units, bounded by working memory and breath; the arc places no break and removes none | `[OURS]` + `[CONVERGENT]` *(2026-12-01)* — Demetrius's four côla (Marschall p. 68), Cicero's "strength and breath" (p. 101), Quintilian's "memory capacity" (p. 113); Kintsch & van Dijk 1978's buffer of four is "an arbitrarily chosen value" (p. 389) and counts propositions (framework fn 16). |
 | 6 | "(A) does the overwhelming majority of the work" | `[MEASURED]` *(2026-08-11; corrected 2026-11-30)* — §2.2 produces **345 of 16,553** BoFM ATU lines (**2.08%**) at `readers-bofm@6014b49`; 0% by construction in the four corpora with no §2.2 registry. `finding-licensor-share.md`. |
 
 ### §2.1 Bidirectional test
@@ -58,13 +60,14 @@ The `[CONVERGENT]` / `[SOURCED]` distinction is the safety-critical one. `feedba
 | 19 | Discrete cognitive-state circumstance chain | `[OURS]` — *(corrected 2026-11-30)* the "Langacker" mention at framework line 68 is an internal cross-reference with no work or page, not a citation. Langacker, *Foundations* Vol. II (1991), is now on the shelf if a real one is wanted. |
 | 20–23 | Relative-clause-embedded speech-frame; discourse-particle attribution; particle amplification; cognition-frame participial allowance | `[OURS]` — each on 1–2 exemplars; #22 self-flags "highest false-positive risk" |
 | 24 | Cross-corpus expectation: rare in BoFM, likelier in Greek/Hebrew/Latin | `[UNPROVEN]` — explicitly predictive, correctly hedged |
+| 40 | A line not grammatically complete is forward-closed only through a named class, admitted by ruling after its own §7.3 audit; each states its own limited licence; none keyed to rhetoric, register or genre (m46, m81) | `[OURS]` *(2026-12-01)* — class 0 (the six §F allowances, m40, the cataphoric carve-out) is recorded as owing re-audits; class 1 (m45) rests on Quirk §17.34/§15.61 and Görlach §6.8.5 for the grammar, its line break `[OURS]` (framework fn 17). |
 | 25 | **Punctuation has ZERO force, including parser labels conditioned on it** | `[OURS]` firewall + `[MEASURED]`-able — the `ccomp`/`parataxis` comma-flip is a testable empirical claim about parser behaviour |
 
 ### §2.2 Explicit-marker license
 
 | # | Assertion | Type |
 |---|---|---|
-| 26 | (B) is the framework's only *productive* licensor, quarantined by two preconditions | `[OURS]` |
+| 26 | (B) is the framework's only productive *marker* licensor, quarantined by two preconditions; a named class may carry a licence limited to itself *(reworded 2026-12-01, m46/m81)* | `[OURS]` |
 | 27 | Registry conditions (i) discrete author lexeme, (ii) closure-eligible under (A), (iii) not already licensed | `[OURS]` |
 | 28 | Default KEEP-AS-IS; cognitive-unity gates, parallelism-class adjudication, te'amim hierarchy, genre anchors are NOT licensors | `[OURS]` firewall |
 

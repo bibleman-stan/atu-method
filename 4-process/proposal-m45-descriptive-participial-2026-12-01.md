@@ -2,7 +2,7 @@
 
 **Decision:** m45 — open while in `Pending-Decisions.md`, ruled once in `Decision-Log.md`.
 
-**Status:** ratified in principle by Stan 2026-12-01 (*"we'll go w/your recs on m39-m45"*); **enters `1-method/framework.md` only after** a §7.3 two-lens audit and a Greek/Hebrew check. Origin: readers-bofm a40 (`readers-bofm@564ff7e`), Mosiah 18.
+**Status:** entered framework §2.1 as named class 1 on 2026-12-01 (Decision-Log m80, m81); the revised text below is what landed. Ratified in principle by Stan 2026-12-01 (*"we'll go w/your recs on m39-m45"*); **enters `1-method/framework.md` only after** a §7.3 two-lens audit and a Greek/Hebrew check. Origin: readers-bofm a40 (`readers-bofm@564ff7e`), Mosiah 18.
 
 **Gate changed 2026-12-01 (atu-nlp-wiki w26):** the BoFM gold is retired as a yardstick. Wherever this proposal waits on a gold measurement, it waits instead — until a new gold exists (wiki w29) — on a self-consistency audit and an audit of its grounding. Gold numbers below read as agreement with a retired gold.
 
@@ -11,7 +11,7 @@
 Mosiah 18:4 (live, one line): "…did go forth to a place which was called Mormon, having received its name from the king, being in the borders of the land having been infested, by times or at seasons, by wild beasts."
 
 - "having received its name from the king" and "being in the borders of the land …" are **bare participials** (no subject of their own) **describing the place just named**, not an activity of the sentence's subject.
-- They are outside readers-bofm R21 (subject-bearing absolutes; its Exclusion 1 routes bare participials to M3) and outside §2.1's serial-participial allowance (`readers-bofm/1-method/colometry-canon.md` §F: ≥2 participials describing *the subject's* distinct activities).
+- They are outside readers-bofm R21 (subject-bearing absolutes; its Exclusion 1 then routed bare participials to M3, retired 2026-06-06 — since readers-bofm eacc723 it routes them to the guard and to m45) and outside §2.1's serial-participial allowance (`readers-bofm/1-method/colometry-canon.md` §F: ≥2 participials describing *the subject's* distinct activities).
 - Not part of this proposal: Mosiah 18:5 "there being near the water a thicket of small trees" and 18:12 "he being one of the first" are subject-bearing absolutes R21 already sets on their own line; both are joined live — an R21 implementation gap for readers-bofm.
 
 ## Proposed text (to follow the restrictive-relative corollary in §2.1)
