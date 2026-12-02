@@ -57,7 +57,7 @@ GROUNDING = os.path.join(os.path.dirname(os.path.dirname(
 # interesting rows, not the least -- a JM prefix with no Joüon section is
 # exactly the shape of a constraint that looks cited and is not. One of the
 # three cites only our own canon.
-ENTRY = re.compile(r"^### (?:TNK-)?((?:JM|SJ|M|H)\d*[a-z]?-[a-z0-9-]+)", re.M)
+ENTRY = re.compile(r"^### (TNK-(?:JM|SJ|M|H)\d*[a-z]?-[a-z0-9-]+)", re.M)
 SOURCE = re.compile(r"^\s*-?\s*\*\*Source\*\*:\s*(.+)$", re.M)
 
 # Tokens too generic to carry a match on their own. Without this, "clause"
@@ -97,7 +97,7 @@ def match(cid: str, validators: list) -> list:
     """Token-overlap match. Returns ALL candidates, not a best guess -- picking
     a winner between two plausible validators is exactly the judgment this
     script has no basis for making."""
-    slug = cid.split("-", 1)[1]
+    slug = re.sub(r"^TNK-", "", cid).split("-", 1)[1]  # m77 corpus prefix is not a concept token
     want = slug_tokens(slug)
     if not want:
         return []
@@ -119,11 +119,11 @@ def calibrate() -> bool:
             "validate_verb_object_bond", "validate_maqqef_group",
             "validate_short_orphan_line"]
     cases = [
-        ("JM129-construct-chain", ["validate_construct_chain"], "exact concept matches"),
-        ("JM177-bonded-pair", ["validate_bonded_pair"], "exact concept matches"),
-        ("JM13-maqqef-group", ["validate_maqqef_group"], "stop-word 'group' does not block a real match"),
-        ("JM999-nonexistent-thing", [], "unknown constraint yields NO match, not a guess"),
-        ("JM998-line-split", [], "stop-words only -> refuses to match anything"),
+        ("TNK-JM129-construct-chain", ["validate_construct_chain"], "exact concept matches"),
+        ("TNK-JM177-bonded-pair", ["validate_bonded_pair"], "exact concept matches"),
+        ("TNK-JM13-maqqef-group", ["validate_maqqef_group"], "stop-word 'group' does not block a real match"),
+        ("TNK-JM999-nonexistent-thing", [], "unknown constraint yields NO match, not a guess"),
+        ("TNK-JM998-line-split", [], "stop-words only -> refuses to match anything"),
     ]
     for cid, want, why in cases:
         got = match(cid, vals)
@@ -177,7 +177,7 @@ def main() -> int:
           "(live canon; restored from `_archive/` by `a69b3a236`, 2026-08-11).\n"
           "> Every entry is still `Status: DRAFT`, pending corpus-fixture validation.\n"
           "> *Source count:* a constraint counts as sourced when it carries a `Source` line; "
-          "`JM-cross-verse-continuity` cites only project canon, so 25 rest on outside scholarship.\n")
+          "`TNK-JM-cross-verse-continuity` cites only project canon, so 25 rest on outside scholarship.\n")
     print("## Grounding vocabulary\n")
     print("| Value | Means |")
     print("|---|---|")
@@ -215,7 +215,7 @@ def main() -> int:
         # can never resolve — it emitted 26 broken pointers on 2026-08-11 and
         # the checker caught every one. A code span says "identifier" without
         # promising a target.
-        print(f"| `TNK-{cid}` | {src or '**— none —**'} | {v} | {g} |")
+        print(f"| `{cid}` | {src or '**— none —**'} | {v} | {g} |")
 
     # A judged row carrying the five protocol fields is a CHECKED citation; a
     # judged row without them is an opinion. The distinction is the whole point,
@@ -227,7 +227,7 @@ def main() -> int:
         print("Each entry below was judged only after opening the receipt. "
               "Quote is verbatim; page is as printed in the source, not the PDF page.\n")
         for cid, c in verified:
-            print(f"### TNK-{cid} — `{c['grounding']}`\n")
+            print(f"### {cid} — `{c['grounding']}`\n")
             print(f"> {c['quote']}\n")
             print(f"- **Page**: {c.get('page','?')}")
             print(f"- **Edition**: {c.get('edition','— not recorded —')}")

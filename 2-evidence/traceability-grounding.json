@@ -2,7 +2,7 @@
   "_README": "Human judgments for the Grounding column of traceability-tanakh.md. Merged at build time by 5-machinery/scripts/build_traceability_index.py so regenerating the table never discards curation. Values: GROUNDED (source asserts the unit coheres AND that this bears on segmentation) | DESCRIBED (source establishes the phenomenon; the segmentation inference is ours) | PROJECT (no external source, a deliberate engineering decision) | UNGROUNDED (neither source nor rationale). Absent constraints render as UNVERIFIED. Only add an entry you can defend from the cited section itself -- a guess here is worse than a blank, because a blank is visibly a gap.",
   "_PROTOCOL": "A row may only be judged after opening the source. Five required fields: quote (verbatim, not paraphrase), page (as PRINTED in the source, not the PDF page), edition (Jouon-Muraoka renumbers across its 1923/1991/1993/2006 states, so a bare section number is unresolvable), receipt (path under atu-nlp-wiki/raw/), checked (date the file was actually opened). Established 2026-08-11 after the Givon-1983 quote was relayed from a wiki page before anyone had opened the PDF.",
   "_VOCABULARY_NOTE": "MISCITED was added 2026-08-11 during the first verification pass. It was not in the original four values and the gap showed up immediately: a rule can be sound while its citation points at the wrong section, and neither GROUNDED/DESCRIBED (which presuppose the citation lands) nor UNGROUNDED (which implies no rationale) can say so. MISCITED means: the section named does not cover the claim, in the edition checked. It is a defect in the citation, NOT a verdict on the rule.",
-  "JM125-verb-object-bond": {
+  "TNK-JM125-verb-object-bond": {
     "grounding": "UNVERIFIED",
     "note": "PARTIAL — adjacent evidence found that CAUTIONS against a strong bond; §125 itself not yet read in full",
     "quote": "The cohesion between the verb and its internal or cognate object as in (1) שְׁמוּעָה שָׁמַעְתִּי or שמעתי שמועה appears to be much less than that between the finite verb and the infinitive absolute, as in (2) שָׁמוֹעַ שָׁמַעְתִּי or שמעתי שמוע. This is shown by the fact that in (1) the two constituents are often separated by various elements, whereas in (2) such a separation occurs extremely rarely …",
@@ -12,7 +12,7 @@
     "checked": "2026-08-11",
     "assessment": "LEFT UNVERIFIED DELIBERATELY. The quote above is from §155o, not the cited §125, and it concerns the INTERNAL or COGNATE object (שְׁמוּעָה שָׁמַעְתִּי — which Joüon contrasts with the infinitive-absolute construction שָׁמוֹעַ שָׁמַעְתִּי), while the constraint targets the direct object resolved from Macula frame-arg A1. So it is adjacent evidence, not decisive — and typing the row off it would be exactly the sloppiness this column exists to prevent. It is recorded because it cuts AGAINST the rule: Joüon observes that verb and internal object are 'often separated by various elements', which is a poor foundation for a bind. Two things make that less alarming than it looks: the constraint is already demoted to ADVISORY (v1.1, per a §7.3 retroactive audit), and §125a — read at p.411 — does state that the accusative 'is subordinated to the verb', a genuine dependency claim. Resolving this needs §125 read through its object-order subsections (§125p-t) and the WO §10.2.1 half, for which there is no receipt."
   },
-  "JM159e-conditional-protasis": {
+  "TNK-JM159e-conditional-protasis": {
     "grounding": "MISCITED",
     "note": "§159 is 'Circumstantial clause'; conditional clauses are §167. Verified against the 2006 text, not just the TOC.",
     "quote": "e — Verbal clause: Gn 18.13 הַאַף אָמְנָם אֵלֵד וַאֲנִי זָקַנְתִּי is it that I shall truly give birth, being old as I am?",
@@ -22,7 +22,7 @@
     "checked": "2026-08-11",
     "assessment": "The constraint cites 'Joüon §159e' for a conditional protasis. §159 is Circumstantial clause, and §159e is a circumstantial VERBAL clause — the Gn 18.13 example above is a rhetorical question with a concessive circumstantial, not a protasis. Conditional clauses are §167 ('Conditional clause. [a Use of juxtaposition; b Expressed by Waw; c אִם, לוּ and כִּי; g Tenses; k Unreal condition ...]'). The §167 route also has the WO cross-reference the constraint pairs with. This says nothing about whether the constraint itself is right — only that its warrant points at the wrong section. Suspected from the TOC earlier the same day; now confirmed by reading the page, which matters because the TOC alone cannot show what §159e actually contains."
   },
-  "JM156-casus-pendens": {
+  "TNK-JM156-casus-pendens": {
     "grounding": "DESCRIBED",
     "note": "best-warranted DESCRIBED so far — Joüon asserts DETACHMENT ('stand aloof', 'suspended'), which is the direction a SPLIT rule needs, but still says nothing about line boundaries",
     "quote": "A noun or a pronoun is often placed at the head of a clause in such a way as to stand aloof from what follows, and then resumed by means of a retrospective pronoun. The noun is thus suspended, so to speak, hence it is termed casus pendens.",
@@ -32,11 +32,11 @@
     "checked": "2026-08-11",
     "assessment": "Citation is correct: §156 is 'APPENDIX: Casus pendens before a nominal or verbal clause', exactly as named. The support is the strongest yet found. The constraint is a SPLIT — the casus pendens should occupy its own line — and Joüon supplies detachment language rather than cohesion language: the noun 'stands aloof from what follows' and is 'suspended'. That is the inverse of the construct-chain case, where Joüon asserts cohesion and we infer do-not-break; here he asserts detachment and we infer do-break. The direction matches the rule. Footnote 1 adds an information-structure warrant: 'the topic would correspond to what is, in traditional Hebrew grammars, called casus pendens, and the comment to what follows it' — two units, not one. §156aa is a bonus for this program specifically: 'in many cases poetic parallelism appears to lead to the use of the casus pendens', which places the construction where colometry matters most. WHY STILL NOT GROUNDED: Joüon is describing syntax and information structure, not text layout. He nowhere says the suspended noun should be written on a separate line. The step from 'syntactically aloof' to 'typographically separate' remains ours — better motivated than any other row so far, but ours."
   },
-  "JM-cross-verse-continuity": {
+  "TNK-JM-cross-verse-continuity": {
     "grounding": "PROJECT",
     "note": "cites only Canon H10 and our own §1; the JM prefix implies Joüon but no section is given"
   },
-  "JM129-construct-chain": {
+  "TNK-JM129-construct-chain": {
     "grounding": "DESCRIBED",
     "note": "strongest DESCRIBED in the catalog — Joüon asserts the construct chain is indissoluble in the language's own terms, but never addresses line boundaries; converting syntactic inseparability into a segmentation rule is our step",
     "quote": "for the construct state בְּנֵי would be separated from its resting point: it would be constructed, as it were, in cantilever and would not lean on a resting point",
@@ -46,7 +46,7 @@
     "checked": "2026-08-11",
     "assessment": "The citation is CORRECT and the support is strong. §129 is 'Genitive and construct state' as cited, and §129a states that a nomen regens separated from its nomen rectum would stand 'in cantilever' with no resting point — an assertion of impossibility, not merely of cohesion. §129c independently confirms the edge case the constraint handles: chains run to 4 nouns (Gn 41.10) and 6 (Is 21.17), and all levels hold together. §129d calls them 'two mutually dependent nouns'. WHY NOT GROUNDED: Joüon describes SYNTACTIC inseparability — you cannot construct the phrase otherwise, you cannot insert material between the terms. He nowhere discusses where a line ends in a written edition. Our rule converts 'cannot stand alone syntactically' into 'must not be divided by a line break', and that inference is ours. Note also that Joüon himself uses 'break' for a syntactic alternative — 'sometimes a ל can break the chain of genitives' (§129c, §130c) — which is a different operation from a typographic break and should not be read as licence for one."
   },
-  "JM-oath-formula": {
+  "TNK-JM-oath-formula": {
     "grounding": "MISCITED",
     "note": "Cites Joüon §147 for oaths and adjurations; §147 is 'Pronominal substitutions'. The oath section is §165 ('Clause of curse and oath', printed p. 582), which the catalog already cites correctly elsewhere — a transcription slip.",
     "quote": "§ 147. Pronominal substitutions",
@@ -56,7 +56,7 @@
     "checked": "2026-11-30",
     "assessment": "Defect in the citation, not a verdict on the rule. Correct target: §165 Clause of curse and oath (p. 582)."
   },
-  "JM147-vocative-extraclausal": {
+  "TNK-JM147-vocative-extraclausal": {
     "grounding": "MISCITED",
     "note": "Cites Joüon §147 for the vocative and extra-clausal elements; §147 is 'Pronominal substitutions'. The vocative is treated under the article, §137 (§137g per finding-claim4-is-grounded.md — that sub-section not yet read).",
     "quote": "§ 147. Pronominal substitutions",
@@ -66,7 +66,7 @@
     "checked": "2026-11-30",
     "assessment": "Defect in the citation, not a verdict on the rule. Candidate target §137g is unverified until read."
   },
-  "JM174-gapped-verb": {
+  "TNK-JM174-gapped-verb": {
     "grounding": "MISCITED",
     "note": "Cites Joüon §174 for gapping; §174 is 'Comparative clause'. finding-claim4-is-grounded.md proposes §125x (omission of the object from a second verb) — not yet read.",
     "quote": "§ 174. Comparative clause",
@@ -76,7 +76,7 @@
     "checked": "2026-11-30",
     "assessment": "Defect in the citation, not a verdict on the rule."
   },
-  "JM103-proclitic-stranding": {
+  "TNK-JM103-proclitic-stranding": {
     "grounding": "UNVERIFIED",
     "note": "Partly miscited: of the four sections cited (§103, §137, §125, §160), §137 is 'Determination and indetermination: the article' (printed p. 473), not the conjunction waw — that is §104 'Conjunction' (p. 319). The other three are not yet read, so the row stays UNVERIFIED.",
     "quote": "§ 137. Determination and indetermination: the article",

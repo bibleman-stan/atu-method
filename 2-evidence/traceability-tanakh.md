@@ -9,7 +9,7 @@
 
 > The catalog is `readers-tanakh/1-method/canon/constraint_catalog_v1.md` (live canon; restored from `_archive/` by `a69b3a236`, 2026-08-11).
 > Every entry is still `Status: DRAFT`, pending corpus-fixture validation.
-> *Source count:* a constraint counts as sourced when it carries a `Source` line; `JM-cross-verse-continuity` cites only project canon, so 25 rest on outside scholarship.
+> *Source count:* a constraint counts as sourced when it carries a `Source` line; `TNK-JM-cross-verse-continuity` cites only project canon, so 25 rest on outside scholarship.
 
 ## Grounding vocabulary
 
