@@ -9,7 +9,7 @@
 
 None.
 
-## Same number, different corpora (29)
+## Same number, different corpora (31)
 
 These rule numbers exist in more than one corpus; the titles show whether it is the same rule. Since m76/m77 each carries its corpus prefix (BOFM-R11, GNT-R11) wherever it is written.
 
@@ -42,6 +42,8 @@ These rule numbers exist in more than one corpus; the titles show whether it is 
 - **R23**: bofm: *Date Colophon Integrity* · gnt: *Dative Indirect Object as Semantic Subject of Infinitiv*
 - **R27**: bofm: *"Insomuch That" Binding* · gnt: *Authorial Style Principle (Principle entry)*
 - **R28**: bofm: *Speech-Act Announcement After Frame* · gnt: *Textual Asymmetry Overrides Editorial Symmetry (Princip*
+- **M4-1**: bofm: *Subject-Orphan Predicate Completion* · gnt: *Subject-Orphan Predicate Completion (Greek Instantiatio*
+- **R18a**: bofm: *Patriarch-Deity-Triad Fixed Formula* · gnt: *Patriarch-Deity-Triad Indivisibility*
 
 ## hebrew (cross) (14)
 
@@ -93,75 +95,75 @@ These rule numbers exist in more than one corpus; the titles show whether it is 
 
 | ID | Title | Defined at | Validators |
 |---|---|---|---|
-| **BOFM-R1** | AICTP Formula Integrity | `readers-bofm/1-method/colometry-canon.md:386` | — |
-| **BOFM-R5** | Equivalence "Or" as Appositive | `readers-bofm/1-method/colometry-canon.md:437` | — |
-| **BOFM-R6** | Causal Clauses Break | `readers-bofm/1-method/colometry-canon.md:514` | — |
-| **BOFM-R7** | Purpose Clauses Break | `readers-bofm/1-method/colometry-canon.md:579` | — |
-| **BOFM-R9** | Never End a Line on a Conjunction | `readers-bofm/1-method/colometry-canon.md:662` | — |
-| **BOFM-R10** | Never Split Verb from Direct Object | `readers-bofm/1-method/colometry-canon.md:699` | — |
-| **BOFM-R11** | Never End a Line on an Article (Determiner) | `readers-bofm/1-method/colometry-canon.md:771` | — |
-| **BOFM-R12** | Never Split Auxiliary from Main Verb | `readers-bofm/1-method/colometry-canon.md:808` | — |
-| **BOFM-R13a** | Never End a Line on a Preposition Seeking Its Object | `readers-bofm/1-method/colometry-canon.md:925` | — |
-| **BOFM-R15** | Vocative Units Are Indivisible | `readers-bofm/1-method/colometry-canon.md:964` | — |
-| **BOFM-R16** | Dangling "That" After AICTP | `readers-bofm/1-method/colometry-canon.md:1049` | — |
-| **BOFM-R17** | Complement Integrity | `readers-bofm/1-method/colometry-canon.md:1102` | — |
-| **BOFM-R18** | Fixed Idiom Integrity | `readers-bofm/1-method/colometry-canon.md:1201` | — |
-| **BOFM-R18a** | Patriarch-Deity-Triad Fixed Formula | `readers-bofm/1-method/colometry-canon.md:1265` | — |
-| **BOFM-R19** | Cataphoric "That"/Relative Clauses Break; Anaphoric Merge | `readers-bofm/1-method/colometry-canon.md:1331` | — |
-| **BOFM-R20** | No-Anchor Rule | `readers-bofm/1-method/colometry-canon.md:1435` | — |
-| **BOFM-R21** | Participial Absolute Integrity | `readers-bofm/1-method/colometry-canon.md:1548` | — |
-| **BOFM-R22** | Divine Title Appositives | `readers-bofm/1-method/colometry-canon.md:1607` | — |
-| **BOFM-R23** | Date Colophon Integrity | `readers-bofm/1-method/colometry-canon.md:1740` | — |
-| **BOFM-R26** | Adjective (or NOUN-as-Predicate) + "That" Complement Stays Together | `readers-bofm/1-method/colometry-canon.md:1872` | — |
-| **BOFM-R27** | "Insomuch That" Binding | `readers-bofm/1-method/colometry-canon.md:1952` | — |
-| **BOFM-R28** | Speech-Act Announcement After Frame | `readers-bofm/1-method/colometry-canon.md:2087` | — |
-| **BOFM-R29** | Bare Infinitival Orphan Integrity | `readers-bofm/1-method/colometry-canon.md:2170` | — |
-| **BOFM-EP-1** | "According To" Manner vs. Source | `readers-bofm/1-method/colometry-canon.md:2240` | — |
-| **BOFM-EP-3** | Inverted Predicate | `readers-bofm/1-method/colometry-canon.md:2334` | — |
-| **BOFM-EP-4** | Title/Role Stays With Its Domain | `readers-bofm/1-method/colometry-canon.md:2430` | — |
-| **BOFM-EP-5** | Virtue/Vice Lists | `readers-bofm/1-method/colometry-canon.md:2527` | — |
-| **BOFM-M4-1** | Subject-Orphan Predicate Completion | `readers-bofm/1-method/colometry-canon.md:2647` | `readers-bofm/5-machinery/validators/colometry/validate_m4_bofm_1_subject_orphan.py` |
+| **BOFM-R1** | AICTP Formula Integrity | `readers-bofm/1-method/colometry-canon.md:391` | — |
+| **BOFM-R5** | Equivalence "Or" as Appositive | `readers-bofm/1-method/colometry-canon.md:442` | — |
+| **BOFM-R6** | Causal Clauses Break | `readers-bofm/1-method/colometry-canon.md:519` | — |
+| **BOFM-R7** | Purpose Clauses Break | `readers-bofm/1-method/colometry-canon.md:584` | — |
+| **BOFM-R9** | Never End a Line on a Conjunction | `readers-bofm/1-method/colometry-canon.md:667` | — |
+| **BOFM-R10** | Never Split Verb from Direct Object | `readers-bofm/1-method/colometry-canon.md:704` | — |
+| **BOFM-R11** | Never End a Line on an Article (Determiner) | `readers-bofm/1-method/colometry-canon.md:776` | — |
+| **BOFM-R12** | Never Split Auxiliary from Main Verb | `readers-bofm/1-method/colometry-canon.md:813` | — |
+| **BOFM-R13a** | Never End a Line on a Preposition Seeking Its Object | `readers-bofm/1-method/colometry-canon.md:930` | — |
+| **BOFM-R15** | Vocative Units Are Indivisible | `readers-bofm/1-method/colometry-canon.md:969` | — |
+| **BOFM-R16** | Dangling "That" After AICTP | `readers-bofm/1-method/colometry-canon.md:1054` | — |
+| **BOFM-R17** | Complement Integrity | `readers-bofm/1-method/colometry-canon.md:1109` | — |
+| **BOFM-R18** | Fixed Idiom Integrity | `readers-bofm/1-method/colometry-canon.md:1208` | — |
+| **BOFM-R18a** | Patriarch-Deity-Triad Fixed Formula | `readers-bofm/1-method/colometry-canon.md:1272` | — |
+| **BOFM-R19** | Cataphoric "That"/Relative Clauses Break; Anaphoric Merge | `readers-bofm/1-method/colometry-canon.md:1338` | — |
+| **BOFM-R20** | No-Anchor Rule | `readers-bofm/1-method/colometry-canon.md:1444` | — |
+| **BOFM-R21** | Participial Absolute Integrity | `readers-bofm/1-method/colometry-canon.md:1557` | — |
+| **BOFM-R22** | Divine Title Appositives | `readers-bofm/1-method/colometry-canon.md:1616` | — |
+| **BOFM-R23** | Date Colophon Integrity | `readers-bofm/1-method/colometry-canon.md:1749` | — |
+| **BOFM-R26** | Adjective (or NOUN-as-Predicate) + "That" Complement Stays Together | `readers-bofm/1-method/colometry-canon.md:1881` | — |
+| **BOFM-R28** | Speech-Act Announcement After Frame | `readers-bofm/1-method/colometry-canon.md:2096` | — |
+| **BOFM-R29** | Bare Infinitival Orphan Integrity | `readers-bofm/1-method/colometry-canon.md:2179` | — |
+| **BOFM-M4-1** | Subject-Orphan Predicate Completion | `readers-bofm/1-method/colometry-canon.md:2656` | `readers-bofm/5-machinery/validators/colometry/validate_m4_bofm_1_subject_orphan.py` |
+| **BOFM-R27** | "Insomuch That" Binding | `readers-bofm/1-method/colometry-canon.md:1961` | — |
+| **BOFM-EP-1** | "According To" Manner vs. Source | `readers-bofm/1-method/colometry-canon.md:2249` | — |
+| **BOFM-EP-3** | Inverted Predicate | `readers-bofm/1-method/colometry-canon.md:2343` | — |
+| **BOFM-EP-4** | Title/Role Stays With Its Domain | `readers-bofm/1-method/colometry-canon.md:2439` | — |
+| **BOFM-EP-5** | Virtue/Vice Lists | `readers-bofm/1-method/colometry-canon.md:2536` | — |
 
 ## gnt (36)
 
 | ID | Title | Defined at | Validators |
 |---|---|---|---|
-| **J1** | Formally-Marked Parallel Series: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:187` | — |
-| **J2** | Portrait-Building Attribute Accumulation: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:198` | — |
-| **J3** | Speech-Act Announcement: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:207` | — |
-| **J4** | Classical Comma: GNT Case | `readers-gnt/private/01-method/colometry-canon.md:214` | — |
-| **J5** | Substantive Adjunct as Own Focus: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:218` | — |
-| **M1** | Gorgianic Bonded Pair: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:227` | — |
-| **M2** | Verb-Object Clause-Nucleus Bond: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:239` | — |
-| **M3** | Bare-Governor Indivisibility: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:245` | — |
-| **M4** | Fragmented Atomic Thought-Unit: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:251` | — |
-| **R1** | No-Anchor Rule | `readers-gnt/private/01-method/colometry-canon.md:395` | — |
-| **R2** | Never dangle a conjunction | `readers-gnt/private/01-method/colometry-canon.md:297` | `readers-gnt/5-machinery/validators/syntax/check_r2_no_dangle_conjunction.py` |
-| **R3** | Never end on article | `readers-gnt/private/01-method/colometry-canon.md:298` | `readers-gnt/5-machinery/validators/syntax/check_r3_no_line_end_article.py` |
-| **R4** | Never split negation from negated | `readers-gnt/private/01-method/colometry-canon.md:299` | `readers-gnt/5-machinery/validators/syntax/check_r4_no_split_negation.py` |
-| **R5** | Never split periphrastic construction | `readers-gnt/private/01-method/colometry-canon.md:300` | `readers-gnt/5-machinery/validators/syntax/check_r5_periphrastic.py` |
-| **R6** | Fixed phrases stay together | `readers-gnt/private/01-method/colometry-canon.md:301` | `readers-gnt/5-machinery/validators/syntax/check_r6_fixed_phrases.py` |
-| **R7** | Vocative units indivisible | `readers-gnt/private/01-method/colometry-canon.md:302` | `readers-gnt/5-machinery/validators/syntax/check_r7_vocative_units.py` |
-| **R8** | Framing Devices Attach | `readers-gnt/private/01-method/colometry-canon.md:454` | `readers-gnt/5-machinery/validators/syntax/check_r8_framing_devices.py` |
-| **R9** | Subordinate Clause Binds to Its Matrix | `readers-gnt/private/01-method/colometry-canon.md:510` | `readers-gnt/5-machinery/validators/syntax/check_r9_subordinate_clause.py` |
-| **R10** | Complementizer hoti — cognition vs. speech | `readers-gnt/private/01-method/colometry-canon.md:305` | `readers-gnt/5-machinery/validators/colometry/check_r10_hoti_complementizer.py` |
-| **R11** | Direct Speech Introduction | `readers-gnt/private/01-method/colometry-canon.md:611` | `readers-gnt/5-machinery/validators/colometry/check_r11_speech_intro.py` |
-| **R12** | Parallel Stacking | `readers-gnt/private/01-method/colometry-canon.md:757` | — |
-| **R13** | Correlative Pair Treatment | `readers-gnt/private/01-method/colometry-canon.md:776` | — |
-| **R14** | Men/De Contrast Stacking | `readers-gnt/private/01-method/colometry-canon.md:786` | — |
-| **R17** | De-contrast overbreak | `readers-gnt/private/01-method/colometry-canon.md:311` | `readers-gnt/5-machinery/validators/colometry/check_r17_de_contrast_overbreak.py` |
-| **R18** | Vocative Rule (Refined Three-Way Treatment) | `readers-gnt/private/01-method/colometry-canon.md:844` | `readers-gnt/5-machinery/validators/colometry/check_r18_vocative.py` |
-| **R18a-GNT** | Patriarch-Deity-Triad Indivisibility | `readers-gnt/private/01-method/colometry-canon.md:909` | `readers-gnt/5-machinery/validators/colometry/check_r18a_patriarch_triad.py` |
-| **R19** | Genitive Absolute Binds to the Clause It Frames | `readers-gnt/private/01-method/colometry-canon.md:968` | `readers-gnt/5-machinery/validators/colometry/check_r19_genabs.py` |
-| **R20** | Participial Phrase (Refined) | `readers-gnt/private/01-method/colometry-canon.md:1031` | — |
-| **R22** ⚠ | Orphaned Adverbial Completion *(SUBSUMED into R9-revised, 2026-05-24) | `readers-gnt/private/01-method/colometry-canon.md:1090` | — |
-| **R23** | Dative Indirect Object as Semantic Subject of Infinitive | `readers-gnt/private/01-method/colometry-canon.md:1096` | — |
-| **R24** | Qualifying phrases: escalation vs. restriction | `readers-gnt/private/01-method/colometry-canon.md:318` | — |
-| **R27** | Authorial Style Principle (Principle entry) | `readers-gnt/private/01-method/colometry-canon.md:1250` | — |
-| **R28** | Textual Asymmetry Overrides Editorial Symmetry (Principle entry) | `readers-gnt/private/01-method/colometry-canon.md:741` | `readers-gnt/5-machinery/validators/colometry/check_r28_speech_act_frame.py` |
-| **M4-GNT-1** | Subject-Orphan Predicate Completion (Greek Instantiation) | `readers-gnt/private/01-method/colometry-canon.md:1318` | `readers-gnt/5-machinery/validators/colometry/check_m4_gnt_1_subject_orphan.py` |
-| **R28-ext** | Speech-Act Announcement After Frame | `readers-gnt/private/01-method/colometry-canon.md:675` | `readers-gnt/5-machinery/validators/colometry/check_r28_speech_act_frame.py` |
-| **R25** | ὥστε Short-Consecutive-Result Binding | `readers-gnt/private/01-method/colometry-canon.md:1159` | `readers-gnt/5-machinery/validators/colometry/check_r25_hoste_consecutive_result.py` |
+| **J1** | Formally-Marked Parallel Series: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:192` | — |
+| **J2** | Portrait-Building Attribute Accumulation: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:203` | — |
+| **J3** | Speech-Act Announcement: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:212` | — |
+| **J4** | Classical Comma: GNT Case | `readers-gnt/private/01-method/colometry-canon.md:219` | — |
+| **J5** | Substantive Adjunct as Own Focus: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:223` | — |
+| **M1** | Gorgianic Bonded Pair: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:232` | — |
+| **M2** | Verb-Object Clause-Nucleus Bond: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:244` | — |
+| **M3** | Bare-Governor Indivisibility: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:250` | — |
+| **M4** | Fragmented Atomic Thought-Unit: GNT Cases | `readers-gnt/private/01-method/colometry-canon.md:256` | — |
+| **GNT-R1** | No-Anchor Rule | `readers-gnt/private/01-method/colometry-canon.md:400` | — |
+| **GNT-R2** | Never dangle a conjunction | `readers-gnt/private/01-method/colometry-canon.md:302` | `readers-gnt/5-machinery/validators/syntax/check_r2_no_dangle_conjunction.py` |
+| **GNT-R3** | Never end on article | `readers-gnt/private/01-method/colometry-canon.md:303` | `readers-gnt/5-machinery/validators/syntax/check_r3_no_line_end_article.py` |
+| **GNT-R4** | Never split negation from negated | `readers-gnt/private/01-method/colometry-canon.md:304` | `readers-gnt/5-machinery/validators/syntax/check_r4_no_split_negation.py` |
+| **GNT-R5** | Never split periphrastic construction | `readers-gnt/private/01-method/colometry-canon.md:305` | `readers-gnt/5-machinery/validators/syntax/check_r5_periphrastic.py` |
+| **GNT-R6** | Fixed phrases stay together | `readers-gnt/private/01-method/colometry-canon.md:306` | `readers-gnt/5-machinery/validators/syntax/check_r6_fixed_phrases.py` |
+| **GNT-R7** | Vocative units indivisible | `readers-gnt/private/01-method/colometry-canon.md:307` | `readers-gnt/5-machinery/validators/syntax/check_r7_vocative_units.py` |
+| **GNT-R8** | Framing Devices Attach | `readers-gnt/private/01-method/colometry-canon.md:459` | `readers-gnt/5-machinery/validators/syntax/check_r8_framing_devices.py` |
+| **GNT-R9** | Subordinate Clause Binds to Its Matrix | `readers-gnt/private/01-method/colometry-canon.md:515` | `readers-gnt/5-machinery/validators/syntax/check_r9_subordinate_clause.py` |
+| **GNT-R10** | Complementizer hoti — cognition vs. speech | `readers-gnt/private/01-method/colometry-canon.md:310` | `readers-gnt/5-machinery/validators/colometry/check_r10_hoti_complementizer.py` |
+| **GNT-R11** | Direct Speech Introduction | `readers-gnt/private/01-method/colometry-canon.md:616` | `readers-gnt/5-machinery/validators/colometry/check_r11_speech_intro.py` |
+| **GNT-R12** | Parallel Stacking | `readers-gnt/private/01-method/colometry-canon.md:762` | — |
+| **GNT-R13** | Correlative Pair Treatment | `readers-gnt/private/01-method/colometry-canon.md:781` | — |
+| **GNT-R14** | Men/De Contrast Stacking | `readers-gnt/private/01-method/colometry-canon.md:791` | — |
+| **GNT-R17** | De-contrast overbreak | `readers-gnt/private/01-method/colometry-canon.md:316` | `readers-gnt/5-machinery/validators/colometry/check_r17_de_contrast_overbreak.py` |
+| **GNT-R18** | Vocative Rule (Refined Three-Way Treatment) | `readers-gnt/private/01-method/colometry-canon.md:849` | `readers-gnt/5-machinery/validators/colometry/check_r18_vocative.py` |
+| **GNT-R18a** | Patriarch-Deity-Triad Indivisibility | `readers-gnt/private/01-method/colometry-canon.md:914` | `readers-gnt/5-machinery/validators/colometry/check_r18a_patriarch_triad.py` |
+| **GNT-R19** | Genitive Absolute Binds to the Clause It Frames | `readers-gnt/private/01-method/colometry-canon.md:973` | `readers-gnt/5-machinery/validators/colometry/check_r19_genabs.py` |
+| **GNT-R20** | Participial Phrase (Refined) | `readers-gnt/private/01-method/colometry-canon.md:1036` | — |
+| **GNT-R22** ⚠ | Orphaned Adverbial Completion *(SUBSUMED into R9-revised, 2026-05-24) | `readers-gnt/private/01-method/colometry-canon.md:1095` | — |
+| **GNT-R23** | Dative Indirect Object as Semantic Subject of Infinitive | `readers-gnt/private/01-method/colometry-canon.md:1101` | — |
+| **GNT-R24** | Qualifying phrases: escalation vs. restriction | `readers-gnt/private/01-method/colometry-canon.md:323` | — |
+| **GNT-R27** | Authorial Style Principle (Principle entry) | `readers-gnt/private/01-method/colometry-canon.md:1255` | — |
+| **GNT-R28** | Textual Asymmetry Overrides Editorial Symmetry (Principle entry) | `readers-gnt/private/01-method/colometry-canon.md:746` | `readers-gnt/5-machinery/validators/colometry/check_r28_speech_act_frame.py` |
+| **GNT-M4-1** | Subject-Orphan Predicate Completion (Greek Instantiation) | `readers-gnt/private/01-method/colometry-canon.md:1323` | `readers-gnt/5-machinery/validators/colometry/check_m4_gnt_1_subject_orphan.py` |
+| **GNT-R28-ext** | Speech-Act Announcement After Frame | `readers-gnt/private/01-method/colometry-canon.md:680` | `readers-gnt/5-machinery/validators/colometry/check_r28_speech_act_frame.py` |
+| **GNT-R25** | ὥστε Short-Consecutive-Result Binding | `readers-gnt/private/01-method/colometry-canon.md:1164` | `readers-gnt/5-machinery/validators/colometry/check_r25_hoste_consecutive_result.py` |
 
 ## tanakh (26)
 

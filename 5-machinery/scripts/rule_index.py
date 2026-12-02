@@ -67,7 +67,7 @@ GRK_HEADING = re.compile(r"^#{2,4}\s+(?P<id>GRK-G\d{1,2})\s+(?P<title>[A-Z].*?)\
 # A rule-registry table row (readers-gnt canon: "| R2 | Never dangle a conjunction | Layer 1 | ..."):
 # the ID alone in the first cell, a title in the second.
 REGISTRY_ROW = re.compile(
-    r"^\|\s*\**(?P<id>R\d{1,2}[a-z]?(?:-[A-Za-z]+(?:-\d+)?)?|M\d-[A-Za-z]+-\d)\**\s*\|"
+    r"^\|\s*\**(?P<id>(?:(?:BOFM|GNT)-)?(?:R\d{1,2}[a-z]?(?:-[A-Za-z]+(?:-\d+)?)?|M\d-(?:[A-Za-z]+-)?\d))\**\s*\|"
     r"\s*\**(?P<title>[A-Za-z(][^|]*?)\**\s*\|")
 JM_BULLET = re.compile(r"^- \*\*(?P<id>(?:TNK-)?JM(?:\d+[a-z]?)?-[a-z0-9-]+)\*\*\s*[—–-]\s*(?P<title>.+)$")
 FENCE = re.compile(r"^\s*(```|~~~)")
@@ -178,8 +178,12 @@ def calibrate():
         "| R2 | Never dangle a conjunction | Layer 1 | Layer 1 table | `validators/x.py` |",  # must find
         "| R10 | +62 | 14 |",                                                                # count table: skip
         "| Rule | Title |",                                                                  # header: skip
+        # m76/m77 prefixed row MUST be found (2026-12-01: the GNT relabel made 9 GNT rules
+        # invisible because this pattern accepted only a bare R)
+        "| GNT-R3 | Never end on article | Layer 1 | Layer 1 table | `validators/y.py` |",
+        "| **GNT-R10 cognition / perception verbs** (merge with ὅτι) | οἶδα |",               # closed-list row: skip
     ])]
-    r_ok = reg == [("R2", "registry")]
+    r_ok = reg == [("R2", "registry"), ("GNT-R3", "registry")]
     print(f"  [{'PASS' if r_ok else 'FAIL'}] registry rows: definition found, count/header rows skipped ({reg})")
     vm = (vid_matches(("bofm", "M4-BOFM-1"), mk("M4-BoFM-1", "bofm", "")),
           vid_matches(("gnt", "R18a"), mk("R18a-GNT", "gnt", "")),
