@@ -65,7 +65,7 @@ Headlines only. The full text (moved 2026-12-01, m44) is in skill **`atu-settled
 | `repos/atu-method/3-implementation/apparatus.md` | English-layer work, swap-system, 4-layer integrity |
 | `repos/atu-method/memories/` | Cross-corpus methodology rules (34 files) |
 | `repos/readers-tanakh/CLAUDE.md` | Tanakh-specific data + deploy details (post-Phase-6, thin stub) |
-| `repos/readers-bofm/CLAUDE.md` | BoFM-specific data + deploy details (post-Phase-6, thin stub; Firestore-PWA leftovers NOT purged — `annotations.js`, `firestore.rules`, and `index.html` still loads Firebase; deletion is readers-bofm a49) |
+| `repos/readers-bofm/CLAUDE.md` | BoFM-specific data + deploy details (post-Phase-6, thin stub; Firestore-PWA leftovers deleted by readers-bofm a49, verified 2026-12-02; rotating the old Google API key is still open) |
 | `repos/readers-gnt/CLAUDE.md` | GNT-specific data + deploy details (post-Phase-6, thin stub) |
 
 **Self-report before first substantive response**: one line per mandatory file read; flag any pending items; surface red flags. Silent skip = orientation failure.
