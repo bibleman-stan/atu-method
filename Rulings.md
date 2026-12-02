@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 165, amended 33, overtaken 7, superseded 3, retired 2, merged 2, reversed 1, obsolete 1, withdrawn 1; total 215.
+Counts: in force 166, amended 33, overtaken 7, superseded 3, retired 2, merged 2, reversed 1, obsolete 1, withdrawn 1; total 216.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -226,3 +226,4 @@ Counts: in force 165, amended 33, overtaken 7, superseded 3, retired 2, merged 2
 | 213 | 2026-12-02 | **w48** (atu-nlp-wiki) | Origin: Stan's delegation (as w47). The Mosiah 18 check found a series broken unevenly: 18:9 at all times / and in all things, and in all places. Decided by Claude under … | in force | - |  |
 | 214 | 2026-12-02 | **w49** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
 | 215 | 2026-12-02 | **w50** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
+| 216 | 2026-12-02 | **w51** (atu-nlp-wiki) | Origin: Stan's delegation (as w47); atu-method m98 asked whether every one / according to that which he had (Mosiah 18:27) cuts a constituent or is an S-f seam after a … | in force | - |  |
