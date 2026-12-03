@@ -18,6 +18,14 @@ Joüon–Muraoka (2006 English ed., PDF p.1531; section number not read) notes t
 
 The class is named: *try*; *stop, go, come, hurry up, run*; and the positional verbs *sit, stand, lie*. Quirk calls it informal in modern English. KJV and Book of Mormon English use it in narrative ("came and stood", "arose and went").
 
+## Is the first verb a helping verb?
+
+Stan, 2026-12-03: *"It's really closer to a helping verb or modal … or something?"* Close to one, and both grammars say so. Each places the first verb between a full verb and an auxiliary:
+- **GKC §120a (p.385, PDF p.409).** The first verb is "a relative verb (incomplete in itself)" that "receives its necessary complement in the form of a verbal idea". In these combinations "the principal idea is very frequently represented by the subordinate member …, whilst the governing verb rather contains a mere definition of the manner of the action".
+- **Quirk §13.98.** Pseudo-coordination is "similar to the function of catenative constructions (cf 3.49)". Quirk's note to §3.1 (PDF p.114) says verbs "variously termed marginal modals, semi-auxiliaries, catenative verbs, etc have a status intermediate between that of main verbs and that of auxiliary verbs" (§§3.40–3.51).
+
+It is not a full auxiliary. The note from Quirk PDF p.527 below says a finite second verb tilts the first back toward its full meaning. For the line rule, though, it behaves like one: it is incomplete without the verb it serves, as an auxiliary is. That puts it with m104 (a verb never left without its fronted object) and m105 (a subject never left alone): no line ends on a word still waiting for what completes it.
+
 ## What it means for the line rule
 
 In pseudo-coordination the first verb gives the manner or setting, and the second carries the event. "Came and stood before them" is one event, not two. That is why m107's guard, which keeps two verbs that each carry their own idea on separate lines, exempts a first verb of motion or posture.
@@ -36,6 +44,6 @@ It covers Quirk's class apart from *try* and *stop*, which are not motion verbs.
 - *return*: Gn 26:18, "he returned and digged";
 - *arise/rise*: §120g, and KJV "arose and went".
 
-Whether to add them is readers-bofm's call, calibrated on its anchors.
+readers-bofm added them for the pair rule only, at 170824b: `seam_sim.py:115` `PAIR_MOTION = POS_MOTION | {"return", "arise", "rise"}`. At N=6 this changes one verse: Alma 11:41 "all shall rise from the dead and stand before God" joins.
 
 A first verb outside the class, such as *baptized … and were filled* (Mosiah 18:16), is a true coordination of two events, and Stan rules that it splits (m107).
