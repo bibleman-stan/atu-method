@@ -45,7 +45,7 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 ## Open
 
 ### m110 — [2026-12-03] Does hand-parsed period gold reopen the BoFM parser-training route?
-**Measurement in (readers-bofm c013e2e, `2-evidence/m109-ppche-stanza-measurement-2026-12-03.md`).** Stanza was run as the edition runs it, against PPCHE gold: 556k tokens.
+**Measurement in (readers-bofm c013e2e, `readers-bofm/2-evidence/m109-ppche-stanza-measurement-2026-12-03.md`).** Stanza was run as the edition runs it, against PPCHE gold: 556k tokens.
 - **Head attachment:** AV 1611 84.6%, Tyndale 81.4%, Early Modern 78.5%, Late Modern 80.9%, Middle English 52.8%.
 - **On the AV, coordination is the weak spot:**
   - shared-subject clause conjunct 83%;
