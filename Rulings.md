@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 172, amended 33, overtaken 7, superseded 3, retired 2, merged 2, reversed 1, obsolete 1, withdrawn 1; total 222.
+Counts: in force 175, amended 33, overtaken 7, superseded 3, retired 2, merged 2, reversed 1, obsolete 1, withdrawn 1; total 225.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -233,3 +233,6 @@ Counts: in force 172, amended 33, overtaken 7, superseded 3, retired 2, merged 2
 | 220 | 2026-12-02 | **w52** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
 | 221 | 2026-12-02 | **w53** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
 | 222 | 2026-12-02 | **w54** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
+| 223 | 2026-12-02 | **w55** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
+| 224 | 2026-12-02 | **w56** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
+| 225 | 2026-12-02 | **w60** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); readers-bofm bf84e1b and … | in force | applied |  |
