@@ -14,7 +14,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **No decision hides** (Stan, 2026-12-01, for every repo: *"no decisions hide; everything is documented/metnioned in pending decisions until they're closed"*). **This file is the ONLY home of a question waiting on Stan.** **A proposal is a decision in draft** (Stan, 2026-12-01: *"proposals are really just decisions as well, right, so there should be no proposals floating out there w/o an entry in pending decisions; that ensures there's a single point of entry/exit on the human's decisions"*): every `4-process/proposal-*.md` names its ID on a `**Decision:**` line; the ID is entered here when the proposal is written and leaves for the Decision-Log when ruled. Any further question a proposal raises gets its own ID here in the same commit. **A theory question — grounding, what counts as evidence, how success is measured — is not queued here: it is ruled in atu-nlp-wiki (w-IDs), and this file carries only how atu-method implements and rolls it out (m51).** `5-machinery/scripts/health_ci.py` fails any proposal whose ID is in neither file. (`4-process/records/` holds superseded proposals as history and is out of scope.) Work already decided but waiting on an audit or measurement lives on the board, one item per gate. A proposal's status line points to the Decision-Log row and the board item; it never carries status of its own. (Stan, 2026-12-01: *"do you think it's a good idea or bad one to hide things in proposals multiple places instead of keeping a pending decisions ONE place"*.)
 - **IDs are unique across all of Stan's repos** (Stan, 2026-12-01: *"decisions should get permanent unique IDS (UID)"*): the letter names the repo and is registered once — **m** atu-method, **a** readers-bofm, **w** atu-nlp-wiki, **t** meta-wiki, **y** lyt-theme-fork (it held `l` briefly on 2026-12-01; `l` is retired, as it reads like `1`), **u** turkish-tools — the registry is the decision-ID registry in meta-wiki's admin folder; a letter is taken only once listed there. The other readers (tanakh, gnt, gnt-morph, lxx, vulgate, rev-reader) keep no decision log of their own; their decisions are queued here as m-IDs. A new repo takes an unused letter there before its first ID. Cite across repos by the bare ID (m51, a41, w21). `5-machinery/scripts/health_ci.py` fails a reused ID or a stale next-ID counter.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m115**).
+  (next: **m116**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -43,6 +43,35 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 - **m90**: already closed by Stan's ruling of w46 (a′) (commit ffcd661). It is not reopened, since backward containment can only remove breaks. Its reach is fitted to m92's target.
 
 ## Open
+
+### m115 — [2026-12-03] Run the AI parse corrections on the Book of Mormon, after a format fix?
+**Where things stand.** The held-out trial (m111 (b)) passed both classes on the gate as set (readers-bofm 9970807, `readers-bofm/2-evidence/m111-lever2-held-out-trial-2026-12-03.md`).
+
+| Class (NT) | Fixed : broke | Readers agree |
+|---|---|---|
+| C1 series | 88 : 5 | 90% |
+| C2 shared subject | 173 : 13 | 92% |
+
+The early-modern sermons and histories came out 7:0 and 9:0.
+
+**The problem: a rescoring of the same answers** (readers-bofm, reported 2026-12-03, to be committed).
+- **The options come from Stanza's parse.** When the true answer isn't among them (C1 31%, C2 12%), the readers often agree on a *different wrong* answer. That is churn: wrong to wrong, and in a Book of Mormon run no gate would catch it. NT C1 has 42 churn against 88 fixed; C2 has 31.
+- **Counting churn as broken:**
+  - C1 falls to 1.9 : 1 (88 : 47), under the 3 : 1 bar.
+  - C2 is 3.1 : 1 (173 : 55), borderline.
+- **A question-builder flaw in C2.** 4% of its questions didn't offer Stanza's own call, so the readers had to change it. That is where C2's extra 11 "broke" come from.
+
+**Options.**
+- (a) **Fix the format, re-test, then run.**
+  - Add "none of these: name the word", and always offer Stanza's own call.
+  - Re-test on the same held-out set: about 210 runs.
+  - The gate counts churn as broken.
+  - If a class passes, run it on the Book of Mormon: 7,126 questions, 792 runs for both classes.
+  - Its changes go into the parse cache only after the two-lens audit.
+- (b) **Run C2 on the Book of Mormon now**, with only the builder flaw fixed: about 340 runs. C1 waits for the re-test.
+- (c) **Hold.**
+
+**Recommendation:** (a). **Why:** churn is invisible on the Book of Mormon, so the gate has to count it before any run. C1 fails once it does, and the fix is cheap next to the run itself. **Cons:** about 1,000 runs in all; scoring a named word is harder than scoring a pick; and if the re-test fails, C1 is dropped.
 
 ### m114 — [2026-12-03] Keep Mosiah 18:25 and 18:23 joined as per-verse overrides?
 **The ask.** Under m108 V2, neither verse joins by rule. Both split in every variant: 18:23 "that they should observe the sabbath day, / and keep it holy" by size, and 18:25 "to teach the people, / and to worship the Lord their God" by a parse error (a61). No source grounds joining them because they state one command or purpose. But no source ties events to lines either (Hopper p.168; Tsumura p.66), so a join is not contradicted.
