@@ -14,7 +14,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **No decision hides** (Stan, 2026-12-01, for every repo: *"no decisions hide; everything is documented/metnioned in pending decisions until they're closed"*). **This file is the ONLY home of a question waiting on Stan.** **A proposal is a decision in draft** (Stan, 2026-12-01: *"proposals are really just decisions as well, right, so there should be no proposals floating out there w/o an entry in pending decisions; that ensures there's a single point of entry/exit on the human's decisions"*): every `4-process/proposal-*.md` names its ID on a `**Decision:**` line; the ID is entered here when the proposal is written and leaves for the Decision-Log when ruled. Any further question a proposal raises gets its own ID here in the same commit. **A theory question — grounding, what counts as evidence, how success is measured — is not queued here: it is ruled in atu-nlp-wiki (w-IDs), and this file carries only how atu-method implements and rolls it out (m51).** `5-machinery/scripts/health_ci.py` fails any proposal whose ID is in neither file. (`4-process/records/` holds superseded proposals as history and is out of scope.) Work already decided but waiting on an audit or measurement lives on the board, one item per gate. A proposal's status line points to the Decision-Log row and the board item; it never carries status of its own. (Stan, 2026-12-01: *"do you think it's a good idea or bad one to hide things in proposals multiple places instead of keeping a pending decisions ONE place"*.)
 - **IDs are unique across all of Stan's repos** (Stan, 2026-12-01: *"decisions should get permanent unique IDS (UID)"*): the letter names the repo and is registered once — **m** atu-method, **a** readers-bofm, **w** atu-nlp-wiki, **t** meta-wiki, **y** lyt-theme-fork (it held `l` briefly on 2026-12-01; `l` is retired, as it reads like `1`), **u** turkish-tools — the registry is the decision-ID registry in meta-wiki's admin folder; a letter is taken only once listed there. The other readers (tanakh, gnt, gnt-morph, lxx, vulgate, rev-reader) keep no decision log of their own; their decisions are queued here as m-IDs. A new repo takes an unused letter there before its first ID. Cite across repos by the bare ID (m51, a41, w21). `5-machinery/scripts/health_ci.py` fails a reused ID or a stale next-ID counter.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m109**).
+  (next: **m110**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -43,6 +43,23 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 - **m90**: already closed by Stan's ruling of w46 (a′) (commit ffcd661). It is not reopened, since backward containment can only remove breaks. Its reach is fitted to m92's target.
 
 ## Open
+
+### m109 — [2026-12-03] Acquire PPCEME as a gold yardstick for the BoFM parse?
+**The ask.** Stan asked what the measuring stick is for parse corrections, and whether this goes back to the Early Modern English fabric never acquired. It does.
+- The 2026-05 plan (substrate.md §6) built a free EModE treebank from PCEEC, a corpus of letters. That fabric is on disk (`readers-bofm/private/substrate/emode-substrate/pceec-ud`).
+- The parser trained on it lost to Stanza 21–6. The route is closed "without genuinely new in-register gold" (_north_star.md).
+- The gold EModE treebank, PPCEME (Penn-Helsinki, about 1.8M words, LDC licence), was listed as "optional gold-validation" and never acquired. It is not on disk.
+- Its genre table lists about 134,275 words of Bible prose. Which translations those samples come from is not yet confirmed.
+
+Today parse corrections have no parse-level gold. They are measured only at the line level: Stan's 33-verse yardstick and the Isaiah oracle (BHSA-anchored KJV-Isaiah projected onto BoFM Isaiah). Defects are found from their symptoms, by audits.
+**Options.**
+- (a) Confirm the Bible samples and the licence cost. Then acquire PPCEME for **measurement only**: score Stanza and each lever-2 correction class against its Bible-genre gold. It does not train a parser, so the closed route stays closed.
+- (b) Stay line-level only.
+
+**Recommendation:** (a), once the samples are confirmed to be KJV-era Bible prose. **Why:** it would give the first parse-level measure for the register the Book of Mormon imitates, and show which corrections to trust. **Cons:**
+- a licence fee, not yet checked;
+- the Bible samples may be pre-KJV (e.g. Tyndale);
+- converting Penn trees to UD reuses our PCEEC converter but needs checking.
 
 ### m108 — [2026-12-03] How far does m107's guard reach? (three parts)
 **Status (2026-12-03): held for a literature pass, at Stan's request.** Stan: *"it feels like there is definitely 'something there' to these paired verbs, but i'm nervous to commit to it if we can't define it/find it in literature (perhaps we need to do some searches and bring more in?)"*. The search is with atu-nlp-wiki: verbal hendiadys, pseudo-coordination, serial verbs and the macro-event property. Rule after it reports.
