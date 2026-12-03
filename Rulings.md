@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 181, amended 34, overtaken 7, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 235.
+Counts: in force 182, amended 35, overtaken 7, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 237.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -146,7 +146,7 @@ Counts: in force 181, amended 34, overtaken 7, reversed 4, superseded 3, retired
 | 133 | 2026-12-01 | **w16** (atu-nlp-wiki) | Ruled (a): _attachments/ is committed to the private repo, so a restore keeps the figures; raw/ stays out. | in force | - |  |
 | 134 | 2026-12-01 | **w17** (atu-nlp-wiki) | Ruled (b): admit Korpel-2016. Stan: "the pericope database from korpell IS a dated source, just in the way cmos would ask for". Checked: the file is a capture of … | in force | - |  |
 | 135 | 2026-12-01 | **w18** (atu-nlp-wiki) | Ruled: a work available in Stan's Logos or Accordance library counts as backed up there. It keeps a working copy in raw/ but needs no Zotero copy. Stan: "anything … | in force | - |  |
-| 136 | 2026-12-01 | **w19** (atu-nlp-wiki) | Ruled: full names, verified externally. Stan: "yes, full names, verified externally; we have zero margin for error". The verification route: the Library of Congress Name … | in force | applied |  |
+| 136 | 2026-12-01 | **w19** (atu-nlp-wiki) | Ruled: full names, verified externally. Stan: "yes, full names, verified externally; we have zero margin for error". The verification route: the Library of Congress Name … | amended | applied | amended by w64 |
 | 137 | 2026-12-01 | **w20** (atu-nlp-wiki) | Ruled: the boundary-decision matrix is the starting point. The layer-5 decision rule is adopted (split a join-default when D3 + D4·w + D5 ≥ 2; join elsewhere only on … | amended | - | amended by w37 |
 | 138 | 2026-12-01 | **w21** (atu-nlp-wiki) | Amended by w37: length is a weight, and a defect past the outer bound. Origin: Stan's direction; it sets aside Claude's recommendation (w20 option 2b, a weight that … | amended | - | amended by w37; amended by w36 |
 | 139 | 2026-12-01 | **w22** (atu-nlp-wiki) | Ruled (a): the method adopts none of the senses of "colon". Its unit is the ATU line. Each colon is evidence and comparison; "colon" always carries its owner. Debate #2 … | in force | - |  |
@@ -246,3 +246,5 @@ Counts: in force 181, amended 34, overtaken 7, reversed 4, superseded 3, retired
 | 233 | 2026-12-03 | **a73** (readers-bofm) | Ruled . Reverses a55 and the own-line half of a51 / wiki w4: "And it came to pass" is a temporal framer that belongs to the clause it frames. (1) Never a line of its own … | in force | - | amended a55; amended a51; amended w4 |
 | 234 | 2026-12-03 | **w61** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); atu-method asked whether any … | in force | - |  |
 | 235 | 2026-12-03 | **w62** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); readers-bofm 5f0207b (aside … | in force | - |  |
+| 236 | 2026-12-03 | **w63** (atu-nlp-wiki) | Ruled (a) by Stan's action: "lillas is downloaded; working on others"; "lakoff downloaded". Obtain the literature (Kehler 2002, Lillas 2012, Pawley 2011, Givón 1991 … | in force | - |  |
+| 237 | 2026-12-03 | **w64** (atu-nlp-wiki) | Ruled (a), broadened by Stan: "agreed - if there's no LC record, that can't stop the entire process; it should simply be a 'check if it's there' and then proceed based … | in force | - |  |
