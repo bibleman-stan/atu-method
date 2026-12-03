@@ -49,6 +49,7 @@ Loaded into every conversation. Keep under 200 lines.
 
 ### Anti-parking
 - [feedback_audit_decisions_go_to_the_queue.md](feedback_audit_decisions_go_to_the_queue.md) — anything an audit/finding produces that needs Stan's ruling goes into Pending-Decisions.md at the TOP, one ID each, same turn; the finding file is evidence, not where he digs out the asks (Stan, 2026-11-30)
+- [feedback_gate_must_block_commit.md](feedback_gate_must_block_commit.md) — health_ci FAIL must stop the commit (no display-only grep in an && chain); cite sibling-repo files as `readers-bofm/…` (2026-12-03, twice in one session)
 - [feedback_no_silent_parking.md](feedback_no_silent_parking.md) — defect identified mid-session that isn't built this turn MUST land in `_deferred_queue.md` via an actual `Edit` BEFORE turn-end. Prose like "added to the queue" / "parked for v2" is vapor and evaporates on compaction. Stan red line, 2026-06-05 (Alma 34:4 cross-verse case).
 
 ### Workflow & permission
