@@ -166,7 +166,7 @@ syntax treebank in existence as of 2026-05-30). 1547 scored verses.
 
 | | |
 |---|---|
-| Trigger | curr line begins with `δε`, `γαρ`, `μεν`, `ουν` |
+| Trigger | curr line's first clause carries `δε`, `γαρ`, `μεν` or `ουν` in second position. These are postpositives: they "find their place only after one or more words at the beginning" (Smyth §2772 p.631, via atu-nlp-wiki f7534ab), so a line that *begins* with one is mis-segmented, not a trigger. |
 | Action | **NO-OP — never bind on this trigger alone.** |
 | Justification | Per [`framework.md` §2.2](<../1-method/framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>) Scope: clause-level connectives (Greek δέ/γάρ/μέν/οὖν; English "for") do NOT need explicit-marker (B). Each heads its own finite predication and already passes the bidirectional test. The γάρ line stands (framework §2.1, reason clauses: no join-default reaches it). This rule is documented to **prevent** a future implementer from adding a misguided "δέ/γάρ binds backward" rule. |
 | Provenance | [`framework.md` §2.2](<../1-method/framework.md#§2.2 The explicit-marker license (a grammatical licence, never a waiver)>) (negative rule — explicit prohibition) |

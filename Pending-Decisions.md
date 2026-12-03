@@ -86,7 +86,25 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 - Only coherence relations name the reason (Kehler 2002, Result versus Occasion/Resemblance), and that book is unread and paywalled.
 - Correction: 1 Ne 17:37 ("raiseth up … and destroyeth") is a contrast, not a result.
 
-**m108 waits on w63** (obtain Kehler, Lillas, Pawley 2011, Givón 1991). Meanwhile m106 stays off, and Stan's case rulings stand as anchors.
+**Sweep complete (atu-nlp-wiki a203b5c, f7534ab; `atu-nlp-wiki/wiki/seam.md`, "What the paired-verb literature gives (w63)", s59–s63).** Twelve works, plus Givón 2001 vol. II.
+- **No source makes "one event" a test.** Haspelmath p.306 and Pawley p.197 reject it as untestable. Hopper p.153 calls it "often difficult to apply".
+- **Grounded join weight: a closed class of bare first verbs,** mostly motion and posture. English: go, come, come up, stand there, sit around, try and (Hopper p.151; de Vos p.43). Hebrew: 5–8 verbs (Lillas p.255).
+- **Grounded two-event signs, all parse-readable:**
+  - a re-mentioned subject or auxiliary, a negated second verb, or a change of tense (Kehler pp.138–139);
+  - any phrase between *and* and the second verb (de Vos p.29);
+  - an argument or adjunct of one verb only (Andrason p.27).
+- **No source ties events to lines.** Hopper p.168 has one pair spread "over two prosodic periods", and Tsumura p.66 has Ps 2:4, a hendiadys split across two lines.
+- **What it means for each part:**
+  - **Part 1:** nothing grounds the command/purpose carve-out. By the signs, 18:23 and 18:25 are two events each (a repeated *to*, separate objects). The 18:25 join is your reading, `[ours]`.
+  - **Part 3:** grounded as (a). A motion verb with a phrase of its own is not pseudo-coordination (de Vos, Andrason).
+  - **Part 2:** the signs count "conceived and bare a son" as two events. Since no source ties events to lines, that alone does not force a split.
+
+**Direction pending simulation:**
+- Part 1 (b). If you want 18:25 and 18:23 kept joined, record them as overrides (lever 3), not as a rule.
+- Part 2 (b).
+- Part 3 (a).
+
+Whether m107's forced split is needed at all, or whether a size bound reproduces 18:16 on its own, is being simulated by readers-bofm.
 **Part 1: a command or purpose.**
 **The ask.** m107 (a), as worded, never joins two verbs that each carry a complement. That also splits two lines of yours:
 - Mosiah 18:25, the layout you approved and m106 is built on: "to teach the people, and to worship the Lord their God" (*teach* and *worship* each take an object). It hasn't shown yet only because 18:25 waits on the a61 parse repair.
