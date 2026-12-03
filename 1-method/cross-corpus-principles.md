@@ -75,7 +75,7 @@ What survives: **a figure never licenses and never joins** (m27). It may only ac
 
 - **Members:** S-b, the member seam (step 1).
 - **Whether a member breaks:** D4 and w48 (step 3).
-- **The old compound-list break signals** (possessive restart, demonstrative, attached relative) have no force of their own. A relative is weighed by framework §2.1's describing/identifying classes and w47's cues. A coordinated object stays with its verb under the verb–complement bar (step 2 (a)). Whether that bar is grammar or a weight is pending atu-nlp-wiki w71.
+- **The old compound-list break signals** (possessive restart, demonstrative, attached relative) have no force of their own. A relative is weighed by framework §2.1's describing/identifying classes and w47's cues. A coordinated object stays with its verb under the verb–complement bar (step 2 (a)). It is held as a bar until the gold pilot (w71 (b)).
 
 ### §1.4 J2 — Portrait accumulation
 

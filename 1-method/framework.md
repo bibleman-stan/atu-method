@@ -176,6 +176,8 @@ Below the bars, a strict tier order ("first match wins") gives way to weighing. 
 - **(5)** a48 governs the J/M principles. `cross-corpus-principles.md` follows this section's seam-and-guard model, and the N≥3 cliff survives only as w46's weight (step 3).
 - **(6)** The restrictive-relative bind (a48, w47) and the subject bar (m105) stay bars for now. The gold pilot tests both against Chafe-1994 pp.100 and 293, Quirk pp.1258 and 1358, and Skousen.
 
+**w71 (b)** (Stan 2026-12-03: *"w71b"*). The verb–object and verb–complement bars (step 2 (a)) stay bars until the gold pilot tests them, on the same footing as w66 (6). The bar lives in one place: this guard (m86) and the wiki's seam veto list. w67's demotion of BOFM-R10 and BOFM-R17 removes only the canon's duplicate MUST. The evidence against them is what the pilot tests: Quirk §18.6–18.7 p.1359, Chafe-1988 p.421, Klare, Bever, Walker, and Skousen at Mosiah 18:7. If annotators split verb from object, a strong join weight replaces the bar (w71 (a)). The wiki's gold-annotation guide numbers the places of these four held bars and does not teach them, so the pilot can test them.
+
 In the text below, **(A)** means passing the bidirectional test (§2.1) and **(B)** the explicit-marker licence (§2.2).
 
 ### §2.1 The bidirectional test (the guard)
