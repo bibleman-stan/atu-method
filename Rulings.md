@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 176, amended 33, overtaken 7, superseded 3, retired 2, merged 2, reversed 1, obsolete 1, withdrawn 1; total 226.
+Counts: in force 176, amended 34, overtaken 7, superseded 3, reversed 2, retired 2, merged 2, obsolete 1, withdrawn 1; total 228.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Counts: in force 176, amended 33, overtaken 7, superseded 3, retired 2, merged 2
 | 8 | 2026-08-07 | **a7** (readers-bofm) | Decided (in atu-method; entry here was overtaken): build the per-violation set-diff first, then re-baseline from a known-good state. Never --update-baseline. | in force | - |  |
 | 9 | 2026-08-08 | **a9** (readers-bofm) | Overtaken: the machine moved to 5-machinery/ instead of 6-code/ + 7-gates/. | overtaken | - |  |
 | 10 | 2026-08-08 | **w3** (atu-nlp-wiki) | Adopted: the layered model for closing the loop. Field measurements live in the reader and atu-method workshop; the wiki's findings/ folder is retired (F-001 lives on in … | in force | applied |  |
-| 11 | 2026-08-08 | **w4** (atu-nlp-wiki) | Resolved debates #1 and #5: the convergent-cue grain. The clause/proposition is the default; parallelism is a first-class cue; "and it came to pass" is a frame-marker on … | amended | - | amended by w7 |
+| 11 | 2026-08-08 | **w4** (atu-nlp-wiki) | Resolved debates #1 and #5: the convergent-cue grain. The clause/proposition is the default; parallelism is a first-class cue; "and it came to pass" is a frame-marker on … | amended | - | amended by a73; amended by w7 |
 | 12 | 2026-08-09 | **m5** (atu-method) | Adopted: the work is tracked as colometry-project — colometry is the deliverable, ATU the contested explanation. | in force | - |  |
 | 13 | 2026-08-09 | **m6** (atu-method) | Done: a GitHub Project corrals the repos. | in force | applied |  |
 | 14 | 2026-08-09 | **m7** (atu-method) | Done: build the reproducibility gate before any architecture decision. | in force | applied |  |
@@ -127,11 +127,11 @@ Counts: in force 176, amended 33, overtaken 7, superseded 3, retired 2, merged 2
 | 114 | 2026-12-01 | **a48** (readers-bofm) | Ratified as drafted . The retraction log is ratified; its 2026-05-17 entry supersedes the M1–M4 merge-overrides, so BOFM-M4-1 is superseded (its validator leaves the … | in force | - |  |
 | 115 | 2026-12-01 | **a49** (readers-bofm) | Deleted all four : annotations.js, firestore.rules, data/firebase-setup.md, and the Firebase script tag in index.html. The Google API key stays in git history. | in force | - |  |
 | 116 | 2026-12-01 | **a50** (readers-bofm) | Retired for now : audio/ and narration.js are off the site (publish list, script tag, offline cache); the landing text no longer promises narration. The files stay in … | retired | - |  |
-| 117 | 2026-12-01 | **a51** (readers-bofm) | Approved: build it . Wiki w4 adopted in the build: "And it came to pass" takes its own line as a frame-marker, that opens the line it frames, and the frame yields when … | in force | applied |  |
+| 117 | 2026-12-01 | **a51** (readers-bofm) | Approved: build it . Wiki w4 adopted in the build: "And it came to pass" takes its own line as a frame-marker, that opens the line it frames, and the frame yields when … | amended | applied | amended by a73 |
 | 118 | 2026-12-01 | **a52** (readers-bofm) | a33 narrowed: a scripture citation is a quotation only when it is word for word (Stan: "agree narrowing a33 is most consistent approach; … there should be other criteria … | in force | - |  |
 | 119 | 2026-12-01 | **a53** (readers-bofm) | Pins are evidence; the method decides, class by class . 56 pins the rules reproduce were dropped. The remaining 451 pinned verses disagree with the rules at 834 places … | in force | applied |  |
 | 120 | 2026-12-01 | **a54** (readers-bofm) | On, as sib : a53 Class 2 — in a HEIGHTENED speech span, a third or later member of a series sharing one subject that carries its own complement takes a line (a30's … | in force | - |  |
-| 121 | 2026-12-01 | **a55** (readers-bofm) | On . "And it came to pass" takes its own line across the edition, that leading the next; the frame yields in 4 places (bare time phrases). Applied to pinned verses too. … | in force | applied |  |
+| 121 | 2026-12-01 | **a55** (readers-bofm) | ~~On . "And it came to pass" takes its own line across the edition, that leading the next; the frame yields in 4 places (bare time phrases). Applied to pinned verses … | reversed | applied | reversed by a73; amended by a73 |
 | 122 | 2026-12-01 | **w5** (atu-nlp-wiki) | Done, by Claude at Stan's authorization ("w5 - you are authorized to make claude.md change"): the raw/-graduation rule for findings, approved in substance with w3 on … | in force | applied |  |
 | 123 | 2026-12-01 | **w6** (atu-nlp-wiki) | Ruled (a): keep git; the pages go to a private GitHub repo (bibleman-stan/atu-nlp-wiki) as an off-machine copy beside Obsidian Sync; raw/ and _attachments/ never … | in force | - |  |
 | 124 | 2026-12-01 | **w7** (atu-nlp-wiki) | Ruled (d): atu-method m27 governs, register-sensitive. Parallelism is a first-class activating cue: in heightened, sermonic passages it activates a break before each … | amended | - | amended by m47; amended by w37; amended w4 |
@@ -237,3 +237,5 @@ Counts: in force 176, amended 33, overtaken 7, superseded 3, retired 2, merged 2
 | 224 | 2026-12-02 | **w55** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
 | 225 | 2026-12-02 | **w56** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
 | 226 | 2026-12-02 | **w60** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); readers-bofm bf84e1b and … | in force | applied |  |
+| 227 | 2026-12-03 | **m103** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91), answering readers-bofm's question on a73 (Stan: the AICTP frame should "not be part of the word … | in force | - |  |
+| 228 | 2026-12-03 | **a73** (readers-bofm) | Ruled . Reverses a55 and the own-line half of a51 / wiki w4: "And it came to pass" is a temporal framer that belongs to the clause it frames. (1) Never a line of its own … | in force | - | amended a55; amended a51; amended w4 |
