@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 170, amended 33, overtaken 7, superseded 3, retired 2, merged 2, reversed 1, obsolete 1, withdrawn 1; total 220.
+Counts: in force 171, amended 33, overtaken 7, superseded 3, retired 2, merged 2, reversed 1, obsolete 1, withdrawn 1; total 221.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -231,3 +231,4 @@ Counts: in force 170, amended 33, overtaken 7, superseded 3, retired 2, merged 2
 | 218 | 2026-12-02 | **w51** (atu-nlp-wiki) | Origin: Stan's delegation (as w47); atu-method m98 asked whether every one / according to that which he had (Mosiah 18:27) cuts a constituent or is an S-f seam after a … | in force | - |  |
 | 219 | 2026-12-02 | **w52** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
 | 220 | 2026-12-02 | **w53** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
+| 221 | 2026-12-02 | **w54** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
