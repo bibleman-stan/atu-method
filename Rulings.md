@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 176, amended 34, overtaken 7, superseded 3, reversed 2, retired 2, merged 2, obsolete 1, withdrawn 1; total 228.
+Counts: in force 175, amended 34, overtaken 7, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 229.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -194,7 +194,7 @@ Counts: in force 176, amended 34, overtaken 7, superseded 3, reversed 2, retired
 | 181 | 2026-12-02 | **m93** (atu-method) | Decided by Claude under Stan's delegation : m40's subject bar ([ours], w46) stays a bar for a break between two coordinated members or before a bare member inside a … | in force | - | amended m40; amended a63 |
 | 182 | 2026-12-02 | **m94** (atu-method) | Decided by Claude under Stan's delegation : atu-method adopts wiki w47 (grammar's own cues class a relative or participle on a noun as describing, a seam, or defining, a … | in force | - |  |
 | 183 | 2026-12-02 | **m95** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91): a v3 adjudication that decides a break (describe or identify, quote or complement, any … | in force | - |  |
-| 184 | 2026-12-02 | **m96** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91), on the m91 atomicity audit (A2, A8). (1) A fronted object waiting for its verb is an S-d seam … | in force | - | amended m45; amended m80 |
+| 184 | 2026-12-02 | **m96** (atu-method) | (1) reversed 2026-12-03 by Stan, m104. Decided by Claude under Stan's delegation (the delegation quoted at m91), on the m91 atomicity audit (A2, A8). (1) A fronted … | reversed | - | reversed by m104; amended m45; amended m80 |
 | 185 | 2026-12-02 | **m97** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91), on the m91 atomicity re-audit (R4): inside a fronted object before its verb, m40's bar and its … | in force | - |  |
 | 186 | 2026-12-02 | **m98** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91), on readers-bofm's question with e88b95f: may a resumption seam (S-f) be taken when the break … | in force | - |  |
 | 187 | 2026-12-02 | **m99** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91), on readers-bofm's question with 4655a32/f6c4129: 59 added breaks book-wide make a line that … | in force | - |  |
@@ -228,7 +228,7 @@ Counts: in force 176, amended 34, overtaken 7, superseded 3, reversed 2, retired
 | 215 | 2026-12-02 | **w46** (atu-nlp-wiki) | Ruled (a′): "w46: a′". Only rules the audit grades GRAMMAR stay hard bars in §2.1: pro-drop and verbless closure, gapping restoration, a verb with its required … | in force | - |  |
 | 216 | 2026-12-02 | **w47** (atu-nlp-wiki) | Origin: Stan's delegation: "A reminder of my overall objective: better, more granular line splits. Mosiah 18 is my random sampling passage, and I won't be happy until … | in force | - |  |
 | 217 | 2026-12-02 | **w48** (atu-nlp-wiki) | Origin: Stan's delegation (as w47). The Mosiah 18 check found a series broken unevenly: 18:9 at all times / and in all things, and in all places. Decided by Claude under … | in force | - |  |
-| 218 | 2026-12-02 | **w49** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
+| 218 | 2026-12-02 | **w49** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | reversed | - | reversed by m104 |
 | 219 | 2026-12-02 | **w50** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
 | 220 | 2026-12-02 | **w51** (atu-nlp-wiki) | Origin: Stan's delegation (as w47); atu-method m98 asked whether every one / according to that which he had (Mosiah 18:27) cuts a constituent or is an S-f seam after a … | in force | - |  |
 | 221 | 2026-12-02 | **w52** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
@@ -238,4 +238,5 @@ Counts: in force 176, amended 34, overtaken 7, superseded 3, reversed 2, retired
 | 225 | 2026-12-02 | **w56** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"; the objective: "better, more … | in force | - |  |
 | 226 | 2026-12-02 | **w60** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); readers-bofm bf84e1b and … | in force | applied |  |
 | 227 | 2026-12-03 | **m103** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91), answering readers-bofm's question on a73 (Stan: the AICTP frame should "not be part of the word … | in force | - |  |
-| 228 | 2026-12-03 | **a73** (readers-bofm) | Ruled . Reverses a55 and the own-line half of a51 / wiki w4: "And it came to pass" is a temporal framer that belongs to the clause it frames. (1) Never a line of its own … | in force | - | amended a55; amended a51; amended w4 |
+| 228 | 2026-12-03 | **m104** (atu-method) | Ruled . A fronted object waiting for its verb is not a seam: the bar on separating a verb from its object covers a fronted object, and the verb's line is not … | in force | - | reversed m96; reversed w49 |
+| 229 | 2026-12-03 | **a73** (readers-bofm) | Ruled . Reverses a55 and the own-line half of a51 / wiki w4: "And it came to pass" is a temporal framer that belongs to the clause it frames. (1) Never a line of its own … | in force | - | amended a55; amended a51; amended w4 |
