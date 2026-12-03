@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 202, amended 35, overtaken 8, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 258.
+Counts: in force 203, amended 35, overtaken 7, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 258.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -250,7 +250,7 @@ Counts: in force 202, amended 35, overtaken 8, reversed 4, superseded 3, retired
 | 237 | 2026-12-03 | **m113** (atu-method) | Ruled (a) . Re-baseline readers-bofm's validators from the per-violation set-diff, so the approved w37 ship ("ship the preview version; it's an improvement") can commit. … | in force | - |  |
 | 238 | 2026-12-03 | **m114** (atu-method) | Ruled (a) . Mosiah 18:25 ("to teach the people, and to worship the Lord their God", as Stan approved it) and 18:23 ("that they should observe the sabbath day, and keep … | in force | - |  |
 | 239 | 2026-12-03 | **m115** (atu-method) | Ruled (a) . Lever-2 Book of Mormon run, after a format fix. (1) Add "none of these: name the word" and always offer Stanza's own call. (2) Re-test on the m111 held-out … | in force | - |  |
-| 240 | 2026-12-03 | **m116** (atu-method) | Overtaken by w72 (b) ). The rollout of a forced split by boundary strength does not proceed. "Best" in a forced split stays undefined; the simulation's choice stands. … | overtaken | - |  |
+| 240 | 2026-12-03 | **m116** (atu-method) | Ruled (a) through w72 (a) . A forced split (a line past the outer bound with no named keep-reason, w57 (d)) goes at the licensed, guarded seam with the highest computed … | in force | - |  |
 | 241 | 2026-12-03 | **m117** (atu-method) | Ruled (a) . A bare name in apposition to a subject is not an aside under m105. A subject with a bare name (I, Nephi,) never ends a line, at any length, and the name … | in force | - |  |
 | 242 | 2026-12-03 | **a71** (readers-bofm) | Ruled (b) : Skousen's sense-lines are an outside witness that finds classes, not a weight in the matrix. We list where he breaks and we don't, grouped by structure, and … | in force | - |  |
 | 243 | 2026-12-03 | **a72** (readers-bofm) | Ruled (b) : a27 is lifted - a fronted if-clause no longer joins its main clause by default; the seam between the if-part and its main clause is an ordinary clause seam. … | in force | applied |  |
@@ -267,5 +267,5 @@ Counts: in force 202, amended 35, overtaken 8, reversed 4, superseded 3, retired
 | 254 | 2026-12-03 | **w67** (atu-nlp-wiki) | Adopted as listed (the batch as it stood in Pending, under w65): readers-bofm's canon keeps as bars only BOFM-R9, BOFM-R11, BOFM-R12 (a), BOFM-R13a (relabeled as ruled … | in force | - |  |
 | 255 | 2026-12-03 | **w68** (atu-nlp-wiki) | Adopted as listed (readers-gnt private/01-method/colometry-canon.md, under w65). Bars: GNT-R2–GNT-R7 (the stranded-function-word table; postpositives, Smyth §2772 p.631 … | in force | - |  |
 | 256 | 2026-12-03 | **w71** (atu-nlp-wiki) | Ruled (b): the verb–object and verb–complement bars stay bars until the gold pilot tests them, as w66 (6) holds the restrictive-relative and subject bars. w67's demotion … | in force | - |  |
-| 257 | 2026-12-03 | **w72** (atu-nlp-wiki) | Ruled (b): "best" in a forced split (a long line with no named keep-reason, w57 (d)) stays undefined. The simulation's choice stands, and every forced split is listed … | in force | - |  |
+| 257 | 2026-12-03 | **w72** (atu-nlp-wiki) | Ruled (a): a forced split (a long line with no named keep-reason, w57 (d)) goes at the licensed, guarded seam with the highest computed boundary strength (a node count … | in force | - |  |
 | 258 | 2026-12-03 | **w73** (atu-nlp-wiki) | Ruled: Ether 1:43's comparison takes Skousen-2009's three lines: And there shall be none greater than the nation / which I will raise up unto me of thy seed / upon all … | in force | applied |  |
