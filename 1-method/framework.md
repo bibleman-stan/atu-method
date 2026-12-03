@@ -169,7 +169,7 @@ Below the bars, a strict tier order ("first match wins") gives way to weighing. 
 
 **Batch w66 (ruled 2026-12-03, "we'll go w/your recs"):**
 - **(1)** a73 becomes a strong default (step 2 (c)).
-- **(2) The participial absolute is one cross-corpus rule:** a clause seam (S-a) with a split-leaning weight. It covers the Greek genitive absolute and the English absolute participle. GNT-R19's "MUST bind" and BOFM-R21's own-line MUST (a40) both give way to it (Scheppers-2011; Marschall-2024 p.162; Nässelqvist).
+- **(2) The participial absolute is one cross-corpus rule:** a clause seam (S-a) with a split-leaning weight. It covers the Greek genitive absolute and the English absolute participle. In the LXX it is pending w70 (LXX-B6), and it does not extend to a Latin ablative absolute: no source read for the ruling covers Latin. GNT-R19's "MUST bind" and BOFM-R21's own-line MUST (a40) both give way to it (Scheppers-2011; Marschall-2024 p.162; Nässelqvist).
 - **(3)** HEB-B6's casus-pendens bind retires, and TNK-JM156 becomes a strong split weight.
 - **(4)** HEB-B5 narrows to "*wayhi* never stands alone", a default. The seam between the frame and its main clause is weighed, as w54 weighs a fronted frame in English. See `binding-rules-hebrew.md`.
 - **(5)** a48 governs the J/M principles. `cross-corpus-principles.md` follows this section's seam-and-guard model, and the N≥3 cliff survives only as w46's weight (step 3).

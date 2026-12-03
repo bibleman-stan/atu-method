@@ -62,7 +62,7 @@ The default at a licensed, guarded break is framework §2 step 3's. This section
 
 What survives: **a figure never licenses and never joins** (m27). It may only activate a break that grammar licenses and the guard allows. The old table of "default dispositions" (hendiadys → merge under M1, parallelism → split per J1) is superseded along with M1 and J1. Figure by figure:
 - **Parallelism, anaphora, climax:** D4, the parallel-member motivation (step 3). Its two grounds are (i) a pair that repeats its head or matches its structure, with no coordinator, and (ii) a series of three or more. It is weighted by register (m47). Once a series is broken, every member is weighted to break alike (w48, `[ours]`).
-- **Hendiadys and paired verbs:** the one grounded join is pseudo-coordination: a bare first verb from a closed class of motion and posture verbs (m108 V2; atu-nlp-wiki w63). Any other pair is governed by m106's size bound and m107's forced split. No source makes "one event" a test (w63).
+- **Hendiadys and paired verbs:** the one *definable* class is pseudo-coordination: a bare first verb from a closed class of motion and posture verbs (Hopper p.151; de Vos p.43; Andrason p.27; Lillas p.255; atu-nlp-wiki w63). It carries a join **weight** (posited), not a bar (m108 V2). No source ties a one-event pair to one line: Hopper's speaker spreads a pair "over two prosodic periods", and Tsumura reads a verbal hendiadys split across two lines (Ps 2:4). Any other pair is governed by m106's size bound and m107's forced split, both `[ours]`. No source makes "one event" a test (w63).
 - **Chiasm:** no force on lines.
 
 ---
@@ -75,7 +75,7 @@ What survives: **a figure never licenses and never joins** (m27). It may only ac
 
 - **Members:** S-b, the member seam (step 1).
 - **Whether a member breaks:** D4 and w48 (step 3).
-- **The old compound-list break signals** (possessive restart, demonstrative, attached relative) have no force of their own. A relative is weighed by framework §2.1's describing/identifying classes and w47's cues. A coordinated object stays with its verb under the grammar bars.
+- **The old compound-list break signals** (possessive restart, demonstrative, attached relative) have no force of their own. A relative is weighed by framework §2.1's describing/identifying classes and w47's cues. A coordinated object stays with its verb under the verb–complement bar (step 2 (a)). Whether that bar is grammar or a weight is pending atu-nlp-wiki w71.
 
 ### §1.4 J2 — Portrait accumulation
 
@@ -83,7 +83,7 @@ What survives: **a figure never licenses and never joins** (m27). It may only ac
 
 ### §1.4 J4 — Classical commata
 
-**No force of its own.** A short line must still pass the guard (§2.1). "Too short" is a step-3 counterforce among seams that w37 newly opens.
+**No force of its own.** A short line must still pass the guard (§2.1). "Too short" is a step-3 counterforce among seams that w37 newly opens. The sources differ: Marschall pp.144–145 favors short standalone units, and Nässelqvist is against them.
 
 ### §1.4 J5 — Substantive adjunct as own focus
 
@@ -109,7 +109,7 @@ No "override" exists beside these. **M2** (complement integrity) has always live
 **Superseded, and m37 (h)'s amendment of M1 lapses with it** (atu-nlp-wiki w66 (5)). Its surviving content:
 - **The bare same-event coordinated verb:** an `[ours]` weight in step 3 (m37 (c) first sentence; m39, narrowed to lexicalized or given pairs).
 - **Pseudo-coordination:** the closed class of m108 V2.
-- **A shared auxiliary over a pair:** step 2's grammar bar.
+- **A bare second verb kept with the first under one shared auxiliary:** a *ruled* bar (m37 (c)). framework step 2 (a) lists it beside the auxiliary–verb bar, which is grammar (BOFM-R12 (a), kept as a bar by w67; Levelt p.304). Keeping a bare verb with the verb before it across a coordinator is not grammar: the wiki's seam page lists "between coordinated members" under "Not grammar bars".
 - **A pair with a shared modal and a back-referring object:** m101's weight.
 
 A pair of members that each pass §2.1 is never joined on meaning alone (m27).
@@ -135,9 +135,9 @@ A pair of members that each pass §2.1 is never joined on meaning alone (m27).
 ## §1.9 N=2 Adjudication Principle + N=3+ cliff
 
 **Superseded** (2026-05-17 retraction, ratified by a48). What survives:
-- **N=2:** a coordinated pair is governed by m106's size bound (N=6) with m108 V2's closed class and m107's forced split (step 3). This rule is off until the V2 two-lens audit passes. A coordinated pair is not D4's parallel (m37 (c); w60).
+- **N=2:** a coordinated pair is governed by m106's size bound (N=6, `[ours]`: the number is a ruling with no source) with m108 V2's closed class and m107's forced split (step 3). This rule is off until the V2 two-lens audit passes. A coordinated pair is not D4's parallel (m37 (c); w60).
 - **N≥3:** survives **only as w46's weight**, the `[ours]` "N=3+ cliff" in step 3's weight list. With D4 (ii) and w48 it weighs a series of three or more to break alike. It is a weight, not a rule that wins over everything else.
-- **A bare member never splits off**, under step 2's grammar bar against separating a bare verb from its shared auxiliary (m37 (c); Mosiah 2:21 "may live and move and do").
+- **A bare member never splits off.** This is a ruled bar (m37 (c); Mosiah 2:21 "may live and move and do"), not a grammar bar (see §1.5 M1 above).
 - **Canonical cases** (BoFM Helaman 3:16; GNT Matt 22:30, 2 Cor 11:27) are calibration anchors under m92, not rules.
 
 ---
