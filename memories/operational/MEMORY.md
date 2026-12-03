@@ -52,6 +52,7 @@ Loaded into every conversation. Keep under 200 lines.
 - [feedback_gate_must_block_commit.md](feedback_gate_must_block_commit.md) — health_ci FAIL must stop the commit (no display-only grep in an && chain); cite sibling-repo files as `readers-bofm/…` (2026-12-03, twice in one session)
 - [feedback_rule_ids_keep_corpus_prefix.md](feedback_rule_ids_keep_corpus_prefix.md) — write BOFM-R7 / GNT-R7 / LXX-B8, never bare "R7"; Stan had to ask what a bare R7 was (2026-12-03)
 - [feedback_one_recommendation_per_entry.md](feedback_one_recommendation_per_entry.md) — a Pending entry carries one live recommendation; replace, never stack (m110 read both ways, 2026-12-03)
+- [feedback_build_only_audited_delegated_rulings.md](feedback_build_only_audited_delegated_rulings.md) — don't carry a wiki delegated ruling marked unaudited until its batch audit passes (w58 (b), 2026-12-03)
 - [feedback_no_silent_parking.md](feedback_no_silent_parking.md) — defect identified mid-session that isn't built this turn MUST land in `_deferred_queue.md` via an actual `Edit` BEFORE turn-end. Prose like "added to the queue" / "parked for v2" is vapor and evaporates on compaction. Stan red line, 2026-06-05 (Alma 34:4 cross-verse case).
 
 ### Workflow & permission
