@@ -181,3 +181,11 @@ The `Stop` discipline hook blocked an outgoing message for *"a bare integer 2023
 **Candidate fix:** exempt four-digit integers in `19xx`/`20xx` range, and integers immediately preceded or followed by a date-shaped token. Then assert both poles in the hook: a genuine count-headline must trigger; "a 2023 transcript" must not.
 
 **Blast radius: hook.** Per the sequencing rule this is the tier that can block every session, so it gets fixed carefully and tested, not patched in passing. The hook also lives in `~/.claude/hooks/` — the global bucket — so the fix does not travel with the repo, which is the same defect already flagged for Gate 10.
+
+### [2026-12-02] A definition stated to a sibling from recall, and wrong
+
+While deciding Stan's Mosiah 18:10 target ("serve him and keep his commandments"), atu-method told readers-bofm that the m37 (c) shared-auxiliary bar already held it, because "bare" means "no auxiliary of its own; having an object doesn't matter." Framework §2.1 says the opposite: a bare coordinated verb has "no complement or adjunct of its own." readers-bofm quoted the line back. It also measured what the wrong reading would have done: join 89 Mosiah breaks, 18:23 among them, against Stan's objective of finer splits.
+
+**Why it slipped past standing default #7:** the claim was about canon this repo owns and had cited all day, so it felt like knowledge rather than a claim about an artifact. The litmus test still applies: *if a sentence asserts what an artifact contains, open it this turn.* A canon term's definition is an artifact claim.
+
+**What caught it:** a sibling session that implements the canon and checked the quote, not this repo. That is the lanes design working (atu-method implements, readers-bofm measures), but the check should not have depended on it.
