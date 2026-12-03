@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 175, amended 34, overtaken 7, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 229.
+Counts: in force 176, amended 34, overtaken 7, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 230.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -239,4 +239,5 @@ Counts: in force 175, amended 34, overtaken 7, reversed 4, superseded 3, retired
 | 226 | 2026-12-02 | **w60** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); readers-bofm bf84e1b and … | in force | applied |  |
 | 227 | 2026-12-03 | **m103** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91), answering readers-bofm's question on a73 (Stan: the AICTP frame should "not be part of the word … | in force | - |  |
 | 228 | 2026-12-03 | **m104** (atu-method) | Ruled . Stan, next message: "And as many as would hear his word - this is not a complete thought or even atu portion on its own (in my reading)". On Mosiah 18:1 he … | in force | - | reversed m96; reversed w49 |
-| 229 | 2026-12-03 | **a73** (readers-bofm) | Ruled . Reverses a55 and the own-line half of a51 / wiki w4: "And it came to pass" is a temporal framer that belongs to the clause it frames. (1) Never a line of its own … | in force | - | amended a55; amended a51; amended w4 |
+| 229 | 2026-12-03 | **m105** (atu-method) | Ruled (a) . m104 extends to subjects: a subject never ends a line alone; the break after a subject is taken only where a nonrestrictive aside on it intervenes, as the … | in force | - |  |
+| 230 | 2026-12-03 | **a73** (readers-bofm) | Ruled . Reverses a55 and the own-line half of a51 / wiki w4: "And it came to pass" is a temporal framer that belongs to the clause it frames. (1) Never a line of its own … | in force | - | amended a55; amended a51; amended w4 |
