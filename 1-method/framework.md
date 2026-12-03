@@ -71,7 +71,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
 
    **(c) Rulings that bar:**
    - m40's subject bar: no break inside a subject before its verb (m86). It is a weight, not a bar, only at the sites m93 and m96 name: an apposition; a relative or participle w47 classes as describing, on a head that is not a bare pronoun; and between members of a series of three or more. Inside a fronted object before its verb, the same bar and weights apply (m97).
-   - BoFM's "And it came to pass" never stands as a line by itself and never ends a line; it stays with the clause it frames (a73, which Stan rules grammar).
+   - BoFM's "And it came to pass" never stands as a line by itself and never ends a line; it stays with the clause it frames (a73). **This is a strong default, not a grammar bar** (atu-nlp-wiki w66 (1), Stan 2026-12-03: *"for w66, we'll go w/your recs"*). Skousen-2009-full ends 248 of 1,436 formula lines on *that*, and 1,168 continue on the line. Its no-count rule (m103; w57 (d)) is unchanged.
    - A bare function word, an interjection, a hortatory particle or a form of address never stands as a line by itself, save the whole-turn address of m33 and m65 (step 1), and a postposed negator is never stranded.
    - Every ruling tagged `[ours]` in the status key keeps its force as ruled until the simulation tests it (w46: OURS rules "stay as rulings"; for example m38, a gapped speech frame joins its quotation). Only the weights listed in step 3 are weights.
 
@@ -166,6 +166,14 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
 4. **Needs scrutiny** (contradicted by a `raw/` source or by another rule). Held open with a debate filed, or retired if nothing speaks for it.
 
 Below the bars, a strict tier order ("first match wins") gives way to weighing. The current text of step 2 and of every canon keeps its force until Stan rules a batch: per-rule moves come to him by ID (atu-nlp-wiki w66–w70), and retirements happen only on his word.
+
+**Batch w66 (ruled 2026-12-03, "we'll go w/your recs"):**
+- **(1)** a73 becomes a strong default (step 2 (c)).
+- **(2) The participial absolute is one cross-corpus rule:** a clause seam (S-a) with a split-leaning weight. It covers the Greek genitive absolute and the English absolute participle. GNT-R19's "MUST bind" and BOFM-R21's own-line MUST (a40) both give way to it (Scheppers-2011; Marschall-2024 p.162; Nässelqvist).
+- **(3)** HEB-B6's casus-pendens bind retires, and TNK-JM156 becomes a strong split weight.
+- **(4)** HEB-B5 narrows to "*wayhi* never stands alone", a default. The seam between the frame and its main clause is weighed, as w54 weighs a fronted frame in English. See `binding-rules-hebrew.md`.
+- **(5)** a48 governs the J/M principles. `cross-corpus-principles.md` follows this section's seam-and-guard model, and the N≥3 cliff survives only as w46's weight (step 3).
+- **(6)** The restrictive-relative bind (a48, w47) and the subject bar (m105) stay bars for now. The gold pilot tests both against Chafe-1994 pp.100 and 293, Quirk pp.1258 and 1358, and Skousen.
 
 In the text below, **(A)** means passing the bidirectional test (§2.1) and **(B)** the explicit-marker licence (§2.2).
 

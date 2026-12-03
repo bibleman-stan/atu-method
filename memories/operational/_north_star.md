@@ -32,8 +32,10 @@ answer is no.** Do not conflate those again.
   reusable in-register ATU regression test). Deployed v2 vs his gold on that HARD slice: **F1 ≈ 0.67**
   (agree 30 / over-split 17 / over-merge 13) — real divergence BOTH directions, genre-split (over-split
   in sermon/Isaiah, over-merge in doctrinal/narrative). So: mostly-correct on SIMPLE verses, genuine
-  both-direction defects on COMPLEX ones. Root cause = weak Stanza-EModE parse (mis-segments
-  coordination → over-merge; over-segments frames → over-split); binding rules propagate it. His gold
+  both-direction defects on COMPLEX ones. ~~Root cause = weak Stanza-EModE parse~~ **(retired as a root-cause claim, 2026-12-03, atu-nlp-wiki
+  w66 (7): it rests on the retired gold, w26.** The parse's coordination weakness is now measured separately
+  against PPCHE gold, m109.) Then-hypothesis: mis-segments coordination → over-merge; over-segments frames →
+  over-split; binding rules propagate it. His gold
   for the 17 divergent verses + 5 audited interjection-detaches deployed 2026-05-28.
 - **Do NOT reopen *the parser-training route*** without genuinely new *real gold* (a real in-register treebank) — NOT another letters-trained bootstrap, NOT a bigger encoder over the same supervision. *(This is about training/fine-tuning a parser. LLM post-editing of baseline Stanza to `v0-cache/` is a distinct mechanism — lever 2 in HOW TO PROCEED.)*
 - The gate did its job: it prevented shipping a v0.2 that would have been *worse* than v0.1.
@@ -56,8 +58,9 @@ real gold?* If no → it stays parked.
 - **SUD is a derived view of UD, not a fork.** One parser on UD; convert to SUD as a view if ever
   needed. No decision required.
 - **Each project's data lives in its own repo's `private/substrate/`.** Done; don't re-ask placement.
-- **Genre is NEVER an ATU criterion — only the bidirectional test.** No "prophetic oracle"-type holds,
-  ever. (A genre label is not a reason to withhold or apply a break.)
+- **Genre is never an ATU criterion: never a genre label** (m47; reworded 2026-12-03 under atu-nlp-wiki w66 (7),
+  which drops "only the bidirectional test", overtaken by m14 (b)). No "prophetic oracle"-type holds, ever. Register
+  is read from named observable features of the passage, never from a genre label.
 - **Method canon on public remotes — settled 2026-11-30 (Stan, decision m13: "if it is moot, it is moot").**
   `readers-bofm`'s rulebook has been public at HEAD since the 2026-08-07 reorg (`1-method/`), and `readers-tanakh`'s
   2026-05-18 rulebook is public under `_archive/`; `readers-gnt`'s stays in its private Dropbox junction. **No git-history

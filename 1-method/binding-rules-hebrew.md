@@ -42,11 +42,21 @@ Was: speech-frame + any non-wayyiqtol → bind. **Replaced by the bidirectional-
 
 ## HEB-B5 — Wayhi temporal frame binds forward
 
+> **Narrowed 2026-12-03** (atu-nlp-wiki w66 (4), Stan: *"for w66, we'll go w/your recs"*).
+> - What survives is a default, not a bind: *wayhi* never stands alone (Wickes-1887 vol. 2 p.37).
+> - The seam between the frame and its main clause is weighed, as w54 weighs a fronted frame in English (framework §2 step 3).
+> - The bind below is kept as the record. readers-tanakh's applier changes when it rebuilds.
+
 | Trigger | `prev.head_verb_lemma == "היה"` AND `prev.typ in {Way0, WayX}` AND `prev` text (consonants) starts with `ויהי` AND contains a temporal anchor prefix (`אחר` / `ביום` / `בהיות` / `כאשר` / `כי` / `ב`) within first 30 chars |
 | Justification | Wayhi-temporal-frame is the canonical Hebrew narrative "and it came to pass that..." opening, anaphoric to prior narrative (`hadevarim ha'eleh` = "these things" = deictic backward). The frame fails standalone backward containment; binds to the main clause it frames. Same pattern as BoFM "and it came to pass" (AICTP) frames. |
 | Example | Gen 22:1 `וַיְהִי אַחַר הַדְּבָרִים הָאֵלֶּה` + `וְהָאֱלֹהִים נִסָּה אֶת־אַבְרָהָם` → one ATU |
 
 ## HEB-B6 — Casus pendens resumption
+
+> **Retired 2026-12-03** (atu-nlp-wiki w66 (3), Stan: *"for w66, we'll go w/your recs"*).
+> - The casus-pendens bind no longer applies.
+> - readers-tanakh's TNK-JM156 becomes a strong *split* weight instead (Joüon-2006 pp.551, 554; Waltke–O'Connor p.77; Wickes-1887 vol. 2 p.59).
+> - The entry below is kept as the record. readers-tanakh's applier drops it when it rebuilds.
 
 | Trigger | `prev.typ == "CPen"` |
 | Justification | Casus pendens (dislocated topic / left-dislocation) introduces a topic that the following clause resumes. The dislocated NP fails forward closure alone (no predication); the resumption clause completes it. |
