@@ -55,6 +55,7 @@ Findings live here, filed in the same turn they are produced (standing default #
 - [[2-evidence/reader-observations.md|reader-observations.md]] — Loop 6 capture channel. Your observations against verse references, so n=1 can become n=many.
 - [[2-evidence/finding-claim4-is-grounded.md|finding-claim4-is-grounded.md]] — your question whether `[UNPROVEN]` on claim #4 makes the method circular. **Short answer: not circular** — the grounding exists; the claim inventory and the grounding work had never been connected.
 - [[2-evidence/external-practice.md|external-practice.md]] — what four audits brought back from the outside literature (130 sources), pulled into one page so it is integrated rather than buried in the audit files.
+- [[2-evidence/motion-verb-coordination.md|motion-verb-coordination.md]] — "came and stood": Hebrew (GKC §120d, g) and English (Quirk §13.98 pseudo-coordination) treat a first verb of motion or posture as the manner of one event; grounds m107's exemption.
 - [[2-evidence/retraction-log.md|retraction-log.md]] — the hub's retraction log: methodology claims this repo made and withdrew.
 - [`2-evidence/scholarship/`](2-evidence/scholarship/) — the external literature, indexed at [`scholarship/_index.md`](2-evidence/scholarship/_index.md), with per-corpus subfolders (`bofm/`, `gnt/`, `methodology/`).
 
