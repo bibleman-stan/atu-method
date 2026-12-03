@@ -6,13 +6,15 @@
 - Round 1 (on revision 1 and readers-bofm's site list): over-merge FAIL, atomicity FAIL.
 - Round 2 (on revision 2 and readers-bofm 1b75d82, which joins 10 sites): over-merge PASS-WITH-FIXES (9 true pairs; Alma 62:36 is a lemma defect), atomicity PASS-WITH-FIXES.
 - Revision 3 takes those fixes.
+- Round 3 (on revision 3): over-merge PASS-WITH-FIXES (a possessive's lemma differs from its subject pronoun's: 3 Ne 12:43, 2 Ne 14:1), atomicity PASS-WITH-FIXES (name the pronoun table; `xcomp` includes a predicate adjective). Each fix adopted in the auditor's own terms.
+- **APPLIED** to `1-method/framework.md` §2 step 3 on 2026-12-02. It enters readers-bofm's engine only when its calibration gate passes.
 
 **Why:**
 - Stan's Mosiah 18 reaction (readers-bofm f6c4129) wants "that ye will serve him and keep his commandments" (18:10) kept on one line.
 - No grammar bar holds it. Neither verb is bare: framework §2.1 defines a bare coordinated verb as having "no complement or adjunct of its own". So m37 (c)'s shared-auxiliary bar does not fire. (atu-method withdrew a contrary reading on 2026-12-02 after readers-bofm's pushback.)
 - In readers-bofm's simulation (05a652c), the break scores 5 against a threshold of 5: S-b 1, own dependent 1, a67 1, pressure 2.
 - m92 fits the BoFM numbers to Stan's own lines first, and always by a criterion, never by a fix to one verse.
-- The narrowest criterion readers-bofm found is a −1 weight on a two-verb pair under one shared modal or auxiliary with neither verb bare. It holds 18:10 (5 → 4). It does not hold a longer line that carries the same shape: 18:23 "observe the sabbath day, / and keep it holy" goes from 6 to 5 and still splits. Its cost is to be re-measured under revision 2 (round 1 found the first count unreliable).
+- The narrowest criterion readers-bofm found is a −1 weight on a two-verb pair under one shared modal or auxiliary with neither verb bare. It holds 18:10 (5 → 4). 18:23 "observe the sabbath day, / and keep it holy" is outside the weight (its second verb has a predicate complement) and stays split. Its cost is to be re-measured under revision 2 (round 1 found the first count unreliable).
 
 **Grounding:** Marschall's phrase-côla include members "grouped by two", and her examples keep coordinated pairs whole (Marschall 2024, 152–153). Framework §2.1 already cites this as a fair analogue for m84's variant (ii). The transfer from nominal pairs to verb pairs in English narrative is `[ours]`.
 
@@ -20,16 +22,16 @@
 
 > - a pair of verbs that share one auxiliary or modal, where the second verb's object refers back to the first's: −1 (m101; Marschall 2024, 153, "grouped by two"; Mosiah 18:10 "that ye will serve him and keep his commandments"). All of these must hold:
 >   - both verbs are non-finite and governed by the same auxiliary token: a base form after a modal or *do*, or a participle after *have* or *be*;
->   - there are exactly two members, joined by one coordinator. The second member has no subject, auxiliary or complement clause (finite or not) of its own;
+>   - there are exactly two members, joined by one coordinator. The second member has no subject, no auxiliary and no clausal or predicate complement of its own (a `ccomp` or `xcomp` dependent, which includes "keep it holy");
 >   - neither verb is bare (§2.1). Only each verb's own dependents after it count; an object after the second verb, when the first verb has none, is shared and does not count for the first;
->   - the second member's object, or its possessor, is a pronoun that matches the first member's object or oblique, or its possessor. It matches when it has the same pronoun lemma, or when it is a third-person pronoun agreeing in number with that object's noun. Agreement stands in for reference, and is watched in each new book. A pronoun with the same lemma as the subject pronoun does not count. Mosiah 18:9, "that ye may be redeemed of God, / and be numbered with those of the first resurrection", fails this condition and stays split as published.
+>   - the second member's object, or its possessor, is a pronoun that matches the first member's object or oblique, or its possessor. Pronouns are matched through a closed table that maps every form to its personal pronoun, second person included (*thee*, *thy*, *thine* to *thou*). It matches when it maps to the same pronoun, or when it is a third-person pronoun agreeing in number with that object's noun. Agreement stands in for reference, and is watched in each new book. A pronoun that maps to the subject pronoun does not count (3 Ne 12:43 "love thy neighbor and hate thine enemy"; 2 Ne 14:1 "eat our own bread, and wear our own apparel"). Mosiah 18:9, "that ye may be redeemed of God, / and be numbered with those of the first resurrection", fails this condition and stays split as published.
 >
 >   Where the parse carries no morphology, word forms stand in:
 >   - a base form is one whose form equals its lemma;
 >   - a participle is one whose form differs from its lemma and does not end in *-ing*;
 >   - a noun is plural when it ends in *-s* and its form differs from its lemma.
 >
->   A wrong lemma ("slew" lemmatised as *slew*, Alma 62:36) is a parse defect. It is fixed in the parse cache by a lemma map, not in this rule. The weight reports only after its calibration passes. Known-good: Mosiah 18:10. Known-bad: Mosiah 18:9, 1 Ne 4:32, "did stand forth and began" (Hel 5:26), 3 Ne 19:14 and Alma 62:36.
+>   A wrong lemma ("slew" lemmatised as *slew*, Alma 62:36) is a parse defect. It is fixed in the parse cache by a lemma map, not in this rule. The weight reports only after its calibration passes. Known-good: Mosiah 18:10. Known-bad: Mosiah 18:9, 1 Ne 4:32, "did stand forth and began" (Hel 5:26), 3 Ne 19:14, Alma 62:36, 3 Ne 12:43 and 2 Ne 14:1.
 >
 >   It acts only on the break between the pair. It never acts at a clause seam (S-a), nor on a conjunct opened by a stand-alone *behold* or *yea* (S-e). A series of three or more members is not a pair: w48 and the series motivation govern it. Like every weight here, it never crosses a guard.
 

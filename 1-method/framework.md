@@ -100,6 +100,20 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
      - the bare same-event coordinated verb (m37 (c)'s first sentence and m39, narrowed to lexicalized or given pairs). A shared-auxiliary series is a grammar bar (step 2);
      - the N=3+ cliff;
      - m40's subject bar at the sites m93 and m96 name, inside a subject or a fronted object (m97).
+     - a pair of verbs that share one auxiliary or modal, where the second verb's object refers back to the first's: −1 (m101; Marschall 2024, 153, "grouped by two"; Mosiah 18:10 "that ye will serve him and keep his commandments"). All of these must hold:
+       - both verbs are non-finite and governed by the same auxiliary token: a base form after a modal or *do*, or a participle after *have* or *be*;
+       - there are exactly two members, joined by one coordinator. The second member has no subject, no auxiliary and no clausal or predicate complement of its own (a `ccomp` or `xcomp` dependent, which includes "keep it holy");
+       - neither verb is bare (§2.1). Only each verb's own dependents after it count; an object after the second verb, when the first verb has none, is shared and does not count for the first;
+       - the second member's object, or its possessor, is a pronoun that matches the first member's object or oblique, or its possessor. Pronouns are matched through a closed table that maps every form to its personal pronoun, second person included (*thee*, *thy*, *thine* to *thou*). It matches when it maps to the same pronoun, or when it is a third-person pronoun agreeing in number with that object's noun. Agreement stands in for reference, and is watched in each new book. A pronoun that maps to the subject pronoun does not count (3 Ne 12:43 "love thy neighbor and hate thine enemy"; 2 Ne 14:1 "eat our own bread, and wear our own apparel"). Mosiah 18:9, "that ye may be redeemed of God, / and be numbered with those of the first resurrection", fails this condition and stays split as published.
+
+       Where the parse carries no morphology, word forms stand in:
+       - a base form is one whose form equals its lemma;
+       - a participle is one whose form differs from its lemma and does not end in *-ing*;
+       - a noun is plural when it ends in *-s* and its form differs from its lemma.
+
+       A wrong lemma ("slew" lemmatised as *slew*, Alma 62:36) is a parse defect. It is fixed in the parse cache by a lemma map, not in this rule. The weight reports only after its calibration passes. Known-good: Mosiah 18:10. Known-bad: Mosiah 18:9, 1 Ne 4:32, "did stand forth and began" (Hel 5:26), 3 Ne 19:14, Alma 62:36, 3 Ne 12:43 and 2 Ne 14:1.
+
+       It acts only on the break between the pair. It never acts at a clause seam (S-a), nor on a conjunct opened by a stand-alone *behold* or *yea* (S-e). A series of three or more members is not a pair: w48 and the series motivation govern it. Like every weight here, it never crosses a guard.
    - **Counterforces:**
      - continuity, which joins only when both tail signs hold: the same referents **and** the same event or its result, with nothing positive beyond its own clause. One tail sign never joins (w20 matrix; m88);
      - too short;
