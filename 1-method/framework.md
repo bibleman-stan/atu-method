@@ -84,7 +84,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
 
    Where a line qualifies as S-a, S-a's default governs, whatever lower seam it also is.
    - **Motivations** (seam.md):
-     - discontinuity of time, place, participant or action (matrix D3). A discontinuity of time scores the break before a point of departure, never the break between the frame and the clause it opens. A point of departure here is an S-d fronted adverbial whose slot, on the slot list above, is time. The S-d seam after such a frame stays licensed and is taken only on size or another motivation (w54; Levinsohn-2000 §2.2; Mosiah 18:7 "after many days there were"). A frame that is a clause keeps S-a's default (§2 step 3);
+     - discontinuity of time, place, participant or action (matrix D3). A discontinuity of time scores the break before a point of departure, never the break between the frame and the clause it opens. A point of departure here is an S-d fronted adverbial whose slot, on the slot list above, is time or place (a "spatial, temporal or individual domain", Levinsohn-2000 §2.2; the wiki, 353ca13); a discontinuity of place scores the same way. The S-d seam after such a frame stays licensed and is taken only on size or another motivation (w54; Levinsohn-2000 §2.2; Mosiah 18:7 "after many days there were"). A frame that is a clause keeps S-a's default (§2 step 3);
      - a series of three or more members, in any register (D4). Once such a series is broken, every member is weighted to break alike (w48, `[ours]`);
      - an author marker from §2.2's closed registry (D5);
      - an interruption or its resumption (S-c, S-f);
