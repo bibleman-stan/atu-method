@@ -14,7 +14,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **No decision hides** (Stan, 2026-12-01, for every repo: *"no decisions hide; everything is documented/metnioned in pending decisions until they're closed"*). **This file is the ONLY home of a question waiting on Stan.** **A proposal is a decision in draft** (Stan, 2026-12-01: *"proposals are really just decisions as well, right, so there should be no proposals floating out there w/o an entry in pending decisions; that ensures there's a single point of entry/exit on the human's decisions"*): every `4-process/proposal-*.md` names its ID on a `**Decision:**` line; the ID is entered here when the proposal is written and leaves for the Decision-Log when ruled. Any further question a proposal raises gets its own ID here in the same commit. **A theory question — grounding, what counts as evidence, how success is measured — is not queued here: it is ruled in atu-nlp-wiki (w-IDs), and this file carries only how atu-method implements and rolls it out (m51).** `5-machinery/scripts/health_ci.py` fails any proposal whose ID is in neither file. (`4-process/records/` holds superseded proposals as history and is out of scope.) Work already decided but waiting on an audit or measurement lives on the board, one item per gate. A proposal's status line points to the Decision-Log row and the board item; it never carries status of its own. (Stan, 2026-12-01: *"do you think it's a good idea or bad one to hide things in proposals multiple places instead of keeping a pending decisions ONE place"*.)
 - **IDs are unique across all of Stan's repos** (Stan, 2026-12-01: *"decisions should get permanent unique IDS (UID)"*): the letter names the repo and is registered once — **m** atu-method, **a** readers-bofm, **w** atu-nlp-wiki, **t** meta-wiki, **y** lyt-theme-fork (it held `l` briefly on 2026-12-01; `l` is retired, as it reads like `1`), **u** turkish-tools — the registry is the decision-ID registry in meta-wiki's admin folder; a letter is taken only once listed there. The other readers (tanakh, gnt, gnt-morph, lxx, vulgate, rev-reader) keep no decision log of their own; their decisions are queued here as m-IDs. A new repo takes an unused letter there before its first ID. Cite across repos by the bare ID (m51, a41, w21). `5-machinery/scripts/health_ci.py` fails a reused ID or a stale next-ID counter.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m113**).
+  (next: **m114**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -43,6 +43,15 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 - **m90**: already closed by Stan's ruling of w46 (a′) (commit ffcd661). It is not reopened, since backward containment can only remove breaks. Its reach is fitted to m92's target.
 
 ## Open
+
+### m113 — [2026-12-03] OK the validator re-baseline so the approved ship can commit (a7)?
+**The ask.** You approved the ship ("ship the preview version; it's an improvement"). a7 forbids re-baselining the validators until a per-violation set-diff explains every change. readers-bofm has built it (`readers-bofm/2-evidence/ship-w37-violation-set-diff-2026-12-03.md`).
+- **Most rises are the intended change.** Old checkers encode the pre-w37 rules: BOFM-R29 flags every line opening "to + verb", including your approved 18:25 "/ to teach the people", and the participle checkers flag the w60 releases.
+- **The grammar checkers were read one by one.** Two real errors are fixed: 2 Ne 2:6 and Alma 8:1. 1 Ne 8:27 "had come at / and were partaking" stays, listed for a later class fix.
+- readers-bofm's safety check blocked the re-baseline without your explicit word. It is held, not done.
+
+**Options.** (a) OK: re-baseline from the set-diff, and the ship commits. (b) Hold the ship.
+**Recommendation:** (a). **Why:** a7's condition is met, and you have already approved the ship. **Cons:** the new baseline accepts the old checkers' rises as intended. A checker that encodes a retired rule keeps firing until it is rewritten or retired, which is w65's question.
 
 ### m112 — [2026-12-03] The parse's purpose-clause call is unreliable: fix it with AI questions, send it to review, or accept it?
 **Measured** (readers-bofm d643946, `readers-bofm/2-evidence/w57d-purpose-call-on-gold-2026-12-03.md`, against the PPCEME hand-parsed purpose marks).
