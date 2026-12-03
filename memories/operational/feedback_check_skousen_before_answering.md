@@ -13,3 +13,5 @@ Before answering a question about a Book of Mormon line, writing a ruling or a P
 - Every reply on a BoFM verse, every per-verse ruling or anchor, and every two-lens audit brief on BoFM line changes: open the Skousen file for the verse first, and quote its lines.
 - Ask readers-bofm for a Skousen column in every simulation report (w73).
 - Related: [[feedback_canon_citation_requires_verbatim_read]], [[feedback_conformance_is_not_correctness]].
+
+**Caveat (2026-12-03): the derived Skousen file can be wrong.** `readers-bofm/data/text-files/v1-skousen-breaks/` glues words joined by "--" into one token ("people--Repent"), so Skousen's break before the quotation is shifted after it (Alma 8:29 reads "saying--Repent / ye,"; Skousen-2009 has "saying: / Repent ye,"). A count from that file that touches a dash site, or a line that looks odd (a lone "ye,"), is checked against `atu-nlp-wiki/raw/Skousen-2009-full.pdf` (`pdftotext -layout`) before it is relied on. A witness file is a detector too: calibrate it.
