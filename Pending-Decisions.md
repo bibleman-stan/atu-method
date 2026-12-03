@@ -104,7 +104,33 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 - Part 2 (b).
 - Part 3 (a).
 
-Whether m107's forced split is needed at all, or whether a size bound reproduces 18:16 on its own, is being simulated by readers-bofm.
+**Simulation in** (readers-bofm f58563b, `readers-bofm/2-evidence/m108-paired-verb-variants-2026-12-03.md`; read-aloud band, preview only). Every variant only removes breaks.
+
+| Variant | Lines | Verses joined |
+|---|---|---|
+| Rule off | 25,545 | — |
+| V0: as ruled today | 25,475 | 70 |
+| V1: closed class + size bound, no forced split | 25,406 | 135 |
+| V2: V1 + m107's forced split | 25,475 | 68 |
+
+- **18:16** is split in all three. The size bound does it alone, because "they were baptized in the waters of Mormon" is 7 words, over N=6.
+- **1 Ne 17:37**, your m107 split, **joins under V1.** So the forced split is still needed.
+- **1 Ne 8:16 and Alma 1:11** split only in V2. That is part 3 (a).
+- **18:25** is split in all three, but this is a parse error: the parse pairs *gather* with *worship* (a61). 18:23 is split by size.
+- V0 needs a re-audit: a bug fix added 18 joins since the audited 52.
+- The two-event-sign column in the evidence file under-reports. Its "one-only" test compares relation types, so two verbs that each have an object show no sign. 1 Ne 17:37 is an example. The signs feed no rule, so the line counts are unaffected.
+
+**Recommendation: V2.**
+- Part 1 (b): 18:25 and 18:23 become overrides if you want them joined.
+- Part 2 (b).
+- Part 3 (a).
+
+**Why:** V2 keeps all of your case rulings (18:16 and 1 Ne 17:37 split, 1 Ne 8:5 joined). Its join is the one class the literature defines.
+
+**Cons:**
+- The forced split rests on your m107 reading. The literature does not tie events to lines.
+- V2 splits two published lines, 1 Ne 8:16 and Alma 1:11.
+- It is a join rule, so it needs the two-lens audit before it goes on.
 **Part 1: a command or purpose.**
 **The ask.** m107 (a), as worded, never joins two verbs that each carry a complement. That also splits two lines of yours:
 - Mosiah 18:25, the layout you approved and m106 is built on: "to teach the people, and to worship the Lord their God" (*teach* and *worship* each take an object). It hasn't shown yet only because 18:25 waits on the a61 parse repair.
