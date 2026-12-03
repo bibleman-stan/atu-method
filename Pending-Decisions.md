@@ -54,6 +54,15 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 
 ### m108 — [2026-12-03] How far does m107's guard reach? (three parts)
 **Status (2026-12-03): held for a literature pass, at Stan's request.** Stan: *"it feels like there is definitely 'something there' to these paired verbs, but i'm nervous to commit to it if we can't define it/find it in literature (perhaps we need to do some searches and bring more in?)"*. The search is with atu-nlp-wiki: verbal hendiadys, pseudo-coordination, serial verbs and the macro-event property. Rule after it reports.
+**Literature verdict (atu-nlp-wiki 94b99da; w63, open for Stan): no source sorts the cases.**
+- Against the reason for 18:16: Quirk §13.23 (p.930) and Langacker p.484 treat a result link as *integration*.
+- Givón-1995 p.36 gives a tendency, not a rule: split when the second verb repeats its auxiliary or subject, or shifts tense, aspect or mood. It reads off a parse and sorts 7 of the 9 cases.
+- The macro-event property sorts none: "coordination lifts the MEP".
+- Pawley (2008) shows one intonation unit holding several events.
+- Only coherence relations name the reason (Kehler 2002, Result versus Occasion/Resemblance), and that book is unread and paywalled.
+- Correction: 1 Ne 17:37 ("raiseth up … and destroyeth") is a contrast, not a result.
+
+**m108 waits on w63** (obtain Kehler, Lillas, Pawley 2011, Givón 1991). Meanwhile m106 stays off, and Stan's case rulings stand as anchors.
 **Part 1: a command or purpose.**
 **The ask.** m107 (a), as worded, never joins two verbs that each carry a complement. That also splits two lines of yours:
 - Mosiah 18:25, the layout you approved and m106 is built on: "to teach the people, and to worship the Lord their God" (*teach* and *worship* each take an object). It hasn't shown yet only because 18:25 waits on the a61 parse repair.
