@@ -45,6 +45,18 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 ## Open
 
 ### m110 — [2026-12-03] Does hand-parsed period gold reopen the BoFM parser-training route?
+**Measurement in (readers-bofm c013e2e, `2-evidence/m109-ppche-stanza-measurement-2026-12-03.md`).** Stanza was run as the edition runs it, against PPCHE gold: 556k tokens.
+- **Head attachment:** AV 1611 84.6%, Tyndale 81.4%, Early Modern 78.5%, Late Modern 80.9%, Middle English 52.8%.
+- **On the AV, coordination is the weak spot:**
+  - shared-subject clause conjunct 83%;
+  - own-subject clause conjunct 67%;
+  - any conjunct 64%;
+  - a series with every member right 42%;
+  - parataxis 45%.
+- **These are lower bounds.** In 30 hand-checked AV disagreements, 14 were Stanza wrong, 11 gold or convention, and 5 ambiguous.
+- **Repairs tested on the gold.** Blanket conj flattening breaks more than it fixes (AV 77 fixed, 110 broken). Moving a verb conjunct hung on a noun to the nearest verb is a small net gain in every period (AV 13/6).
+
+**Revised recommendation: (b) for now.** The gap is concentrated in coordination and series, then speech and parataxis. That points first to gold-tested targeted repairs and AV/Tyndale worked examples for lever 2: 148k hand-parsed tokens, in register. Fine-tuning would have to beat those on the same gold, then pass the blind gate. Revisit if the targeted repairs plateau.
 **The ask.** The route is closed. A parser trained on PCEEC letters lost to Stanza 21–6, and the record says not to reopen it "without genuinely new *real in-register* gold" (atu-settled-routes; _north_star.md). m109 brings in PPCHE: hand-parsed Middle, Early Modern and Modern British English, including the 1611 Authorized Version and Tyndale. That may meet the condition.
 **Options.**
 - (a) Decide after m109's measurement. If Stanza's error on the AV and EModE gold is large in the constructions that break BoFM lines (coordination, series, frames), try fine-tuning on PPCHE gold. It must pass the same blind two-adjudicator gate that closed the route.
