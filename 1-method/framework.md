@@ -157,7 +157,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
   - The human-review tier keeps its triggers.
 - **Scope:**
   - It amends Stan's 2026-04-17 directive "never a mechanical gate" (readers-bofm canon l.2826).
-  - w59, length at a phrase-level seam, is still open.
+  - **It acts at clause seams (S-a) only** (atu-nlp-wiki w59 (a), Stan 2026-12-03: *"on w59 - 18:5, 18:28 both look correct in their longer form"*). w37 (5) stands: a seam below the clause still needs a motivation, and length alone never reaches it. Mosiah 18:5 (23 words) and 18:28 (18 words) stay whole as calibration anchors (m92).
 
 **A rule's force may not exceed its basis** (atu-nlp-wiki w65 (a), Stan 2026-12-03: *"w65 - a"*). Every rule in every canon takes the force its evidence earns. There are four levels:
 1. **Established.** A source in the wiki's `raw/` states the deciding criterion, no `raw/` source contradicts it, and its detector is scored on gold. Only such a rule may be a bar.
