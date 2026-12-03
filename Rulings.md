@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 186, amended 35, overtaken 7, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 241.
+Counts: in force 187, amended 35, overtaken 7, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 242.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -242,13 +242,14 @@ Counts: in force 186, amended 35, overtaken 7, reversed 4, superseded 3, retired
 | 229 | 2026-12-03 | **m105** (atu-method) | Ruled (a) . m104 extends to subjects: a subject never ends a line alone; the break after a subject is taken only where a nonrestrictive aside on it intervenes, as the … | in force | - |  |
 | 230 | 2026-12-03 | **m106** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91), on Stan's approval of the layout of Mosiah 18:25: "And there was one day in every week that was … | in force | - |  |
 | 231 | 2026-12-03 | **m107** (atu-method) | Ruled (a) . m106's pair rule never joins two verbs that each carry an object, oblique or clausal complement: each names its own event, and a second event that results … | in force | - |  |
-| 232 | 2026-12-03 | **m109** (atu-method) | Ruled (a), widened . Acquire the whole Penn Parsed Corpora of Historical English, 2024 release (CC BY-NC-SA 4.0): PPCME2 (Middle English), PPCEME release 4 (1500–1710 … | in force | - |  |
-| 233 | 2026-12-03 | **m111** (atu-method) | Ruled (b) . Lever-2 trial budget: the batching check is 100 questions at 20 per call plus 20 asked singly, a paired comparison (about 50 subagent runs); then the … | in force | - |  |
-| 234 | 2026-12-03 | **m113** (atu-method) | Ruled (a) . Re-baseline readers-bofm's validators from the per-violation set-diff, so the approved w37 ship ("ship the preview version; it's an improvement") can commit. … | in force | - |  |
-| 235 | 2026-12-03 | **a71** (readers-bofm) | Ruled (b) : Skousen's sense-lines are an outside witness that finds classes, not a weight in the matrix. We list where he breaks and we don't, grouped by structure, and … | in force | - |  |
-| 236 | 2026-12-03 | **a72** (readers-bofm) | Ruled (b) : a27 is lifted - a fronted if-clause no longer joins its main clause by default; the seam between the if-part and its main clause is an ordinary clause seam. … | in force | applied |  |
-| 237 | 2026-12-03 | **a73** (readers-bofm) | Ruled . Reverses a55 and the own-line half of a51 / wiki w4: "And it came to pass" is a temporal framer that belongs to the clause it frames. (1) Never a line of its own … | in force | - | amended a55; amended a51; amended w4 |
-| 238 | 2026-12-03 | **w61** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); atu-method asked whether any … | in force | - |  |
-| 239 | 2026-12-03 | **w62** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); readers-bofm 5f0207b (aside … | in force | - |  |
-| 240 | 2026-12-03 | **w63** (atu-nlp-wiki) | Ruled (a) by Stan's action: "lillas is downloaded; working on others"; "lakoff downloaded". Obtain the literature (Kehler 2002, Lillas 2012, Pawley 2011, Givón 1991 … | in force | - |  |
-| 241 | 2026-12-03 | **w64** (atu-nlp-wiki) | Ruled (a), broadened by Stan: "agreed - if there's no LC record, that can't stop the entire process; it should simply be a 'check if it's there' and then proceed based … | in force | - |  |
+| 232 | 2026-12-03 | **m108** (atu-method) | Ruled V2 . The paired-verb rule takes readers-bofm's V2 shape (readers-bofm/2-evidence/m108-paired-verb-variants-2026-12-03.md). (1) A bare closed-class first verb (go … | in force | - |  |
+| 233 | 2026-12-03 | **m109** (atu-method) | Ruled (a), widened . Acquire the whole Penn Parsed Corpora of Historical English, 2024 release (CC BY-NC-SA 4.0): PPCME2 (Middle English), PPCEME release 4 (1500–1710 … | in force | - |  |
+| 234 | 2026-12-03 | **m111** (atu-method) | Ruled (b) . Lever-2 trial budget: the batching check is 100 questions at 20 per call plus 20 asked singly, a paired comparison (about 50 subagent runs); then the … | in force | - |  |
+| 235 | 2026-12-03 | **m113** (atu-method) | Ruled (a) . Re-baseline readers-bofm's validators from the per-violation set-diff, so the approved w37 ship ("ship the preview version; it's an improvement") can commit. … | in force | - |  |
+| 236 | 2026-12-03 | **a71** (readers-bofm) | Ruled (b) : Skousen's sense-lines are an outside witness that finds classes, not a weight in the matrix. We list where he breaks and we don't, grouped by structure, and … | in force | - |  |
+| 237 | 2026-12-03 | **a72** (readers-bofm) | Ruled (b) : a27 is lifted - a fronted if-clause no longer joins its main clause by default; the seam between the if-part and its main clause is an ordinary clause seam. … | in force | applied |  |
+| 238 | 2026-12-03 | **a73** (readers-bofm) | Ruled . Reverses a55 and the own-line half of a51 / wiki w4: "And it came to pass" is a temporal framer that belongs to the clause it frames. (1) Never a line of its own … | in force | - | amended a55; amended a51; amended w4 |
+| 239 | 2026-12-03 | **w61** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); atu-method asked whether any … | in force | - |  |
+| 240 | 2026-12-03 | **w62** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); readers-bofm 5f0207b (aside … | in force | - |  |
+| 241 | 2026-12-03 | **w63** (atu-nlp-wiki) | Ruled (a) by Stan's action: "lillas is downloaded; working on others"; "lakoff downloaded". Obtain the literature (Kehler 2002, Lillas 2012, Pawley 2011, Givón 1991 … | in force | - |  |
+| 242 | 2026-12-03 | **w64** (atu-nlp-wiki) | Ruled (a), broadened by Stan: "agreed - if there's no LC record, that can't stop the entire process; it should simply be a 'check if it's there' and then proceed based … | in force | - |  |
