@@ -144,6 +144,29 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
      - a line whose inner seam came within one point of the decision.
 - Spans and bounds are per language and are the wiki's to ground. Each corpus calibrates on its own witness (§7.3 #11).
 
+**Length is a cost on keeping a line whole, never a reason to split** (atu-nlp-wiki w57 (d), Stan 2026-12-03: *"w57 - d"*).
+- **A long line stays whole only on a named, weighted keep-reason.**
+  - A ratified join-default is one, for example a trailing purpose clause (readers-bofm a21) or a fronted frame (w54).
+  - A grammar bar (step 2) always holds, at any length.
+- **Each keep-reason has a word ceiling.** It is set from Stan's approved joins (m92), Skousen's sense lines and the gold pilot. Past its ceiling the reason no longer pays the cost, and the line splits at its best licensed, guarded seam.
+- **A keep-reason counts only once its detector is scored on gold** (m109; for purpose, PPCEME `IP-INF-PRP`).
+- **BOFM-R7 folds into one purpose keep-reason:** any main verb, finite or not, capped. Its motion-verb list and its "MUST split" retire.
+- **m103's no-count rule extends to a closed, named list of frame formulas:** a lone *behold* (w62), and speech and performative frames.
+- **How the size bullets above read now:**
+  - The outer bound is the ceiling past which no keep-reason holds.
+  - The human-review tier keeps its triggers.
+- **Scope:**
+  - It amends Stan's 2026-04-17 directive "never a mechanical gate" (readers-bofm canon l.2826).
+  - w59, length at a phrase-level seam, is still open.
+
+**A rule's force may not exceed its basis** (atu-nlp-wiki w65 (a), Stan 2026-12-03: *"w65 - a"*). Every rule in every canon takes the force its evidence earns. There are four levels:
+1. **Established.** A source in the wiki's `raw/` states the deciding criterion, no `raw/` source contradicts it, and its detector is scored on gold. Only such a rule may be a bar.
+2. **Posited** (a source describes the construction or a tendency, and the step to a line rule is ours), **or ruled by Stan.** A weighted criterion on the matrix, its ruling cited.
+3. **Needs grounding** (the cited source is not held, or nothing is cited). A low weight, or suspended, until a source is in `raw/`.
+4. **Needs scrutiny** (contradicted by a `raw/` source or by another rule). Held open with a debate filed, or retired if nothing speaks for it.
+
+Below the bars, a strict tier order ("first match wins") gives way to weighing. The current text of step 2 and of every canon keeps its force until Stan rules a batch: per-rule moves come to him by ID (atu-nlp-wiki w66–w70), and retirements happen only on his word.
+
 In the text below, **(A)** means passing the bidirectional test (§2.1) and **(B)** the explicit-marker licence (§2.2).
 
 ### §2.1 The bidirectional test (the guard)

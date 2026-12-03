@@ -1,5 +1,7 @@
 # GNT-R18a: Patriarch-Deity-Triad Fixed Formula (Greek) — Scholarship Companion
 
+> **Correction (2026-12-03, atu-nlp-wiki 5fb0a1c):** any claim below that Codex Vaticanus (B 03) or Sinaiticus (א 01) is laid out per cola is false. Aland pp.107 and 109 give those codices columns. The sense-line codex is Bezae (D 05). The lineage claim is kept as the record, not as grounding.
+
 **Operational entry:** see `readers-gnt/private/01-method/colometry-canon.md §8 Patriarch-deity-triad`.
 
 **Status:** This is the scholarship companion documenting WHY GNT-R18a exists, HOW we know it is correctly framed, and what intellectual and empirical history grounds its current shape. The operational canon entry says WHAT the rule does; this document says why.

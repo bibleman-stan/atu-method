@@ -1,5 +1,7 @@
 # BOFM-M4-1: Subject-Orphan Predicate Completion — Scholarship Companion
 
+> **Correction (2026-12-03, atu-nlp-wiki 5fb0a1c):** any claim below that Codex Vaticanus (B 03) or Sinaiticus (א 01) is laid out per cola is false. Aland pp.107 and 109 give those codices columns. The sense-line codex is Bezae (D 05). The lineage claim is kept as the record, not as grounding.
+
 **Operational entry:** see `readers-bofm/1-method/colometry-canon.md §5 BOFM-M4-1`.
 
 **Codification date:** 2026-05-11. Commits: `fb82c55` (initial BOFM-R18a sub-clause) → `e20a4b9` (parallel-consistency extension) → `45ff06b` (promotion to standalone rule; 25 Cat A corpus merges).
