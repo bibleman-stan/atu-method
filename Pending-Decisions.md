@@ -44,7 +44,8 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 
 ## Open
 
-### m108 — [2026-12-03] Does m107's guard cover a command or purpose, or only events that happened?
+### m108 — [2026-12-03] How far does m107's guard reach? (three parts)
+**Part 1: a command or purpose.**
 **The ask.** m107 (a), as worded, never joins two verbs that each carry a complement. That also splits two lines of yours:
 - Mosiah 18:25, the layout you approved and m106 is built on: "to teach the people, and to worship the Lord their God" (*teach* and *worship* each take an object). It hasn't shown yet only because 18:25 waits on the a61 parse repair.
 - Mosiah 18:23, published: "that they should observe the sabbath day, and keep it holy". readers-bofm 6a4dddc reports that the guard splits it at any size bound.
@@ -58,6 +59,9 @@ Your reason for 18:16 was "a happened, and resultant b happened": two events. 18
 - It gives fewer splits than (b).
 - The asserted/unasserted line is `[ours]`. Its grounding goes to atu-nlp-wiki (Chafe-1994 p.118 speaks of separate new ideas, not of events).
 - It is a join rule, so it needs the two-lens audit before canon. Commands such as "repent and be baptized" would join too.
+**Part 2: a bare first verb, then a resulting event.** (Over-merge audit of readers-bofm 6a4dddc, 2026-12-03.) m107 blocks a join only when *both* verbs carry a complement. So "had been taken / and were cast into prison" (Hel 9:9) and "were pacified / and did humble themselves before the Lord" (1 Ne 15:20) still join, although each is your 18:16 shape: a happened, and resultant b happened. (a) The guard also blocks when only the second verb carries a complement. (b) Keep the both-verbs wording. **Recommendation:** (a), because it follows your stated reason, not the proxy I worded.
+**Part 3: a motion or posture verb with its own complement.** The exemption joins "stood before Alma / and pled for himself with much boldness" (Alma 1:11) and 13 more pairs where both verbs carry a complement. The exemption's own anchor, 1 Ne 8:5 "came and stood before me", joins without it, because "came" has no complement. Grammar treats the first verb as near-auxiliary only when it is bare or nearly so (2-evidence/motion-verb-coordination.md). (a) The exemption holds only when the motion verb has no complement of its own; otherwise the guard applies. (b) Keep the exemption unconditional, as ruled. **Recommendation:** (a): "stood before Alma" is its own event. The cost is that "did come unto me and partake of the fruit" (1 Ne 8:16), where the first verb is bare after *did*, splits as well.
+**All three parts** may resolve together under atu-nlp-wiki's w61 (in audit), whose grounded criterion is newness: a second verb that brings a new idea takes its own line (Chafe-1994 p.118). The recommendations above will be revisited when w61 is final.
 
 ### m66 — [2026-04-18] Where to publish a paper on the visual morphology method? (readers-gnt-morph)
 Stan 2026-04-18 asked about "some SLA journal"; Claude suggested SBL, JOSS, TCL or a digital-humanities venue, METHOD.md first. No METHOD.md exists yet (readers-gnt-morph).
