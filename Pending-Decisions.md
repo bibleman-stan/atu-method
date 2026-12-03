@@ -14,7 +14,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **No decision hides** (Stan, 2026-12-01, for every repo: *"no decisions hide; everything is documented/metnioned in pending decisions until they're closed"*). **This file is the ONLY home of a question waiting on Stan.** **A proposal is a decision in draft** (Stan, 2026-12-01: *"proposals are really just decisions as well, right, so there should be no proposals floating out there w/o an entry in pending decisions; that ensures there's a single point of entry/exit on the human's decisions"*): every `4-process/proposal-*.md` names its ID on a `**Decision:**` line; the ID is entered here when the proposal is written and leaves for the Decision-Log when ruled. Any further question a proposal raises gets its own ID here in the same commit. **A theory question — grounding, what counts as evidence, how success is measured — is not queued here: it is ruled in atu-nlp-wiki (w-IDs), and this file carries only how atu-method implements and rolls it out (m51).** `5-machinery/scripts/health_ci.py` fails any proposal whose ID is in neither file. (`4-process/records/` holds superseded proposals as history and is out of scope.) Work already decided but waiting on an audit or measurement lives on the board, one item per gate. A proposal's status line points to the Decision-Log row and the board item; it never carries status of its own. (Stan, 2026-12-01: *"do you think it's a good idea or bad one to hide things in proposals multiple places instead of keeping a pending decisions ONE place"*.)
 - **IDs are unique across all of Stan's repos** (Stan, 2026-12-01: *"decisions should get permanent unique IDS (UID)"*): the letter names the repo and is registered once — **m** atu-method, **a** readers-bofm, **w** atu-nlp-wiki, **t** meta-wiki, **y** lyt-theme-fork (it held `l` briefly on 2026-12-01; `l` is retired, as it reads like `1`), **u** turkish-tools — the registry is the decision-ID registry in meta-wiki's admin folder; a letter is taken only once listed there. The other readers (tanakh, gnt, gnt-morph, lxx, vulgate, rev-reader) keep no decision log of their own; their decisions are queued here as m-IDs. A new repo takes an unused letter there before its first ID. Cite across repos by the bare ID (m51, a41, w21). `5-machinery/scripts/health_ci.py` fails a reused ID or a stale next-ID counter.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m108**).
+  (next: **m109**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -43,6 +43,21 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 - **m90**: already closed by Stan's ruling of w46 (a′) (commit ffcd661). It is not reopened, since backward containment can only remove breaks. Its reach is fitted to m92's target.
 
 ## Open
+
+### m108 — [2026-12-03] Does m107's guard cover a command or purpose, or only events that happened?
+**The ask.** m107 (a), as worded, never joins two verbs that each carry a complement. That also splits two lines of yours:
+- Mosiah 18:25, the layout you approved and m106 is built on: "to teach the people, and to worship the Lord their God" (*teach* and *worship* each take an object). It hasn't shown yet only because 18:25 waits on the a61 parse repair.
+- Mosiah 18:23, published: "that they should observe the sabbath day, and keep it holy". readers-bofm 6a4dddc reports that the guard splits it at any size bound.
+
+Your reason for 18:16 was "a happened, and resultant b happened": two events. 18:23 and 18:25 state no events. Each pair is the content of one command or one purpose: what they should do, what the day was for.
+**Options.**
+- (a) The guard applies to events that happened: indicative predicates such as 18:16 and 1 Ne 17:37. A pair inside a command, purpose or other unasserted content (under *should*, a *to*-infinitive, or a command's *that*-clause) joins under m106's size bound. 18:23 and 18:25 join; 18:16 and 1 Ne 17:37 still split.
+- (b) Keep m107 as worded. 18:23 and 18:25 split, which reverses your 18:25 approval.
+
+**Recommendation:** (a). **Why:** it follows the reason you gave for 18:16, and it keeps both lines you approved. **Cons:**
+- It gives fewer splits than (b).
+- The asserted/unasserted line is `[ours]`. Its grounding goes to atu-nlp-wiki (Chafe-1994 p.118 speaks of separate new ideas, not of events).
+- It is a join rule, so it needs the two-lens audit before canon. Commands such as "repent and be baptized" would join too.
 
 ### m66 — [2026-04-18] Where to publish a paper on the visual morphology method? (readers-gnt-morph)
 Stan 2026-04-18 asked about "some SLA journal"; Claude suggested SBL, JOSS, TCL or a digital-humanities venue, METHOD.md first. No METHOD.md exists yet (readers-gnt-morph).

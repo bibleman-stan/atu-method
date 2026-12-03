@@ -22,7 +22,12 @@ The class is named: *try*; *stop, go, come, hurry up, run*; and the positional v
 
 In pseudo-coordination the first verb gives the manner or setting, and the second carries the event. "Came and stood before them" is one event, not two. That is why m107's guard, which keeps two verbs that each carry their own idea on separate lines, exempts a first verb of motion or posture.
 
-**A caveat from Quirk (PDF p.527, cross-referring to §13.98).** "When the coordinated clause is finite, the sense of the preceding verb is tilted towards its full lexical meaning." Quirk compares "I'll go and visit my mother", "I went and visited my mother" and "I went and I visited my mother", and says "It is only in the first of these that the coordinated part has the resemblance to obligatory adjunct." Book of Mormon narrative uses the finite past ("came and stood"). So the first verb there keeps more of its own meaning than in "go and visit". The exemption still holds while the first verb has no complement of its own. With one ("came into the land and stood before them"), it is two events and falls under m107's guard.
+**A caveat from Quirk (PDF p.527, cross-referring to §13.98).** "When the coordinated clause is finite, the sense of the preceding verb is tilted towards its full lexical meaning." Quirk compares "I'll go and visit my mother", "I went and visited my mother" and "I went and I visited my mother", and says "It is only in the first of these that the coordinated part has the resemblance to obligatory adjunct." The caveat turns on finite versus bare forms, not on whether the first verb has a complement. Quirk's own examples carry one ("They sat and talked about the good old times"; "Don't just stand there and grin"). Many Book of Mormon cases are bare forms after *do*, *would* or *to*, which is Quirk's core case:
+- "they did come unto me and partake of the fruit" (1 Ne 8:16);
+- "they would not come unto me and partake of the fruit" (1 Ne 8:18);
+- "was about to flee from before me and return to the city" (1 Ne 4:30).
+
+The plain finite past ("he came and stood before me", 1 Ne 8:5) keeps more of the first verb's own meaning. m107 as ruled exempts a first verb of motion or posture with no further condition. Any narrowing would be a new question for Stan, not a reading of this source.
 
 **The simulation's list.** As read this day, `seam_sim.py:109` holds:
 - `POS_MOTION` = sit, stand, lie, lay, come, go, run, walk, ride, fly, kneel, lean, hurry, rush, flee, hasten.
