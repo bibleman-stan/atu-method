@@ -45,7 +45,7 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 ## Open
 
 ### m111 — [2026-12-03] How much to spend on the lever-2 trial (AI parse corrections using King James examples)?
-**The ask.** The trial asks two different AI readers closed questions about series (C1) and shared subjects (C2) in held-out Bible text, and scores their answers against hand-parsed gold. The design is approved, with amendments (readers-bofm `4-process/proposal-lever2-ppche-examples-2026-12-03.md`). This machine has no API key, so each batch of questions is one subagent run.
+**The ask.** The trial asks two different AI readers closed questions about series (C1) and shared subjects (C2) in held-out Bible text, and scores their answers against hand-parsed gold. The design is approved, with amendments (`readers-bofm/4-process/proposal-lever2-ppche-examples-2026-12-03.md`). This machine has no API key, so each batch of questions is one subagent run.
 - **Batching check first.** Does asking 20 questions per call hurt accuracy?
   - (a) Full comparison on 100 questions: 210 runs. Needs a Workflow opt-in or an API key.
   - (b) 100 batched plus 20 asked singly, a paired comparison on 20: 50 runs.
