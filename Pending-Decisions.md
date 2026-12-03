@@ -25,11 +25,6 @@ this is a decisions document; the resolved should be in a log somewhere."*
 
 ## Open
 
-### m120 — [2026-12-03] m118's pin at 1 Ne 1:5: should "Wherefore it came to pass that" stand as its own line?
-m118 (c) said 1 Ne 1:4 and 1:5 "take Skousen's lineation"; the question you ruled was only the break after *my father, Lehi,*. Skousen's 1:5 also ends a line on the frame: *"Wherefore it came to pass that / my father, Lehi, as he went forth prayed unto the Lord,"*. a73 (a strong default by your w66 (1)) says the frame never stands as a line by itself. readers-bofm applied Skousen's lines as pinned; its baseline gate flags the frame line (rule_16_aictp_dangling_that +1), and the pin waits for your re-baseline OK. The wording "take Skousen's lineation" was mine and reached further than the question.
-**Options:** (a) change only what m118 asked: *"Wherefore it came to pass that my father, Lehi, as he went forth prayed unto the Lord,"* on one line (17 words raw; 11 if all six of the frame's words go uncounted under m103). (b) Skousen's two lines, as pinned.
-**Recommendation:** (a). **Why:** m118 decided the name, not the frame; a73 is your standing default, and nothing in m118 weighed it. **Cons:** Skousen ends 248 of 1,436 formula lines on *that*, so (b) is a normal line for him; (a) makes a 17-word line by raw count.
-
 ### m66 — [2026-04-18] Where to publish a paper on the visual morphology method? (readers-gnt-morph)
 Stan 2026-04-18 asked about "some SLA journal"; Claude suggested SBL, JOSS, TCL or a digital-humanities venue, METHOD.md first. No METHOD.md exists yet (readers-gnt-morph).
 **Deferred** by Stan 2026-12-02 (*"m66 - defer that for a month"*): revisit on or after 2027-01-02.
