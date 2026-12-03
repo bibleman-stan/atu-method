@@ -44,15 +44,6 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 
 ## Open
 
-### m113 — [2026-12-03] OK the validator re-baseline so the approved ship can commit (a7)?
-**The ask.** You approved the ship ("ship the preview version; it's an improvement"). a7 forbids re-baselining the validators until a per-violation set-diff explains every change. readers-bofm has built it (`readers-bofm/2-evidence/ship-w37-violation-set-diff-2026-12-03.md`).
-- **Most rises are the intended change.** Old checkers encode the pre-w37 rules: BOFM-R29 flags every line opening "to + verb", including your approved 18:25 "/ to teach the people", and the participle checkers flag the w60 releases.
-- **The grammar checkers were read one by one.** Two real errors are fixed: 2 Ne 2:6 and Alma 8:1. 1 Ne 8:27 "had come at / and were partaking" stays, listed for a later class fix.
-- readers-bofm's safety check blocked the re-baseline without your explicit word. It is held, not done.
-
-**Options.** (a) OK: re-baseline from the set-diff, and the ship commits. (b) Hold the ship.
-**Recommendation:** (a). **Why:** a7's condition is met, and you have already approved the ship. **Cons:** the new baseline accepts the old checkers' rises as intended. A checker that encodes a retired rule keeps firing until it is rewritten or retired, which is w65's question.
-
 ### m112 — [2026-12-03] The parse's purpose-clause call is unreliable: fix it with AI questions, send it to review, or accept it?
 **Measured** (readers-bofm d643946, `readers-bofm/2-evidence/w57d-purpose-call-on-gold-2026-12-03.md`, against the PPCEME hand-parsed purpose marks).
 - **Any trailing purpose clause, any verb:** precision 56%, recall 47% on the AV; 49% and 62% on Tyndale.
