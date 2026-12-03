@@ -14,7 +14,7 @@ entries, nothing is waiting on you. Decisions already made are in
 - **No decision hides** (Stan, 2026-12-01, for every repo: *"no decisions hide; everything is documented/metnioned in pending decisions until they're closed"*). **This file is the ONLY home of a question waiting on Stan.** **A proposal is a decision in draft** (Stan, 2026-12-01: *"proposals are really just decisions as well, right, so there should be no proposals floating out there w/o an entry in pending decisions; that ensures there's a single point of entry/exit on the human's decisions"*): every `4-process/proposal-*.md` names its ID on a `**Decision:**` line; the ID is entered here when the proposal is written and leaves for the Decision-Log when ruled. Any further question a proposal raises gets its own ID here in the same commit. **A theory question — grounding, what counts as evidence, how success is measured — is not queued here: it is ruled in atu-nlp-wiki (w-IDs), and this file carries only how atu-method implements and rolls it out (m51).** `5-machinery/scripts/health_ci.py` fails any proposal whose ID is in neither file. (`4-process/records/` holds superseded proposals as history and is out of scope.) Work already decided but waiting on an audit or measurement lives on the board, one item per gate. A proposal's status line points to the Decision-Log row and the board item; it never carries status of its own. (Stan, 2026-12-01: *"do you think it's a good idea or bad one to hide things in proposals multiple places instead of keeping a pending decisions ONE place"*.)
 - **IDs are unique across all of Stan's repos** (Stan, 2026-12-01: *"decisions should get permanent unique IDS (UID)"*): the letter names the repo and is registered once — **m** atu-method, **a** readers-bofm, **w** atu-nlp-wiki, **t** meta-wiki, **y** lyt-theme-fork (it held `l` briefly on 2026-12-01; `l` is retired, as it reads like `1`), **u** turkish-tools — the registry is the decision-ID registry in meta-wiki's admin folder; a letter is taken only once listed there. The other readers (tanakh, gnt, gnt-morph, lxx, vulgate, rev-reader) keep no decision log of their own; their decisions are queued here as m-IDs. A new repo takes an unused letter there before its first ID. Cite across repos by the bare ID (m51, a41, w21). `5-machinery/scripts/health_ci.py` fails a reused ID or a stale next-ID counter.
 - **IDs are never renumbered or reused.** A new decision takes the next unused number
-  (next: **m111**).
+  (next: **m112**).
 
 Converted to this convention 2026-11-30 per Stan's directives in `readers-bofm`:
 *"start creating an identifier per pending decision … so that we can close out
@@ -43,6 +43,18 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 - **m90**: already closed by Stan's ruling of w46 (a′) (commit ffcd661). It is not reopened, since backward containment can only remove breaks. Its reach is fitted to m92's target.
 
 ## Open
+
+### m111 — [2026-12-03] How much to spend on the lever-2 trial (AI parse corrections using King James examples)?
+**The ask.** The trial asks two different AI readers closed questions about series (C1) and shared subjects (C2) in held-out Bible text, and scores their answers against hand-parsed gold. The design is approved, with amendments (readers-bofm `4-process/proposal-lever2-ppche-examples-2026-12-03.md`). This machine has no API key, so each batch of questions is one subagent run.
+- **Batching check first.** Does asking 20 questions per call hurt accuracy?
+  - (a) Full comparison on 100 questions: 210 runs. Needs a Workflow opt-in or an API key.
+  - (b) 100 batched plus 20 asked singly, a paired comparison on 20: 50 runs.
+  - (c) Batched only, watching the calibration items: 10 runs.
+- **Then the held-out trial**, at 20 per call with two readers: about 200 runs for C1 + C2 (998 + 992 questions).
+- **Only if a class passes its gate:** the Book of Mormon run, about 736 runs (C1 4,115 + C2 3,011). It gets its own approval and then the two-lens audit.
+- C1 is not narrowed. Stanza is wrong on 57% of series questions, so there is no large easy set to cut (readers-bofm, `lever2_c1_shapes.py`).
+
+**Recommendation:** (b), then the held-out trial: about 250 runs in all. **Why:** (b) is enough to show whether batching degrades, at a quarter of (a)'s cost. The trial is the only way to learn whether the examples actually fix series. **Cons:** a 20-question comparison is a weak sample, and the Book of Mormon run later is about three times the trial's size.
 
 ### m110 — [2026-12-03] Does hand-parsed period gold reopen the BoFM parser-training route?
 **Measurement in (readers-bofm c013e2e, `readers-bofm/2-evidence/m109-ppche-stanza-measurement-2026-12-03.md`).** Stanza was run as the edition runs it, against PPCHE gold: 556k tokens.
