@@ -44,43 +44,6 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 
 ## Open
 
-### m115 — [2026-12-03] Run the AI parse corrections on the Book of Mormon, after a format fix?
-**Where things stand.** The held-out trial (m111 (b)) passed both classes on the gate as set (readers-bofm 9970807, `readers-bofm/2-evidence/m111-lever2-held-out-trial-2026-12-03.md`).
-
-| Class (NT) | Fixed : broke | Readers agree |
-|---|---|---|
-| C1 series | 88 : 5 | 90% |
-| C2 shared subject | 173 : 13 | 92% |
-
-The early-modern sermons and histories came out 7:0 and 9:0.
-
-**The problem: a rescoring of the same answers** (readers-bofm, reported 2026-12-03, to be committed).
-- **The options come from Stanza's parse.** When the true answer isn't among them (C1 31%, C2 12%), the readers often agree on a *different wrong* answer. That is churn: wrong to wrong, and in a Book of Mormon run no gate would catch it. NT C1 has 42 churn against 88 fixed; C2 has 31.
-- **Counting churn as broken:**
-  - C1 falls to 1.9 : 1 (88 : 47), under the 3 : 1 bar.
-  - C2 is 3.1 : 1 (173 : 55), borderline.
-- **A question-builder flaw in C2.** 4% of its questions didn't offer Stanza's own call, so the readers had to change it. That is where C2's extra 11 "broke" come from.
-
-**Options.**
-- (a) **Fix the format, re-test, then run.**
-  - Add "none of these: name the word", and always offer Stanza's own call.
-  - Re-test on the same held-out set: about 210 runs.
-  - The gate counts churn as broken.
-  - If a class passes, run it on the Book of Mormon: 7,126 questions, 792 runs for both classes.
-  - Its changes go into the parse cache only after the two-lens audit.
-- (b) **Run C2 on the Book of Mormon now**, with only the builder flaw fixed: about 340 runs. C1 waits for the re-test.
-- (c) **Hold.**
-
-**Recommendation:** (a). **Why:** churn is invisible on the Book of Mormon, so the gate has to count it before any run. C1 fails once it does, and the fix is cheap next to the run itself. **Cons:** about 1,000 runs in all; scoring a named word is harder than scoring a pick; and if the re-test fails, C1 is dropped.
-
-### m114 — [2026-12-03] Keep Mosiah 18:25 and 18:23 joined as per-verse overrides?
-**The ask.** Under m108 V2, neither verse joins by rule. Both split in every variant: 18:23 "that they should observe the sabbath day, / and keep it holy" by size, and 18:25 "to teach the people, / and to worship the Lord their God" by a parse error (a61). No source grounds joining them because they state one command or purpose. But no source ties events to lines either (Hopper p.168; Tsumura p.66), so a join is not contradicted.
-- (a) Keep both on one line as overrides (lever 3): 18:25 as you approved it, 18:23 as published.
-- (b) Let the rule decide: both split.
-- (c) Override 18:25 only.
-
-**Recommendation:** (a). **Why:** both are your reading, and nothing in the literature argues against it. An override records that honestly, as a judgment and not a rule. **Cons:** two hand-held lines that the rules don't explain, and every override is one more thing to maintain.
-
 ### m112 — [2026-12-03] The parse's purpose-clause call is unreliable: fix it with AI questions, send it to review, or accept it?
 **Measured** (readers-bofm d643946, `readers-bofm/2-evidence/w57d-purpose-call-on-gold-2026-12-03.md`, against the PPCEME hand-parsed purpose marks).
 - **Any trailing purpose clause, any verb:** precision 56%, recall 47% on the AV; 49% and 62% on Tyndale.
