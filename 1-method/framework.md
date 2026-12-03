@@ -29,7 +29,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
      - The slot is judged in the clause of the earlier filler, looked for in the *even*-phrase's own clause and the clauses it is embedded in. It is one of a closed per-corpus list (time, place, manner, extent), keyed on the preposition and the head noun. An *until* or *till* phrase counts as the time slot. Where the list cannot place the slot, the case goes to v3/v4 (m41).
      - Where *even* focuses a phrase that fills an empty slot, or a word inside a constituent (*not even one*), it opens no S-c seam; a heavy phrase may still open S-h.
      - When a registry marker opens the *even*-phrase (*yea, even*), the seam falls before the marker, never between them (1 Ne 5:14 "a descendant of Joseph; / yea, even that Joseph").
-     - Inside a subject, or a fronted object whose verb is still to come, the w53 case opens no seam; m40, m93, m97 and the bare-pronoun bar (S-g) decide as they stand. This admits nothing of the a63 candidate.
+     - Inside a subject before its verb, or a fronted object whose verb is still to come, the w53 case opens no seam; m40, m93, m97 and the bare-pronoun bar (S-g) decide as they stand. This admits nothing of the a63 candidate.
      - w53 adds no §2.2 marker, and readers-bofm's a2 (*even* is an amplifier like *yea*) is untouched.
    - **S-d fronted:** after a fronted element: a topic, including a fronted object waiting for its verb (m96; w49); a fronted adverbial or clause; or a discourse marker. A fronted relative or interrogative word on its own is never this seam, nor is a bare pronoun or demonstrative ("And this / he said"). Inside a fronted object before its verb, m40's bar and its weights apply as inside a subject (m97). A one-word discourse marker stays on the line of the clause it opens.
    - **S-e regulatory:** before a stand-alone *behold* or *yea*, from a closed per-corpus list. The word stays on the line of the clause it opens. A frame that takes a complement ("I say unto you, that …") is a verb with its complement, not S-e. BoFM's "And it came to pass" is a frame-marker on its own line (wiki w4; readers-bofm a51), not a verb with its complement; the clausal-subject bar does not reach it.
@@ -44,7 +44,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
      - **Where it does not open:**
        - before a bare phrase ("until death", "according to his works");
        - before a phrase on a noun;
-       - anywhere inside a subject, or inside a fronted object whose verb is still to come (m40, m97);
+       - anywhere inside a subject before its verb, or inside a fronted object whose verb is still to come (m40, m97). A subject postposed after its verb is not inside this exclusion (Mosiah 18:5, after *there being*);
        - before the predicate of an absolute clause (w51). Detection is the corpus's closed list of distributives. Any other *every* / *each* + noun + phrase sequence that is not the object of a verb or a preposition goes to v3/v4 (m41). A governed one ("render to every man according to his works") is an ordinary adjunct site (w51).
      - In BoFM, readers-bofm's BOFM-EP-1 weighs whether it is used before *according to*.
 
@@ -84,7 +84,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
 
    Where a line qualifies as S-a, S-a's default governs, whatever lower seam it also is.
    - **Motivations** (seam.md):
-     - discontinuity of time, place, participant or action (matrix D3). A discontinuity of time scores the break before a point of departure, never the break between the frame and the clause it opens. A point of departure here is an S-d fronted adverbial whose slot, on the slot list above, is time or place (a "spatial, temporal or individual domain", Levinsohn-2000 §2.2; the wiki, 353ca13); a discontinuity of place scores the same way. The S-d seam after such a frame stays licensed and is taken only on size or another motivation (w54; Levinsohn-2000 §2.2; Mosiah 18:7 "after many days there were"). A frame that is a clause keeps S-a's default (§2 step 3);
+     - discontinuity of time, place, participant or action (matrix D3). A discontinuity of time scores the break before a point of departure, never the break between the frame and the clause it opens. A point of departure here is an S-d fronted adverbial whose slot, on the slot list above, is time or place (a "spatial, temporal or individual domain", Levinsohn-2000 §2.2; the wiki, 353ca13); a discontinuity of place scores the same way. The S-d seam after such a frame stays licensed and is taken only on size or another motivation (w54; Levinsohn-2000 §2.2; Mosiah 18:7 "after many days there were"). A frame that is a clause keeps S-a's default (§2 step 3). A trailing time or place phrase or clause scores nothing under D3; only a fronted frame does (w54);
      - a series of three or more members, in any register (D4). Once such a series is broken, every member is weighted to break alike (w48, `[ours]`);
      - an author marker from §2.2's closed registry (D5);
      - an interruption or its resumption (S-c, S-f);
