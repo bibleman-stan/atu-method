@@ -44,21 +44,6 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 
 ## Open
 
-### m112 — [2026-12-03] The parse's purpose-clause call is unreliable: fix it with AI questions, send it to review, or accept it?
-**Measured** (readers-bofm d643946, `readers-bofm/2-evidence/w57d-purpose-call-on-gold-2026-12-03.md`, against the PPCEME hand-parsed purpose marks).
-- **Any trailing purpose clause, any verb:** precision 56%, recall 47% on the AV; 49% and 62% on Tyndale.
-- **Finite "that … may/might":** recall 15% on the AV. Stanza reads them as complements or parataxis.
-- **BOFM-R7's motion-verb test** (`readers-bofm/5-machinery/scripts/seam_sim.py` r7_site) is more precise (80%) but finds only a quarter (24%).
-- **In a hand check of 30 disagreements,** 17 were Stanza wrong.
-- **BoFM:** Mosiah 18:3, 18:25 and 18:31 are purpose clauses the parse reads as complements.
-
-**Options.**
-- (a) Add a fifth AI question type, C5 "purpose or complement?", to the lever-2 trial after C1/C2, with the same gate. The test has at most about 1,390 clauses in the AV+Tyndale gold, so at most about 140 runs at 20 per call with two readers (estimate). A Book of Mormon run would need its own approval.
-- (b) Send unsure purpose sites to your review instead. There is no AI spend, but many verses.
-- (c) Accept the parse's call. Where it misreads a purpose as a complement, the complement bar usually keeps the line whole anyway.
-
-**Recommendation:** (a), but only if a free measurement first shows real line changes. readers-bofm will flip the call at the BoFM purpose sites and count the lines that move. **Why:** a misread mostly matters where a21's split exceptions apply (a series of purposes, as in 18:25, or a wider scope), and under w57 (d), if ruled. If few lines move, (c) costs little. **Cons:** a wait, and the count depends on the same parse.
-
 ### m110 — [2026-12-03] Does hand-parsed period gold reopen the BoFM parser-training route?
 **Measurement in (readers-bofm c013e2e, `readers-bofm/2-evidence/m109-ppche-stanza-measurement-2026-12-03.md`).** Stanza was run as the edition runs it, against PPCHE gold: 556k tokens.
 - **Head attachment:** AV 1611 84.6%, Tyndale 81.4%, Early Modern 78.5%, Late Modern 80.9%, Middle English 52.8%.
