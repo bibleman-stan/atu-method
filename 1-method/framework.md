@@ -133,7 +133,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
   - The matrix starts that length at the governing band's span.
   - Each corpus fits it on its own witness, never past the corpus's calibrated ceiling under w36 (BoFM: 14 words).
   - BoFM fits it under m92. readers-bofm measured that starting at the oral span splits Stan's own join at Mosiah 26:17, a 13-word line (readers-bofm 00cfb4c).
-- **A frame-marker's words are not counted** in a line's length (m103; BoFM "And it came to pass", a73). This holds only for a frame-marker a corpus has ratified; another corpus's frame (וַיְהִי, καὶ ἐγένετο) is exempt only on that corpus's own evidence (§7.3 #11).
+- **A frame-marker's words are not counted** in a line's length (m103; BoFM "And it came to pass", a73). Chafe measures regulatory and substantive units apart: they "differ significantly in this respect and for that reason are best measured separately". Discourse markers "often constitute intonation units in themselves, though they may also be expressed as parts of larger units" (Chafe-1994 p.64; wiki 7c921e8). This holds only for a frame-marker a corpus has ratified; another corpus's frame (וַיְהִי, καὶ ἐγένετο) is exempt only on that corpus's own evidence (§7.3 #11).
 - **Which band governs is an audience question.** The BoFM's initial edition is built for children and second-language readers, so the oral band governs there, with pressure from about 6 words (w40). A fluent-reader level is deferred.
 - **Past the outer bound** (Marschall L2, 35 syllables, about 25 English words), a line must split at its best licensed, guarded seam, whether or not a motivation is present.
 - **Scrutiny keeps two tiers:**
