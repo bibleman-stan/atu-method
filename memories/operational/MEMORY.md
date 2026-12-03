@@ -55,6 +55,8 @@ Loaded into every conversation. Keep under 200 lines.
 - [feedback_build_only_audited_delegated_rulings.md](feedback_build_only_audited_delegated_rulings.md) — don't carry a wiki delegated ruling marked unaudited until its batch audit passes (w58 (b), 2026-12-03)
 - [feedback_pending_is_not_a_log.md](feedback_pending_is_not_a_log.md) — Pending holds open decisions only; decided (incl. delegated) items live in the Log; Stan 2026-11-30 and 2026-12-03
 - [feedback_check_skousen_before_answering.md](feedback_check_skousen_before_answering.md) — read Skousen's lineation for a BoFM verse before answering, ruling, filing or auditing it; cite it beside Stan's marks (w73, 2026-12-03)
+- [project_bofm_first_focus.md](project_bofm_first_focus.md) — BoFM reader first (Stan 2026-12-03); other readers wait for the pivot; ask when his words are ambiguous
+- [project_atu_method_holds_readers_accountable.md](project_atu_method_holds_readers_accountable.md) — wiki -> atu-method -> readers; every reader ask on the board to closure (Stan 2026-12-03); atu-method is the mechanism maintainer: engine conformance to canon is ours
 - [feedback_no_silent_parking.md](feedback_no_silent_parking.md) — defect identified mid-session that isn't built this turn MUST land in `_deferred_queue.md` via an actual `Edit` BEFORE turn-end. Prose like "added to the queue" / "parked for v2" is vapor and evaporates on compaction. Stan red line, 2026-06-05 (Alma 34:4 cross-verse case).
 
 ### Workflow & permission
