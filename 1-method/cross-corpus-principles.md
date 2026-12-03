@@ -109,7 +109,7 @@ No "override" exists beside these. **M2** (complement integrity) has always live
 **Superseded, and m37 (h)'s amendment of M1 lapses with it** (atu-nlp-wiki w66 (5)). Its surviving content:
 - **The bare same-event coordinated verb:** an `[ours]` weight in step 3 (m37 (c) first sentence; m39, narrowed to lexicalized or given pairs).
 - **Pseudo-coordination:** the closed class of m108 V2.
-- **A bare second verb kept with the first under one shared auxiliary:** a *ruled* bar (m37 (c)). framework step 2 (a) lists it beside the auxiliary–verb bar, which is grammar (BOFM-R12 (a), kept as a bar by w67; Levelt p.304). Keeping a bare verb with the verb before it across a coordinator is not grammar: the wiki's seam page lists "between coordinated members" under "Not grammar bars".
+- **A bare second verb kept with the first under one shared auxiliary:** a *ruled* bar (m37 (c)). framework step 2 (c) lists it among the ruling bars, apart from the auxiliary–verb bar of step 2 (a), which is grammar (BOFM-R12 (a), kept as a bar by w67; Levelt p.304). Keeping a bare verb with the verb before it across a coordinator is not grammar: the wiki's seam page lists "between coordinated members" under "Not grammar bars".
 - **A pair with a shared modal and a back-referring object:** m101's weight.
 
 A pair of members that each pass §2.1 is never joined on meaning alone (m27).
