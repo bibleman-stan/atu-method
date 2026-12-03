@@ -44,18 +44,6 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 
 ## Open
 
-### m111 — [2026-12-03] How much to spend on the lever-2 trial (AI parse corrections using King James examples)?
-**The ask.** The trial asks two different AI readers closed questions about series (C1) and shared subjects (C2) in held-out Bible text, and scores their answers against hand-parsed gold. The design is approved, with amendments (`readers-bofm/4-process/proposal-lever2-ppche-examples-2026-12-03.md`). This machine has no API key, so each batch of questions is one subagent run.
-- **Batching check first.** Does asking 20 questions per call hurt accuracy?
-  - (a) Full comparison on 100 questions: 210 runs. Needs a Workflow opt-in or an API key.
-  - (b) 100 batched plus 20 asked singly, a paired comparison on 20: 50 runs.
-  - (c) Batched only, watching the calibration items: 10 runs.
-- **Then the held-out trial**, at 20 per call with two readers: about 200 runs for C1 + C2 (998 + 992 questions).
-- **Only if a class passes its gate:** the Book of Mormon run, about 736 runs (C1 4,115 + C2 3,011). It gets its own approval and then the two-lens audit.
-- C1 is not narrowed. Stanza is wrong on 57% of series questions, so there is no large easy set to cut (readers-bofm, `lever2_c1_shapes.py`).
-
-**Recommendation:** (b), then the held-out trial: about 250 runs in all. **Why:** (b) is enough to show whether batching degrades, at a quarter of (a)'s cost. The trial is the only way to learn whether the examples actually fix series. **Cons:** a 20-question comparison is a weak sample, and the Book of Mormon run later is about three times the trial's size.
-
 ### m110 — [2026-12-03] Does hand-parsed period gold reopen the BoFM parser-training route?
 **Measurement in (readers-bofm c013e2e, `readers-bofm/2-evidence/m109-ppche-stanza-measurement-2026-12-03.md`).** Stanza was run as the edition runs it, against PPCHE gold: 556k tokens.
 - **Head attachment:** AV 1611 84.6%, Tyndale 81.4%, Early Modern 78.5%, Late Modern 80.9%, Middle English 52.8%.
