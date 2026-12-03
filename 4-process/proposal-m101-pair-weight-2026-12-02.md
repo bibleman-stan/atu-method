@@ -2,7 +2,10 @@
 
 **Decision:** m101 (decided under Stan's delegation; applied only after the two-lens §7.3 audit passes, with the joined sites in hand)
 
-**Status:** revision 2. Round 1 (on revision 1 and readers-bofm's site list): over-merge FAIL, atomicity FAIL. Revision 2 tightens the wording; the simulation is re-run and re-audited before anything is adopted.
+**Status:** revision 3.
+- Round 1 (on revision 1 and readers-bofm's site list): over-merge FAIL, atomicity FAIL.
+- Round 2 (on revision 2 and readers-bofm 1b75d82, which joins 10 sites): over-merge PASS-WITH-FIXES (9 true pairs; Alma 62:36 is a lemma defect), atomicity PASS-WITH-FIXES.
+- Revision 3 takes those fixes.
 
 **Why:**
 - Stan's Mosiah 18 reaction (readers-bofm f6c4129) wants "that ye will serve him and keep his commandments" (18:10) kept on one line.
@@ -17,9 +20,16 @@
 
 > - a pair of verbs that share one auxiliary or modal, where the second verb's object refers back to the first's: −1 (m101; Marschall 2024, 153, "grouped by two"; Mosiah 18:10 "that ye will serve him and keep his commandments"). All of these must hold:
 >   - both verbs are non-finite and governed by the same auxiliary token: a base form after a modal or *do*, or a participle after *have* or *be*;
->   - there are exactly two members, joined by one coordinator. The second member has no subject, auxiliary or clausal complement of its own;
+>   - there are exactly two members, joined by one coordinator. The second member has no subject, auxiliary or complement clause (finite or not) of its own;
 >   - neither verb is bare (§2.1). Only each verb's own dependents after it count; an object after the second verb, when the first verb has none, is shared and does not count for the first;
->   - the second member's object, or its possessor, is a pronoun that refers back to the first member's object or oblique: the same pronoun lemma, or a third-person pronoun agreeing in number with that object's noun. A pronoun that only refers back to the subject does not count. Mosiah 18:9, "that ye may be redeemed of God, / and be numbered with those of the first resurrection", fails this condition and stays split as published.
+>   - the second member's object, or its possessor, is a pronoun that matches the first member's object or oblique, or its possessor. It matches when it has the same pronoun lemma, or when it is a third-person pronoun agreeing in number with that object's noun. Agreement stands in for reference, and is watched in each new book. A pronoun with the same lemma as the subject pronoun does not count. Mosiah 18:9, "that ye may be redeemed of God, / and be numbered with those of the first resurrection", fails this condition and stays split as published.
+>
+>   Where the parse carries no morphology, word forms stand in:
+>   - a base form is one whose form equals its lemma;
+>   - a participle is one whose form differs from its lemma and does not end in *-ing*;
+>   - a noun is plural when it ends in *-s* and its form differs from its lemma.
+>
+>   A wrong lemma ("slew" lemmatised as *slew*, Alma 62:36) is a parse defect. It is fixed in the parse cache by a lemma map, not in this rule. The weight reports only after its calibration passes. Known-good: Mosiah 18:10. Known-bad: Mosiah 18:9, 1 Ne 4:32, "did stand forth and began" (Hel 5:26), 3 Ne 19:14 and Alma 62:36.
 >
 >   It acts only on the break between the pair. It never acts at a clause seam (S-a), nor on a conjunct opened by a stand-alone *behold* or *yea* (S-e). A series of three or more members is not a pair: w48 and the series motivation govern it. Like every weight here, it never crosses a guard.
 
@@ -29,7 +39,7 @@
 - It does not touch m37 (c)'s bar, which still holds every pair or series with a bare member.
 - It does not reach m84's candidate class, which is still not admitted.
 
-## Audit plan (round 2)
+## Audit plan (final round)
 
 The two lenses run in parallel, on the bullet and on readers-bofm's list of joined sites:
 - over-merge: does any joined line hold two complete parts that Stan's own lines elsewhere split?
@@ -50,3 +60,15 @@ The weight is adopted only if both lenses pass.
 | Over-merge B: 16 joins where the second verb brings a new idea (2 Ne 8:9; Jacob 3:9; Mosiah 17:1); the published 18:9 split under one *may* | Adopted: the narrowing where the second verb's object refers back to the first's. 18:10 passes; 18:9 fails and stays split |
 | Over-merge: changes elsewhere in the verse (S:1430, S:1456, S:1009) | Adopted: it acts only on the break between the pair |
 | Atomicity 9: the receipts disagreed (128 / 123 / 119); rebreaks were counted as joins; a held top seam blocked lower seams | readers-bofm to report the net line change and the site count separately, rebreaks apart. The held-seam behaviour is a general simulation fix |
+
+**Round 2 (revision 2 → 3): both lenses PASS-WITH-FIXES**
+
+| Finding | Response |
+|---|---|
+| Over-merge: 9 true pairs, 0 new-idea, 0 at a clause seam; Alma 62:36 joins only because of a lemma defect (also *swore*, *rent*) | Lemma map for the whole class goes to readers-bofm; Alma 62:36 becomes a known-bad in the calibration gate |
+| Over-merge watch / atomicity 1: number agreement stands in for reference (Hel 7:24) | The same-lemma route now includes the first object's possessor, so Hel 7:24 passes as a true pair on lemma; agreement is named as a stand-in and watched in each new book |
+| Atomicity 2: the subject sentence was not implemented | Kept, stated as a test: a pronoun with the subject pronoun's lemma does not count |
+| Atomicity 3: "clausal complement" was wider than the code | The wording widened to any complement clause, finite or not; the code to reject every ccomp/xcomp (the safe direction) |
+| Atomicity 4: a middle member with no coordinator | Code fix: reject when the first verb is itself a conjunct without its own subject |
+| Atomicity 5: the form stand-ins must be named | Named, with a lemma defect assigned to the parse cache |
+| Atomicity 6: calibration asserts | Added: the gate lists one known-good and five known-bad cases |
