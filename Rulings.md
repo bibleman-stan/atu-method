@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 178, amended 34, overtaken 7, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 232.
+Counts: in force 180, amended 34, overtaken 7, reversed 4, superseded 3, retired 2, merged 2, obsolete 1, withdrawn 1; total 234.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -243,3 +243,5 @@ Counts: in force 178, amended 34, overtaken 7, reversed 4, superseded 3, retired
 | 230 | 2026-12-03 | **m106** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91), on Stan's approval of the layout of Mosiah 18:25: "And there was one day in every week that was … | in force | - |  |
 | 231 | 2026-12-03 | **m107** (atu-method) | Ruled (a) . m106's pair rule never joins two verbs that each carry an object, oblique or clausal complement: each names its own event, and a second event that results … | in force | - |  |
 | 232 | 2026-12-03 | **a73** (readers-bofm) | Ruled . Reverses a55 and the own-line half of a51 / wiki w4: "And it came to pass" is a temporal framer that belongs to the clause it frames. (1) Never a line of its own … | in force | - | amended a55; amended a51; amended w4 |
+| 233 | 2026-12-03 | **w61** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); atu-method asked whether any … | in force | - |  |
+| 234 | 2026-12-03 | **w62** (atu-nlp-wiki) | Origin: Stan's delegation ("Make the correct decisions on anything open on your side in light of that objective, record them, and proceed"); readers-bofm 5f0207b (aside … | in force | - |  |

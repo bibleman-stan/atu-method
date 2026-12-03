@@ -52,16 +52,16 @@ Stan: *"Make the correct decisions on anything open on your side (including m90)
 
 Your reason for 18:16 was "a happened, and resultant b happened": two events. 18:23 and 18:25 state no events. Each pair is the content of one command or one purpose: what they should do, what the day was for.
 **Options.**
-- (a) The guard applies to events that happened: indicative predicates such as 18:16 and 1 Ne 17:37. A pair inside a command, purpose or other unasserted content (under *should*, a *to*-infinitive, or a command's *that*-clause) joins under m106's size bound. 18:23 and 18:25 join; 18:16 and 1 Ne 17:37 still split.
+- (a) The guard applies to events that happened: indicative predicates such as 18:16 and 1 Ne 17:37. A pair that is the content of one command or one purpose (under *should*, a *to*-infinitive, or a command's *that*-clause) joins under m106's size bound. 18:23 and 18:25 join; 18:16 and 1 Ne 17:37 still split.
 - (b) Keep m107 as worded. 18:23 and 18:25 split, which reverses your 18:25 approval.
 
 **Recommendation:** (a). **Why:** it follows the reason you gave for 18:16, and it keeps both lines you approved. **Cons:**
 - It gives fewer splits than (b).
-- The asserted/unasserted line is `[ours]`. Its grounding goes to atu-nlp-wiki (Chafe-1994 p.118 speaks of separate new ideas, not of events).
+- The line is `[ours]`. atu-nlp-wiki w61 (c0feeb1) found no source that draws it. By newness (Chafe-1994 p.118, p.110), 18:16, 18:23 and 18:25 each hold two new ideas. Quirk §13.52 Note [a] treats every shared-subject pair as one clause. So the ruling rests on your ATU reading: 18:16 split, 18:25 joined.
 - It is a join rule, so it needs the two-lens audit before canon. Commands such as "repent and be baptized" would join too.
 **Part 2: a bare first verb, then a resulting event.** (Over-merge audit of readers-bofm 6a4dddc, 2026-12-03.) m107 blocks a join only when *both* verbs carry a complement. So "had been taken / and were cast into prison" (Hel 9:9) and "were pacified / and did humble themselves before the Lord" (1 Ne 15:20) still join, although each is your 18:16 shape: a happened, and resultant b happened. (a) The guard also blocks when only the second verb carries a complement. (b) Keep the both-verbs wording. **Recommendation:** (a), because it follows your stated reason, not the proxy I worded.
 **Part 3: a motion or posture verb with its own complement.** The exemption joins "stood before Alma / and pled for himself with much boldness" (Alma 1:11) and 13 more pairs where both verbs carry a complement. The exemption's own anchor, 1 Ne 8:5 "came and stood before me", joins without it, because "came" has no complement. Grammar treats the first verb as near-auxiliary only when it is bare or nearly so (2-evidence/motion-verb-coordination.md). (a) The exemption holds only when the motion verb has no complement of its own; otherwise the guard applies. (b) Keep the exemption unconditional, as ruled. **Recommendation:** (a): "stood before Alma" is its own event. The cost is that "did come unto me and partake of the fruit" (1 Ne 8:16), where the first verb is bare after *did*, splits as well.
-**All three parts** may resolve together under atu-nlp-wiki's w61 (in audit), whose grounded criterion is newness: a second verb that brings a new idea takes its own line (Chafe-1994 p.118). The recommendations above will be revisited when w61 is final.
+**w61 (final, c0feeb1):** no source separates any of the three parts. Newness counts every pair here as two new ideas, and under debate #17 intonation evidence cannot decide a line join. Each part is your reading to make; the recommendations above stand.
 
 ### m66 — [2026-04-18] Where to publish a paper on the visual morphology method? (readers-gnt-morph)
 Stan 2026-04-18 asked about "some SLA journal"; Claude suggested SBL, JOSS, TCL or a digital-humanities venue, METHOD.md first. No METHOD.md exists yet (readers-gnt-morph).
