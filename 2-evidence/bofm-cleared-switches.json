@@ -176,6 +176,10 @@
     "SEAM_LINE_END": {
       "value": "1",
       "cleared": "atu-method 2026-12-04: framework l.73/l.74 bar; three diffs read in full (final: 24 oral verses). Increment 17 = SEAM_LINE_END + final pins 1 Ne 5:6 (forced split had no 2.1-admissible seam) and 3 Ne 12:37 (parse fault, a61; pin comes off when the parse is fixed) + 1 Ne 13:34 hold lifted. 2 Ne 4:34 keeps \"/ or maketh flesh his arm\" under m107 (atu-method retracted its join request). 3 Ne 6:22 and Hel 14:29 subject cuts stay under SUBJECT_CUT_AWAITING_G4. LIVE increment 17 (readers-bofm 5a24b75, sw v385), verified by atu-method."
+    },
+    "SEAM_D3B_FRONT": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04: diff read in full (7 oral verses); ships with Mosiah 29:45 (conj-participle typing gap) and Alma 12:13 (parse fault, a61) held at published lines. Alma 9:26 joined pin rides along."
     }
   },
   "awaiting_atu_method_read": {
@@ -358,6 +362,16 @@
         "found": "2026-12-04 w96 audited (atu-nlp-wiki 8876928, fix-only 94073c3); framework l.100 list carried by atu-method",
         "verses": "1 Ne 4:17 (break before that; v4 layout = Stan m132), 2 Ne 10:15 published break joins unless size carries it (25 words), Alma 9:25, Hel 12:22, 1 Ne 4:36, 2 Ne 31:17, Hel 14:11 (JD_PURPOSE tags at cause/intent + that)",
         "status": "readers-bofm: report every reviewed-nonrestrictive candidate whose layout changes (published, Skousen, Stan line), check every JD_PURPOSE tag at these seams; atu-method reads before any flag. m41 / m92 hold."
+      },
+      "CONJ_PARTICIPLE_NOT_S_A": {
+        "found": "2026-12-04 readers-bofm trace of Mosiah 29:45 (38fcbcd): a subjectless participle clause hung as conj on a finite governor is typed S-b, so w60 never runs",
+        "verses": "35 units, 22 at a published break (conj-participle-gap-2026-12-04.md): Mosiah 29:45, 29:46, Alma 1:1, 8:1, 5:54, Enos 1:26, 1 Ne 15:11; Stan anchor Mosiah 18:4 must not change",
+        "status": "framework l.26 already makes it S-a; build behind flag, diff to atu-method (two-lens audit if over 50 lines)"
+      },
+      "TIME_NOUN_BEFORE_CUT": {
+        "found": "2026-12-04 readers-bofm postposed-time-adverb sweep",
+        "verses": "Hel 14:3, Hel 14:4, Jacob 4:4",
+        "status": "no framework line names it; question to atu-wiki (l.80 / l.79 kin?); no change until ruled"
       }
     }
   },
