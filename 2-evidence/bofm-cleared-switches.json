@@ -293,6 +293,11 @@
         "found": "2026-12-04 atu-nlp-wiki w88 audited (d300168)",
         "verses": "pronoun-head bar inside the clause wherever the relative does not end it (Alma 14:14, Hel 2:8); clause-final: w87 defining lean; sentential cue which thing / for which cause -> S-a (2 Ne 26:21 must-not match); other which + noun -> review (Mosiah 7:27 must not break); free relatives no seam after wh-word; this / these + relative -> review (Mosiah 8:4, Alma 13:16, Alma 26:30 required breaks, Moroni 9:11 joined, all reported as review); 1 Ne 1:20 MUST_NOT -> watch; Jacob 2:24 measured",
         "status": "Framework l.79 updated (this commit). Owed: readers-bofm folds it into the w85 / w87 design note (§7.3 to atu-method), builds behind a flag, fits the w87 lean against Skousen, two-lens audit."
+      },
+      "W91_NOT_BUILT": {
+        "found": "2026-12-04 atu-nlp-wiki w91 audited (8b79ed8)",
+        "verses": "participle-clause series of 3+: a line per member; floor-barred member joins its next neighbour (previous if last); anchors 1 Ne 2:16, Mosiah 18:4; calibration Mosiah 26:37, 3 Ne 2:3 (one-plus-two, both join directions reported); Hel 7:4 review",
+        "status": "Framework l.27-28, l.107 updated (this commit). Owed: witness re-run under the audited membership + join, then build behind a flag, Skousen, two-lens audit; the six SA-batch holds (Mosiah 3:5, 26:37, Alma 1:1, 7:23, 12:31, 3 Ne 2:3) are released or kept by this build."
       }
     }
   },
