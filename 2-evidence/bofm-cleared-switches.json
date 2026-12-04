@@ -174,7 +174,7 @@
       "SERIES_LAYOUT": {
         "found": "2026-12-04 read-ahead + Stan 1 Ne 2:10",
         "verses": "1 Ne 2:4, 2:11, 3:22, 3:24 gold/silver list; 2:10 trio",
-        "status": "SEAM_W84 in build"
+        "status": "W84 increment 2 (member + alike join-only) failed w85 hold-out (oral check 41%) and broke Stan's Mosiah 18:2 '/ and his resurrection'; alike parked for the w85 fit. Membership rebuilt as conjoin level (w84 design 2 in atu-nlp-wiki w89 batch, unaudited); waits on seam typing."
       },
       "TWO_RELATIVES_ON_ONE_NOUN": {
         "found": "2026-12-04 read-ahead",
@@ -204,7 +204,12 @@
       "OWNDEP_WEIGHT_RULED_ZERO": {
         "found": "2026-12-04 Stan 1 Ne 3:22 (readers-bofm trace)",
         "verses": "1 Ne 2:4, 2:11, 3:22, 3:24 gold/silver list (+1 on each member seam); reach ~744 verses",
-        "status": "RULED NOT SHIPPED: w75 (audited 2026-12-03) set the member-with-its-own-dependent weight to 0, held at 0 for the gold pilot; atu-method misread it at 2026-12-04T01:57 as 'do not ship the zero', so +1 stays live. Also the possessive 'our' counts as a dependent against framework l.39. Ship the zero and the l.39 count fix in the W84 combined build, measured as its own line, lenses."
+        "status": "BLOCKED 2026-12-04: (c) (owndep 0 + l.45 count) failed its two lenses (readers-bofm, seed 20261204): away-40 revert 17/40 by either lens, controls 0. The +1 was masking clause-level seams typed S-b (see CLAUSE_SEAM_TYPED_AS_MEMBER). (c) also breaks Stan's Mosiah 18:2 '/ and the redemption of the people' (both members with real of-phrase dependents): sent to atu-wiki as evidence on w75's zero. Order: seam typing first, then remeasure. The l.45 possessive-count fix alone is canonical and measured separately."
+      },
+      "CLAUSE_SEAM_TYPED_AS_MEMBER": {
+        "found": "2026-12-04 the (c) lens batch (readers-bofm, both lenses)",
+        "verses": "gapped: 2 Ne 12:3, 3 Ne 25:6, 2 Ne 8:3, Mosiah 2:9; m107 verb pairs: 3 Ne 11:19, Ether 11:13, Mosiah 18:34, Ether 11:16, Alma 8:31, 3 Ne 12:43; own-subject: 2 Ne 9:41, Alma 19:33; participle: Mosiah 29:45, Hel 16:4; 'and this because': Morm 5:15, Alma 59:12; two commands: 3 Ne 30:2",
+        "status": "Clause-level seams the engine types S-b (member) where the canon makes them S-a or m107. Fix via PART_CONJ (w86) + G4 + PAIR_BAR, then CONJ_CLAUSE F1-F4 and the m107 guard; then remeasure (c)."
       }
     }
   }
