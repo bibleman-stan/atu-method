@@ -80,7 +80,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
 
    The closure tests that are grammar also bar: pro-drop and verbless closure, gapping restoration, the backshift definitions, and deixis to the speech situation.
 
-   **(b) Backward containment** (`[ours]`) stays a guard (m86, m90). Its reach is a tuned number.
+   **(b) Backward containment** (`[ours]`) stays a guard (m86, m90). Its reach is a tuned number. **w75 demotes it to a weight** (atu-nlp-wiki w75, audited 2026-12-03: "the backward-containment guard becomes a weight"; a tendency, Lambrecht p.108, hedged; Givón-1995 p.329). The weight form is not built: the guard acts after layout, so the change needs a §7.3 design first (readers-bofm w75-group-b-2026-12-03.md). Until that ships, the guard runs as before, and this line is tracked as ruled-not-live (atu-method ledger, BC_GUARD_RULED_WEIGHT).
 
    **(c) Rulings that bar:**
    - A bare verb never splits from the auxiliary or modal it shares with the verbs before it (Mosiah 2:21 "may live and move and do"). **This is a bar by Stan's ruling m37 (c), not by grammar.** Moved here from (a) on 2026-12-03 under w65 (a): the label changed and the force did not. Keeping a bare verb with the verb before it across a coordinator is not a grammar dependency; atu-nlp-wiki's seam page lists "between coordinated members" under "Not grammar bars", and its matrix page now lists this as a ruled bar.

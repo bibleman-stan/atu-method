@@ -244,6 +244,16 @@
         "found": "2026-12-04 readers-bofm's G7 rebuild (frame complement bar misread 'pass' as governor)",
         "verses": "Mosiah 26:25 'then / shall they', Hel 13:2 'one / Samuel', Ether 15:29 '/ save it were Coriantumr', Alma 59:1 '/ after Moroni', Mosiah 4:1 (knock-on), 1 Ne 18:25 (silent)",
         "status": "Live lines acceptable but held only by the complement bar's misfire inside 'it came to pass that'; no correct bar covers them. Each needs its own bar (resumptive 'then' joins its clause; 'one Samuel' restrictive apposition by form; save/after clauses: is a break licensed?) before any change to the frame bar reaches them. Narrow G7 (fronted adverbial -> subject/verb only) leaves them held."
+      },
+      "BC_GUARD_RULED_WEIGHT": {
+        "found": "2026-12-04 atu-method's trace of default-on switches",
+        "verses": "SEAM_BC / SEAM_BC_REACH (default on): backward containment runs as a guard",
+        "status": "Ruled not live: atu-nlp-wiki w75 (audited 2026-12-03) demotes it to a weight; framework l.83 now says so (this commit). The weight form needs a §7.3 design (it acts after layout); the guard runs until it ships."
+      },
+      "A73_RUNS_AS_BAR": {
+        "found": "2026-12-04 atu-method's trace of default-on switches (readers-bofm engine-canon-conformance D3/D4, 2026-12-03)",
+        "verses": "SEAM_AICTP: 'And it came to pass' joins its clause unconditionally; the weighed form (-A73_PEN) runs only under SEAM_W57D",
+        "status": "Ruled not live: w66 (1) / framework l.88 make a73 a strong default, not a grammar bar. Owed: a probe confirming it still fires as a bar, then the measurement parked at Open-Work l.217 (how many frames two positive signs would split), then a §7.3 design for the default form outside W57D."
       }
     }
   },
@@ -270,6 +280,12 @@
     "SEAM_W48_NP / W48_MEMBER": "REJECTED - w78",
     "SEAM_GEN_MOVE": "REJECTED - w76",
     "SEAM_VCONJ": "REJECTED - class dropped (m109 measurement)",
-    "SEAM_W84 member / alike / c / cn": "PARKED - join-only alike to the w85 fit; member awaits the w84 narrowing (w89 batch); c / w90 after seam typing"
+    "SEAM_W84 member / alike / c / cn": "PARKED - join-only alike to the w85 fit; member awaits the w84 narrowing (w89 batch); c / w90 after seam typing",
+    "SEAM_A27 / SG / FORCE_CLOSE / GROUND_OLD / OLD_BARS / RETRY_OLD / BARE_OLD": "ROLLBACK - restore an older behaviour for A/B only (a72 (b) lifted a27; m105 retired S-g; m80, m99, m101 audits). Never ship.",
+    "SEAM_W47_COMMA": "REJECTED - m94 declined the comma cue; w47 withdrew it",
+    "SEAM_W59_STRICT / W59_OUTER": "MEASUREMENT ONLY - alternative readings of w59 (a), inert unless W57D is on",
+    "SEAM_W57D_R7FOLD": "BLOCKED - purpose detector (C5, m112) must clear gold; breaks Mosiah 18:25; inert unless W57D",
+    "SEAM_W84_COORD / W84_JOIN_ONLY": "PARKED - inert unless W84 'alike'; join-only failed the w85 hold-out",
+    "SEAM_M105_BARE": "BLOCKED - m117 (a) ruled; its own gate unmet (engine fixes for 2 Ne 4:12, Alma 9:31, Mosiah 2:30, 2 Ne 31:1, 1 Ne 13:19, 4 Ne 1:23; coverage gaps; Skousen column; Stan sees the lines). Overlap with shipped BARE_PRON to be probed by readers-bofm."
   }
 }
