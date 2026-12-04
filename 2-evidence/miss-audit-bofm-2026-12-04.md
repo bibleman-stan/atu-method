@@ -1,0 +1,41 @@
+# Why the BoFM engine misses lines Stan sees (miss audit, 2026-12-04)
+
+**Asked by Stan** (readers-bofm session, 2026-12-04, on 1 Ne 1:6): *"what is preventing you from seeing that (make sure the other projects are also auditing why you are missing what you do)"*.
+
+**Method.** Every line Stan has set or flagged was compared with the engine's shipped-default output, with no pins applied (readers-bofm `seam_sim.py`, edition-flags.json at increment 1). The sources were `ANCHORS_SPLIT`, `A19_JOINS`, Stan-traced `MUST_NOT` entries, `final-pins.json`, the overrides hand-set by Stan (`override_provenance.py`), Decision-Log verse rulings, and Stan's typed flags and dialog answers since 2026-12-01. Each miss was probed: its parse, seam type, weights and bars. Scripts and outputs are local in the session scratchpad (`miss_audit/`).
+
+**Result.** 14 of the 35 checked verses differ from Stan's line, through 16 mechanisms.
+
+## The classes
+
+| Class | Verses | What it is |
+|---|---|---|
+| **W: a weight takes or holds a break against canon** | 1 Ne 1:6, 1 Ne 1:8, Mosiah 18:23, Alma 12:15, 12:21, 32:17, 37:14, Mosiah 27:35 | List and series weights (m84, w48, D4) held a clause seam in 1 Ne 1:6, against l.81: "No weight … joins at a clause seam". a67's +1 appears in 5 wrong takes, "new referent" in 2. |
+| **R: a ruled rule missing from the scorer** | 1 Ne 1:6, 1:8, Alma 12:21, 1 Ne 19:10, Mosiah 2:26 | A conjunct with its own subject was not treated as a clause (now w83). The m108 pair rule was off and post-hoc only. D4 (ii) misses repeated "according to the words of X". S-f misses a copular resumption. |
+| **P: parse** | Mosiah 18:25 *gather*, 1 Ne 1:4 *that*, 1 Ne 1:5 *prayed* | Each misparse then fires a grammar bar. |
+| **C: canon declines a rule; Stan's line is a pin** | Mosiah 18:23, 18:25, 1 Ne 1:4, 1 Ne 19:10's relatives | Judgment cases (m114, m118 (c), l.66's undecided relatives), held by pins. |
+| **F: fixed by a pending flag** | 1 Ne 1:6 (CONJ_CLAUSE), 1:8 and Alma 12:21 (V2), Alma 32:24 (G1) | |
+| **A: audit scope** | all | No gate read unchanged output. **Stan's hand-set overrides are re-split by the engine**: 6 of the 9 comparable verses, live as of increment 1 (Alma 12:15 checked on bomreader.com). The anchor report's must-not check skipped inherited lines. |
+
+**1 Ne 1:6's cause, settled:** the a61-overlay parse is right. *quake* is a conjunct of the root *came*, beside *saw*, each with its own subject, and the list weights held that series of clauses (atu-nlp-wiki w83). **1 Ne 1:8's cause:** the m108 pair rule; the "surrounded" parse does not change that break.
+
+**Ruled weights and joins implemented outside the scorer** (read in code): `pair_join` (m106/m108) joins on the final line's shape. `r7_failures` (a21 interim purpose) also depends on line shape. `aictp_join` (a73) and `g1_join` run before the scorer. VETO_FRAME, insomuch_mark and move_gen_breaks are off. `bc_failures` (m90) after layout is legitimate, since l.70 makes it a guard.
+
+## Standing-output detectors (calibrated in-script; prototype counts, v5-published / shipped-default oral)
+
+| Detector | Calibration | Hits |
+|---|---|---|
+| W83 (a): two clauses with their own subjects on one line, neither embedded, no edge between (atu-nlp-wiki w83 spec), ranked by sentence punctuation | must find 1 Ne 1:6; must not find Mosiah 18:9 or "went and stood forth" | 201 lines (163 without the a73 frame). Needs the a61 overlay: on the raw parse, calibration fails. |
+| W83 (b): Skousen breaks at such a seam, we don't (evidence only) | 1 Ne 1:6 | 161 lines (130 without the frame) |
+| D2: a short pair (m108 V2 (2)) split across a line edge | finds 1 Ne 1:8; not Mosiah 18:16 or 18:9 | 263 verses (includes pseudo-coordination, which V2 (1) joins anyway) |
+| D3: lines over 25 words, and what holds them | 1 Ne 19:10 all-barred | 356 lines: 269 all-barred (187 by [undecided]), 86 with an allowed seam untaken |
+| D4: lines of 2 words or fewer | finds Mosiah 2:26 "And I," | 102, of which 101 are inherited from the input (42 "Amen.") |
+
+## What follows (atu-method's rulings, 2026-12-04)
+
+1. **Stan's hand-set lines are never re-split.** An override with Stan provenance is protected like a pin. The engine splits nothing inside it; that's a fix to ship in the next increment.
+2. **The anchor report checks every Stan-inventory verse on every run, inherited lines included.**
+3. **W83 (a), D2, D3 and D4 run as a review report on every increment.** They never change a line. Their hits are read for Stan and for the gold.
+4. **The lens passes read a seeded sample of unchanged lines** (operational memory, 2026-12-04).
+5. **Ruled weights live in the scorer, behind one shared predicate**, not as post-hoc joins (PAIR_SCORE rebuild, 2026-12-04).
+6. **The wiki's lesson:** every grounded rule states the construction its source speaks of, and the engine checks it has that construction in hand (w83).
