@@ -218,6 +218,11 @@
         "found": "2026-12-04 the (c) lens batch (readers-bofm, both lenses)",
         "verses": "gapped: 2 Ne 12:3, 3 Ne 25:6, 2 Ne 8:3, Mosiah 2:9; m107 verb pairs: 3 Ne 11:19, Ether 11:13, Mosiah 18:34, Ether 11:16, Alma 8:31, 3 Ne 12:43; own-subject: 2 Ne 9:41, Alma 19:33; participle: Mosiah 29:45, Hel 16:4; 'and this because': Morm 5:15, Alma 59:12; two commands: 3 Ne 30:2; held from the l.45 increment: Mosiah 25:21 (two absolutes joined), Hel 13:23 ('and this because' joined; silent 'For this cause' alone), 3 Ne 15:24 (verb pair, m107), Alma 18:37 (resumption after the parenthesis)",
         "status": "Clause-level seams the engine types S-b (member) where the canon makes them S-a or m107. Fix via PART_CONJ (w86) + G4 + PAIR_BAR, then CONJ_CLAUSE F1-F4 and the m107 guard; then remeasure (c)."
+      },
+      "SA_DEFAULT_NOT_LIVE": {
+        "found": "2026-12-04 atu-method, reading readers-bofm's PART_CONJ lens result (PART_CONJ assumes S-a is taken by default)",
+        "verses": "framework step 3 (l.94): at a licensed, guarded S-a seam the break is taken. SEAM_SA_DEFAULT (design 197edd3, approved 2026-12-03) is built but unshipped; with guards G1-G7 it moved oral 16 verses (Skousen 15/4), silent 587 (460/160) - readers-bofm 2-evidence/sa-guards-g2-g6-2026-12-03.md",
+        "status": "Canon not live since 2026-12-03. Next after G4_ANAC: SA_DEFAULT over+sent with G3, G4, G6, G7, BARE_PRON, M119, CONJ_CLAUSE (+SHARED_OBJ), G2 excluded while w88 is unaudited; PART_CONJ rides on it; one lens batch."
       }
     }
   }
