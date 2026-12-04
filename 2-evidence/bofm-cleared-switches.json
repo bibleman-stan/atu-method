@@ -334,6 +334,11 @@
         "found": "2026-12-04 w93 audited (atu-nlp-wiki 5e14c57); framework l.80, l.242, l.250 carried by atu-method",
         "verses": "1 Ne 4:17 and 4:36 (review first; then Stan as v4 reader chooses his three lines or Skousen two); restrictive-read published breaks wait for review: 2 Ne 29:8, Mosiah 19:25, Alma 7:3, Alma 46:21 x2, Alma 47:1, Alma 56:43, Alma 30:40; Mosiah 18:10 excepted (Stan line, m92)",
         "status": "readers-bofm: detector as review lister (report only), every candidate to a two-reader review on stripped text (m95); published lines kept (m41) 2026-12-04: two-reader review done (readers-bofm w93-review-2026-12-04.md): 35 candidates, agreed 30 (nonrestrictive 21, complement 8, restrictive 1), split 5. 1 Ne 4:17 and 4:36 nonrestrictive confirmed -> Stan v4 choice put to him (his three lines vs Skousen two). Splits: Alma 12:32 needs nothing (break = aside resumption); 1 Ne 11:7, 2 Ne 3:5, Jacob 3:9, Alma 30:49 published joined, wait on the wiki l.95/l.100 activation answer."
+      },
+      "D3_SCORE_INSIDE_FRAME": {
+        "found": "2026-12-04 Stan flag, Alma 1:2 (\"the AICTP frame is not complete until it says what came to pass\"); atu-method probe: seam typed S-d, score 2 = S-d rank 1 + new referent (D3 participant)",
+        "verses": "Alma 1:2 (introduced by increment 15, cleared by atu-method - missed); likely Alma 50:25, 57:6, 63:4, 49:28, Hel 11:24 (reach owed)",
+        "status": "framework l.104 bars a time/place D3 score at the frame-clause seam; participant/action not named. Question to atu-wiki (does the restriction cover every D3 kind). readers-bofm reach report owed; no layout change until the wiki answers."
       }
     }
   },
