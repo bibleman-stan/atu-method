@@ -283,6 +283,11 @@
         "found": "2026-12-04 atu-nlp-wiki w89 audited (2982be1, eleventh audit), decided under Stan's delegation",
         "verses": "met-before weight toward one line on whole-series nominal pairs / trios (nearness: same chapter, within five chapters, farther; association minimum 2; inside the by-book split); membership closed by a shared postmodifier (Mosiah 18:2); first member's determiner; Alma 43:44 must-not (any-member reading), Mosiah 22:12 to review",
         "status": "Owed: re-cut the inventory on the sign's definition; §7.3 design note to atu-method; build behind a flag; fit against Skousen inside the by-book split; two-lens audit; framework step 3 text at ship."
+      },
+      "STAN_LINE_GUARDED_BY_GATED_ASSERT": {
+        "found": "2026-12-04 atu-nlp-wiki (eleventh w90 audit), verified live by atu-method on bomreader.com/books/1nephi.html",
+        "verses": "1 Ne 2:10 live as duo + 1 (\"this valley, / firm and steadfast, / and immovable ...\") against Stan's w84 trio line; its join assert (seam_sim l.4911) runs only under W84_PARTS member, unshipped",
+        "status": "Owed: Stan-override pin for 2:10 as its own increment (live re-check by atu-method); must-join entry in the ungated anchor report; readers-bofm sweeps every Stan-line assert gated on an unshipped flag into the ungated report; W84 member is the real fix (w89 work)."
       }
     }
   },
