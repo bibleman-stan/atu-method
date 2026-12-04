@@ -1,6 +1,6 @@
 # Pending Decisions — atu-method
 
-Open decisions waiting on Stan; close one by ID. Ruled ones: [`Decision-Log.md`](Decision-Log.md). How this file works: [`4-process/decisions-convention.md`](4-process/decisions-convention.md). (next: **m127**)
+Open decisions waiting on Stan; close one by ID. Ruled ones: [`Decision-Log.md`](Decision-Log.md). How this file works: [`4-process/decisions-convention.md`](4-process/decisions-convention.md). (next: **m128**)
 
 ## Open
 
@@ -11,6 +11,10 @@ Your flag ("and praising their God." too short) is being fixed: "singing and pra
 ### m126 — [2026-12-04] Does a short fronted adverbial clause join its main clause? (readers-bofm)
 Your 1 Ne 1:14 flag ("and, because thou art merciful, /" also too short) is a class: 56 live lines of a fronted clause of five words or fewer on its own line ("as the Lord liveth,", "for if ye do,"). The wiki's answer (atu-nlp-wiki db3e3b9, audited): no source grounds a minimum size. Quirk §15.20 p.1072: "In initial position, all adverbial clauses … are separated by intonation … from their matrix clause"; Ford-1993 p.24: "All of the initial adverbial clauses ended in continuing intonation contours", at about four words on average. Joining a short one is a length preference, `[ours]`, at most a weight. And framework l.81 lets no weight join at a clause seam, so joining would take a new `[ours]` join-default from you.
 **Recommendation:** Keep the break; the 56 lines stay as they are. **Why:** Every source that reaches short fronted clauses has them closing their own unit, Skousen breaks 1:14 as we do, and a join here would be a new ungrounded rule, the kind you have asked to treat as suspect. **Cons:** It goes against your reading of 1:14 and 1:8's "too short"; if that reading is a standing preference, the alternative is an `[ours]` join-default for fronted clauses of at most N words, with N fitted to your lines.
+
+### m127 — [2026-12-04] 1 Ne 1:19: may an "and also" subject member start a line? (readers-bofm)
+You asked (readers-bofm dialog): *"on what basis does the current rule exist? is it legitimate? is an ellipsis (or whatever phenomenon going on here) acceptable"*. The line: "the things which he saw and heard, / and also the things which he read in the book, manifested plainly …". **Method side:** the bar is m40 (2026-12-01, `[ours]`, not grammar). m86 listed it among §2.1's bars. m93 (Claude, under your delegation) kept it a bar between two subject members on a 12-verse sample whose bad breaks were all short pairs ("the redemption / and the resurrection"), and framework l.32 then closed the w53 afterthought seam inside a subject. m40's first wording let a member stand when it **and** its partner each carry a clause, which is 1:19's shape. Only its added clause "never inside a subject" excluded it. So the bar's reach to heavy members rests on no source and on no heavy case in its own sample. The class: 18 subject members opened by *and also*, 12 now mid-line. a74 (one 29-word line) stands until you rule. The grammar question (what *and also* does here; whether it is ellipsis) is with atu-nlp-wiki.
+**Recommendation:** Pending the wiki's answer; I will set one here when it lands. **Why:** The method side shows the bar was never tested on heavy members, so the wiki's grounding decides it. **Cons:** a74's 29-word line stays live meanwhile.
 
 ### m66 — [2026-04-18] Where to publish a paper on the visual morphology method? (readers-gnt-morph)
 Stan 2026-04-18 asked about "some SLA journal"; Claude suggested SBL, JOSS, TCL or a digital-humanities venue, METHOD.md first. No METHOD.md exists yet (readers-gnt-morph).
