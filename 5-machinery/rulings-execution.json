@@ -3,36 +3,129 @@
   "from_id": 100,
   "older_rows_unclassified": "m1-m99 not yet classified (mostly other corpora; several say 'on the board'). Owed: classify them against the board and their repos.",
   "rulings": {
-    "m100": {"status": "done", "evidence": "framework §2 (rev 3); readers-bofm ffa5130"},
-    "m101": {"status": "owed", "tracker": "framework done; engine entry runs through the pair rules (m106 held off, Open-Work l.76; m107 shipped)"},
-    "m102": {"status": "done", "evidence": "readers-bofm 99e2917 (D4 register weight on pairs)"},
-    "m103": {"status": "owed", "tracker": "ledger A73_RUNS_AS_BAR (the weighed default form)"},
-    "m104": {"status": "owed", "tracker": "readers-bofm Open-Work l.172 (Alma 11:25 fronted object)"},
-    "m105": {"status": "owed", "tracker": "readers-bofm Open-Work l.182, l.186, l.196, l.254 (inverted order, S-c disjunct gap, inherited cuts)"},
-    "m106": {"status": "owed", "tracker": "readers-bofm Open-Work l.76 (passed the audit gate, held off)"},
-    "m107": {"status": "done", "evidence": "SEAM_PAIR_A67 default on; increment 9 a14de60"},
-    "m108": {"status": "done", "evidence": "V2 shipped as SEAM_PAIR_N / SEAM_PAIR_VARIANT (ledger switches)"},
-    "m109": {"status": "done", "evidence": "PPCHE acquired and measured: readers-bofm 2-evidence/m109-ppche-stanza-measurement-2026-12-03.md"},
-    "m110": {"status": "none", "evidence": "parser-training route stays closed"},
-    "m111": {"status": "done", "evidence": "held-out trial run: readers-bofm 2-evidence/m111-lever2-held-out-trial-2026-12-03.md"},
-    "m112": {"status": "owed", "tracker": "ledger LEVER2_C5_NOT_BUILT (found dropped 2026-12-04: no C5 question type in lever2_trial.py; purpose_eval.py measures Stanza's call, not C5)"},
-    "m113": {"status": "done", "evidence": "readers-bofm 2b7a325"},
-    "m114": {"status": "done", "evidence": "readers-bofm overrides.json / final pin; anchor_report 9a93e0d"},
-    "m115": {"status": "owed", "tracker": "ledger LEVER2_C2_NOT_APPLIED; readers-bofm Open-Work (f1f861d)"},
-    "m116": {"status": "owed", "tracker": "ledger W72_FORCED_SPLIT_NOT_BUILT (found dropped 2026-12-04: no boundary-strength build, commit or Open-Work entry)"},
-    "m117": {"status": "done", "evidence": "readers-bofm 1a1e3de"},
-    "m118": {"status": "done", "evidence": "readers-bofm 84e45c5"},
-    "m119": {"status": "done", "evidence": "SEAM_M119 shipped (increment 4, a5da2fe); WO_CLAUSE extension 4b914ea rides in the SA batch"},
-    "m120": {"status": "done", "evidence": "readers-bofm 84e45c5 (final-pins.json)"},
-    "m121": {"status": "done", "evidence": "readers-bofm 20adc96"},
-    "m122": {"status": "owed", "tracker": "readers-bofm Open-Work l.179 (W57D_PURPOSE_CEIL default 17; inert while W57D is blocked)"},
-    "m123": {"status": "done", "evidence": "SEAM_M123 shipped with M119"},
-    "m124": {"status": "done", "evidence": "readers-bofm 20adc96 (a36 retired)"},
-    "m125": {"status": "owed", "tracker": "ledger PAIR_SCORE_1NE_1_8"},
-    "m126": {"status": "none", "evidence": "no engine change"},
-    "m127": {"status": "done", "evidence": "SEAM_HEAVY_PAIR shipped, increment 4 a5da2fe"},
-    "m128": {"status": "owed", "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"},
-    "m129": {"status": "owed", "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"},
-    "m130": {"status": "owed", "tracker": "Stan's OK on the workflow edit, in the readers-bofm session (no retry in .github/workflows at readers-bofm HEAD, 2026-12-04)"}
+    "m100": {
+      "status": "done",
+      "evidence": "framework §2 (rev 3); readers-bofm ffa5130"
+    },
+    "m101": {
+      "status": "owed",
+      "tracker": "framework done; engine entry runs through the pair rules (m106 held off, Open-Work l.76; m107 shipped)"
+    },
+    "m102": {
+      "status": "done",
+      "evidence": "readers-bofm 99e2917 (D4 register weight on pairs)"
+    },
+    "m103": {
+      "status": "owed",
+      "tracker": "ledger A73_RUNS_AS_BAR (the weighed default form)"
+    },
+    "m104": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work l.172 (Alma 11:25 fronted object)"
+    },
+    "m105": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work l.182, l.186, l.196, l.254 (inverted order, S-c disjunct gap, inherited cuts)"
+    },
+    "m106": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work l.76 (passed the audit gate, held off)"
+    },
+    "m107": {
+      "status": "done",
+      "evidence": "SEAM_PAIR_A67 default on; increment 9 a14de60"
+    },
+    "m108": {
+      "status": "done",
+      "evidence": "V2 shipped as SEAM_PAIR_N / SEAM_PAIR_VARIANT (ledger switches)"
+    },
+    "m109": {
+      "status": "done",
+      "evidence": "PPCHE acquired and measured: readers-bofm 2-evidence/m109-ppche-stanza-measurement-2026-12-03.md"
+    },
+    "m110": {
+      "status": "none",
+      "evidence": "parser-training route stays closed"
+    },
+    "m111": {
+      "status": "done",
+      "evidence": "held-out trial run: readers-bofm 2-evidence/m111-lever2-held-out-trial-2026-12-03.md"
+    },
+    "m112": {
+      "status": "owed",
+      "tracker": "ledger LEVER2_C5_NOT_BUILT (found dropped 2026-12-04: no C5 question type in lever2_trial.py; purpose_eval.py measures Stanza's call, not C5)"
+    },
+    "m113": {
+      "status": "done",
+      "evidence": "readers-bofm 2b7a325"
+    },
+    "m114": {
+      "status": "done",
+      "evidence": "readers-bofm overrides.json / final pin; anchor_report 9a93e0d"
+    },
+    "m115": {
+      "status": "owed",
+      "tracker": "ledger LEVER2_C2_NOT_APPLIED; readers-bofm Open-Work (f1f861d)"
+    },
+    "m116": {
+      "status": "owed",
+      "tracker": "ledger W72_FORCED_SPLIT_NOT_BUILT (found dropped 2026-12-04: no boundary-strength build, commit or Open-Work entry)"
+    },
+    "m117": {
+      "status": "done",
+      "evidence": "readers-bofm 1a1e3de"
+    },
+    "m118": {
+      "status": "done",
+      "evidence": "readers-bofm 84e45c5"
+    },
+    "m119": {
+      "status": "done",
+      "evidence": "SEAM_M119 shipped (increment 4, a5da2fe); WO_CLAUSE extension 4b914ea rides in the SA batch"
+    },
+    "m120": {
+      "status": "done",
+      "evidence": "readers-bofm 84e45c5 (final-pins.json)"
+    },
+    "m121": {
+      "status": "done",
+      "evidence": "readers-bofm 20adc96"
+    },
+    "m122": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work l.179 (W57D_PURPOSE_CEIL default 17; inert while W57D is blocked)"
+    },
+    "m123": {
+      "status": "done",
+      "evidence": "SEAM_M123 shipped with M119"
+    },
+    "m124": {
+      "status": "done",
+      "evidence": "readers-bofm 20adc96 (a36 retired)"
+    },
+    "m125": {
+      "status": "owed",
+      "tracker": "ledger PAIR_SCORE_1NE_1_8"
+    },
+    "m126": {
+      "status": "none",
+      "evidence": "no engine change"
+    },
+    "m127": {
+      "status": "done",
+      "evidence": "SEAM_HEAVY_PAIR shipped, increment 4 a5da2fe"
+    },
+    "m128": {
+      "status": "owed",
+      "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
+    },
+    "m129": {
+      "status": "owed",
+      "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
+    },
+    "m130": {
+      "status": "done",
+      "evidence": "readers-bofm 1a1e866 (pages.yml: two retries, 30s / 60s); first run 47424409377 success, retry steps skipped"
+    }
   }
 }
