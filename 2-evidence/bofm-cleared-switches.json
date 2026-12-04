@@ -180,6 +180,10 @@
     "SEAM_D3B_FRONT": {
       "value": "1",
       "cleared": "atu-method 2026-12-04: diff read in full (7 oral verses); ships with Mosiah 29:45 (conj-participle typing gap) and Alma 12:13 (parse fault, a61) held at published lines. Alma 9:26 joined pin rides along. LIVE increment 18 (readers-bofm bc6f494, sw v387; 2nephi/jacob/3nephi/mormon/alma pages = HEAD; Alma 9:26 \"And not many days hence\" one line, verified 2026-12-04)."
+    },
+    "SEAM_CONJ_PART": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04: diff read in full (readers-bofm 40f6f2f, conj-part-diff-2026-12-04.md, 11 oral verses). Good: Mosiah 29:45 '/ being eighty and two years old' (releases its increment-18 hold), Mosiah 20:12 '/ having been wounded' (supplementive after its verb, l.25). Rejected, fix the detector (in-script must-not): Alma 22:19 '/ standing as though' (a perception verb's predicative complement, barred l.75, 1 Ne 11:24); 3 Ne 22:11 'O thou afflicted, /' (a form of address alone on a line, barred l.90; governor not finite); 2 Ne 15:19 'hasten' (a bare verb, not a participle); 3 Ne 28:6 'desired' (the relative's finite verb). Held at published lines (m41; l.26 sends a clause with a noun it could postmodify before it to w47 / review): 1 Ne 15:11, 2 Ne 31:13, Mosiah 15:9, Mosiah 27:25, Alma 36:22. Ship when the v5 diff is exactly Mosiah 29:45 and Mosiah 20:12."
     }
   },
   "awaiting_atu_method_read": {
@@ -372,6 +376,11 @@
         "found": "2026-12-04 readers-bofm postposed-time-adverb sweep",
         "verses": "Hel 14:3, Hel 14:4, Jacob 4:4",
         "status": "no framework line names it; question to atu-wiki (l.80 / l.79 kin?); no change until ruled"
+      },
+      "REVIEW_VERDICT_RUNS_AS_BAR": {
+        "found": "2026-12-04 SEAM_CONJ_PART diff (readers-bofm 40f6f2f)",
+        "verses": "1 Ne 15:11, 2 Ne 31:13, Mosiah 15:9, Mosiah 27:25, Alma 36:22 (held at published lines); also the [undecided] review seam in PASSIVE_AGENT_CUT",
+        "status": "the engine turns an '[undecided] ... review' verdict into a bar, so a published break joins; m41 keeps published lines for a review case and l.26 sends the noun-condition case to the a70 readers. Fix owed: a review verdict keeps the published line (or routes to the a70 readers), never bars. Holds stand in until then."
       }
     }
   },
