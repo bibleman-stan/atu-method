@@ -64,6 +64,9 @@ def check() -> list:
     gaps = unshipped(cleared, shipped_flags())
     waiting = json.loads(LEDGER.read_text(encoding="utf-8")).get("awaiting_atu_method_read", {}).get("verses", {})
     rows = [("WARN", f"BoFM verses held for atu-method's read: {', '.join(waiting)}")] if waiting else []
+    owed = json.loads(LEDGER.read_text(encoding="utf-8")).get("defect_classes_owed", {}).get("classes", {})
+    if owed:
+        rows.append(("WARN", f"BoFM defect classes found but not yet live-fixed ({len(owed)}): {', '.join(owed)}"))
     if not gaps:
         return rows + [("ok", f"all {len(cleared)} cleared BoFM switches are shipped")]
     names = ", ".join(n for n, *_ in gaps)

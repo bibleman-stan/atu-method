@@ -137,5 +137,70 @@
       "2026-12-04": "3 Ne 20:27, 3 Ne 21:6, Alma 31:30, Hel 8:11, Jacob 6:1, Alma 48:3 at their combined lines (atu-method read held7.txt)",
       "2026-12-04 increment 8": "2 Ne 9:15 live at INSOMUCH_MARK's lines (readers-bofm 2657a74)"
     }
+  },
+  "defect_classes_owed": {
+    "about": "Defect classes atu-method has found in the live text (read-ahead, Stan flags, detectors) and sent to readers-bofm. Each stays here until its fix is live and atu-method has re-read the verses on bomreader.com; loop_health warns while any remain. Added 2026-12-04 after 1 Ne 3:20 (in the morning's read-ahead) was flagged by Stan still live.",
+    "classes": {
+      "INV_COP": {
+        "found": "2026-12-04 read-ahead",
+        "verses": "1 Ne 2:1 'Blessed / art thou Lehi'",
+        "status": "built, not cleared: join only when the fronted predicate is the whole previous line; fix calibration"
+      },
+      "PAIR_UNDER_SHARED_MODIFIER": {
+        "found": "2026-12-04 read-ahead",
+        "verses": "1 Ne 3:20 'by the Spirit / and power of God' (Stan flagged)",
+        "status": "SEAM_PAIR_BAR built, off: measure, lenses"
+      },
+      "PASSIVE_AGENT_CUT": {
+        "found": "2026-12-04 Stan via wiki",
+        "verses": "1 Ne 3:20 'delivered unto them / by the Spirit'",
+        "status": "trace which rule made the break (w37 (5): sub-clausal break needs a motivation)"
+      },
+      "INDIRECT_SPEECH_CUT": {
+        "found": "2026-12-04 read-ahead",
+        "verses": "1 Ne 3:5 'saying / it is a hard thing which I have required of them'",
+        "status": "class to measure: indirect speech (reporter's pronoun) cut from its frame, l.61 / l.219"
+      },
+      "COMPLEMENTIZER_ON_QUOTE_LINE": {
+        "found": "2026-12-04 read-ahead",
+        "verses": "1 Ne 3:15 'said unto them / that: As the Lord liveth'",
+        "status": "class to measure: BoFM keeps citing 'that' on the frame line (l.223, a33)"
+      },
+      "PLACE_PHRASE_AFTER_PASSIVE": {
+        "found": "2026-12-04 read-ahead",
+        "verses": "1 Ne 3:24 'engraven / upon the plates of brass' (3:12 keeps it whole)",
+        "status": "not reached by PREP_LIST; is engrave's place phrase required? to the wiki if not decidable by Quirk §10.9"
+      },
+      "SERIES_LAYOUT": {
+        "found": "2026-12-04 read-ahead + Stan 1 Ne 2:10",
+        "verses": "1 Ne 2:4, 2:11, 3:22, 3:24 gold/silver list; 2:10 trio",
+        "status": "SEAM_W84 in build"
+      },
+      "TWO_RELATIVES_ON_ONE_NOUN": {
+        "found": "2026-12-04 read-ahead",
+        "verses": "1 Ne 2:13 'the Jews / who were at Jerusalem, / who sought'; 3:20",
+        "status": "W84 part 3; second relative to review; w87 with Stan"
+      },
+      "CLAUSE_SEAM_HELD": {
+        "found": "2026-12-04 read-ahead",
+        "verses": "1 Ne 3:28 '...with my father; and also was Lemuel,'",
+        "status": "CONJ_CLAUSE F1-F4 rebuild"
+      },
+      "PART_CONJ_AND_ANACOLUTHON": {
+        "found": "2026-12-04 Stan 1 Ne 2:16 + outlier scan",
+        "verses": "1 Ne 2:16; Alma 18:16, 15:18, 62:19, 58:25, Mosiah 7:21, Alma 43:30, 56:51",
+        "status": "SEAM_PART_CONJ (w86) + G4 anacoluthon: next lens batch"
+      },
+      "PAIR_SCORE_1NE_1_8": {
+        "found": "2026-12-04 Stan",
+        "verses": "1 Ne 1:8 'singing / and praising'",
+        "status": "PAIR_SCORE rebuild (a)-(i), never at S-a"
+      },
+      "LINE_END_CONJUNCT": {
+        "found": "2026-12-04 outlier scan",
+        "verses": "2 Ne 10:2 'nevertheless,' line-end; Hel 8:24 'therefore in this'",
+        "status": "bar_gate + input pass"
+      }
+    }
   }
 }
