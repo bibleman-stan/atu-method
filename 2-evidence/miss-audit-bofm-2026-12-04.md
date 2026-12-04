@@ -54,3 +54,9 @@ Read from bomreader.com's live 1nephi.html (line spans parsed from the raw HTML)
 | 2:13 "like unto the Jews / who were at Jerusalem, / who sought …" | l.66 defining relative | defining relative on a common noun split under the span |
 | 2:16 "…mysteries of God, wherefore, I did cry unto the Lord;" ; 3:28 "…with my father; and also was Lemuel, for he hearkened …" (25 words) | l.81, w83 | clause seams held on one line (the M119 / CONJ_CLAUSE switches not yet shipped) |
 | The gold / silver / precious-things list: 2:4 split before the last member, 2:11 whole, 3:22 and 3:24 one member per line | §2 step 3 series rules (m84, w48, D4) | the same series laid out four ways: a consistency check is owed |
+
+## Read-ahead, live 1 Ne 1 (atu-method, 2026-12-04)
+
+- **Text integrity:** the original-wording view of 1 Ne 1:17 reads "I make **a** abridgment" where the source has "an abridgment". A swap span that covers only the noun leaves the article outside it, adjusted to the modern word. Scan of books/*.html (calibrated: must find 1 Ne 1:17; a span carrying its own article not flagged): "a account", "a ensign", "a exceeding", "a abomination", "a abridgment" across 1 Nephi, 2 Nephi, Jacob, Words of Mormon, Alma, Helaman and Ether. The fix: the swap carries the article; the integrity check compares the original view word for word.
+- **1:13** "that it should be destroyed, / and the inhabitants thereof; many should perish by the sword,": a member cut from its head and fused with a new clause.
+- **1:16** "which he prophesied / and spake unto his children, of which …": a pair split inside a relative, with a second relative stacked onto the member line.
