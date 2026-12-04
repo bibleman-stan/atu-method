@@ -381,6 +381,14 @@
     "SEAM_G4_OWN": "OWED with G4 - G4 reads the subject's own subtree (readers-bofm fef319e; fixes 2 Ne 10:20, Mormon 1:6); G4 + OWN re-lens before any set"
   },
   "on_wiki_audit_pass": {
-    "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
+    "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
+    "w96": [
+      "framework l.100 / l.80: a that-clause read nonrestrictive in w93 review takes the describing relative's activation (clause default); no change before review (m41), no Stan break removed (m92); the five split cases stay a reading call (atu-nlp-wiki a5cc83b)",
+      "readers-bofm: apply to the review-settled nonrestrictive set (w93-review-2026-12-04.md, 21 agreed incl. 1 Ne 4:17 / 4:36) as a diff for atu-method's read"
+    ],
+    "w97": [
+      "framework l.104: widen \"A discontinuity of time scores ...\" to every D3 point (a)-(c): scored at the break that opens its clause (before a fronted frame), never between frame and clause; a point whose site is barred or joined (a73) lapses, never moves (atu-nlp-wiki f2ca08d)",
+      "readers-bofm: reach report on the calibrated frame-edge set before the flag; Alma 1:2, 57:6, 63:4 expected"
+    ]
   }
 }
