@@ -319,6 +319,9 @@
     "w88": [
       "framework l.79: the pronoun-head bar holds 'inside its clause, wherever the relative does not end it (before the verb, or before an extraposed subject)' (Croft via Scheppers p.29; anchors Alma 14:14, Helaman 2:8; atu-nlp-wiki 2e4488c)",
       "readers-bofm MUST_NOT ('1nephi', (1, 20), 'whom he hath chosen', None) moves to the watch list: a clause-final lean case under w87 (19 words through 'those'; Skousen breaks, p.8)"
+    ],
+    "w90": [
+      "readers-bofm MUST_NOT gains Mosiah 18:28 'and to those priests that stood in need' (now held only by the w59 (a) assert under SEAM_W57D) and Ether 6:11 'and forty and four days' (atu-nlp-wiki, 2026-12-04)"
     ]
   }
 }
