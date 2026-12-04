@@ -213,7 +213,7 @@
       "PART_CONJ_AND_ANACOLUTHON": {
         "found": "2026-12-04 Stan 1 Ne 2:16 + outlier scan",
         "verses": "1 Ne 2:16; Alma 18:16, 15:18, 62:19, 58:25, Mosiah 7:21, Alma 43:30, 56:51",
-        "status": "SEAM_PART_CONJ (w86) + G4 anacoluthon: next lens batch UPDATE 2026-12-04: the anacoluthon half (G4_ANAC) cleared for increment 12; PART_CONJ held for SA_DEFAULT."
+        "status": "SEAM_PART_CONJ (w86) + G4 anacoluthon: next lens batch UPDATE 2026-12-04: the anacoluthon half (G4_ANAC) cleared for increment 12; PART_CONJ held for SA_DEFAULT. Anacoluthon half LIVE (increment 12, 5cf0989; Alma 18:16, 62:19 re-read on the site); PART_CONJ (1 Ne 2:16) still owed."
       },
       "PAIR_SCORE_1NE_1_8": {
         "found": "2026-12-04 Stan",
