@@ -338,6 +338,11 @@
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
     "w90": [
       "readers-bofm MUST_NOT gains Mosiah 18:28 'and to those priests that stood in need' (now held only by the w59 (a) assert under SEAM_W57D) and Ether 6:11 'and forty and four days' (atu-nlp-wiki, 2026-12-04)"
+    ],
+    "w93": [
+      "framework l.80: the noun-complement-clause bar is restrictive-only; this / these + abstract head + that-clause is nonrestrictive apposition (S-c, Quirk §17.26 p.1260, §17.68 p.1303); the / a / any / no + head stays barred; other heads to review (atu-nlp-wiki a9ecfec)",
+      "atu-method rules a21 scope: an appositive that-clause inside an adverbial (\"for this cause, that ...\") is not the purpose adverbial, so a21 does not reach it",
+      "readers-bofm builds behind a flag after its witness report (every this/these + noun + appositive that-clause, published + Skousen + Stan lines); 1 Ne 4:17 anchor (Stan's three-line reading vs Skousen's two: activation chooses; Stan's binds under m92 if he adopts it)"
     ]
   }
 }
