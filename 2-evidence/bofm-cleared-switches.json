@@ -168,6 +168,10 @@
     "SEAM_WO_CLAUSE": {
       "value": "1",
       "cleared": "atu-method 2026-12-04: increment 15 read line by line (readers-bofm 89a6ef6), ten holds; silent unseen lens 3/40 added-break reverts (bar traces owed)"
+    },
+    "SEAM_V2_SHARED": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04: reach read in full (6 oral joins, all short bare / single-subordinator pairs: Mosiah 28:6, Alma 14:14, Alma 19:29, Alma 22:23, Alma 32:38, 3 Ne 18:29; silent 2 not published). m108 V2 as ruled; fixes Alma 19:5 once CONJ_CLAUSE ships."
     }
   },
   "awaiting_atu_method_read": {
