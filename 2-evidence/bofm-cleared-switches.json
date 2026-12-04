@@ -398,7 +398,7 @@
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
     "w97": [
-      "framework l.104: widen \"A discontinuity of time scores ...\" to every D3 point (a)-(c): scored at the break that opens its clause (before a fronted frame), never between frame and clause; a point whose site is barred or joined (a73) lapses, never moves (atu-nlp-wiki f2ca08d) | first audit failed, fixed 1774657 (re-grounded Levinsohn 2.1/2.2/2.7): after AICTP the before-frame break falls after the formula, which a73 bars, so the point scores nothing there and never moves. Reach report needs a Stan-line column.",
+      "framework l.104: widen \"A discontinuity of time scores ...\" to every D3 point (a)-(c): scored at the break that opens its clause (before a fronted frame), never between frame and clause; a point whose site is barred or joined (a73) lapses, never moves (atu-nlp-wiki f2ca08d) | first audit failed, fixed 1774657 (re-grounded Levinsohn 2.1/2.2/2.7): after AICTP, formula and circumstance are one frame (w98 (f)); the break after the formula lies inside it, a73 (a strong default, not a grammar bar, l.89) keeps it closed and a D3 point does not activate it under m43 (ours); no D3 point moves to the frame-clause seam. Fourth audit failed (Levinsohn scope), fixed e72c897, fifth audit running. Reach report needs a Stan-line column.",
       "readers-bofm: reach report on the calibrated frame-edge set before the flag; Alma 1:2, 57:6, 63:4 expected"
     ]
   }
