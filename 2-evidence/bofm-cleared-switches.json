@@ -124,12 +124,16 @@
     "SEAM_COMPOUND_SUB": {
       "value": "1",
       "cleared": "2026-12-04T03:43 batch 5, repaired, with holds"
+    },
+    "SEAM_SPEECH_ADJ": {
+      "value": "1",
+      "cleared": "2026-12-04 rev 2 (4d3e69e): oral 12 verses read by atu-method; holds Mosiah 15:6 (a61), silent Alma 45:9, Hel 8:10 (knock-on clause-seam joins)"
     }
   },
   "awaiting_atu_method_read": {
     "about": "Verses readers-bofm holds at shipped lines until atu-method reads them. Each is ruled and leaves this list; loop_health warns while any remain.",
     "verses": {
-      "2 Ne 9:15": "ruled 2026-12-04: ship INSOMUCH_MARK's lines ('unto life, / insomuch as they have become immortal,'); held until COMPOUND_SUB stops dropping the break when MARK has moved the word (class fix)"
+      "2 Ne 9:15": "ruled; ships with COMPOUND_SUB's class fix 8b82cb9 (cleared 2026-12-04) in increment 8 - remove when live"
     },
     "released": {
       "2026-12-04": "3 Ne 20:27, 3 Ne 21:6, Alma 31:30, Hel 8:11, Jacob 6:1, Alma 48:3 at their combined lines (atu-method read held7.txt)"
