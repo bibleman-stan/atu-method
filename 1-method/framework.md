@@ -98,6 +98,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
    - the whole-turn form of address (m33, m65);
    - a §2.2 parallel subordinator-stack;
    - a break before a describing or released relative clause with its own finite verb, a clause boundary under the licence before this rewrite (Alma 10:19 "well did Mosiah say, / who was our last king").
+   - a break before a nonrestrictive appositive *that*-clause with its own finite verb, once review reads it nonrestrictive (w93), where it comes after its main clause's verb (atu-nlp-wiki w96, audited 8876928 / 94073c3; 1 Ne 4:17). Fronted before its main clause (*for this cause, that …*: 2 Ne 10:15, Alma 9:25, Helaman 12:22) the default is withheld: the S-c seam between the noun and *that*, and the S-d seam after the frame, keep the below-the-clause activation, since w54's frame join-default is time and place only (Croft via Scheppers p.29, carried from relatives, `[ours]`; it withholds a default and makes no bar or join). a21 reaches neither (l.250). A restrictive appositive clause stays under step 2's bar.
 
    Where a line qualifies as S-a, S-a's default governs, whatever lower seam it also is.
    - **Motivations** (seam.md):
