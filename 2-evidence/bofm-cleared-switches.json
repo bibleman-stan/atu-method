@@ -278,6 +278,11 @@
         "found": "2026-12-04 same sweep",
         "verses": "m116 / w72 (a): a forced split (a line past the outer bound with no named keep-reason) goes at the licensed, guarded seam with the highest boundary strength (node count, function words attached); balance breaks only a near-tie. Anchor: Ether 1:43 must reach '/ upon' (Skousen)",
         "status": "Ruled 2026-12-03, never built: no commit, flag or Open-Work entry in readers-bofm. Owed: §7.3 design to atu-method, build behind a flag, simulate on anchors + whole book with the Skousen column, two-lens audit, then the framework §2 size edit."
+      },
+      "W89_MET_BEFORE_NOT_BUILT": {
+        "found": "2026-12-04 atu-nlp-wiki w89 audited (2982be1, eleventh audit), decided under Stan's delegation",
+        "verses": "met-before weight toward one line on whole-series nominal pairs / trios (nearness: same chapter, within five chapters, farther; association minimum 2; inside the by-book split); membership closed by a shared postmodifier (Mosiah 18:2); first member's determiner; Alma 43:44 must-not (any-member reading), Mosiah 22:12 to review",
+        "status": "Owed: re-cut the inventory on the sign's definition; §7.3 design note to atu-method; build behind a flag; fit against Skousen inside the by-book split; two-lens audit; framework step 3 text at ship."
       }
     }
   },
@@ -317,8 +322,9 @@
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
     "w88": [
-      "framework l.79: the pronoun-head bar holds 'inside its clause, wherever the relative does not end it (before the verb, or before an extraposed subject)' (Croft via Scheppers p.29; anchors Alma 14:14, Helaman 2:8; atu-nlp-wiki 2e4488c)",
-      "readers-bofm MUST_NOT ('1nephi', (1, 20), 'whom he hath chosen', None) moves to the watch list: a clause-final lean case under w87 (19 words through 'those'; Skousen breaks, p.8)"
+      "framework l.79: the bar holds for EVERY relative clause (our reading of w87) 'inside its clause, wherever the relative does not end it (before the verb, or before an extraposed subject)' (Croft via Scheppers p.29; anchors Alma 14:14, Helaman 2:8; atu-nlp-wiki 2e4488c, 6d01730)",
+      "readers-bofm MUST_NOT ('1nephi', (1, 20), 'whom he hath chosen', None) moves to the watch list: a clause-final lean case under w87 (19 words through 'those'; Skousen breaks, p.8)",
+      "readers-bofm: the four this / these anchors (Mosiah 8:4, Alma 13:16, Alma 26:30, Moroni 9:11) become class checks reported as sent to review, not barred; the first three also count as required breaks (v4 breaks them) - not MUST_NOT entries (atu-nlp-wiki 6d01730)"
     ],
     "w90": [
       "readers-bofm MUST_NOT gains Mosiah 18:28 'and to those priests that stood in need' (now held only by the w59 (a) assert under SEAM_W57D) and Ether 6:11 'and forty and four days' (atu-nlp-wiki, 2026-12-04)"
