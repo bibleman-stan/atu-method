@@ -175,7 +175,7 @@
     },
     "SEAM_LINE_END": {
       "value": "1",
-      "cleared": "atu-method 2026-12-04: framework l.73/l.74 bar; three diffs read in full (final: 24 oral verses). Increment 17 = SEAM_LINE_END + final pins 1 Ne 5:6 (forced split had no 2.1-admissible seam) and 3 Ne 12:37 (parse fault, a61; pin comes off when the parse is fixed) + 1 Ne 13:34 hold lifted. 2 Ne 4:34 keeps \"/ or maketh flesh his arm\" under m107 (atu-method retracted its join request). 3 Ne 6:22 and Hel 14:29 subject cuts stay under SUBJECT_CUT_AWAITING_G4."
+      "cleared": "atu-method 2026-12-04: framework l.73/l.74 bar; three diffs read in full (final: 24 oral verses). Increment 17 = SEAM_LINE_END + final pins 1 Ne 5:6 (forced split had no 2.1-admissible seam) and 3 Ne 12:37 (parse fault, a61; pin comes off when the parse is fixed) + 1 Ne 13:34 hold lifted. 2 Ne 4:34 keeps \"/ or maketh flesh his arm\" under m107 (atu-method retracted its join request). 3 Ne 6:22 and Hel 14:29 subject cuts stay under SUBJECT_CUT_AWAITING_G4. LIVE increment 17 (readers-bofm 5a24b75, sw v385), verified by atu-method."
     }
   },
   "awaiting_atu_method_read": {
@@ -342,7 +342,7 @@
       "D3_SCORE_INSIDE_FRAME": {
         "found": "2026-12-04 Stan flag, Alma 1:2 (\"the AICTP frame is not complete until it says what came to pass\"); atu-method probe: seam typed S-d, score 2 = S-d rank 1 + new referent (D3 participant)",
         "verses": "Alma 1:2 (introduced by increment 15, cleared by atu-method - missed); likely Alma 50:25, 57:6, 63:4, 49:28, Hel 11:24 (reach owed)",
-        "status": "framework l.104 bars a time/place D3 score at the frame-clause seam; participant/action not named. Question to atu-wiki (does the restriction cover every D3 kind). readers-bofm reach report owed; no layout change until the wiki answers. 2026-12-04 reach (readers-bofm d3-frame-edge-breaks-2026-12-04.md): 46 D3-decisive of 1081 (detector misfires: 2 Ne 30:18 subject|verb, 2 Ne 9:33, 3 Ne 28:1; clause frames out of scope). Canon violation now, no wiki needed: D3b scores trailing time phrases/clauses (Jacob 6:7, 3 Ne 28:1) contrary to l.104 - fix + diff owed. inc15 D3-decisive: Alma 1:2, 57:6, 63:4, 2 Ne 25:14; Alma 50:25, Hel 11:24, Mormon 1:8, 2:2, 4:1, Ether 13:18, 2 Ne 4:13 are size-forced."
+        "status": "framework l.104 bars a time/place D3 score at the frame-clause seam; participant/action not named. Question to atu-wiki (does the restriction cover every D3 kind). readers-bofm reach report owed; no layout change until the wiki answers. 2026-12-04 reach (readers-bofm d3-frame-edge-breaks-2026-12-04.md): 46 D3-decisive of 1081 (detector misfires: 2 Ne 30:18 subject|verb, 2 Ne 9:33, 3 Ne 28:1; clause frames out of scope). Canon violation now, no wiki needed: D3b scores trailing time phrases/clauses (Jacob 6:7, 3 Ne 28:1) contrary to l.104 - fix + diff owed. inc15 D3-decisive: Alma 1:2, 57:6, 63:4, 2 Ne 25:14; Alma 50:25, Hel 11:24, Mormon 1:8, 2:2, 4:1, Ether 13:18, 2 Ne 4:13 are size-forced. Note: increment 15 validator gate flagged exactly Alma 1:2, 57:6, 63:4, Hel 11:24 (+2 Ne 4:12) under validate_frame_predication_merges; re-baselined on atu-method clearance - the old validator was right on Stan's class."
       }
     }
   },
