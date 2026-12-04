@@ -232,7 +232,7 @@
       "OWNDEP_WEIGHT_RULED_ZERO": {
         "found": "2026-12-04 Stan 1 Ne 3:22 (readers-bofm trace)",
         "verses": "1 Ne 2:4, 2:11, 3:22, 3:24 gold/silver list (+1 on each member seam); reach ~744 verses",
-        "status": "BLOCKED 2026-12-04: (c) (owndep 0 + l.45 count) failed its two lenses (readers-bofm, seed 20261204): away-40 revert 17/40 by either lens (over-merge lens 16, atomicity lens 14), controls 0. The +1 was masking clause-level seams typed S-b (see CLAUSE_SEAM_TYPED_AS_MEMBER). (c) also breaks Stan's Mosiah 18:2 '/ and the redemption of the people' (both members with real of-phrase dependents): sent to atu-wiki as evidence on w75's zero. Order: seam typing first, then remeasure. The l.45 possessive-count fix alone is canonical and measured separately. UPDATE: atu-nlp-wiki w90 (2ba0b04, unaudited) replaces w75's 0 with a weight rising with coordination length (0 at the short end), sized under w85 after seam typing is fixed; anchors Mosiah 18:2 break, 1 Ne 2:10 join, 1 Ne 3:22. 1 Ne 3:22 itself is fixed by the l.45 count alone."
+        "status": "BLOCKED 2026-12-04: (c) (owndep 0 + l.45 count) failed its two lenses (readers-bofm, seed 20261204): away-40 revert 17/40 by either lens (over-merge lens 16, atomicity lens 14), controls 0. The +1 was masking clause-level seams typed S-b (see CLAUSE_SEAM_TYPED_AS_MEMBER). (c) also breaks Stan's Mosiah 18:2 '/ and the redemption of the people' (both members with real of-phrase dependents): sent to atu-wiki as evidence on w75's zero. Order: seam typing first, then remeasure. The l.45 possessive-count fix alone is canonical and measured separately. UPDATE: atu-nlp-wiki w90 (2ba0b04, unaudited) replaces w75's 0 with a weight rising with coordination length (0 at the short end), sized under w85 after seam typing is fixed; anchors Mosiah 18:2 break, 1 Ne 2:10 join, 1 Ne 3:22. 1 Ne 3:22 itself is fixed by the l.45 count alone. Superseded 2026-12-04 by W90_NOT_BUILT (w90 audited)."
       },
       "CLAUSE_SEAM_TYPED_AS_MEMBER": {
         "found": "2026-12-04 the (c) lens batch (readers-bofm, both lenses)",
@@ -298,6 +298,11 @@
         "found": "2026-12-04 atu-nlp-wiki w91 audited (8b79ed8)",
         "verses": "participle-clause series of 3+: a line per member; floor-barred member joins its next neighbour (previous if last); anchors 1 Ne 2:16, Mosiah 18:4; calibration Mosiah 26:37, 3 Ne 2:3 (one-plus-two, both join directions reported); Hel 7:4 review",
         "status": "Framework l.27-28, l.107 updated (this commit). Owed: witness re-run under the audited membership + join, then build behind a flag, Skousen, two-lens audit; the six SA-batch holds (Mosiah 3:5, 26:37, Alma 1:1, 7:23, 12:31, 3 Ne 2:3) are released or kept by this build."
+      },
+      "W90_NOT_BUILT": {
+        "found": "2026-12-04 atu-nlp-wiki w90 audited (f1c5c2f, thirteenth audit)",
+        "verses": "own-dependent weight: nominal series only, both flanking members conjoins of one series by function each with its own dependent (framework §2 count), 0 below 9 words of coordination, and-numerals excluded, sized against Skousen under w85; must-nots Mosiah 18:28 \"and to those priests that stood in need\", Ether 6:11 \"and forty and four days\"; anchor Mosiah 18:2 break before \"and the redemption of the people\" (oral)",
+        "status": "Owed: seam typing + membership by function first (the live +1 narrows to this weight), inventory re-cut by both members with w89 overlap, build behind a flag, anchor_report, two-lens audit, framework step 3 text at ship. Replaces OWNDEP_WEIGHT_RULED_ZERO."
       }
     }
   },
@@ -336,9 +341,6 @@
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
-    "w90": [
-      "readers-bofm MUST_NOT gains Mosiah 18:28 'and to those priests that stood in need' (now held only by the w59 (a) assert under SEAM_W57D) and Ether 6:11 'and forty and four days' (atu-nlp-wiki, 2026-12-04)"
-    ],
     "w93": [
       "framework l.80: the noun-complement-clause bar is restrictive-only; this / these + abstract head + that-clause is nonrestrictive apposition (S-c, Quirk §17.26 p.1260, §17.68 p.1303); the / a / any / no + head stays barred; other heads to review (atu-nlp-wiki a9ecfec)",
       "atu-method rules a21 scope: an appositive that-clause inside an adverbial (\"for this cause, that ...\") is not the purpose adverbial, so a21 does not reach it",
