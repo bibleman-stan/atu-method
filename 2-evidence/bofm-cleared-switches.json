@@ -443,6 +443,10 @@
     "w99": [
       "framework l.79 / l.80: carry w99 (atu-nlp-wiki d8d9f6f, unaudited): a measure is never cut from the before/after phrase or clause it measures (Jacob 4:4, barred); a before/after phrase or clause defining a time noun takes l.80's defining-relative treatment by position (Hel 14:3 inside its clause, barred; Hel 14:4 clause-final, w87 (b)'s length-weighted clause-final seam with the defining lean toward a join - not S-c, which l.32 gives a relative only when it describes); a describing one goes to review; since/until not ruled; measure = a quantity of time units, or soon / long / shortly modifying before / after (Quirk p.713); reaches Alma 61:1 'soon / after', must-not 3 Ne 19:2 'immediately, / before' (adverb with the verb). First audit failed, fixes a87558b; second audit running",
       "readers-bofm: reach report before the flag (m41, m92); Skousen joins all three, none a Stan line"
+    ],
+    "w102": [
+      "framework l.161 / l.172 / l.181 / l.185 / l.190 / l.194: carry w102 (Stan 2026-12-04 asked whether 'no length limits' contradicts the limits applied; atu-method sent A: outer bound vs 'length alone never reaches a seam below the clause' (w37 (5) scope); B: w98's frame join 'no ceiling' vs the outer bound as last ceiling (Hel 11:24, 44 words); C: w57 (d) wording). Grounding: Marschall L2, Breen-2011, Watson & Gibson via Breen. Delegated ruling, unaudited",
+      "readers-bofm: whatever reach the ruling changes (forced below-clause splits: Alma 7:5, Ether 14:21; AICTP frame joins past the bound: Hel 11:24)"
     ]
   }
 }
