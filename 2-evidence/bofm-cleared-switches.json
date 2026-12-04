@@ -152,6 +152,10 @@
     "SEAM_G4_ANAC": {
       "value": "1",
       "cleared": "atu-method 2026-12-04, read in full (readers-bofm 2-evidence/g4-anac-2026-12-04.md; # audit-skippable: 7 oral / 5 silent verses, every line read; first build two-lens checked, its 5 reverts are in-script must-nots). Anacoluthon resumption (S-f) and the absolute participle (w66 (2)): Alma 18:16, 1 Ne 7:8, Alma 62:19, Jacob 1:10, 2 Ne 31:9, Mosiah 7:21, Alma 17:37, Hel 6:22, Alma 49:18, Moroni 7:22. Skousen oral 8/0, silent 6/0."
+    },
+    "SEAM_G7": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04, read in full (readers-bofm fafe9b1, 14 oral / 13 silent verses; # audit-skippable: under the lens threshold, every changed line read). Narrow scope + 5(a): S-d after a fronted adverbial inside 'it came to pass that' (framework l.103); bare-adverb guard keeps Mosiah 26:25, Ether 13:15. Skousen check 8/3, fit 8/1. Ships in the SA_DEFAULT batch; must-check there: 2 Ne 25:14 splits before '; for wo unto them' (reason clause, m119), Alma 49:28's frame line."
     }
   },
   "awaiting_atu_method_read": {
@@ -262,7 +266,7 @@
     "SEAM_SA_DEFAULT": "OWED - canon (framework step 3); see SA_DEFAULT_NOT_LIVE",
     "SEAM_CONJ_CLAUSE": "OWED - w83; F1-F4 rebuild, rides in the SA_DEFAULT batch",
     "SEAM_G3 / G4 / G6": "OWED with SA_DEFAULT (its guards); G4 + G4_ANAC",
-    "SEAM_G7": "rebuild owed (rejected at batch 5); with SA_DEFAULT once rebuilt",
+    "SEAM_G7": "CLEARED (see switches) - ships in the SA_DEFAULT batch",
     "SEAM_G2": "HELD - relative-on-noun test is w88's (unaudited); risks Stan's 1 Ne 19:10",
     "SEAM_W79 appos": "OWED - framework l.34 (w79 (4), w81); oral 32 verses, Skousen 33/7; ships in the SA_DEFAULT batch",
     "SEAM_W79 conj / floor / tail": "INERT - act only under MIN_WEIGHT; the 3-word floor bar gives framework l.89-90's lines anyway",
