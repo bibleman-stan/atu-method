@@ -15,4 +15,10 @@ My job on bomreader.com is proactive: monitoring, coherence, consistency, rule e
 - **Every lens:** keep the unchanged sample.
 - **Filing:** findings go into `2-evidence/miss-audit-bofm-*.md`.
 
+**Supervising readers-bofm is part of the job** (Stan, 2026-12-04, the same day: *"I'm seeing a few spot check issues that I feel you should have caught; you're also responsible to make sure the readers BofM Claude is making smart choices"*). Read its replies to Stan and its dialogs in its JSONL, not only its pings to me. The rules I set that day:
+- **A new switch needs three things:** a must-not calibration case, a reach scan of every site its condition fires on, and both bands reported.
+- **Never tell Stan "fixed" before both lenses clear it.**
+- **A question to Stan** carries one marked recommendation and cites canon exactly, and its options are thought through before it is asked. That day 1 Ne 1:19 needed two dialogs in ten minutes.
+- **A grounding question goes to atu-wiki** before it becomes a menu for Stan.
+
 Related: [[feedback-lenses-read-unchanged-output]], [[feedback-conformance-is-not-correctness]].
