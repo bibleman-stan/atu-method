@@ -60,3 +60,16 @@ Read from bomreader.com's live 1nephi.html (line spans parsed from the raw HTML)
 - **Text integrity:** the original-wording view of 1 Ne 1:17 reads "I make **a** abridgment" where the source has "an abridgment". A swap span that covers only the noun leaves the article outside it, adjusted to the modern word. Scan of books/*.html (calibrated: must find 1 Ne 1:17; a span carrying its own article not flagged): "a account", "a ensign", "a exceeding", "a abomination", "a abridgment" across 1 Nephi, 2 Nephi, Jacob, Words of Mormon, Alma, Helaman and Ether. The fix: the swap carries the article; the integrity check compares the original view word for word.
 - **1:13** "that it should be destroyed, / and the inhabitants thereof; many should perish by the sword,": a member cut from its head and fused with a new clause.
 - **1:16** "which he prophesied / and spake unto his children, of which …": a pair split inside a relative, with a second relative stacked onto the member line.
+
+## Where the short fragments come from (readers-bofm origin count, 2026-12-04, after Stan: "I'm still seeing some inexplicably short fragments")
+
+These are oral lines of 3 words or fewer under increment 5's switches, with one-line verses excluded. "Inherited" means both edges are breaks already in v4-assembled.
+
+| First word | Engine-made | Inherited |
+|---|---|---|
+| Coordinator (member) | 205 | 94 |
+| Other | 303 | 263 |
+
+- **The m108 V2 pair rule mends 18 of them** (oral 865 → 847). atu-method read all 64 joins and cleared them for increment 6. V2 does not reach 1 Ne 1:8 "singing / and praising"; its reason is asked.
+- **The largest engine-made group is series members** under w48 and m93's series weight, for example 1 Ne 3:22 "our gold, / and our silver, / and our precious things." w48 is [ours]. Its grounding is asked of atu-wiki: a member floor, or whether "alike" can mean one shared line. readers-bofm is measuring floors of 2, 3 and 4 words as evidence only.
+- **Inherited lines** go to the input pass (lone addresses and conjuncts under l.76; the m105 subject|verb cuts). Inherited speech frames ("And I said:") are licensed by m33 and are not defects.
