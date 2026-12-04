@@ -200,6 +200,11 @@
         "found": "2026-12-04 outlier scan",
         "verses": "2 Ne 10:2 'nevertheless,' line-end; Hel 8:24 'therefore in this'",
         "status": "bar_gate + input pass"
+      },
+      "OWNDEP_WEIGHT_RULED_ZERO": {
+        "found": "2026-12-04 Stan 1 Ne 3:22 (readers-bofm trace)",
+        "verses": "1 Ne 2:4, 2:11, 3:22, 3:24 gold/silver list (+1 on each member seam); reach ~744 verses",
+        "status": "RULED NOT SHIPPED: w75 (audited 2026-12-03) set the member-with-its-own-dependent weight to 0, held at 0 for the gold pilot; atu-method misread it at 2026-12-04T01:57 as 'do not ship the zero', so +1 stays live. Also the possessive 'our' counts as a dependent against framework l.39. Ship the zero and the l.39 count fix in the W84 combined build, measured as its own line, lenses."
       }
     }
   }
