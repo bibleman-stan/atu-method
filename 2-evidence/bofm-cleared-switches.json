@@ -287,7 +287,7 @@
       "STAN_LINE_GUARDED_BY_GATED_ASSERT": {
         "found": "2026-12-04 atu-nlp-wiki (eleventh w90 audit), verified live by atu-method on bomreader.com/books/1nephi.html",
         "verses": "1 Ne 2:10 live as duo + 1 (\"this valley, / firm and steadfast, / and immovable ...\") against Stan's w84 trio line; its join assert (seam_sim l.4911) runs only under W84_PARTS member, unshipped",
-        "status": "Owed: Stan-override pin for 2:10 as its own increment (live re-check by atu-method); must-join entry in the ungated anchor report; readers-bofm sweeps every Stan-line assert gated on an unshipped flag into the ungated report; W84 member is the real fix (w89 work). 2026-12-04: pinned as increment 13 (readers-bofm 4e780cc), MUST_JOIN always-on report 110243d (2:10, 3:22, Mosiah 18:32); NOT yet live at atu-method fetch (sw v380, lines duo + 1)."
+        "status": "Owed: Stan-override pin for 2:10 as its own increment (live re-check by atu-method); must-join entry in the ungated anchor report; readers-bofm sweeps every Stan-line assert gated on an unshipped flag into the ungated report; W84 member is the real fix (w89 work). 2026-12-04: pinned as increment 13 (readers-bofm 4e780cc), MUST_JOIN always-on report 110243d (2:10, 3:22, Mosiah 18:32); NOT yet live at atu-method fetch (sw v380, lines duo + 1). LIVE-FIXED 2026-12-04: atu-method fetched bomreader-v381, 1 Ne 2:10 on Stan's trio line, books/1nephi.html sha1 345e96c8e54d = readers-bofm HEAD. Class remains open until the W84 member build (the pin holds it)."
       },
       "W88_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w88 audited (d300168)",
