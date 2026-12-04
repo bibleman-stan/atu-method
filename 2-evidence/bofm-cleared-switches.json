@@ -148,6 +148,10 @@
     "SEAM_D4_SAMEWORD": {
       "value": "1",
       "cleared": "atu-method 2026-12-04, the over-merge read it was waiting on (readers-bofm 2-evidence/d4-same-type-series-diff-2026-12-03.md, read in full): framework D4 (ii) 'of the same type'. Joins accepted: 2 Ne 6:3, Enos 1:4, Mosiah 18:28 (Stan's w59 line), Alma 43:49, Alma 48:12, Alma 63:15, 3 Ne 18:23. Ether 1:43 HELD at shipped lines (the new break cuts 'unto me / of thy seed'; w73's Skousen layout is owed). Condition: re-diff on the current base; any verse beyond these 8 comes to atu-method first."
+    },
+    "SEAM_G4_ANAC": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04, read in full (readers-bofm 2-evidence/g4-anac-2026-12-04.md; # audit-skippable: 7 oral / 5 silent verses, every line read; first build two-lens checked, its 5 reverts are in-script must-nots). Anacoluthon resumption (S-f) and the absolute participle (w66 (2)): Alma 18:16, 1 Ne 7:8, Alma 62:19, Jacob 1:10, 2 Ne 31:9, Mosiah 7:21, Alma 17:37, Hel 6:22, Alma 49:18, Moroni 7:22. Skousen oral 8/0, silent 6/0."
     }
   },
   "awaiting_atu_method_read": {
@@ -209,7 +213,7 @@
       "PART_CONJ_AND_ANACOLUTHON": {
         "found": "2026-12-04 Stan 1 Ne 2:16 + outlier scan",
         "verses": "1 Ne 2:16; Alma 18:16, 15:18, 62:19, 58:25, Mosiah 7:21, Alma 43:30, 56:51",
-        "status": "SEAM_PART_CONJ (w86) + G4 anacoluthon: next lens batch"
+        "status": "SEAM_PART_CONJ (w86) + G4 anacoluthon: next lens batch UPDATE 2026-12-04: the anacoluthon half (G4_ANAC) cleared for increment 12; PART_CONJ held for SA_DEFAULT."
       },
       "PAIR_SCORE_1NE_1_8": {
         "found": "2026-12-04 Stan",
