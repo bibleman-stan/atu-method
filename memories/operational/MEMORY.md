@@ -131,3 +131,4 @@ The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on bib
 - [reference_grammar_shelf.md](reference_grammar_shelf.md) — where each reference grammar is, which Joüon is complete, when to render pages (vision) instead of extracting text
 - [feedback_no_idle_after_side_request.md](feedback_no_idle_after_side_request.md) — finishing a side request is not the end of the turn; return to the authorized queue
 - [feedback_approval_check_reads_dialog_answers.md](feedback_approval_check_reads_dialog_answers.md) — before saying Stan did not approve something in another session, read its AskUserQuestion answers (tool_results), not only typed turns
+- [feedback_lenses_read_unchanged_output.md](feedback_lenses_read_unchanged_output.md) — every lens pass also reads a seeded sample of unchanged lines; standing defects are otherwise seen only by Stan (2026-12-04)
