@@ -136,6 +136,10 @@
     "SEAM_W84_PARTS": {
       "value": "poss",
       "cleared": "atu-method 2026-12-04, read in full (readers-bofm 03337cf, 2-evidence/l45-possessive-2026-12-04.md; # audit-skippable: 46 oral / 26 silent verses, every line read by atu-method). Framework l.45's count only. Ships with 7 verses held at shipped lines: Mosiah 25:21, Hel 13:23, 3 Ne 15:24, Alma 18:37 (clause / interruption seams joined) and Alma 50:21, Alma 38:3, 3 Ne 17:9 (pair split / new short line)."
+    },
+    "SEAM_PAIR_BAR": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04, read in full (readers-bofm 2-evidence/pair-bar-2026-12-04.md; both lenses keep, no revert attributed; # audit-skippable: 4 verses per band). Framework l.65's noun-phrase bar: 1 Ne 3:20 'by the Spirit and power of God', 3 Ne 7:21. Knock-ons Alma 7:5 and Ether 14:21 accepted: each replaces a barred cut inside a noun pair with a forced split elsewhere (logged under PASSIVE_AGENT_CUT)."
     }
   },
   "awaiting_atu_method_read": {
@@ -161,7 +165,7 @@
       },
       "PASSIVE_AGENT_CUT": {
         "found": "2026-12-04 Stan via wiki",
-        "verses": "1 Ne 3:20 'delivered unto them / by the Spirit'",
+        "verses": "1 Ne 3:20 'delivered unto them / by the Spirit'; forced-split placement after PAIR_BAR: Alma 7:5 ('which I have had / for the brethren at Zarahemla'), Ether 14:21 ('was covered / with the bodies of the dead')",
         "status": "traced 2026-12-04: a forced split (v4 gives one 49-word line past OUTER); the natural seam, before the second relative, is [undecided] review, so forcing falls on the licensed S-h before the by-agent. Fix: the second relative to the a70 readers now (w84 part 3); PAIR_BAR for the pair. Forcing rules unchanged (l.148, m41)"
       },
       "INDIRECT_SPEECH_CUT": {
