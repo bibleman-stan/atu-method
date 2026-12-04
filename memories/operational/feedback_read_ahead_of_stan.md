@@ -21,4 +21,6 @@ My job on bomreader.com is proactive: monitoring, coherence, consistency, rule e
 - **A question to Stan** carries one marked recommendation and cites canon exactly, and its options are thought through before it is asked. That day 1 Ne 1:19 needed two dialogs in ten minutes.
 - **A grounding question goes to atu-wiki** before it becomes a menu for Stan.
 
+**Check ruled against shipped every session.** Compare edition-flags.json with the Decision-Log and the cleared-switch list. The m108 V2 pair rule was ruled and audited on 2026-12-03, yet on 12-04 Stan was still seeing its fragments ("still seeing some inexplicably short fragments"). It had sat unshipped while newer work went first. A ruled fix that isn't live is the first thing to ship.
+
 Related: [[feedback-lenses-read-unchanged-output]], [[feedback-conformance-is-not-correctness]].
