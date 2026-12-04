@@ -140,6 +140,14 @@
     "SEAM_PAIR_BAR": {
       "value": "1",
       "cleared": "atu-method 2026-12-04, read in full (readers-bofm 2-evidence/pair-bar-2026-12-04.md; both lenses keep, no revert attributed; # audit-skippable: 4 verses per band). Framework l.65's noun-phrase bar: 1 Ne 3:20 'by the Spirit and power of God', 3 Ne 7:21. Knock-ons Alma 7:5 and Ether 14:21 accepted: each replaces a barred cut inside a noun pair with a forced split elsewhere (logged under PASSIVE_AGENT_CUT)."
+    },
+    "SEAM_M40_FINITE": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04: a detector fix (w65 grades S1; atu-nlp-wiki w65-grades-2026-12-03.md:152), 0 verses change (Alma 12:17 overridden; readers-bofm Open-Work l.176). # audit-skippable: no output change."
+    },
+    "SEAM_D4_SAMEWORD": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04, the over-merge read it was waiting on (readers-bofm 2-evidence/d4-same-type-series-diff-2026-12-03.md, read in full): framework D4 (ii) 'of the same type'. Joins accepted: 2 Ne 6:3, Enos 1:4, Mosiah 18:28 (Stan's w59 line), Alma 43:49, Alma 48:12, Alma 63:15, 3 Ne 18:23. Ether 1:43 HELD at shipped lines (the new break cuts 'unto me / of thy seed'; w73's Skousen layout is owed). Condition: re-diff on the current base; any verse beyond these 8 comes to atu-method first."
     }
   },
   "awaiting_atu_method_read": {
@@ -226,8 +234,33 @@
       "SA_DEFAULT_NOT_LIVE": {
         "found": "2026-12-04 atu-method, reading readers-bofm's PART_CONJ lens result (PART_CONJ assumes S-a is taken by default)",
         "verses": "framework step 3 (l.94): at a licensed, guarded S-a seam the break is taken. SEAM_SA_DEFAULT (design 197edd3, approved 2026-12-03) is built but unshipped; with guards G1-G7 it moved oral 16 verses (Skousen 15/4), silent 587 (460/160) - readers-bofm 2-evidence/sa-guards-g2-g6-2026-12-03.md",
-        "status": "Canon not live since 2026-12-03. Next after G4_ANAC: SA_DEFAULT over+sent with G3, G4, G6, G7, BARE_PRON, M119, CONJ_CLAUSE (+SHARED_OBJ), G2 excluded while w88 is unaudited; PART_CONJ rides on it; one lens batch."
+        "status": "Canon not live since 2026-12-03. Next after G4_ANAC: SA_DEFAULT over+sent with G3, G4, G6, G7, BARE_PRON, M119, CONJ_CLAUSE (+SHARED_OBJ), G2 excluded while w88 is unaudited; PART_CONJ rides on it; one lens batch. Batch also carries W79 appos and TITLE_NAME (after its far-edge fix)."
       }
     }
+  },
+  "unshipped_switch_status": {
+    "about": "Every default-off SEAM_* switch with a cited basis, classified by atu-method 2026-12-04 from a receipts-backed trace (code comment, edition-flags grep, ruling text, readers-bofm 2-evidence). A switch here is NOT owed unless its status says so; owed ones are also in defect_classes_owed or switches.",
+    "SEAM_SA_DEFAULT": "OWED - canon (framework step 3); see SA_DEFAULT_NOT_LIVE",
+    "SEAM_CONJ_CLAUSE": "OWED - w83; F1-F4 rebuild, rides in the SA_DEFAULT batch",
+    "SEAM_G3 / G4 / G6": "OWED with SA_DEFAULT (its guards); G4 + G4_ANAC",
+    "SEAM_G7": "rebuild owed (rejected at batch 5); with SA_DEFAULT once rebuilt",
+    "SEAM_G2": "HELD - relative-on-noun test is w88's (unaudited); risks Stan's 1 Ne 19:10",
+    "SEAM_W79 appos": "OWED - framework l.34 (w79 (4), w81); oral 32 verses, Skousen 33/7; ships in the SA_DEFAULT batch",
+    "SEAM_W79 conj / floor / tail": "INERT - act only under MIN_WEIGHT; the 3-word floor bar gives framework l.89-90's lines anyway",
+    "SEAM_TITLE_NAME": "OWED - framework l.34; far-edge bar + calibration owed (Open-Work l.235), then the SA_DEFAULT batch (Skousen 20/4)",
+    "SEAM_INV_COP": "OWED - see INV_COP",
+    "SEAM_PAIR_SCORE": "OWED - see PAIR_SCORE_1NE_1_8; m125 builds into it",
+    "SEAM_PART_CONJ": "OWED - w86; held for SA_DEFAULT (lens batch 2026-12-04)",
+    "SEAM_W57D": "BLOCKED - w77 ship condition (R7 passes w74 (b) 0.90 per opener, or Stan's Mosiah 18:32 splits)",
+    "SEAM_MIN_WEIGHT": "BLOCKED by measurement - oral Skousen 1/15 (readers-bofm w79-short-sides: 'The floor stays a bar')",
+    "SEAM_PART_WEIGHT": "BLOCKED by measurement - oral 82/110 away ('still not recommended')",
+    "SEAM_GROUP_F m37 part": "HELD - away from Skousen (16/22); waits on a wiki structural test. a63 part already default (F_A63=1)",
+    "SEAM_PREP_MANIFEST": "SUPERSEDED - a74 superseded by m127; live 1 Ne 1:19 already keeps 'manifested plainly of the coming of a Messiah,' together (checked live 2026-12-04)",
+    "SEAM_BAR_SENT": "MEASUREMENT ONLY - 'BAR_SENT stays off' (m105-m117-bar-sent-2026-12-03.md), even against Skousen",
+    "SEAM_ELLIPSIS": "MEASUREMENT ONLY - 0 verses; part of the Alma 46:40 drift hold",
+    "SEAM_W48_NP / W48_MEMBER": "REJECTED - w78",
+    "SEAM_GEN_MOVE": "REJECTED - w76",
+    "SEAM_VCONJ": "REJECTED - class dropped (m109 measurement)",
+    "SEAM_W84 member / alike / c / cn": "PARKED - join-only alike to the w85 fit; member awaits the w84 narrowing (w89 batch); c / w90 after seam typing"
   }
 }
