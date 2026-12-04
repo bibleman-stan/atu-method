@@ -1,8 +1,12 @@
 # Pending Decisions — atu-method
 
-Open decisions waiting on Stan; close one by ID. Ruled ones: [`Decision-Log.md`](Decision-Log.md). How this file works: [`4-process/decisions-convention.md`](4-process/decisions-convention.md). (next: **m134**)
+Open decisions waiting on Stan; close one by ID. Ruled ones: [`Decision-Log.md`](Decision-Log.md). How this file works: [`4-process/decisions-convention.md`](4-process/decisions-convention.md). (next: **m135**)
 
 ## Open
+
+### m134 — [2026-12-04] Should an infinitive of purpose ("to obtain …") get its own, longer length cap than a "that … may" clause? (readers-bofm)
+Framework l.186 puts every purpose clause, finite or not, under one cap, and m122 set it at 17 words from your finite lines only. m119 had said infinitival purpose stays joined. Your 1 Ne 5:6 joins "to obtain the record of the Jews" at 19 words. Skousen's break rate before the purpose, by joined-line length (readers-bofm's purpose-length-finite-vs-infinitival-2026-12-04.md, 1156 sites): finite 47% / 88% / 94% / 95% / 96% for ≤15 / 16–17 / 18–19 / 20–22 / 23+; infinitival 11% / 38% / 54% / 40% / 63%. Your lines: 1 Ne 5:6 joins at 19, Mosiah 18:32 "to hear" joins at 17, Mosiah 18:25 "to teach" breaks at 22.
+**Recommendation:** Give the infinitive its own cap, set by the usual rule (the finest that holds all your lines, m92), which your three lines put between 19 and 21 words. **Why:** Skousen splits finite purpose almost always past 15 words but splits the infinitive only about half the time even past 20, so one cap fits one kind and misfits the other; it also restores m119's own wording. **Cons:** the parse's purpose call is the detector and its precision on gold is unproven (the open m109 question), so some "to" clauses counted here are not purpose; the cap would be tuned on three of your lines.
 
 ### m131 — [2026-12-04] 1 Ne 4:36: does a short verb pair inside a purpose / *lest* clause stay together, against m107? (readers-bofm)
 Your 4:36 line keeps "lest they should pursue us and destroy us" on one line. Your m107 says two verbs that each carry an object split (Mosiah 18:16, 1 Ne 17:37), and the engine splits the same shape at Alma 26:25 "lest they overrun us / and destroy us" and Mosiah 2:4 "that they might rejoice / and be filled with love". Both can't hold. Report: readers-bofm's m122-whole-reach-2026-12-04.md; ledger M122_MEASURED_AFTER_INNER_SPLIT.
