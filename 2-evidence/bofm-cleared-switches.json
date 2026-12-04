@@ -128,6 +128,14 @@
     "SEAM_SPEECH_ADJ": {
       "value": "1",
       "cleared": "2026-12-04 rev 2 (4d3e69e): oral 12 verses read by atu-method; holds Mosiah 15:6 (a61), silent Alma 45:9, Hel 8:10 (knock-on clause-seam joins)"
+    },
+    "SEAM_W84": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04, read in full (readers-bofm 03337cf, 2-evidence/l45-possessive-2026-12-04.md; # audit-skippable: 46 oral / 26 silent verses, every line read by atu-method). Framework l.45's count only. Ships with 7 verses held at shipped lines: Mosiah 25:21, Hel 13:23, 3 Ne 15:24, Alma 18:37 (clause / interruption seams joined) and Alma 50:21, Alma 38:3, 3 Ne 17:9 (pair split / new short line)."
+    },
+    "SEAM_W84_PARTS": {
+      "value": "poss",
+      "cleared": "atu-method 2026-12-04, read in full (readers-bofm 03337cf, 2-evidence/l45-possessive-2026-12-04.md; # audit-skippable: 46 oral / 26 silent verses, every line read by atu-method). Framework l.45's count only. Ships with 7 verses held at shipped lines: Mosiah 25:21, Hel 13:23, 3 Ne 15:24, Alma 18:37 (clause / interruption seams joined) and Alma 50:21, Alma 38:3, 3 Ne 17:9 (pair split / new short line)."
     }
   },
   "awaiting_atu_method_read": {
@@ -148,7 +156,7 @@
       },
       "PAIR_UNDER_SHARED_MODIFIER": {
         "found": "2026-12-04 read-ahead",
-        "verses": "1 Ne 3:20 'by the Spirit / and power of God' (Stan flagged)",
+        "verses": "1 Ne 3:20 'by the Spirit / and power of God' (Stan flagged); held from the l.45 increment: Alma 50:21 ('their wars / and their destructions.'), Alma 38:3 ('thy patience / and thy long-suffering'), 3 Ne 17:9 ('/ and with their dumb,' alone)",
         "status": "SEAM_PAIR_BAR built, off: measure, lenses"
       },
       "PASSIVE_AGENT_CUT": {
@@ -204,11 +212,11 @@
       "OWNDEP_WEIGHT_RULED_ZERO": {
         "found": "2026-12-04 Stan 1 Ne 3:22 (readers-bofm trace)",
         "verses": "1 Ne 2:4, 2:11, 3:22, 3:24 gold/silver list (+1 on each member seam); reach ~744 verses",
-        "status": "BLOCKED 2026-12-04: (c) (owndep 0 + l.45 count) failed its two lenses (readers-bofm, seed 20261204): away-40 revert 17/40 by either lens, controls 0. The +1 was masking clause-level seams typed S-b (see CLAUSE_SEAM_TYPED_AS_MEMBER). (c) also breaks Stan's Mosiah 18:2 '/ and the redemption of the people' (both members with real of-phrase dependents): sent to atu-wiki as evidence on w75's zero. Order: seam typing first, then remeasure. The l.45 possessive-count fix alone is canonical and measured separately."
+        "status": "BLOCKED 2026-12-04: (c) (owndep 0 + l.45 count) failed its two lenses (readers-bofm, seed 20261204): away-40 revert 17/40 by either lens, controls 0. The +1 was masking clause-level seams typed S-b (see CLAUSE_SEAM_TYPED_AS_MEMBER). (c) also breaks Stan's Mosiah 18:2 '/ and the redemption of the people' (both members with real of-phrase dependents): sent to atu-wiki as evidence on w75's zero. Order: seam typing first, then remeasure. The l.45 possessive-count fix alone is canonical and measured separately. UPDATE: atu-nlp-wiki w90 (2ba0b04, unaudited) replaces w75's 0 with a weight rising with coordination length (0 at the short end), sized under w85 after seam typing is fixed; anchors Mosiah 18:2 break, 1 Ne 2:10 join, 1 Ne 3:22. 1 Ne 3:22 itself is fixed by the l.45 count alone."
       },
       "CLAUSE_SEAM_TYPED_AS_MEMBER": {
         "found": "2026-12-04 the (c) lens batch (readers-bofm, both lenses)",
-        "verses": "gapped: 2 Ne 12:3, 3 Ne 25:6, 2 Ne 8:3, Mosiah 2:9; m107 verb pairs: 3 Ne 11:19, Ether 11:13, Mosiah 18:34, Ether 11:16, Alma 8:31, 3 Ne 12:43; own-subject: 2 Ne 9:41, Alma 19:33; participle: Mosiah 29:45, Hel 16:4; 'and this because': Morm 5:15, Alma 59:12; two commands: 3 Ne 30:2",
+        "verses": "gapped: 2 Ne 12:3, 3 Ne 25:6, 2 Ne 8:3, Mosiah 2:9; m107 verb pairs: 3 Ne 11:19, Ether 11:13, Mosiah 18:34, Ether 11:16, Alma 8:31, 3 Ne 12:43; own-subject: 2 Ne 9:41, Alma 19:33; participle: Mosiah 29:45, Hel 16:4; 'and this because': Morm 5:15, Alma 59:12; two commands: 3 Ne 30:2; held from the l.45 increment: Mosiah 25:21 (two absolutes joined), Hel 13:23 ('and this because' joined; silent 'For this cause' alone), 3 Ne 15:24 (verb pair, m107), Alma 18:37 (resumption after the parenthesis)",
         "status": "Clause-level seams the engine types S-b (member) where the canon makes them S-a or m107. Fix via PART_CONJ (w86) + G4 + PAIR_BAR, then CONJ_CLAUSE F1-F4 and the m107 guard; then remeasure (c)."
       }
     }
