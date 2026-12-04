@@ -70,6 +70,7 @@ Findings live here, filed in the same turn they are produced (standing default #
 
 - [[4-process/maturation-loops.md|maturation-loops.md]] — **the six loops and their measured status.** Loop 1 runs; Loop 2 has fired once (m27); Loop 3 captures but nothing yet consumes it; Loop 4 is partial; Loop 5 was redrawn (m12); Loop 6 has a capture point only. Read this before proposing process changes.
 - [[4-process/collapsed-maturation-loops.md|collapsed-maturation-loops.md]] — **PROPOSAL.** What the topology looks like with two conversation partners instead of four, drawn loop by loop with what is lost and how to hold it down.
+- [[4-process/decisions-convention.md|decisions-convention.md]] — how Pending-Decisions and the Decision-Log work: IDs, closing, no decision hides, the repo letters.
 - [[4-process/retraction-log-protocol.md|retraction-log-protocol.md]] — per-repo retraction-log spec: format, the 3-strike promotion threshold, what counts as a retraction.
 - [[4-process/proposal-2026-08-06-criterion-reconstruction.md|proposal-2026-08-06-criterion-reconstruction.md]] — the §2.1 reconstruction; six allowances tested for derivability. Governs the non-finite-predication ruling.
 - [[4-process/methodology-position.md|methodology-position.md]] — relationship to LDHB and discourse-grammar references. Why the apparatus does not depend on LDHB at runtime.
