@@ -130,3 +130,4 @@ The biblical-reader methodology + cross-corpus durable rules live at `~/repos/at
 The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on biblical-reader triggers.
 - [reference_grammar_shelf.md](reference_grammar_shelf.md) — where each reference grammar is, which Joüon is complete, when to render pages (vision) instead of extracting text
 - [feedback_no_idle_after_side_request.md](feedback_no_idle_after_side_request.md) — finishing a side request is not the end of the turn; return to the authorized queue
+- [feedback_approval_check_reads_dialog_answers.md](feedback_approval_check_reads_dialog_answers.md) — before saying Stan did not approve something in another session, read its AskUserQuestion answers (tool_results), not only typed turns
