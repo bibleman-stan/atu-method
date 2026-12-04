@@ -133,3 +133,4 @@ The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on bib
 - [feedback_approval_check_reads_dialog_answers.md](feedback_approval_check_reads_dialog_answers.md) — before saying Stan did not approve something in another session, read its AskUserQuestion answers (tool_results), not only typed turns
 - [feedback_lenses_read_unchanged_output.md](feedback_lenses_read_unchanged_output.md) — every lens pass also reads a seeded sample of unchanged lines; standing defects are otherwise seen only by Stan (2026-12-04)
 - [Read ahead of Stan](feedback_read_ahead_of_stan.md) — monitoring BoFM is proactive: read the live text ahead of his flags, find classes and inconsistencies, rule them first
+- [Relay only audited wiki answers](feedback_relay_only_audited_wiki_answers.md) — a preliminary wiki grade is not a finding; no Stan-facing recommendation on it
