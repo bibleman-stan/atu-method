@@ -23,4 +23,9 @@ My job on bomreader.com is proactive: monitoring, coherence, consistency, rule e
 
 **Check ruled against shipped every session.** Compare edition-flags.json with the Decision-Log and the cleared-switch list. The m108 V2 pair rule was ruled and audited on 2026-12-03, yet on 12-04 Stan was still seeing its fragments ("still seeing some inexplicably short fragments"). It had sat unshipped while newer work went first. A ruled fix that isn't live is the first thing to ship.
 
+**This is now mechanical, because the rule above failed.** Stan, 2026-12-04, the same day the rule was written: *"It was audited and cleared, then left out of the batches - that's an unacceptable failure in your core duty"*. The full count was 13 cleared switches never shipped, not one: V2, BARE_AUX, DASH_SPLIT, QUOTE, INSOMUCH_MARK, INSOMUCH_SPLIT, the CANDS subset, PURPOSE_EXEMPT, FRAME_FUTURE, VETO_FRAME, ep1, G1 and COMPOUND_SUB. Increment 1 took 9 of the cleared switches, and nobody kept a list of the rest.
+- **Every clearance I send is entered the same turn** in `2-evidence/bofm-cleared-switches.json` with its ship value.
+- `5-machinery/scripts/cleared_vs_shipped.py` compares that ledger with readers-bofm HEAD's edition-flags.json. It is calibrated in-script, and loop_health runs it first at every session start.
+- **A FAIL there outranks all other BoFM work.** Every increment I verify must leave it passing, or must name each remaining switch's blocker.
+
 Related: [[feedback-lenses-read-unchanged-output]], [[feedback-conformance-is-not-correctness]].
