@@ -39,3 +39,18 @@
 4. **The lens passes read a seeded sample of unchanged lines** (operational memory, 2026-12-04).
 5. **Ruled weights live in the scorer, behind one shared predicate**, not as post-hoc joins (PAIR_SCORE rebuild, 2026-12-04).
 6. **The wiki's lesson:** every grounded rule states the construction its source speaks of, and the engine checks it has that construction in hand (w83).
+
+## Read-ahead, live 1 Ne 2–3 (atu-method, 2026-12-04, after Stan asked whether I was monitoring)
+
+Read from bomreader.com's live 1nephi.html (line spans parsed from the raw HTML). Each item is a class, sent to readers-bofm for measurement; none is a one-verse patch.
+
+| Live line | Canon | Class |
+|---|---|---|
+| 2:1 "and said unto him: Blessed / art thou Lehi" against 2:19 "Blessed art thou, Nephi, …" kept whole | l.60 copula | inverted copula; built as readers-bofm SEAM_INV_COP |
+| 3:20 "delivered unto them / by the Spirit / and power of God" | l.65: a member sharing the first member's postmodifier | coordinated NP cut under a shared *of*-phrase |
+| 3:24 "the records which were engraven / upon the plates of brass, for which we would give …" (3:12 keeps "engraven upon the plates of brass" whole) | l.61 obligatory place complement; a new relative joined to the cut-off phrase | verb + required place phrase (also the "dwele" lemma gap: 1 Ne 9:1, 16:6, Ether 13:18 "dwelt / in …") |
+| 3:15 "But behold I said unto them / that: As the Lord liveth" | l.59 (a33): the citing complementizer stays on the frame line | complementizer moved to the quote line |
+| 3:5 "murmur, saying / it is a hard thing which I have required of them" | l.61: a speech frame and the content clause it takes (indirect speech; the pronoun is the reporter's) | indirect speech cut from its frame |
+| 2:13 "like unto the Jews / who were at Jerusalem, / who sought …" | l.66 defining relative | defining relative on a common noun split under the span |
+| 2:16 "…mysteries of God, wherefore, I did cry unto the Lord;" ; 3:28 "…with my father; and also was Lemuel, for he hearkened …" (25 words) | l.81, w83 | clause seams held on one line (the M119 / CONJ_CLAUSE switches not yet shipped) |
+| The gold / silver / precious-things list: 2:4 split before the last member, 2:11 whole, 3:22 and 3:24 one member per line | §2 step 3 series rules (m84, w48, D4) | the same series laid out four ways: a consistency check is owed |
