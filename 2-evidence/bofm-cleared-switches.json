@@ -239,6 +239,11 @@
         "found": "2026-12-04 atu-method, reading readers-bofm's PART_CONJ lens result (PART_CONJ assumes S-a is taken by default)",
         "verses": "framework step 3 (l.94): at a licensed, guarded S-a seam the break is taken. SEAM_SA_DEFAULT (design 197edd3, approved 2026-12-03) is built but unshipped; with guards G1-G7 it moved oral 16 verses (Skousen 15/4), silent 587 (460/160) - readers-bofm 2-evidence/sa-guards-g2-g6-2026-12-03.md",
         "status": "Canon not live since 2026-12-03. Next after G4_ANAC: SA_DEFAULT over+sent with G3, G4, G6, G7, BARE_PRON, M119, CONJ_CLAUSE (+SHARED_OBJ), G2 excluded while w88 is unaudited; PART_CONJ rides on it; one lens batch. Batch also carries W79 appos and TITLE_NAME (after its far-edge fix)."
+      },
+      "HELD_BY_MISFIRE": {
+        "found": "2026-12-04 readers-bofm's G7 rebuild (frame complement bar misread 'pass' as governor)",
+        "verses": "Mosiah 26:25 'then / shall they', Hel 13:2 'one / Samuel', Ether 15:29 '/ save it were Coriantumr', Alma 59:1 '/ after Moroni', Mosiah 4:1 (knock-on), 1 Ne 18:25 (silent)",
+        "status": "Live lines acceptable but held only by the complement bar's misfire inside 'it came to pass that'; no correct bar covers them. Each needs its own bar (resumptive 'then' joins its clause; 'one Samuel' restrictive apposition by form; save/after clauses: is a break licensed?) before any change to the frame bar reaches them. Narrow G7 (fronted adverbial -> subject/verb only) leaves them held."
       }
     }
   },
