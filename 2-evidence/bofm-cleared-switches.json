@@ -357,12 +357,11 @@
     "SEAM_G4_OWN": "OWED with G4 - G4 reads the subject's own subtree (readers-bofm fef319e; fixes 2 Ne 10:20, Mormon 1:6); G4 + OWN re-lens before any set"
   },
   "on_wiki_audit_pass": {
-    "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
+    "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain. Audit status: w93 2026-12-04: second audit failed on Quirk p.1262 (a separated appositive clause is licensed only for a nominalized-verb head); fixed atu-nlp-wiki da1d40a (the cause/intent-in-PP extension marked [ours]); third audit running; atu-method rulings (a)/(b) unchanged. 1 Ne 4:17 nonrestrictive reading = readers-bofm reader, review confirms on stripped text (m95).",
     "w93": [
       "framework l.80: the complement-clause bar covers restrictive appositive that-clauses; a nonrestrictive one opens S-c; no determiner cue; restrictive vs nonrestrictive is a review call (namely / ie test), candidates = abstract head + gapless that-clause, published lines kept (m41) (atu-nlp-wiki 86f067a, revision after the first audit failed)",
       "atu-method rulings 2026-12-04 (conditional on the audit): (a) a21 does not reach an appositive that-clause on a noun (Abbott-1884 §117 p.80 and §288 p.197, read, describe fused subordinators only); (b) l.242 binds a verb's open valency only, so a determined noun with cataphoric reference passes §2.1 (Stan's \"/ for this cause /\" and Skousen's line both pass)",
-      "readers-bofm: candidate witness (report only), then build as a review lister; 1 Ne 4:17: Stan as v4 reader may adopt his three lines",
-      "2026-12-04: second audit failed on Quirk p.1262 (a separated appositive clause is licensed only for a nominalized-verb head); fixed atu-nlp-wiki da1d40a (the cause/intent-in-PP extension marked [ours]); third audit running; atu-method rulings (a)/(b) unchanged. 1 Ne 4:17 nonrestrictive reading = readers-bofm reader, review confirms on stripped text (m95)."
+      "readers-bofm: candidate witness (report only), then build as a review lister; 1 Ne 4:17: Stan as v4 reader may adopt his three lines"
     ]
   }
 }
