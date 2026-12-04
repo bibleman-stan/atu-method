@@ -120,5 +120,10 @@
   "m86": {
     "status": "amended",
     "by": "amended by m91: its gate (no §2 / §2.1 edit before the a59 sheet) lifted; the rewrite proceeds, tested on Mosiah 18"
+  },
+  "m43": {
+    "status": "amended",
+    "by": "narrowed by atu-nlp-wiki w97 (audited 86c5e2e, 2026-12-04)",
+    "note": "a D3 point no longer activates the fronted-frame join-default at the frame-clause seam (framework l.183); camera angle may still activate other licensed, guarded breaks a join-default holds"
   }
 }
