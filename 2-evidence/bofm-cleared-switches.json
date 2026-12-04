@@ -313,5 +313,12 @@
     "SEAM_M105_BARE": "BLOCKED - m117 (a) ruled; its own gate unmet (engine fixes for 2 Ne 4:12, Alma 9:31, Mosiah 2:30, 2 Ne 31:1, 1 Ne 13:19, 4 Ne 1:23; coverage gaps; Skousen column; Stan sees the lines). Overlap with shipped BARE_PRON to be probed by readers-bofm.",
     "SEAM_WO_CLAUSE": "OWED - atu-method's ruling 2026-12-04 (CONJ_CLAUSE (6), framework fn.5): 'wo unto X' is a verbless clause; readers-bofm 4b914ea; rides in the SA_DEFAULT batch (2 Ne 25:14, 3 Ne 18:33)",
     "SEAM_L2_OVERLAY": "PATH-VALUED, not a boolean (the unclassified check cannot see it) - m115's proposed lever-2 overlay for simulation only; its application to v0-cache is owed, see LEVER2_C2_NOT_APPLIED"
+  },
+  "on_wiki_audit_pass": {
+    "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
+    "w88": [
+      "framework l.79: the pronoun-head bar holds 'inside its clause, wherever the relative does not end it (before the verb, or before an extraposed subject)' (Croft via Scheppers p.29; anchors Alma 14:14, Helaman 2:8; atu-nlp-wiki 2e4488c)",
+      "readers-bofm MUST_NOT ('1nephi', (1, 20), 'whom he hath chosen', None) moves to the watch list: a clause-final lean case under w87 (19 words through 'those'; Skousen breaks, p.8)"
+    ]
   }
 }

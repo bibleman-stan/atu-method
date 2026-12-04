@@ -114,6 +114,10 @@ def check() -> list:
     if owed:
         rows.append(("WARN", f"BoFM defect classes found but not yet live-fixed ({len(owed)}): {', '.join(owed)}"))
     ledger = json.loads(LEDGER.read_text(encoding="utf-8"))
+    gated = {k: v for k, v in ledger.get("on_wiki_audit_pass", {}).items() if k != "about" and v}
+    if gated:
+        rows.append(("WARN", "actions owed when a wiki ruling passes its audit: "
+                             + "; ".join(f"{k} ({len(v)})" for k, v in gated.items())))
     calibrate_unclassified(ledger)
     loose = unclassified(engine_switches(), shipped_flags(), classified_names(ledger))
     if loose:
