@@ -62,10 +62,12 @@ def check() -> list:
     cleared = json.loads(LEDGER.read_text(encoding="utf-8"))["switches"]
     calibrate(cleared)
     gaps = unshipped(cleared, shipped_flags())
+    waiting = json.loads(LEDGER.read_text(encoding="utf-8")).get("awaiting_atu_method_read", {}).get("verses", {})
+    rows = [("WARN", f"BoFM verses held for atu-method's read: {', '.join(waiting)}")] if waiting else []
     if not gaps:
-        return [("ok", f"all {len(cleared)} cleared BoFM switches are shipped")]
+        return rows + [("ok", f"all {len(cleared)} cleared BoFM switches are shipped")]
     names = ", ".join(n for n, *_ in gaps)
-    return [("FAIL", f"CLEARED BUT NOT SHIPPED (BoFM): {names} - ship them first")]
+    return rows + [("FAIL", f"CLEARED BUT NOT SHIPPED (BoFM): {names} - ship them first")]
 
 
 def main() -> int:

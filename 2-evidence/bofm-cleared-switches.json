@@ -1,36 +1,138 @@
 {
   "about": "Every BoFM switch atu-method has CLEARED, with the value it ships at. cleared_vs_shipped.py compares this with readers-bofm HEAD's edition-flags.json and reports any cleared switch that is not shipped; loop_health runs it at every session start. Built 2026-12-04 after Stan: 'It was audited and cleared, then left out of the batches - that's an unacceptable failure in your core duty' (m108 V2, cleared 12-03, unshipped through increments 1-5). An entry leaves this file only when it ships (then it stays, and the check passes) or when atu-method withdraws its clearance in a dated note here. 'cleared' cites the atu-method verdict (session 3807105d, time UTC) and the readers-bofm commit it was read on.",
   "switches": {
-    "SEAM_FRONT_NOT_ASIDE": {"value": "1", "cleared": "2026-12-04T00:52 on a92be26"},
-    "SEAM_SHARED_OBJ": {"value": "1", "cleared": "2026-12-04T00:52 v2 (holds Alma 49:13, 3 Ne 18:39)"},
-    "SEAM_REL_END": {"value": "1", "cleared": "2026-12-04T02:38 oral, after the _rel_pos fix"},
-    "SEAM_NUM_BAR": {"value": "1", "cleared": "2026-12-04T01:18 / 03:12"},
-    "SEAM_LONE_WORD": {"value": "1", "cleared": "2026-12-04T03:12"},
-    "SEAM_L39": {"value": "1", "cleared": "2026-12-04T03:12 (5 holds)"},
-    "SEAM_BARE_PRON": {"value": "1", "cleared": "2026-12-04T03:01 (BP_HELD)"},
-    "SEAM_PERC_ACL": {"value": "1", "cleared": "2026-12-04T01:55"},
-    "SEAM_HEAD_WEIGHT": {"value": "1", "cleared": "2026-12-04T01:47"},
-    "SEAM_STAN_OV": {"value": "1", "cleared": "2026-12-04 miss audit ruling 1"},
-    "SEAM_M119": {"value": "1", "cleared": "2026-12-04T14:57 rev 2 (2f67b70)"},
-    "SEAM_M123": {"value": "1", "cleared": "2026-12-04T04:15 with M119"},
-    "SEAM_LEMMA_FIX": {"value": "1", "cleared": "2026-12-04T14:33 unnarrowed"},
-    "SEAM_HEAVY_PAIR": {"value": "1", "cleared": "2026-12-04T14:33 with the Mosiah 15:22 guard"},
-    "SEAM_PREP_LIST": {"value": "1", "cleared": "2026-12-04T15:32"},
-    "SEAM_DO_AS": {"value": "1", "cleared": "2026-12-04T15:36 on 960dd29"},
-    "SEAM_PAIR_N": {"value": "6", "cleared": "2026-12-04T03:12 and 03:43 (batch 5); rebuilt walk read 15:47 on 9fef83e"},
-    "SEAM_PAIR_VARIANT": {"value": "V2", "cleared": "as SEAM_PAIR_N"},
-    "SEAM_BARE_AUX": {"value": "1", "cleared": "2026-12-03T20:41: ship Mosiah 20:1, Hel 2:8, Moroni 6:9; the other 3 verses held at published lines"},
-    "SEAM_DASH_SPLIT": {"value": "1", "cleared": "2026-12-03T22:31 with 14 holds (DASH_HELD; 5 released 1082a79)"},
-    "SEAM_QUOTE": {"value": "1", "cleared": "2026-12-04T00:02 v3.2 (144b234); ships with or after SEAM_DASH_SPLIT"},
-    "SEAM_INSOMUCH_MARK": {"value": "1", "cleared": "2026-12-03T23:52 (9c51ce4)"},
-    "SEAM_INSOMUCH_SPLIT": {"value": "1", "cleared": "2026-12-03T23:52 v2 (bad4ea0), INSOMUCH_HELD 1 Ne 16:39 silent"},
-    "SEAM_CANDS": {"value": "1", "cleared": "2026-12-04T00:43 default subset (49c58ec): SEAM_CANDS_PARTS sent,front,insomuch"},
-    "SEAM_PURPOSE_EXEMPT": {"value": "1", "cleared": "2026-12-04T00:43 v2 (604be7d)"},
-    "SEAM_FRAME_FUTURE": {"value": "1", "cleared": "2026-12-04T01:18 v2 (4ba4f43; silent holds 2 Ne 10:8, 24:3, Mosiah 12:8)"},
-    "SEAM_VETO_FRAME": {"value": "1", "cleared": "2026-12-04T01:36 (75b8b04)"},
-    "SEAM_GROUP_C": {"value": "1", "cleared": "2026-12-04T02:21 ep1 only (8655c38; holds 1 Ne 7:12, 2 Ne 25:6)"},
-    "SEAM_C_PARTS": {"value": "ep1", "cleared": "as SEAM_GROUP_C: newref rejected, owndep held for the gold pilot"},
-    "SEAM_G1": {"value": "1", "cleared": "2026-12-04T03:43 batch 5, with holds (2 Ne 24:31, Alma 24:10, ...)"},
-    "SEAM_COMPOUND_SUB": {"value": "1", "cleared": "2026-12-04T03:43 batch 5, repaired, with holds"}
+    "SEAM_FRONT_NOT_ASIDE": {
+      "value": "1",
+      "cleared": "2026-12-04T00:52 on a92be26"
+    },
+    "SEAM_SHARED_OBJ": {
+      "value": "1",
+      "cleared": "2026-12-04T00:52 v2 (holds Alma 49:13, 3 Ne 18:39)"
+    },
+    "SEAM_REL_END": {
+      "value": "1",
+      "cleared": "2026-12-04T02:38 oral, after the _rel_pos fix"
+    },
+    "SEAM_NUM_BAR": {
+      "value": "1",
+      "cleared": "2026-12-04T01:18 / 03:12"
+    },
+    "SEAM_LONE_WORD": {
+      "value": "1",
+      "cleared": "2026-12-04T03:12"
+    },
+    "SEAM_L39": {
+      "value": "1",
+      "cleared": "2026-12-04T03:12 (5 holds)"
+    },
+    "SEAM_BARE_PRON": {
+      "value": "1",
+      "cleared": "2026-12-04T03:01 (BP_HELD)"
+    },
+    "SEAM_PERC_ACL": {
+      "value": "1",
+      "cleared": "2026-12-04T01:55"
+    },
+    "SEAM_HEAD_WEIGHT": {
+      "value": "1",
+      "cleared": "2026-12-04T01:47"
+    },
+    "SEAM_STAN_OV": {
+      "value": "1",
+      "cleared": "2026-12-04 miss audit ruling 1"
+    },
+    "SEAM_M119": {
+      "value": "1",
+      "cleared": "2026-12-04T14:57 rev 2 (2f67b70)"
+    },
+    "SEAM_M123": {
+      "value": "1",
+      "cleared": "2026-12-04T04:15 with M119"
+    },
+    "SEAM_LEMMA_FIX": {
+      "value": "1",
+      "cleared": "2026-12-04T14:33 unnarrowed"
+    },
+    "SEAM_HEAVY_PAIR": {
+      "value": "1",
+      "cleared": "2026-12-04T14:33 with the Mosiah 15:22 guard"
+    },
+    "SEAM_PREP_LIST": {
+      "value": "1",
+      "cleared": "2026-12-04T15:32"
+    },
+    "SEAM_DO_AS": {
+      "value": "1",
+      "cleared": "2026-12-04T15:36 on 960dd29"
+    },
+    "SEAM_PAIR_N": {
+      "value": "6",
+      "cleared": "2026-12-04T03:12 and 03:43 (batch 5); rebuilt walk read 15:47 on 9fef83e"
+    },
+    "SEAM_PAIR_VARIANT": {
+      "value": "V2",
+      "cleared": "as SEAM_PAIR_N"
+    },
+    "SEAM_BARE_AUX": {
+      "value": "1",
+      "cleared": "2026-12-03T20:41: ship Mosiah 20:1, Hel 2:8, Moroni 6:9; the other 3 verses held at published lines"
+    },
+    "SEAM_DASH_SPLIT": {
+      "value": "1",
+      "cleared": "2026-12-03T22:31 with 14 holds (DASH_HELD; 5 released 1082a79)"
+    },
+    "SEAM_QUOTE": {
+      "value": "1",
+      "cleared": "2026-12-04T00:02 v3.2 (144b234); ships with or after SEAM_DASH_SPLIT"
+    },
+    "SEAM_INSOMUCH_MARK": {
+      "value": "1",
+      "cleared": "2026-12-03T23:52 (9c51ce4)"
+    },
+    "SEAM_INSOMUCH_SPLIT": {
+      "value": "1",
+      "cleared": "2026-12-03T23:52 v2 (bad4ea0), INSOMUCH_HELD 1 Ne 16:39 silent"
+    },
+    "SEAM_CANDS": {
+      "value": "1",
+      "cleared": "2026-12-04T00:43 default subset (49c58ec): SEAM_CANDS_PARTS sent,front,insomuch"
+    },
+    "SEAM_PURPOSE_EXEMPT": {
+      "value": "1",
+      "cleared": "2026-12-04T00:43 v2 (604be7d)"
+    },
+    "SEAM_FRAME_FUTURE": {
+      "value": "1",
+      "cleared": "2026-12-04T01:18 v2 (4ba4f43; silent holds 2 Ne 10:8, 24:3, Mosiah 12:8)"
+    },
+    "SEAM_VETO_FRAME": {
+      "value": "1",
+      "cleared": "2026-12-04T01:36 (75b8b04)"
+    },
+    "SEAM_GROUP_C": {
+      "value": "1",
+      "cleared": "2026-12-04T02:21 ep1 only (8655c38; holds 1 Ne 7:12, 2 Ne 25:6)"
+    },
+    "SEAM_C_PARTS": {
+      "value": "ep1",
+      "cleared": "as SEAM_GROUP_C: newref rejected, owndep held for the gold pilot"
+    },
+    "SEAM_G1": {
+      "value": "1",
+      "cleared": "2026-12-04T03:43 batch 5, with holds (2 Ne 24:31, Alma 24:10, ...)"
+    },
+    "SEAM_COMPOUND_SUB": {
+      "value": "1",
+      "cleared": "2026-12-04T03:43 batch 5, repaired, with holds"
+    }
+  },
+  "awaiting_atu_method_read": {
+    "about": "Verses readers-bofm holds at shipped lines until atu-method reads them. Each is ruled and leaves this list; loop_health warns while any remain.",
+    "verses": {
+      "2 Ne 9:15": "ruled 2026-12-04: ship INSOMUCH_MARK's lines ('unto life, / insomuch as they have become immortal,'); held until COMPOUND_SUB stops dropping the break when MARK has moved the word (class fix)"
+    },
+    "released": {
+      "2026-12-04": "3 Ne 20:27, 3 Ne 21:6, Alma 31:30, Hel 8:11, Jacob 6:1, Alma 48:3 at their combined lines (atu-method read held7.txt)"
+    }
   }
 }
