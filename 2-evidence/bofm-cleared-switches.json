@@ -132,11 +132,10 @@
   },
   "awaiting_atu_method_read": {
     "about": "Verses readers-bofm holds at shipped lines until atu-method reads them. Each is ruled and leaves this list; loop_health warns while any remain.",
-    "verses": {
-      "2 Ne 9:15": "ruled; ships with COMPOUND_SUB's class fix 8b82cb9 (cleared 2026-12-04) in increment 8 - remove when live"
-    },
+    "verses": {},
     "released": {
-      "2026-12-04": "3 Ne 20:27, 3 Ne 21:6, Alma 31:30, Hel 8:11, Jacob 6:1, Alma 48:3 at their combined lines (atu-method read held7.txt)"
+      "2026-12-04": "3 Ne 20:27, 3 Ne 21:6, Alma 31:30, Hel 8:11, Jacob 6:1, Alma 48:3 at their combined lines (atu-method read held7.txt)",
+      "2026-12-04 increment 8": "2 Ne 9:15 live at INSOMUCH_MARK's lines (readers-bofm 2657a74)"
     }
   }
 }
