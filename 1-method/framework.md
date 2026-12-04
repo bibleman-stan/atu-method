@@ -100,7 +100,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
      - an appositive subject (a63);
      - a rhetorical-period member (m84).
    - **Weights tagged `[ours]`:**
-     - the bare same-event coordinated verb (m37 (c)'s first sentence and m39, narrowed to lexicalized or given pairs). A shared-auxiliary series is a ruled bar (step 2 (c), m37 (c));
+     - the bare same-event coordinated verb (m37 (c)'s first sentence and m39; a −3 weight grounded as a tendency for lexicalized or given pairs, Scheppers p.30, Chafe-1994 pp.113, 118–119; applied to every bare pair it exceeds that basis, erring toward joining, and is `[ours]` there: no structural test of a lexicalized pair exists for most pair types, atu-nlp-wiki w80). A shared-auxiliary series is a ruled bar (step 2 (c), m37 (c));
      - the N=3+ cliff;
      - m40's subject bar at the sites m93 and m96 name, inside a subject or a fronted object (m97).
      - a pair of verbs that share one auxiliary or modal, where the second verb's object refers back to the first's: −1 (m101; Marschall 2024, 153, "grouped by two"; Mosiah 18:10 "that ye will serve him and keep his commandments"). All of these must hold:
@@ -186,7 +186,7 @@ In the text below, **(A)** means passing the bidirectional test (§2.1) and **(B
 > **Status of each rule below** (Stan's ruling of atu-nlp-wiki w46 (a′), 2026-12-02, *"w46: a′"*; w47 and w48; m93–m96). **Under the seam licence (§2 step 1), a line bounded by licensed seams may stand unless a grammar bar, a ruling that bars, or backward containment forbids it (§2 step 2).** It need not be a clause: an S-b member, an S-c aside or an S-d frame may stand; a subject alone may not (m105). The closure tests below decide whether a bar is crossed. A verb with a fronted object is not forward-closed without it (m104, reversing m96 (1) and w49). Read each rule with this status:
 > - **Hard bars (GRAMMAR):** pro-drop and verbless closure; gapping restoration; a verb with its required complement; a restrictive relative with its head; the backshift definitions; deixis to the speech situation.
 > - **Weights in the matrix (TENDENCY), not bars:** reason clauses breaking; one main clause per line (m37 (e)); m40's heavy parallel members; a coordinated verb with its own new idea (readers-bofm a67); the appositive subject (a63); the rhetorical-period member (m84).
-> - **Rulings tagged `[ours]`, tested in the a59 simulation:** m1's subject-and-modal restoration; m39's same-event test (narrowed to lexicalized or given pairs); m40's subject bar; the N=3+ cliff; the remnant definition; m38; the parse-substrate equivalence; un-backshifted anchoring.
+> - **Rulings tagged `[ours]`, tested in the a59 simulation:** m1's subject-and-modal restoration; m39's same-event test (applied to every bare pair, beyond its lexicalized-or-given basis: w80); m40's subject bar; the N=3+ cliff; the remnant definition; m38; the parse-substrate equivalence; un-backshifted anchoring.
 > - **Exception:** backward containment stays a guard (m86), tagged `[ours]`, with its reach tuned in the simulation (m90).
 > - **Since w46** (2026-12-02, decided under Stan's delegation for finer Mosiah 18 splits; m93, m94):
 >   - **Relatives and participles on a noun (atu-nlp-wiki w47).** Grammar's own cues decide whether a relative *describes*, which makes a seam, or *defines*, which makes the restrictive-relative bar.
