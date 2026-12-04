@@ -421,7 +421,7 @@
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
     "w99": [
-      "framework l.79 / l.80: carry w99 (atu-nlp-wiki d8d9f6f, unaudited): a measure is never cut from the before/after phrase or clause it measures (Jacob 4:4, barred); a before/after phrase or clause defining a time noun takes l.80's defining-relative treatment by position (Hel 14:3 inside its clause, barred; Hel 14:4 clause-final, S-c with the defining lean, joins); a describing one goes to review; since/until not ruled",
+      "framework l.79 / l.80: carry w99 (atu-nlp-wiki d8d9f6f, unaudited): a measure is never cut from the before/after phrase or clause it measures (Jacob 4:4, barred); a before/after phrase or clause defining a time noun takes l.80's defining-relative treatment by position (Hel 14:3 inside its clause, barred; Hel 14:4 clause-final, w87 (b)'s length-weighted clause-final seam with the defining lean toward a join - not S-c, which l.32 gives a relative only when it describes); a describing one goes to review; since/until not ruled; measure = a quantity of time units, or soon / long / shortly modifying before / after (Quirk p.713); reaches Alma 61:1 'soon / after', must-not 3 Ne 19:2 'immediately, / before' (adverb with the verb). First audit failed, fixes a87558b; second audit running",
       "readers-bofm: reach report before the flag (m41, m92); Skousen joins all three, none a Stan line"
     ]
   }
