@@ -343,6 +343,11 @@
         "found": "2026-12-04 Stan flag, Alma 1:2 (\"the AICTP frame is not complete until it says what came to pass\"); atu-method probe: seam typed S-d, score 2 = S-d rank 1 + new referent (D3 participant)",
         "verses": "Alma 1:2 (introduced by increment 15, cleared by atu-method - missed); likely Alma 50:25, 57:6, 63:4, 49:28, Hel 11:24 (reach owed)",
         "status": "framework l.104 bars a time/place D3 score at the frame-clause seam; participant/action not named. Question to atu-wiki (does the restriction cover every D3 kind). readers-bofm reach report owed; no layout change until the wiki answers. 2026-12-04 reach (readers-bofm d3-frame-edge-breaks-2026-12-04.md): 46 D3-decisive of 1081 (detector misfires: 2 Ne 30:18 subject|verb, 2 Ne 9:33, 3 Ne 28:1; clause frames out of scope). Canon violation now, no wiki needed: D3b scores trailing time phrases/clauses (Jacob 6:7, 3 Ne 28:1) contrary to l.104 - fix + diff owed. inc15 D3-decisive: Alma 1:2, 57:6, 63:4, 2 Ne 25:14; Alma 50:25, Hel 11:24, Mormon 1:8, 2:2, 4:1, Ether 13:18, 2 Ne 4:13 are size-forced. Note: increment 15 validator gate flagged exactly Alma 1:2, 57:6, 63:4, Hel 11:24 (+2 Ne 4:12) under validate_frame_predication_merges; re-baselined on atu-method clearance - the old validator was right on Stan's class."
+      },
+      "W98_FRAME_JOIN_NOT_BUILT": {
+        "found": "2026-12-04 Stan ruled w98 (f) (verified: his \"while you work on that in tandem: w98 f\", atu-nlp-wiki session 22:32); framework l.104, l.182, ceiling bullet carried by atu-method",
+        "verses": "1 Ne 4:20 (anchor); Alma 1:2, 57:6, 63:4 (AICTP circumstance, no own focus)",
+        "status": "readers-bofm: reach report first - every published split (1) or (2) joins and every line (3) leaves over 20 words, Skousen layout and Stan lines marked; read by atu-method before any flag. Detector counts only once scored on the m109 gold."
       }
     }
   },
@@ -383,11 +388,11 @@
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
     "w96": [
-      "framework l.100 / l.80: a that-clause read nonrestrictive in w93 review takes the describing relative's activation (clause default); no change before review (m41), no Stan break removed (m92); the five split cases stay a reading call (atu-nlp-wiki a5cc83b)",
+      "framework l.100 / l.80: a that-clause read nonrestrictive in w93 review takes the describing relative's activation (clause default); no change before review (m41), no Stan break removed (m92); the five split cases stay a reading call (atu-nlp-wiki a5cc83b) | first audit failed, fixed 1774657: fronted for-this-cause frame keeps cause + clause together and may part from the main clause (Croft via Scheppers p.29, ours); after its verb (1 Ne 4:17, 4:36) l.100 applies; 2 Ne 10:15 published break would join after review.",
       "readers-bofm: apply to the review-settled nonrestrictive set (w93-review-2026-12-04.md, 21 agreed incl. 1 Ne 4:17 / 4:36) as a diff for atu-method's read"
     ],
     "w97": [
-      "framework l.104: widen \"A discontinuity of time scores ...\" to every D3 point (a)-(c): scored at the break that opens its clause (before a fronted frame), never between frame and clause; a point whose site is barred or joined (a73) lapses, never moves (atu-nlp-wiki f2ca08d)",
+      "framework l.104: widen \"A discontinuity of time scores ...\" to every D3 point (a)-(c): scored at the break that opens its clause (before a fronted frame), never between frame and clause; a point whose site is barred or joined (a73) lapses, never moves (atu-nlp-wiki f2ca08d) | first audit failed, fixed 1774657 (re-grounded Levinsohn 2.1/2.2/2.7): after AICTP the before-frame break falls after the formula, which a73 bars, so the point scores nothing there and never moves. Reach report needs a Stan-line column.",
       "readers-bofm: reach report on the calibrated frame-edge set before the flag; Alma 1:2, 57:6, 63:4 expected"
     ]
   }
