@@ -387,6 +387,12 @@ def check_cleared_vs_shipped() -> list:
     return cleared_vs_shipped.check()
 
 
+def check_rulings_execution() -> list:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import rulings_execution
+    return rulings_execution.check()
+
+
 def check_queue() -> list:
     q = REPO / "memories" / "operational" / "_deferred_queue.md"
     if not q.exists():
@@ -748,6 +754,7 @@ def main() -> int:
         # First, so --brief's 8-line cut never hides it (Stan 2026-12-04: a cleared
         # rule left out of the batches is "an unacceptable failure in your core duty").
         ("BoFM cleared vs shipped", check_cleared_vs_shipped),
+        ("rulings ruled vs carried out", check_rulings_execution),
         ("environment (can the checks below run at all?)", check_environment),
         ("hook wiring (do installed safeguards still fire?)", check_hooks),
         ("dormancy since last check", check_dormancy),

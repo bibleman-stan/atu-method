@@ -268,6 +268,16 @@
         "found": "2026-12-04 same",
         "verses": "m128 (C6 relative type and attachment) and m129 (C7 participle clause), PPCEME trial, ~200 runs",
         "status": "Ruled by Stan 2026-12-04; no design, no run, not in readers-bofm Open-Work. Owed: the trial design to atu-method, then the runs under m115's gate."
+      },
+      "LEVER2_C5_NOT_BUILT": {
+        "found": "2026-12-04 atu-method's sweep of rulings m100-m130 against readers-bofm",
+        "verses": "m112 (Stan 2026-12-03 'm112 - a'): lever-2 question type C5 'purpose or complement?' for trailing to-infinitives and that ... may/might clauses, tested on the AV + Tyndale held-out",
+        "status": "Ruled, never built: lever2_trial.py has C1 and C2 only; purpose_eval.py (d643946) measures Stanza's own call, not C5. It is the clearance SEAM_W57D waits on (w77). Owed: add C5 to the C6+C7 trial design (same held-out format), then its gate."
+      },
+      "W72_FORCED_SPLIT_NOT_BUILT": {
+        "found": "2026-12-04 same sweep",
+        "verses": "m116 / w72 (a): a forced split (a line past the outer bound with no named keep-reason) goes at the licensed, guarded seam with the highest boundary strength (node count, function words attached); balance breaks only a near-tie. Anchor: Ether 1:43 must reach '/ upon' (Skousen)",
+        "status": "Ruled 2026-12-03, never built: no commit, flag or Open-Work entry in readers-bofm. Owed: §7.3 design to atu-method, build behind a flag, simulate on anchors + whole book with the Skousen column, two-lens audit, then the framework §2 size edit."
       }
     }
   },
