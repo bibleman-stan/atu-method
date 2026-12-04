@@ -401,6 +401,11 @@
         "found": "2026-12-04 Alma 38:5: Stan chose two lines; the second is 27 words, which the engine reads as past the outer bound",
         "verses": "Alma 38:5 'even so much ye shall be delivered ... at the last day.' = 35 syllables (34 if 'trials' is one), not past Marschall L2",
         "status": "framework l.161: the bound is 35 syllables, 'about 25 English words' an estimate (wiki matrix l.47: Claude's estimate). The engine counts words, so it is stricter than the rule. Stan's two lines are inside the rule: pin them. Fix owed: measure the bound in syllables (or check syllables near 25 words); reach report first."
+      },
+      "UD_MATURATION_PROGRAM": {
+        "found": "2026-12-04 Stan: \"the more mature the UD, the better a tool it becomes\" (readers-bofm JSONL); four parse classes in one day",
+        "verses": "classes: CORRELATIVE_FAMILY_MISPARSE (lever 2), WHERE_RELATIVE_MISPARSE (deterministic repair), conj-hung participles (SEAM_CONJ_PART, engine-side), 'for' as ADP; a61 queue (3 Ne 12:37, Alma 12:13, 2 Ne 9:33, Alma 9:26)",
+        "status": "standing program, one class at a time, ranked by published breaks affected. Per class: sweep with a calibrated detector (must-find / must-not in-script) -> route by cascade mode (one rule decides: parse_repair at load; judgment per case: lever-2 two line-blind readers to v0-cache, validate.py gate) -> precision on a held-out sample of the class before the engine relies on it -> line rule over the corrected trees (wiki for theory) -> diff to atu-method. Standard UD relations only; a MISC construction tag only where a ruled line rule needs a pairing the tree cannot give (first candidate: the comparative correlative 'as much as ... even so much')."
       }
     }
   },
