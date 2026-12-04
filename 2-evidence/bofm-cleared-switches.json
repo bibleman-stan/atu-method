@@ -288,6 +288,11 @@
         "found": "2026-12-04 atu-nlp-wiki (eleventh w90 audit), verified live by atu-method on bomreader.com/books/1nephi.html",
         "verses": "1 Ne 2:10 live as duo + 1 (\"this valley, / firm and steadfast, / and immovable ...\") against Stan's w84 trio line; its join assert (seam_sim l.4911) runs only under W84_PARTS member, unshipped",
         "status": "Owed: Stan-override pin for 2:10 as its own increment (live re-check by atu-method); must-join entry in the ungated anchor report; readers-bofm sweeps every Stan-line assert gated on an unshipped flag into the ungated report; W84 member is the real fix (w89 work)."
+      },
+      "W88_NOT_BUILT": {
+        "found": "2026-12-04 atu-nlp-wiki w88 audited (d300168)",
+        "verses": "pronoun-head bar inside the clause wherever the relative does not end it (Alma 14:14, Hel 2:8); clause-final: w87 defining lean; sentential cue which thing / for which cause -> S-a (2 Ne 26:21 must-not match); other which + noun -> review (Mosiah 7:27 must not break); free relatives no seam after wh-word; this / these + relative -> review (Mosiah 8:4, Alma 13:16, Alma 26:30 required breaks, Moroni 9:11 joined, all reported as review); 1 Ne 1:20 MUST_NOT -> watch; Jacob 2:24 measured",
+        "status": "Framework l.79 updated (this commit). Owed: readers-bofm folds it into the w85 / w87 design note (§7.3 to atu-method), builds behind a flag, fits the w87 lean against Skousen, two-lens audit."
       }
     }
   },
@@ -326,11 +331,6 @@
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
-    "w88": [
-      "framework l.79: the bar holds for EVERY relative clause (our reading of w87) 'inside its clause, wherever the relative does not end it (before the verb, or before an extraposed subject)' (Croft via Scheppers p.29; anchors Alma 14:14, Helaman 2:8; atu-nlp-wiki 2e4488c, 6d01730)",
-      "readers-bofm MUST_NOT ('1nephi', (1, 20), 'whom he hath chosen', None) moves to the watch list: a clause-final lean case under w87 (19 words through 'those'; Skousen breaks, p.8)",
-      "readers-bofm: the four this / these anchors (Mosiah 8:4, Alma 13:16, Alma 26:30, Moroni 9:11) become class checks reported as sent to review, not barred; the first three also count as required breaks (v4 breaks them) - not MUST_NOT entries (atu-nlp-wiki 6d01730)"
-    ],
     "w90": [
       "readers-bofm MUST_NOT gains Mosiah 18:28 'and to those priests that stood in need' (now held only by the w59 (a) assert under SEAM_W57D) and Ether 6:11 'and forty and four days' (atu-nlp-wiki, 2026-12-04)"
     ]
