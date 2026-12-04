@@ -355,9 +355,9 @@
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
     "w93": [
-      "framework l.80: the noun-complement-clause bar is restrictive-only; this / these + abstract head + that-clause is nonrestrictive apposition (S-c, Quirk §17.26 p.1260, §17.68 p.1303); the / a / any / no + head stays barred; other heads to review (atu-nlp-wiki a9ecfec)",
-      "atu-method rules a21 scope: an appositive that-clause inside an adverbial (\"for this cause, that ...\") is not the purpose adverbial, so a21 does not reach it",
-      "readers-bofm builds behind a flag after its witness report (every this/these + noun + appositive that-clause, published + Skousen + Stan lines); 1 Ne 4:17 anchor (Stan's three-line reading vs Skousen's two: activation chooses; Stan's binds under m92 if he adopts it)"
+      "framework l.80: the complement-clause bar covers restrictive appositive that-clauses; a nonrestrictive one opens S-c; no determiner cue; restrictive vs nonrestrictive is a review call (namely / ie test), candidates = abstract head + gapless that-clause, published lines kept (m41) (atu-nlp-wiki 86f067a, revision after the first audit failed)",
+      "atu-method rulings 2026-12-04 (conditional on the audit): (a) a21 does not reach an appositive that-clause on a noun (Abbott-1884 §117 p.80 and §288 p.197, read, describe fused subordinators only); (b) l.242 binds a verb's open valency only, so a determined noun with cataphoric reference passes §2.1 (Stan's \"/ for this cause /\" and Skousen's line both pass)",
+      "readers-bofm: candidate witness (report only), then build as a review lister; 1 Ne 4:17: Stan as v4 reader may adopt his three lines"
     ]
   }
 }
