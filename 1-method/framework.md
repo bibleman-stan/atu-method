@@ -153,6 +153,17 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
      - a line past the outer bound with no seam;
      - a line whose inner seam came within one point of the decision.
 - Spans and bounds are per language and are the wiki's to ground. Each corpus calibrates on its own witness (§7.3 #11).
+- **BoFM: Skousen is the gauge for each weight's length curve** (atu-nlp-wiki w85, Stan 2026-12-04: *"w85: b"*; extends w73).
+  - Theory still decides which seams and bars exist and which way each leans. Skousen sets only how strongly a weight pulls at a given line length.
+  - **A bar is never moved by a curve.** Size never crosses a guard (above). Where Skousen breaks through a bar on long lines, his curve is that bar's evidence for the gold pilot. The first case is the defining-relative bar (w66 (6)).
+  - **atu-method's reading, sent to the wiki to confirm:** a curve scales a weight that already has its own motivation at a seam. It never supplies one, so w37 (5) and w59 (a) stand: length alone still reaches no seam below the clause.
+  - **Hold-out split (atu-method, frozen before any fit), by books, balanced on v5-published word count:**
+    - Fit: Alma, Helaman, Ether, Moroni, 4 Nephi, Omni, Enos, Words of Mormon (136,720 words).
+    - Check: Mosiah, 2 Nephi, 3 Nephi, 1 Nephi, Mormon, Jacob, Jarom (137,043 words).
+    - Report the swapped fold beside it.
+  - **Report format:** construction × words-already-on-the-line band (1–3, 4–6, 7–9, 10–12, 13–16, 17+). Each cell gives n, Skousen's break rate and the engine's rate, for both halves, with overall F1. Use atu-nlp-wiki's labeler (`admin/skousen-gauge-2026-12-04/`).
+  - **Pass:** on the check half, the engine's curve has Skousen's shape (it rises with length where his does), and no construction's agreement falls below the shipped engine's. Match the shape, not every number: part of his line length is page width (Skousen-2009-full p.xliii). Stan's lines still outrank Skousen (m92), and every anchor must hold.
+  - A curve is a new mechanism, so its design note passes the §7.3 audit before code.
 
 **Length is a cost on keeping a line whole, never a reason to split** (atu-nlp-wiki w57 (d), Stan 2026-12-03: *"w57 - d"*).
 - **A long line stays whole only on a named, weighted keep-reason.**
