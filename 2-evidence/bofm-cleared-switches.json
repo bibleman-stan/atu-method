@@ -519,6 +519,11 @@
         "found": "atu-method 2026-12-04, the C2 + a61 fold's two-lens read",
         "verses": "1 Ne 13:34, Mosiah 12:11, Alma 2:23, Mosiah 6:3, Alma 57:28, 1 Ne 12:1, Alma 50:39",
         "status": "owed (readers-bofm): five engine rules misapply on the corrected trees - (a) m107 (FW-WT-PAIR) not firing on a pair under a shared auxiliary (1 Ne 13:34, Mosiah 12:11); (b) FW-SEAM-SA's coordinated participle clause S-a missed (Alma 2:23); (c) the w98 frame join (FW-KEEP-JD) lost once the frame's coordination is parsed right (Mosiah 6:3, Alma 57:28); (d) a remnant stranded by a coordinated-object parse (1 Ne 12:1, Alma 57:28; FW-TEST-FWD m37 (b)); (e) S-h before 'in the stead of' (Alma 50:39, FW-SEAM-SH). Calibrated fixes with these as must-finds, before more switch work."
+      },
+      "RULE07_VALIDATOR_SUPERSEDED": {
+        "found": "atu-method 2026-12-04, increment 29's gate (validate_rule_07_ud 348 -> 349 at 2 Ne 27:15)",
+        "verses": "2 Ne 27:15 (held until the fix)",
+        "status": "owed (readers-bofm): validate_rule_07_ud enforces BOFM-R7's 'MUST split', which FW-KEEP-R7 retires ('Its motion-verb list and its \"MUST split\" retire'); FW-REASON: 'a finite purpose clause keeps a21's join', under m122's ceiling. Correct it to flag only a purpose clause joined past the ceiling (calibrated: must-find a joined purpose line past 17 words; must-not 2 Ne 27:15, 1 Ne 5:6); baseline set to the corrected count (a fall, part of the correction); release 2 Ne 27:15 in the same commit. Same class as Rule 15 (m65): a validator enforcing a rule the framework no longer states."
       }
     }
   },
