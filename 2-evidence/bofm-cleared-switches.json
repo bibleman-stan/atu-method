@@ -184,6 +184,10 @@
     "SEAM_CONJ_PART": {
       "value": "1",
       "cleared": "atu-method 2026-12-04: diff read in full (readers-bofm 40f6f2f, conj-part-diff-2026-12-04.md, 11 oral verses). Good: Mosiah 29:45 '/ being eighty and two years old' (releases its increment-18 hold), Mosiah 20:12 '/ having been wounded' (supplementive after its verb, l.25). Rejected, fix the detector (in-script must-not): Alma 22:19 '/ standing as though' (a perception verb's predicative complement, barred l.75, 1 Ne 11:24); 3 Ne 22:11 'O thou afflicted, /' (a form of address alone on a line, barred l.90; governor not finite); 2 Ne 15:19 'hasten' (a bare verb, not a participle); 3 Ne 28:6 'desired' (the relative's finite verb). Held at published lines (m41; l.26 sends a clause with a noun it could postmodify before it to w47 / review): 1 Ne 15:11, 2 Ne 31:13, Mosiah 15:9, Mosiah 27:25, Alma 36:22. Ship when the v5 diff is exactly Mosiah 29:45 and Mosiah 20:12."
+    },
+    "SEAM_D3_INSIDE": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04: rebuilt diff (readers-bofm f5eb7fc; 17 oral verses, 55 lines) read in full + two-lens audit. Over-merge lens: no published over-merge; every join a time/place phrase frame (w54) or a manner frame whose only point was a D3a misfire, no positive sign, all under 35 syllables; must-nots 2 Ne 5:24, Alma 15:15, Alma 57:16, Alma 5:12, Ether 12:11 unchanged (oral). Atomicity lens: no bar breached. Holds upheld: 2 Ne 4:13 (forced split inside the subject series; clean S-h '/ because of' only once w102 clears), Mosiah 13:18 (engine cuts the frame's apposition; split forced only by the 25-word proxy). Hel 13:23 held, 1 Ne 1:4 pinned. CONDITION before the flag: 1 Ne 1:4 edge misfire (w54 -2 lands on the S-f seam before the parenthetical absolute, hidden by the pin) - in-script must-not; the edge test rejects an interruption seam (S-c/S-f) and a non-finite clause. Fix the stale comment seam_sim l.2690-2692. Ship when the v5 diff is the 14 unheld verses (1 Ne 17:22, 2 Ne 21:10, Mosiah 24:19, Alma 1:2, 16:12, 57:6, 63:4, Hel 11:26, 3 Ne 15:14, Mormon 2:28, 4:18, Ether 2:14, Moroni 8:9) and nothing else. Shipped under current practice pending m135."
     }
   },
   "awaiting_atu_method_read": {
@@ -411,6 +415,11 @@
         "found": "2026-12-04 two-lens audit of SEAM_D3_INSIDE (live v5 lines, untouched by the switch)",
         "verses": "Alma 57:6 line 2, 40 words / ~57 syllables, past the outer bound and unsplit (l.161); Mormon 2:28 'with the Lamanites / and the robbers of Gadianton' (coordinated object of 'with' cut; the relative 'in which' then reads as on 'robbers'); 2 Ne 21:10 'which shall stand / for an ensign of the people' (l.75, if 'for an ensign' is the required complement)",
         "status": "traced by readers-bofm 2026-12-04, routed by atu-method: Alma 57:6 - l.166 'past the outer bound with no seam' (the parse hangs every adjunct inside the object NP: 'addition' conj of 'supply', 'number' an orphan) -> a61 parse correction (source PP and 'besides' PP as obl of 'received'), on UD_MATURATION_PROGRAM; l.166 review queue meanwhile. Mormon 2:28 - input one line, 31 words, forced split; the relative 'in which ...' on indefinite 'a treaty' is w47-open, run as a bar (REVIEW_VERDICT_RUNS_AS_BAR), so the split falls at the l.75 S-b seam between coordinated complements (licensed, not barred) -> the relative to the a70 readers; published lines kept. 2 Ne 21:10 - engine split: 'for an ensign' typed S-h on a new referent; whether a role 'for' / 'as' phrase after stand / serve / be set is an open complement under l.75 is a bar extension (needs grounding, w65) -> asked of the wiki; the break is licensed meanwhile."
+      },
+      "FORCED_SPLIT_RANK_FIRST": {
+        "found": "2026-12-04 atomicity lens on SEAM_D3_INSIDE (2 Ne 4:13)",
+        "verses": "2 Ne 4:13 'Laman and Lemuel / and the sons of Ishmael' chosen over the clean S-h '/ because of the admonitions of the Lord'",
+        "status": "the forced split ranks seams before scores (seam_sim l.3797 key=(rank, sc, ...)), so a weighted-against S-b inside a subject beats an unweighted S-h; l.161 says 'best licensed, guarded seam'. Also a w48 'already broken' +2 credit there looks spurious. Fix with OUTER_BOUND_WORD_PROXY after w102 passes; reach report first."
       }
     }
   },
