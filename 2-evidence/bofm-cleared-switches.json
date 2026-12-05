@@ -503,6 +503,11 @@
         "found": "2026-12-04 corrected Rule 15 (m65) on live v5",
         "verses": "2 Ne 10:20, 2 Ne 26:23, 2 Ne 31:19, Mosiah 4:4, Alma 31:28, Alma 40:1, Hel 9:21, Hel 11:15, Hel 13:39, Hel 15:4, Mormon 5:22, Moroni 7:15, Moroni 7:18, Moroni 10:18",
         "status": "owed: engine bar (l.69 / l.90): no line is only a form of address unless it is the quoted speaker's whole turn; it joins forward onto the clause it opens; a multi-part address split across lines (Mosiah 4:4, Hel 9:21) joins whole. Default off, must-finds 2 Ne 10:20, Hel 15:4, Moroni 10:18; must-nots whole turn, 3 Ne 11:7; reach report. Known gap: bare-name addresses."
+      },
+      "SHIFTED_OBJECT_READ_AS_APPOS": {
+        "found": "Stan 2026-12-04, 1 Ne 5:14 'found upon the plates of brass / a genealogy of his fathers' ('dude come on'), via readers-bofm",
+        "verses": "1 Ne 5:14, 1 Ne 8:4, Jacob 5:36, Alma 11:3, Alma 51:27, 3 Ne 5:24, 3 Ne 9:20, Mormon 1:4",
+        "status": "owed (readers-bofm): Stanza hangs a heavy object shifted past an adjunct as appos on the adjunct's noun, so l.75 ('separate a verb from a complement it requires. That covers its object') never sees it. a61 round: two blind readers agreed OBJECT on all eight (36/38 agreement; 2 Ne 8:4 and Mosiah 14:3 split, left out). RULED by atu-method 2026-12-04: (a) all eight enter a61-parse-overlay.json (a61: both readers agree; tree-validity gate). (b) ship the joins at 1 Ne 5:14 (24 syllables), Alma 11:3 (24), Mormon 1:4 (25), and 3 Ne 9:20 at 'a broken heart / and a contrite spirit' (l.75: 'A break between coordinated complements, with the first kept on its head's line, is an S-b seam'; the verse's next sentence breaks the same pair alike). 1 Ne 8:4 ships joined (36 syllables), and its S-a seam 'because of you; / for behold' is owed under the for-read-as-ADP item (must-find). HOLD Alma 51:27 (proposed line 1 is 39 syllables, past w102's bound; candidate 'by their numberless hosts, / all of which were strongly fortified', 30/25, parallel to the next line's 'all of which') and 3 Ne 5:24 (proposed 'abroad / upon all the face' cuts inside a relative w47 leaves open, barred by l.80 inside its clause; candidate before 'who are scattered abroad', a70 to class it) as W102 (A) must-finds."
       }
     }
   },
