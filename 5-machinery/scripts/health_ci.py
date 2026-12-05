@@ -179,7 +179,9 @@ def calibrate() -> bool:
                        ("2-evidence/bofm-cleared-switches.json", "FW-BAR-REL: barred inside its clause"),
                        ("Decision-Log.md", "framework l.80"),
                        ("2-evidence/bofm-cleared-switches.json", "wiki seam.md l.82 says")])
-    ok6 = len(c) == 2 and "l.80" in c[0] and "l.75" in c[1]
+    kept = cite_findings([("Pending-Decisions.md", "the bar at l.75 holds; now also X")],
+                         [("Pending-Decisions.md", "the bar at l.75 holds")])
+    ok6 = len(c) == 2 and "l.80" in c[0] and "l.75" in c[1] and kept == []
     print(f"  [{'PASS' if ok6 else 'FAIL'}] framework cites: l.NN flagged in live files; other files' lines, IDs and archival files pass ({c})")
     return ok and ok2 and ok3 and ok4 and ok5 and ok6
 
@@ -194,29 +196,40 @@ FW_LINE_CITE = re.compile(r"framework(?:\.md)?\s*(?:l\.|line\s+|:)\s*\d{1,3}\b|(
 OTHER_FILE = re.compile(r"[\w-]+\.(?:py|json|tsv|txt)\b|seam_sim|seam\.md|wiki|matrix|canon\b|Open-Work|validator")
 
 
-def cite_findings(added: list) -> list:
-    """added: [(path, line)] of lines a change adds. Flags a framework line cite in a live file;
-    a bare l.NN counts as one only when no other file is named in the 40 characters before it."""
-    out = []
-    for path, line in added:
-        if not path.startswith(LIVE_CITE_FILES):
-            continue
-        for m in FW_LINE_CITE.finditer(line):
-            if not m.group(0).startswith("framework") and OTHER_FILE.search(line[max(0, m.start() - 40):m.start()]):
+def cite_findings(added: list, removed: list = ()) -> list:
+    """added / removed: [(path, line)] a change adds / removes. Flags a framework line cite NEW to a
+    live file: per file, cites on added lines beyond those on removed lines (a JSON entry rewritten
+    with its old cites kept is not new). A bare l.NN counts only when no other file is named in the
+    40 characters before it."""
+    def cites(pairs):
+        got = {}
+        for path, line in pairs:
+            if not path.startswith(LIVE_CITE_FILES):
                 continue
-            out.append(f"{path}: '{m.group(0)}' - cite the rule ID ({{FW-...}}; framework_ids.py --resolve)")
-    return out
+            for m in FW_LINE_CITE.finditer(line):
+                if not m.group(0).startswith("framework") and OTHER_FILE.search(line[max(0, m.start() - 40):m.start()]):
+                    continue
+                key = (path, re.sub(r"\s+", "", m.group(0)))
+                got[key] = got.get(key, 0) + 1
+        return got
+    a, r = cites(added), cites(removed)
+    return [f"{p}: '{c}' - cite the rule ID ({{FW-...}}; framework_ids.py --resolve)"
+            for (p, c), n in sorted(a.items()) for _ in range(n - r.get((p, c), 0))]
 
 
 def framework_cites(report: list) -> bool:
     diff = run(["git", "diff", "HEAD", "-U0", "--", *LIVE_CITE_FILES], cwd=REPO)[1]
-    added, cur = [], None
+    added, removed, cur = [], [], None
     for ln in diff.splitlines():
         if ln.startswith("+++ "):
             cur = ln[6:] if ln.startswith("+++ b/") else None
+        elif ln.startswith("--- "):
+            continue
         elif ln.startswith("+") and cur:
             added.append((cur, ln[1:]))
-    bad = cite_findings(added)
+        elif ln.startswith("-") and cur:
+            removed.append((cur, ln[1:]))
+    bad = cite_findings(added, removed)
     report.append(f"{'ok  ' if not bad else 'FAIL'} framework cites: {len(added)} added live lines, {len(bad)} new line-number cite(s)")
     report += [f"     {x}" for x in bad]
     return not bad
