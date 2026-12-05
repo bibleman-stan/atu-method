@@ -1,8 +1,12 @@
 # Pending Decisions — atu-method
 
-Open decisions waiting on Stan; close one by ID. Ruled ones: [`Decision-Log.md`](Decision-Log.md). How this file works: [`4-process/decisions-convention.md`](4-process/decisions-convention.md). (next: **m136**)
+Open decisions waiting on Stan; close one by ID. Ruled ones: [`Decision-Log.md`](Decision-Log.md). How this file works: [`4-process/decisions-convention.md`](4-process/decisions-convention.md). (next: **m137**)
 
 ## Open
+
+### m136 — [2026-12-04] May readers-bofm install the `pronouncing` package (the CMU pronouncing dictionary) into its Python environment? (readers-bofm)
+The w102 ruling (framework l.161) measures the 35-syllable outer bound "with a pronouncing dictionary and a stated fallback for words it lacks". None is on this machine, and readers-bofm's session refused the install as a permission matter, so the w102 build (the forced split by weight, and the review groups for long *And it came to pass* lines) is waiting.
+**Recommendation:** Allow the install. **Why:** it is what w102 asks for, and a hand-written syllable counter alone would be a stand-in that departs from the ruling. **If not:** readers-bofm builds a rule-based counter (vowel groups, the usual English adjustments), checked against the hand counts at Alma 38:5, Alma 32:19, Mosiah 7:10 and Ether 8:8, and the framework records the departure.
 
 ### m135 — [2026-12-04] Which lines must wait for your review before an engine change ships them? (atu-method)
 Framework l.165 (the human-review tier, kept by w57 (d)) sends to your v3/v4 queue, published lines kept meanwhile, "a line past the silent band (about 13 words) that keeps a licensed, guarded seam unused". Read literally, almost every join an engine change makes is such a line: the w97 build (SEAM_D3_INSIDE) has twelve, among them 1 Ne 17:22, Mosiah 24:19, 3 Ne 15:14 and Ether 2:14. In practice, increments have shipped such joins after atu-method read every changed verse and ran the two adversarial audits (increment 15 joined 2 Ne 4:12 and Mosiah 24:10 that way), so practice and the canon have diverged. The tier's other triggers (past the outer bound with no seam; a seam within one point of the decision) are rarer.
