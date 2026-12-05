@@ -62,3 +62,9 @@ If matched and the turn does NOT contain Read + Grep + Run for each cited locus:
 - `feedback_debug_trace_values.md` (trace value origin FIRST — same family)
 - `feedback_never_skip_audit_gate.md` (the §7.3 gate catches the unrun proposal; this rule prevents the proposal from reaching the gate)
 - `feedback_pre_output_checks.md` (gate #9 — the regex pre-output enforcement)
+
+## Incident 2026-12-05 — a triage relayed to Stan as fact before any branch was traced
+
+atu-method sorted readers-bofm's 21 pilot places into "the rules already agree with you; engine bugs" from receipt *strings* and a static canon read, and told Stan so. readers-bofm then traced `direct_quote` and found two of those groups were the canon working as written: Alma 5:9 and 2 Ne 33:13 are bound by FW-PERFORMATIVE (`[ours]`), and the three relatives are m41 review cases. The same turn misnamed the firing branch (l.2145 for l.2110) from a truncated string. Stan: "make sure you're effing correct before you are misnaming things and MISREPRESENTING THEM."
+
+**Rule:** a classification of a place ("engine bug", "canon bar", "review case") is a control-flow claim. It reaches Stan only after the governing branch has been observed firing (trace or probe) and the canon line read in full. Until then, label it to Stan as "mapped, not traced", or don't send it.
