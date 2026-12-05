@@ -205,7 +205,8 @@
     "SEAM_WHERE_REL": {
       "value": "1",
       "cleared": "atu-method 2026-12-04 (audit-skippable: 10 verses, read in full; joins follow the l.80 bar on two blind readers' agreed 'identifies', a70 round readers-bofm 3120009): CLEARED 8 - joins 1 Ne 5:20, 1 Ne 17:3 (as Stan's 1 Ne 5:8 'power whereby'), Mosiah 2:27, Hel 8:12, 3 Ne 21:27 (the purpose clause still splits past m122's ceiling), 3 Ne 21:28, 3 Ne 27:3; and 3 Ne 28:2 'that our ministry, wherein thou hast called us, may have an end,' (removes a line ending on the subject, m105). Lines within 35 syllables by hand count. HELD at published lines (edition-flags holds): Mosiah 7:10 (the join moves the forced split to 'come / near the walls', FORCED_SPLIT_RANK_FIRST / w102); Ether 8:8 (the join gives one line of about 45 syllables, past the outer bound, with no split: l.166 review). Both keep a now-barred 'noun / where-relative' break until w102's build settles them. Split 4 (Mosiah 23:13, Alma 61:21, Alma 34:33, 3 Ne 12:30) and other-head 2 Ne 31:21 keep published lines. Ship when the v5 diff is exactly the cleared 8.",
-      "live": "increment 23, readers-bofm 45aed16, sw v395; pages = HEAD for 1nephi, 2nephi, mosiah, helaman, 3nephi, ether; the eight read joined live, held verses unchanged (verified 2026-12-04)"
+      "live": "increment 23, readers-bofm 45aed16, sw v395; pages = HEAD for 1nephi, 2nephi, mosiah, helaman, 3nephi, ether; the eight read joined live, held verses unchanged (verified 2026-12-04)",
+      "correction": "2026-12-04 (atu-method, on its own clearance): framework l.80 bars a defining relative only INSIDE its clause; a relative that ends its clause is w87 (b)'s length-weighted seam with a defining lean, sized against Skousen. Seven of the eight joins (all but 3 Ne 28:2) are clause-final, so they rest on seam_sim's IDENTIFIED bar (l.2089), a stand-in for the unbuilt w87 (b) seam (W88_NOT_BUILT), not on l.80 as the clearance said. They stay (the defining lean leans to join, and no canon line forbids the join); W88's build re-decides them, and Skousen's yes/no at each is owed now. 2 Ne 31:21 (Skousen breaks; a 21-word line) is NOT cleared: it waits for the w87 (b) build."
     }
   },
   "awaiting_atu_method_read": {
@@ -342,7 +343,7 @@
       "W88_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w88 audited (d300168)",
         "verses": "pronoun-head bar inside the clause wherever the relative does not end it (Alma 14:14, Hel 2:8); clause-final: w87 defining lean; sentential cue which thing / for which cause -> S-a (2 Ne 26:21 must-not match); other which + noun -> review (Mosiah 7:27 must not break); free relatives no seam after wh-word; this / these + relative -> review (Mosiah 8:4, Alma 13:16, Alma 26:30 required breaks, Moroni 9:11 joined, all reported as review); 1 Ne 1:20 MUST_NOT -> watch; Jacob 2:24 measured",
-        "status": "Framework l.79 updated (this commit). Owed: readers-bofm folds it into the w85 / w87 design note (§7.3 to atu-method), builds behind a flag, fits the w87 lean against Skousen, two-lens audit."
+        "status": "Framework l.79 updated (this commit). Owed: readers-bofm folds it into the w85 / w87 design note (§7.3 to atu-method), builds behind a flag, fits the w87 lean against Skousen, two-lens audit. 2026-12-04: the a70 'identifies' verdict is run as a bar at any position (seam_sim l.2089 IDENTIFIED), so every clause-final defining relative the readers settle is joined outright; the build must apply w87 (b) there. Reach includes increment 23's seven clause-final joins and the held 2 Ne 31:21 (Skousen breaks)."
       },
       "W91_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w91 audited (8b79ed8)",
@@ -457,7 +458,7 @@
       "W75_POINTING_HEAD_WEIGHT_NOT_BUILT": {
         "found": "2026-12-04 readers-bofm (where-relative repair): Alma 61:21 'that liberty wherewith' reads undecided",
         "verses": "Alma 61:21 and every relative on a head led by that / those / such (not these, same)",
-        "status": "owed: wiki seam.md l.82 - a head led by a pointing word leans to 'defines' as a WEIGHT since w75, not a bar ([ours], no source states it); seam_sim's relative branch does not carry it. Build as w75's weight behind a switch, reach report first. It does not settle the bar: such cases still go to the a70 readers."
+        "status": "owed: wiki seam.md l.82 - a head led by a pointing word leans to 'defines' as a WEIGHT since w75, not a bar ([ours], no source states it); seam_sim's relative branch does not carry it. Build as w75's weight behind a switch, reach report first. It does not settle the bar: such cases still go to the a70 readers. CLOSED 2026-12-04, false class: the weight is built and live (SEAM_HEAD_WEIGHT=1 in edition-flags; seam_sim l.2080-2088 adds -2 on a head led by that / those / such). It cannot settle an undecided relative, which still returns as review (l.2096-2097), as w75 intends. atu-method relayed readers-bofm's 'not implemented' without grepping; corrected."
       },
       "WHEN_CLAUSE_READ_AS_RELATIVE": {
         "found": "2026-12-04 readers-bofm probe of Mosiah 7:10 (SEAM_WHERE_REL hold)",
