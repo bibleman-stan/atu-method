@@ -507,6 +507,11 @@
         "found": "2026-12-04 W102 over-merge lens + readers-bofm probe (in-bound joins the 25-word proxy had hidden)",
         "verses": "2 Ne 25:8 'and confine the words unto mine own people; / for I know that they shall be of great worth'",
         "status": "owed: a finite reason 'for' that _m119_site does not catch (m119 (a) lifted the finite reason join). Probe; may share a cause with A21_JD_ON_CORRELATIVE."
+      },
+      "RULE15_VALIDATOR_SUPERSEDED": {
+        "found": "2026-12-04 increment 26 gate: Rule 15 vocative 208 -> 209 at Moroni 7:14",
+        "verses": "deployed Moroni 7:14 'Wherefore, take heed, / my beloved brethren, / that ye do not judge' (address alone on a line); candidate joins it (BAR_COMP), as Moroni 7:19, Alma 24:7",
+        "status": "owed (readers-bofm): validate_rule_15_vocative.py enforces 'true vocatives earn their own line' (2026-04-26), superseded by m65 (Stan 2026-12-02), framework l.69 / l.90: a form of address never stands as a line by itself, save the quoted speaker's whole turn; inside a longer turn it stays with its clause. Rewrite the validator to m65 with in-script calibration; the rise is not a regression, no re-baseline question to Stan. Then count every form of address alone on a line in v5 (live canon violations) as a class to fix."
       }
     }
   },
