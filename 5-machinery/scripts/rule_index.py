@@ -37,6 +37,7 @@ OUT = HUB / "2-evidence" / "rule-index.md"
 
 # (corpus, repo, glob relative to the repo)
 SOURCES = [
+    ("framework (cross)", "atu-method", "1-method/framework.md"),   # inline {FW-...} tags (framework_ids.py)
     ("hebrew (cross)", "atu-method", "1-method/binding-rules-hebrew.md"),
     ("greek (cross)", "atu-method", "1-method/binding-rules-greek.md"),
     ("lxx", "atu-method", "1-method/binding-rules-lxx.md"),
@@ -69,6 +70,8 @@ GRK_HEADING = re.compile(r"^#{2,4}\s+(?P<id>GRK-G\d{1,2})\s+(?P<title>[A-Z].*?)\
 REGISTRY_ROW = re.compile(
     r"^\|\s*\**(?P<id>(?:(?:BOFM|GNT)-)?(?:R\d{1,2}[a-z]?(?:-[A-Za-z]+(?:-\d+)?)?|M\d-(?:[A-Za-z]+-)?\d))\**\s*\|"
     r"\s*\**(?P<title>[A-Za-z(][^|]*?)\**\s*\|")
+# framework.md rule IDs: an inline tag at the start of the rule's own line, "- {FW-BAR-COMP} separate ..."
+FW_TAG = re.compile(r"^(?:>\s*)?\s*(?:[-*]\s+|\d+\.\s+)?\{(?P<id>FW-[A-Z0-9]+(?:-[A-Z0-9]+)*)\}\s+(?P<title>.*)$")
 JM_BULLET = re.compile(r"^- \*\*(?P<id>(?:TNK-)?JM(?:\d+[a-z]?)?-[a-z0-9-]+)\*\*\s*[—–-]\s*(?P<title>.+)$")
 FENCE = re.compile(r"^\s*(```|~~~)")
 STATUS_WORDS = re.compile(r"SUBSUMED|RETIRED|RETRACTED|SUPERSEDED|DEPRECATED", re.I)
@@ -90,8 +93,13 @@ def parse(lines):
             m, kind = REGISTRY_ROW.match(line), "registry"
         if not m:
             m, kind = JM_BULLET.match(line), "listing"
+        if not m:
+            m, kind = FW_TAG.match(line), "heading"
         if m:
             title = (m.groupdict().get("title") or "").strip("* ")
+            if m.re is FW_TAG:     # the bold lead, else the first words
+                b = re.match(r"\*\*(.+?)\*\*", title)
+                title = (b.group(1) if b else " ".join(title.split()[:10])).strip("*: ")
             yield n, m.group("id").lstrip("§"), title, kind
 
 
@@ -139,17 +147,21 @@ def calibrate():
         "### BOFM-EP-1: \"According To\" Manner vs. Source",
         "### BOFM-M4-1: Subject-Orphan Predicate Completion",
         "## GRK-G1 Object-slot test[^1]",
+        "   - {FW-BAR-COMP} separate a verb from a complement it requires.",
+        ">   - {FW-REL-W47} **Relatives and participles on a noun (atu-nlp-wiki w47).** Grammar",
     ]
     want = ["R28", "B5", "LXX-B5", "R28-ext", "M4-GNT-1", "R18a-GNT", "G1",
             "JM125-verb-object-bond", "JM13-maqqef-group",
             "TNK-JM154-verbless-clause-nucleus", "TNK-JM103e-compound-prep-object",
-            "TNK-JM-oath-formula", "GNT-R11", "BOFM-EP-1", "BOFM-M4-1", "GRK-G1"]
+            "TNK-JM-oath-formula", "GNT-R11", "BOFM-EP-1", "BOFM-M4-1", "GRK-G1",
+            "FW-BAR-COMP", "FW-REL-W47"]
     bad = [
         "```", "# R11 — Direct speech introduction (canon §3.6)", "```",  # inside a fence
         "### H1. The 2026-04-30 cascade-on-main-thread anti-pattern",       # numbered list, not a rule
         "### 3.2 Overview of the rules",
         "## Constraints in this file",
         "R28 — a mention in running prose",
+        "the bar (see {FW-BAR-COMP} above) in running prose",           # a cite, not a definition
     ]
     got = [i for _, i, _, _ in parse(good)]
     stray = [i for _, i, _, _ in parse(bad)]

@@ -173,7 +173,53 @@ def calibrate() -> bool:
     bad = id_findings("### m2 — open\n### m3 — a\n### m3 — b\n(next: **m3**)\n", "| **m1** | x |\n| **m1** | y |\n| **m2** | z |\n")
     ok5 = good == [] and len(bad) == 4
     print(f"  [{'PASS' if ok5 else 'FAIL'}] decision IDs: clean set passes; reuse, double-open, open+logged, stale counter flagged ({bad})")
-    return ok and ok2 and ok3 and ok4 and ok5
+    c = cite_findings([("2-evidence/bofm-cleared-switches.json", "barred by framework l.80 (clause-final)"),
+                       ("Pending-Decisions.md", "the bar at l.75 holds"),
+                       ("2-evidence/bofm-cleared-switches.json", "seam_sim.py l.2163 returns a bar"),
+                       ("2-evidence/bofm-cleared-switches.json", "FW-BAR-REL: barred inside its clause"),
+                       ("Decision-Log.md", "framework l.80"),
+                       ("2-evidence/bofm-cleared-switches.json", "wiki seam.md l.82 says")])
+    ok6 = len(c) == 2 and "l.80" in c[0] and "l.75" in c[1]
+    print(f"  [{'PASS' if ok6 else 'FAIL'}] framework cites: l.NN flagged in live files; other files' lines, IDs and archival files pass ({c})")
+    return ok and ok2 and ok3 and ok4 and ok5 and ok6
+
+
+# Consolidation plan v2 step 4 (Stan 2026-12-04, "compounding improvement"): framework rules carry
+# stable IDs ({FW-...}, framework_ids.py); a line-number cite goes wrong on every edit. New text in
+# atu-method's LIVE files must cite the ID. Old cites stay as dated records (they were written against
+# earlier line numbers); archival files are out of scope.
+LIVE_CITE_FILES = ("2-evidence/bofm-cleared-switches.json", "5-machinery/rulings-execution.json",
+                   "Pending-Decisions.md", "CLAUDE.md", "1-method/")
+FW_LINE_CITE = re.compile(r"framework(?:\.md)?\s*(?:l\.|line\s+|:)\s*\d{1,3}\b|(?<![\w./-])l\.\s?\d{2,3}\b")
+OTHER_FILE = re.compile(r"[\w-]+\.(?:py|json|tsv|txt)\b|seam_sim|seam\.md|wiki|matrix|canon\b|Open-Work|validator")
+
+
+def cite_findings(added: list) -> list:
+    """added: [(path, line)] of lines a change adds. Flags a framework line cite in a live file;
+    a bare l.NN counts as one only when no other file is named in the 40 characters before it."""
+    out = []
+    for path, line in added:
+        if not path.startswith(LIVE_CITE_FILES):
+            continue
+        for m in FW_LINE_CITE.finditer(line):
+            if not m.group(0).startswith("framework") and OTHER_FILE.search(line[max(0, m.start() - 40):m.start()]):
+                continue
+            out.append(f"{path}: '{m.group(0)}' - cite the rule ID ({{FW-...}}; framework_ids.py --resolve)")
+    return out
+
+
+def framework_cites(report: list) -> bool:
+    diff = run(["git", "diff", "HEAD", "-U0", "--", *LIVE_CITE_FILES], cwd=REPO)[1]
+    added, cur = [], None
+    for ln in diff.splitlines():
+        if ln.startswith("+++ "):
+            cur = ln[6:] if ln.startswith("+++ b/") else None
+        elif ln.startswith("+") and cur:
+            added.append((cur, ln[1:]))
+    bad = cite_findings(added)
+    report.append(f"{'ok  ' if not bad else 'FAIL'} framework cites: {len(added)} added live lines, {len(bad)} new line-number cite(s)")
+    report += [f"     {x}" for x in bad]
+    return not bad
 
 
 def decision_ids(report: list) -> bool:
@@ -328,6 +374,7 @@ def main() -> int:
     ok &= pointers(report, waivers, a.write_waivers)
     ok &= proposals(report)
     ok &= decision_ids(report)
+    ok &= framework_cites(report)
     if a.sites:
         ok &= sites(report)
     if a.bofm_validators:

@@ -45,24 +45,116 @@ These rule numbers exist in more than one corpus; the titles show whether it is 
 - **M4-1**: bofm: *Subject-Orphan Predicate Completion* · gnt: *Subject-Orphan Predicate Completion (Greek Instantiatio*
 - **R18a**: bofm: *Patriarch-Deity-Triad Fixed Formula* · gnt: *Patriarch-Deity-Triad Indivisibility*
 
+## framework (cross) (87)
+
+| ID | Title | Defined at | Validators |
+|---|---|---|---|
+| **FW-SEAM** | Grammar licenses where a break *may* fall: at a seam | `atu-method/1-method/framework.md:24` | — |
+| **FW-SEAM-SA** | S-a clause-like:** between clauses, main or subordinate, and before a | `atu-method/1-method/framework.md:25` | — |
+| **FW-SEAM-SA-SERIES** | A series of three or more co-functional participle clauses, each | `atu-method/1-method/framework.md:29` | — |
+| **FW-SEAM-SG-RETIRED** ⚠ | S-g after a heavy subject, retired as a seam of | `atu-method/1-method/framework.md:33` | — |
+| **FW-SEAM-SB** | S-b member:** between coordinated members (*either … or*, *both … | `atu-method/1-method/framework.md:34` | — |
+| **FW-SEAM-SC** | S-c non-integrated:** around a nonrestrictive apposition (a restrictive one, "my | `atu-method/1-method/framework.md:35` | — |
+| **FW-SEAM-SD** | S-d fronted:** after a fronted element: a topic, but never | `atu-method/1-method/framework.md:41` | — |
+| **FW-SEAM-SE** | S-e regulatory:** before a stand-alone *yea*, from a closed per-corpus | `atu-method/1-method/framework.md:42` | — |
+| **FW-SEAM-SF** | S-f resumption:** where an interrupted clause resumes after an aside. | `atu-method/1-method/framework.md:43` | — |
+| **FW-SEAM-SH** | S-h adjunct phrase** (w52; `[ours]`: carrying Marschall's T3(b) over to | `atu-method/1-method/framework.md:44` | — |
+| **FW-SEAM-NOPUNCT** | Every seam detector keys on punctuation-invariant structure. The punctuation bar | `atu-method/1-method/framework.md:67` | — |
+| **FW-ADDRESS** | The break before an interjection or a form of address | `atu-method/1-method/framework.md:69` | — |
+| **FW-GUARD** | The guard: §2.1.** A licensed break may be taken only | `atu-method/1-method/framework.md:70` | — |
+| **FW-BARS** | (a) The grammar bars** (m86; seam.md § "Not a seam"; | `atu-method/1-method/framework.md:72` | — |
+| **FW-BAR-LINEEND** | end a line right after any of these, when its | `atu-method/1-method/framework.md:73` | — |
+| **FW-BAR-AUX** | separate an auxiliary or copula from its verb, even across | `atu-method/1-method/framework.md:74` | — |
+| **FW-BAR-COMP** | separate a verb from a complement it requires. That covers | `atu-method/1-method/framework.md:75` | — |
+| **FW-BAR-ADJCOMP** | separate an adjective from its complement ("desirous to know"); | `atu-method/1-method/framework.md:76` | — |
+| **FW-BAR-CORREL** | separate the first term of a correlative from its second | `atu-method/1-method/framework.md:77` | — |
+| **FW-BAR-CLEFT** | cut a cleft; | `atu-method/1-method/framework.md:78` | — |
+| **FW-BAR-NP** | cut a noun phrase inside itself, either a prenominal modifier | `atu-method/1-method/framework.md:79` | — |
+| **FW-BAR-REL** | separate a noun or pronoun from a relative, participle or | `atu-method/1-method/framework.md:80` | — |
+| **FW-BAR-CLOSURE** | The closure tests that are grammar also bar: pro-drop and | `atu-method/1-method/framework.md:82` | — |
+| **FW-GUARD-BC** | (b) Backward containment** (`[ours]`) stays a guard (m86, m90). Its | `atu-method/1-method/framework.md:84` | — |
+| **FW-RBARS** | (c) Rulings that bar | `atu-method/1-method/framework.md:86` | — |
+| **FW-RBAR-SHAREDAUX** | A bare verb never splits from the auxiliary or modal | `atu-method/1-method/framework.md:87` | — |
+| **FW-RBAR-SUBJ** | m40's subject bar: no break inside a subject before its | `atu-method/1-method/framework.md:88` | — |
+| **FW-RBAR-AICTP** | BoFM's "And it came to pass" never stands as a | `atu-method/1-method/framework.md:89` | — |
+| **FW-RBAR-LONE** | A bare function word, an interjection, a hortatory particle or | `atu-method/1-method/framework.md:90` | — |
+| **FW-RBAR-FLOOR** | The 3-word floor is `[ours]` (no source sets a word | `atu-method/1-method/framework.md:91` | — |
+| **FW-RBAR-OURS** | Every ruling tagged `[ours]` in the status key keeps its | `atu-method/1-method/framework.md:92` | — |
+| **FW-GUARD-SENT** | A guard failure never joins two independent sentences: that case | `atu-method/1-method/framework.md:94` | — |
+| **FW-ACT** | Activation.** **At a clause seam (S-a)**, a break that is | `atu-method/1-method/framework.md:95` | — |
+| **FW-MOT** | Motivations** (seam.md) | `atu-method/1-method/framework.md:104` | — |
+| **FW-MOT-D3** | discontinuity of time, place, participant or action (matrix D3). **Every | `atu-method/1-method/framework.md:105` | — |
+| **FW-MOT-D4** | a parallel member (D4), on two grounds (w60): (i) a | `atu-method/1-method/framework.md:106` | — |
+| **FW-MOT-D5** | an author marker from §2.2's closed registry (D5); | `atu-method/1-method/framework.md:112` | — |
+| **FW-MOT-SCSF** | an interruption or its resumption (S-c, S-f); | `atu-method/1-method/framework.md:113` | — |
+| **FW-MOT-REF** | a new referent. | `atu-method/1-method/framework.md:114` | — |
+| **FW-WT** | Weights**, the rules w46 (a′) grades TENDENCY. Each adds to | `atu-method/1-method/framework.md:115` | — |
+| **FW-WT-OURS** | Weights tagged `[ours]` | `atu-method/1-method/framework.md:122` | — |
+| **FW-WT-SAMEEVENT** | the bare same-event coordinated verb (m37 (c)'s first sentence and | `atu-method/1-method/framework.md:123` | — |
+| **FW-WT-N3** | the N=3+ cliff; | `atu-method/1-method/framework.md:124` | — |
+| **FW-WT-SUBJ** | m40's subject bar at the sites m93 and m96 name, | `atu-method/1-method/framework.md:125` | — |
+| **FW-WT-SHAREDAUX** | a pair of verbs that share one auxiliary or modal, | `atu-method/1-method/framework.md:126` | — |
+| **FW-WT-PAIR** | a pair of members joined by *and* under one governor | `atu-method/1-method/framework.md:140` | — |
+| **FW-CF** | Counterforces | `atu-method/1-method/framework.md:141` | — |
+| **FW-CF-CONT** | continuity, which joins only when both tail signs hold: the | `atu-method/1-method/framework.md:142` | — |
+| **FW-CALIB** | Weights, curve and threshold are per-corpus calibration starting points (m86 | `atu-method/1-method/framework.md:149` | — |
+| **FW-WITNESS** | Outside witnesses measure.** Success is judged against witnesses not derived | `atu-method/1-method/framework.md:150` | — |
+| **FW-SIZE** | Size sets the pressure. It never creates a seam, never | `atu-method/1-method/framework.md:152` | — |
+| **FW-SIZE-FRAMECOUNT** | A frame-marker's words are not counted** in a line's length | `atu-method/1-method/framework.md:159` | — |
+| **FW-SIZE-BAND** | Which band governs is an audience question.** The BoFM's initial | `atu-method/1-method/framework.md:160` | — |
+| **FW-SIZE-OUTER** | Past the outer bound** (Marschall L2, 35 syllables; about 25 | `atu-method/1-method/framework.md:161` | — |
+| **FW-REVIEW** | Scrutiny keeps two tiers | `atu-method/1-method/framework.md:162` | — |
+| **FW-GAUGE** | BoFM: Skousen is the gauge for each weight's length curve | `atu-method/1-method/framework.md:169` | — |
+| **FW-KEEP** | Length is a cost on keeping a line whole, never | `atu-method/1-method/framework.md:181` | — |
+| **FW-KEEP-JD** | A ratified join-default is one, for example a trailing purpose | `atu-method/1-method/framework.md:183` | — |
+| **FW-KEEP-CEIL** | Each keep-reason has a word ceiling**, save one: w98's frame | `atu-method/1-method/framework.md:185` | — |
+| **FW-KEEP-GOLD** | A keep-reason counts only once its detector is scored on | `atu-method/1-method/framework.md:186` | — |
+| **FW-KEEP-R7** | BOFM-R7 folds into one purpose keep-reason:** any main verb, finite | `atu-method/1-method/framework.md:187` | — |
+| **FW-SIZE-FORMULAS** | m103's no-count rule extends to a closed, named list of | `atu-method/1-method/framework.md:188` | — |
+| **FW-KEEP-SCOPE** | Scope | `atu-method/1-method/framework.md:192` | — |
+| **FW-BASIS** | A rule's force may not exceed its basis** (atu-nlp-wiki w65 | `atu-method/1-method/framework.md:196` | — |
+| **FW-W66** | Batch w66 (ruled 2026-12-03, "we'll go w/your recs") | `atu-method/1-method/framework.md:204` | — |
+| **FW-W71** | w71 (b)** (Stan 2026-12-03: *"w71b"*). The verb–object and verb–complement bars | `atu-method/1-method/framework.md:212` | — |
+| **FW-GUARD-STATUS** | Status of each rule below** (Stan's ruling of atu-nlp-wiki w46 | `atu-method/1-method/framework.md:218` | — |
+| **FW-REL-W47** | Relatives and participles on a noun (atu-nlp-wiki w47).** Grammar's own | `atu-method/1-method/framework.md:224` | — |
+| **FW-SERIES-W48** | Series (w48, `[ours]`).** Once a series of three or more | `atu-method/1-method/framework.md:229` | — |
+| **FW-TEST-FWD** | Forward grammatical closure** — the line is grammatically complete on | `atu-method/1-method/framework.md:234` | — |
+| **FW-TEST-BWD** | Backward referential self-containment** — the line's referents are established in | `atu-method/1-method/framework.md:236` | — |
+| **FW-ASYM** | Asymmetry | `atu-method/1-method/framework.md:240` | — |
+| **FW-PERFORMATIVE** | The performative assertion-matrix is settled by this:** a first-person performative | `atu-method/1-method/framework.md:245` | — |
+| **FW-QUOTE** | Quote-status is not sufficient by itself; it counts when a | `atu-method/1-method/framework.md:247` | — |
+| **FW-REL-BIND** | Restrictive relative clause binding** is a corollary: restrictive relatives bind | `atu-method/1-method/framework.md:249` | — |
+| **FW-REASON** | Reason clauses** (m14 Q1, 2026-11-30). A reason clause **inside a | `atu-method/1-method/framework.md:251` | — |
+| **FW-ALLOW** | Six allowances worked out on Book of Mormon English** — | `atu-method/1-method/framework.md:253` | — |
+| **FW-CLASS** | Named classes** (m46; ruled as m81, 2026-12-01). A line that | `atu-method/1-method/framework.md:263` | — |
+| **FW-CLASS-0** | Class 0 — grounds admitted before m46**, named here in | `atu-method/1-method/framework.md:265` | — |
+| **FW-CLASS-1** | Class 1 — descriptive participial asides** (m45, ruled as m80 | `atu-method/1-method/framework.md:266` | — |
+| **FW-CAND-PERIOD** | Candidate, not admitted — member of a rhetorical period.** The | `atu-method/1-method/framework.md:275` | — |
+| **FW-CAND-REITSUBJ** | Candidate, not admitted — a reiterated subject with an apposition | `atu-method/1-method/framework.md:282` | — |
+| **FW-PUNCT** | Punctuation has ZERO force — including parser decisions conditioned on | `atu-method/1-method/framework.md:293` | — |
+| **FW-MARKER** | A candidate line that is **closure-eligible under (A)** — forward-closed | `atu-method/1-method/framework.md:303` | — |
+| **FW-MARKER-REG** | Registry discipline.** Each marker is registered per-corpus with its bidirectional-test | `atu-method/1-method/framework.md:312` | — |
+| **FW-DEFAULT** | Default action**: a break that grammar licenses (§2 step 1, | `atu-method/1-method/framework.md:314` | — |
+| **FW-MARKER-A1** | BoFM registry exception to condition (ii) — the verbless amplifier | `atu-method/1-method/framework.md:316` | — |
+
 ## hebrew (cross) (14)
 
 | ID | Title | Defined at | Validators |
 |---|---|---|---|
 | **HEB-B1** | Vocative binds backward | `atu-method/1-method/binding-rules-hebrew.md:15` | — |
-| **HEB-B2** | Appositive (object-marker check) | `atu-method/1-method/binding-rules-hebrew.md:21` | — |
-| **HEB-B3** | Restrictive ʾăšer binds backward | `atu-method/1-method/binding-rules-hebrew.md:28` | — |
-| **HEB-B4** | REMOVED | `atu-method/1-method/binding-rules-hebrew.md:36` | — |
-| **HEB-B5** | Wayhi temporal frame binds forward | `atu-method/1-method/binding-rules-hebrew.md:42` | — |
-| **HEB-B6** | Casus pendens resumption | `atu-method/1-method/binding-rules-hebrew.md:48` | — |
-| **HEB-B7** | Bare wayyiqtol pair (hendiadys-like) | `atu-method/1-method/binding-rules-hebrew.md:54` | — |
-| **HEB-B8** | Hineh-presentative + asyndetic-qatal attribute | `atu-method/1-method/binding-rules-hebrew.md:60` | — |
-| **HEB-B9** | Ne'um authenticating formula | `atu-method/1-method/binding-rules-hebrew.md:66` | — |
-| **HEB-B10** | Purposive infinitive construct | `atu-method/1-method/binding-rules-hebrew.md:72` | — |
-| **HEB-B11** | Verb-of-cognition + ki-complement | `atu-method/1-method/binding-rules-hebrew.md:78` | — |
-| **HEB-B12** | Reop forward-binding | `atu-method/1-method/binding-rules-hebrew.md:84` | — |
-| **HEB-B13** | Participial attribute (refined) | `atu-method/1-method/binding-rules-hebrew.md:90` | — |
-| **HEB-B14** | Asyndetic predicate (yiqtol / qatal without waw) | `atu-method/1-method/binding-rules-hebrew.md:97` | — |
+| **HEB-B2** | Appositive (object-marker check) | `atu-method/1-method/binding-rules-hebrew.md:22` | — |
+| **HEB-B3** | Restrictive ʾăšer binds backward | `atu-method/1-method/binding-rules-hebrew.md:29` | — |
+| **HEB-B4** | REMOVED | `atu-method/1-method/binding-rules-hebrew.md:37` | — |
+| **HEB-B5** | Wayhi temporal frame binds forward | `atu-method/1-method/binding-rules-hebrew.md:43` | — |
+| **HEB-B6** | Casus pendens resumption | `atu-method/1-method/binding-rules-hebrew.md:54` | — |
+| **HEB-B7** | Bare wayyiqtol pair (hendiadys-like) | `atu-method/1-method/binding-rules-hebrew.md:65` | — |
+| **HEB-B8** | Hineh-presentative + asyndetic-qatal attribute | `atu-method/1-method/binding-rules-hebrew.md:71` | — |
+| **HEB-B9** | Ne'um authenticating formula | `atu-method/1-method/binding-rules-hebrew.md:77` | — |
+| **HEB-B10** | Purposive infinitive construct | `atu-method/1-method/binding-rules-hebrew.md:83` | — |
+| **HEB-B11** | Verb-of-cognition + ki-complement | `atu-method/1-method/binding-rules-hebrew.md:89` | — |
+| **HEB-B12** | Reop forward-binding | `atu-method/1-method/binding-rules-hebrew.md:95` | — |
+| **HEB-B13** | Participial attribute (refined) | `atu-method/1-method/binding-rules-hebrew.md:101` | — |
+| **HEB-B14** | Asyndetic predicate (yiqtol / qatal without waw) | `atu-method/1-method/binding-rules-hebrew.md:108` | — |
 
 ## greek (cross) (3)
 
@@ -78,51 +170,51 @@ These rule numbers exist in more than one corpus; the titles show whether it is 
 |---|---|---|---|
 | **LXX-B0** | Same-Hebrew-source-atom collapse (the projection shortcut) | `atu-method/1-method/binding-rules-lxx.md:64` | — |
 | **LXX-B1** | Vocative nominative-of-address binds backward | `atu-method/1-method/binding-rules-lxx.md:76` | — |
-| **LXX-B2** | Restrictive ὅς / ὅστις binds backward | `atu-method/1-method/binding-rules-lxx.md:88` | — |
-| **LXX-B3** | καὶ ἐγένετο + temporal anchor binds forward — DEFAULT-DISABLED (v2) | `atu-method/1-method/binding-rules-lxx.md:101` | — |
-| **LXX-B4** | Purposive τοῦ + infinitive binds backward | `atu-method/1-method/binding-rules-lxx.md:115` | — |
-| **LXX-B5** | Bare λέγων / εἶπεν speech-frame complement binds forward | `atu-method/1-method/binding-rules-lxx.md:127` | — |
-| **LXX-B6** | Genitive absolute binds backward (Greek-original) | `atu-method/1-method/binding-rules-lxx.md:139` | — |
-| **LXX-B7** | ὅτι complement of cognition / perception binds backward | `atu-method/1-method/binding-rules-lxx.md:152` | — |
-| **LXX-B8** | Discourse particle δέ / γάρ / μέν / οὖν: NO-OP (clarification rule) | `atu-method/1-method/binding-rules-lxx.md:164` | — |
-| **LXX-B9** | Asyndetic predicate (Hebrew HEB-B14 analog): NOT PORTED | `atu-method/1-method/binding-rules-lxx.md:175` | — |
-| **LXX-B10** | Hineh-presentative (Hebrew HEB-B8): partially ported via LXX-B0 | `atu-method/1-method/binding-rules-lxx.md:185` | — |
-| **LXX-B11** | Casus pendens (Hebrew HEB-B6): NOT PORTED | `atu-method/1-method/binding-rules-lxx.md:195` | — |
-| **LXX-B12** | Ne'um authenticating formula (Hebrew HEB-B9): partially ported | `atu-method/1-method/binding-rules-lxx.md:205` | — |
-| **LXX-B13** | Participial attribute with εἰμί (Hebrew HEB-B13 analog) | `atu-method/1-method/binding-rules-lxx.md:217` | — |
+| **LXX-B2** | Restrictive ὅς / ὅστις binds backward | `atu-method/1-method/binding-rules-lxx.md:89` | — |
+| **LXX-B3** | καὶ ἐγένετο + temporal anchor binds forward — DEFAULT-DISABLED (v2) | `atu-method/1-method/binding-rules-lxx.md:102` | — |
+| **LXX-B4** | Purposive τοῦ + infinitive binds backward | `atu-method/1-method/binding-rules-lxx.md:116` | — |
+| **LXX-B5** | Bare λέγων / εἶπεν speech-frame complement binds forward | `atu-method/1-method/binding-rules-lxx.md:128` | — |
+| **LXX-B6** | Genitive absolute binds backward (Greek-original) | `atu-method/1-method/binding-rules-lxx.md:140` | — |
+| **LXX-B7** | ὅτι complement of cognition / perception binds backward | `atu-method/1-method/binding-rules-lxx.md:153` | — |
+| **LXX-B8** | Discourse particle δέ / γάρ / μέν / οὖν: NO-OP (clarification rule) | `atu-method/1-method/binding-rules-lxx.md:165` | — |
+| **LXX-B9** | Asyndetic predicate (Hebrew HEB-B14 analog): NOT PORTED | `atu-method/1-method/binding-rules-lxx.md:176` | — |
+| **LXX-B10** | Hineh-presentative (Hebrew HEB-B8): partially ported via LXX-B0 | `atu-method/1-method/binding-rules-lxx.md:186` | — |
+| **LXX-B11** | Casus pendens (Hebrew HEB-B6): NOT PORTED | `atu-method/1-method/binding-rules-lxx.md:196` | — |
+| **LXX-B12** | Ne'um authenticating formula (Hebrew HEB-B9): partially ported | `atu-method/1-method/binding-rules-lxx.md:206` | — |
+| **LXX-B13** | Participial attribute with εἰμί (Hebrew HEB-B13 analog) | `atu-method/1-method/binding-rules-lxx.md:218` | — |
 
 ## bofm (28)
 
 | ID | Title | Defined at | Validators |
 |---|---|---|---|
-| **BOFM-R1** | AICTP Formula Integrity | `readers-bofm/1-method/colometry-canon.md:391` | — |
-| **BOFM-R5** | Equivalence "Or" as Appositive | `readers-bofm/1-method/colometry-canon.md:442` | — |
-| **BOFM-R6** | Causal Clauses Break | `readers-bofm/1-method/colometry-canon.md:519` | — |
-| **BOFM-R7** | Purpose Clauses Break | `readers-bofm/1-method/colometry-canon.md:584` | — |
-| **BOFM-R9** | Never End a Line on a Conjunction | `readers-bofm/1-method/colometry-canon.md:667` | — |
-| **BOFM-R10** | Never Split Verb from Direct Object | `readers-bofm/1-method/colometry-canon.md:704` | — |
-| **BOFM-R11** | Never End a Line on an Article (Determiner) | `readers-bofm/1-method/colometry-canon.md:776` | — |
-| **BOFM-R12** | Never Split Auxiliary from Main Verb | `readers-bofm/1-method/colometry-canon.md:813` | — |
-| **BOFM-R13a** | Never End a Line on a Preposition Seeking Its Object | `readers-bofm/1-method/colometry-canon.md:930` | — |
-| **BOFM-R15** | Vocative Units Are Indivisible | `readers-bofm/1-method/colometry-canon.md:969` | — |
-| **BOFM-R16** | Dangling "That" After AICTP | `readers-bofm/1-method/colometry-canon.md:1054` | — |
-| **BOFM-R17** | Complement Integrity | `readers-bofm/1-method/colometry-canon.md:1109` | — |
-| **BOFM-R18** | Fixed Idiom Integrity | `readers-bofm/1-method/colometry-canon.md:1208` | — |
-| **BOFM-R18a** | Patriarch-Deity-Triad Fixed Formula | `readers-bofm/1-method/colometry-canon.md:1272` | — |
-| **BOFM-R19** | Cataphoric "That"/Relative Clauses Break; Anaphoric Merge | `readers-bofm/1-method/colometry-canon.md:1338` | — |
-| **BOFM-R20** | No-Anchor Rule | `readers-bofm/1-method/colometry-canon.md:1444` | — |
-| **BOFM-R21** | Participial Absolute Integrity | `readers-bofm/1-method/colometry-canon.md:1557` | — |
-| **BOFM-R22** | Divine Title Appositives | `readers-bofm/1-method/colometry-canon.md:1616` | — |
-| **BOFM-R23** | Date Colophon Integrity | `readers-bofm/1-method/colometry-canon.md:1749` | — |
-| **BOFM-R26** | Adjective (or NOUN-as-Predicate) + "That" Complement Stays Together | `readers-bofm/1-method/colometry-canon.md:1881` | — |
-| **BOFM-R28** | Speech-Act Announcement After Frame | `readers-bofm/1-method/colometry-canon.md:2096` | — |
-| **BOFM-R29** | Bare Infinitival Orphan Integrity | `readers-bofm/1-method/colometry-canon.md:2179` | — |
-| **BOFM-M4-1** | Subject-Orphan Predicate Completion | `readers-bofm/1-method/colometry-canon.md:2656` | `readers-bofm/5-machinery/validators/colometry/validate_m4_bofm_1_subject_orphan.py` |
-| **BOFM-R27** | "Insomuch That" Binding | `readers-bofm/1-method/colometry-canon.md:1961` | — |
-| **BOFM-EP-1** | "According To" Manner vs. Source | `readers-bofm/1-method/colometry-canon.md:2249` | — |
-| **BOFM-EP-3** | Inverted Predicate | `readers-bofm/1-method/colometry-canon.md:2343` | — |
-| **BOFM-EP-4** | Title/Role Stays With Its Domain | `readers-bofm/1-method/colometry-canon.md:2439` | — |
-| **BOFM-EP-5** | Virtue/Vice Lists | `readers-bofm/1-method/colometry-canon.md:2536` | — |
+| **BOFM-R1** | AICTP Formula Integrity | `readers-bofm/1-method/colometry-canon.md:415` | — |
+| **BOFM-R5** | Equivalence "Or" as Appositive | `readers-bofm/1-method/colometry-canon.md:466` | — |
+| **BOFM-R6** | Causal Clauses Break | `readers-bofm/1-method/colometry-canon.md:544` | — |
+| **BOFM-R7** | Purpose Clauses Break | `readers-bofm/1-method/colometry-canon.md:610` | — |
+| **BOFM-R9** | Never End a Line on a Conjunction | `readers-bofm/1-method/colometry-canon.md:699` | — |
+| **BOFM-R10** | Never Split Verb from Direct Object | `readers-bofm/1-method/colometry-canon.md:737` | — |
+| **BOFM-R11** | Never End a Line on an Article (Determiner) | `readers-bofm/1-method/colometry-canon.md:811` | — |
+| **BOFM-R12** | Never Split Auxiliary from Main Verb | `readers-bofm/1-method/colometry-canon.md:849` | — |
+| **BOFM-R13a** | Never End a Line on a Preposition Seeking Its Object | `readers-bofm/1-method/colometry-canon.md:967` | — |
+| **BOFM-R15** | Vocative Units Are Indivisible | `readers-bofm/1-method/colometry-canon.md:1007` | — |
+| **BOFM-R16** | Dangling "That" After AICTP | `readers-bofm/1-method/colometry-canon.md:1094` | — |
+| **BOFM-R17** | Complement Integrity | `readers-bofm/1-method/colometry-canon.md:1160` | — |
+| **BOFM-R18** | Fixed Idiom Integrity | `readers-bofm/1-method/colometry-canon.md:1261` | — |
+| **BOFM-R18a** | Patriarch-Deity-Triad Fixed Formula | `readers-bofm/1-method/colometry-canon.md:1327` | — |
+| **BOFM-R19** | Cataphoric "That"/Relative Clauses Break; Anaphoric Merge | `readers-bofm/1-method/colometry-canon.md:1395` | — |
+| **BOFM-R20** | No-Anchor Rule | `readers-bofm/1-method/colometry-canon.md:1504` | — |
+| **BOFM-R21** | Participial Absolute Integrity | `readers-bofm/1-method/colometry-canon.md:1619` | — |
+| **BOFM-R22** | Divine Title Appositives | `readers-bofm/1-method/colometry-canon.md:1680` | — |
+| **BOFM-R23** | Date Colophon Integrity | `readers-bofm/1-method/colometry-canon.md:1813` | — |
+| **BOFM-R26** | Adjective (or NOUN-as-Predicate) + "That" Complement Stays Together | `readers-bofm/1-method/colometry-canon.md:1947` | — |
+| **BOFM-R28** | Speech-Act Announcement After Frame | `readers-bofm/1-method/colometry-canon.md:2165` | — |
+| **BOFM-R29** | Bare Infinitival Orphan Integrity | `readers-bofm/1-method/colometry-canon.md:2250` | — |
+| **BOFM-M4-1** | Subject-Orphan Predicate Completion | `readers-bofm/1-method/colometry-canon.md:2737` | `readers-bofm/5-machinery/validators/colometry/validate_m4_bofm_1_subject_orphan.py` |
+| **BOFM-R27** | "Insomuch That" Binding | `readers-bofm/1-method/colometry-canon.md:2029` | — |
+| **BOFM-EP-1** | "According To" Manner vs. Source | `readers-bofm/1-method/colometry-canon.md:2322` | — |
+| **BOFM-EP-3** | Inverted Predicate | `readers-bofm/1-method/colometry-canon.md:2418` | — |
+| **BOFM-EP-4** | Title/Role Stays With Its Domain | `readers-bofm/1-method/colometry-canon.md:2516` | — |
+| **BOFM-EP-5** | Virtue/Vice Lists | `readers-bofm/1-method/colometry-canon.md:2615` | — |
 
 ## gnt (36)
 
