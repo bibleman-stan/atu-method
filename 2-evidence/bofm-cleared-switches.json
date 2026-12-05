@@ -196,6 +196,10 @@
     "SEAM_W99": {
       "value": "1",
       "cleared": "atu-method 2026-12-04 (audit-skippable: 4 verses, 12 lines, read in full): readers-bofm 0bea365 w99-reach - Jacob 4:4 'many hundred years before his coming', Alma 61:1 'soon after Moroni had sent', Hel 14:3 'in the night before he cometh', Hel 14:4 'the night before he is born' join; Skousen joins all four; no Stan line; 6 must-nots unchanged both bands. Ship when the v5 diff is exactly these four. LIVE increment 21 (readers-bofm 1e02b0e, sw v393; jacob/alma/helaman pages = HEAD; all four lines read live, verified 2026-12-04). Gate 1943 -> 1942."
+    },
+    "SEAM_W104": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04 (audit-skippable: 7 verses, 21 lines, read in full): readers-bofm 662feca w104-reach - 2 Ne 21:10 'stand for an ensign', 2 Ne 25:28, Mosiah 3:24, Mosiah 17:10, Alma 39:8, Mormon 3:16, Ether 5:4 'stand as a testimony / witness' join; each a single join, no other change; Skousen joins all seven; Stan's Mosiah 18:9 unchanged; 4 must-nots unchanged both bands. Ship when the v5 diff is exactly these seven. Pre-existing, not this switch: Mormon 3:16 'the things which I saw / and heard' (a bare verb pair sharing one relative object; m106 class, held off)."
     }
   },
   "awaiting_atu_method_read": {
@@ -432,7 +436,7 @@
       "W104_ROLE_PHRASE_NOT_BUILT": {
         "found": "2026-12-04 2 Ne 21:10 'which shall stand / for an ensign' (PREEXISTING_FROM_D3_AUDIT); wiki w104 audited aba8a76, carried to framework l.75",
         "verses": "join: 2 Ne 21:10, 2 Ne 25:28, Mosiah 3:24, Mosiah 17:10 (second clause), Alma 39:8, Mormon 3:16, Ether 5:4 (Skousen joins all seven; no Stan line); Stan's Mosiah 18:9 stays joined",
-        "status": "build owed (readers-bofm): closed list (act as, count as, pass for, pose as, serve as/for, stand as/for, passive be set for/as) where the noun names the subject's role (as can replace for). Must-not: Alma 37:14, Ether 2:7 (purpose/benefit for), Mosiah 21:35, Mosiah 18:10 (role of an act). Reach report before the flag (m41, m92); list the unruled cases apart: 2 Ne 8:4 'rest / for a light', Alma 17:39 'for a testimony', object role phrases Hel 11:18, Mosiah 29:40, Omni 1:26."
+        "status": "build owed (readers-bofm): closed list (act as, count as, pass for, pose as, serve as/for, stand as/for, passive be set for/as) where the noun names the subject's role (as can replace for). Must-not: Alma 37:14, Ether 2:7 (purpose/benefit for), Mosiah 21:35, Mosiah 18:10 (role of an act). Reach report before the flag (m41, m92); list the unruled cases apart: 2 Ne 8:4 'rest / for a light', Alma 17:39 'for a testimony', object role phrases Hel 11:18, Mosiah 29:40, Omni 1:26. SEAM_W104 built and cleared (662feca); ship pending."
       }
     }
   },
