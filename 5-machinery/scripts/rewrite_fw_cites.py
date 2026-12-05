@@ -259,24 +259,34 @@ def rule_text():
     return _RULE_TEXT
 
 
+NEXT_CITE = re.compile(r"(?<![\w./-])l\.\s?\d|FW-[A-Z]")
+
+
 def quote_id(line, m):
-    """The one rule whose text holds a quote standing beside the cite, else (None, reason)."""
+    """The one rule whose text holds THIS cite's own quote, else (None, reason).
+
+    The quote must stand after the cite and before the next cite on the line (an l.NN of any file,
+    or an FW ID already rewritten), and only the FIRST quote there is read: no falling through to a
+    later one. atu-wiki's run on 2026-12-04 found 6 of 28 gate rows wrong without this - a cite with
+    no quote took the next cite's quote (seam:155, seam:275, seam:288), and a cite whose own quote
+    no longer matched fell through to a later cite's (matrix:298)."""
+    nxt = NEXT_CITE.search(line, m.end())
+    stop = min(m.end() + 200, nxt.start() if nxt else len(line))
     # search the whole line within bounds, so the lookbehind sees the real preceding character
-    qs = [g for q in QUOTE.finditer(line, m.end(), m.end() + 200) for g in q.groups() if g]
-    # After the cite only, and six words or more: a quote before a cite, or a short one, was a verse
-    # example in the 2026-12-04 dry run ('it came to pass that', 'thy Son, Jesus Christ'), not rule text.
-    qs = [q for q in qs if len(q.split()) >= 6]
-    if not qs:
-        return None, "no quote beside the cite"
-    rt = rule_text()
-    for q in qs:
-        frags = [norm(f) for f in re.split(r"\.\.\.|…", q) if len(f.split()) >= 3]
-        hits = [rid for rid, txt in rt.items() if frags and all(f in txt for f in frags)]
-        if len(hits) == 1:
-            return hits[0], f"quote '{q[:50]}' found only in {hits[0]}"
-        if len(hits) > 1:
-            return None, f"quote '{q[:40]}' in {len(hits)} rules ({', '.join(sorted(hits)[:3])})"
-    return None, f"quote '{qs[0][:40]}' not in any rule's text"
+    first = next((g for q in QUOTE.finditer(line, m.end(), stop) for g in q.groups() if g), None)
+    if first is None:
+        return None, "no quote of its own before the next cite"
+    # six words or more: a short quote was a verse example in the 2026-12-04 dry run ('it came to
+    # pass that', 'thy Son, Jesus Christ'), not rule text
+    if len(first.split()) < 6:
+        return None, f"its quote '{first[:40]}' is under six words"
+    frags = [norm(f) for f in re.split(r"\.\.\.|…", first) if len(f.split()) >= 3]
+    hits = [rid for rid, txt in rule_text().items() if frags and all(f in txt for f in frags)]
+    if len(hits) == 1:
+        return hits[0], f"quote '{first[:50]}' found only in {hits[0]}"
+    if len(hits) > 1:
+        return None, f"quote '{first[:40]}' in {len(hits)} rules ({', '.join(sorted(hits)[:3])})"
+    return None, f"quote '{first[:40]}' not in any rule's text"
 
 
 # ---- calibration -----------------------------------------------------------------------------
@@ -350,7 +360,12 @@ def calibrate():
         ("held under l.75 until the reach is measured", None),
         ("Alma 24:5 (l.75 moved not created), Moroni 5:2 ('thy Son, Jesus Christ' - to the wiki", None),
         ("l.75 ('the moon is made of green cheese today') says", None),
-    ] + ([(f"l.88 ('{shared}')", None)] if shared else [])
+        # atu-wiki's shapes: a quoteless cite must not borrow the next cite's quote; a cite whose own
+        # quote fails must not fall through to a later quote; an FW ID already rewritten is a cite
+        ("the floor (l.90), and l.80 ('separate a noun or pronoun from a relative, participle or infinitive that defines it')", None),
+        ("l.172 ('the moon is made of green cheese today') and ('separate a verb from a complement it requires. That covers its object')", None),
+        ("(l.183; FW-BAR-COMP: 'separate a verb from a complement it requires. That covers its object')", None),
+    ] +([(f"l.88 ('{shared}')", None)] if shared else [])
     good = shared is not None
     print(f"  [{'PASS' if good else 'FAIL'}] found a phrase two rules share for the must-not ('{shared}')")
     ok &= good
