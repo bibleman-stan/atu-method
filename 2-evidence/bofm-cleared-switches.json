@@ -212,6 +212,10 @@
       "value": "1",
       "cleared": "atu-method 2026-12-04 (audit-skippable: 7 oral verses read in full, readers-bofm adv-mark-diff-2026-12-04.md; every change an S-a adverbial clause the framework takes by default, l.25 / l.95): Mosiah 2:30 'while attempting', Alma 7:5 'after wading', Alma 52:6 'as if making', Hel 7:11 'as he was pouring', Ether 8:12 'if ye will bring', Moroni 9:9 'and after depriving them' (the bar 'a verb cut from the complement it takes after its object' no longer fires on a unit opened by an adverbial subordinator; 'as' only with its own subject; calibrated 2 Ne 6:14 stays barred, 1 Ne 22:29 'as yet' not lifted). Alma 51:30 frozen in the w102 review set. Ship when the v5 diff is exactly the six.",
       "live": "increment 25, readers-bofm 7747f64, sw v397; pages = HEAD for mosiah, alma, helaman, ether, moroni; the six read with their breaks, Alma 51:30 held (verified 2026-12-04)"
+    },
+    "SEAM_BAR_COMP": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04 (audit-skippable: 41 oral lines read in full, readers-bofm at1-bars-reach-2026-12-04.md, 42eb66a; l.75): CLEARED Mosiah 6:3 'consecrated his son Mosiah to be a ruler', Alma 12:37 'the Lord our God', Alma 24:7, Alma 34:17, Moroni 7:14, Moroni 7:19 (verb + that-clause across a vocative, m65). HOLD (l.166 review, published kept): Alma 12:9 (~42 syllables joined, no split), 3 Ne 20:29 (~43, no split; probe 'Jerusalem, / which is the promised land'). PROBE before ship: Ether 2:11 joins for a wrong reason (purpose 'that ye may know' read as a complement of 'cometh'); exclude purpose clauses, re-show. Jarom 1:10 (review set), Hel 3:8, Moroni 5:2 held. Ship when the v5 diff is exactly the cleared six (+ Ether 2:11 if it still joins under a21)."
     }
   },
   "awaiting_atu_method_read": {
