@@ -126,6 +126,10 @@
     "m130": {
       "status": "done",
       "evidence": "readers-bofm 1a1e866 (pages.yml: two retries, 30s / 60s); first run 47424409377 success, retry steps skipped"
+    },
+    "m136": {
+      "status": "done",
+      "evidence": "readers-bofm venv: pronouncing installed 2026-12-04 (reported with dictionary checks); used by the w102 reach"
     }
   }
 }
