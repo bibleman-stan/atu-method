@@ -199,7 +199,8 @@
     },
     "SEAM_W104": {
       "value": "1",
-      "cleared": "atu-method 2026-12-04 (audit-skippable: 7 verses, 21 lines, read in full): readers-bofm 662feca w104-reach - 2 Ne 21:10 'stand for an ensign', 2 Ne 25:28, Mosiah 3:24, Mosiah 17:10, Alma 39:8, Mormon 3:16, Ether 5:4 'stand as a testimony / witness' join; each a single join, no other change; Skousen joins all seven; Stan's Mosiah 18:9 unchanged; 4 must-nots unchanged both bands. Ship when the v5 diff is exactly these seven. Pre-existing, not this switch: Mormon 3:16 'the things which I saw / and heard' (a bare verb pair sharing one relative object; m106 class, held off)."
+      "cleared": "atu-method 2026-12-04 (audit-skippable: 7 verses, 21 lines, read in full): readers-bofm 662feca w104-reach - 2 Ne 21:10 'stand for an ensign', 2 Ne 25:28, Mosiah 3:24, Mosiah 17:10, Alma 39:8, Mormon 3:16, Ether 5:4 'stand as a testimony / witness' join; each a single join, no other change; Skousen joins all seven; Stan's Mosiah 18:9 unchanged; 4 must-nots unchanged both bands. Ship when the v5 diff is exactly these seven. Pre-existing, not this switch: Mormon 3:16 'the things which I saw / and heard' (a bare verb pair sharing one relative object; m106 class, held off).",
+      "live": "increment 22, readers-bofm f80f7da, sw v394; pages = HEAD for 2nephi, mosiah, alma, mormon, ether; all seven verses read joined live (verified 2026-12-04)"
     }
   },
   "awaiting_atu_method_read": {
@@ -401,7 +402,7 @@
       "WHERE_RELATIVE_MISPARSE": {
         "found": "2026-12-04 Stan, 1 Ne 5:8 (readers-bofm JSONL 23:23: \"This feels like it should be one line\"); pinned fe22ac1 (sw v389, verified live)",
         "verses": "44 relative adverbs after a noun, 32 misparsed as advcl mark, 29 with a published break (readers-bofm where-relative-sweep-2026-12-04.md): 1 Ne 17:3, 3 Ne 27:3, Alma 61:21, Mosiah 4:8 ...",
-        "status": "route: deterministic parse repair (as WO_CLAUSE): a where-relative right after a common noun attaches as acl:relcl on that noun. Must-find 1 Ne 5:8, 1 Ne 17:3, 3 Ne 27:3, Alma 61:21; must-not 2 Ne 31:6 (after a vocative), 3 Ne 12:13 (interrogative 'wherewith shall'). Then w47's cues decide (l.80 bars the defining ones); open cases to the a70 readers, published lines kept meanwhile (m41). Diff to atu-method."
+        "status": "route: deterministic parse repair (as WO_CLAUSE): a where-relative right after a common noun attaches as acl:relcl on that noun. Must-find 1 Ne 5:8, 1 Ne 17:3, 3 Ne 27:3, Alma 61:21; must-not 2 Ne 31:6 (after a vocative), 3 Ne 12:13 (interrogative 'wherewith shall'). Then w47's cues decide (l.80 bars the defining ones); open cases to the a70 readers, published lines kept meanwhile (m41). Diff to atu-method. BUILT aec4f87 (SEAM_WHERE_REL, default off): 20 oral verses, every seam w47-undecided (w47's when/where cue was removed by the wiki's grounding audit 1dc31e0; the where-compounds are held out of w88, settled-and-debated l.162), so nothing publishes until the readers rule. a70 round ordered 2026-12-04 on the 19 besides Stan's pinned 1 Ne 5:8 (protocol as readers-bofm w93-review: two blind readers, punctuation-stripped; agreed settles, split goes to Stan as v4). Then a band diff of the settled ones to atu-method before ship."
       },
       "UNLICENSED_INPUT_BREAK": {
         "found": "2026-12-04 Stan, Alma 38:5 (\"that feels very over broken\", 23:32)",
@@ -436,7 +437,7 @@
       "W104_ROLE_PHRASE_NOT_BUILT": {
         "found": "2026-12-04 2 Ne 21:10 'which shall stand / for an ensign' (PREEXISTING_FROM_D3_AUDIT); wiki w104 audited aba8a76, carried to framework l.75",
         "verses": "join: 2 Ne 21:10, 2 Ne 25:28, Mosiah 3:24, Mosiah 17:10 (second clause), Alma 39:8, Mormon 3:16, Ether 5:4 (Skousen joins all seven; no Stan line); Stan's Mosiah 18:9 stays joined",
-        "status": "build owed (readers-bofm): closed list (act as, count as, pass for, pose as, serve as/for, stand as/for, passive be set for/as) where the noun names the subject's role (as can replace for). Must-not: Alma 37:14, Ether 2:7 (purpose/benefit for), Mosiah 21:35, Mosiah 18:10 (role of an act). Reach report before the flag (m41, m92); list the unruled cases apart: 2 Ne 8:4 'rest / for a light', Alma 17:39 'for a testimony', object role phrases Hel 11:18, Mosiah 29:40, Omni 1:26. SEAM_W104 built and cleared (662feca); ship pending."
+        "status": "build owed (readers-bofm): closed list (act as, count as, pass for, pose as, serve as/for, stand as/for, passive be set for/as) where the noun names the subject's role (as can replace for). Must-not: Alma 37:14, Ether 2:7 (purpose/benefit for), Mosiah 21:35, Mosiah 18:10 (role of an act). Reach report before the flag (m41, m92); list the unruled cases apart: 2 Ne 8:4 'rest / for a light', Alma 17:39 'for a testimony', object role phrases Hel 11:18, Mosiah 29:40, Omni 1:26. SEAM_W104 built and cleared (662feca); ship pending. LIVE: increment 22 (f80f7da, sw v394), verified 2026-12-04."
       },
       "W105_ASIDE_LIFT_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w105 audited c69536e; carried to framework l.183",
@@ -446,7 +447,12 @@
       "DASH_HELD_NOT_A_HOLD": {
         "found": "2026-12-04 atu-nlp-wiki (w105 audit) on 3 Ne 6:17",
         "verses": "3 Ne 6:17 (and every DASH_HELD verse)",
-        "status": "owed: seam_sim.py ll.5055-5056 comment says DASH_HELD verses keep their published lines (m41), but l.5080 only refuses a split inside a dash-joined token, and publish_edition hold_drift restores only DRIFT_HELD and the edition-flags holds. Either narrow the comment or add DASH_HELD to the publish-time hold; readers-bofm to say which and show the diff."
+        "status": "owed: seam_sim.py ll.5055-5056 comment says DASH_HELD verses keep their published lines (m41), but l.5080 only refuses a split inside a dash-joined token, and publish_edition hold_drift restores only DRIFT_HELD and the edition-flags holds. Either narrow the comment or add DASH_HELD to the publish-time hold; readers-bofm to say which and show the diff. FIXED: readers-bofm 15349d1 (read in full) - hold_drift adds seam_sim's DASH_HELD, read as a literal via ast, 3 Ne 6:17 asserted; none of the nine changed in v5 since increment 7; republish v5 diff empty. Closed."
+      },
+      "W75_POINTING_HEAD_WEIGHT_NOT_BUILT": {
+        "found": "2026-12-04 readers-bofm (where-relative repair): Alma 61:21 'that liberty wherewith' reads undecided",
+        "verses": "Alma 61:21 and every relative on a head led by that / those / such (not these, same)",
+        "status": "owed: wiki seam.md l.82 - a head led by a pointing word leans to 'defines' as a WEIGHT since w75, not a bar ([ours], no source states it); seam_sim's relative branch does not carry it. Build as w75's weight behind a switch, reach report first. It does not settle the bar: such cases still go to the a70 readers."
       }
     }
   },
