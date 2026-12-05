@@ -473,7 +473,7 @@
       "readers-bofm: whatever reach the ruling changes (forced below-clause splits: Alma 7:5, Ether 14:21; AICTP frame joins past the bound: Hel 11:24)"
     ],
     "w105": [
-      "framework l.149 / l.101: carry w105 (atu-nlp-wiki 1b18cf0, unaudited): the resumption after a nonrestrictive aside on a w54 frame's last noun releases the w54 join (w54 frames only; Quirk p.1303, Levelt p.308, m105's exception carried from subject to frame, ours). Mosiah 13:18 keeps its published break",
+      "framework l.149 / l.101: carry w105 (atu-nlp-wiki 1b18cf0, unaudited): the resumption after a nonrestrictive aside on a w54 frame's last noun releases the w54 join (w54 frames only; Quirk p.1303, Levelt p.308, m105's exception carried from subject to frame, ours). Mosiah 13:18 keeps its published break. FIRST AUDIT FAILED, fixes abd1699 (second running): an aside on a w54 frame's last noun LIFTS the frame join-default at the resumption; the S-f seam stays licensed and is weighed (as m123 treats m105's resumption), not forced; a bare-name apposition is no aside (m117); w54 frames only (l.183). Reach: Mosiah 13:18 unchanged; 3 Ne 7:1 reached (published breaks inside the frame; Skousen p.582 after the aside); 1 Ne 18:14 only if its relative is nonrestrictive; Alma 34:33 (both witnesses already break). Listed, not applied: Hel 11:26, 2 Ne 27:1 (aside restates the frame), Mosiah 9:14 (second frame follows)",
       "readers-bofm: reach report before the flag"
     ]
   }
