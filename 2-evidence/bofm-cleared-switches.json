@@ -215,13 +215,17 @@
     },
     "SEAM_BAR_COMP": {
       "value": "1",
-      "cleared": "atu-method 2026-12-04 (audit-skippable: 41 oral lines read in full, readers-bofm at1-bars-reach-2026-12-04.md, 42eb66a; l.75): CLEARED Mosiah 6:3 'consecrated his son Mosiah to be a ruler', Alma 12:37 'the Lord our God', Alma 24:7, Alma 34:17, Moroni 7:14, Moroni 7:19 (verb + that-clause across a vocative, m65). HOLD (l.166 review, published kept): Alma 12:9 (~42 syllables joined, no split), 3 Ne 20:29 (~43, no split; probe 'Jerusalem, / which is the promised land'). PROBE before ship: Ether 2:11 joins for a wrong reason (purpose 'that ye may know' read as a complement of 'cometh'); exclude purpose clauses, re-show. Jarom 1:10 (review set), Hel 3:8, Moroni 5:2 held. Ship when the v5 diff is exactly the cleared six (+ Ether 2:11 if it still joins under a21).",
+      "cleared": "atu-method 2026-12-04 (audit-skippable: 41 oral lines read in full, readers-bofm at1-bars-reach-2026-12-04.md, 42eb66a; l.75): CLEARED Mosiah 6:3 'consecrated his son Mosiah to be a ruler', Alma 12:37 'the Lord our God', Alma 24:7, Alma 34:17, Moroni 7:14, Moroni 7:19 (verb + that-clause across a vocative, m65). HOLD (l.166 review, published kept): Alma 12:9 (~42 syllables joined, no split), 3 Ne 20:29 (~43, no split; probe 'Jerusalem, / which is the promised land'). PROBE before ship: Ether 2:11 joins for a wrong reason (purpose 'that ye may know' read as a complement of 'cometh'); exclude purpose clauses, re-show. Jarom 1:10 (review set), Hel 3:8, Moroni 5:2 held. Ship when the v5 diff is exactly the cleared six (+ Ether 2:11 if it still joins under a21). | LATER 2026-12-04, a70 round on the four relatives read in (readers-bofm f50e619): 3 Ne 20:29 CLEARED at 'that I would give unto them again the land of their fathers for their inheritance, which is the land of Jerusalem, / which is the promised land unto them forever, / saith the Father.' (line 1 about 30 syllables; the live 'give unto them / again the land' cuts verb from object, l.75; 'which is the promised land' describes (both readers), a licensed seam; the undecided 'which is the land of Jerusalem' stays joined, as live). Alma 12:9 STAYS HELD: its proposed line 'nevertheless ... which he doth grant unto the children of men,' is about 42 syllables, past w102's 35; l.166 sends it to review. The live 'grant / unto the children of men' cuts inside a defining relative (l.80, both readers identify), so the fix is W102 (A)'s forced split: candidate S-h 'shall not impart / only according to the portion ...' (made a W102 (A) must-find).",
       "live": "increment 26, readers-bofm 9b35094, sw v398; pages = HEAD for 1nephi, jarom, mosiah, alma, helaman, 3nephi, mormon, moroni; the fourteen read as cleared (verified 2026-12-04)"
     },
     "SEAM_BAR_NAME": {
       "value": "1",
       "cleared": "atu-method 2026-12-04, two-lens audit (Opus, receipts; 68 oral lines, 18 + 10 silent verses; clear flags spot-read): CLEARED once two guards are in (head directly before the name, skipping punctuation and its premodifiers; name with no conj of its own) and their result unchanged: 1 Ne 19:16, Alma 6:7, Alma 8:3, Alma 52:26, Hel 6:19, 3 Ne 8:3, Mormon 1:3, Jarom 1:15 (purpose break past m122's 17-word ceiling). Must-nots: 2 Ne 29:2 (vocative after 'thee'), Alma 22:32 ('the line / Bountiful and the land Desolation' = two places). HOLD: Alma 22:29 (~39 syllables joined; W102), Alma 24:5 (indirect question still apart, l.75 moved not created), Alma 50:11, Alma 63:5 (short-PP S-h licence, probe), Moroni 5:2 ('thy Son, Jesus Christ' - to the wiki under l.35's father / mother exception), Alma 51:30, Alma 43:27 (held / frozen; 43:27's '/ in the wilderness.' tail noted). Ship with BAR_COMP's six; v5 diff exactly those fourteen.",
       "live": "increment 26, readers-bofm 9b35094, sw v398; pages = HEAD for 1nephi, jarom, mosiah, alma, helaman, 3nephi, mormon, moroni; the fourteen read as cleared (verified 2026-12-04)"
+    },
+    "SEAM_W105": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04 (audit-skippable: reach is one verse, read in full; readers-bofm c55ac79, calibration in-script: must-find 3 Ne 7:1, 3 Ne 6:17 as weighed S-f seams; must-not Mosiah 9:14, Alma 34:33; Alma 9:26 and 4 Ne 1:35 misfires closed). Framework l.183 read this turn: 'the join-default is removed at that S-f seam, which is then weighed like any other (m123), not forced ... Reached: Mosiah 13:18 (published break stays), 3 Ne 7:1, 3 Ne 6:17'. Only read-aloud reach is 3 Ne 6:17 '...of this, the thirtieth year, / they were in a state of awful wickedness' (Skousen yes), and 3 Ne 6:17 is in seam_sim DASH_HELD (l.5495), restored at publish by hold_drift: switching W105 on changes no live line today. Ship it so the engine matches l.183; the break applies when the dash repair releases 3 Ne 6:17."
     }
   },
   "awaiting_atu_method_read": {
@@ -350,11 +354,6 @@
         "verses": "met-before weight toward one line on whole-series nominal pairs / trios (nearness: same chapter, within five chapters, farther; association minimum 2; inside the by-book split); membership closed by a shared postmodifier (Mosiah 18:2); first member's determiner; Alma 43:44 must-not (any-member reading), Mosiah 22:12 to review",
         "status": "Owed: re-cut the inventory on the sign's definition; §7.3 design note to atu-method; build behind a flag; fit against Skousen inside the by-book split; two-lens audit; framework step 3 text at ship."
       },
-      "STAN_LINE_GUARDED_BY_GATED_ASSERT": {
-        "found": "2026-12-04 atu-nlp-wiki (eleventh w90 audit), verified live by atu-method on bomreader.com/books/1nephi.html",
-        "verses": "1 Ne 2:10 live as duo + 1 (\"this valley, / firm and steadfast, / and immovable ...\") against Stan's w84 trio line; its join assert (seam_sim l.4911) runs only under W84_PARTS member, unshipped",
-        "status": "Owed: Stan-override pin for 2:10 as its own increment (live re-check by atu-method); must-join entry in the ungated anchor report; readers-bofm sweeps every Stan-line assert gated on an unshipped flag into the ungated report; W84 member is the real fix (w89 work). 2026-12-04: pinned as increment 13 (readers-bofm 4e780cc), MUST_JOIN always-on report 110243d (2:10, 3:22, Mosiah 18:32); NOT yet live at atu-method fetch (sw v380, lines duo + 1). LIVE-FIXED 2026-12-04: atu-method fetched bomreader-v381, 1 Ne 2:10 on Stan's trio line, books/1nephi.html sha1 345e96c8e54d = readers-bofm HEAD. Class remains open until the W84 member build (the pin holds it)."
-      },
       "W88_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w88 audited (d300168)",
         "verses": "pronoun-head bar inside the clause wherever the relative does not end it (Alma 14:14, Hel 2:8); clause-final: w87 defining lean; sentential cue which thing / for which cause -> S-a (2 Ne 26:21 must-not match); other which + noun -> review (Mosiah 7:27 must not break); free relatives no seam after wh-word; this / these + relative -> review (Mosiah 8:4, Alma 13:16, Alma 26:30 required breaks, Moroni 9:11 joined, all reported as review); 1 Ne 1:20 MUST_NOT -> watch; Jacob 2:24 measured",
@@ -465,16 +464,6 @@
         "verses": "reached: Mosiah 13:18 (published break stays), 3 Ne 7:1, 3 Ne 6:17, 1 Ne 18:14 (only if nonrestrictive); out: Mosiah 9:14, Alma 34:33, Hel 11:26, 2 Ne 27:1; review: Mosiah 27:31, Alma 52:22, Alma 56:7",
         "status": "owed: readers-bofm reach report first (every reached w54 frame with Skousen and any Stan line; every w98 frame carrying an aside), then a build behind a switch; published lines stay (m41), no Stan break removed (m92). 3 Ne 6:17 sits in DASH_HELD, which blocks only a split at the dash (seam_sim l.5080) - see DASH_HELD_NOT_A_HOLD. 2026-12-04 reach (readers-bofm w105-reach-2026-12-04.md, read in full): live candidates 3 Ne 7:1 and 3 Ne 6:17 (in reach per the wiki: frame 'in the commencement of this', aside 'the thirtieth year'; detector missed it - must-find); Mosiah 13:18 published break; review 1 Ne 18:14, 3 Ne 16:10 + hand-listed Mosiah 27:31, Alma 52:22, Alma 56:7; 1 Ne 1:4 out (w98 'For it came to pass'; pinned); w98 frames 4 Ne 1:35, Alma 57:9 out. Skousen breaks at the resumption 3 of 3 reached. Build behind a switch after W102's fixes; two-verse diff read by atu-method."
       },
-      "DASH_HELD_NOT_A_HOLD": {
-        "found": "2026-12-04 atu-nlp-wiki (w105 audit) on 3 Ne 6:17",
-        "verses": "3 Ne 6:17 (and every DASH_HELD verse)",
-        "status": "owed: seam_sim.py ll.5055-5056 comment says DASH_HELD verses keep their published lines (m41), but l.5080 only refuses a split inside a dash-joined token, and publish_edition hold_drift restores only DRIFT_HELD and the edition-flags holds. Either narrow the comment or add DASH_HELD to the publish-time hold; readers-bofm to say which and show the diff. FIXED: readers-bofm 15349d1 (read in full) - hold_drift adds seam_sim's DASH_HELD, read as a literal via ast, 3 Ne 6:17 asserted; none of the nine changed in v5 since increment 7; republish v5 diff empty. Closed."
-      },
-      "W75_POINTING_HEAD_WEIGHT_NOT_BUILT": {
-        "found": "2026-12-04 readers-bofm (where-relative repair): Alma 61:21 'that liberty wherewith' reads undecided",
-        "verses": "Alma 61:21 and every relative on a head led by that / those / such (not these, same)",
-        "status": "owed: wiki seam.md l.82 - a head led by a pointing word leans to 'defines' as a WEIGHT since w75, not a bar ([ours], no source states it); seam_sim's relative branch does not carry it. Build as w75's weight behind a switch, reach report first. It does not settle the bar: such cases still go to the a70 readers. CLOSED 2026-12-04, false class: the weight is built and live (SEAM_HEAD_WEIGHT=1 in edition-flags; seam_sim l.2080-2088 adds -2 on a head led by that / those / such). It cannot settle an undecided relative, which still returns as review (l.2096-2097), as w75 intends. atu-method relayed readers-bofm's 'not implemented' without grepping; corrected."
-      },
       "WHEN_CLAUSE_READ_AS_RELATIVE": {
         "found": "2026-12-04 readers-bofm probe of Mosiah 7:10 (SEAM_WHERE_REL hold)",
         "verses": "Mosiah 7:10 'near the walls of the city, / when I, myself, was with my guards without the gate' (seam_sim l.1748: any when / where after a NOUN is an undecided relative, run as a bar)",
@@ -509,11 +498,6 @@
         "found": "2026-12-04 W102 over-merge lens + readers-bofm probe (in-bound joins the 25-word proxy had hidden)",
         "verses": "2 Ne 25:8 'and confine the words unto mine own people; / for I know that they shall be of great worth'",
         "status": "owed: a finite reason 'for' that _m119_site does not catch (m119 (a) lifted the finite reason join). Probe; may share a cause with A21_JD_ON_CORRELATIVE."
-      },
-      "RULE15_VALIDATOR_SUPERSEDED": {
-        "found": "2026-12-04 increment 26 gate: Rule 15 vocative 208 -> 209 at Moroni 7:14",
-        "verses": "deployed Moroni 7:14 'Wherefore, take heed, / my beloved brethren, / that ye do not judge' (address alone on a line); candidate joins it (BAR_COMP), as Moroni 7:19, Alma 24:7",
-        "status": "owed (readers-bofm): validate_rule_15_vocative.py enforces 'true vocatives earn their own line' (2026-04-26), superseded by m65 (Stan 2026-12-02), framework l.69 / l.90: a form of address never stands as a line by itself, save the quoted speaker's whole turn; inside a longer turn it stays with its clause. Rewrite the validator to m65 with in-script calibration; the rise is not a regression, no re-baseline question to Stan. Then count every form of address alone on a line in v5 (live canon violations) as a class to fix. DONE: readers-bofm 8ace9a6 rewrote it to m65 (LONE + SPLIT, calibrated in-script); deployed 16 -> 14 after increment 26. Baseline reset to the corrected count is part of the correction (not a rise)."
       },
       "LONE_ADDRESS_LINE": {
         "found": "2026-12-04 corrected Rule 15 (m65) on live v5",
@@ -558,5 +542,30 @@
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
+  },
+  "defect_classes_closed": {
+    "about": "Classes moved out of defect_classes_owed once their status records DONE / FIXED / CLOSED, so loop_health's count of open classes is true (self-audit 2026-12-04: four closed classes were still counted as open).",
+    "classes": {
+      "STAN_LINE_GUARDED_BY_GATED_ASSERT": {
+        "found": "2026-12-04 atu-nlp-wiki (eleventh w90 audit), verified live by atu-method on bomreader.com/books/1nephi.html",
+        "verses": "1 Ne 2:10 live as duo + 1 (\"this valley, / firm and steadfast, / and immovable ...\") against Stan's w84 trio line; its join assert (seam_sim l.4911) runs only under W84_PARTS member, unshipped",
+        "status": "Owed: Stan-override pin for 2:10 as its own increment (live re-check by atu-method); must-join entry in the ungated anchor report; readers-bofm sweeps every Stan-line assert gated on an unshipped flag into the ungated report; W84 member is the real fix (w89 work). 2026-12-04: pinned as increment 13 (readers-bofm 4e780cc), MUST_JOIN always-on report 110243d (2:10, 3:22, Mosiah 18:32); NOT yet live at atu-method fetch (sw v380, lines duo + 1). LIVE-FIXED 2026-12-04: atu-method fetched bomreader-v381, 1 Ne 2:10 on Stan's trio line, books/1nephi.html sha1 345e96c8e54d = readers-bofm HEAD. Class remains open until the W84 member build (the pin holds it)."
+      },
+      "DASH_HELD_NOT_A_HOLD": {
+        "found": "2026-12-04 atu-nlp-wiki (w105 audit) on 3 Ne 6:17",
+        "verses": "3 Ne 6:17 (and every DASH_HELD verse)",
+        "status": "owed: seam_sim.py ll.5055-5056 comment says DASH_HELD verses keep their published lines (m41), but l.5080 only refuses a split inside a dash-joined token, and publish_edition hold_drift restores only DRIFT_HELD and the edition-flags holds. Either narrow the comment or add DASH_HELD to the publish-time hold; readers-bofm to say which and show the diff. FIXED: readers-bofm 15349d1 (read in full) - hold_drift adds seam_sim's DASH_HELD, read as a literal via ast, 3 Ne 6:17 asserted; none of the nine changed in v5 since increment 7; republish v5 diff empty. Closed."
+      },
+      "W75_POINTING_HEAD_WEIGHT_NOT_BUILT": {
+        "found": "2026-12-04 readers-bofm (where-relative repair): Alma 61:21 'that liberty wherewith' reads undecided",
+        "verses": "Alma 61:21 and every relative on a head led by that / those / such (not these, same)",
+        "status": "owed: wiki seam.md l.82 - a head led by a pointing word leans to 'defines' as a WEIGHT since w75, not a bar ([ours], no source states it); seam_sim's relative branch does not carry it. Build as w75's weight behind a switch, reach report first. It does not settle the bar: such cases still go to the a70 readers. CLOSED 2026-12-04, false class: the weight is built and live (SEAM_HEAD_WEIGHT=1 in edition-flags; seam_sim l.2080-2088 adds -2 on a head led by that / those / such). It cannot settle an undecided relative, which still returns as review (l.2096-2097), as w75 intends. atu-method relayed readers-bofm's 'not implemented' without grepping; corrected."
+      },
+      "RULE15_VALIDATOR_SUPERSEDED": {
+        "found": "2026-12-04 increment 26 gate: Rule 15 vocative 208 -> 209 at Moroni 7:14",
+        "verses": "deployed Moroni 7:14 'Wherefore, take heed, / my beloved brethren, / that ye do not judge' (address alone on a line); candidate joins it (BAR_COMP), as Moroni 7:19, Alma 24:7",
+        "status": "owed (readers-bofm): validate_rule_15_vocative.py enforces 'true vocatives earn their own line' (2026-04-26), superseded by m65 (Stan 2026-12-02), framework l.69 / l.90: a form of address never stands as a line by itself, save the quoted speaker's whole turn; inside a longer turn it stays with its clause. Rewrite the validator to m65 with in-script calibration; the rise is not a regression, no re-baseline question to Stan. Then count every form of address alone on a line in v5 (live canon violations) as a class to fix. DONE: readers-bofm 8ace9a6 rewrote it to m65 (LONE + SPLIT, calibrated in-script); deployed 16 -> 14 after increment 26. Baseline reset to the corrected count is part of the correction (not a rise)."
+      }
+    }
   }
 }
