@@ -410,7 +410,7 @@
       "PREEXISTING_FROM_D3_AUDIT": {
         "found": "2026-12-04 two-lens audit of SEAM_D3_INSIDE (live v5 lines, untouched by the switch)",
         "verses": "Alma 57:6 line 2, 40 words / ~57 syllables, past the outer bound and unsplit (l.161); Mormon 2:28 'with the Lamanites / and the robbers of Gadianton' (coordinated object of 'with' cut; the relative 'in which' then reads as on 'robbers'); 2 Ne 21:10 'which shall stand / for an ensign of the people' (l.75, if 'for an ensign' is the required complement)",
-        "status": "readers-bofm: trace each (why the engine keeps it) and report; Alma 57:6 first (a canon violation past the bound)."
+        "status": "traced by readers-bofm 2026-12-04, routed by atu-method: Alma 57:6 - l.166 'past the outer bound with no seam' (the parse hangs every adjunct inside the object NP: 'addition' conj of 'supply', 'number' an orphan) -> a61 parse correction (source PP and 'besides' PP as obl of 'received'), on UD_MATURATION_PROGRAM; l.166 review queue meanwhile. Mormon 2:28 - input one line, 31 words, forced split; the relative 'in which ...' on indefinite 'a treaty' is w47-open, run as a bar (REVIEW_VERDICT_RUNS_AS_BAR), so the split falls at the l.75 S-b seam between coordinated complements (licensed, not barred) -> the relative to the a70 readers; published lines kept. 2 Ne 21:10 - engine split: 'for an ensign' typed S-h on a new referent; whether a role 'for' / 'as' phrase after stand / serve / be set is an open complement under l.75 is a bar extension (needs grounding, w65) -> asked of the wiki; the break is licensed meanwhile."
       }
     }
   },
