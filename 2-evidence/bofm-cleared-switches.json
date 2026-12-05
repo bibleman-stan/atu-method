@@ -369,7 +369,7 @@
       "W96_NOT_BUILT": {
         "found": "2026-12-04 w96 audited (atu-nlp-wiki 8876928, fix-only 94073c3); framework l.100 list carried by atu-method",
         "verses": "1 Ne 4:17 (break before that; v4 layout = Stan m132), 2 Ne 10:15 published break joins unless size carries it (25 words), Alma 9:25, Hel 12:22, 1 Ne 4:36, 2 Ne 31:17, Hel 14:11 (JD_PURPOSE tags at cause/intent + that)",
-        "status": "readers-bofm: report every reviewed-nonrestrictive candidate whose layout changes (published, Skousen, Stan line), check every JD_PURPOSE tag at these seams; atu-method reads before any flag. m41 / m92 hold."
+        "status": "readers-bofm: report every reviewed-nonrestrictive candidate whose layout changes (published, Skousen, Stan line), check every JD_PURPOSE tag at these seams; atu-method reads before any flag. m41 / m92 hold. 2026-12-04: SEAM_W96 built (readers-bofm w96-reach-2026-12-04.md): layout change 1 Ne 4:17 only (Stan m132, protected), so cleared to ship with an empty v5 diff. Eight reviewed \"after\" clauses stay joined under l.75 because the parse reads the that-clause as a verb's ccomp (3 Ne 12:19, Alma 56:6, Ether 2:9, Hel 14:18, Jacob 2:21, Jacob 4:4, Mormon 3:20, Mosiah 5:8): routed to a61 (ccomp -> acl on the noun where both readers agree; UD_MATURATION_PROGRAM), not overridden by the review verdict; 3 Ne 21:6 (no seam) traced with them."
       },
       "CONJ_PARTICIPLE_NOT_S_A": {
         "found": "2026-12-04 readers-bofm trace of Mosiah 29:45 (38fcbcd): a subjectless participle clause hung as conj on a finite governor is typed S-b, so w60 never runs",
