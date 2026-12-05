@@ -1,86 +1,119 @@
-# Consolidation plan: one rule source, parse-first, retire what is superseded (2026-12-04)
+# Consolidation plan, v2: parse first, build before ruling, one rule source, retire what is superseded (2026-12-04)
 
-Stan, 2026-12-04: *"get the parsings right, make sure you're critically examining decisions, figure out how to get ballooning data implemented, consolidated, retired, or whatever needs to happen; there should be compounding improvement."* The self-audit ([[2-evidence/self-audit-2026-12-04.md|self-audit-2026-12-04.md]]) measured the problem. This note is the design. It passes the §7.3 audit before anything is executed.
+Stan, 2026-12-04: *"get the parsings right, make sure you're critically examining decisions, figure out how to get ballooning data implemented, consolidated, retired, or whatever needs to happen; there should be compounding improvement."* The self-audit ([[2-evidence/self-audit-2026-12-04.md|self-audit-2026-12-04.md]]) measured the problem.
 
-## Why the work is additive today (measured 2026-12-04)
+v1 went to two Opus audits the same day: a strategic one ("sound with changes") and a tactical one ("not safe as written": two blockers, four fix-befores). v2 takes every finding. What changed is under each step, marked **(audit)**.
 
-| store | size now | what goes wrong |
+Two rulings already govern this plan:
+- **m135:** a parse correction or a rule-decided line change ships on two agreeing blind readers, atu-method's full read and both audit lenses.
+- **w111 (b):** the gold pilot's places are frozen until outside readers score them. They are listed only in the wiki's local `admin/gold-pilot/pilot-places.tsv`.
+
+## Why the work is additive (measured 2026-12-04)
+
+| store | now | what goes wrong |
 |---|---|---|
-| `1-method/framework.md` | 140 KB (46 KB on 11-30) | each ruling is written on top of the rule it amends; 41 holds and deferrals; one passage ever retired; cited by line number (the ledger has 140 `l.NN` cites, which go wrong on every edit) |
-| readers-bofm's colometry canon (its 1-method folder) | 287 KB, BOFM-R1–R29 (v3.0, May) | a second rule source, still edited (12-03) and enforced |
-| readers-bofm validators | 25 `validate_rule_NN_*` | they enforce the old R-rules; Rule 15 enforced the opposite of m65 until today |
-| readers-bofm `seam_sim.py` | 7,416 lines, 129 `SEAM_*` env reads, 57 flags | live switches are never folded into the code, so every class adds a branch for good |
-| parse fixes | lever-2 C2: 605 audited, unapplied since 12-03; a61 overlay: 55, simulation only | the one lever that compounds (a right tree helps every rule) was the one that was blocked; unblocked by m135 today |
-| ledger | 53 open classes, free-text status | closed classes stayed counted; statuses cite line numbers |
+| ledger classes | 54 open | the largest group is **rulings never built**: 13 open `_NOT_BUILT` classes. The canon runs ahead of the engine. **(audit)** |
+| `1-method/framework.md` | 140 KB (46 KB on 11-30) | each ruling is written on top of the rule it amends. About 360 live `l.NN` cites across atu-method, readers-bofm and the wiki go wrong whenever lines move. |
+| readers-bofm's colometry canon | 287 KB, BOFM-R1–R29 | a second rule source, enforced by 25 validators. Some are superseded but still enforced (R6's "own line", R7's motion list). Some carry ruled force the framework never states (R18a triad, R23 colophon). **(audit)** |
+| readers-bofm `seam_sim.py` | 7,416 lines, 129 `SEAM_*` reads | live switches are never folded into the code. Some are workarounds for misparses. |
+| parse fixes | C2: 605, a61: 55 | blocked until m135; being applied now |
 
-## The design
+## The steps
 
-**1. Parse first (running; m135).**
-- A class caused by a misparse is fixed in the parse, through an a61 round or a lever-2 class into `v0-cache/`. It is never fixed by a new engine switch that routes around the label.
-- An engine rule is built only when the tree is right and no rule reads it.
-- Measure: parse precision on a held-out sample after each fold (C2's sample is about 94%).
+**1. Parse first** (running).
+- A misparse is fixed in the parse (a61 round or lever-2 class → `v0-cache/`), never by a switch that routes around the label.
+- Measure parse precision on a held-out sample after each fold.
 
-**2. One rule source.** `framework.md` is the only canon for line rules.
-- Each BOFM-R rule in readers-bofm's colometry canon is mapped to the framework rule that now governs it, and gets one of three outcomes:
-  - **(a) absorbed:** the framework states it. The R-section is replaced by a one-line pointer.
-  - **(b) superseded:** the framework rules otherwise, as R15 was by m65 and R7's "MUST split" by l.187. The section is retired to readers-bofm's archive.
-  - **(c) BoFM-only fact:** a formula list or a lexeme list, kept in a short instantiation file the framework points to.
-- Every validator is pointed at a framework rule ID, or deleted with its rule. **A validator may only enforce a rule the framework states.**
+**2. Build before ruling: a work-in-progress limit** **(audit)**.
+- No new or amended framework text lands for BoFM unless its build ships with it, or it enters the ledger in a structured `ruled-unbuilt` state.
+- The 13 open `_NOT_BUILT` classes are worked before any new wiki ruling is carried, except a ruling that fixes a live canon violation.
+- `ruled-unbuilt` is reported as a metric.
 
-**3. Stable rule IDs.**
-- Each bar, seam, default and weight in §2 and §2.1 gets an ID, for example `BAR-COMP` for l.75 or `SEAM-S-a`. IDs exist already for the seams S-a … S-h.
-- The ledger, peers and validators cite IDs, never `l.NN`.
-- `rule_index.py` (m61) indexes them.
+**3. Fold switches, by kind** **(audit: blocker)**.
+- First sort each live switch into one of two kinds:
+  - a **rule**: canon on a correct tree. It is folded.
+  - a **parse workaround**, e.g. SEAM_CONJ_PART. It waits for its parse fix, then is deleted.
+- Fold gate, in one commit per switch:
+  - (a) the raw seam_sim output, both bands, before pins and holds, is identical before and after;
+  - (b) `grep SEAM_<X>` over every script and validator returns 0. Known second readers: `publish_edition.py` (SEAM_REL_END re-holds Ether 1:43 when the flag is absent), `bofm_generate.py` (SEAM_M119), `seam_probe.py` (SEAM_G7, SEAM_WO_CLAUSE);
+  - (c) the ledger marks the switch `folded` in the same commit, so `cleared_vs_shipped` stays true.
+- The v5 republish diff is **not** the gate, because holds mask it.
 
-**4. Rewrite `framework.md` §2 and §2.1 (98 of its 140 KB) into one entry per rule.**
-- Each entry gives:
-  - the rule in the present tense;
-  - its **force** (bar / default / weight / review);
-  - its grounding: the source, or `[ours]`;
-  - its anchor verses.
-- The ruling chain ("Stan 2026-12-04 *W87 b*; amends w47 and w66 (6); audited d300168") moves to a provenance table (a new framework-provenance file beside framework.md, to be created), keyed by rule ID. Each rule keeps a link to its row.
-- Superseded wording is deleted; git and `Decision-Log.md` keep the history.
-- **No change of force.** A rewrite that changes what any rule does is out of scope and goes back as a ruling.
+**4. Stable rule IDs, inline, with no rewrite** **(audit: replaces v1's 98 KB rewrite and provenance sidecar)**.
+- Each existing bullet in §2 and §2.1 gets an inline ID tag on the line it is already on, so no line moves. The tag is in a form `rule_index.py` can match, extended first: framework.md is added to its `SOURCES`, and its pattern accepts the new IDs.
+- Freeze a SHA, and generate an `l.NN@sha → rule ID` map from it.
+- Rewrite **live** cites to IDs by script: the ledger, `rulings-execution.json`, `Pending-Decisions.md`, seam_sim, `edition-flags.json` holds, `publish_edition.py`, `bofm_generate.py`, the validators, readers-bofm's Open-Work file, the wiki's seam and boundary-decision-matrix pages, and the readers-tanakh and readers-gnt cites.
+- **Archival** files are never rewritten; they are read as `l.NN@<sha>`. That covers Decision-Logs, `.archive/`, `_old/`, `4-process/records/`, dated `2-evidence` reports, and the wiki's `_retired/` and `admin/` folders.
+- The heading text of §2, §2.1 and §2.2 stays byte-identical, because 45 anchor links target §2.1.
+- A health_ci lint then rejects any new `framework l.NN` cite in a live file.
+- Ruling chains move out of a rule's text only when that rule is next amended, folded into the rule they amend (as w110 was at l.35, 01185ed). There is no big-bang rewrite.
 
-**5. Conservation check: a gate, calibrated in-script.**
-- `5-machinery/scripts/canon_conservation.py` compares old and new canon.
-- Every decision ID (`m`, `w`, `a` + number), anchor verse, source page cite and `[ours]` tag in the old text must appear in the new framework or in the provenance table.
-- Calibration: an unchanged copy reports nothing; a copy with one anchor verse removed reports it.
-- It cannot see force, so the two lenses read for force: (i) any rule now stronger, weaker, wider or narrower; (ii) any rule or exception lost.
+**5. One rule source, with four outcomes per BOFM-R rule** **(audit)**.
+- Each rule gets one of these:
+  - **(a) absorbed:** the framework states it at the same force. The R-section becomes a pointer, as R10 is already.
+  - **(b) superseded:** the framework rules otherwise. Retired.
+  - **(c) BoFM-only fact:** a formula or lexeme list, kept and pointed to.
+  - **(d) ruled per-corpus rule:** e.g. R18a's internal-span bar (w67 (a)) or R23's weight. It is kept at its ruled force under a new framework clause that admits per-corpus closed-list rules.
+- **Any force mismatch between an R-rule and the framework is a question for Stan, never a silent mapping.** For example, R12 (b) is a "join weight" while framework l.87 says "a bar by m37 (c)".
+- Sources a live engine rule still reads stay until that rule is folded or re-sourced. Example: R7's motion list feeds `R7_MOTION` via `validate_rule_07_inf_merge_ud.py`.
+- Validators are retired only through `run_all.py`'s `RETIRED` set, keeping their filenames, because baselines are keyed by filename. Each retirement lands in the same commit as the canon's §6 edit.
+- The instantiation file is added to the pre-commit filter and to `check_canon_extensions.py` CANON_FILES.
 
-**6. Retire engine switches (readers-bofm, ordered today).**
-- A live, cleared switch becomes the code's default; its flag and dead branch are deleted. Gate: an empty v5 republish diff, byte for byte.
-- An off switch that was never ruled gets a reach report or is deleted.
+**6. Conservation check, for when a rule's text is amended or moved** **(audit)**.
+- It compares (rule ID, token) **pairs within that rule's own entry**. Tokens are:
+  - decision IDs with their subparts (`m37 (e)`, `w66 (6)`, case folded);
+  - anchor verses, with follow-on refs expanded (`Moroni 4:3, 5:2` → two refs) and book names normalised (Hel = Helaman);
+  - (author, page) pairs;
+  - `[ours]`;
+  - every `until / unless / pending / review` clause.
+- It compares counts, not sets. Provenance may absorb decision IDs only.
+- Calibrated in-script: must-find a lost subpart, a lost follow-on ref, a lost `until` clause, and text pasted into provenance; must-not an unchanged copy.
 
-**7. The ledger.**
-- Closed classes move out (started today: 57 → 53).
-- Each class carries a structured `state` (open / held / closed) and cites rule IDs.
+**7. Clearance guard** **(audit)**.
+- A clearance in the ledger records:
+  - the rule ID and the framework SHA;
+  - a verbatim quote of at least 8 words, from inside that rule's entry;
+  - the case verse;
+  - the rule's test applied to that case;
+  - a check against the pilot list (w111 (b)).
+- health_ci verifies the quote at the recorded SHA, after normalising: `*`/`_` stripped, quotes and dashes folded, whitespace collapsed.
+- New clearances only; historical ones are not re-checked.
 
-**8. Critical examination: a guard on clearances.**
-- A clearance in the ledger carries a verbatim quote of the rule it applies, and health_ci checks that the quote exists in the framework at HEAD.
-- This catches the four relay errors of 2026-12-04 at commit time. Each was a rule named without being read against the case.
+**8. Ledger.**
+- Structured `state`: open / held / ruled-unbuilt / folded / closed.
+- Closed classes move out (57 → 53 done today).
+- Classes cite rule IDs.
 
-## How compounding is measured
+## How compounding is measured **(audit)**
 
-These are reported in loop_health and in each increment's ship note, as a curve, not a count of commits:
-- witness agreement (`witness_trend.py`, HEAD);
-- parse precision on the held-out sample;
-- open classes;
-- `seam_sim.py` lines and flag count;
-- `framework.md` bytes;
-- the count of validators enforcing a rule the framework does not state, which should be zero.
+Reported each increment, as a curve:
+- **witness agreement** against Skousen (`witness_trend.py`);
+- **the recall gap sorted:** a sample of Skousen breaks we lack, split into canon departures and over-merges. Over-merge is the red line, and F1 cannot see it.
+- **spillover:** verses fixed outside the class a parse or rule fix targeted. This is the direct sign of compounding.
+- **parse precision** on a held-out sample;
+- **counts, not bytes:**
+  - rules, and holds and deferrals, in framework.md;
+  - `SEAM_*` reads;
+  - `ruled-unbuilt`;
+  - validators enforcing a rule the framework does not state.
 
-**Compounding means:** agreement rises while the engine, the canon and the class count shrink or hold.
+**Compounding means:** agreement and spillover rise while ruled-unbuilt, switches and holds fall. An open-class count alone is not a measure, because it rises with discovery.
 
 ## Order
 
-1. Parse fixes in, now (C2, the a61 fold).
-2. Switch retirement, in parallel (readers-bofm).
-3. The conservation check, then the IDs and the §2 / §2.1 rewrite, one subsection per commit, each with the check plus two lenses.
-4. The colometry-canon mapping and validator re-pointing, which need the IDs.
-5. The ledger and the clearance guard.
+1. Running now:
+   - parse fixes in (C2, the a61 fold);
+   - the pilot freeze;
+   - the switch sort (rule or workaround).
+2. Extend `rule_index.py`; freeze the SHA and build the `l.NN → ID` map; tag the IDs inline (no line moves).
+3. Script the cite rewrite across the live files, then the `l.NN` lint.
+4. Switch folds under the step-3 gate, each with its ledger mark.
+5. The R-rule mapping (four outcomes, force mismatches to Stan), and validator retirement through `RETIRED`.
+6. The conservation check and the clearance guard, both calibrated, before the next amendment that uses them.
+
+The work-in-progress limit (step 2) applies from now.
 
 ## What this does not do
 
-- It changes no rule's force and makes no ruling. Any rewrite that would change a rule's force goes to Stan or the wiki.
-- It does not touch other corpora's canons.
+- It changes no rule's force and makes no ruling. Mismatches go to Stan or the wiki.
+- It does not edit other corpora's canons. Their cites into framework.md are re-pointed only.
