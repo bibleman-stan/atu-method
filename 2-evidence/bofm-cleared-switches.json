@@ -216,6 +216,10 @@
     "SEAM_BAR_COMP": {
       "value": "1",
       "cleared": "atu-method 2026-12-04 (audit-skippable: 41 oral lines read in full, readers-bofm at1-bars-reach-2026-12-04.md, 42eb66a; l.75): CLEARED Mosiah 6:3 'consecrated his son Mosiah to be a ruler', Alma 12:37 'the Lord our God', Alma 24:7, Alma 34:17, Moroni 7:14, Moroni 7:19 (verb + that-clause across a vocative, m65). HOLD (l.166 review, published kept): Alma 12:9 (~42 syllables joined, no split), 3 Ne 20:29 (~43, no split; probe 'Jerusalem, / which is the promised land'). PROBE before ship: Ether 2:11 joins for a wrong reason (purpose 'that ye may know' read as a complement of 'cometh'); exclude purpose clauses, re-show. Jarom 1:10 (review set), Hel 3:8, Moroni 5:2 held. Ship when the v5 diff is exactly the cleared six (+ Ether 2:11 if it still joins under a21)."
+    },
+    "SEAM_BAR_NAME": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-04, two-lens audit (Opus, receipts; 68 oral lines, 18 + 10 silent verses; clear flags spot-read): CLEARED once two guards are in (head directly before the name, skipping punctuation and its premodifiers; name with no conj of its own) and their result unchanged: 1 Ne 19:16, Alma 6:7, Alma 8:3, Alma 52:26, Hel 6:19, 3 Ne 8:3, Mormon 1:3, Jarom 1:15 (purpose break past m122's 17-word ceiling). Must-nots: 2 Ne 29:2 (vocative after 'thee'), Alma 22:32 ('the line / Bountiful and the land Desolation' = two places). HOLD: Alma 22:29 (~39 syllables joined; W102), Alma 24:5 (indirect question still apart, l.75 moved not created), Alma 50:11, Alma 63:5 (short-PP S-h licence, probe), Moroni 5:2 ('thy Son, Jesus Christ' - to the wiki under l.35's father / mother exception), Alma 51:30, Alma 43:27 (held / frozen; 43:27's '/ in the wilderness.' tail noted). Ship with BAR_COMP's six; v5 diff exactly those fourteen."
     }
   },
   "awaiting_atu_method_read": {
