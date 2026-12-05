@@ -130,6 +130,10 @@
     "m136": {
       "status": "done",
       "evidence": "readers-bofm venv: pronouncing installed 2026-12-04 (reported with dictionary checks); used by the w102 reach"
+    },
+    "m135": {
+      "status": "owed",
+      "tracker": "ledger LEVER2_C2_NOT_APPLIED (C2 apply) and SHIFTED_OBJECT_READ_AS_APPOS (a61 fold); framework l.164-165 amended"
     }
   }
 }
