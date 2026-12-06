@@ -534,6 +534,18 @@
         "verses": "over-merge: Mosiah 27:19 (oral), Alma 1:30, 3 Ne 9:13 (silent); atomicity (101 added breaks: 59 atomic, 16 over, 10 bar, 5 inherited bar, 11 unsure): see status",
         "status": "NOT CLEAR. Engine classes: (B1) pair guard (3) blocks on any subject inside the second member, incl. relative/purpose subjects ('go forth and V': Alma 8:32, 17:34, 47:27) - limit to the conjunct's own subject; (B2) FW-WT-PAIR's 6-word member size measured on the UD subtree, inflated by misattachment (Mosiah 7:18, Alma 22:17, 30:52, 31:26, Hel 9:33, 10:9); (B3) PAIR_RULE_GAP (Mosiah 23:17 or-infinitives; 3 Ne 6:4 _line_is_pair declines when the host line holds the governor); (B4) Hel 3:9 PP pair parsed as obl; (B5) FW-WT-SHAREDAUX -1 not applied and series +1 counts clause conjuncts while CONJ_CLAUSE is off (Mosiah 9:1, 27:7, 3 Ne 15:24). Bars: remnant tails m37 (b) (Alma 3:2, 4 Ne 1:6, 1:14); 1 Ne 20:12 lone address (parse: 'Israel' nsubj of 'called' -> parse audit); Alma 12:1 gerund pair in a PP; Alma 45:14 cut inside a free-relative subject (m105); Hel 15:12 bare verb under shared 'shall' (m37 (c)). Inherited bars shipped on re-laid lines: Alma 19:18, 42:23, Ether 3:4, Jacob 7:26. Uneven single breaks in 3+ series against FW-SERIES-W48: Alma 32:30, 41:14, Mosiah 3:9, 19:10, Alma 8:13, Moroni 7:12. Canon questions to atu-nlp-wiki: or/nor pairs (FW-WT-PAIR names and only), whether...or (FW-BAR-CORREL), member size vs shared subject and trailing quote. Reports owe a deciding rule per added and removed break.",
         "state": "owed (readers-bofm); measured on the uncorrected parse, so the reach is re-run after the parse-audit fold"
+      },
+      "W118_PRONOUN_APPOSITIVE_JOIN": {
+        "found": "atu-nlp-wiki w118, delegated, audited 8dad93d; canon FW-SEAM-SC carried by atu-method",
+        "verses": "Mormon 3:18 (join); not reached: 1 Ne 20:17 (3rd person)",
+        "status": "owed (readers-bofm): a nonrestrictive appositive directly after a 1st/2nd-person personal pronoun joins it as a join-default weighed by length at the licensed S-c seam (FW-MOT-SCSF); a longer appositive with its own clause may release; vocatives stay under FW-ADDRESS. Build, calibrate in-script, reach report to atu-method.",
+        "state": "owed"
+      },
+      "W119_LIKEN_UNTO": {
+        "found": "atu-nlp-wiki w119, delegated, audited 8dad93d; canon FW-BAR-COMP graded-verb list carried by atu-method",
+        "verses": "1 Ne 22:8 'it is likened / unto' (join); Jacob 5:3 address between",
+        "status": "owed (readers-bofm): add liken (active and passive; unto, like unto) to the graded prepositional-complement verbs; an address between stays under FW-ADDRESS. Reach report.",
+        "state": "owed"
       }
     }
   },
