@@ -905,7 +905,9 @@
         "found": "2026-12-06 Stan's reading flags, 1 Ne 8-10 (readers-bofm f9a8d221 17:32-17:45, verified; and to atu-method directly)",
         "verses": "1 Ne 8:18 (come unto me / and partake), 8:25 (as if), 8:26 (as it were), 8:30 (came forth and fell down / and partook), 8:35 (said my father), 9:1 (in the valley of Lemuel), 9:5 (for a wise purpose in him), 9:6 (Amen), 10:4 (frame / a prophet); found beside them: 10:5 'how great / a number' (FW-BAR-NP)",
         "status": "owed: 8:30 -> PSEUDO_PAIR_BARENESS_WALK must-join; 8:35 -> SEAM_A34_TAG (a34, now in FW-QUOTE); 9:5 -> SEAM_W130 must-join (w123 (a)); 10:4 -> frame join (w54) pending readers-bofm's probe; 10:5 -> FW-BAR-NP probe + class sweep; 9:1 -> pin m143; at atu-nlp-wiki for Stan: 8:18 (come/go + goal, w171 with periphrastic did), 8:25 / 8:26 (as if, as it were, stand + place), 9:6 (closing Amen: FW-ADDRESS vs m37 (e)); all held at v5 until built and gated or ruled",
-        "notes": []
+        "notes": [
+          "2026-12-06 probes: 10:4 the engine fires FW-MOT-REF on the indefinite 'a prophet' (retired a/an test, w75) -> pin m144 + engine class; 10:5 is an input break (IN = OUT) -> input-guard tag for FW-BAR-NP's inside-a-noun-phrase cut, swept by parse; Amen census: 42 lone lines, all 'Amen.', no lone O/behold/wo."
+        ]
       }
     }
   },

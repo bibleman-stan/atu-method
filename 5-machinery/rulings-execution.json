@@ -179,6 +179,10 @@
     "m143": {
       "status": "owed",
       "tracker": "readers-bofm pins 1 Ne 9:1 (Stan's two lines) and publishes; atu-method live-checks; the speech-frame misfire on 'as he dwelt' goes to the batch"
+    },
+    "m144": {
+      "status": "owed",
+      "tracker": "readers-bofm pins 1 Ne 10:4 (Stan's line) and publishes; atu-method live-checks; the engine's FW-MOT-REF a/an test is replaced by introduction-then-mention in the batch"
     }
   }
 }
