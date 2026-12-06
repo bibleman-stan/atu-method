@@ -471,3 +471,9 @@ Six agents (three groups × two lenses) all rejected decoys X and Y. readers-bof
   - a third stacked relative (Alma 27:22);
   - a defining relative whose head is identified only by it (1 Ne 9:2, Jacob 4:15, Alma 5:61: one lens each).
 - **The minimal cut ignored its own frame safeguard.** Mosiah 22:15 and 3 Ne 10:18 cut inside a w98 circumstance frame after *it came to pass*. Alma 52:8 ends a new line on a fronted *for as* frame.
+- **Release adjustment (readers-bofm 27e20f7, rule_17_ud set-diff):**
+  - 2 Ne 31:4 is HELD after all. Its ACCEPT read *remember* as a w124 (a) knowledge verb, and the over-merge lens flagged that "'remember' is not among the canon's listed examples". atu-method put that membership question to atu-nlp-wiki on 2026-12-06, and m41 keeps v5 until it rules.
+  - Alma 5:47 stays review-held: its on-build still has a 43-syllable line.
+  - 3 Ne 28:6 moves from m140-released to switch-gate-held, so the switch cannot re-split it before a gate.
+  - The release is 16 verses.
+  - The four new rule_17_ud violations (1 Ne 17:33, 3 Ne 12:20, Alma 10:22, Mosiah 15:28) are intended. rule_17_ud encodes the complement bar as it stood before w121 (b) and w124 (a).
