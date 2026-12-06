@@ -713,6 +713,16 @@
         "found": "atu-nlp-wiki w141 (a) = atu-method m131, Stan 2026-12-05 (verified); carried into {FW-WT-PAIR}",
         "verses": "must-join: 1 Ne 4:36 (Stan's line 'that the Jews might not know concerning our flight into the wilderness, / lest they should pursue us and destroy us.'), Alma 26:25; must-split (size): Mosiah 2:4, Alma 58:15; must-split (outside the frame): Mosiah 19:29, Mosiah 18:16",
         "status": "owed (readers-bofm): in the pair weight, m107's split does not act when the pair is inside a that / so that / in order that / lest / except / for fear that clause with a modal from {can, could, may, might, should, would} or none (or a purpose 'to' with one 'to'), and the second member repeats no subject or operator, has no own negation and keeps its tense; FW-WT-PAIR size (2) decides. Lifts the m131 freeze on the class-(b) m107 fix: build both together, default-off switch, reach + two-lens gate."
+      },
+      "PARSE_ASIDE_CONJ_AND_GLOSSED_NAME": {
+        "found": "2026-12-05 readers-bofm Ether 2 review (Stan: 'a lot feels off')",
+        "verses": "Ether 2:1 'Nimrod' (token 46) is conj of 'went'; Ether 2:3 'deseret' (token 8) is NOUN obj",
+        "status": "owed (parse audit): 2:1's parenthetical aside should be parataxis, so the S-f resumption before 'with their flocks' is seen; 2:3's 'deseret' is a name glossed 'by interpretation' and should be PROPN. Sweep each as a class (an aside read as conj; a name glossed 'which is, by interpretation'), two auditors + adjudicator, not one-verse fixes."
+      },
+      "ETHER2_ENGINE_BATCH": {
+        "found": "2026-12-05 readers-bofm Ether 2 review",
+        "verses": "input breaks never re-guarded: Ether 2:9 and 2:12 'whatsoever nation shall possess it / shall serve God' (m105), 2:7 'come forth / even unto', 2:13 'forth / even to' (no seam); naming-verb bar misfire at 2:1 ('called after the mighty hunter', seam_sim.py:1883-1886); W96 key misses 2:9 ('decree', w96_clause l.3110-3116); vocative at 2:11 'unto you, / O ye Gentiles' (FW-ADDRESS, w118); m105 at 2:17 'and the door thereof, / when it was shut,'",
+        "status": "owed (readers-bofm, one batch, default-off switch, reach + two-lens gate). The input-break guard pass is a new mechanism: it needs a design audit before code (section 7.3), and it must answer the SEAM_REWEIGH_JD gate FAIL of 2026-12-05 (no displacement veto). Parse items are in PARSE_ASIDE_CONJ_AND_GLOSSED_NAME."
       }
     }
   },
