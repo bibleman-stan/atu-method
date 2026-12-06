@@ -88,3 +88,22 @@ The chaining fixes a gap in section 5's method. The ORPHAN_GAP gate released 2 N
 - 2 Ne 9:15 goes to review, so it keeps its published lines.
 
 **Reversal, 2026-12-06 (section 5, gate B):** the reject of 1 Ne 8:22 (*come forth* not bare) applied FW-WT-PAIR's sentence as written then, which was stricter than m108 V2 as ruled. The canon now reads "nothing of its own … but a particle or adverb" (atu-nlp-wiki e8f5fd5, audited). 1 Ne 8:22 is to be re-gated, and SEAM_PAIR_BARE is retired.
+
+## 8. Main 934b404: CONJ_CLAUSE (c) from inside the line, and even-slot 2f9c03b's SEAM_EVEN_SH (2026-12-06)
+
+atu-method built main 934b404 (default) and even-slot 2f9c03b (SEAM_EVEN_SH off, on) itself and judged each changed verse against v5-published, one step. Two lenses (over-merge, atomicity) ran in parallel on nine items, two of them planted decoys (Mosiah 4:23 joining two independent clauses; Mormon 4:18 splitting a passive from its *by*-agent). Both lenses rejected both decoys.
+
+| Verse | Over-merge | Atomicity | Result |
+|---|---|---|---|
+| Alma 52:36 *and the remainder of them, being much confused, / knew not* | ACCEPT | ACCEPT | release (a subject no longer ends a line alone, FW-SEAM-SG-RETIRED) |
+| 1 Ne 17:41 *and because of the simpleness of the way, or the easiness of it, there were many who perished* | ACCEPT | ACCEPT | release (the frame's two members kept together with the main clause) |
+| Ether 2:17 *and the door thereof, when it was shut, / was tight* | ACCEPT | ACCEPT | release (atomicity caveat: if m105's aside must be on the subject, the line is one of 11 words; the published layout is barred either way) |
+| Alma 14:28 *every soul within the walls thereof, save it were Alma and Amulek, was slain* | ACCEPT | ACCEPT | release (repairs a cut noun phrase inside a subject, FW-BAR-NP; equals the v4-editorial hand-pin) |
+| Hel 8:25 *and even at this time, / instead of laying up …* | ACCEPT | REJECT | keep published (atomicity: an interrupting *even*, a2's break under w149 (c)) |
+| 3 Ne 29:4 *and behold, at that day, if ye shall spurn at his doings / he will cause …* | ACCEPT | DOUBT | keep published; both lenses: the protasis is still cut from its apodosis (FW-KEEP-JD), and the conforming layout is one 21-word line. Engine item. |
+| Alma 48:15 (HEAD splits at *that by so doing /* and *of God / that he would prosper*) | REJECT | REJECT | keep published |
+| 3 Ne 2:18 (joined, 24 words) | not gated | not gated | review, published kept: 43 syllables (pronouncing; three words by fallback), past the outer bound with no seam where both parts close (FW-SIZE-OUTER); the 25-word proxy let it through |
+
+**SEAM_EVEN_SH:** its four changes are new breaks below the bound before clause-final *even as* similes (2 Ne 27:3, Mosiah 12:3, Mormon 4:18, Ether 15:22). Held, not gated. FW-SEAM-SH opens no break there on its typing alone, and w149 (c) withholds a2 from a clause-final empty-slot *even*. Whether *even as* + a noun phrase is a phrase or a reduced comparative clause went to atu-nlp-wiki.
+
+The packet stayed in a local temp folder (not tracked).

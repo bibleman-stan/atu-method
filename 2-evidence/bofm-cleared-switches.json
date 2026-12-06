@@ -426,7 +426,8 @@
         "verses": "Alma 38:5 'even so much ye shall be delivered ... at the last day.' = 35 syllables (34 if 'trials' is one), not past Marschall L2",
         "status": "framework l.161: the bound is 35 syllables, 'about 25 English words' an estimate (wiki matrix l.47: Claude's estimate). The engine counts words, so it is stricter than the rule. Stan's two lines are inside the rule: pin them. Fix owed: measure the bound in syllables (or check syllables near 25 words); reach report first. UNBLOCKED 2026-12-04: w102 (4) carried to framework l.161 (syllables by pronouncing dictionary + stated fallback, method reported; frame-marker words not counted; 35 is within; anchors Alma 38:5 line 2, Alma 12:15, 12:17; Alma 32:19 pin in the reach report). 2026-12-05 (atu-nlp-wiki on w103 (d)): syllables govern where they and the 25-word stand-in disagree; Ether 1:43 is 26 words but 30 syllables (11 + 11 + 8, counted by atu-nlp-wiki and atu-method), below the bound, so Stan's three lines are a below-bound choice (m92) and w134 (a) never reaches them. Owed: count syllables (dictionary plus a stated fallback, FW-SIZE-OUTER); until then treat lines within a few words of 25 as below the bound; the W103 reach re-run lists proxy-margin lines (about 23-28 words) separately.",
         "notes": [
-          "2026-12-06 w145 (a) ruled (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method)): 1 Ne 7:12 joins under w130 with 'for the children of men' (33 syllables, inside the bound); the published break is this proxy's, reported under m41. w152 (a): Mosiah 18:10's joined line is 26 words, about 35 syllables (the wiki's count) - inside the bound (FW-SIZE-OUTER: exactly 35 is within), past the 25-word proxy. It is a must-join: the proxy would force-split it. Count syllables before calling the calibration done."
+          "2026-12-06 w145 (a) ruled (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method)): 1 Ne 7:12 joins under w130 with 'for the children of men' (33 syllables, inside the bound); the published break is this proxy's, reported under m41. w152 (a): Mosiah 18:10's joined line is 26 words, about 35 syllables (the wiki's count) - inside the bound (FW-SIZE-OUTER: exactly 35 is within), past the 25-word proxy. It is a must-join: the proxy would force-split it. Count syllables before calling the calibration done.",
+          "2026-12-06 gate section 8: main 934b404 joins 3 Ne 2:18 into one 24-word line of 43 syllables (pronouncing; Nephi, dissensions, Gadianton by fallback), past the bound; no seam leaves both parts closed, so review with v5 kept. The proxy now errs both ways: it force-splits Mosiah 18:10 (26 words, 35 syllables, a must-join) and lets 3 Ne 2:18 through. Measure the bound in syllables."
         ]
       },
       "UD_MATURATION_PROGRAM": {
@@ -655,7 +656,8 @@
         "status": "owed (readers-bofm): a fronted conditional (if, inasmuch as), causal (because), concessive or proportional (as (much as) ... (even) so (much)) clause joins its main clause by default, as a temporal one does (W98's build, as w106 (f) amended); no content release; below the outer bound length never releases it; past the bound, review with layout kept until w103 is carried. Trailing clauses unchanged (w57; m119 still lifts a trailing reason join). Not reached: purpose, where, save, since fronted clauses; Konig's three kinds join too (w137 (b), audited atu-nlp-wiki 04deb15; Stan 'W137-b'): speech-act qualifiers incl. oath formulas (as the Lord liveth), whether ... or not, free-choice frames (however much; whatsoever / whosoever ours); 2 Ne 9:16 is not a w137 must-find (an interposed for-clause stands between formula and oath). Build with W98's frame join (one frame mechanism); reach report through the two-lens gate.",
         "state": "owed",
         "notes": [
-          "2026-12-05 must-finds from the validator repoint's severed_complement_ud hits on the published text: 1 Ne 4:32 'even so that if he would hearken unto our words, / we would spare his life' and 1 Ne 21:5 'though Israel be not gathered, / yet shall I be glorious' (a fronted conditional / concessive split from its main clause; w101 (a) joins). Also R26: Alma 57:26 '…astonishing to our whole army, / yea, that they should be spared' to review."
+          "2026-12-05 must-finds from the validator repoint's severed_complement_ud hits on the published text: 1 Ne 4:32 'even so that if he would hearken unto our words, / we would spare his life' and 1 Ne 21:5 'though Israel be not gathered, / yet shall I be glorious' (a fronted conditional / concessive split from its main clause; w101 (a) joins). Also R26: Alma 57:26 '…astonishing to our whole army, / yea, that they should be spared' to review.",
+          "2026-12-06: published protasis/apodosis splits still live. Stan flagged 1 Ne 7:15 (readers-bofm session f9a8d221, 14:12): 'speak unto you, that if ye go / ye will also perish; - is this not splitting a conditional?'. Gate section 8: 3 Ne 29:4 'if ye shall spurn at his doings / he will cause' - both lenses: the conforming layout joins the protasis to its apodosis (one 21-word line). Both are this class's sites."
         ]
       },
       "W103_COMPLETE_ATU_SPLIT": {
@@ -789,7 +791,10 @@
         "found": "2026-12-06 readers-bofm even-slot work (6c99cd9)",
         "verses": "83 even-phrases become S-h-eligible when the early return is lifted (probe only), 45 of them at published breaks",
         "status": "owed (readers-bofm): extra_seams returns from its 'even' branch before the S-h test, so a heavy even-phrase never opens S-h. FW-SEAM-SC: 'Where even focuses a phrase that fills an empty slot, or a word inside a constituent (not even one), it opens no S-c seam; a heavy phrase may still open S-h.' The fix adds candidates, so it can add breaks: behind a switch, reach report with Skousen beside each changed line, two-lens gate. It licenses breaks only; it is no ground for any join.",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-06 built as SEAM_EVEN_SH (readers-bofm even-slot 2f9c03b, default off). Its 4 line changes (2 Ne 27:3, Mosiah 12:3, Mormon 4:18, Ether 15:22: new breaks below the bound before clause-final 'even as' similes) are HELD: S-h opens no break there on its own, and w149 (c) withholds a2 from a clause-final empty-slot even. Whether 'even as' + NP is a phrase or a reduced comparative clause is with atu-nlp-wiki. Re-gate after that answer and after w149's _W130_AMP split."
+        ]
       },
       "PARSE_HEL_3_31_OBL": {
         "found": "2026-12-06 readers-bofm even-slot work (6c99cd9)",
@@ -807,6 +812,12 @@
         "found": "2026-12-06 w143 (b) ruled, GATED on a reach report (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method))",
         "verses": "Ether 2:8 'should serve him, the true and only God,'; 1 Ne 7:6 'their father, Ishmael,'; 1 Ne 2:5, 7:21, 17:55",
         "status": "owed (readers-bofm, read-only reach first; nothing built): a nonrestrictive appositive NP with no clause of its own joins its host below the outer bound, weighed by length. Not D5 (yea/even/namely) or vocatives; an appositive with its own relative stays releasable (w114 (a)); w118 folds in. Report every changed line with Skousen beside it; atu-method then carries FW-SEAM-SC's apposition licence and w118.",
+        "state": "owed"
+      },
+      "CORREL_SO_ADV_MISS": {
+        "found": "2026-12-06 readers-bofm speech-frame reach (forced splits at a degree-result 'that')",
+        "verses": "Hel 6:17 'the Lord had blessed them so long with the riches of the world / that they had not been stirred up'",
+        "status": "owed (readers-bofm): FW-BAR-CORREL names so ... that, but the correlative detector misses so + adverb ('so long') ... that, so the published break and the forced split both cross the bar. Fix the detector, reach (published breaks between so + ADV and its that), two-lens gate. Distinct from 'sufficient ... that' (Mosiah 4:24), which is with atu-nlp-wiki.",
         "state": "owed"
       }
     }
