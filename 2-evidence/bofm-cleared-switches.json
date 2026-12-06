@@ -526,7 +526,7 @@
       "W121_INDIRECT_SPEECH_WEIGHED": {
         "found": "atu-nlp-wiki w121 (b), Stan 2026-12-05 'w121 - b' (verified in the wiki transcript); canon FW-BAR-COMP and FW-PERFORMATIVE updated by atu-method",
         "verses": "Ether 13:20 (moves from w102 review to weighing); INDIRECT_SPEECH_CUT's 1 Ne 3:5 ('saying / it is a hard thing which I have required of them', the reporter's pronoun) is indirect speech and is now weighed, not barred",
-        "status": "owed (readers-bofm): indirect speech (a speech frame's that/whether/if content clause, an indirect request) stops being a bar and becomes a join-default weighed by length, heavy weight from Croft-1995 Tables 12/17; a long line may release at its that/whether without review. Build change and a reach report before anything ships; other FW-BAR-COMP bars unchanged. w123 (a) needs no build change.",
+        "status": "owed (readers-bofm): indirect speech (a speech frame's that/whether/if content clause, an indirect request) stops being a bar and becomes a join-default weighed by length, heavy weight from Croft-1995 Table 12 (91%, 135/149; not Table 17, corrected by atu-nlp-wiki); a long line may release at its that/whether without review. Build change and a reach report before anything ships; other FW-BAR-COMP bars unchanged. w123 (a) needs no build change.",
         "state": "owed"
       },
       "W48_CLAUSE_REACH": {
