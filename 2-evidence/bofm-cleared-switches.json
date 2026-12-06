@@ -638,7 +638,10 @@
         "found": "atu-nlp-wiki w101 (a), audited 714d007 (Stan 2026-12-05 'w101 - a', verified in the wiki transcript ae6672c8); carried into FW-KEEP-JD, FW-CALIB, FW-REASON, FW-SEAM-SA's example note",
         "verses": "1 Ne 2:20 'inasmuch as ye shall keep my commandments, / ye shall prosper' (now joins); Alma 38:5 and readers-bofm a27's correlative family; readers-bofm inventory 2026-12-04: 338 of 424 fronted if published with the break",
         "status": "owed (readers-bofm): a fronted conditional (if, inasmuch as), causal (because), concessive or proportional (as (much as) ... (even) so (much)) clause joins its main clause by default, as a temporal one does (W98's build, as w106 (f) amended); no content release; below the outer bound length never releases it; past the bound, review with layout kept until w103 is carried. Trailing clauses unchanged (w57; m119 still lifts a trailing reason join). Not reached: purpose, where, save, since fronted clauses; Konig's three kinds join too (w137 (b), audited atu-nlp-wiki 04deb15; Stan 'W137-b'): speech-act qualifiers incl. oath formulas (as the Lord liveth), whether ... or not, free-choice frames (however much; whatsoever / whosoever ours); 2 Ne 9:16 is not a w137 must-find (an interposed for-clause stands between formula and oath). Build with W98's frame join (one frame mechanism); reach report through the two-lens gate.",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-05 must-finds from the validator repoint's severed_complement_ud hits on the published text: 1 Ne 4:32 'even so that if he would hearken unto our words, / we would spare his life' and 1 Ne 21:5 'though Israel be not gathered, / yet shall I be glorious' (a fronted conditional / concessive split from its main clause; w101 (a) joins). Also R26: Alma 57:26 '…astonishing to our whole army, / yea, that they should be spared' to review."
+        ]
       },
       "W103_COMPLETE_ATU_SPLIT": {
         "found": "atu-nlp-wiki w103 (d) and w134 (a), audited f559e95 (Stan 2026-12-05 'w103 -d', 'W134-a', both verified in the wiki transcript ae6672c8); carried into FW-SIZE-OUTER, FW-REVIEW, FW-KEEP-CEIL, FW-MOT-D3, FW-KEEP-JD",
@@ -700,6 +703,11 @@
         "found": "atu-nlp-wiki w139 (a), Stan 2026-12-05 'w139-a' (verified, 04:51:59Z; audited 712e0c2); carried into {FW-KEEP-JD}",
         "verses": "none named yet: a reach report first (fronted 'to'-infinitive / 'that ... may' purpose clauses before their main clause, BoFM)",
         "status": "owed (readers-bofm): add the fronted purpose clause to the fronted-frame join-default (w101 (a) / w137 (b) machinery), switch default off, reach report + two-lens gate before shipping"
+      },
+      "PARSE_ELIDED_AUX_HEAD": {
+        "found": "2026-12-05 readers-bofm validator repoint (branch validator-repoint 5d26f97): line_final_ud's new hits on the published text",
+        "verses": "2 Ne 9:40 'for if ye do,', Mosiah 13:26 'for if ye had,', Alma 33:13 'if ye do,', Ether 11:8 'and inasmuch as they did' (Ether 11:8's line end is fixed in the Stage B release)",
+        "status": "owed (parse audit): an auxiliary standing for an elided verb phrase ('if ye do') is hung on the next clause's verb; UD: the stranded auxiliary heads its own clause (ellipsis promotion). Sweep the class (two auditors + adjudicator), then the engine sees a complete conditional frame and w101 (a) joins it to its main clause. Alma 13:3 (right-node raising 'with, / and according to,') is a separate review item."
       }
     }
   },
