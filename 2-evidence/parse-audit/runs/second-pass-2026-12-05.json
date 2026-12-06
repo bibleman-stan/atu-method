@@ -456,6 +456,82 @@
    "reason": "atu-method second pass 2026-12-05, from readers-bofm's W108 part 1 reach (49f55ca): the anticipatory 'it' of 'is it counted evil unto a man, if he shall pray': what is counted evil is praying without real intent, the postposed if-clause; head unchanged (the predicate)",
    "ud_quote": "expl: \"The main predicate of the clause (the verb or predicate adjective or noun) is the governor. In English, this is the case for some uses of it and there: the existential there, and it when used in extraposition constructions.\" (universaldependencies.org/u/dep/expl.html)",
    "base": "folded"
+  },
+  {
+   "case": "3nephi 19:2",
+   "sent": 0,
+   "id": 2,
+   "form": "it",
+   "head": 4,
+   "deprel": "expl",
+   "upos": "PRON",
+   "old": {
+    "head": 4,
+    "deprel": "nsubj:pass",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass 2026-12-05, from readers-bofm's W108 part 2 (8064239): 'it was noised abroad among the people immediately, before it was yet dark, that the multitude had seen Jesus, and that he had ministered unto them, and that he would also show himself on the morrow' - what was noised abroad is the three postposed that-clauses; the anticipatory 'it'; head unchanged (the predicate)",
+   "ud_quote": "expl: \"we treat the postposed subject or clausal argument as a regular core argument, and mark the expletive with expl\"; It is clear that we should decline: expl(clear, It), csubj(clear, decline) (universaldependencies.org/u/dep/expl.html); csubj: \"Special cases include csubj:pass for clausal subjects of passive clauses\" (en/dep/csubj.html)",
+   "base": "folded"
+  },
+  {
+   "case": "3nephi 19:2",
+   "sent": 0,
+   "id": 21,
+   "form": "seen",
+   "head": 4,
+   "deprel": "csubj:pass",
+   "upos": "VERB",
+   "old": {
+    "head": 4,
+    "deprel": "ccomp",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass 2026-12-05, from readers-bofm's W108 part 2 (8064239): 'it was noised abroad among the people immediately, before it was yet dark, that the multitude had seen Jesus, and that he had ministered unto them, and that he would also show himself on the morrow' - what was noised abroad is the three postposed that-clauses; the first that-clause is the passive's clausal subject, postposed",
+   "ud_quote": "expl: \"we treat the postposed subject or clausal argument as a regular core argument, and mark the expletive with expl\"; It is clear that we should decline: expl(clear, It), csubj(clear, decline) (universaldependencies.org/u/dep/expl.html); csubj: \"Special cases include csubj:pass for clausal subjects of passive clauses\" (en/dep/csubj.html)",
+   "base": "folded"
+  },
+  {
+   "case": "3nephi 19:2",
+   "sent": 0,
+   "id": 28,
+   "form": "ministered",
+   "head": 21,
+   "deprel": "conj",
+   "upos": "VERB",
+   "old": {
+    "head": 4,
+    "deprel": "ccomp",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass 2026-12-05, from readers-bofm's W108 part 2 (8064239): 'it was noised abroad among the people immediately, before it was yet dark, that the multitude had seen Jesus, and that he had ministered unto them, and that he would also show himself on the morrow' - what was noised abroad is the three postposed that-clauses; 'and that he had ministered' is the second conjunct of the subject, not a second complement of 'noised'",
+   "ud_quote": "conj: \"the first conjunction is by convention treated as the parent (or 'technical head') of all subsequent coordinated clauses via the conj relation\"; He came home, took a shower and immediately went to bed: conj(came, took), conj(came, went) (universaldependencies.org/u/dep/conj.html)",
+   "base": "folded"
+  },
+  {
+   "case": "3nephi 19:2",
+   "sent": 0,
+   "id": 37,
+   "form": "show",
+   "head": 21,
+   "deprel": "conj",
+   "upos": "VERB",
+   "old": {
+    "head": 4,
+    "deprel": "ccomp",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass 2026-12-05, from readers-bofm's W108 part 2 (8064239): 'it was noised abroad among the people immediately, before it was yet dark, that the multitude had seen Jesus, and that he had ministered unto them, and that he would also show himself on the morrow' - what was noised abroad is the three postposed that-clauses; 'and that he would also show himself' is the third conjunct",
+   "ud_quote": "conj: \"the first conjunction is by convention treated as the parent (or 'technical head') of all subsequent coordinated clauses via the conj relation\"; He came home, took a shower and immediately went to bed: conj(came, took), conj(came, went) (universaldependencies.org/u/dep/conj.html)",
+   "base": "folded"
   }
  ]
 }

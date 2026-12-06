@@ -614,7 +614,10 @@
         "found": "atu-nlp-wiki w108 (b), audited b13d4bc; Stan 2026-12-05 \"on w108, i don't agree w/skousen on this ...\" and \"i'd allow it here, but only because i'm reading 'according to...' as an interjection\" (both verified in the wiki transcript ae6672c8, his own words); carried into FW-BAR-COMP and FW-SEAM-SC",
         "verses": "barred, published lines to change (m41 reports): Mosiah 9:10 'of king Laman, / to bring my people into bondage' (barred on either parse), Alma 37:12 'And it may suffice / if I only say'; 1 Ne 7:1's break before its apposition; licensed resumption: Alma 41:2 after 'according to the power and resurrection of Christ,'; kept resumptions 2 Ne 9:16, 3 Ne 19:2, 3 Ne 3:3; published if-clause breaks after anticipatory it not yet counted",
         "status": "owed (readers-bofm): (1) FW-BAR-COMP bars a break between a predicate and its adjacent extraposed subject (that-, to-, if-clause after anticipatory it); 'And it came to pass that' untouched (w66). Build now; must-finds Mosiah 9:10, Alma 37:12 changed; report the if-clause count. (2) narrowed by atu-nlp-wiki 2026-12-05 (Stan's 'only because' ties the licence to an aside reading): the S-f resumption is licensed at Alma 41:2 only; every other candidate (an adjunct of the predicate before the postponed clause, not required, not a participant) goes to the review list with its published lines kept (m41): 3 Ne 19:2, Alma 7:20, Moroni 8:9, 3 Ne 12:21 and any the scan finds. Participant phrases are never candidates: experiencer / beneficiary, a passive's by-agent (3 Ne 12:27 stays joined; Alma 40:11), a recipient (unto me). Never keyed on a comma. Buildable after part 1; report the review list's size and verses. Reach report through the two-lens gate before anything ships. 2026-12-05 (readers-bofm 49f55ca, SEAM_W108 built, off): keyed on expl; parse fixes in the second pass: Alma 37:12 and Moroni 7:9 'it' -> expl (Alma 37:12's must-change waits on the re-fold). Clefts out of scope (PARSE_IT_CLEFT; Mormon 4:4 a must-not). 3 Ne 3:3's vocative between predicate and clause: not barred, a part-2 review candidate with published lines kept (m41). Jacob 2:6 (two predicates sharing the postponed subject) past the bound is W103's.",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-05: part 2 built as SEAM_W108B (readers-bofm 8064239, default off; 13 review verses; no built line changes beyond part 1). 3 Ne 19:2 parse fixed in the second pass (it expl, that-clauses csubj:pass + conj) so it becomes a candidate on re-fold. Alma 7:20's obl:agent label is kept (UD does not decide agent vs means for an inanimate by-phrase), and the verse goes to review by name, per FW-SEAM-SC, never joined under part 1."
+        ]
       },
       "REPAIR_R_REL_PRONOUN_HEAD": {
         "found": "atu-method 2026-12-05, reading readers-bofm's fold exceptions (2-evidence/parse-audit-fold-exceptions-2026-12-05.md, 9c37974): parse_repair.py's BOFM-R-REL undid 24 audited corrections",
@@ -632,7 +635,10 @@
         "found": "atu-nlp-wiki w103 (d) and w134 (a), audited f559e95 (Stan 2026-12-05 'w103 -d', 'W134-a', both verified in the wiki transcript ae6672c8); carried into FW-SIZE-OUTER, FW-REVIEW, FW-KEEP-CEIL, FW-MOT-D3, FW-KEEP-JD",
         "verses": "review, layout kept: 2 Ne 4:13, 3 Ne 8:5; split at the clause seam: Mosiah 7:1; waits on w135: Mormon 4:1, Omni 1:2; frames past the bound by themselves, review: Helaman 2:1, Alma 52:1, 2 Ne 4:12; Stan's must-holds Alma 38:5, Alma 12:15, 12:17; Ether 1:43 (Stan's three lines; its last a trailing phrase) raised with atu-nlp-wiki",
         "status": "owed (readers-bofm): past the outer bound the forced split admits only licensed, guarded seams where both parts predicate and close (complete ATUs); never before a trailing phrase (w122 (a), w123 (a)); a frame never leaves its main clause; nothing cut inside a constituent; best by weight among those (w102 (5)); none -> the line stays long and goes to review with its published layout kept (m41). Every long line, not only frames. Re-run readers-bofm's w102 reach report on the new rule before any flag (m41), through the two-lens gate.",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-05 (readers-bofm 8064239): Jacob 2:6 joined under W108 part 1 is 30 words / 42 syllables (23 + 19), past the 35-syllable bound, so W103 governs: review with layout kept - a W103 must-find."
+        ]
       },
       "PARSE_IT_CLEFT": {
         "found": "readers-bofm W108 part 1 reach (49f55ca), 2026-12-05: Mormon 4:4 reached only because the parse hangs 'it' expl on 'went'",
