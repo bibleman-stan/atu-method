@@ -1163,7 +1163,8 @@
         "status": "owed (Lane B)",
         "notes": [
           "The 'repeated opener (D4) (+1)' sign fires on thats that are not conjoins of one function under one head (w84: 'members are conjoins of the same function under the same head'): nested content clauses (Alma 55:1), purpose then content (Hel 16:4), a purpose series member then know's content (3 Ne 11:14). Must-not: those three. Must-find: a true that-series (FW-MARKER parallel subordinator-stack, e.g. Mosiah 18:10's later members).",
-          "2026-12-06 W124 v4 (readers-bofm ebe746f) built the structural conjoin test. atu-method call: it is canon at every D4 site (FW-MOT-D4 (i) 'in the same function'; w84 'conjoins of the same function under the same head'), but ships as its own switch SEAM_D4_CONJOIN (m147 one switch per release): W124 v4 applies it only at W124 seams; SEAM_D4_CONJOIN gated separately on its 8 (1 Ne 6:3, 2 Ne 32:9, Alma 17:8 published-changing; Alma 20:1, 20:13 silent; 2 Ne 25:18, Mosiah 2:36, Mormon 9:31 held). Alma 17:8 is a W135 release; the gate judges whether it stands without D4."
+          "2026-12-06 W124 v4 (readers-bofm ebe746f) built the structural conjoin test. atu-method call: it is canon at every D4 site (FW-MOT-D4 (i) 'in the same function'; w84 'conjoins of the same function under the same head'), but ships as its own switch SEAM_D4_CONJOIN (m147 one switch per release): W124 v4 applies it only at W124 seams; SEAM_D4_CONJOIN gated separately on its 8 (1 Ne 6:3, 2 Ne 32:9, Alma 17:8 published-changing; Alma 20:1, 20:13 silent; 2 Ne 25:18, Mosiah 2:36, Mormon 9:31 held). Alma 17:8 is a W135 release; the gate judges whether it stands without D4.",
+          "2026-12-06 D4_CONJOIN gate (gates section 33; wf_5ef6f06a-ed7): D4_CONJOIN releases nothing (1 Ne 6:3, 2 Ne 32:9 REJECT both; Alma 17:8 split). CORRECTION to ac19c5c: FW-MOT-D4 (i) also counts a pair that 'matches its structure'; applying w84's series membership clause to pairs is not ruled -> atu-nlp-wiki. Switch stays off pending the wiki and A21_STACK_RELEASE / REASON_JD_AFTER_M119."
         ]
       },
       "W124_VERB_IDENTITY": {
@@ -1213,6 +1214,27 @@
         "notes": [
           "'the time/day cometh that ...' is a relative of time (adverbial gap; Alma 40:10 writes 'when'), failing FW-BAR-REL's namely / that is test; w120 does not reach it; a clause-final one is w87 (b)'s defining-lean seam. Keep time/day/hour/season heads out of the postponed and appositive kinds. Must-find 1 Ne 18:5, Alma 45:19, 3 Ne 1:25; must-not the 18 kept verses. Jacob 5:77 also cuts inside a fronted when-frame; Jacob 3:4 also joins an unruled except-frame (w181).",
           "2026-12-06 v2 built (readers-bofm fb0a585): 18 must-nots lay out as before the switch, must-finds hold, v5-unchanged. Alma 60:29 returns to review-held under the refuted 'complement is cut' label; the canon reading is w87 (b) (a clause-final relative of time), so its label is owed (held, no published effect)."
+        ]
+      },
+      "REASON_JD_AFTER_M119": {
+        "found": "2026-12-06 D4_CONJOIN gate (gates section 33; wf_5ef6f06a-ed7)",
+        "verses": [
+          "1 Ne 6:3"
+        ],
+        "status": "owed (Lane B)",
+        "notes": [
+          "The engine's 'join-default: reason / purpose (-2)' still fires on a finite trailing reason clause (for / because), which m119 lifted to an ordinary clause seam taken by default. Must-not: 1 Ne 6:3 'upon these plates, / for I desire the room'."
+        ]
+      },
+      "A21_STACK_RELEASE": {
+        "found": "2026-12-06 D4_CONJOIN gate (gates section 33; wf_5ef6f06a-ed7)",
+        "verses": [
+          "2 Ne 32:9",
+          "Mosiah 18:10"
+        ],
+        "status": "owed (Lane B; before D4 is narrowed)",
+        "notes": [
+          "a21 (i) releases a finite purpose clause that is part of a stack of that-clauses (a32: 'Purpose stacks (that ... may/might) are a21 and unchanged'); the engine had D4 standing in for it. Build a21 (i)'s release structurally; must-find 2 Ne 32:9 '/ that thy performance may be', Mosiah 18:10 '/ that he may pour out his Spirit'."
         ]
       }
     }
@@ -1411,7 +1433,6 @@
     "in_flight": [
       "FRAME_JOIN v2 (gate section 31 fixes) -> full waves",
       "W124 v4 (split per D4 call)",
-      "SEAM_D4_CONJOIN (new switch)",
       "NOUN_APPOS v2 (time heads out)"
     ],
     "landed": [
