@@ -477,3 +477,23 @@ Six agents (three groups × two lenses) all rejected decoys X and Y. readers-bof
   - 3 Ne 28:6 moves from m140-released to switch-gate-held, so the switch cannot re-split it before a gate.
   - The release is 16 verses.
   - The four new rule_17_ud violations (1 Ne 17:33, 3 Ne 12:20, Alma 10:22, Mosiah 15:28) are intended. rule_17_ud encodes the complement bar as it stood before w121 (b) and w124 (a).
+
+## 30. SEAM_W124 v3: the 18 published-changing oral verses (w124-content 8b97be8; wf_aa4fe414-6a6, 2026-12-06)
+
+Four agents (two groups × two lenses) all rejected decoys X and Y. Flags as the packet states them: SEAM_W124=1, SEAM_W121_CLAUSELEN=1, SEAM_W121=0, over the three shipped flags; the build equals SEAM_W124=1 alone. The verse lists were read from the packet's `### oral` headers (PUBLISHED-CHANGING only). Hel 1:18 changes the silent band only and is not gated.
+
+- **Release (ACCEPT from both lenses), 7:** 1 Ne 17:23 (*believe*), 17:29 (*know*), 17:34 (*suppose*), Jacob 4:7 (*know*), Alma 17:35 (*know*; the inner *promised Mosiah that* stays joined), 26:17 (*supposed*), Hel 8:19 (*know*).
+- **Keep published, both REJECT, 7:** 1 Ne 13:40, Mosiah 3:13, Alma 33:22, 55:1, Hel 16:4, 3 Ne 11:14, 19:28.
+- **Keep published, the lenses split, 4:** 1 Ne 2:13 (DOUBT / REJECT), 1 Ne 5:5 (ACCEPT / REJECT), Alma 36:4 (DOUBT / ACCEPT), 3 Ne 1:16 (REJECT / ACCEPT).
+- **Q1, stub frames:** both lenses read w124 (a) and its anchor (1 Ne 4:17 *And again, I knew / that …*) as releasing a frame over a long content clause. A frame cut from a short content fails (FW-BAR-COMP: "a short one joins its frame"). The over-merge lens noted that FW-ASYM's carve-out sentence still says "binds", narrowed only by w115 (a), w121 (b) and w124 (a).
+- **Q2, the verb:** every release rests on think / believe / know / suppose except 1 Ne 13:40 (causative *make known*, a declaring verb, not *know*) and 3 Ne 19:28 (the clause is what Jesus prays for, not *believe*'s content). Both are REJECT under the w179 interim guard.
+- **What the rejects show (engine, not canon):**
+  - **The length is not counted on the line being split**, which is the measure atu-method accepted (`[ours]`). 1 Ne 5:5 counts 23 words where the line holds 13. Alma 33:22 counts 56 across three coordinated *that*-clauses. 1 Ne 2:13 counts the attribution phrase it then splits off.
+  - **D4's repeated opener misfires** on *that*s that are not conjoins of one function under one head: Alma 55:1 (nested content clauses), Hel 16:4 (purpose *that*, then content *that*), 3 Ne 11:14 (the third purpose member, then the content of *know*). w84's membership rule: "members are conjoins of the same function under the same head".
+  - **The word proxy forces splits on lines within 35 syllables:** 3 Ne 1:16 (32 syllables), 3 Ne 11:14, Alma 36:4. This is OUTER_BOUND_WORD_PROXY.
+  - **A short clause is released by sign count:** Mosiah 3:13 *that Christ should come* (4 words), inside a dislocated subject resumed by *the same*. Hel 16:4 (6 words) and 3 Ne 11:14 are the same, each on a misfired D4.
+  - **A parse error:** 3 Ne 19:28 attaches *that they may be purified* as the ccomp of *believe*, a relative-clause verb, instead of to *pray*.
+- **Removed published breaks (Q3):**
+  - 1 Ne 2:13 *that great city, / could be destroyed*: licensed (w143 (b), w159 (a)). The verse is held for its added break and its count.
+  - Alma 36:4 *not of the temporal / but of the spiritual*: licensed by w157 (b), a weight, so m140 does not reach it.
+  - 3 Ne 19:28 *pray for them, / and also for them*: arguable; held for its misparse.

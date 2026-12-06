@@ -433,7 +433,8 @@
         "status": "framework l.161: the bound is 35 syllables, 'about 25 English words' an estimate (wiki matrix l.47: Claude's estimate). The engine counts words, so it is stricter than the rule. Stan's two lines are inside the rule: pin them. Fix owed: measure the bound in syllables (or check syllables near 25 words); reach report first. UNBLOCKED 2026-12-04: w102 (4) carried to framework l.161 (syllables by pronouncing dictionary + stated fallback, method reported; frame-marker words not counted; 35 is within; anchors Alma 38:5 line 2, Alma 12:15, 12:17; Alma 32:19 pin in the reach report). 2026-12-05 (atu-nlp-wiki on w103 (d)): syllables govern where they and the 25-word stand-in disagree; Ether 1:43 is 26 words but 30 syllables (11 + 11 + 8, counted by atu-nlp-wiki and atu-method), below the bound, so Stan's three lines are a below-bound choice (m92) and w134 (a) never reaches them. Owed: count syllables (dictionary plus a stated fallback, FW-SIZE-OUTER); until then treat lines within a few words of 25 as below the bound; the W103 reach re-run lists proxy-margin lines (about 23-28 words) separately.",
         "notes": [
           "2026-12-06 w145 (a) ruled (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method)): 1 Ne 7:12 joins under w130 with 'for the children of men' (33 syllables, inside the bound); the published break is this proxy's, reported under m41. w152 (a): Mosiah 18:10's joined line is 26 words, about 35 syllables (the wiki's count) - inside the bound (FW-SIZE-OUTER: exactly 35 is within), past the 25-word proxy. It is a must-join: the proxy would force-split it. Count syllables before calling the calibration done.",
-          "2026-12-06 gate section 8: main 934b404 joins 3 Ne 2:18 into one 24-word line of 43 syllables (pronouncing; Nephi, dissensions, Gadianton by fallback), past the bound; no seam leaves both parts closed, so review with v5 kept. The proxy now errs both ways: it force-splits Mosiah 18:10 (26 words, 35 syllables, a must-join) and lets 3 Ne 2:18 through. Measure the bound in syllables."
+          "2026-12-06 gate section 8: main 934b404 joins 3 Ne 2:18 into one 24-word line of 43 syllables (pronouncing; Nephi, dissensions, Gadianton by fallback), past the bound; no seam leaves both parts closed, so review with v5 kept. The proxy now errs both ways: it force-splits Mosiah 18:10 (26 words, 35 syllables, a must-join) and lets 3 Ne 2:18 through. Measure the bound in syllables.",
+          "2026-12-06 W124 v3 gate (gates section 30; wf_aa4fe414-6a6): word-proxy forced splits on lines within 35 syllables: 3 Ne 1:16 (32 syl), 3 Ne 11:14, Alma 36:4. SEAM_SYLLABLE_BOUND is off; readers-bofm's FRAME_JOIN re-cut finds the converse (14 lines over 35 syllables escape the split)."
         ]
       },
       "UD_MATURATION_PROGRAM": {
@@ -653,7 +654,8 @@
           "2026-12-06 w124-content 699e7e2+1c0ca57 sent back before gate: (1) FW-BAR-COMP measures the CONTENT CLAUSE ('A short content clause ... joins. A long one may release at its that or whether'); W121 measures the whole line - fix both under the sub-switch, W121's threshold applied to the clause and marked [ours]; (2) verb set = canon core (think, believe, know) + suppose (FW's 1 Ne 4:28 note); perception out (section 29 Q1; must-not 1 Ne 13:38); show/promise/teach out; other cognition verbs and threaten/inquire/exhort asked of atu-nlp-wiki 2026-12-06; (3) Alma 7:1 'seeing that' is a subordinator, must-not; (4) 1 Ne 3:29 and Omni 1:2 calibration conflicts go to the gate as items, not flipped.",
           "2026-12-06: atu-nlp-wiki filed the membership questions as w179 (pending Stan + audit; do not build). Sources by its read: Carlson-2001 p.9's list includes fear and hope; Quirk p.1181 / Biber p.663 list understand, remember, find, fear, doubt, hope, consider and the perception verbs; Carlson p.10 segments perception verbs used as cognitive predicates. No source gives a release length (W121 threshold stays [ours]). Interim guard sent to readers-bofm: no release / m140 / barred-cut lift may join a published break resting on the clausal-object bar for a w179 verb - review, m41.",
           "2026-12-06 W124 v2 (readers-bofm 3f1e3d8): reach 20 oral (v1: 158). atu-method calls: (1) clause length counted on the line being split - accepted, [ours] (errs toward the canon default join); 1 Ne 3:29's whole-clause count is a parse fold -> lever 2; (2) -ing frames by form from FW-REASON's named subordinators: seeing/considering that excluded, knowing/believing that weighed, supposing that -> review (m41; Alma 56:8); (3) W121 needs CLAUSELEN and its own gate; Moroni 8:3 'unto God / the Father' a must-not.",
-          "2026-12-06 atu-nlp-wiki w179 corrected and re-auditing (still pending Stan; interim guard stands). Taken as atu-method's gate question, not w179's: Alma 27:1, Alma 28:11, Jarom 1:10, Mosiah 25:16 break at the resumption after an aside (FW-SEAM-SF); the canon names that resumption break only after an extraposed subject and for subjects and frames (w108 (b), m105, w105). Whether it opens before a content clause is asked before any gate treats them as joins; until then review, published kept (m41). Mosiah 28:6 alone is a plain verb-clause case."
+          "2026-12-06 atu-nlp-wiki w179 corrected and re-auditing (still pending Stan; interim guard stands). Taken as atu-method's gate question, not w179's: Alma 27:1, Alma 28:11, Jarom 1:10, Mosiah 25:16 break at the resumption after an aside (FW-SEAM-SF); the canon names that resumption break only after an extraposed subject and for subjects and frames (w108 (b), m105, w105). Whether it opens before a content clause is asked before any gate treats them as joins; until then review, published kept (m41). Mosiah 28:6 alone is a plain verb-clause case.",
+          "2026-12-06 W124 v3 gate (gates section 30; wf_aa4fe414-6a6): release 7 (1 Ne 17:23, 17:29, 17:34, Jacob 4:7, Alma 17:35, 26:17, Hel 8:19); keep 11 published (switch-gate-held). Owed for v4: W124_CLAUSELEN_NOT_ON_LINE, D4_REPEATED_OPENER_MISFIRE, W124_VERB_IDENTITY, OUTER_BOUND_WORD_PROXY."
         ]
       },
       "W108_EXTRAPOSED_SUBJECT": {
@@ -953,7 +955,8 @@
         "verses": "Mosiah 4:20 ('begged' lemmatized 'begg', so W164's beg-for list misses it); Ether 14:21 (the parse hangs the result clause on 'so great')",
         "status": "owed: lever-2 UD corrections to v0-cache (a lemma fix and a correlative attachment), each with a must-find; then re-run W164's and the correlative switches' reach",
         "notes": [
-          "2026-12-06 Alma 23:6 (readers-bofm): 'I say unto you, / as the Lord liveth' is speech shape (c), but the parse makes 'say' a side clause of 'fall'."
+          "2026-12-06 Alma 23:6 (readers-bofm): 'I say unto you, / as the Lord liveth' is speech shape (c), but the parse makes 'say' a side clause of 'fall'.",
+          "2026-12-06 W124 v3 gate (gates section 30; wf_aa4fe414-6a6): 3 Ne 19:28 'that they may be purified in me' attached as ccomp of 'believe' (acl:relcl inside 'them who shall believe on their words'); belongs to 'pray'."
         ]
       },
       "LONE_REFORMULATION_MARKER": {
@@ -1131,6 +1134,41 @@
         "status": "owed (Lane B)",
         "notes": [
           "the forced split of a 36-syllable line takes 'flesh, / to behold' (an infinitive of purpose) because 'O Lord / wilt' fails outer_open."
+        ]
+      },
+      "W124_CLAUSELEN_NOT_ON_LINE": {
+        "found": "2026-12-06 W124 v3 gate (gates section 30; wf_aa4fe414-6a6)",
+        "verses": [
+          "1 Ne 5:5",
+          "Alma 33:22",
+          "1 Ne 2:13"
+        ],
+        "status": "owed (Lane B, W124 v4)",
+        "notes": [
+          "JD_CLAUSELEN counts the whole clause, not the content clause's words on the line being split (the [ours] measure atu-method accepted): 1 Ne 5:5 23 vs 13 on the line; Alma 33:22 56 across three coordinated that-clauses (the first member stays with its head, w84 'Alike'); 1 Ne 2:13 includes the attribution phrase it then splits off. Must-find: 1 Ne 5:5 counts 13 and joins."
+        ]
+      },
+      "D4_REPEATED_OPENER_MISFIRE": {
+        "found": "2026-12-06 W124 v3 gate (gates section 30; wf_aa4fe414-6a6)",
+        "verses": [
+          "Alma 55:1",
+          "Hel 16:4",
+          "3 Ne 11:14"
+        ],
+        "status": "owed (Lane B)",
+        "notes": [
+          "The 'repeated opener (D4) (+1)' sign fires on thats that are not conjoins of one function under one head (w84: 'members are conjoins of the same function under the same head'): nested content clauses (Alma 55:1), purpose then content (Hel 16:4), a purpose series member then know's content (3 Ne 11:14). Must-not: those three. Must-find: a true that-series (FW-MARKER parallel subordinator-stack, e.g. Mosiah 18:10's later members)."
+        ]
+      },
+      "W124_VERB_IDENTITY": {
+        "found": "2026-12-06 W124 v3 gate (gates section 30; wf_aa4fe414-6a6)",
+        "verses": [
+          "1 Ne 13:40",
+          "3 Ne 19:28"
+        ],
+        "status": "owed (Lane B, W124 v4)",
+        "notes": [
+          "The switch's verb test reads the lemma only: causative 'make known' (a declaring verb; the subject is not the knower) passes as know (1 Ne 13:40). 3 Ne 19:28 rests on a parse error (the purpose/request clause of 'pray' attached as ccomp of a relative-clause 'believe'): lever 2. Must-not both."
         ]
       }
     }
@@ -1330,7 +1368,8 @@
       "FRAME_JOIN re-cut at 2370a0c (families A w100 (a) / B w106 (f) / C w101 (a)); W124 v3 building",
       "PIN AMEND 1 Ne 10:17 (Stan, m148)",
       "PIN 1 Ne 11:7 (Stan, m148)",
-      "PIN 1 Ne 11:11 (Stan, m148)"
+      "PIN 1 Ne 11:11 (Stan, m148)",
+      "W124 v3 release of 7 (gate section 30)"
     ],
     "landed": [
       {
