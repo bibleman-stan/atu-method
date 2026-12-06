@@ -157,3 +157,5 @@ Stan, to atu-method: *"my ear says liken unto can't be split"* (w119 confirmed).
 **Released (ACCEPT from both lenses), 3:** 1 Ne 22:8 (*wherefore, it is likened unto their being nourished by the Gentiles*); 3 Ne 14:24 (*I will liken him unto a wise man, who built his house upon a rock--*); 3 Ne 14:26, the engine's long line past the bound (m140: the published *likened / unto* is barred and no seam leaves two complete parts; both holds lift for this verse). Jacob 5:3 is not W119's (address between); it ships as Stan's pin (m142).
 
 The packet stayed in a local temp folder (not tracked).
+
+**Live check (2026-12-06, after readers-bofm e49b207, sw v415):** 1 Ne 22:8, 3 Ne 14:24, 3 Ne 14:26 and Jacob 5:3 (the m142 pin, all eight lines) each MATCH v5-published on bomreader.com. The modern-view swap fix that followed (0fd5cc8, sw v416) is live too: 1 Ne 8:11 *did go forth and partake* now reads *went forth and partook*.
