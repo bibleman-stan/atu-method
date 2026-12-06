@@ -937,14 +937,6 @@
           "2026-12-06 Alma 23:6 (readers-bofm): 'I say unto you, / as the Lord liveth' is speech shape (c), but the parse makes 'say' a side clause of 'fall'."
         ]
       },
-      "W146_SILENT_PAIR_OVERJOIN": {
-        "found": "2026-12-06 release-train gate on SEAM_W146 (wf_2f3a3a0e-f06; 2-evidence/bofm-gates-2026-12-05.md section 12)",
-        "verses": "2 Ne 6:6, 2 Ne 20:13, 2 Ne 31:11 (silent band; both lenses REJECT the joins)",
-        "status": "built: SEAM_W146_PAIRFIX (readers-bofm w146-silent 1cd5fe6, default off), cleared v5-unchanged (gate section 16); lives until it ships and the silent-band joins at 2 Ne 6:6, 20:13, 31:11 are verified split",
-        "notes": [
-          "2026-12-06 cause (readers-bofm probe): not the pair branch; the def part's exclusion (2) (direct speech after a quotative frame) makes the subject-bearing siblings clause conjuncts, w83 drops them, and the remaining subjectless pair loses the series' D4 +1 (score 4 -> 3, below the silent threshold). Fix [ours]: keep the +1 only where exclusion (2) alone removed the series and FW-WT-PAIR declines the pair. A wider first version reached Jacob 5:63 and Alma 37:33 read-aloud and was narrowed."
-        ]
-      },
       "SPEECH_ADVCL_MISFIRES": {
         "found": "2026-12-06 release-train gate on SEAM_SPEECH_ADVCL (wf_5aaaae09-8b6; 2-evidence/bofm-gates-2026-12-05.md section 13)",
         "verses": "Jacob 4:13, Alma 36:7, Alma 36:26, Alma 36:30, 3 Ne 27:27 (held at v5)",
@@ -1050,8 +1042,7 @@
     "SEAM_W130": "IN-BATCH - rides the batch in flight; w130 trailing adjunct join below the bound (W130_TRAILING_ADJUNCT_JOIN) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
     "SEAM_W144": "IN-BATCH - rides the batch in flight; w144 chain nesting cues for the pair rule (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
     "SEAM_W146": "IN-BATCH - rides the batch in flight; w146 complement-conjunct seam with FW-WT-PAIR (W140_COMPLEMENT_CONJUNCT) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
-    "SEAM_W157": "IN-BATCH - rides the batch in flight; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
-    "SEAM_W146_PAIRFIX": "CLEARED-V5-UNCHANGED - read-aloud reach 0, silent 4 restoring published breaks; gate section 16; ships when a train slot opens"
+    "SEAM_W157": "IN-BATCH - rides the batch in flight; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)"
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
@@ -1144,6 +1135,14 @@
         "notes": [
           "2026-12-06 CLOSED: shipped with SEAM_PSEUDO_COORD after gate section 9 (wf_610efd29-24e); the 33 released verses live-checked MATCH (5c0a47a). The two-verb bare-pair misses found later are their own class, PSEUDO_PAIR_BARENESS_WALK."
         ]
+      },
+      "W146_SILENT_PAIR_OVERJOIN": {
+        "found": "2026-12-06 release-train gate on SEAM_W146 (wf_2f3a3a0e-f06; 2-evidence/bofm-gates-2026-12-05.md section 12)",
+        "verses": "2 Ne 6:6, 2 Ne 20:13, 2 Ne 31:11 (silent band; both lenses REJECT the joins)",
+        "status": "CLOSED 2026-12-06: SEAM_W146_PAIRFIX shipped (readers-bofm f44db7e, gate section 16). atu-method verified v5 unchanged; the silent-band splits at 2 Ne 6:6, 20:13, 31:11 are readers-bofm's report (atu-method did not re-run the silent band; it is never published)",
+        "notes": [
+          "2026-12-06 cause (readers-bofm probe): not the pair branch; the def part's exclusion (2) (direct speech after a quotative frame) makes the subject-bearing siblings clause conjuncts, w83 drops them, and the remaining subjectless pair loses the series' D4 +1 (score 4 -> 3, below the silent threshold). Fix [ours]: keep the +1 only where exclusion (2) alone removed the series and FW-WT-PAIR declines the pair. A wider first version reached Jacob 5:63 and Alma 37:33 read-aloud and was narrowed."
+        ]
       }
     }
   },
@@ -1151,7 +1150,6 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_W146_PAIRFIX",
       "SEAM_M119_SITE",
       "SEAM_W135"
     ],
@@ -1201,6 +1199,13 @@
         "commit": "readers-bofm 2b7ee2f",
         "v5": "exactly the 7 gated (section 15)",
         "live": "MATCH on sw v425: Mosiah 7:12, 23:27, Alma 14:25, 17:36, 49:13, Hel 13:4, 3 Ne 19:15 changed; 2 Ne 12:5 held as published. readers-bofm main then merged 1cd5fe6 (W146_PAIRFIX) and 6f80009 (W87B), both default off; v5 unchanged since 2b7ee2f",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_W146_PAIRFIX",
+        "commit": "readers-bofm f44db7e",
+        "v5": "unchanged (verified by atu-method: the commit touches only edition-flags.json; 0 v5 diff lines)",
+        "live": "no page change, so no live check owed",
         "date": "2026-12-06"
       }
     ]
