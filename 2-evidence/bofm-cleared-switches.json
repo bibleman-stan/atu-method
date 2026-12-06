@@ -998,7 +998,8 @@
         "notes": [
           "2026-12-06 m140 gate (section 25): both lenses refuted the bar on the published break in 67 of 102 more; list in private gate-m140-verdicts.tsv.",
           "2026-12-06 family 2 (speech frame), bar-speechframe aa73eed: fixes the postposed-tag misfires (2 Ne 3:11, 28:32, 3 Ne 24:10). HELD by atu-method before gate: FW-QUOTE's a34 sentence ('A speech tag after the words it attributes ... joins their line') makes no final/medial split, so the switch must also join the tag to the words before it; without that, 2 Ne 24:22 and 3 Ne 25:1 get a lone tag line. Single-instance residuals kept as notes, not families: Alma 8:29 (pre-posed frame read as obj), Alma 5:25 ('Nay' in the performative slot), 3 Ne 20:11 (passive 'written'), Mormon 9:22 (break inside the frame's appositive subject).",
-          "2026-12-06 gate section 27 (wf_b85e707a-853): speech-frame family + a34 join ACCEPTed; release oral 1 Ne 17:53, 2 Ne 24:22, 26:4, 26:5, Jacob 2:29, 3 Ne 21:29, 25:1, Mormon 8:20, Ether 4:8 and silent 2 Ne 24:22, 3 Ne 25:1, Ether 4:8; hold 2 Ne 10:8 (S-h knock-on below the bound), silent 2 Ne 26:5, 3 Ne 21:29 (default-build drift: series / m107 pair joins), silent Mormon 8:20 (knock-on drops the open reason-clause seam)."
+          "2026-12-06 gate section 27 (wf_b85e707a-853): speech-frame family + a34 join ACCEPTed; release oral 1 Ne 17:53, 2 Ne 24:22, 26:4, 26:5, Jacob 2:29, 3 Ne 21:29, 25:1, Mormon 8:20, Ether 4:8 and silent 2 Ne 24:22, 3 Ne 25:1, Ether 4:8; hold 2 Ne 10:8 (S-h knock-on below the bound), silent 2 Ne 26:5, 3 Ne 21:29 (default-build drift: series / m107 pair joins), silent Mormon 8:20 (knock-on drops the open reason-clause seam).",
+          "2026-12-06 gate section 28 (wf_f101f062-b29): address family ACCEPTed for oral 1 Ne 19:24, 2 Ne 24:31, 31:6, Mosiah 1:6, 18:30, Alma 34:39, Hel 14:30, 3 Ne 14:23, Ether 2:11, Moroni 10:8, 10:18 and silent 2 Ne 24:31, Mosiah 1:6, Alma 31:26, Hel 9:21. Switch must-nots for a part 2: Alma 56:29, 43:16 (bare topic line - w128 (ii) / m105 bar it), Mosiah 2:9 (B2 joins a w115 (c2) member), Hel 13:29 (cut inside a member), oral Hel 9:21 (subject alone), Alma 40:3, Moroni 7:37, oral Alma 31:26."
         ]
       },
       "ASIDE_STRANDED_OPTIONAL_INF": {
@@ -1013,7 +1014,8 @@
         "status": "owed: Lane B: the OUTER_ATU / outer_open test fails a past-bound seam before a long content clause's 'that'/'whether', though FW-BAR-COMP lets 'a long one ... release at its *that* or *whether* without going to review' (w121 (b), w124 (a)). Must-find: 1 Ne 18:25's that-seam counts as open past the bound.",
         "notes": [
           "2026-12-06 m140 gate (section 25): both lenses found an open seam in 24 of 102 engine 'no open seam' long lines (content clause that, clause-final w87 (b) relative, or-member with its own complement); list in private gate-m140-verdicts.tsv (OM_open_seam / AT_open_seam both True).",
-          "2026-12-06: Alma 20:26 and Mormon 5:10 (section 25, ACCEPT from both lenses on an open-seam split) are must-finds: the engine does not find their seam, so they stay at v5 until this class ships (readers-bofm branch outer-content)."
+          "2026-12-06: Alma 20:26 and Mormon 5:10 (section 25, ACCEPT from both lenses on an open-seam split) are must-finds: the engine does not find their seam, so they stay at v5 until this class ships (readers-bofm branch outer-content).",
+          "2026-12-06 section 28: 1 Ne 20:1 (41), Alma 47:36 (46), Moroni 10:19 (49) - default-build long lines past the bound with open seams, rejected by both lenses."
         ]
       },
       "ASIDE_RESUMED_OBJ": {
@@ -1216,7 +1218,8 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_BAR_SPEECHFRAME_FIX (gate section 27)"
+      "SEAM_BAR_SPEECHFRAME_FIX (gate section 27)",
+      "SEAM_BAR_ADDRESS_FIX (gate section 28)"
     ],
     "landed": [
       {

@@ -431,3 +431,26 @@ Four agents (two bands × two lenses) all rejected decoys X and Y. Basis: FW-QUO
   - Hel 13:11 is pinned (m92); both lenses also preferred v5.
 - **3 Ne 24:10's question:** both lenses in both bands read the *if*-clause as *prove*'s clausal object, an indirect yes/no question. FW-BAR-COMP's "clausal-object bar … still covers every other clausal object" holds the join, so the 24-syllable line is right.
 - In each rejected verse the tag join alone was judged right. What failed was the other change riding with it, so these join the Lane B residuals: the S-h knock-on, plus drift into series and m107 pairs.
+
+## 28. SEAM_BAR_ADDRESS_FIX (bar-address c5f7f8a; wf_f101f062-b29, 2026-12-06)
+
+Six agents (three verse groups × two lenses) all rejected decoys X and Y.
+
+- **Release (ACCEPT from both lenses):**
+  - Oral: 1 Ne 19:24, 2 Ne 24:31 (equals v5; lifts its SEAM_G1 edition-flags hold), 2 Ne 31:6, Mosiah 1:6, Mosiah 18:30 (v5's *the place of Mormon, / the waters of Mormon, / the forest of Mormon,* lines back), Alma 34:39, Hel 14:30, 3 Ne 14:23, Ether 2:11, Moroni 10:8, 10:18.
+  - Silent: 2 Ne 24:31, Mosiah 1:6, Alma 31:26, Hel 9:21.
+  - Held verses lift only switch-gate and edition-flags holds.
+- **Qd answered yes:** a mid-clause vocative joins its frame line in 1 Ne 19:24, Alma 34:39, Ether 2:11 and Moroni 10:18 (FW-ADDRESS: "heads a line only when it opens an address"; FW-SEAM-SC: "the vocative stays on its clause's line").
+- **Keep published.** Defects in the switch itself:
+  - **Alma 56:29, Alma 43:16** (DOUBT or REJECT). The new line *And the Lamanites,* / *Now, the leader of the Nephites,* is a bare topic. Three lenses found no ruling. One cited atu-nlp-wiki **w128**, which atu-method checked: it is in force (Rulings.md row 334). Its clause (ii) says: "A bare topic with no aside predicates nothing. It stays with its resumption: m105 (a subject never ends a line alone)". Under w128 (i), the topic's line must carry the aside's own predication. So the line is barred, and the switch must keep a bar there once part (A) frees the topic from the address bar.
+  - **Mosiah 2:9** (REJECT, both bands). Arm B2 joins *you that can hear …*, a w115 (c2) address member that "may stand as its own line". Over-merge.
+  - **Hel 13:29** (REJECT, both bands). *ye hardened / and ye stiffnecked people* cuts inside one address member (FW-BAR-NP).
+  - **Hel 9:21 oral.** *the Lord your God /* leaves a subject alone on a line (m105).
+  - **Alma 40:3.** It cuts *bringeth to pass / the resurrection of the dead* (FW-BAR-COMP) and puts two sentences on one line.
+  - **Moroni 7:37.** It joins *wherefore, if these things have ceased* onto the previous clause, across an S-a seam that no join-default holds.
+  - **Alma 31:26 oral.** It adds a break before an infinitive of purpose below the bound.
+- **Keep published.** Default-build drift riding along, already in other classes:
+  - 1 Ne 20:1 (41 syllables), Alma 47:36 (46), Moroni 10:19 (49): long lines past the bound with open seams (OUTER_ATU_CONTENT_RELEASE).
+  - Silent Mosiah 18:30: an asyndetic series joined.
+  - Silent Moroni 8:30: an m107 pair joined.
+- **DOUBT, kept:** 2 Ne 27:1, Alma 22:8, 3 Ne 22:5, oral Moroni 8:30, 1 Ne 22:14 (equals v5 anyway), silent 1 Ne 19:24, silent 2 Ne 27:1.
