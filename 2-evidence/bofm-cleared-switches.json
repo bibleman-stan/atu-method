@@ -1313,7 +1313,8 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_OUTER_CONTENT (gate section 29)"
+      "OC2 fd8fc06 (v5-unchanged)",
+      "ADDRESS_FIX2 a39c616 (v5-unchanged)"
     ],
     "landed": [
       {
@@ -1466,6 +1467,13 @@
         "commit": "readers-bofm 3bee941 (merge 4df421a)",
         "v5": "unchanged (verified: no v5-published or books/ diff from 96a1ce3); 1 Ne 7:11, Mosiah 19:22 to the next hold-lift gate",
         "live": "unchanged, sw v434",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_OUTER_CONTENT",
+        "commit": "readers-bofm be2f10a (merge fa66087)",
+        "v5": "16 (section 29 less 2 Ne 31:4 held for the wiki and Alma 5:47 review-held); 22 held incl. 3 Ne 28:6 (moved from m140-released); rule_17_ud baseline 44 -> 45 approved by Stan in the readers-bofm session (dialog answer 2026-12-06T22:21Z 'Yes, raise and ship', verified in its JSONL)",
+        "live": "MATCH on sw v435 (16 released; 2 Ne 31:4, Alma 5:47, 3 Ne 28:6 unchanged)",
         "date": "2026-12-06"
       }
     ]
