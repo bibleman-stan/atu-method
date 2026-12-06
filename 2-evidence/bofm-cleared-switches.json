@@ -1108,8 +1108,8 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_W164",
-      "SEAM_SPEECH_ADVCL"
+      "SEAM_SPEECH_ADVCL",
+      "SEAM_W87B"
     ],
     "landed": [
       {
@@ -1129,6 +1129,13 @@
         "commit": "readers-bofm 004b57b",
         "v5": "1 Ne 3:29, Mosiah 12:12 changed as gated (section 12); Ether 3:14 held",
         "live": "MATCH on sw v420 (1 Ne 3:29, Mosiah 12:12, Ether 3:14 held), atu-method 2026-12-06",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_W164",
+        "commit": "readers-bofm 2fddf5f",
+        "v5": "exactly the 7 gated verses (section 13); readers-bofm packet_release_check: 0 mismatches",
+        "live": "MATCH on sw v422 (2 Ne 6:13, 8:4, 9:47; Mosiah 2:38, 2:40; Alma 54:3; Mormon 5:11), plus the 1 Ne 10:17 pin (b14e71d, v421)",
         "date": "2026-12-06"
       }
     ]
