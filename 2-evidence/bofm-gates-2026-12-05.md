@@ -125,3 +125,23 @@ atu-method built cfe138f twice, default and with both switches on (ORPHAN_GAP ne
 **Engine item.** Mosiah 3:5, Alma 58:17 and Alma 41:4 (not gated: the switches leave it as the default makes it) carry default-build lines past the outer bound. If these are verses the engine sends to review, its output there is not a layout and should not be packeted as one; readers-bofm to say which. Alma 41:4's release in section 7 was of misOP's lines, which never shipped, so it is void: the verse stays at v5.
 
 The packets stayed in a local temp folder (not tracked).
+
+## 10. Guard-subj c8b9e1b (SUBJ, TRAIL_BARE, RANGE, W147, W149) and w144-w146 a778cb5 (W146) (wf_80d7c458-a5c, 2026-12-06)
+
+atu-method built both branches' scripts over main's current data, each with its switches off and on (guard-subj: SEAM_INPUT_GUARD=SUBJ,TRAIL_BARE,RANGE, SEAM_W147, SEAM_W149; w144-w146: SEAM_W144, SEAM_W146). Items: every read-aloud verse where on differs from off, judged against v5-published, whole verse. 1 Ne 20:5, Alma 19:12 and Alma 60:12 (W146) come out equal to v5 and were not gated. W144 changes no read-aloud verse. 22 verses in three packets, each with two planted decoys (over-merge: a line opening *And it came to pass* joined to the line before; atomicity: a cut after *of*). Both lenses rejected both decoys in every packet.
+
+**Released (ACCEPT from both lenses), 17:**
+- SUBJ, all nine of its sites (a subject no longer ends a line alone, FW-GUARD-STATUS, m105): Ether 2:9, 2:12; 2 Ne 24:18; 3 Ne 1:7, 18:25, 23:3; Alma 5:40, 42:27; Hel 9:36.
+- TRAIL_BARE (a clause-final empty-slot *even* joins below the bound, w149 (c), w130): Alma 27:27, Alma 44:12, Moroni 9:10, Hel 8:22.
+- RANGE (a verb-hung *from … to* range joins, w147 (a)): Hel 4:7, Hel 6:29, 3 Ne 5:15.
+- W146: 1 Ne 3:29 (*and this because of your iniquities*, w146's named appended clause).
+
+| Verse | Over-merge | Atomicity | Result |
+|---|---|---|---|
+| Alma 19:11 | REJECT | REJECT | keep published: the range joins rightly, but the 25-word proxy then forces *she watched / over the bed of her husband*, cutting a prepositional object (FW-BAR-COMP). Engine item: OUTER_BOUND_WORD_PROXY. |
+| Mosiah 2:12 | REJECT | ACCEPT | keep published: whether *even up to this time* ends its conjunct (w149 (c), joins) or interrupts with the thought resuming in *and have not sought* (a18, a2's break). The trial tagged it "a18 main thought resumes". An application of w149 (c), to the wiki. |
+| Mosiah 12:12 | DOUBT | ACCEPT | keep published: the S-a licence is w146's, but over-merge doubts that the verbless *and this because of thine iniquities* closes under the guard. |
+| Ether 3:14 | REJECT | REJECT | keep published: *and that eternally,* is a two-word appended piece with one remnant; it does not close. |
+| Mosiah 11:16 | REJECT | REJECT | keep published: the build joins *and while they were tending their flocks*, a clause conjunct with its own subject and finite verb (S-a); no join-default reaches a trailing clause (w57). Engine item. |
+
+The packets stayed in a local temp folder (not tracked).
