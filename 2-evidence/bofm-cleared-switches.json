@@ -1003,7 +1003,8 @@
           "2026-12-06 family 2 (speech frame), bar-speechframe aa73eed: fixes the postposed-tag misfires (2 Ne 3:11, 28:32, 3 Ne 24:10). HELD by atu-method before gate: FW-QUOTE's a34 sentence ('A speech tag after the words it attributes ... joins their line') makes no final/medial split, so the switch must also join the tag to the words before it; without that, 2 Ne 24:22 and 3 Ne 25:1 get a lone tag line. Single-instance residuals kept as notes, not families: Alma 8:29 (pre-posed frame read as obj), Alma 5:25 ('Nay' in the performative slot), 3 Ne 20:11 (passive 'written'), Mormon 9:22 (break inside the frame's appositive subject).",
           "2026-12-06 gate section 27 (wf_b85e707a-853): speech-frame family + a34 join ACCEPTed; release oral 1 Ne 17:53, 2 Ne 24:22, 26:4, 26:5, Jacob 2:29, 3 Ne 21:29, 25:1, Mormon 8:20, Ether 4:8 and silent 2 Ne 24:22, 3 Ne 25:1, Ether 4:8; hold 2 Ne 10:8 (S-h knock-on below the bound), silent 2 Ne 26:5, 3 Ne 21:29 (default-build drift: series / m107 pair joins), silent Mormon 8:20 (knock-on drops the open reason-clause seam).",
           "2026-12-06 gate section 28 (wf_f101f062-b29): address family ACCEPTed for oral 1 Ne 19:24, 2 Ne 24:31, 31:6, Mosiah 1:6, 18:30, Alma 34:39, Hel 14:30, 3 Ne 14:23, Ether 2:11, Moroni 10:8, 10:18 and silent 2 Ne 24:31, Mosiah 1:6, Alma 31:26, Hel 9:21. Switch must-nots for a part 2: Alma 56:29, 43:16 (bare topic line - w128 (ii) / m105 bar it), Mosiah 2:9 (B2 joins a w115 (c2) member), Hel 13:29 (cut inside a member), oral Hel 9:21 (subject alone), Alma 40:3, Moroni 7:37, oral Alma 31:26.",
-          "2026-12-06 family 3 (FW-BAR-COMP), bar-comp 525563b: OPENED and COORDINATED fixes plus the frame join-default relabel; 0 published-changing (1 Ne 7:11, Mosiah 19:22 held) - a v5-unchanged release, no gate. Residuals mapped: thought/knowledge content clause -> W124_THOUGHT_VERB_CONTENT; extraposed subject (Alma 24:11, 3 Ne 3:3) -> W108_EXTRAPOSED_SUBJECT; from-complement scope (Mosiah 2:21, Alma 4:19, 2 Ne 31:16) -> FROM_COMPLEMENT_FORCE_UNGROUNDED (open at the wiki, not to build); naming governor with no POS check (Alma 44:5, 13:8) and governs scope (Mosiah 20:12, Hel 14:15) and noun appositive (2 Ne 31:18, Alma 60:29) -> Lane B as BAR_NAMING_SCOPE / BAR_GOVERNS_SCOPE / COMP_BAR_NOUN_APPOSITIVE; single instances kept as notes: Alma 5:10 (direct question), Alma 43:53 (coordination with no cc)."
+          "2026-12-06 family 3 (FW-BAR-COMP), bar-comp 525563b: OPENED and COORDINATED fixes plus the frame join-default relabel; 0 published-changing (1 Ne 7:11, Mosiah 19:22 held) - a v5-unchanged release, no gate. Residuals mapped: thought/knowledge content clause -> W124_THOUGHT_VERB_CONTENT; extraposed subject (Alma 24:11, 3 Ne 3:3) -> W108_EXTRAPOSED_SUBJECT; from-complement scope (Mosiah 2:21, Alma 4:19, 2 Ne 31:16) -> FROM_COMPLEMENT_FORCE_UNGROUNDED (open at the wiki, not to build); naming governor with no POS check (Alma 44:5, 13:8) and governs scope (Mosiah 20:12, Hel 14:15) and noun appositive (2 Ne 31:18, Alma 60:29) -> Lane B as BAR_NAMING_SCOPE / BAR_GOVERNS_SCOPE / COMP_BAR_NOUN_APPOSITIVE; single instances kept as notes: Alma 5:10 (direct question), Alma 43:53 (coordination with no cc).",
+          "2026-12-06 ADDRESS_FIX2 (bar-address 835a5b8): (T) w128 (ii) bare-topic bar and (M) w115 (c2) member grouping fix section 28's must-nots 1-3 (Alma 56:29, 43:16, Mosiah 2:9 = v5). Sent back once: (T) joined Mosiah 18:30's topic-series member lines - it must bar only the topic/resumption seam, never S-b seams between series members (FW-SEAM-SB, w48); must-not Mosiah 18:30's v5 member lines. Then a v5-unchanged release (all reach held). Must-nots 4-7 filed: Hel 9:21 -> W143_SUBJ; Alma 40:3 -> BAR_COMP_XCOMP_OBJ + PARSE_SENTENCE_FUSION; Moroni 7:37 -> SPEECHFRAME_PARATAXIS_REACH; Alma 31:26 -> OUTER_SPLIT_PURPOSE_INF."
         ]
       },
       "ASIDE_STRANDED_OPTIONAL_INF": {
@@ -1070,6 +1071,46 @@
         "status": "owed (Lane B)",
         "notes": [
           "FW-BAR-COMP fires outside its scope; both-lens refutations in gate-barred-cut / gate-m140 verdicts."
+        ]
+      },
+      "BAR_COMP_XCOMP_OBJ": {
+        "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
+        "verses": [
+          "Alma 40:3"
+        ],
+        "status": "owed (Lane B)",
+        "notes": [
+          "'bringeth to pass / the resurrection of the dead' cuts a verb chain from its object (FW-BAR-COMP)."
+        ]
+      },
+      "PARSE_SENTENCE_FUSION": {
+        "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
+        "verses": [
+          "Alma 40:3"
+        ],
+        "status": "owed (Lane B)",
+        "notes": [
+          "'But behold … is not yet' parsed as a conj of 'bringeth', so 'dead. / But' scores 1 and two sentences share a line."
+        ]
+      },
+      "SPEECHFRAME_PARATAXIS_REACH": {
+        "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
+        "verses": [
+          "Moroni 7:37"
+        ],
+        "status": "owed (Lane B)",
+        "notes": [
+          "the parse hangs 'wo be' as parataxis of 'say', so the speech-frame bar holds 'men; / wherefore'."
+        ]
+      },
+      "OUTER_SPLIT_PURPOSE_INF": {
+        "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
+        "verses": [
+          "Alma 31:26"
+        ],
+        "status": "owed (Lane B)",
+        "notes": [
+          "the forced split of a 36-syllable line takes 'flesh, / to behold' (an infinitive of purpose) because 'O Lord / wilt' fails outer_open."
         ]
       }
     }
