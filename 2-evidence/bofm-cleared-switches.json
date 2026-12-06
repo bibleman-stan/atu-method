@@ -948,7 +948,7 @@
       "LONE_REFORMULATION_MARKER": {
         "found": "2026-12-06 atu-nlp-wiki (w175 work): Alma 46:21 publishes 'or, in other words,' as a line by itself",
         "verses": "Alma 46:21 (published); class sweep owed: a line that is only a coordinator + a conjunct or reformulation marker",
-        "status": "owed: one-verse residual (readers-bofm sweep of v5, 2026-12-06: lines of an optional coordinator + 'or, in other words' / 'that is' / 'namely' / 'to wit' / 'or rather' / 'even' - exactly one, Alma 46:21). No class, so no closed-list extension: lever 3, an overrides.json entry joining 'or, in other words,' to the line it opens (FW-RBAR-LONE's principle), released through the train after a two-lens gate. Not a pin: Stan has not lined it (m92).",
+        "status": "owed, waits on holds: one-verse residual (readers-bofm v5 sweep: exactly Alma 46:21). The engine's own layout already joins 'or, in other words, if they should transgress ...' (FW-RBAR-LONE's principle), but the verse is switch-gate held, ud-fold held and in engine review, and publish restores held verses from v5, so an override cannot reach the page. No new route through holds for one verse (a gated-lines file would be a new integration shape: section 7.3 audit first, default #6). It publishes when its holds lift, gated then. Revisit a gated-lines route only if such residuals pile up.",
         "notes": []
       }
     }
