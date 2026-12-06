@@ -178,16 +178,20 @@
       "tracker": "readers-bofm pins Jacob 5:3 (Stan's three lines) and publishes; atu-method live-checks; atu-nlp-wiki rules the interrupting-address class"
     },
     "m143": {
-      "status": "owed",
-      "tracker": "readers-bofm pins 1 Ne 9:1 (Stan's two lines) and publishes; atu-method live-checks; the speech-frame misfire on 'as he dwelt' goes to the batch"
+      "status": "done",
+      "tracker": "readers-bofm pins 1 Ne 9:1 (Stan's two lines) and publishes; atu-method live-checks; the speech-frame misfire on 'as he dwelt' goes to the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06"
     },
     "m144": {
-      "status": "owed",
-      "tracker": "readers-bofm pins 1 Ne 10:4 (Stan's line) and publishes; atu-method live-checks; the engine's FW-MOT-REF a/an test is replaced by introduction-then-mention in the batch"
+      "status": "done",
+      "tracker": "readers-bofm pins 1 Ne 10:4 (Stan's line) and publishes; atu-method live-checks; the engine's FW-MOT-REF a/an test is replaced by introduction-then-mention in the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06"
     },
     "m145": {
       "status": "owed",
       "tracker": "readers-bofm pins 1 Ne 8:30 and 9:5 (Stan's lines) and publishes; atu-method live-checks; atu-nlp-wiki on FW-WT-PAIR (2)'s 6-word bound with 8:30 as anchor"
+    },
+    "m146": {
+      "status": "owed",
+      "tracker": "readers-bofm pins 1 Ne 10:5 (Stan's lines) and publishes; atu-method live-checks; SEAM_GUARD_NP next batch"
     }
   }
 }
