@@ -914,7 +914,8 @@
           "2026-12-06 atu-nlp-wiki w176 (f620167, audit pending, do not build): coordinated fronted frames; recommendation (a), the frame join reaches only the frame next to the clause, and the S-b seam between frames is decided as any coordination (FW-WT-PAIR for short members, Alma 22:18; else FW-CALIB's parallelism sign); gives Stan's 10:11. 8 verses: 1 Ne 10:11, 13:34; 2 Ne 26:15, 31:14; WofM 1:16; Alma 20:26, 22:18; 3 Ne 26:9.",
           "2026-12-06 Ether 3:14 (W146 gate section 12): DOUBT in both lenses; FW-RBAR-FLOOR does not say whether the coordinator counts toward 'a one- or two-word clause side' ('and that eternally' is 3 / 2). Published kept; to atu-nlp-wiki.",
           "2026-12-06 1 Ne 10:5 past the bound (atu-nlp-wiki ask): 'And he also spake concerning the prophets, / how great a number had testified ...' - line 1 is 36 syllables; the how-clause is the indirect (exclamative) content of 'spake', with 'the prophets' anticipated (atu-method's reading). FW-BAR-COMP's indirect-speech join-default lets 'a long one ... release at its *that* or *whether*' (Ether 13:20); treating 'how' alike is atu-method's analysis. Parts: 11 syllables / 25 (33 with 'or this Redeemer of the world'), both predicating, so the seam is open under w134 (a) and 10:5 falls under w175 (1), below the bound.",
-          "2026-12-06 1 Ne 10:17 pinned by readers-bofm b14e71d (sw v421) under m147 (2); Stan's words verified in readers-bofm f9a8d221 19:00:32 ('and the Son of God was the Messiah + who should come'). Does not cross the canon once W87B_SHORT_DESCRIBING_REL ships (a 3-word describing relative on a name, joined below the bound); W87B produces the same line, so the pin drops then."
+          "2026-12-06 1 Ne 10:17 pinned by readers-bofm b14e71d (sw v421) under m147 (2); Stan's words verified in readers-bofm f9a8d221 19:00:32 ('and the Son of God was the Messiah + who should come'). Does not cross the canon once W87B_SHORT_DESCRIBING_REL ships (a 3-word describing relative on a name, joined below the bound); W87B produces the same line, so the pin drops then.",
+          "2026-12-06 Stan flags 1 Ne 10:17 'see, and hear, / and know' (readers-bofm f9a8d221 22:37Z, verified) and picks 'Break before which' (22:38Z, verified). Walked (default #8): the trio on one line is the canon's own layout (FW-MOT-D4 / w84 'Alike'; anchor 1 Ne 2:10); the break before 'which' is a w47 describing relative on a name. Ledger note, not a crossing. Pin amendment ships directly. The cause was a pin-track gap: the earlier 10:17 pin copied a two-plus-one split from v5. Ruled m148: non-Stan lines stay as published and their engine differences go to the gate as pin-adjacent items."
         ]
       },
       "ENGINE_BAR_ON_RULED_BREAK": {
@@ -1321,7 +1322,8 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "FRAME_JOIN re-cut at 2370a0c (families A w100 (a) / B w106 (f) / C w101 (a)); W124 v3 building"
+      "FRAME_JOIN re-cut at 2370a0c (families A w100 (a) / B w106 (f) / C w101 (a)); W124 v3 building",
+      "PIN AMEND 1 Ne 10:17 (Stan, m148)"
     ],
     "landed": [
       {

@@ -16,6 +16,11 @@ Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short 
 - atu-method then records them: a Decision-Log row if the lines cross the canon, or a ledger note if the canon already gives them. It also live-checks them. It does **not** approve them first.
 - readers-bofm still writes the §2.1 walkthrough (default #8) and sends it with the pin. If the walkthrough finds that the lines cross the canon, the conflict goes to atu-method's record and the class goes to atu-nlp-wiki. The pin ships anyway.
 - Before that verse is published, its ruling must still be verified in the source session's JSONL.
+- **A pin holds Stan's lines; the rest of the verse is not part of his ruling (m148).** When a pin is made or amended:
+  - Lines Stan did not give stay **as published**. Changing them in the pin would be a published change with no gate (m41).
+  - The pin records which of its lines are Stan's, and readers-bofm lists every other line where the engine build differs from the published text.
+  - Each listed difference goes to the next two-lens gate as a pin-adjacent item. On ACCEPT, the pin is amended. A pin never shields a non-Stan line from a switch the gate has accepted.
+  - A pin that leaves out Stan's lines and lets the engine supply the rest is a new integration shape. It is not built without a §7.3 audit, and is revisited if the pin-adjacent queue keeps growing.
 
 ## 3. Two lanes in readers-bofm (same machine for now)
 
