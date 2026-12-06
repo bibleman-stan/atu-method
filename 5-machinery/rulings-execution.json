@@ -192,6 +192,10 @@
     "m146": {
       "status": "owed",
       "tracker": "readers-bofm pins 1 Ne 10:5 (Stan's lines) and publishes; atu-method live-checks; SEAM_GUARD_NP next batch"
+    },
+    "m147": {
+      "status": "owed",
+      "tracker": "readers-bofm runs the train from 4-process/bofm-release-train.md: splits the in-flight batch into single releases, retires the 68 shipped flags, measures per-book rebuilds; atu-method writes Lane B specs; review 2026-12-13"
     }
   }
 }

@@ -97,6 +97,32 @@ def calibrate_unclassified(ledger: dict) -> None:
     assert got == ["SEAM_ZZ_PROBE"], f"must-find only the unruled default-off probe, got {got}"
 
 
+def train_findings(ledger: dict, engine: dict, shipped: dict) -> list:
+    """m147 (4-process/bofm-release-train.md): the in-flight cap, and shipped switches whose flag is not yet retired
+    (shipped through the edition flags while the engine default is still off)."""
+    rows = []
+    t = ledger.get("release_train", {})
+    fl, cap = t.get("in_flight", []), t.get("cap", 3)
+    if len(fl) > cap:
+        rows.append(("WARN", f"release train over its cap ({len(fl)} in flight, cap {cap}): {', '.join(fl)}"))
+    retire = sorted(n for n, dflt in engine.items() if dflt == "0" and str(shipped.get(n, "0")) == "1")
+    if retire:
+        rows.append(("WARN", f"BoFM switches shipped but flag not retired ({len(retire)}) - make each the default and "
+                             f"delete its flag (m147 (4)): {', '.join(retire)}"))
+    return rows
+
+
+def calibrate_train() -> None:
+    led = {"release_train": {"cap": 3, "in_flight": ["a", "b", "c", "d"]}}
+    got = train_findings(led, {"SEAM_ZZ_SHIP": "0", "SEAM_ZZ_OFF": "0", "SEAM_ZZ_ON": "1"},
+                         {"SEAM_ZZ_SHIP": "1", "SEAM_ZZ_ON": "1"})
+    assert len(got) == 2 and "4 in flight" in got[0][1], f"must-find the over-cap queue, got {got}"
+    assert "SEAM_ZZ_SHIP" in got[1][1] and "SEAM_ZZ_OFF" not in got[1][1] and "SEAM_ZZ_ON" not in got[1][1], \
+        f"must-find only the shipped default-off flag, got {got}"
+    assert train_findings({"release_train": {"cap": 3, "in_flight": ["a", "b", "c"]}}, {}, {}) == [], \
+        "must-not: a queue at its cap"
+
+
 def shipped_flags() -> dict:
     txt = subprocess.run(["git", "-C", str(BOFM), "show", f"HEAD:{FLAGS_PATH}"],
                          capture_output=True, text=True, encoding="utf-8", check=True).stdout
@@ -123,6 +149,8 @@ def check() -> list:
     if loose:
         rows.append(("FAIL", f"BoFM switches off and never ruled on ({len(loose)}) - classify each in the ledger's "
                              f"unshipped_switch_status: {', '.join(loose)}"))
+    calibrate_train()
+    rows += train_findings(ledger, engine_switches(), shipped_flags())
     if not gaps:
         return rows + [("ok", f"all {len(cleared)} cleared BoFM switches are shipped")]
     names = ", ".join(n for n, *_ in gaps)

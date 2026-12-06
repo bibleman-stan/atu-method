@@ -1,0 +1,46 @@
+# BoFM release train — how ruled work reaches bomreader.com
+
+Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short of bringing the second machine into the mix; we'll do that later if it looks like it's still a need"*). It replaces big-batch releases. **What stays the same:** the two-lens gate (over-merge + atomicity, with decoys), the over-merge red line, m41 (when in doubt, keep the published lines) and the live-check after every publish.
+
+## 1. One switch, one release
+
+- Each switch (or pin set) is gated **against current main**, released **on its own**, and live-checked. It never waits for, or rides with, other work.
+- **No more than 3 in flight** at once. "In flight" means built but not yet live-checked. A fourth item waits until one lands. The ledger records the queue under `release_train` (`in_flight`, `cap`), and `loop_health.py` warns when the cap is exceeded.
+- A new item never joins a gate that has already started. It takes the next slot.
+- A failed gate drops only that item. The others carry on.
+- **Order:** pins first (they are cheap, and Stan has already seen the lines), then switches by reach (fewest changed verses first), so that the gates stay small.
+
+## 2. Stan's lines are pinned first and checked after
+
+- When Stan gives explicit lines for a verse (m92: his lines outrank the engine), readers-bofm pins them **directly** and ships them in the next release.
+- atu-method then records them: a Decision-Log row if the lines cross the canon, or a ledger note if the canon already gives them. It also live-checks them. It does **not** approve them first.
+- readers-bofm still writes the §2.1 walkthrough (default #8) and sends it with the pin. If the walkthrough finds that the lines cross the canon, the conflict goes to atu-method's record and the class goes to atu-nlp-wiki. The pin ships anyway.
+- Before that verse is published, its ruling must still be verified in the source session's JSONL.
+
+## 3. Two lanes in readers-bofm (same machine for now)
+
+- **Lane A, the main readers-bofm session:** merges branches, runs the gates, publishes, and live-checks. It is the only lane that touches `main`, the published text, and pins.
+- **Lane B, worktree agents spawned by Lane A** (`isolation: "worktree"`): each builds **one engine class on one branch**. Its spec comes from atu-method and states the canon basis (a verbatim quote), at least one **must-find** and one **must-not**, and the reach report expected. A Lane B agent never publishes, never edits the ledger or the decision logs, and never merges.
+- Lane ownership follows engine areas, so two Lane B agents never work on the same rule family in `seam_sim.py` at once.
+- **Second machine: deferred** by Stan. It is revisited only if the backlog is still growing after the train has run for a week.
+
+## 4. Switch hygiene
+
+- A switch that has shipped becomes the default. Its environment flag is **deleted** in the next release, not kept as a dead option.
+- Every default-off switch has a classification in the ledger's `unshipped_switch_status`. A switch with no classification is a finding (`loop_health.py`).
+- Measurement modes (for example `SEAM_REACH_MODE`) are tools, not switches. They are classified as TOOL and never ship.
+
+## 5. Stan's questions go out in one queue
+
+- atu-nlp-wiki puts Stan's open rulings (w-rows waiting on him) in **one batched message**, in place of one per item. Each item carries the recommendation and the decisive anchor verse.
+- atu-method batches its own open decisions the same way in `Pending-Decisions.md`.
+
+## 6. Build speed
+
+- readers-bofm measures whether a release can rebuild only the books its change touches (`regen_to_dir.py` per book), in place of a full corpus build. The full build stays the gate's final step.
+
+## Review
+
+At one week (2026-12-13), compare the backlog numbers below with `loop_health.py` and decide whether the second machine is needed.
+
+Baseline (loop_health, 2026-12-06): 99 owed ledger classes, 26 rulings ruled but not carried out, 23 switches never classified.

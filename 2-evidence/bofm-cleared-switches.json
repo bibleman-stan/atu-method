@@ -941,7 +941,30 @@
     "SEAM_M105_BARE": "BLOCKED - m117 (a) ruled; its own gate unmet (engine fixes for 2 Ne 4:12, Alma 9:31, Mosiah 2:30, 2 Ne 31:1, 1 Ne 13:19, 4 Ne 1:23; coverage gaps; Skousen column; Stan sees the lines). Overlap with shipped BARE_PRON to be probed by readers-bofm.",
     "SEAM_WO_CLAUSE": "OWED - atu-method's ruling 2026-12-04 (CONJ_CLAUSE (6), framework fn.5): 'wo unto X' is a verbless clause; readers-bofm 4b914ea; rides in the SA_DEFAULT batch (2 Ne 25:14, 3 Ne 18:33)",
     "SEAM_L2_OVERLAY": "PATH-VALUED, not a boolean (the unclassified check cannot see it) - m115's proposed lever-2 overlay for simulation only; its application to v0-cache is owed, see LEVER2_C2_NOT_APPLIED",
-    "SEAM_G4_OWN": "OWED with G4 - G4 reads the subject's own subtree (readers-bofm fef319e; fixes 2 Ne 10:20, Mormon 1:6); G4 + OWN re-lens before any set"
+    "SEAM_G4_OWN": "OWED with G4 - G4 reads the subject's own subtree (readers-bofm fef319e; fixes 2 Ne 10:20, Mormon 1:6); G4 + OWN re-lens before any set",
+    "SEAM_BAR_CPREP": "OWED - release train (m147): ruled and built default-off; FW-SEAM-SC restrictive appositive, widened to a coordinated title head; with SEAM_TITLE_NAME",
+    "SEAM_BAR_SHNAME": "OWED - release train (m147): ruled and built default-off; a name the parse hangs on the first conjunct is a shared postmodifier; no break between the conjuncts",
+    "SEAM_EVEN_SH": "OWED - release train (m147): ruled and built default-off; w53 / w149 (c) even-phrase S-h; licenses breaks only, joins nothing; ships with SEAM_EVEN_SLOT and SEAM_W130 (EVEN_PHRASE_SH_SKIPPED)",
+    "SEAM_EVEN_SLOT": "OWED - release train (m147): ruled and built default-off; w53 / w147 (a) slot test; ships with SEAM_W130 (W130_TRAILING_ADJUNCT_JOIN)",
+    "SEAM_EXCEPT_BUT": "OWED - release train (m147): ruled and built default-off; parse reading: 'but' after none / nothing / all is 'except' (atu-method 2026-12-04, Mosiah 25:13)",
+    "SEAM_FRAME_ON_LINE": "OWED - release train (m147): ruled and built default-off; speech-frame bar fires only with the frame verb on the line cut (GATE_20261206_ENGINE_MISREADS, ENGINE_BAR_ON_RULED_BREAK)",
+    "SEAM_FROM_OBJ": "OWED - release train (m147): ruled and built default-off; w112 (e) from-phrase bar on the closed verb list (FROM_COMPLEMENT_FORCE_UNGROUNDED)",
+    "SEAM_G1_NP": "OWED - release train (m147): ruled and built default-off; FW-ADDRESS: an address line joins whatever the parse's label (LONE_ADDRESS_LINE)",
+    "SEAM_LEAD_ON": "OWED - release train (m147): ruled and built default-off; parse reading: 'on' before a same-noun preposition is the verb's particle (Alma 4:11)",
+    "SEAM_M119_BECAUSE": "OWED - release train (m147): ruled and built default-off; m119: 'because' right after its verb is still a reason clause (3 Ne 10:15; must-not Mosiah 8:13)",
+    "SEAM_M122_WHOLE": "OWED - release train (m147): ruled and built default-off; m122: a joined purpose clause counts whole (M122_MEASURED_AFTER_INNER_SPLIT)",
+    "SEAM_REACH_MODE": "TOOL - reach-report mode, never a publish; not a switch, never ships (m147 (4))",
+    "SEAM_W102": "OWED - release train (m147): ruled and built default-off; w102 syllable outer bound (OUTER_BOUND_WORD_PROXY)",
+    "SEAM_W108": "OWED - release train (m147): ruled and built default-off; w108 (b) extraposed-subject bar (W108_EXTRAPOSED_SUBJECT)",
+    "SEAM_W108B": "OWED - release train (m147): ruled and built default-off; w108 (b) (2) aside before a postponed subject, Alma 41:2 only (W108_EXTRAPOSED_SUBJECT)",
+    "SEAM_W115A": "OWED - release train (m147): ruled and built default-off; w115 (a) performative join-default weighed (W115_PERFORMATIVE_JOIN_DEFAULT)",
+    "SEAM_W115C": "OWED - release train (m147): ruled and built default-off; w115 (c2) multi-member address (W115_ADDRESS_MEMBERS)",
+    "SEAM_W118": "OWED - release train (m147): ruled and built default-off; w118 pronoun appositive join; rebuild to w143 (b)'s wider reach before it ships (W118_PRONOUN_APPOSITIVE_JOIN, W143_APPOSITIVE_JOIN_REACH)",
+    "SEAM_W121": "OWED - release train (m147): ruled and built default-off; w121 (b) indirect speech weighed; extend to w124 (a) thought verbs before it ships - its code comment still says cognition is not ruled (W121_INDIRECT_SPEECH_WEIGHED, W124_THOUGHT_VERB_CONTENT)",
+    "SEAM_W130": "OWED - release train (m147): ruled and built default-off; w130 trailing adjunct join below the bound (W130_TRAILING_ADJUNCT_JOIN)",
+    "SEAM_W144": "OWED - release train (m147): ruled and built default-off; w144 chain nesting cues for the pair rule",
+    "SEAM_W146": "OWED - release train (m147): ruled and built default-off; w146 complement-conjunct seam with FW-WT-PAIR (W140_COMPLEMENT_CONJUNCT)",
+    "SEAM_W157": "OWED - release train (m147): ruled and built default-off; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP)"
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
@@ -1036,5 +1059,10 @@
         ]
       }
     }
+  },
+  "release_train": {
+    "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
+    "cap": 3,
+    "in_flight": []
   }
 }
