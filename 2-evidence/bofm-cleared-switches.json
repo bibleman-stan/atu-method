@@ -571,7 +571,8 @@
         "status": "owed (readers-bofm): add liken (active and passive; unto, like unto) to the graded prepositional-complement verbs; an address between stays under FW-ADDRESS. Reach report.",
         "state": "owed",
         "notes": [
-          "2026-12-06: atu-nlp-wiki w164 (d0db5e2, audit pending) found 3 Ne 14:26 'shall be likened / unto a foolish man' unbarred in the published text. SEAM_W119 is built (readers-bofm 53a2569, default off), lemma-based, so the passive should be caught; never reached or gated. Owed: reach report, must-finds 3 Ne 14:26 (passive) + 1 Ne 22:8, then the two-lens gate."
+          "2026-12-06: atu-nlp-wiki w164 (d0db5e2, audit pending) found 3 Ne 14:26 'shall be likened / unto a foolish man' unbarred in the published text. SEAM_W119 is built (readers-bofm 53a2569, default off), lemma-based, so the passive should be caught; never reached or gated. Owed: reach report, must-finds 3 Ne 14:26 (passive) + 1 Ne 22:8, then the two-lens gate.",
+          "2026-12-06 reach (readers-bofm, SEAM_W119 at 685d4c9): 1 Ne 22:8 joins (17 syllables, toward Skousen); 3 Ne 14:26 bar fires but the default keeps the line whole (outer review; m140 / re-gate). GAP: the parse lemmatizes bare 'liken' as 'like' (6 of 11 liken forms hidden; live miss 3 Ne 14:24 'I will liken him / unto a wise man'). atu-method: repair the lemma at load (parse_repair, calibrated: must-find 3 Ne 14:24, must-not adjective/preposition 'like (unto)'), rerun reach; Jacob 5:3 a W119 must-not (FW-ADDRESS's seam). 1 Ne 22:8 and 3 Ne 14:24 to the next gate batch."
         ]
       },
       "W120_POSTPONED_APPOSITIVE_CLAUSE": {
@@ -877,7 +878,10 @@
       "PARSE_DOUBT_IN_THE_LEAST": {
         "state": "owed",
         "status": "owed (readers-bofm, lever 2 trace): 3 Ne 5:1 'who did doubt / in the least the words of all the holy prophets' (atu-nlp-wiki w164 batch). v0-cache reads 'in the least the words' as one PP (words obl of doubt, least nmod of words); the right reading is 'in the least' an adverbial idiom on doubt and 'the words' its obj, so FW-BAR-COMP's object bar bars the published break. Grep the corpus for 'in the least' + NP before calling it one verse; repair class, then reach + gate.",
-        "found": "2026-12-06"
+        "found": "2026-12-06",
+        "notes": [
+          "2026-12-06 confirmed (readers-bofm): one site corpus-wide (Alma 42:30, Hel 7:4 parse correctly); the repair is already confirmed in the parse-audit pilot (runs/pilot-2026-12-05-confirmed.json, tokens 21/23/25). atu-method: fold it through the staged parse fold with its line-diff gate (m135 (b)), not a one-off a61 entry; verse held meanwhile."
+        ]
       }
     }
   },
