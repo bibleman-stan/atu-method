@@ -1125,7 +1125,6 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_PAIR_WALK",
       "SEAM_M119_SITE",
       "SEAM_W135"
     ],
@@ -1168,6 +1167,13 @@
         "commit": "readers-bofm 19c7f23",
         "v5": "exactly the 2 gated (section 15)",
         "live": "MATCH on sw v424: Alma 51:13, Hel 6:17 changed; Hel 1:10, 3 Ne 7:18, 3 Ne 10:2, Ether 14:27 held as published",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_PAIR_WALK",
+        "commit": "readers-bofm 2b7ee2f",
+        "v5": "exactly the 7 gated (section 15)",
+        "live": "MATCH on sw v425: Mosiah 7:12, 23:27, Alma 14:25, 17:36, 49:13, Hel 13:4, 3 Ne 19:15 changed; 2 Ne 12:5 held as published. readers-bofm main then merged 1cd5fe6 (W146_PAIRFIX) and 6f80009 (W87B), both default off; v5 unchanged since 2b7ee2f",
         "date": "2026-12-06"
       }
     ]
