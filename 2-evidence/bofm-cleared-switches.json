@@ -893,6 +893,12 @@
         "notes": [
           "2026-12-06 confirmed (readers-bofm): one site corpus-wide (Alma 42:30, Hel 7:4 parse correctly); the repair is already confirmed in the parse-audit pilot (runs/pilot-2026-12-05-confirmed.json, tokens 21/23/25). atu-method: fold it through the staged parse fold with its line-diff gate (m135 (b)), not a one-off a61 entry; verse held meanwhile."
         ]
+      },
+      "PSEUDO_PAIR_BARENESS_WALK": {
+        "found": "2026-12-06 atu-method, sizing Stan's 1 Ne 8:18 flag: published v5 splits bare went/came forth + and V pairs that FW-WT-PAIR (1) joins 'at any size'; readers-bofm probe (shipped flags + PSEUDO_COORD, bom-reader-private reviews/forth-pairs-2026-12-06/)",
+        "verses": "misses (_closed_bare False): Alma 14:25 (trailing advcl 'saying' after V2 counted as V1's own), Alma 50:7 (pre-dependent 'yea'), Alma 44:8 (fronted 'when' advcl), Hel 5:17 ('did' before V2); input breaks never re-judged: Mosiah 23:27, Alma 14:5, Mosiah 7:12, Alma 63:5",
+        "status": "owed (readers-bofm, switch in the batch + two-lens gate): atu-method ruled the bareness walk reads only V1's phrase between V1 and the coordinator, per FW-WT-PAIR's 'nothing of its own follows it' - a dependent placed after V2 and pre-dependents of V1 are not V1's own; 'did' before V2 stays a block (canon: 'nothing between'), its amendment is sent to atu-nlp-wiki; input breaks at a closed-list bare pair are re-judged (input-guard tag), every changed verse gated",
+        "notes": []
       }
     }
   },
