@@ -87,8 +87,10 @@ def main(run, out):
         for t in toks:
             byverse[t["case"]].append(dict(t))
         # calibration: the extracted parse passes; a planted cycle fails
-        v0 = next(iter(byverse.values()))
-        assert valid(v0), f"calibration: extracted parse of {v0[0]['case']} fails the gate"
+        # (the live parse itself is not a tree in a few verses - 2 Ne 2:13, 30:1, Alma 22:3, 40:3 have two roots in one
+        # sentence, 2026-12-05 - so calibrate on the chapter's first valid verse; a chapter with none cannot calibrate)
+        v0 = next((v for v in byverse.values() if valid(v)), None)
+        assert v0 is not None, f"calibration: no verse of {r['chapter']} passes the gate as extracted"
         bad = [dict(t) for t in v0]
         a, b = bad[0], bad[1]
         if a["sent"] == b["sent"]:

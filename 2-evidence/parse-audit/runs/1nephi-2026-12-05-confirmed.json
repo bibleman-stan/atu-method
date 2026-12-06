@@ -4892,7 +4892,7 @@
     "upos": "VERB"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'neither' (22) is already cc on this verb under the project convention. A clause that carries a coordinating conjunction is a conjunct, not parataxis. It attaches to the first conjunct give(9).",
    "ud_quote": "A conj is the relation between two elements connected by a coordinating conjunction, such as and, or, etc. ... The head of the relation is the first conjunct and all the other conjuncts depend on it via the conj relation."
   },
@@ -4910,7 +4910,7 @@
     "upos": "ADP"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'give it after upon these plates' means give it hereafter on these plates. 'upon' is the case marker of 'plates', and 'after' has no object of its own. Two stacked case markers ('after upon') make no sense here. It is a temporal adverb on give(28).",
    "ud_quote": "An adverb modifier of a word is a (non-clausal) adverb or adverbial phrase that serves to modify a predicate or a modifier word."
   },
@@ -4928,7 +4928,7 @@
     "upos": "VERB"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'wherefore, I do not write it in this work' is an independent main clause after a semicolon. It restates the main assertion as a conclusion and is not part of the subordinate reason clause 'for it is given...'. Hanging it under given(42) puts it inside the reason clause. It belongs on the main predicate give(9).",
    "ud_quote": "The parataxis relation ... is a relation between a word (often the main predicate of a sentence) and other elements, such as a sentential parenthetical or a clause after a ':' or a ';', placed side by side without any explicit coordination, subordination, or argument relation with the head word."
   },
@@ -4946,7 +4946,7 @@
     "upos": "VERB"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'it' is already expl. 'to say that...' is what suffices (= 'to say that we are descendants of Joseph suffices me'), so the extraposed infinitive fills the subject role. That makes it csubj, as in UD's 'It is clear that...' pattern, and not xcomp.",
    "ud_quote": "A clausal subject is a clausal syntactic subject of a clause, i.e., the subject is itself a clause."
   },
@@ -4964,7 +4964,7 @@
     "upos": "ADJ"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'it' (2) is expl, and the that-clause is what does not matter, so it is the extraposed clausal subject of 'mattereth'. 'matter' takes no clausal object, so ccomp is wrong.",
    "ud_quote": "A clausal subject is a clausal syntactic subject of a clause, i.e., the subject is itself a clause."
   },
@@ -4982,7 +4982,7 @@
     "upos": "VERB"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'particular to give a full account' has the shape 'ready to leave': the infinitive is the complement of the adjective, and its subject is controlled by 'I' (8), which is already nsubj of particular. It cannot also be csubj.",
    "ud_quote": "An open clausal complement (xcomp) of a verb or an adjective is a predicative or clausal complement without its own subject."
   },
@@ -5000,7 +5000,7 @@
     "upos": "VERB"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "The sense is: it does not matter to me to give a full account, because the things cannot all be written on these plates. The reason clause explains 'mattereth not'. Read as a reason for 'give' inside the subject clause, it is nonsense. Per the convention, a causal for-clause is advcl of the verb it gives the reason for.",
    "ud_quote": "An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement."
   },
@@ -5018,7 +5018,7 @@
     "upos": "PRON"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'write' already has its complement 'of the things of God', so there is no object gap for a relative 'that' to fill. 'that I may write' is the EModE purpose clause ('so that I may'), and 'that' is its subordinator.",
    "ud_quote": "A marker is the word marking a clause as subordinate to another clause."
   },
@@ -5036,7 +5036,7 @@
     "upos": "VERB"
    },
    "stan": true,
-   "single": true,
+   "single": false,
    "reason": "Once 'that' is the SCONJ marker (item 39), acl:relcl does not hold, because there is no relative pronoun and no gap. A purpose clause ('in order that I may write') modifies 'desire'. One reading remains open: an acl on 'room' ('room for me to write'). I take advcl because 'that ... may' is the stock purpose formula.",
    "ud_quote": "An adverbial clause modifier is a clause which modifies a verb or other predicate ... This includes things such as a temporal clause, consequence, conditional clause, purpose clause, etc."
   },
@@ -5054,7 +5054,7 @@
     "upos": "ADP"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "This is the causal 'For' opening a sentence, which the project convention makes SCONJ mark on the clause's head. That head is the root 'persuade'. It does not govern 'fulness' as a preposition.",
    "ud_quote": "A marker is the word marking a clause as subordinate to another clause."
   },
@@ -5072,7 +5072,7 @@
     "upos": "VERB"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "The men are to come unto God and be saved. The bare 'be saved' is a second conjunct of the infinitive come(14) under 'to', not a second thing Nephi does alongside 'persuade'. A coordinated 'persuade' would need a finite form or a repeated subject.",
    "ud_quote": "The head of the relation is the first conjunct and all the other conjuncts depend on it via the conj relation."
   },
@@ -5090,7 +5090,7 @@
     "upos": "ADV"
    },
    "stan": true,
-   "single": true,
+   "single": false,
    "reason": "'Wherefore' = 'therefore', a connective adverb with a logical link to the preceding text. It is not an interjection or an expressive particle. In 6:1 the same word is already advmod. Stan flag: 'Wherefore' opens hundreds of BoM sentences, so the discourse-vs-advmod choice needs to be fixed once, project-wide.",
    "ud_quote": "The discourse relation is used for interjections and other discourse particles and elements (which are not clearly linked to the structure of the sentence, except in an expressive way)."
   },
@@ -5108,7 +5108,7 @@
     "upos": "NOUN"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'the things which are pleasing unto the world I do not write' = I do not write the things. 'things' is a fronted object, and 'I' (11) is the subject. As parsed, 'write' has two nsubj.",
    "ud_quote": "The direct object of a VP is the noun phrase which is the (accusative) object of the verb."
   },
@@ -5126,8 +5126,26 @@
     "upos": "PRON"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'pleasing unto God and unto those who are not of the world': the repeated 'unto' marks two parallel unto-phrases, both governed by 'pleasing'. 'those' is conj of the first conjunct God(23), not a third conjunct of 'things'.",
+   "ud_quote": "A conj is the relation between two elements connected by a coordinating conjunction ... The head of the relation is the first conjunct and all the other conjuncts depend on it via the conj relation."
+  },
+  {
+   "case": "1nephi 6:5",
+   "sent": 0,
+   "id": 18,
+   "form": "things",
+   "head": 4,
+   "deprel": "conj",
+   "upos": "NOUN",
+   "old": {
+    "head": 14,
+    "deprel": "conj",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "'I do not write [the things pleasing unto the world], but [the things pleasing unto God]': 'but' coordinates two objects of 'write'. Under the first-conjunct convention, the second 'things' is conj of the first object things(4), not of the verb. Its cc 'but' (16) stays on it.",
    "ud_quote": "A conj is the relation between two elements connected by a coordinating conjunction ... The head of the relation is the first conjunct and all the other conjuncts depend on it via the conj relation."
   },
   {
@@ -5144,7 +5162,7 @@
     "upos": "ADV"
    },
    "stan": true,
-   "single": true,
+   "single": false,
    "reason": "This is the connective 'Wherefore' = 'therefore', drawing a consequence from 6:5. It is an adverbial modifier of the clause, not a discourse particle. Stan flag: the same project-wide class as 6:5.",
    "ud_quote": "An adverb modifier of a word is a (non-clausal) adverb or adverbial phrase that serves to modify a predicate or a modifier word."
   },
@@ -5162,9 +5180,27 @@
     "upos": "ADJ"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "In 'of worth', 'worth' (= value) is a noun governed by the preposition 'of', which is already its case dependent. An adjective does not take a case marker here. The relation acl:relcl is unchanged.",
    "ud_quote": "Nouns are a part of speech typically denoting a person, place, thing, animal or concept."
+  },
+  {
+   "case": "1nephi 6:6",
+   "sent": 0,
+   "id": 15,
+   "form": "occupy",
+   "head": 6,
+   "deprel": "acl",
+   "upos": "VERB",
+   "old": {
+    "head": 5,
+    "deprel": "ccomp",
+    "upos": "VERB"
+   },
+   "stan": true,
+   "single": true,
+   "reason": "', that they shall not occupy these plates...' states what the commandment is. 'give' cannot take a that-clause of its own ('*give that they shall not...'), so ccomp on give is wrong. A content clause of a noun is acl, as in 'the fact that...'. Stan flag: 'give commandment ... that' is frequent in the BoM, and a light-verb ccomp reading of 'give commandment' = 'command' is the competing analysis. One ruling changes many places.",
+   "ud_quote": "acl stands for finite and non-finite clauses that modify a nominal."
   },
   {
    "case": "1nephi 7:1",
@@ -26155,6 +26191,168 @@
    "ud_quote": "An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement."
   },
   {
+   "case": "1nephi 20:16",
+   "sent": 0,
+   "id": 2,
+   "form": "ye",
+   "head": 1,
+   "deprel": "nsubj",
+   "upos": "PRON",
+   "old": {
+    "head": 1,
+    "deprel": "obj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:16, in 'Come ye near', 'ye' is the nominative subject of the imperative, inverted after the verb. It is not an object: 'come' is intransitive and 'ye' is nominative.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
+  },
+  {
+   "case": "1nephi 20:16",
+   "sent": 0,
+   "id": 31,
+   "form": "Lord",
+   "head": 32,
+   "deprel": "compound",
+   "upos": "PROPN",
+   "old": {
+    "head": 39,
+    "deprel": "nsubj",
+    "upos": "PROPN"
+   },
+   "stan": true,
+   "single": false,
+   "reason": "In 20:16, 'the Lord God' is one nominal, title plus name, and 'the' already attaches to 'God'. Two nsubj on 'sent' is invalid. compound for the title follows the proposal. flat would also be defensible, and the project should pick one for this very frequent string.",
+   "ud_quote": "This includes proper names that use regular syntactic relations"
+  },
+  {
+   "case": "1nephi 20:20",
+   "sent": 0,
+   "id": 2,
+   "form": "ye",
+   "head": 1,
+   "deprel": "nsubj",
+   "upos": "PRON",
+   "old": {
+    "head": 1,
+    "deprel": "obj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:20, 'Go ye forth': nominative 'ye' is the imperative subject. 'go' takes no object.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
+  },
+  {
+   "case": "1nephi 20:20",
+   "sent": 0,
+   "id": 8,
+   "form": "ye",
+   "head": 7,
+   "deprel": "nsubj",
+   "upos": "PRON",
+   "old": {
+    "head": 7,
+    "deprel": "obj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:20, 'flee ye': nominative 'ye' is the imperative subject. 'flee from' takes no object here.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
+  },
+  {
+   "case": "1nephi 20:20",
+   "sent": 0,
+   "id": 19,
+   "form": "ye",
+   "head": 18,
+   "deprel": "nsubj",
+   "upos": "PRON",
+   "old": {
+    "head": 18,
+    "deprel": "obj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:20, 'declare ye': nominative 'ye' is the imperative subject. It is not the thing declared.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
+  },
+  {
+   "case": "1nephi 20:20",
+   "sent": 0,
+   "id": 24,
+   "form": "utter",
+   "head": 1,
+   "deprel": "parataxis",
+   "upos": "VERB",
+   "old": {
+    "head": 27,
+    "deprel": "discourse",
+    "upos": "INTJ"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:20, 'utter' is an imperative in the series declare, tell, utter, say. It is not an interjection. It gets the same attachment as 'tell' (parataxis of Go).",
+   "ud_quote": "such as a sentential parenthetical, a clause after a \":\" or a \";\", or two sentences placed side by side without any explicit coordination or subordination."
+  },
+  {
+   "case": "1nephi 20:20",
+   "sent": 0,
+   "id": 27,
+   "form": "end",
+   "head": 24,
+   "deprel": "obl",
+   "upos": "NOUN",
+   "old": {
+    "head": 21,
+    "deprel": "obl",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:20, 'to the end of the earth' is the goal of 'utter'. Once 'utter' is a verb, the PP is its dependent. The tree stays valid because 'end' no longer heads 'utter'.",
+   "ud_quote": "The obl relation is used for a nominal (noun, pronoun, noun phrase) functioning as a non-core (oblique) argument or adjunct."
+  },
+  {
+   "case": "1nephi 20:20",
+   "sent": 0,
+   "id": 33,
+   "form": "ye",
+   "head": 32,
+   "deprel": "nsubj",
+   "upos": "PRON",
+   "old": {
+    "head": 32,
+    "deprel": "iobj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:20, 'say ye': 'ye' is the imperative subject, not the recipient.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
+  },
+  {
+   "case": "1nephi 20:20",
+   "sent": 0,
+   "id": 41,
+   "form": "Jacob",
+   "head": 40,
+   "deprel": "appos",
+   "upos": "PROPN",
+   "old": {
+    "head": 38,
+    "deprel": "obj",
+    "upos": "PROPN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:20, 'his servant Jacob' is one object, and 'Jacob' names the servant. Two obj on 'redeemed' is invalid.",
+   "ud_quote": "An appositional modifier of a noun is a nominal immediately following the first noun that serves to define, modify, name, or describe that noun."
+  },
+  {
    "case": "1nephi 20:5",
    "sent": 0,
    "id": 3,
@@ -26229,6 +26427,24 @@
   {
    "case": "1nephi 20:5",
    "sent": 0,
+   "id": 19,
+   "form": "them",
+   "head": 18,
+   "deprel": "obj",
+   "upos": "PRON",
+   "old": {
+    "head": 18,
+    "deprel": "iobj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:5, 'I showed them thee' means I showed them (the things) to thee. 'them' is the theme. The order is theme before recipient with two pronouns, in Early Modern English.",
+   "ud_quote": "The direct object of a VP is the noun phrase which is the (accusative) object of the verb."
+  },
+  {
+   "case": "1nephi 20:5",
+   "sent": 0,
    "id": 20,
    "form": "thee",
    "head": 18,
@@ -26279,24 +26495,6 @@
    "single": true,
    "reason": "Duplicate: subject of 'declared'.",
    "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
-  },
-  {
-   "case": "1nephi 20:5",
-   "sent": 0,
-   "id": 19,
-   "form": "them",
-   "head": 18,
-   "deprel": "obj",
-   "upos": "PRON",
-   "old": {
-    "head": 18,
-    "deprel": "iobj",
-    "upos": "PRON"
-   },
-   "stan": false,
-   "single": true,
-   "reason": "Duplicate: 'them' is the theme of 'showed'.",
-   "ud_quote": "The direct object of a VP is the noun phrase which is the (accusative) object of the verb."
   },
   {
    "case": "1nephi 20:5",
@@ -26731,6 +26929,96 @@
    "ud_quote": "The head of the relation is the first conjunct and all the other conjuncts depend on it via the conj relation."
   },
   {
+   "case": "1nephi 20:17",
+   "sent": 0,
+   "id": 5,
+   "form": "Lord",
+   "head": 3,
+   "deprel": "nsubj",
+   "upos": "PROPN",
+   "old": {
+    "head": 3,
+    "deprel": "obj",
+    "upos": "PROPN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:17, in 'thus saith the Lord', the Lord is the sayer, an inverted subject.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
+  },
+  {
+   "case": "1nephi 20:17",
+   "sent": 0,
+   "id": 8,
+   "form": "Redeemer",
+   "head": 5,
+   "deprel": "appos",
+   "upos": "PROPN",
+   "old": {
+    "head": 5,
+    "deprel": "conj",
+    "upos": "PROPN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:17, 'the Lord, thy Redeemer, the Holy One of Israel' is a string of appositives with no coordinator, all naming the same entity. Multiple appositives attach to the first noun, as 'One' already does.",
+   "ud_quote": "An appositional modifier of a noun is a nominal immediately following the first noun that serves to define, modify, name, or describe that noun."
+  },
+  {
+   "case": "1nephi 20:17",
+   "sent": 0,
+   "id": 19,
+   "form": "him",
+   "head": 18,
+   "deprel": "obj",
+   "upos": "PRON",
+   "old": {
+    "head": 18,
+    "deprel": "iobj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:17, in 'I have sent him', 'him' is the one sent. There is no other object, so it cannot be iobj.",
+   "ud_quote": "The direct object of a VP is the noun phrase which is the (accusative) object of the verb."
+  },
+  {
+   "case": "1nephi 20:17",
+   "sent": 0,
+   "id": 24,
+   "form": "God",
+   "head": 22,
+   "deprel": "appos",
+   "upos": "PROPN",
+   "old": {
+    "head": 42,
+    "deprel": "nsubj",
+    "upos": "PROPN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:17, 'the Lord thy God' is one subject of 'hath done it', and 'thy God' describes 'the Lord'. Two nsubj on one predicate is invalid.",
+   "ud_quote": "An appositional modifier of a noun is a nominal immediately following the first noun that serves to define, modify, name, or describe that noun."
+  },
+  {
+   "case": "1nephi 20:17",
+   "sent": 0,
+   "id": 27,
+   "form": "thee",
+   "head": 26,
+   "deprel": "obj",
+   "upos": "PRON",
+   "old": {
+    "head": 26,
+    "deprel": "iobj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 20:17, 'teacheth thee to profit' follows the obj + xcomp pattern. 'thee' controls the subject of 'profit'. No separate theme exists, so iobj is wrong.",
+   "ud_quote": "The reference of the subject is necessarily determined by an argument external to the xcomp (normally by the object of the next higher clause, if there is one"
+  },
+  {
    "case": "1nephi 20:7",
    "sent": 0,
    "id": 6,
@@ -26803,220 +27091,22 @@
    "ud_quote": "A clausal complement of a verb or adjective is a dependent clause which is a core argument."
   },
   {
-   "case": "1nephi 20:17",
+   "case": "1nephi 20:15",
    "sent": 0,
-   "id": 8,
-   "form": "Redeemer",
-   "head": 5,
-   "deprel": "appos",
-   "upos": "PROPN",
-   "old": {
-    "head": 5,
-    "deprel": "conj",
-    "upos": "PROPN"
-   },
-   "stan": false,
-   "single": false,
-   "reason": "In 20:17, 'the Lord, thy Redeemer, the Holy One of Israel' is a string of appositives with no coordinator, all naming the same entity. Multiple appositives attach to the first noun, as 'One' already does.",
-   "ud_quote": "An appositional modifier of a noun is a nominal immediately following the first noun that serves to define, modify, name, or describe that noun."
-  },
-  {
-   "case": "1nephi 20:17",
-   "sent": 0,
-   "id": 19,
-   "form": "him",
-   "head": 18,
-   "deprel": "obj",
+   "id": 7,
+   "form": "I",
+   "head": 15,
+   "deprel": "dislocated",
    "upos": "PRON",
    "old": {
-    "head": 18,
-    "deprel": "iobj",
+    "head": 15,
+    "deprel": "reparandum",
     "upos": "PRON"
    },
    "stan": false,
    "single": false,
-   "reason": "In 20:17, in 'I have sent him', 'him' is the one sent. There is no other object, so it cannot be iobj.",
-   "ud_quote": "The direct object of a VP is the noun phrase which is the (accusative) object of the verb."
-  },
-  {
-   "case": "1nephi 20:17",
-   "sent": 0,
-   "id": 24,
-   "form": "God",
-   "head": 22,
-   "deprel": "appos",
-   "upos": "PROPN",
-   "old": {
-    "head": 42,
-    "deprel": "nsubj",
-    "upos": "PROPN"
-   },
-   "stan": false,
-   "single": false,
-   "reason": "In 20:17, 'the Lord thy God' is one subject of 'hath done it', and 'thy God' describes 'the Lord'. Two nsubj on one predicate is invalid.",
-   "ud_quote": "An appositional modifier of a noun is a nominal immediately following the first noun that serves to define, modify, name, or describe that noun."
-  },
-  {
-   "case": "1nephi 20:17",
-   "sent": 0,
-   "id": 5,
-   "form": "Lord",
-   "head": 3,
-   "deprel": "nsubj",
-   "upos": "PROPN",
-   "old": {
-    "head": 3,
-    "deprel": "obj",
-    "upos": "PROPN"
-   },
-   "stan": false,
-   "single": true,
-   "reason": "Duplicate: inverted subject of 'saith'.",
-   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
-  },
-  {
-   "case": "1nephi 20:17",
-   "sent": 0,
-   "id": 27,
-   "form": "thee",
-   "head": 26,
-   "deprel": "obj",
-   "upos": "PRON",
-   "old": {
-    "head": 26,
-    "deprel": "iobj",
-    "upos": "PRON"
-   },
-   "stan": false,
-   "single": true,
-   "reason": "In 20:17, 'teacheth thee to profit' follows the obj + xcomp pattern. 'thee' controls the subject of 'profit'. No separate theme exists, so iobj is wrong.",
-   "ud_quote": "The reference of the subject is necessarily determined by an argument external to the xcomp (normally by the object of the next higher clause, if there is one"
-  },
-  {
-   "case": "1nephi 20:20",
-   "sent": 0,
-   "id": 8,
-   "form": "ye",
-   "head": 7,
-   "deprel": "nsubj",
-   "upos": "PRON",
-   "old": {
-    "head": 7,
-    "deprel": "obj",
-    "upos": "PRON"
-   },
-   "stan": false,
-   "single": false,
-   "reason": "In 20:20, 'flee ye': nominative 'ye' is the imperative subject. 'flee from' takes no object here.",
-   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
-  },
-  {
-   "case": "1nephi 20:20",
-   "sent": 0,
-   "id": 19,
-   "form": "ye",
-   "head": 18,
-   "deprel": "nsubj",
-   "upos": "PRON",
-   "old": {
-    "head": 18,
-    "deprel": "obj",
-    "upos": "PRON"
-   },
-   "stan": false,
-   "single": false,
-   "reason": "In 20:20, 'declare ye': nominative 'ye' is the imperative subject. It is not the thing declared.",
-   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
-  },
-  {
-   "case": "1nephi 20:20",
-   "sent": 0,
-   "id": 24,
-   "form": "utter",
-   "head": 1,
-   "deprel": "parataxis",
-   "upos": "VERB",
-   "old": {
-    "head": 27,
-    "deprel": "discourse",
-    "upos": "INTJ"
-   },
-   "stan": false,
-   "single": false,
-   "reason": "In 20:20, 'utter' is an imperative in the series declare, tell, utter, say. It is not an interjection. It gets the same attachment as 'tell' (parataxis of Go).",
-   "ud_quote": "such as a sentential parenthetical, a clause after a \":\" or a \";\", or two sentences placed side by side without any explicit coordination or subordination."
-  },
-  {
-   "case": "1nephi 20:20",
-   "sent": 0,
-   "id": 2,
-   "form": "ye",
-   "head": 1,
-   "deprel": "nsubj",
-   "upos": "PRON",
-   "old": {
-    "head": 1,
-    "deprel": "obj",
-    "upos": "PRON"
-   },
-   "stan": false,
-   "single": true,
-   "reason": "Duplicate: 'Go ye'.",
-   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
-  },
-  {
-   "case": "1nephi 20:20",
-   "sent": 0,
-   "id": 27,
-   "form": "end",
-   "head": 24,
-   "deprel": "obl",
-   "upos": "NOUN",
-   "old": {
-    "head": 21,
-    "deprel": "obl",
-    "upos": "NOUN"
-   },
-   "stan": false,
-   "single": false,
-   "reason": "In 20:20, 'to the end of the earth' is the goal of 'utter'. Once 'utter' is a verb, the PP is its dependent. The tree stays valid because 'end' no longer heads 'utter'.",
-   "ud_quote": "The obl relation is used for a nominal (noun, pronoun, noun phrase) functioning as a non-core (oblique) argument or adjunct."
-  },
-  {
-   "case": "1nephi 20:20",
-   "sent": 0,
-   "id": 33,
-   "form": "ye",
-   "head": 32,
-   "deprel": "nsubj",
-   "upos": "PRON",
-   "old": {
-    "head": 32,
-    "deprel": "iobj",
-    "upos": "PRON"
-   },
-   "stan": false,
-   "single": false,
-   "reason": "In 20:20, 'say ye': 'ye' is the imperative subject, not the recipient.",
-   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
-  },
-  {
-   "case": "1nephi 20:20",
-   "sent": 0,
-   "id": 41,
-   "form": "Jacob",
-   "head": 40,
-   "deprel": "appos",
-   "upos": "PROPN",
-   "old": {
-    "head": 38,
-    "deprel": "obj",
-    "upos": "PROPN"
-   },
-   "stan": false,
-   "single": false,
-   "reason": "In 20:20, 'his servant Jacob' is one object, and 'Jacob' names the servant. Two obj on 'redeemed' is invalid.",
-   "ud_quote": "An appositional modifier of a noun is a nominal immediately following the first noun that serves to define, modify, name, or describe that noun."
+   "reason": "In 20:15, 'I the Lord, yea, I have spoken' fronts 'I the Lord' and takes it up again with a second 'I', which is the real nsubj. This is rhetorical, not a disfluency, so dislocated fits and reparandum does not.",
+   "ud_quote": "The dislocated relation is used for fronted or postposed elements that do not fulfill the usual core grammatical relations"
   },
   {
    "case": "1nephi 20:15",
@@ -27053,24 +27143,6 @@
    "single": true,
    "reason": "Duplicate: inverted subject of 'saith'.",
    "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
-  },
-  {
-   "case": "1nephi 20:15",
-   "sent": 0,
-   "id": 7,
-   "form": "I",
-   "head": 15,
-   "deprel": "dislocated",
-   "upos": "PRON",
-   "old": {
-    "head": 15,
-    "deprel": "reparandum",
-    "upos": "PRON"
-   },
-   "stan": false,
-   "single": true,
-   "reason": "Duplicate: a fronted 'I the Lord' taken up again by 'I'. Not a disfluency.",
-   "ud_quote": "The dislocated relation is used for fronted or postposed elements that do not fulfill the usual core grammatical relations"
   },
   {
    "case": "1nephi 20:22",
@@ -27359,42 +27431,6 @@
    "single": false,
    "reason": "In 20:14, the binding project convention attaches every later conjunct to the first conjunct, 'loved'. Currently 'come' is chained to 'do'.",
    "ud_quote": "the first conjunction is by convention treated as the parent"
-  },
-  {
-   "case": "1nephi 20:16",
-   "sent": 0,
-   "id": 2,
-   "form": "ye",
-   "head": 1,
-   "deprel": "nsubj",
-   "upos": "PRON",
-   "old": {
-    "head": 1,
-    "deprel": "obj",
-    "upos": "PRON"
-   },
-   "stan": false,
-   "single": true,
-   "reason": "Duplicate: in 'Come ye', 'ye' is the imperative's subject.",
-   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause."
-  },
-  {
-   "case": "1nephi 20:16",
-   "sent": 0,
-   "id": 31,
-   "form": "Lord",
-   "head": 32,
-   "deprel": "compound",
-   "upos": "PROPN",
-   "old": {
-    "head": 39,
-    "deprel": "nsubj",
-    "upos": "PROPN"
-   },
-   "stan": true,
-   "single": false,
-   "reason": "In 20:16, 'the Lord God' is one nominal, title plus name, and 'the' already attaches to 'God'. Two nsubj on 'sent' is invalid. compound for the title follows the proposal. flat would also be defensible, and the project should pick one for this very frequent string.",
-   "ud_quote": "This includes proper names that use regular syntactic relations"
   },
   {
    "case": "1nephi 20:6",
@@ -31578,6 +31614,11 @@
     "upos": "NOUN"
    },
    "proposals": [
+    {
+     "head": 11,
+     "deprel": "nsubj",
+     "upos": "NOUN"
+    },
     {
      "head": 11,
      "deprel": "nsubj",
