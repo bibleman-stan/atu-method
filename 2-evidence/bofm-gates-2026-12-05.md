@@ -262,3 +262,29 @@ The four still sit on switch-gate-held; lifting their holds is a later step.
 readers-bofm's correction is recorded: Alma 36:26's *and have tasted* join comes from the default engine (the gate-misreads fixes, section 7), not from SPEECH_ADVCL, and section 13's REJECT stands on it. New class DEFAULT_SERIES_MEMBER_JOIN (FW-SERIES-W48).
 
 SEAM_SLOT_FILLED (class COMPLEMENT_BAR_SLOT_FILLED) is built, default off. It would publish 3 Ne 15:23 and 3 Ne 17:2, and its must-find is 1 Ne 10:9 (pinned). It takes the next train slot and is gated against main as it stands then.
+
+## 19. M119_SITE floor fix cleared v5-unchanged; atu-nlp-wiki checks answered (2026-12-06)
+
+**M119_SITE_REASON_JOIN fix (readers-bofm m119-reason ea89215).**
+- Cause, from readers-bofm's probe: FW-RBAR-FLOOR's "a one- or two-word clause side" was measured on the governor's subtree. After the *Wo unto X* re-rooting (repair_wo_clause), that subtree was "Wo"; at Alma 1:18 it was "nor murder".
+- The fix measures the clause, climbing to the clause head when the governor is the subject or a subjectless conjunct. That matches the canon's own word, "clause side". Alma 8:29 *Repent ye, /* stays barred.
+- Verified: the branch touches only `seam_sim.py`. The packet's read-aloud changes against main are the 8 gated releases (section 17) plus held verses only: Alma 36:30 (switch-gate held; it restores v5's *this is not all; / for ye ought to know*), 2 Ne 5:16 and Mosiah 2:26 (UD-fold held), and Mosiah 18:30 (review tier). The 8 held in section 17 go back to their v5 reason breaks.
+- Cleared as v5-unchanged on the footing of sections 16 and 18. Release condition: packet_release_check shows v5 changed in 0 verses. Class M119_SITE_REASON_JOIN closes once it ships.
+
+**atu-nlp-wiki checks (c34a629).** Each answer below is atu-method's reading of the canon, for the wiki to rule.
+
+1. **3 Ne 6:20.** The line with the reformulation joined (*and testifying unto them concerning the redemption which the Lord would make for his people, or in other words, the resurrection of Christ;*) is 36 syllables (seam_sim line_syllables, CMU), one past the bound.
+   - The relative ends its clause: FW-BAR-REL keeps the bar inside the clause only "before the verb, or before an extraposed subject", and an appended reformulation is neither.
+   - The relative is a w87 (b) seam. FW-REL-W47's cues leave it unclassed: the head *the redemption* is no name, and Mosiah 18:2's *the redemption of the people / which was to be brought to pass* was sent to review. So it takes "neither lean, and Skousen alone sizes its pull", which corrects the wiki's "describing".
+   - The parts are 15 and 21 syllables, and both predicate and close; the reformulation's referent is on the line just before it.
+   - So the seam is open past the bound (FW-SIZE-OUTER), and w175 (2) loses this case.
+2. **1 Ne 10:5.** m146 is corrected in the Decision-Log: its 44-syllable line holds only if the *how* seam is closed. FW-BAR-COMP names only *that* / *whether* as release points, so atu-method's open-seam reading is analysis, owed to w175 (1).
+3. **Two stacked fronted frames (1 Ne 10:11).**
+   - FW-MOT-D3 scores a clause's point "at the break that opens its clause; where a fronted frame opens it, that is the break before the frame". With two coordinated frames, the clause is opened by the frame group, so the main clause's point is scored before the first frame. That is the reading of w97's ground: the point of departure is the fronted constituent.
+   - The second frame is itself a clause, though, and its own subject change (*they* to *he*) falls at the break that opens it, between the frames. The text does not say whether "No D3 point ever moves to the frame–clause seam" covers the frame–frame seam inside a group. That is the wiki's to rule, alongside w176 (b).
+   - At 1 Ne 10:11 the break before the first frame is a sentence boundary, taken anyway.
+
+**Mosiah 14:3** *and we hid / as it were our faces from him* (v5; v4 joins it).
+- Under the object reading the break is barred. FW-SEAM-SF says an aside never leaves at the end of a line "a verb whose required complement lies past the aside", and FW-BAR-COMP applies too.
+- But this verse was left out of SHIFTED_OBJECT_READ_AS_APPOS because its two blind readers split, and it is on switch-gate-held.
+- It is below the bound, so m140 does not reach it. It goes to the hold-lift gate (two lenses, with the a61 split shown) and does not change automatically (m41).

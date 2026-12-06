@@ -964,7 +964,7 @@
       "M119_SITE_REASON_JOIN": {
         "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
         "verses": "2 Ne 9:27, 9:33, 9:34, 13:9, 13:11, Alma 1:18, Alma 5:31, Moroni 8:21 (held at v5)",
-        "status": "owed: Lane B (m147): SEAM_M119_SITE removes m119 reason breaks (often after a verbless 'Wo unto X,'); FW-ACT lets no weight join at a clause seam, and no ratified join-default reaches a trailing reason clause. Moroni 8:21 also cuts a noun-series member. Must-find: the 8 keep their published breaks; must-not: the 8 released (1 Ne 8:4, 2 Ne 24:29, Jacob 5:75, Alma 45:16, 3 Ne 27:22, 28:3, 28:7, Ether 13:11).",
+        "status": "built: readers-bofm m119-reason ea89215 (FW-RBAR-FLOOR measured on the clause, not the governor's subtree), cleared v5-unchanged (gate section 19); closes when it ships and the 8 held verses build as v5",
         "notes": []
       },
       "W135_BELOW_BOUND": {
@@ -983,6 +983,12 @@
         "found": "2026-12-06 readers-bofm correction (section 18); section 13 REJECT",
         "verses": "Alma 36:26 ('and have tasted', member of a three-member series under 'many'; held at v5 since readers-bofm c25a3c8)",
         "status": "owed: Lane B (m147): the default engine (gate-misreads fixes) joins a series member; FW-SERIES-W48. Must-find Alma 36:26 keeps 'and have tasted' on its own line; must-not: the switch's sound 'of which I have spoken, / as I do know'.",
+        "notes": []
+      },
+      "HOLD_LIFT_QUEUE": {
+        "found": "2026-12-06 atu-method backlog review (880 entries on switch-gate-held; the train releases switches but drains no holds)",
+        "verses": "first entries: Mosiah 14:3 (wiki: v5 'and we hid / as it were our faces' breaks FW-SEAM-SF / FW-BAR-COMP; a61 readers split on the object reading); Jacob 4:12 (m140 packet); Jacob 4:13, Alma 36:7, 36:30, 3 Ne 27:27 once the SPEECH_ADVCL fix ships (they build as v5, so the holds can simply lift)",
+        "status": "owed: a hold-lift step in the train (m147): after each fix ships, the held verses whose cause it fixed are re-gated (two lenses) against main and either released or kept; verses that now build as v5 leave the hold list with no line change",
         "notes": []
       }
     }
