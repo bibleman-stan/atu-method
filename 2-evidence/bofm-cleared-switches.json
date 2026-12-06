@@ -1408,7 +1408,9 @@
     "cap": 3,
     "in_flight": [
       "FRAME_JOIN v2 (gate section 31 fixes) -> full waves",
-      "SEAM_NOUN_APPOS release of 8 (gate section 32)"
+      "W124 v4 (split per D4 call)",
+      "SEAM_D4_CONJOIN (new switch)",
+      "NOUN_APPOS v2 (time heads out)"
     ],
     "landed": [
       {
@@ -1639,6 +1641,13 @@
         "commit": "readers-bofm 25ea0fc",
         "v5": "unchanged (verified: all 40 pins' lines identical to the parent; 20 carry stan_lines)",
         "live": "-",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_NOUN_APPOS (release of 8)",
+        "commit": "readers-bofm e2450be (merge 4329ca6)",
+        "v5": "1 Ne 18:5, Words of Mormon 1:8, Alma 45:19, 3 Ne 1:25, Jacob 2:21, Mosiah 5:8, Alma 56:6, Ether 2:9 (packet_release_check 8/8, 0 mismatches); 18 switch-gate-held",
+        "live": "sw v442 - all 8 MATCH; held 1 Ne 22:15, Jacob 5:77, Mosiah 15:28 (section 29 layout), Alma 5:36, Ether 3:21 MATCH published",
         "date": "2026-12-06"
       }
     ]
