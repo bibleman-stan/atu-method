@@ -174,3 +174,22 @@ The first gated item of the m147 train. Six publishable changes (packet: readers
 | 2 Ne 31:11 | silent | joins *Repent ye, repent ye, and be baptized in the name of my Beloved Son.* | REJECT | REJECT | **keep published**: S-b member past FW-WT-PAIR (2)'s 6 words; no join-default; the break keeps the clause default (FW-ACT, m88). Engine over-join. |
 
 Released: 2 (1 Ne 3:29 in both bands, Mosiah 12:12). W146 ships with Ether 3:14 held at v5. The three silent-band joins need no hold: v5 publishes the read-aloud band only (readers-bofm, checked: `data/text-files/` has one published set and `build_book.py` names no silent band); they stay an engine class. Engine class W146_SILENT_PAIR_OVERJOIN (Lane B): the switch joins pair members in the silent band that m107 or FW-WT-PAIR (2) split; must-find (stay split): 2 Ne 6:6, 20:13, 31:11; must-not: the two releases above.
+
+## 13. Release train items 4-5: SEAM_W164 and SEAM_SPEECH_ADVCL on main 3258772 (wf_5aaaae09-8b6, 2026-12-06)
+
+Lenses read readers-bofm's private packets for each switch (read-aloud band; verses held or in the review tier excluded), plus two unlabelled decoys. **Calibration:** all four agents REJECTED both decoys (Mosiah 18:16 joined across m107's named split; 2 Ne 8:23 *I will put it / into the hand*, FW-BAR-COMP's named bar).
+
+**SEAM_W164** (w164 (a)'s prepositional-verb list): all seven removed breaks ACCEPT in both lenses, so **release 7**: 2 Ne 6:13 (*wait / for*, a sourced bar), Alma 54:3 (*resolve / upon*, a sourced bar; the joined line is near or past the bound, and m140 lets the long line replace a barred cut after this gate), 2 Ne 8:4 (*rest for*), 2 Ne 9:47 and Mosiah 2:38, 2:40 (*awake to*), Mormon 5:11 (*sorrow for*). The join-weight verbs join below the bound under w130 / w122 (a) in any case.
+
+**SEAM_SPEECH_ADVCL:**
+
+| Verse | Over-merge | Atomicity | Result |
+|---|---|---|---|
+| 1 Ne 11:11, Hel 9:1, 3 Ne 18:36, Moroni 7:1 | ACCEPT | ACCEPT | **release** |
+| Jacob 4:13 | DOUBT | REJECT | keep published: *things as they really are* — the *as*-clause qualifies *things* inside the phrase (no seam); the candidate also splits the two parallel members two ways |
+| Alma 36:7 | DOUBT | REJECT | keep published: *as it were the voice of thunder* is the fixed hedge plus a verbless phrase; the switch's own *as it were* exclusion failed to fire (detector misfire); the class is atu-nlp-wiki w173 |
+| Alma 36:26 | REJECT | REJECT | keep published: the listed break is sound, but the build also joins *and have tasted*, a member of a three-member series under *many* (FW-SERIES-W48) |
+| Alma 36:30 | REJECT | REJECT | keep published: the added break leaves *know* at a line's end before an interrupting *as I do know* (FW-BAR-COMP; w50); the removed break before the reason clause *for ye ought to know* is taken by default (m119 (a)) |
+| 3 Ne 27:27 | REJECT | REJECT | keep published: *even as I am* is the performative's elliptical content (FW-PERFORMATIVE join-default), not a free adverbial; *Verily I say unto you,* alone fails forward closure |
+
+Released: W164 7, SPEECH_ADVCL 4. SPEECH_ADVCL ships with Jacob 4:13, Alma 36:7, 36:26, 36:30 and 3 Ne 27:27 held at v5. Engine class SPEECH_ADVCL_MISFIRES (Lane B), one must-find each.

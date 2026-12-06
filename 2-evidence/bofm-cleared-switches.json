@@ -936,6 +936,12 @@
         "verses": "2 Ne 6:6, 2 Ne 20:13, 2 Ne 31:11 (silent band; both lenses REJECT the joins)",
         "status": "owed: Lane B (m147): SEAM_W146 joins silent-band pair members that m107 (two verbs each with an object) or FW-WT-PAIR (2)'s 6-word bound split; must-find: all three stay split; must-not: 1 Ne 3:29 and Mosiah 12:12's released breaks. Held at v5 meanwhile.",
         "notes": []
+      },
+      "SPEECH_ADVCL_MISFIRES": {
+        "found": "2026-12-06 release-train gate on SEAM_SPEECH_ADVCL (wf_5aaaae09-8b6; 2-evidence/bofm-gates-2026-12-05.md section 13)",
+        "verses": "Jacob 4:13, Alma 36:7, Alma 36:26, Alma 36:30, 3 Ne 27:27 (held at v5)",
+        "status": "owed: Lane B (m147), five shapes, each a must-find that keeps the published lines: (1) an 'as'-clause qualifying a noun inside its phrase is not an advcl seam (Jacob 4:13); (2) the 'as it were' exclusion misses a predicate-noun child (Alma 36:7; class also at atu-nlp-wiki w173); (3) the build must not join a member of a three-member series as a side effect (Alma 36:26, FW-SERIES-W48); (4) no break before an interrupting 'as I do know' that leaves a knowledge verb at a line's end, and the m119 (a) reason-clause break stays (Alma 36:30); (5) an elliptical 'even as I am' that answers the performative is its content, not an advcl (3 Ne 27:27). Must-not: the four released verses.",
+        "notes": []
       }
     }
   },
