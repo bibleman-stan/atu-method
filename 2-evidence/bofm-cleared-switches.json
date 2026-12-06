@@ -989,15 +989,6 @@
           "2026-12-06: section 25's m140 seven live on v431 (d7de8da); Alma 20:26, Mormon 5:10 held for OUTER_ATU_CONTENT_RELEASE."
         ]
       },
-      "ASIDE_STRANDED_VERB": {
-        "found": "2026-12-06 atu-nlp-wiki flag; hold-lift gate 1 (section 21), both lenses",
-        "verses": "Mosiah 14:3 ('and we hid / as it were our faces from him', live; held at v5)",
-        "status": "gated (section 24): SEAM_ASIDE_STRANDED releases Alma 26:1, 36:22, 36:29, Hel 13:12, 13:19 and lifts 2 Ne 10:24; ships after Alma 49:20 goes on switch-gate-held; closes when Mosiah 14:3 publishes (needs GAP_FLOOR_PRED_SERIES too)",
-        "notes": [
-          "2026-12-06 CORRECTION to gate section 21 (readers-bofm probe): Mosiah 14:3's 'hid / as it were' is NOT an input break; v4-assembled has the line whole and the ENGINE adds it (S-a rank 3; the parse makes 'as it were' an advcl of 'hid').",
-          "2026-12-06 gate section 26: the Mosiah 14:3 must-find is accepted by both lenses; closes when Mosiah 14:3 is live."
-        ]
-      },
       "ENGINE_BAR_MISFIRES": {
         "found": "2026-12-06 re-gate barred-cut set (gate section 23, wf_75743ef0-b33)",
         "verses": "60 of 92 held verses where both lenses refuted the engine's bar on the published break; per-verse list in private regate-rerun-2026-12-06/2da63f9/gate-barred-cut-verdicts.tsv (OM_bar_ok / AT_bar_ok both False)",
@@ -1005,14 +996,6 @@
         "notes": [
           "2026-12-06 m140 gate (section 25): both lenses refuted the bar on the published break in 67 of 102 more; list in private gate-m140-verdicts.tsv.",
           "2026-12-06 family 2 (speech frame), bar-speechframe aa73eed: fixes the postposed-tag misfires (2 Ne 3:11, 28:32, 3 Ne 24:10). HELD by atu-method before gate: FW-QUOTE's a34 sentence ('A speech tag after the words it attributes ... joins their line') makes no final/medial split, so the switch must also join the tag to the words before it; without that, 2 Ne 24:22 and 3 Ne 25:1 get a lone tag line. Single-instance residuals kept as notes, not families: Alma 8:29 (pre-posed frame read as obj), Alma 5:25 ('Nay' in the performative slot), 3 Ne 20:11 (passive 'written'), Mormon 9:22 (break inside the frame's appositive subject)."
-        ]
-      },
-      "GAP_FLOOR_PRED_SERIES": {
-        "found": "2026-12-06 readers-bofm probe of Mosiah 14:3 (gate section 21's series join)",
-        "verses": "Mosiah 14:3 ('a man of sorrows' joined to line 1)",
-        "status": "owed: Lane B (m147): SEAM_GAP_FLOOR's gap_single_remnant vetoes the seam before 'a man of sorrows' because the parse hangs 'man' on 'despised' as conj, reading a gapped-clause remnant where it is a predicative series member under the shared 'is' (FW-MOT-D4 (ii), w48 / w84). Must-find: 14:3's series lines as v5; Mosiah 14:3 releases only with ASIDE_STRANDED_VERB as well.",
-        "notes": [
-          "2026-12-06 gate section 26 (wf_75b3d102-868): SEAM_GAP_FLOOR_PRED (readers-bofm 5ab2f0d) ACCEPT from both lenses; Mosiah 14:3 combined layout released. Closes when live."
         ]
       },
       "ASIDE_STRANDED_OPTIONAL_INF": {
@@ -1206,15 +1189,30 @@
         "verses": "2 Ne 9:27, 9:33, 9:34, 13:9, 13:11, Alma 1:18, Alma 5:31, Moroni 8:21 (held at v5)",
         "status": "CLOSED 2026-12-06: fix shipped (readers-bofm eae14be); the held verses (2 Ne 9:27, 9:33, 9:34, 13:9, 13:11, Alma 1:18, 5:31, Moroni 8:21) build as v5 at 2da63f9 and their holds lifted in readers-bofm ce4b30d (v5-unchanged, verified 0 v5 lines by atu-method)",
         "notes": []
+      },
+      "GAP_FLOOR_PRED_SERIES": {
+        "found": "2026-12-06 readers-bofm probe of Mosiah 14:3 (gate section 21's series join)",
+        "verses": "Mosiah 14:3 ('a man of sorrows' joined to line 1)",
+        "status": "closed 2026-12-06: Mosiah 14:3 live MATCH on sw v432 (readers-bofm f1c1651; gate section 26)",
+        "notes": [
+          "2026-12-06 gate section 26 (wf_75b3d102-868): SEAM_GAP_FLOOR_PRED (readers-bofm 5ab2f0d) ACCEPT from both lenses; Mosiah 14:3 combined layout released. Closes when live."
+        ]
+      },
+      "ASIDE_STRANDED_VERB": {
+        "found": "2026-12-06 atu-nlp-wiki flag; hold-lift gate 1 (section 21), both lenses",
+        "verses": "Mosiah 14:3 ('and we hid / as it were our faces from him', live; held at v5)",
+        "status": "closed 2026-12-06: Mosiah 14:3 live MATCH on sw v432 (readers-bofm f1c1651; gate section 26)",
+        "notes": [
+          "2026-12-06 CORRECTION to gate section 21 (readers-bofm probe): Mosiah 14:3's 'hid / as it were' is NOT an input break; v4-assembled has the line whole and the ENGINE adds it (S-a rank 3; the parse makes 'as it were' an advcl of 'hid').",
+          "2026-12-06 gate section 26: the Mosiah 14:3 must-find is accepted by both lenses; closes when Mosiah 14:3 is live."
+        ]
       }
     }
   },
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [
-      "SEAM_GAP_FLOOR_PRED + Mosiah 14:3 release (gate section 26)"
-    ],
+    "in_flight": [],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
@@ -1338,6 +1336,13 @@
         "commit": "readers-bofm d7de8da",
         "v5": "Alma 3:11, 22:29, 46:35, 58:41, 3 Ne 28:6, Moroni 5:2, 9:25 (section 25); Alma 20:26 and Mormon 5:10 not released - the engine cannot build their gated split, so they stay at v5 under hold",
         "live": "MATCH on sw v431",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_GAP_FLOOR_PRED",
+        "commit": "readers-bofm f1c1651",
+        "v5": "exactly Mosiah 14:3 oral (gate section 26 combined layout)",
+        "live": "MATCH on sw v432",
         "date": "2026-12-06"
       }
     ]
