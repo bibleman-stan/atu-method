@@ -146,6 +146,14 @@
     "m137": {
       "status": "owed",
       "tracker": "built: 5-machinery/hooks/canon_claim_check.py, registered in .claude/settings.json (Stop; PostToolUse SendMessage), warning mode from 2026-12-06; owed: the blocking decision on or after 2026-12-13 from its fire log, recorded in Decision-Log m137"
+    },
+    "m131": {
+      "status": "owed",
+      "tracker": "atu-nlp-wiki grounding (sent 2026-12-05); readers-bofm m107 pair fix scoped away from purpose/lest/except pairs (ledger FOLD_EXPOSED_ENGINE_MISREADS (a))"
+    },
+    "m133": {
+      "status": "owed",
+      "tracker": "readers-bofm: pin 1 Ne 4:15 to Stan's lines (asked 2026-12-05); the S-h calibration that should produce the break stays owed, 1 Ne 4:15 its must-find (Decision-Log m133)"
     }
   }
 }
