@@ -253,7 +253,7 @@
       "INDIRECT_SPEECH_CUT": {
         "found": "2026-12-04 read-ahead",
         "verses": "1 Ne 3:5 'saying / it is a hard thing which I have required of them'",
-        "status": "class to measure: indirect speech (reporter's pronoun) cut from its frame, l.61 / l.219"
+        "status": "class to measure: indirect speech (reporter's pronoun) cut from its frame, l.61 / l.219 2026-12-05: under w121 (b) the seam is weighed, not barred; the join waits on UNLICENSED_INPUT_BREAK's re-weigh (the published break is an input break)."
       },
       "COMPLEMENTIZER_ON_QUOTE_LINE": {
         "found": "2026-12-04 read-ahead",
@@ -409,7 +409,7 @@
       "UNLICENSED_INPUT_BREAK": {
         "found": "2026-12-04 Stan, Alma 38:5 (\"that feels very over broken\", 23:32)",
         "verses": "442 of 18,873 published breaks with no licensed seam candidate, 51 leaving a side of 3 words or fewer (readers-bofm unlicensed-break-sweep-2026-12-04.md)",
-        "status": "the engine never re-examines an input break. Route: triage first with a calibrated cause classifier (speech / quote frames the §2.1 carve-out licenses; 'even unto X' S-h phrases the candidate list misses; parse faults hiding a clause seam; the correlative family, see CORRELATIVE_FAMILY_MISPARSE; residue). Candidate-list gaps are rule fixes; the residue joins behind a switch, short-side ones first, diff to atu-method (two-lens audit if over 50)."
+        "status": "the engine never re-examines an input break. Route: triage first with a calibrated cause classifier (speech / quote frames the §2.1 carve-out licenses; 'even unto X' S-h phrases the candidate list misses; parse faults hiding a clause seam; the correlative family, see CORRELATIVE_FAMILY_MISPARSE; residue). Candidate-list gaps are rule fixes; the residue joins behind a switch, short-side ones first, diff to atu-method (two-lens audit if over 50). 2026-12-05: the same mechanism blocks join-default rulings from reaching published breaks - an input break at a seam a ruling now weighs toward a join is never re-weighed (1 Ne 3:5 'murmur, saying / it is a hard thing', Skousen joins; SEAM_W121 weighs the seam but the layout keeps the input break, readers-bofm 26c4733). Owed: re-weigh input breaks at ruled join-default sites (w115 (a), w121 (b), w118, w123 (a)), not only unlicensed ones."
       },
       "CORRELATIVE_FAMILY_MISPARSE": {
         "found": "2026-12-04 Stan on Alma 38:5: \"aggregate the various types of if-then constructs, including inasmuch, insomuch, as much as\"; \"these probably ought to be annotated in the UD\"",
