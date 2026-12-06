@@ -823,6 +823,18 @@
         "notes": [
           "2026-12-06 atu-nlp-wiki ea721da: Quirk §15.75 p.1145 (an adverbial analysis) and p.1143 (a break is normal before a formal so, that) weigh on FW-BAR-CORREL's so ... that bar as a whole. The bar is in force (m86), but no join that rests on it ships until the wiki says whether its force exceeds its basis (w65). readers-bofm may build the detector fix default off; nothing ships. sufficient ... that is w154 (Stan's)."
         ]
+      },
+      "NOT_LINE_BAR_TOO_WIDE": {
+        "found": "2026-12-06 readers-bofm on Stan's Hel 3:33 flag (verified by atu-method: seam_sim.py grammar_bar, the first2 == \"not\" branch)",
+        "verses": "any line opening on not (Hel 3:33 'not into the church of God, but …')",
+        "status": "owed (readers-bofm): grammar_bar bars every line that opens on \"not\", but the ruling (atu-nlp-wiki seam.md: \"a postposed negator stranded (understood me / not)\") covers only a negator stranded after its verb. Narrow it to that shape; must-find a stranded postposed not; must-not a corrective not-phrase. Changes no line today (Hel 3:33 is held by the not ... but gap).",
+        "state": "owed"
+      },
+      "CORRECTIVE_NOT_BUT_GAP": {
+        "found": "2026-12-06 Stan, readers-bofm session f9a8d221 14:39, on Hel 3:33: \"…save it were the pride which began to enter into the church /not into the church of God, but into the hearts of the people who professed to belong to the church of God\" (verified by atu-method)",
+        "verses": "Hel 3:33 (pinned to Stan's line); class of 11 sites in 10 verses (readers-bofm hand read): split at / but - Hel 3:33, Alma 26:28, 48:16, 36:4, Hel 6:24, 16:20, Alma 26:26, 2 Ne 3:11; whole - Alma 36:4, 2 Ne 3:5, 3 Ne 3:7",
+        "status": "canon gap, sent to atu-nlp-wiki (Stan's step 3): G1 no seam names a corrective not X but Y restating a constituent the clause already has (the engine types S-h only through a second obl); G2 nothing keeps the repudiatory not ... but pair whole (FW-SEAM-SB licenses either ... or; FW-BAR-CORREL and FW-WT-PAIR do not reach it); G3 past the bound FW-SIZE-OUTER opens no seam before a verbless piece. Stan's line pinned meanwhile (FW-REVIEW: he is the review tier for a past-bound line with no open seam). The other sites keep published lines until the wiki rules.",
+        "state": "owed"
       }
     }
   },
