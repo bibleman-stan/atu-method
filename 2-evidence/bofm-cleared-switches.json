@@ -494,7 +494,10 @@
       "FOLD_EXPOSED_ENGINE_MISREADS": {
         "found": "atu-method 2026-12-04, the C2 + a61 fold's two-lens read",
         "verses": "1 Ne 13:34, Mosiah 12:11, Alma 2:23, Mosiah 6:3, Alma 57:28, 1 Ne 12:1, Alma 50:39",
-        "status": "owed (readers-bofm): five engine rules misapply on the corrected trees - (a) m107 (FW-WT-PAIR) not firing on a pair under a shared auxiliary (1 Ne 13:34, Mosiah 12:11); (b) FW-SEAM-SA's coordinated participle clause S-a missed (Alma 2:23); (c) the w98 frame join (FW-KEEP-JD) lost once the frame's coordination is parsed right (Mosiah 6:3, Alma 57:28); (d) a remnant stranded by a coordinated-object parse (1 Ne 12:1, Alma 57:28; FW-TEST-FWD m37 (b)); (e) S-h before 'in the stead of' (Alma 50:39, FW-SEAM-SH). Calibrated fixes with these as must-finds, before more switch work."
+        "status": "owed (readers-bofm): five engine rules misapply on the corrected trees - (a) m107 (FW-WT-PAIR) not firing on a pair under a shared auxiliary (1 Ne 13:34, Mosiah 12:11); (b) FW-SEAM-SA's coordinated participle clause S-a missed (Alma 2:23); (c) the w98 frame join (FW-KEEP-JD) lost once the frame's coordination is parsed right (Mosiah 6:3, Alma 57:28); (d) a remnant stranded by a coordinated-object parse (1 Ne 12:1, Alma 57:28; FW-TEST-FWD m37 (b)); (e) S-h before 'in the stead of' (Alma 50:39, FW-SEAM-SH). Calibrated fixes with these as must-finds, before more switch work.",
+        "notes": [
+          "2026-12-05 more m107 must-finds from the post-fold gates (pair of verbs each carrying a complement, joined): 2 Ne 15:14, 2 Ne 28:22, Mosiah 19:6, Alma 33:10, Jacob 3:6 (CONJ_CLAUSE gate), Alma 58:15 (fold re-gate). Blocks shipping SEAM_CONJ_CLAUSE."
+        ]
       },
       "FROM_COMPLEMENT_FORCE_UNGROUNDED": {
         "found": "atu-method 2026-12-04, on Stan's 1 Ne 5:14 question (readers-bofm session, 05:23: 'that he might preserve his father, Jacob, and all his household / from perishing with famine. - should that not be one line')",
@@ -682,6 +685,11 @@
         "fix": "point line_mapping.py's default at v0-cache-conllu (or the loader view); re-baseline with the change listed; calibrate that it reads the folded labels (a must-find token from the second pass, e.g. 3 Ne 19:2 'it' expl)",
         "owner": "readers-bofm",
         "status": "owed"
+      },
+      "CONJ_CLAUSE_SUBJECTLESS_BREAK": {
+        "found": "2026-12-05 atu-method SEAM_CONJ_CLAUSE gate (wf_cfd3c74b-1aa, wf_95467e5d-816; 2-evidence/bofm-gates-2026-12-05.md)",
+        "verses": "1 Ne 17:52, Ether 7:4, Mormon 5:15, Alma 34:13, Mormon 5:24",
+        "status": "owed (readers-bofm): with SEAM_CONJ_CLAUSE on, the engine also breaks before conjuncts with NO subject of their own (w48's hold lifted for them too). {FW-SEAM-SA}: 'A conjunct without its own subject stays under the member rules'. Must-finds: the five verses; must-pass: 1 Ne 1:6. Blocks shipping the switch."
       }
     }
   },
