@@ -937,12 +937,6 @@
           "2026-12-06 Alma 23:6 (readers-bofm): 'I say unto you, / as the Lord liveth' is speech shape (c), but the parse makes 'say' a side clause of 'fall'."
         ]
       },
-      "SPEECH_ADVCL_MISFIRES": {
-        "found": "2026-12-06 release-train gate on SEAM_SPEECH_ADVCL (wf_5aaaae09-8b6; 2-evidence/bofm-gates-2026-12-05.md section 13)",
-        "verses": "Jacob 4:13, Alma 36:7, Alma 36:26, Alma 36:30, 3 Ne 27:27 (held at v5)",
-        "status": "shipped (readers-bofm eae14be); closes when hold_lift shows Jacob 4:13, Alma 36:7, 36:30, 3 Ne 27:27 build as v5 and lifts them",
-        "notes": []
-      },
       "LONE_REFORMULATION_MARKER": {
         "found": "2026-12-06 atu-nlp-wiki (w175 work): Alma 46:21 publishes 'or, in other words,' as a line by itself",
         "verses": "Alma 46:21 (published); class sweep owed: a line that is only a coordinator + a conjunct or reformulation marker",
@@ -959,12 +953,6 @@
         "found": "2026-12-06 train gate section 15",
         "verses": "2 Ne 12:5 (held at v5)",
         "status": "owed: Lane B (m147): FW-WT-PAIR (1)'s bareness walk treats 'come ye' as bare; a postposed subject is neither particle nor adverb (m108 V2), and a hortative 'let us' between 'and' and V2 is not 'nothing between'. Must-find 2 Ne 12:5 unchanged; must-not the 7 released.",
-        "notes": []
-      },
-      "M119_SITE_REASON_JOIN": {
-        "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
-        "verses": "2 Ne 9:27, 9:33, 9:34, 13:9, 13:11, Alma 1:18, Alma 5:31, Moroni 8:21 (held at v5)",
-        "status": "shipped (readers-bofm eae14be); closes when hold_lift shows the 8 held verses build as v5 and lifts them",
         "notes": []
       },
       "W135_BELOW_BOUND": {
@@ -991,7 +979,8 @@
         "status": "owed: a hold-lift step in the train (m147): after each fix ships, the held verses whose cause it fixed are re-gated (two lenses) against main and either released or kept; verses that now build as v5 leave the hold list with no line change",
         "notes": [
           "2026-12-06 Jacob 4:12: after W135 the engine splits before 'as to attain' (v5 has it) and no longer cuts 'attain / to', so both lines are below the bound and m140 does not reach it; the published barred cut is still live (v427), so it moves from the m140 track to the hold-lift gate. Mosiah 2:26 added (m121, UD-fold held).",
-          "2026-12-06 triage of 1,494 held (gate section 20): lift 131 + 8 (build = v5); keep published 442 (within bound, v5 break open, m41) + 4; review, layout kept 582 + 21; gate 313 (155 barred-cut + 151 m140 grammar-barred + 7 open-seam), re-cut at current main, in workflow batches."
+          "2026-12-06 triage of 1,494 held (gate section 20): lift 131 + 8 (build = v5); keep published 442 (within bound, v5 break open, m41) + 4; review, layout kept 582 + 21; gate 313 (155 barred-cut + 151 m140 grammar-barred + 7 open-seam), re-cut at current main, in workflow batches.",
+          "2026-12-06 batch 1 lifted 12 (ce4b30d); hold-lift-1 gate (Jacob 4:12, Mosiah 14:3) running, wf_d48bb05f-a8b. Mosiah 14:3's build does NOT remove 'we hid / as it were'; it only joins 'a man of sorrows' to line 1."
         ]
       }
     }
@@ -1152,6 +1141,18 @@
         "notes": [
           "2026-12-06 cause (readers-bofm probe): not the pair branch; the def part's exclusion (2) (direct speech after a quotative frame) makes the subject-bearing siblings clause conjuncts, w83 drops them, and the remaining subjectless pair loses the series' D4 +1 (score 4 -> 3, below the silent threshold). Fix [ours]: keep the +1 only where exclusion (2) alone removed the series and FW-WT-PAIR declines the pair. A wider first version reached Jacob 5:63 and Alma 37:33 read-aloud and was narrowed."
         ]
+      },
+      "SPEECH_ADVCL_MISFIRES": {
+        "found": "2026-12-06 release-train gate on SEAM_SPEECH_ADVCL (wf_5aaaae09-8b6; 2-evidence/bofm-gates-2026-12-05.md section 13)",
+        "verses": "Jacob 4:13, Alma 36:7, Alma 36:26, Alma 36:30, 3 Ne 27:27 (held at v5)",
+        "status": "CLOSED 2026-12-06: fix shipped (readers-bofm eae14be); the held verses (Jacob 4:13, Alma 36:7, 36:30, 3 Ne 27:27) build as v5 at 2da63f9 and their holds lifted in readers-bofm ce4b30d (v5-unchanged, verified 0 v5 lines by atu-method)",
+        "notes": []
+      },
+      "M119_SITE_REASON_JOIN": {
+        "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
+        "verses": "2 Ne 9:27, 9:33, 9:34, 13:9, 13:11, Alma 1:18, Alma 5:31, Moroni 8:21 (held at v5)",
+        "status": "CLOSED 2026-12-06: fix shipped (readers-bofm eae14be); the held verses (2 Ne 9:27, 9:33, 9:34, 13:9, 13:11, Alma 1:18, 5:31, Moroni 8:21) build as v5 at 2da63f9 and their holds lifted in readers-bofm ce4b30d (v5-unchanged, verified 0 v5 lines by atu-method)",
+        "notes": []
       }
     }
   },
@@ -1240,6 +1241,13 @@
         "commit": "readers-bofm 2da63f9",
         "v5": "exactly Mosiah 26:17 ('And blessed art thou / because thou hast established ...'); M119_SITE_HELD dropped",
         "live": "MATCH on sw v427",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "HOLD-LIFT batch 1",
+        "commit": "readers-bofm ce4b30d",
+        "v5": "unchanged (verified: 0 v5 lines; switch-gate-held -12, hold_lift.py added)",
+        "live": "no page change",
         "date": "2026-12-06"
       }
     ]
