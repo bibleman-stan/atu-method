@@ -733,6 +733,16 @@
         "found": "2026-12-06 gates A, B, combined (bofm-gates-2026-12-05.md section 5)",
         "verses": "clause conjunct joined: Helaman 11:21, 3 Ne 20:35, Ether 2:22, Moroni 7:36, Ether 13:11, Alma 22:6; gapped conjoin with two remnants joined: 2 Ne 17:8, Mosiah 21:9, Alma 1:20, Alma 41:5, Alma 14:22; series of three joined unlike: Mosiah 15:22, Alma 31:37, 3 Ne 19:2, 3 Ne 19:27; m107 pair joined: 1 Ne 8:22 ('come forth' not bare); short pair or pseudo-coordination split: Jacob 5:70, Mosiah 1:18, Mosiah 24:7, Helaman 9:6; lone fragment lines: Mosiah 10:13, Alma 48:15, 3 Ne 8:1; W141 reaching a w86 participle seam: Mosiah 23:14",
         "status": "owed (readers-bofm): each shape is one class; fix by class, then re-gate the held verses (bofm-gate-2026-12-06-release.json hold_at_default)."
+      },
+      "INPUT_BREAK_BARS_UNCALIBRATED": {
+        "found": "2026-12-06 input-break guard audit (4-process/records/audit-input-break-guard-2026-12-06.md)",
+        "verses": "1,076 published input breaks where an engine bar fires (readers-bofm f349c7f scan; a read of 42 found none truly barred by the bar cited); speech-frame bar misfires on direct quotes among them",
+        "status": "owed (readers-bofm): no bar is a guard trigger until calibrated at input breaks; one tag per canon bar (FW-BAR-NP, FW-BAR-CORREL, FW-BAR-COMP, FW-TEST-FWD), each with must-find and must-not; published lines kept meanwhile (m41)."
+      },
+      "INPUT_BREAK_GUARD": {
+        "found": "2026-12-06 input-break guard audit",
+        "verses": "SUBJ must-finds Ether 2:9, Ether 2:12, 3 Ne 1:7, 2 Ne 24:18; TRAIL review fixtures Ether 2:7, Ether 2:13",
+        "status": "owed (readers-bofm): revise the design note per the audit record (V2 and V3 as the prototype measured them, OUTER_REVIEW restore, release base, switch-gate-held); then build SUBJ behind SEAM_INPUT_GUARD=SUBJ, reach + two-lens gate. TRAIL_BARE waits on w53's slot test; TRAIL_DEP out pending atu-nlp-wiki on w130 scope."
       }
     }
   },
