@@ -580,7 +580,10 @@
         "found": "atu-method question to the wiki: does w123 (a) cover every trailing adjunct phrase after a clause's far edge? Alma 50:39 published joined, engine breaks on the S-a far edge of the infinitival clause plus S-h (score 3).",
         "verses": "Alma 50:39 'appointed to fill the judgment-seat, / in the stead of his father' (must stay joined); 1 Ne 3:24 (w126); must-not: ANCHORS_SPLIT incl. Mosiah 18:10",
         "status": "ruled: atu-nlp-wiki w130 (delegated, audited e8dfe0b), carried into FW-KEEP-SCOPE and FW-SEAM-SH (a FW-SEAM-SA retype was reverted at the wiki's word: w130 joins the seam, it does not retype it; the S-a typing, the forced split past the bound and excluded-motivation ranks are unchanged). Owed (readers-bofm): below the outer bound, no break before a trailing adjunct phrase that predicates nothing on length or seam typing alone, an S-a far edge of an embedded non-finite clause included; excluded where D4, D5, FW-MOT-REF, S-f or S-c (w53, w118) fires on its own; past the outer bound the forced split may take it. Reach report through the two-lens gate.",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-05 must-find from the SEAM_LINEEND_LONE gate (wf_f3360869-b50): Moroni 1:3. With the switch on, 'whithersoever I can' joins (right), but the engine breaks before 'for the safety of mine own life' (a trailing adjunct, line about 13 words). Both gate lenses accepted it; atomicity typed it S-h. atu-method overruled on {FW-KEEP-SCOPE} and held the verse. The lens prompt now names w130."
+        ]
       },
       "PARSE_FOLD_1NE_ENGINE_MISREADS": {
         "found": "atu-method two-lens gate 2026-12-05 on readers-bofm 526e5f8 (1 Nephi parse-overlay line diff): over-merge lens 136 removed breaks - 92 right, 24 wrong, 20 in doubt; atomicity lens 181 added breaks - 128 right, 24 wrong, 29 in doubt. Nearly every wrong line is a correct UD correction read by an engine rule keyed to the old labels. Mechanisms are the lenses' inference: MAPPED, NOT TRACED - readers-bofm traces each before building.",
