@@ -184,6 +184,10 @@
     "m144": {
       "status": "owed",
       "tracker": "readers-bofm pins 1 Ne 10:4 (Stan's line) and publishes; atu-method live-checks; the engine's FW-MOT-REF a/an test is replaced by introduction-then-mention in the batch"
+    },
+    "m145": {
+      "status": "owed",
+      "tracker": "readers-bofm pins 1 Ne 8:30 and 9:5 (Stan's lines) and publishes; atu-method live-checks; atu-nlp-wiki on FW-WT-PAIR (2)'s 6-word bound with 8:30 as anchor"
     }
   }
 }

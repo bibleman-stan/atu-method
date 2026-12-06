@@ -879,7 +879,9 @@
         "found": "2026-12-06 atu-method, sizing Stan's 1 Ne 8:18 flag: published v5 splits bare went/came forth + and V pairs that FW-WT-PAIR (1) joins 'at any size'; readers-bofm probe (shipped flags + PSEUDO_COORD, bom-reader-private reviews/forth-pairs-2026-12-06/)",
         "verses": "misses (_closed_bare False): Alma 14:25 (trailing advcl 'saying' after V2 counted as V1's own), Alma 50:7 (pre-dependent 'yea'), Alma 44:8 (fronted 'when' advcl), Hel 5:17 ('did' before V2); input breaks never re-judged: Mosiah 23:27, Alma 14:5, Mosiah 7:12, Alma 63:5",
         "status": "owed (readers-bofm, switch in the batch + two-lens gate): atu-method ruled the bareness walk reads only V1's phrase between V1 and the coordinator, per FW-WT-PAIR's 'nothing of its own follows it' - a dependent placed after V2 and pre-dependents of V1 are not V1's own; 'did' before V2 stays a block (canon: 'nothing between'), its amendment is sent to atu-nlp-wiki; input breaks at a closed-list bare pair are re-judged (input-guard tag), every changed verse gated",
-        "notes": []
+        "notes": [
+          "2026-12-06: 1 Ne 8:30 withdrawn as a must-join (7-word second member); pinned m145."
+        ]
       },
       "STAN_FLAGS_20261206_1NE_8_10": {
         "found": "2026-12-06 Stan's reading flags, 1 Ne 8-10 (readers-bofm f9a8d221 17:32-17:45, verified; and to atu-method directly)",
@@ -887,7 +889,8 @@
         "status": "owed: 8:30 -> PSEUDO_PAIR_BARENESS_WALK must-join; 8:35 -> SEAM_A34_TAG (a34, now in FW-QUOTE); 9:5 -> SEAM_W130 must-join (w123 (a)); 10:4 -> frame join (w54) pending readers-bofm's probe; 10:5 -> FW-BAR-NP probe + class sweep; 9:1 -> pin m143; at atu-nlp-wiki for Stan: 8:18 (come/go + goal, w171 with periphrastic did), 8:25 / 8:26 (as if, as it were, stand + place), 9:6 (closing Amen: FW-ADDRESS vs m37 (e)); all held at v5 until built and gated or ruled",
         "notes": [
           "2026-12-06 probes: 10:4 the engine fires FW-MOT-REF on the indefinite 'a prophet' (retired a/an test, w75) -> pin m144 + engine class; 10:5 is an input break (IN = OUT) -> input-guard tag for FW-BAR-NP's inside-a-noun-phrase cut, swept by parse; Amen census: 42 lone lines, all 'Amen.', no lone O/behold/wo.",
-          "2026-12-06 m141 ET parse c0c8555 ready (571 verses, 646 structural rows; C1-C10 pass, inert); 20 adoption candidates, gate first (two lenses, A3 flags shown), then Stan verse by verse; sequenced after the batch release."
+          "2026-12-06 m141 ET parse c0c8555 ready (571 verses, 646 structural rows; C1-C10 pass, inert); 20 adoption candidates, gate first (two lenses, A3 flags shown), then Stan verse by verse; sequenced after the batch release.",
+          "2026-12-06 CORRECTION: 8:30 is not a canon join - its second member is 7 words, past FW-WT-PAIR (2)'s 6 (atu-method miscounted 6); pinned m145 with 9:5; 8:30 removed from PAIR_WALK's must-join list. Alma 8:29 'Repent ye, / for' stays barred by FW-RBAR-FLOOR's own example, not by M119 R4. SEAM_MOTREF and SEAM_GUARD_NP dropped from the batch (MOTREF needs a canon anchor from atu-nlp-wiki)."
         ]
       },
       "ENGINE_BAR_ON_RULED_BREAK": {
