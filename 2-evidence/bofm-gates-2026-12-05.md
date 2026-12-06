@@ -364,3 +364,25 @@ All eight agents (4 packets × 2 lenses) rejected both decoys. Each lens also ha
 Several builds also fail the canon on their own. In 1 Ne 22:14 and 2 Ne 10:10, for example, a subject is left alone at a line's end (m105).
 
 These bars shape the engine's output everywhere, not only on held verses. New Lane B class ENGINE_BAR_MISFIRES (calibrate each bar on the refuted verses as must-not and the confirmed ones as must-find).
+
+## 24. Lane B SEAM_ASIDE_STRANDED gated (readers-bofm 03274fe, wf_e7f52dfe-e3d); barred-cut release live; Alma 11:25 (2026-12-06)
+
+Both lenses rejected decoys X and Y. Basis: FW-SEAM-SF, "an aside never leaves at the end of a line … a verb whose required complement lies past the aside".
+
+- **Release (ACCEPT from both):**
+  - Five verses change on the site: Alma 26:1, Alma 36:22, Alma 36:29, Hel 13:12, Hel 13:19.
+  - 2 Ne 10:24 already builds as v5, so its hold lifts.
+- **Keep published (REJECT from both):**
+  - **Alma 49:20 misfire.** *to smite* is an optional infinitive, since *they were prepared* closes on its own, not a required complement. It must go on switch-gate-held before the switch ships. Class ASIDE_STRANDED_OPTIONAL_INF.
+  - **1 Ne 18:25.**
+    - The 68-syllable line is wrong. The published break before *that there were beasts* is open: *find* (discover) takes a long content clause, and FW-BAR-COMP lets a long one "release at its *that* or *whether* without going to review" (1 Ne 4:17 "weighed, not barred").
+    - The engine's OUTER_ATU test fails that seam, which contradicts the canon. Class OUTER_ATU_CONTENT_RELEASE.
+    - This bears on the m140 gate in progress: an engine "no open seam" claim can be wrong at a content clause's *that*.
+  - **Jacob 2:32.** The barred *suffer, / saith the Lord of Hosts* is right to join (*suffer* = permit, a clausal object outside the speech release). But the candidate also removes *unto me / against the men of my people*, which is not barred. m140 lets only the barred cut join; "a published break still open stays", and one that is not open but not barred keeps its layout under m41. The over-merge lens noted that m140's two conditions would be redundant if "not open" already meant "barred". That supports section 20.
+  - **Mosiah 17:18.** *ye shall suffer, as I suffer, / the pains of death by fire* still parts the verb from its object after the aside. Class ASIDE_RESUMED_OBJ. Alma 36:22's residual break of this shape is already in v5.
+  - **Mosiah 14:3** also needs GAP_FLOOR_PRED_SERIES (*a man of sorrows*).
+- **Lens answer on the content-clause reading** (both lenses agree): barring the break BEFORE the aside is right. The break at *that* stays a weighed join-default site, and every other clausal object stays fully barred.
+
+**Barred-cut re-gate release (readers-bofm 4361f89): live MATCH on sw v429** for 2 Ne 16:1, Jacob 4:4, Mosiah 25:4, Alma 23:3, 39:9, 51:30, 58:22, Hel 3:16, 14:20 and Ether 14:21.
+
+**Alma 11:25 is not released** (v5 unchanged, live MATCH). Its DASH_HELD hold also acts in the engine, so lifting it adds a break after *unto thee--* that the lenses never saw. atu-method does not add a per-hold exemption: that is a new integration shape and needs the §7.3 audit. The lifted layout goes to the next hold-lift packet.

@@ -983,19 +983,46 @@
           "2026-12-06 batch 1 lifted 12 (ce4b30d); hold-lift-1 gate (Jacob 4:12, Mosiah 14:3) running, wf_d48bb05f-a8b. Mosiah 14:3's build does NOT remove 'we hid / as it were'; it only joins 'a man of sorrows' to line 1.",
           "2026-12-06 hold-lift gate 1 (section 21): Jacob 4:12 released; Mosiah 14:3 kept (build's series join rejected), its barred 'hid / as it were' break -> ASIDE_STRANDED_VERB.",
           "2026-12-06 section 22: 113 undecided-only verses stay published (review, m41); gating 92 barred-cut (wf_75743ef0-b33), then 96 m140-grammar + 6 open-seam.",
-          "2026-12-06 section 23: barred-cut 92 gated - 11 released, 81 kept; next m140-grammar 96 + open-seam 6."
+          "2026-12-06 section 23: barred-cut 92 gated - 11 released, 81 kept; next m140-grammar 96 + open-seam 6.",
+          "2026-12-06 section 24: barred-cut release 4361f89 live MATCH v429 (10); Alma 11:25 lifted layout (dash split after 'unto thee--') to the next hold-lift packet; 2 Ne 10:24 lifts with SEAM_ASIDE_STRANDED."
         ]
       },
       "ASIDE_STRANDED_VERB": {
         "found": "2026-12-06 atu-nlp-wiki flag; hold-lift gate 1 (section 21), both lenses",
         "verses": "Mosiah 14:3 ('and we hid / as it were our faces from him', live; held at v5)",
-        "status": "owed: Lane B (m147): the engine keeps an input break that leaves a verb at line end with its required object past an aside (FW-SEAM-SF: 'an aside never leaves at the end of a line ... a verb whose required complement lies past the aside'; FW-BAR-COMP). Must-find Mosiah 14:3 joins 'and we hid as it were our faces from him;' with v5's series lines kept; must-not: an aside after a verb whose complement is complete before it. Reach report expected (other input breaks of this shape).",
-        "notes": []
+        "status": "gated (section 24): SEAM_ASIDE_STRANDED releases Alma 26:1, 36:22, 36:29, Hel 13:12, 13:19 and lifts 2 Ne 10:24; ships after Alma 49:20 goes on switch-gate-held; closes when Mosiah 14:3 publishes (needs GAP_FLOOR_PRED_SERIES too)",
+        "notes": [
+          "2026-12-06 CORRECTION to gate section 21 (readers-bofm probe): Mosiah 14:3's 'hid / as it were' is NOT an input break; v4-assembled has the line whole and the ENGINE adds it (S-a rank 3; the parse makes 'as it were' an advcl of 'hid')."
+        ]
       },
       "ENGINE_BAR_MISFIRES": {
         "found": "2026-12-06 re-gate barred-cut set (gate section 23, wf_75743ef0-b33)",
         "verses": "60 of 92 held verses where both lenses refuted the engine's bar on the published break; per-verse list in private regate-rerun-2026-12-06/2da63f9/gate-barred-cut-verdicts.tsv (OM_bar_ok / AT_bar_ok both False)",
         "status": "owed: Lane B (m147), one bar family per branch: RBAR-LONE / address (16 refuted: fires when the address shares its line), speech-frame bar (7: postposed tags are FW-QUOTE, not FW-PERFORMATIVE), complement-cut bar (7), defining-relative bar on clause-final relatives (5: w87 (b) seam, not a bar), others 1-2 each. Must-not: the refuted verses keep their published breaks; must-find: the 21 confirmed bars still fire. Reach report per family, since these bars shape non-held output too.",
+        "notes": []
+      },
+      "GAP_FLOOR_PRED_SERIES": {
+        "found": "2026-12-06 readers-bofm probe of Mosiah 14:3 (gate section 21's series join)",
+        "verses": "Mosiah 14:3 ('a man of sorrows' joined to line 1)",
+        "status": "owed: Lane B (m147): SEAM_GAP_FLOOR's gap_single_remnant vetoes the seam before 'a man of sorrows' because the parse hangs 'man' on 'despised' as conj, reading a gapped-clause remnant where it is a predicative series member under the shared 'is' (FW-MOT-D4 (ii), w48 / w84). Must-find: 14:3's series lines as v5; Mosiah 14:3 releases only with ASIDE_STRANDED_VERB as well.",
+        "notes": []
+      },
+      "ASIDE_STRANDED_OPTIONAL_INF": {
+        "found": "2026-12-06 ASIDE_STRANDED gate (section 24)",
+        "verses": "Alma 49:20 ('Thus they were prepared, / ... to smite')",
+        "status": "owed: Lane B: SEAM_ASIDE_STRANDED treats an optional infinitive after a verb that closes on its own as a required complement; FW-SEAM-SF covers only a 'required complement'. Must-not Alma 49:20.",
+        "notes": []
+      },
+      "OUTER_ATU_CONTENT_RELEASE": {
+        "found": "2026-12-06 ASIDE_STRANDED gate (section 24)",
+        "verses": "1 Ne 18:25 ('...wilderness, / that there were beasts ...'); likely more in the m140 set",
+        "status": "owed: Lane B: the OUTER_ATU / outer_open test fails a past-bound seam before a long content clause's 'that'/'whether', though FW-BAR-COMP lets 'a long one ... release at its *that* or *whether* without going to review' (w121 (b), w124 (a)). Must-find: 1 Ne 18:25's that-seam counts as open past the bound.",
+        "notes": []
+      },
+      "ASIDE_RESUMED_OBJ": {
+        "found": "2026-12-06 ASIDE_STRANDED gate (section 24)",
+        "verses": "Mosiah 17:18 ('ye shall suffer, as I suffer, / the pains of death by fire'); Alma 36:22 ('even as our father Lehi saw, / God sitting', in v5)",
+        "status": "owed: Lane B: a break after an aside that parts the resumed verb from its object (FW-SEAM-SF: the resumed piece is tested with the piece before as one clause; FW-BAR-COMP covers its object).",
         "notes": []
       }
     }
@@ -1277,6 +1304,13 @@
         "commit": "readers-bofm fe44669",
         "v5": "unchanged; 140 build = v5, 114 hold rows lifted",
         "live": "no page change",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "HOLD-LIFT barred-cut release",
+        "commit": "readers-bofm 4361f89",
+        "v5": "exactly 10 (section 23 less Alma 11:25)",
+        "live": "MATCH on sw v429",
         "date": "2026-12-06"
       }
     ]
