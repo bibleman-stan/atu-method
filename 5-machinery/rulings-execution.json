@@ -88,8 +88,8 @@
       "evidence": "readers-bofm 84e45c5 (final-pins.json)"
     },
     "m121": {
-      "status": "done",
-      "evidence": "readers-bofm 20adc96"
+      "status": "owed",
+      "tracker": "CORRECTED 2026-12-06 (was 'done', readers-bofm 20adc96): the engine code landed, but Mosiah 26:17 never split live. v5 has joined it since 387b213; readers-bofm fed9cef added M119_SITE_HELD = {'mosiah 26:17'} as 'Stan's a19 line (m92)', against m121's 'no per-verse exception'; live-checked joined on sw v426. Mosiah 2:26 is also joined live (UD-fold held). Owed: drop the hold, publish 26:17 split before 'because' (pin track, m147 (2)), and 2:26 split before 'for' when its UD-fold hold lifts; atu-method live-checks."
     },
     "m122": {
       "status": "owed",

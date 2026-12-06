@@ -1156,7 +1156,6 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_M119_SITE",
       "SEAM_W135"
     ],
     "landed": [
@@ -1212,6 +1211,13 @@
         "commit": "readers-bofm f44db7e",
         "v5": "unchanged (verified by atu-method: the commit touches only edition-flags.json; 0 v5 diff lines)",
         "live": "no page change, so no live check owed",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_M119_SITE",
+        "commit": "readers-bofm 7807344",
+        "v5": "exactly 7 of the 8 gated (section 17); Ether 13:11's gated lines already equal v5 (its hold lifted)",
+        "live": "MATCH on sw v426: 1 Ne 8:4, 2 Ne 24:29, Jacob 5:75, Alma 45:16, 3 Ne 27:22, 28:3, 28:7 changed; Ether 13:11 and the 8 held (2 Ne 9:27, 9:33, 9:34, 13:9, 13:11, Alma 1:18, 5:31, Moroni 8:21) as published; Mosiah 26:17 joined, which m121 does not allow (rulings-execution m121 corrected to owed)",
         "date": "2026-12-06"
       }
     ]
