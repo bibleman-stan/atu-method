@@ -557,7 +557,10 @@
         "found": "atu-nlp-wiki w118, delegated, audited 8dad93d; canon FW-SEAM-SC carried by atu-method",
         "verses": "Mormon 3:18 (join); not reached: 1 Ne 20:17 (3rd person)",
         "status": "owed (readers-bofm): a nonrestrictive appositive directly after a 1st/2nd-person personal pronoun joins it as a join-default weighed by length at the licensed S-c seam (FW-MOT-SCSF); a longer appositive with its own clause may release; vocatives stay under FW-ADDRESS. Build, calibrate in-script, reach report to atu-method.",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-06: folds into W143_APPOSITIVE_JOIN_REACH (w143 (b): w118 is one case of the appositive join); build them as one switch."
+        ]
       },
       "W119_LIKEN_UNTO": {
         "found": "atu-nlp-wiki w119, delegated, audited 8dad93d; canon FW-BAR-COMP graded-verb list carried by atu-method",
@@ -812,8 +815,11 @@
       "W143_APPOSITIVE_JOIN_REACH": {
         "found": "2026-12-06 w143 (b) ruled, GATED on a reach report (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method))",
         "verses": "Ether 2:8 'should serve him, the true and only God,'; 1 Ne 7:6 'their father, Ishmael,'; 1 Ne 2:5, 7:21, 17:55",
-        "status": "owed (readers-bofm, read-only reach first; nothing built): a nonrestrictive appositive NP with no clause of its own joins its host below the outer bound, weighed by length. Not D5 (yea/even/namely) or vocatives; an appositive with its own relative stays releasable (w114 (a)); w118 folds in. Report every changed line with Skousen beside it; atu-method then carries FW-SEAM-SC's apposition licence and w118.",
-        "state": "owed"
+        "status": "owed (readers-bofm, build + two-lens gate): reach done 2026-12-06 (56 published breaks in 54 verses would join; Skousen 33 toward, 10 away, 13 wrapped). Canon carried in FW-SEAM-SC 2026-12-06 (w118 is one case of it). Build one switch for the appositive join with W118 folded in, calibrate in-script (must-join Ether 2:8, 1 Ne 7:6, Mormon 3:18; must-not: a yea/even/namely line, a vocative, an appositive with its own relative), then atu-method gates every changed line, the 10 Skousen-away rows read first. Whether w143 also amends w53 is open with the wiki.",
+        "state": "owed",
+        "notes": [
+          "2026-12-06: FW-SEAM-SC carries w143 (b) after the reach report; the wiki's row expected 'hundreds of verses', the reach found 56 breaks. Relayed to atu-nlp-wiki."
+        ]
       },
       "CORREL_SO_ADV_MISS": {
         "found": "2026-12-06 readers-bofm speech-frame reach (forced splits at a degree-result 'that')",
