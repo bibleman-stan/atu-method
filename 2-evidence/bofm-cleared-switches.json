@@ -568,7 +568,10 @@
         "found": "atu-nlp-wiki w119, delegated, audited 8dad93d; canon FW-BAR-COMP graded-verb list carried by atu-method",
         "verses": "1 Ne 22:8 'it is likened / unto' (join); Jacob 5:3 address between",
         "status": "owed (readers-bofm): add liken (active and passive; unto, like unto) to the graded prepositional-complement verbs; an address between stays under FW-ADDRESS. Reach report.",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-06: atu-nlp-wiki w164 (d0db5e2, audit pending) found 3 Ne 14:26 'shall be likened / unto a foolish man' unbarred in the published text. SEAM_W119 is built (readers-bofm 53a2569, default off), lemma-based, so the passive should be caught; never reached or gated. Owed: reach report, must-finds 3 Ne 14:26 (passive) + 1 Ne 22:8, then the two-lens gate."
+        ]
       },
       "W120_POSTPONED_APPOSITIVE_CLAUSE": {
         "found": "atu-nlp-wiki w120, delegated, audited 544bf7f; canon FW-BAR-REL carried by atu-method",
@@ -765,7 +768,8 @@
           "2026-12-06 settled (atu-nlp-wiki e8f5fd5, audited; carried into FW-WT-PAIR): a first verb is bare when nothing of its own follows it but a particle or adverb (m108 V2 as ruled). The shipped V1/V2 test is right. Owed (readers-bofm): retire SEAM_PAIR_BARE; re-gate 1 Ne 8:22 'did come forth, and commence' (published split under my 2026-12-05 gate B reject, which applied the over-strict canon sentence; under m108 as ruled it joins). Alma 8:32, 17:34, 19:5 join; 3 Ne 19:31 stays split. 'arise' on PAIR_CLOSED is beyond the canon until w151 is ruled; no ruled join depends on it (V2's four arose joins pass the 6-word rule).",
           "2026-12-06 w150 (a) and w151 (a) ruled (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method)); carried into FW-WT-PAIR. The held chain switch may go live as a weight: inside a chain of 3+ verbs a pseudo pair is one member (1 Ne 1:11, 1 Ne 17:7, 3 Ne 27:2, Alma 7:15, Jacob 5:7, 5:70, Mosiah 1:18; lines change in six). 'arise' on PAIR_CLOSED now stands (the canon list gains it). Gate the chain switch's line changes (two lenses) before it ships.",
           "2026-12-06 section 9: 1 Ne 8:22, Alma 14:20 (pseudo pair inside a chain, w150 (a)) and 2 Ne 15:20 released. Still held from this gate, each with a sound part that can ship alone: Mosiah 9:2 (reason-clause and gapped-conjoin breaks sound; 'returned, / those of us that were spared, to the land' not), Alma 44:15 ('came forth and threw down' sound; the trailing when-clause joined and 'that were struck with fear' stranded, not), 3 Ne 13:25 (the final gapped split sound; 'ye are they / whom I have chosen' and 'body, / what ye shall put on' not). Default-build lines past the outer bound in Mosiah 3:5 (38 words), Alma 58:17 (38 words; atomicity's seam: 'in that same place / where we had first pitched'), Alma 41:4: readers-bofm to say whether these are review-tier output, which should not be packeted as a layout.",
-          "2026-12-06 live check (atu-method, livecheck.py vs bomreader.com after readers-bofm c25a3c8): all 13 changed verses MATCH v5 - 1 Ne 16:17, 17:41; 2 Ne 8:16; Mosiah 4:24 (pin), 23:24; Alma 13:13, 14:8, 14:28, 52:36; Hel 3:33 (pin), 7:5; 3 Ne 9:14; Ether 2:17 (the page renders '--' as an em dash; normalized before comparing)."
+          "2026-12-06 live check (atu-method, livecheck.py vs bomreader.com after readers-bofm c25a3c8): all 13 changed verses MATCH v5 - 1 Ne 16:17, 17:41; 2 Ne 8:16; Mosiah 4:24 (pin), 23:24; Alma 13:13, 14:8, 14:28, 52:36; Hel 3:33 (pin), 7:5; 3 Ne 9:14; Ether 2:17 (the page renders '--' as an em dash; normalized before comparing).",
+          "2026-12-06: the 33-verse G6 release (gate section 9) raised validate_polysyndetic_verb_chain_ud by 8, all w150 (a) pseudo-pair joins (1 Ne 1:11, 17:7; 3 Ne 1:11, 27:2; Alma 3:23, 14:20, 31:14; Mosiah 22:3). atu-method: validator lag (last touched 7041a6d 2026-11-30, cites §1 SJ1, no w150). Owed (readers-bofm): teach it FW-WT-PAIR (1) / w150 (a), must-not 1 Ne 1:11, must-find Alma 30:20; re-baseline only with Stan's OK."
         ]
       },
       "INPUT_BREAK_BARS_UNCALIBRATED": {
@@ -858,6 +862,11 @@
         "notes": [
           "2026-12-06 atu-nlp-wiki 700721a: w157 audited; recommendation changed (a) -> (b): S-c and a join weight below the bound, w134 (a) unqualified past it (Quirk §17.74 p.1308: apposition of non-NP units 'exceptional'; Carlson-2001 p.14 ex. (79) leaves a repudiatory pair unsegmented). Hel 3:33 stays Stan's pin. Awaits Stan; build nothing."
         ]
+      },
+      "PARSE_DOUBT_IN_THE_LEAST": {
+        "state": "owed",
+        "status": "owed (readers-bofm, lever 2 trace): 3 Ne 5:1 'who did doubt / in the least the words of all the holy prophets' (atu-nlp-wiki w164 batch). v0-cache reads 'in the least the words' as one PP (words obl of doubt, least nmod of words); the right reading is 'in the least' an adverbial idiom on doubt and 'the words' its obj, so FW-BAR-COMP's object bar bars the published break. Grep the corpus for 'in the least' + NP before calling it one verse; repair class, then reach + gate.",
+        "found": "2026-12-06"
       }
     }
   },
