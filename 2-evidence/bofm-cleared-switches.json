@@ -1452,6 +1452,13 @@
         "v5": "1 Ne 19:24, Alma 34:39, Ether 2:11, Moroni 10:18 (section 28); the other ACCEPTs keep ud-fold holds (2 Ne 24:31 and Mosiah 18:30 lost their edition-flags / switch-gate holds); oral rejects Mosiah 2:9, Alma 22:8, 43:16, 56:29, Hel 13:29 switch-gate held; part 2 (SEAM_BAR_ADDRESS_FIX2) building with section 28's must-nots",
         "live": "MATCH on sw v434",
         "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_BAR_COMP_FIX",
+        "commit": "readers-bofm 3bee941 (merge 4df421a)",
+        "v5": "unchanged (verified: no v5-published or books/ diff from 96a1ce3); 1 Ne 7:11, Mosiah 19:22 to the next hold-lift gate",
+        "live": "unchanged, sw v434",
+        "date": "2026-12-06"
       }
     ]
   }
