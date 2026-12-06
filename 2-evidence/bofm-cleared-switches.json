@@ -595,6 +595,12 @@
         "verses": "Omni 1:2 'from falling / into the hands of' (w112 (e) reach run) must not break; the fall-into-the-hands family (Skousen 0 of 19 breaks: fall 6, falling 7, fallen 5, fell 1)",
         "status": "owed (readers-bofm): (1) below the outer bound no new bar - w122 (a)'s trailing-phrase join (W130's build) keeps it joined; (2) past the bound a heavy join weight on fall ... into the hands of, any form of fall (a weight, w65); (3) Omni 1:2 past the bound: the forced split takes the S-a before 'to preserve', know / that stays barred, else review (w112 (e)). Reach report through the two-lens gate.",
         "state": "owed"
+      },
+      "W124_THOUGHT_VERB_CONTENT": {
+        "found": "atu-nlp-wiki w124 (a), Stan 2026-12-05 'w124 - a' (verified in the wiki transcript ae6672c8, origin human; row at 00b771d); carried into FW-BAR-COMP",
+        "verses": "1 Ne 4:17 'And again, I knew / that the Lord had delivered Laban into my hands' (no longer barred; weighed)",
+        "status": "owed (readers-bofm): extend W121_INDIRECT_SPEECH_WEIGHED's join-default from speech frames to thought and knowledge verbs (think, believe, know and the like) taking a content clause (that / whether / if): short joins, long may release at its that or whether. Infinitival complements (hope to, expect to, wish to) stay barred. Build after W121's; reach report through the two-lens gate before anything ships.",
+        "state": "owed"
       }
     }
   },
