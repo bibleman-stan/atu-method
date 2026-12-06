@@ -418,6 +418,44 @@
    "reason": "atu-method second pass: the g4 adjudicator, ruling the planted decoy at this token (obl, rejected), found the current obj wrong too: 'thus ended the ninetieth year' - the year ended; 'year' is the inverted subject of intransitive 'ended'. Every other 'ended ... the Nth year' token in the book is nsubj after the audit (39 of 39; Alma 3:25 'ended in the fifth year' is a true obl); decoy rulings never reach collect.py, so this one is added here",
    "ud_quote": "nsubj: A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause.",
    "base": "decoy site"
+  },
+  {
+   "case": "alma 37:12",
+   "sent": 0,
+   "id": 2,
+   "form": "it",
+   "head": 4,
+   "deprel": "expl",
+   "upos": "PRON",
+   "old": {
+    "head": 4,
+    "deprel": "nsubj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass 2026-12-05, from readers-bofm's W108 part 1 reach (49f55ca): the anticipatory 'it' of 'it may suffice if I only say': the if-clause is what suffices (w108's extraposed if-clause; Alma 37:12 is its must-change); head unchanged (the predicate)",
+   "ud_quote": "expl: \"The main predicate of the clause (the verb or predicate adjective or noun) is the governor. In English, this is the case for some uses of it and there: the existential there, and it when used in extraposition constructions.\" (universaldependencies.org/u/dep/expl.html)",
+   "base": "folded"
+  },
+  {
+   "case": "moroni 7:9",
+   "sent": 0,
+   "id": 5,
+   "form": "it",
+   "head": 6,
+   "deprel": "expl",
+   "upos": "PRON",
+   "old": {
+    "head": 6,
+    "deprel": "nsubj:pass",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass 2026-12-05, from readers-bofm's W108 part 1 reach (49f55ca): the anticipatory 'it' of 'is it counted evil unto a man, if he shall pray': what is counted evil is praying without real intent, the postposed if-clause; head unchanged (the predicate)",
+   "ud_quote": "expl: \"The main predicate of the clause (the verb or predicate adjective or noun) is the governor. In English, this is the case for some uses of it and there: the existential there, and it when used in extraposition constructions.\" (universaldependencies.org/u/dep/expl.html)",
+   "base": "folded"
   }
  ]
 }
