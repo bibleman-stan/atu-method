@@ -304,3 +304,14 @@ The 1,494 held, unpinned verses, sorted by what each needs:
 - Other: 8 past-bound lines that already equal v5 (lift), and 4 past-bound lines with an open seam and no barred break (published kept).
 
 The packets were cut at 7807344, before W135. They are to be re-cut at current main before gating. Jacob 4:12, for one, leaves m140, because W135 opens *as to attain*; it goes to the hold-lift set.
+
+## 21. Hold-lift gate 1: Jacob 4:12, Mosiah 14:3 (wf_d48bb05f-a8b, 2026-12-06)
+
+Both lenses rejected decoys X and Y.
+
+- **Jacob 4:12: release** (ACCEPT from both lenses). The build removes the published *and attain / to a perfect knowledge of him*, which FW-BAR-COMP bars: *attain to* is on w164 (a)'s carried list, with this verse as its anchor. The joined line is 22 syllables. The over-merge lens noted that both layouts keep the two infinitive members (*speak of …* / *and attain to …*) on one line, and m107 might take a break there. That is a possible missing break and not a bar, so it is noted only.
+- **Mosiah 14:3: keep published** (REJECT from both lenses).
+  - The build joins *a man of sorrows* to line 1. In the parse that is a member of the predicative series *despised and rejected of men* / *a man of sorrows* / *acquainted with grief* under *is*. The series stays broken before *and acquainted*, so the join makes the two-plus-one split that FW-MOT-D4 (ii) / w48 / w84 weigh against.
+  - **Both lenses confirm that *and we hid / as it were our faces from him* is barred in both layouts.** *our faces* is the object of *hid*, so the line breaks FW-SEAM-SF: "an aside never leaves at the end of a line … a verb whose required complement lies past the aside". It breaks FW-BAR-COMP too.
+  - The barred break is live, and the engine keeps it, as an input break it never re-judges.
+  - New Lane B class ASIDE_STRANDED_VERB. Must-find: Mosiah 14:3 joins *hid as it were our faces*, keeping v5's series lines. Must-not: an aside after a verb whose complement is complete before it.

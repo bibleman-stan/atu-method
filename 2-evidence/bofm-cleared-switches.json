@@ -980,8 +980,15 @@
         "notes": [
           "2026-12-06 Jacob 4:12: after W135 the engine splits before 'as to attain' (v5 has it) and no longer cuts 'attain / to', so both lines are below the bound and m140 does not reach it; the published barred cut is still live (v427), so it moves from the m140 track to the hold-lift gate. Mosiah 2:26 added (m121, UD-fold held).",
           "2026-12-06 triage of 1,494 held (gate section 20): lift 131 + 8 (build = v5); keep published 442 (within bound, v5 break open, m41) + 4; review, layout kept 582 + 21; gate 313 (155 barred-cut + 151 m140 grammar-barred + 7 open-seam), re-cut at current main, in workflow batches.",
-          "2026-12-06 batch 1 lifted 12 (ce4b30d); hold-lift-1 gate (Jacob 4:12, Mosiah 14:3) running, wf_d48bb05f-a8b. Mosiah 14:3's build does NOT remove 'we hid / as it were'; it only joins 'a man of sorrows' to line 1."
+          "2026-12-06 batch 1 lifted 12 (ce4b30d); hold-lift-1 gate (Jacob 4:12, Mosiah 14:3) running, wf_d48bb05f-a8b. Mosiah 14:3's build does NOT remove 'we hid / as it were'; it only joins 'a man of sorrows' to line 1.",
+          "2026-12-06 hold-lift gate 1 (section 21): Jacob 4:12 released; Mosiah 14:3 kept (build's series join rejected), its barred 'hid / as it were' break -> ASIDE_STRANDED_VERB."
         ]
+      },
+      "ASIDE_STRANDED_VERB": {
+        "found": "2026-12-06 atu-nlp-wiki flag; hold-lift gate 1 (section 21), both lenses",
+        "verses": "Mosiah 14:3 ('and we hid / as it were our faces from him', live; held at v5)",
+        "status": "owed: Lane B (m147): the engine keeps an input break that leaves a verb at line end with its required object past an aside (FW-SEAM-SF: 'an aside never leaves at the end of a line ... a verb whose required complement lies past the aside'; FW-BAR-COMP). Must-find Mosiah 14:3 joins 'and we hid as it were our faces from him;' with v5's series lines kept; must-not: an aside after a verb whose complement is complete before it. Reach report expected (other input breaks of this shape).",
+        "notes": []
       }
     }
   },
