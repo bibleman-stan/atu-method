@@ -546,6 +546,12 @@
         "verses": "1 Ne 22:8 'it is likened / unto' (join); Jacob 5:3 address between",
         "status": "owed (readers-bofm): add liken (active and passive; unto, like unto) to the graded prepositional-complement verbs; an address between stays under FW-ADDRESS. Reach report.",
         "state": "owed"
+      },
+      "W120_POSTPONED_APPOSITIVE_CLAUSE": {
+        "found": "atu-nlp-wiki w120, delegated, audited 544bf7f; canon FW-BAR-REL carried by atu-method",
+        "verses": "Ether 13:20 'came to Ether, / that he should go' (break; Stan, NTN, Skousen all break; engine returns undecided)",
+        "status": "owed (readers-bofm): the break before a noun's appositive clause postponed past the predicate is a licensed S-a seam, no defining lean, any head noun; a21's purpose join must not reach a postponed appositive that ... should clause. Not reached: a nominalized-verb head with the clause adjacent. Build, calibrate in-script (must-find Ether 13:20 first seam), reach report; provisional until the parse fold.",
+        "state": "owed"
       }
     }
   },
