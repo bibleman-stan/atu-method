@@ -966,6 +966,24 @@
         "verses": "2 Ne 12:5 (held at v5)",
         "status": "owed: Lane B (m147): FW-WT-PAIR (1)'s bareness walk treats 'come ye' as bare; a postposed subject is neither particle nor adverb (m108 V2), and a hortative 'let us' between 'and' and V2 is not 'nothing between'. Must-find 2 Ne 12:5 unchanged; must-not the 7 released.",
         "notes": []
+      },
+      "M119_SITE_REASON_JOIN": {
+        "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
+        "verses": "2 Ne 9:27, 9:33, 9:34, 13:9, 13:11, Alma 1:18, Alma 5:31, Moroni 8:21 (held at v5)",
+        "status": "owed: Lane B (m147): SEAM_M119_SITE removes m119 reason breaks (often after a verbless 'Wo unto X,'); FW-ACT lets no weight join at a clause seam, and no ratified join-default reaches a trailing reason clause. Moroni 8:21 also cuts a noun-series member. Must-find: the 8 keep their published breaks; must-not: the 8 released (1 Ne 8:4, 2 Ne 24:29, Jacob 5:75, Alma 45:16, 3 Ne 27:22, 28:3, 28:7, Ether 13:11).",
+        "notes": []
+      },
+      "W135_BELOW_BOUND": {
+        "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
+        "verses": "1 Ne 18:18, Mosiah 1:18, Alma 31:26, Alma 51:5, Alma 51:17 (held at v5); Alma 10:14 split lenses (held)",
+        "status": "owed: Lane B (m147): SEAM_W135 opens the seam before a trailing purpose infinitive below the 35-syllable bound; w135 (c) opens it only past the bound, and w135 (a) is a heavier keep weight toward the join. Alma 31:26 also adds an unlisted break before 'and cried, saying'. Must-find: the five keep published lines; must-not: Alma 17:8, 17:12, 30:19, 43:47, 3 Ne 1:22, 6:26.",
+        "notes": []
+      },
+      "W135_NOT_PURPOSE": {
+        "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
+        "verses": "Jacob 4:5 (postponed subject after 'it was accounted'), Jacob 4:12 ('attain / to a perfect knowledge', to + NP, w164 (a) bar), Alma 51:5 ('a manner to overthrow', FW-BAR-REL)",
+        "status": "owed: Lane B (m147): the purpose detector reads to + NP, a postponed-subject infinitive and a noun-defining infinitive as purpose. Note: Jacob 4:12's published lines carry the break w164 (a) bars at its own anchor (asked of readers-bofm).",
+        "notes": []
       }
     }
   },

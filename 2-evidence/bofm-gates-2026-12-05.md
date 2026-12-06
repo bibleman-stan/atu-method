@@ -220,3 +220,30 @@ Engine classes (Lane B): W156_BREAK_BELOW_BOUND (the switch adds *that*-breaks b
 ## 16. SEAM_W146_PAIRFIX cleared as v5-unchanged (Lane B class W146_SILENT_PAIR_OVERJOIN, 2026-12-06)
 
 readers-bofm branch w146-silent 1cd5fe6 touches only `seam_sim.py` (verified by diffing the branch against its merge base with main). Its packet's read-aloud section has 0 verses; the silent band (measurement only, never published) restores the published break at 2 Ne 6:6, 2 Ne 20:13, 2 Ne 31:11 and Mosiah 20:13. Cleared on the same footing as train items 1-2 (no published line changes, so there are no lines to gate). Classification, stated so it is not mistaken for canon: the fix is an engine-interaction weight marked [ours] (w65). The series' D4 +1 survives only where FW-WT-PAIR declines the remaining pair and exclusion (2) (direct speech after a quotative frame) is the only thing that removed the series. It adds no seam, bar or lean to the framework. Release condition: packet_release_check must show v5 changed in 0 verses. It ships after a train slot opens (cap 3). Once it is on, every later gate's reach is measured against it.
+
+## 17. Release train items 8-9: SEAM_M119_SITE and SEAM_W135 (wf_fd865091-720, 2026-12-06)
+
+Lenses read readers-bofm's private packets (read-aloud only, with verses marked held or in the review tier left out), plus decoys X and Y. All four agents rejected both decoys. Release needs ACCEPT from both lenses.
+
+**SEAM_M119_SITE** (m119, m121, m124: a trailing finite reason clause is an ordinary clause seam, taken by default):
+- **Release (8):** 1 Ne 8:4 (Stan's flag: *I fear exceedingly because of you; / for behold, methought*), 2 Ne 24:29, Jacob 5:75, Alma 45:16, 3 Ne 27:22, 3 Ne 28:3, 3 Ne 28:7, Ether 13:11. Each adds the reason break m119 takes.
+- **Keep published (8), both lenses REJECT:** 2 Ne 9:27, 2 Ne 9:33, 2 Ne 9:34, 2 Ne 13:9, 2 Ne 13:11, Alma 1:18, Alma 5:31, Moroni 8:21.
+  - The switch REMOVES an m119 reason break (*Wo unto the liar, / for he shall be thrust down*, and the like). FW-ACT: "No weight, `[ours]` weight or counterforce joins at a clause seam." No ratified join-default reaches a trailing reason clause, and FW-RBAR-FLOOR does not apply (each side has 3 or more words).
+  - Moroni 8:21 also cuts *and an endless torment* from its noun series.
+  - Whether a verbless *Wo unto X* closes is a question m119 does not rule. The lens sent it to review, not to a join.
+
+**SEAM_W135** (w135 (a): a heavier keep weight for a same-subject purpose infinitive; w135 (c): past the outer bound, the seam before a trailing purpose infinitive is open):
+- **Release (6):** Alma 17:8 (lines equal to published), Alma 17:12, Alma 30:19, Alma 43:47, 3 Ne 1:22, 3 Ne 6:26.
+- **Keep published (8):**
+  - Below the bound (w135 (c) opens nothing there, and w135 (a) leans toward the join), both lenses REJECT: 1 Ne 18:18 (28 syllables), Mosiah 1:18 (20), Alma 31:26 (33; it also adds an unlisted break before *and cried, saying*), Alma 51:5 (26; *a manner to overthrow* defines the noun, FW-BAR-REL), Alma 51:17 (29).
+  - Not a purpose infinitive:
+    - Jacob 4:5 (DOUBT / REJECT): *it was accounted unto Abraham … to be obedient* is a postponed subject (FW-BAR-COMP), and the candidate also removes an unlisted break.
+    - Jacob 4:12 (REJECT both): *attain / to a perfect knowledge* is *to* + NP. The switch adds a break that w164 (a) bars at its own anchor verse, although the published lines already carry it.
+  - Split lenses: Alma 10:14 (over-merge REJECT at 34 syllables, within the bound; atomicity ACCEPT). Kept under m41.
+
+Engine classes (Lane B):
+- M119_SITE_REASON_JOIN (must-find: the 8 held verses keep their reason breaks; must-not: the 8 released).
+- W135_BELOW_BOUND (the switch opens the purpose-infinitive seam below the bound).
+- W135_NOT_PURPOSE (*to* + NP, a postponed subject, or an infinitive defining a noun is read as purpose).
+
+Open question for readers-bofm: why do the published lines of Jacob 4:12, the anchor of w164 (a)'s *attain to* bar, still break there after W164 shipped?
