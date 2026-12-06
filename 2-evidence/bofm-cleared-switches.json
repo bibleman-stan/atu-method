@@ -1377,7 +1377,6 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "W124 v3 release of 7 (readers-bofm e541879; gate section 30)",
       "PIN AMEND 1 Ne 7:1 non-Stan lines 0-1 (m148; gate section 31)",
       "FRAME_JOIN v2 (gate section 31 fixes) -> full waves"
     ],
@@ -1582,6 +1581,21 @@
         "v5": "1 Ne 11:11 only (verified: 01-1_nephi 6 lines changed; books/1nephi.html)",
         "live": "sw v439 - 11:10, 11:11, 11:12 MATCH",
         "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_W124 + SEAM_W121_CLAUSELEN (v3, release of 7)",
+        "commit": "readers-bofm 51024a1 (merge e541879)",
+        "v5": "1 Ne 17:23, 17:29, 17:34, Jacob 4:7, Alma 17:35, 26:17, Hel 8:19 (packet_release_check: changed 7, released 7, 0 mismatches); 11 switch-gate-held",
+        "live": "sw v440 - all 7 MATCH; held Alma 33:22, 55:1, Hel 16:4, 3 Ne 1:16, 19:28 MATCH published",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "rule_17_ud checker + baseline 45 -> 32",
+        "commit": "readers-bofm 9a51bcd, 3182290",
+        "v5": "unchanged (validator only)",
+        "live": "-",
+        "date": "2026-12-06",
+        "note": "Stan's OK verified in readers-bofm f9a8d221 23:10:20Z: 'Yes, lower to 32 (Recommended)'"
       }
     ]
   }
