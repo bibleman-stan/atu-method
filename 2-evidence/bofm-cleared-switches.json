@@ -918,7 +918,8 @@
           "2026-12-06 1 Ne 10:5 past the bound (atu-nlp-wiki ask): 'And he also spake concerning the prophets, / how great a number had testified ...' - line 1 is 36 syllables; the how-clause is the indirect (exclamative) content of 'spake', with 'the prophets' anticipated (atu-method's reading). FW-BAR-COMP's indirect-speech join-default lets 'a long one ... release at its *that* or *whether*' (Ether 13:20); treating 'how' alike is atu-method's analysis. Parts: 11 syllables / 25 (33 with 'or this Redeemer of the world'), both predicating, so the seam is open under w134 (a) and 10:5 falls under w175 (1), below the bound.",
           "2026-12-06 1 Ne 10:17 pinned by readers-bofm b14e71d (sw v421) under m147 (2); Stan's words verified in readers-bofm f9a8d221 19:00:32 ('and the Son of God was the Messiah + who should come'). Does not cross the canon once W87B_SHORT_DESCRIBING_REL ships (a 3-word describing relative on a name, joined below the bound); W87B produces the same line, so the pin drops then.",
           "2026-12-06 Stan flags 1 Ne 10:17 'see, and hear, / and know' (readers-bofm f9a8d221 22:37Z, verified) and picks 'Break before which' (22:38Z, verified). Walked (default #8): the trio on one line is the canon's own layout (FW-MOT-D4 / w84 'Alike'; anchor 1 Ne 2:10); the break before 'which' is a w47 describing relative on a name. Ledger note, not a crossing. Pin amendment ships directly. The cause was a pin-track gap: the earlier 10:17 pin copied a two-plus-one split from v5. Ruled m148: non-Stan lines stay as published and their engine differences go to the gate as pin-adjacent items.",
-          "2026-12-06 Stan flags 1 Ne 11:7 (22:44Z, 22:45Z, verified); walked (default #8): 'sign, / that' is a nonrestrictive appositive that-clause opening S-c (FW-BAR-REL w93; FW-ACT w96), 'tasted, + thou shalt' the w106 (f) frame join. Ledger note, not a crossing. Pinned with stan_lines [0,1] under m148; its later 'and after ye have witnessed him / ye shall bear record' stays as published (non-Stan) and is a FRAME_JOIN family B must-find."
+          "2026-12-06 Stan flags 1 Ne 11:7 (22:44Z, 22:45Z, verified); walked (default #8): 'sign, / that' is a nonrestrictive appositive that-clause opening S-c (FW-BAR-REL w93; FW-ACT w96), 'tasted, + thou shalt' the w106 (f) frame join. Ledger note, not a crossing. Pinned with stan_lines [0,1] under m148; its later 'and after ye have witnessed him / ye shall bear record' stays as published (non-Stan) and is a FRAME_JOIN family B must-find.",
+          "2026-12-06 Stan flags 1 Ne 11:11 (readers-bofm f9a8d221 22:49Z, verified): 'for I spake unto him + as a man speaketh' and 'and he spake unto me + as a man speaketh with another', 'Still looks like we need some review of splitting at the \"as\"'. Walked (default #8): the break before a finite manner as-clause is S-a; FW-ACT takes it 'unless a ratified join-default or the read-aloud test affirmatively joins it'; no ratified join-default reaches a manner as-clause (w172 covers as if / as though only, pending Stan). Stan's join is the read-aloud route, case by case (FW-CALIB: 'the second as more than a tail of the first'); a subordinate clause, so no two-sentence join. Ledger note, not a crossing. Pinned stan_lines [2,3,4,5] under m148. The class goes to atu-nlp-wiki: widen w172 to the plain manner as-clause, or open a sibling (wiki's call); readers-bofm runs a read-only census of trailing as + finite-clause breaks (manner / comparison / as if) for it."
         ]
       },
       "ENGINE_BAR_ON_RULED_BREAK": {
@@ -1328,7 +1329,8 @@
     "in_flight": [
       "FRAME_JOIN re-cut at 2370a0c (families A w100 (a) / B w106 (f) / C w101 (a)); W124 v3 building",
       "PIN AMEND 1 Ne 10:17 (Stan, m148)",
-      "PIN 1 Ne 11:7 (Stan, m148)"
+      "PIN 1 Ne 11:7 (Stan, m148)",
+      "PIN 1 Ne 11:11 (Stan, m148)"
     ],
     "landed": [
       {
