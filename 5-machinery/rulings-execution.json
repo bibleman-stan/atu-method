@@ -182,8 +182,8 @@
       "tracker": "readers-bofm pins 1 Ne 9:1 (Stan's two lines) and publishes; atu-method live-checks; the speech-frame misfire on 'as he dwelt' goes to the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06"
     },
     "m144": {
-      "status": "done",
-      "tracker": "readers-bofm pins 1 Ne 10:4 (Stan's line) and publishes; atu-method live-checks; the engine's FW-MOT-REF a/an test is replaced by introduction-then-mention in the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06"
+      "status": "owed",
+      "tracker": "readers-bofm pins 1 Ne 10:4 (Stan's line) and publishes; atu-method live-checks; the engine's FW-MOT-REF a/an test is replaced by introduction-then-mention in the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06; AMENDED 2026-12-06 to Stan's three lines - republish and live-check again"
     },
     "m145": {
       "status": "owed",
