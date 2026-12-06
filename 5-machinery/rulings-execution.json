@@ -170,6 +170,10 @@
     "m139": {
       "status": "owed",
       "tracker": "readers-bofm pins Ether 2:8 in final-pins.json (Stan's two lines + the published rest), publishes; atu-method live-checks"
+    },
+    "m142": {
+      "status": "owed",
+      "tracker": "readers-bofm pins Jacob 5:3 (Stan's three lines) and publishes; atu-method live-checks; atu-nlp-wiki rules the interrupting-address class"
     }
   }
 }
