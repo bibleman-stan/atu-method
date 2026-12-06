@@ -35,3 +35,11 @@ Run 1 had a void packet (its over-merge lens answered DOUBT on its decoy) and ra
 
 - A lens accepted a break that a ruled keep-weight forbids, because its prompt listed only the bars. The prompt now names {FW-KEEP-SCOPE}; any gate prompt must carry the keep-weights as well as the bars.
 - A decoy that joins a whole verse can be partly licensed by the canon (2nephi 8:10 removed a barred break as well), so a lens may fairly answer DOUBT. A decoy must be unambiguous; the void rule stood and the packet was re-run.
+
+## 4. Stage B: every verse held after the first UD fold (wf_b4276e6c-a50, then re-checks)
+
+Both lenses on 36 packets (every decoy rejected). Because the atomicity prompt then lacked {FW-KEEP-SCOPE}, every verse both lenses passed was re-checked by the atomicity lens with the amended prompt (wf_9981cd73-133, 17 packets, decoys rejected); it moved 11 out (Mosiah 15:24 and Alma 37:2 on w130 among them) and doubted 32. Five verses missing a lens verdict were re-run (wf_bb9935ba-b85, wf_83e427ac-9ec).
+
+- **Cleared: 711** (1 Ne 4:17, Stan's m132 line, among them). Released only where the lines at readers-bofm HEAD equal the lines judged (`release_match.py`, calibrated on Mosiah 2:24 changed / 1 Ne 1:2 unchanged); anything changed since the gate comes back to be gated.
+- **Held, rejected: 637**, each with the engine class its lens named. **Kept, doubted: 267.** 711 + 637 + 267 = the 1,615 gated.
+- Found on the way: readers-bofm HEAD d8e4007 fails its own calibration (SEAM_LINEEND_LONE's 2 Ne 30:4 must-find still asserts the pre-ship published line); re-anchor before the release build.
