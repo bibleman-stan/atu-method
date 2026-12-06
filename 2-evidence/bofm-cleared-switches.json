@@ -575,7 +575,7 @@
       "W130_TRAILING_ADJUNCT_JOIN": {
         "found": "atu-method question to the wiki: does w123 (a) cover every trailing adjunct phrase after a clause's far edge? Alma 50:39 published joined, engine breaks on the S-a far edge of the infinitival clause plus S-h (score 3).",
         "verses": "Alma 50:39 'appointed to fill the judgment-seat, / in the stead of his father' (must stay joined); 1 Ne 3:24 (w126); must-not: ANCHORS_SPLIT incl. Mosiah 18:10",
-        "status": "ruled: atu-nlp-wiki w130 (delegated, audited e8dfe0b), carried into FW-KEEP-SCOPE, FW-SEAM-SA, FW-SEAM-SH. Owed (readers-bofm): below the outer bound, no break before a trailing adjunct phrase that predicates nothing on length or seam typing alone, an S-a far edge of an embedded non-finite clause included; excluded where D4, D5, FW-MOT-REF, S-f or S-c (w53, w118) fires on its own; past the outer bound the forced split may take it. Reach report through the two-lens gate.",
+        "status": "ruled: atu-nlp-wiki w130 (delegated, audited e8dfe0b), carried into FW-KEEP-SCOPE and FW-SEAM-SH (a FW-SEAM-SA retype was reverted at the wiki's word: w130 joins the seam, it does not retype it; the S-a typing, the forced split past the bound and excluded-motivation ranks are unchanged). Owed (readers-bofm): below the outer bound, no break before a trailing adjunct phrase that predicates nothing on length or seam typing alone, an S-a far edge of an embedded non-finite clause included; excluded where D4, D5, FW-MOT-REF, S-f or S-c (w53, w118) fires on its own; past the outer bound the forced split may take it. Reach report through the two-lens gate.",
         "state": "owed"
       }
     }
