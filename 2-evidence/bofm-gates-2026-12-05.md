@@ -159,3 +159,18 @@ Stan, to atu-method: *"my ear says liken unto can't be split"* (w119 confirmed).
 The packet stayed in a local temp folder (not tracked).
 
 **Live check (2026-12-06, after readers-bofm e49b207, sw v415):** 1 Ne 22:8, 3 Ne 14:24, 3 Ne 14:26 and Jacob 5:3 (the m142 pin, all eight lines) each MATCH v5-published on bomreader.com. The modern-view swap fix that followed (0fd5cc8, sw v416) is live too: 1 Ne 8:11 *did go forth and partake* now reads *went forth and partook*.
+
+## 12. Release train item 3: SEAM_W146 on main 3258772 (wf_2f3a3a0e-f06, 2026-12-06)
+
+The first gated item of the m147 train. Six publishable changes (packet: readers-bofm private batch-gate packet for SEAM_W146, 2026-12-06) and two unlabelled decoys, judged by an over-merge lens and an atomicity lens, each quoting the framework verbatim. **Calibration:** both decoys REJECTED by both lenses (Mosiah 12:12 *the blossoms / of a thistle*, a cut inside a noun phrase; 1 Ne 3:29 two independent questions joined on one line).
+
+| Verse | Edition | Change | Over-merge | Atomicity | Result |
+|---|---|---|---|---|---|
+| 1 Ne 3:29 | both | adds *ruler over you, / and this because of your iniquities?* | ACCEPT | ACCEPT | **release**: an appended clause, FW-SEAM-SA's named anchor; closes with *be* restored (w166 (a)); no join-default at S-a. Supersedes section 10's void (it rested on the no-copula reading w166 (a) replaced). |
+| Mosiah 12:12 | read-aloud | adds *except thou repent, / and this because of thine iniquities.* | ACCEPT | ACCEPT | **release**: same class, also a named anchor. |
+| Ether 3:14 | read-aloud | adds *have life, / and that eternally,* | DOUBT | DOUBT | **keep published** (m41): FW-TEST-FWD leaves this line "to the floor and join rules", and FW-RBAR-FLOOR ("a one- or two-word clause side") does not say whether the coordinator counts (3 words with *and*, 2 without). To atu-nlp-wiki. |
+| 2 Ne 6:6 | silent | joins *to the Gentiles, and set up my standard to the people;* | REJECT | REJECT | **keep published**: each verb carries an object, so m107 splits; FW-WT-PAIR (2) fails on size. Engine over-join. |
+| 2 Ne 20:13 | silent | joins *the borders of the people, and have robbed their treasures,* | REJECT | REJECT | **keep published**: m107 (two verbs with objects); FW-WT-PAIR (2) fails on size. Engine over-join. |
+| 2 Ne 31:11 | silent | joins *Repent ye, repent ye, and be baptized in the name of my Beloved Son.* | REJECT | REJECT | **keep published**: S-b member past FW-WT-PAIR (2)'s 6 words; no join-default; the break keeps the clause default (FW-ACT, m88). Engine over-join. |
+
+Released: 2 (1 Ne 3:29 in both bands, Mosiah 12:12). W146 ships only with the four kept verses held at v5. Engine class W146_SILENT_PAIR_OVERJOIN (Lane B): the switch joins pair members in the silent band that m107 or FW-WT-PAIR (2) split; must-find (stay split): 2 Ne 6:6, 20:13, 31:11; must-not: the two releases above.
