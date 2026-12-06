@@ -129,6 +129,11 @@ def id_findings(pending: str, log: str) -> list:
         out.append("Pending-Decisions.md has no '(next: **mN**)' counter")
     elif int(nxt.group(1)) <= top:
         out.append(f"next-ID counter m{nxt.group(1)} would reuse an ID (highest used: m{top})")
+    else:
+        # conservation (atu-nlp-wiki a0d99b0, after its lost w162): every issued ID is open or logged
+        have = set(opened) | set(logged)
+        out += [f"m{i} was issued but is neither open nor logged (lost)" for i in range(1, int(nxt.group(1)))
+                if f"m{i}" not in have]
     return out
 
 
@@ -171,8 +176,9 @@ def calibrate() -> bool:
     print(f"  [{'PASS' if ok4 else 'FAIL'}] proposals: orphan and unknown ID flagged; open and ruled IDs pass ({f})")
     good = id_findings("### m3 — open\n(next: **m4**)\n", "| **m1** | x |\n| **m2** | y |\n")
     bad = id_findings("### m2 — open\n### m3 — a\n### m3 — b\n(next: **m3**)\n", "| **m1** | x |\n| **m1** | y |\n| **m2** | z |\n")
-    ok5 = good == [] and len(bad) == 4
-    print(f"  [{'PASS' if ok5 else 'FAIL'}] decision IDs: clean set passes; reuse, double-open, open+logged, stale counter flagged ({bad})")
+    lost = id_findings("### m3 — open\n(next: **m5**)\n", "| **m1** | x |\n| **m2** | y |\n")
+    ok5 = good == [] and len(bad) == 4 and lost == ["m4 was issued but is neither open nor logged (lost)"]
+    print(f"  [{'PASS' if ok5 else 'FAIL'}] decision IDs: clean set passes; reuse, double-open, open+logged, stale counter, lost ID flagged ({bad + lost})")
     c = cite_findings([("2-evidence/bofm-cleared-switches.json", "barred by framework l.80 (clause-final)"),
                        ("Pending-Decisions.md", "the bar at l.75 holds"),
                        ("2-evidence/bofm-cleared-switches.json", "seam_sim.py l.2163 returns a bar"),
@@ -238,7 +244,7 @@ def framework_cites(report: list) -> bool:
 def decision_ids(report: list) -> bool:
     bad = id_findings((REPO / "Pending-Decisions.md").read_text(encoding="utf-8"),
                       (REPO / "Decision-Log.md").read_text(encoding="utf-8"))
-    report.append(f"{'ok  ' if not bad else 'FAIL'} decision IDs: {len(bad)} reuse or counter problem(s)")
+    report.append(f"{'ok  ' if not bad else 'FAIL'} decision IDs: {len(bad)} reuse, counter or lost-ID problem(s)")
     report += [f"     {x}" for x in bad]
     return not bad
 

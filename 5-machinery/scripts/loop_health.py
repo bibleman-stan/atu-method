@@ -393,6 +393,31 @@ def check_rulings_execution() -> list:
     return rulings_execution.check()
 
 
+WIKI = REPO.parent.parent / "work" / "atu-nlp-wiki"
+WIKI_CARRY_FROM = 140   # atu-nlp-wiki a0d99b0 (c): w-rulings from w140 on must be carried here
+
+
+def _uncarried(log_text: str, carried_text: str) -> list:
+    ruled = [int(n) for n in re.findall(r"^\| \*\*w(\d+)\*\* \|", log_text, re.M)]
+    return [f"w{n}" for n in sorted(set(ruled))
+            if n >= WIKI_CARRY_FROM and not re.search(rf"\bw{n}\b", carried_text)]
+
+
+def check_wiki_carry() -> list:
+    """Every atu-nlp-wiki ruling from w140 on is cited in framework.md or the BoFM ledger.
+    Calibrated before reporting: an uncited ruling must be flagged, a cited one must not."""
+    if _uncarried("| **w140** | x |\n| **w141** | y |\n| **w9** | z |\n", "carries w140 (a)") != ["w141"]:
+        return [("FAIL", "wiki-carry check failed its calibration; not reporting")]
+    log = WIKI / "Decision-Log.md"
+    if not log.exists():
+        return [("WARN", f"atu-nlp-wiki Decision-Log.md not found at {log}")]
+    carried = "".join(p.read_text(encoding="utf-8") for p in
+                      (REPO / "1-method" / "framework.md", REPO / "2-evidence" / "bofm-cleared-switches.json"))
+    miss = _uncarried(log.read_text(encoding="utf-8"), carried)
+    return [("WARN", f"wiki rulings not carried (cited nowhere in framework.md or the ledger): {', '.join(miss)}")
+            ] if miss else [("ok", f"every wiki ruling from w{WIKI_CARRY_FROM} on is cited")]
+
+
 def check_queue() -> list:
     q = REPO / "memories" / "operational" / "_deferred_queue.md"
     if not q.exists():
@@ -755,6 +780,7 @@ def main() -> int:
         # rule left out of the batches is "an unacceptable failure in your core duty").
         ("BoFM cleared vs shipped", check_cleared_vs_shipped),
         ("rulings ruled vs carried out", check_rulings_execution),
+        ("atu-nlp-wiki rulings carried into canon", check_wiki_carry),
         ("environment (can the checks below run at all?)", check_environment),
         ("hook wiring (do installed safeguards still fire?)", check_hooks),
         ("dormancy since last check", check_dormancy),
