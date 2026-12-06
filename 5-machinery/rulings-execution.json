@@ -137,7 +137,7 @@
     },
     "m132": {
       "status": "owed",
-      "tracker": "ledger W93_REVIEW_LISTER_NOT_BUILT (m132 note) and W132_FALL_INTO_HANDS; readers-bofm queue: m132 trace of 1 Ne 4:17 (Skousen's two lines) and 4:36 report"
+      "tracker": "engine done (readers-bofm 361837c: shipped rules build Skousen's two lines at 1 Ne 4:17 on both parses); the verse ships when the Stage B held-verse gate (workflow 2026-12-05) clears it - a ruled Stan line governs if a lens objects (m92)"
     },
     "m134": {
       "status": "owed",

@@ -665,6 +665,13 @@
         "route": "parse audit (two lenses + adjudicator), Mosiah 2:24 first; after CONJ_CLAUSE ships.",
         "owner": "atu-method (parse audit)",
         "status": "owed"
+      },
+      "VALIDATOR_READS_STALE_PARSE": {
+        "found": "2026-12-05, readers-bofm 2a4d3ce (regenerating v0-cache-conllu): line_mapping.py reads data/parses/llm-direct unless BOFM_CONLLU_DIR is set - readers-bofm's a26 repoint, owed and tracked nowhere until now",
+        "defect": "a validator checks lines against a superseded parse, not the live folded one (settled tactical: the live parse is v0-cache; the export v0-cache-conllu is now regenerated from it, 302,627 tokens, 22,264 changed in 5,223 verses)",
+        "fix": "point line_mapping.py's default at v0-cache-conllu (or the loader view); re-baseline with the change listed; calibrate that it reads the folded labels (a must-find token from the second pass, e.g. 3 Ne 19:2 'it' expl)",
+        "owner": "readers-bofm",
+        "status": "owed"
       }
     }
   },
