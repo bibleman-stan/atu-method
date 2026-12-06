@@ -952,6 +952,18 @@
         "verses": "Alma 46:21 (published); class sweep owed: a line that is only a coordinator + a conjunct or reformulation marker",
         "status": "owed, waits on holds: one-verse residual (readers-bofm v5 sweep: exactly Alma 46:21). The engine's own layout already joins 'or, in other words, if they should transgress ...' (FW-RBAR-LONE's principle), but the verse is switch-gate held, ud-fold held and in engine review, and publish restores held verses from v5, so an override cannot reach the page. No new route through holds for one verse (a gated-lines file would be a new integration shape: section 7.3 audit first, default #6). It publishes when its holds lift, gated then. Revisit a gated-lines route only if such residuals pile up.",
         "notes": []
+      },
+      "W156_BREAK_BELOW_BOUND": {
+        "found": "2026-12-06 train gate section 15 (wf_df458185-191)",
+        "verses": "Hel 1:10, 3 Ne 7:18, Ether 14:27, 3 Ne 10:2 (held at v5)",
+        "status": "owed: Lane B (m147): SEAM_W156 adds a break before the result clause's 'that' inside lines of 21-27 syllables, against w156 (b)'s below-bound join default (FW-BAR-CORREL); at 3 Ne 10:2 it breaks before a trailing reason phrase (w123 (a), w130). Must-find: those four unchanged; must-not: Alma 51:13 and Hel 6:17's released joins.",
+        "notes": []
+      },
+      "PAIR_WALK_POSTPOSED_SUBJ": {
+        "found": "2026-12-06 train gate section 15",
+        "verses": "2 Ne 12:5 (held at v5)",
+        "status": "owed: Lane B (m147): FW-WT-PAIR (1)'s bareness walk treats 'come ye' as bare; a postposed subject is neither particle nor adverb (m108 V2), and a hortative 'let us' between 'and' and V2 is not 'nothing between'. Must-find 2 Ne 12:5 unchanged; must-not the 7 released.",
+        "notes": []
       }
     }
   },

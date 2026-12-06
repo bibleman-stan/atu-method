@@ -199,3 +199,20 @@ Released: W164 7, SPEECH_ADVCL 4. SPEECH_ADVCL ships with Jacob 4:13, Alma 36:7,
 Lenses read readers-bofm's private W87B packet (the six "would publish" read-aloud verses) and two decoys; both lenses rejected both decoys. Over-merge: ACCEPT 2 Ne 8:15, 2 Ne 28:4, Jacob 7:9, Hel 9:27; DOUBT Alma 31:6, Ether 4:12 (joined lines past 13 words, where the pull rises). **Atomicity: REJECT all six, on the switch itself.** FW-ACT keeps the clause default for "a break before a describing or released relative clause with its own finite verb" (anchor Alma 10:19 *well did Mosiah say, / who was our last king*): taken unless a ratified join-default or the read-aloud test joins it. FW-GAUGE: "Theory still decides which seams and bars exist and which way each leans. Skousen sets only how strongly a weight pulls", and a curve "never supplies" a motivation. W87B's −2 lean toward the join reverses w87 (b)'s direction ("A relative w47 classes as describing leans toward a break"), so it is a new join-default, which needs a ruling, not a calibration. Nothing released; the switch stays default-off.
 
 **atu-method's error, recorded:** atu-method opened W87B_SHORT_DESCRIBING_REL as "a calibration under w87 (b), not a new rule" on Skousen's 25-of-29 joins, without reading FW-GAUGE and FW-ACT. The class goes to atu-nlp-wiki as a join-default question for Stan; 1 Ne 10:11 and 10:17 stay pins (m92).
+
+## 15. Release train items 7-8: SEAM_W156 and SEAM_PAIR_WALK (wf_df458185-191, 2026-12-06)
+
+Lenses read readers-bofm's private packets (read-aloud, verses held or in the review tier excluded) and two decoys; all four agents rejected both decoys. PAIR_WALK's lenses were told w171 (come/go + goal) is unruled.
+
+**SEAM_W156** (w156 (b): *so / such … that* is a weight; below the bound the result clause joins its degree word by default):
+
+| Verse | Over-merge | Atomicity | Result |
+|---|---|---|---|
+| Alma 51:13 | ACCEPT | ACCEPT | **release**: removes *so wroth / with the chief judge* (FW-BAR-ADJCOMP) and joins the result clause, about 33 syllables |
+| Hel 6:17 | ACCEPT | ACCEPT | **release**: FW-BAR-CORREL's own anchor |
+| Hel 1:10, 3 Ne 7:18, Ether 14:27 | REJECT | REJECT | **keep published**: the build ADDS a break before *that* inside lines of 21-27 syllables, against w156 (b)'s below-bound join default |
+| 3 Ne 10:2 | REJECT | REJECT | **keep published**: the added break falls before a trailing reason phrase (w123 (a), w130 keep it joined) |
+
+**SEAM_PAIR_WALK** (FW-WT-PAIR (1), m108 V2's bareness walk): **release 7**, both lenses ACCEPT: Mosiah 7:12, Mosiah 23:27, Alma 14:25, Alma 17:36, Alma 49:13, Hel 13:4, 3 Ne 19:15. **Keep 2 Ne 12:5** (REJECT both): *come ye / and let us walk* — the postposed subject *ye* is neither particle nor adverb, so *come* is not bare (m108 V2), and the hortative *let us* stands between *and* and the second verb; rule (2) fails on size.
+
+Engine classes (Lane B): W156_BREAK_BELOW_BOUND (the switch adds *that*-breaks below the bound; must-find: Hel 1:10, 3 Ne 7:18, Ether 14:27, 3 Ne 10:2 unchanged); PAIR_WALK_POSTPOSED_SUBJ (a postposed subject makes the first verb non-bare; must-find 2 Ne 12:5 unchanged).
