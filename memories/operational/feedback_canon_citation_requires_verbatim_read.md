@@ -22,3 +22,13 @@ In one session atu-method sent readers-bofm three canon claims it had not read t
 **Why:** a ruling relayed to readers-bofm is what it builds from, so a recalled bar becomes engine code. The verbatim-read rule was worded for code edits and let message rulings through.
 
 **How to apply:** every bar, line number or verse reference named in a message to a peer is quoted or grepped from canon or the source in the same turn. "Barred" requires naming the framework line, read this turn. If it can't be found, say "possible issue, unverified", never "barred".
+
+## Extension 2026-12-06: "what kind of change is this" is a canon claim too
+
+In one session atu-method classified fixes from data, without reading the rule that says what data may decide:
+- W87B: Skousen joins 25 of 29 short describing relatives, so atu-method called the engine fix "a calibration under w87 (b), not a new rule" and sent readers-bofm to build it. FW-GAUGE says a curve sets only how strongly a weight pulls, never "which way each leans", and FW-ACT keeps the clause default before a describing relative. It was a new join-default that needed Stan. The gate's atomicity lens caught it after the build.
+- The same day: 1 Ne 10:9 called "a one-off engine miss" from published lines, without asking what fired; 10:11's relative called unruled when w87 (b) governs it.
+
+**Why:** the classification (calibration / new rule / one-off / unruled) decides whether Stan is asked at all, so a wrong one skips the ruling step silently.
+
+**How to apply:** before calling a fix a calibration, a one-off, or unruled, grep the framework for the rule that governs that kind of fix (FW-GAUGE for anything Skousen-sized; FW-ACT for clause defaults; the class's own FW line) and quote it in the message. A count that points one way is evidence for a ruling, not a ruling.
