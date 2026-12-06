@@ -38,3 +38,7 @@ The count alone cannot distinguish these, and guessing would be worse than waiti
 Prior withdrawals predating this file, recorded here as pointers rather than backdated entries:
 
 - **2026-08-08 — `4-process/records/master-proposal-rebuild.md`, WITHDRAWN.** Eight false claims, listed in a table in the document itself: it measured HTML renderers and called them rule code, proposed porting that the canon records as already tried and failed, scored a component absent when 62 YAML specs implement it, and counted 92 HTML files where there are 1,045. Withdrawn in place rather than deleted, so the reasoning stays inspectable. Superseded by [[4-process/records/master-proposal-v3.md]].
+
+## 2026-12-05 — "the FW-BAR-CLEFT detector keys on acl:relcl and must accept advcl:relcl"
+
+Written into the PARSE_IT_CLEFT ledger note and `ud-english-it-cleft-analysis.md` (commit 4bf7760) from memory of an earlier summary, without reading the code. Read before relaying it: `readers-bofm/5-machinery/scripts/seam_sim.py:2239` tests `"relcl" in deprel`, so advcl:relcl already matches. Corrected in both files the same day, before it reached readers-bofm. Same class as the m137 entries (an artifact claim made from recall); caught by reading before the peer message, not by the hook, which covers only negative canon claims.

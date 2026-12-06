@@ -96,4 +96,4 @@ For the correction class, the safe, well-grounded core is to relabel the cleft c
 
 ## Consequence for the engine
 
-readers-bofm's FW-BAR-CLEFT detector (seam_sim.py, the relative-clause path) looks for an acl:relcl whose governor has 'it' plus a cop. Under this analysis the cleft clause is advcl:relcl on the focus head, so the detector must accept advcl:relcl as well, or it will never fire on a correctly parsed cleft (Mormon 4:4, Alma 32:12).
+readers-bofm's FW-BAR-CLEFT check (`readers-bofm/5-machinery/scripts/seam_sim.py` line 2239, read 2026-12-05) tests `"relcl" in deprel`, then an *it* (nsubj or expl) and a cop on the governor. advcl:relcl on a focus head carrying expl *it* and cop therefore already satisfies it: no detector change is needed. (Corrected the same day: the first version of this section said the check keyed on acl:relcl alone, written without reading the code.) What the fold does need is a re-run of seam_sim's SEAM_W108 calibration (line 7215: W108 must not reach Mormon 4:4), because the cleft-signature guard at line 3386 was written for the old parse.
