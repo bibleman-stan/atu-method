@@ -391,7 +391,8 @@
         "status": "readers-bofm: reach report first - every published split (1) or (2) joins and every line (3) leaves over 20 words, Skousen layout and Stan lines marked; read by atu-method before any flag. Detector counts only once scored on the m109 gold. 2026-12-04 reach (readers-bofm w98-reach-2026-12-04.md, report only): 288 published breaks at a fronted circumstance under w98 (1)/(2); 180 would join (88 past 20 words); Skousen breaks at 162 of the 180 and 269 of 288; no Stan line at any (w98's own anchor 1 Ne 4:20 is among the would-joins). atu-method: NO FLAG. (i) l.105 / l.186: the detector counts only once scored on the m109 gold (>=0.90 precision) plus a two-reader BoFM check - owed first; rule (1) \"wholly given\" is too wide (any earlier verb lemma; 1 Ne 10:10, 13:26 at 39 words) - tighten to the whole content given. (ii) Skousen at 90% against the joins, w85 (Skousen gauges each weight's length curve) against w98 (3)'s no ceiling: sent to the wiki to weigh before any build; a change to w98 is Stan's. 2026-12-04: filed for Stan as w106 (atu-nlp-wiki efe5820): (a) keep, (b) a join weight falling with length on Skousen's curve (w85), (c) a new event (own verb) is a focus of its own and takes its line (Chafe-1994 p.109; carry ours), (d) (c) then (b); wiki recommends (c), measured. Correction (atu-method): a word ceiling WAS put to Stan in w98 and refused (\"an arbitrary criterion that violates our core mission to reveal ATUs\"); what was never before him is Skousen's 90%. readers-bofm: given / new-event column with Skousen rates per group (report only). w100, w101, w103 wait on w106. w106 column (readers-bofm ff8e36a, tightened rule (1): 144 would-joins): given 21, Skousen breaks 16 (76%); new event 114, breaks 104 (91%); phrase 9, breaks 7 (78%). The given / new split barely moves Skousen: option (c) alone leaves him breaking three in four of the remaining joins. w106 updated (atu-nlp-wiki 21c3783): table added; Skousen breaks even the given 12-word 1 Ne 11:24, so neither content nor length fits him; option (e) added (undo the clause-frame join, back to S-a's default, Skousen's practice); wiki keeps (c) as the grounded option, (e) the consistent one if Skousen's practice outweighs Stan's 1 Ne 4:20 question. Order changed 2026-12-04: the m109 precision work waits on w106 (option (e) would undo the clause join it scores); w104 reach goes first. AMENDED 2026-12-05 by atu-nlp-wiki w106 (f) and w100 (a), both audited 6691c34 (Stan 'w106 - f', 'w100 - a', verified in the wiki transcript; framework FW-MOT-D3, FW-KEEP-JD, FW-KEEP-CEIL, FW-SIZE-OUTER): build every fronted temporal clause joining its main clause below the outer bound, given or new - w98 (1)'s wholly-given limit and (3)'s content release are withdrawn, so no release detector is owed; w98 (2) covers 'And it shall come to pass' as it covers 'And it came to pass', and the a73 future-form flag (SEAM_FRAME_FUTURE) goes on; below the bound the frame join is not released by length; past it, review with layout kept until w103 is carried. Reach report through the two-lens gate; must-finds 1 Ne 4:20, Alma 1:2; report the change against the 2026-12-04 reach (288 / 180).",
         "state": "owed",
         "notes": [
-          "2026-12-06 Stan flags (readers-bofm session, verified in its JSONL 20:01Z and 22:28Z): 1 Ne 8:7 'And it came to pass that as I followed him / I beheld myself ...' ('another broken FAC + complement that are an ATU') and 1 Ne 10:3 'and after they should be brought back out of captivity + they should possess again ...'. atu-method default-#8 walkthrough: both are the canon join-default (w106 (f); w100 (a)), below the bound. Pinned (m92, m147 (2)); both are must-finds for SEAM_FRAME_JOIN. Observation for the class gate: 10:3's long opening frame vs w103 (d)."
+          "2026-12-06 Stan flags (readers-bofm session, verified in its JSONL 20:01Z and 22:28Z): 1 Ne 8:7 'And it came to pass that as I followed him / I beheld myself ...' ('another broken FAC + complement that are an ATU') and 1 Ne 10:3 'and after they should be brought back out of captivity + they should possess again ...'. atu-method default-#8 walkthrough: both are the canon join-default (w106 (f); w100 (a)), below the bound. Pinned (m92, m147 (2)); both are must-finds for SEAM_FRAME_JOIN. Observation for the class gate: 10:3's long opening frame vs w103 (d).",
+          "2026-12-06 SEAM_FRAME_JOIN (built, never gated): oral reach 932 verses, 1073 breaks removed (published away 1005; Skousen away 887 - the canon's anticipated Skousen divergence, step 4). Plan sent: re-cut at current main split by basis (w100 (a) / w106 (f) / w101 (a)), pinned/held excluded; stratified sample gate (~20 per family, 6 agents) first, then waves of <=10 agents; release only both-ACCEPT."
         ]
       },
       "M122_MEASURED_AFTER_INNER_SPLIT": {
@@ -1318,7 +1319,7 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "OC2 fd8fc06 (v5-unchanged)",
+      "PINS 1 Ne 8:7, 10:3 (Stan)",
       "ADDRESS_FIX2 a39c616 (v5-unchanged)"
     ],
     "landed": [
@@ -1479,6 +1480,13 @@
         "commit": "readers-bofm be2f10a (merge fa66087)",
         "v5": "16 (section 29 less 2 Ne 31:4 held for the wiki and Alma 5:47 review-held); 22 held incl. 3 Ne 28:6 (moved from m140-released); rule_17_ud baseline 44 -> 45 approved by Stan in the readers-bofm session (dialog answer 2026-12-06T22:21Z 'Yes, raise and ship', verified in its JSONL)",
         "live": "MATCH on sw v435 (16 released; 2 Ne 31:4, Alma 5:47, 3 Ne 28:6 unchanged)",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_OUTER_CONTENT2",
+        "commit": "readers-bofm 136fdfe",
+        "v5": "unchanged (verified: no v5-published or books diff from be2f10a)",
+        "live": "unchanged, sw v435",
         "date": "2026-12-06"
       }
     ]
