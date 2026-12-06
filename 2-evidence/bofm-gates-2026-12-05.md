@@ -315,3 +315,31 @@ Both lenses rejected decoys X and Y.
   - **Both lenses confirm that *and we hid / as it were our faces from him* is barred in both layouts.** *our faces* is the object of *hid*, so the line breaks FW-SEAM-SF: "an aside never leaves at the end of a line … a verb whose required complement lies past the aside". It breaks FW-BAR-COMP too.
   - The barred break is live, and the engine keeps it, as an input break it never re-judges.
   - New Lane B class ASIDE_STRANDED_VERB. Must-find: Mosiah 14:3 joins *hid as it were our faces*, keeping v5's series lines. Must-not: an aside after a verb whose complement is complete before it.
+
+## 22. Re-gate packets at 2da63f9: undecided-only verses kept published; barred-cut gate launched (2026-12-06)
+
+readers-bofm re-cut the 309 held verses at 2da63f9 (private reviews/regate-rerun-2026-12-06/2da63f9/): barred-cut 158, m140-grammar 144, m140-openseam 7.
+
+**Verses whose only bar on the published break is an engine "[undecided]" verdict leave the gate (113: 64 barred-cut, 48 m140-grammar, 1 open-seam).** atu-method read every undecided reason in records.jsonl. They come in eight kinds:
+- a relative or participle that w47's cues cannot class;
+- a participle clause after its verb (w60, review);
+- a postmodifier shared across a pair;
+- a *that*-clause on a noun;
+- an infinitive after a noun;
+- a *when* / *where* relative.
+
+The canon sends each of these to review (FW-REL-W47: "Cases the cues leave open → v3/v4"). §2.1 adds: "While any case waits for v3/v4 … the published edition keeps its current lines … nothing is changed automatically in either direction (m41)." An undecided verdict is therefore not a bar that m140 or a barred-cut release can act on.
+
+The filter is calibrated: its counts equal the cutter's bar_kinds.txt (64 / 48 / 1).
+
+Also left out: Jacob 4:12 (released, section 21) and Mosiah 14:3 (gated, section 21).
+
+To gate:
+- 92 barred-cut verses (wf_75743ef0-b33).
+- 96 m140-grammar verses and 6 open-seam verses. The 6 have only outer_open on the published break, so they are FW-SIZE-OUTER splits at an open seam. They are gated, not assumed, and m41 decides any doubt.
+
+The first launch of this gate (wf_053d5d9f-dc8) was stopped before any lens reported. Its verse list had been typed by hand and was wrong. The relaunch takes its lists from the cutter's records.
+
+Landed:
+- Jacob 4:12 (readers-bofm 9d67736; v5 changed in exactly that verse; live MATCH sw v428).
+- Hold-lift batch 2 (fe44669): 140 verses whose build equals v5, with 114 hold rows lifted and v5 unchanged.

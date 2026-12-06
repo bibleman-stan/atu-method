@@ -981,7 +981,8 @@
           "2026-12-06 Jacob 4:12: after W135 the engine splits before 'as to attain' (v5 has it) and no longer cuts 'attain / to', so both lines are below the bound and m140 does not reach it; the published barred cut is still live (v427), so it moves from the m140 track to the hold-lift gate. Mosiah 2:26 added (m121, UD-fold held).",
           "2026-12-06 triage of 1,494 held (gate section 20): lift 131 + 8 (build = v5); keep published 442 (within bound, v5 break open, m41) + 4; review, layout kept 582 + 21; gate 313 (155 barred-cut + 151 m140 grammar-barred + 7 open-seam), re-cut at current main, in workflow batches.",
           "2026-12-06 batch 1 lifted 12 (ce4b30d); hold-lift-1 gate (Jacob 4:12, Mosiah 14:3) running, wf_d48bb05f-a8b. Mosiah 14:3's build does NOT remove 'we hid / as it were'; it only joins 'a man of sorrows' to line 1.",
-          "2026-12-06 hold-lift gate 1 (section 21): Jacob 4:12 released; Mosiah 14:3 kept (build's series join rejected), its barred 'hid / as it were' break -> ASIDE_STRANDED_VERB."
+          "2026-12-06 hold-lift gate 1 (section 21): Jacob 4:12 released; Mosiah 14:3 kept (build's series join rejected), its barred 'hid / as it were' break -> ASIDE_STRANDED_VERB.",
+          "2026-12-06 section 22: 113 undecided-only verses stay published (review, m41); gating 92 barred-cut (wf_75743ef0-b33), then 96 m140-grammar + 6 open-seam."
         ]
       },
       "ASIDE_STRANDED_VERB": {
@@ -1254,6 +1255,20 @@
         "switch": "HOLD-LIFT batch 1",
         "commit": "readers-bofm ce4b30d",
         "v5": "unchanged (verified: 0 v5 lines; switch-gate-held -12, hold_lift.py added)",
+        "live": "no page change",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "HOLD-LIFT Jacob 4:12 (section 21)",
+        "commit": "readers-bofm 9d67736",
+        "v5": "exactly Jacob 4:12",
+        "live": "MATCH on sw v428",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "HOLD-LIFT batch 2",
+        "commit": "readers-bofm fe44669",
+        "v5": "unchanged; 140 build = v5, 114 hold rows lifted",
         "live": "no page change",
         "date": "2026-12-06"
       }
