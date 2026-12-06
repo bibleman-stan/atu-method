@@ -784,7 +784,8 @@
           "2026-12-06 live check (atu-method, livecheck.py vs bomreader.com after readers-bofm c25a3c8): all 13 changed verses MATCH v5 - 1 Ne 16:17, 17:41; 2 Ne 8:16; Mosiah 4:24 (pin), 23:24; Alma 13:13, 14:8, 14:28, 52:36; Hel 3:33 (pin), 7:5; 3 Ne 9:14; Ether 2:17 (the page renders '--' as an em dash; normalized before comparing).",
           "2026-12-06: the 33-verse G6 release (gate section 9) raised validate_polysyndetic_verb_chain_ud by 8, all w150 (a) pseudo-pair joins (1 Ne 1:11, 17:7; 3 Ne 1:11, 27:2; Alma 3:23, 14:20, 31:14; Mosiah 22:3). atu-method: validator lag (last touched 7041a6d 2026-11-30, cites §1 SJ1, no w150). Owed (readers-bofm): teach it FW-WT-PAIR (1) / w150 (a), must-not 1 Ne 1:11, must-find Alma 30:20; re-baseline only with Stan's OK.",
           "2026-12-06 live check: the 33 section-9 verses (readers-bofm 5c0a47a, sw v413) all MATCH v5 on bomreader.com. Polysyndetic validator taught w150 (a); 152 -> 138, no re-baseline.",
-          "2026-12-06 live check: section 10's 16 + pins Alma 49:1, 1 Ne 7:1, Ether 2:8 (readers-bofm a31a5e0, sw v414) all MATCH v5 on bomreader.com."
+          "2026-12-06 live check: section 10's 16 + pins Alma 49:1, 1 Ne 7:1, Ether 2:8 (readers-bofm a31a5e0, sw v414) all MATCH v5 on bomreader.com.",
+          "2026-12-06 1 Ne 9:1 (m143): the speech-frame bar fires on the temporal 'as he dwelt' after the verb series 'see, and hear, and speak'; not speak's content."
         ]
       },
       "INPUT_BREAK_BARS_UNCALIBRATED": {

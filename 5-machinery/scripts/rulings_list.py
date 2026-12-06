@@ -146,7 +146,9 @@ def read_log(letter, repo, path):
         if not m:
             continue
         c = cells(line)
-        if len(c) < 3:
+        if len(c) < 3:   # a row broken across lines: say so, never drop it silently (w42, 2026-12-06)
+            print(f"WARNING: {path.name}:{n} {m.group(1)} has {len(c)} cell(s) - the row is broken across lines; "
+                  "it is left out of Rulings.md until its log fixes it", file=sys.stderr)
             continue
         rows.append({"id": m.group(1), "repo": repo, "line": n, "date": c[1],
                      "ruling": c[2], "follow": c[3] if len(c) > 3 else ""})

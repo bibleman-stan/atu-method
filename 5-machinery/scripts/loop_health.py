@@ -394,28 +394,66 @@ def check_rulings_execution() -> list:
 
 
 WIKI = REPO.parent.parent / "work" / "atu-nlp-wiki"
-WIKI_CARRY_FROM = 140   # atu-nlp-wiki a0d99b0 (c): w-rulings from w140 on must be carried here
+BOFM = REPO.parent / "readers-bofm"
+TRIAGE = REPO / "5-machinery" / "sibling-rulings-triage.tsv"
+# Stan 2026-12-06 (wiki session): "Rulings/decisions can come within wiki, method, and reader; you all need to be in
+# sync on this". Every wiki w-ruling and readers-bofm a-ruling is cited in atu-method's carried text, or triaged in
+# TRIAGE (no-bearing / owed + host). atu-nlp-wiki a0d99b0 (c) and 2e34aa1 (1).
 
 
-def _uncarried(log_text: str, carried_text: str) -> list:
-    ruled = [int(n) for n in re.findall(r"^\| \*\*w(\d+)\*\* \|", log_text, re.M)]
-    return [f"w{n}" for n in sorted(set(ruled))
-            if n >= WIKI_CARRY_FROM and not re.search(rf"\bw{n}\b", carried_text)]
+def _sibling_findings(logs: dict, carried: str, triage: dict) -> list:
+    """logs: letter -> Decision-Log text. Returns (level, message) rows."""
+    out, owed = [], []
+    for letter, text in logs.items():
+        for n in sorted({int(x) for x in re.findall(rf"^\| \*\*{letter}(\d+)\*\* \|", text, re.M)}):
+            i = f"{letter}{n}"
+            cited = re.search(rf"\b{i}\b", carried)
+            if cited and i in triage:
+                out.append(("WARN", f"{i} is now cited; delete its triage row"))
+            elif not cited and i not in triage:
+                out.append(("WARN", f"{i} is neither cited in atu-method nor triaged in {TRIAGE.name}"))
+            elif not cited and triage[i] == "owed":
+                owed.append(i)
+    if owed:
+        out.append(("WARN", f"sibling rulings owed to the canon: {', '.join(owed)}"))
+    return out
 
 
-def check_wiki_carry() -> list:
-    """Every atu-nlp-wiki ruling from w140 on is cited in framework.md or the BoFM ledger.
-    Calibrated before reporting: an uncited ruling must be flagged, a cited one must not."""
-    if _uncarried("| **w140** | x |\n| **w141** | y |\n| **w9** | z |\n", "carries w140 (a)") != ["w141"]:
-        return [("FAIL", "wiki-carry check failed its calibration; not reporting")]
-    log = WIKI / "Decision-Log.md"
-    if not log.exists():
-        return [("WARN", f"atu-nlp-wiki Decision-Log.md not found at {log}")]
-    carried = "".join(p.read_text(encoding="utf-8") for p in
-                      (REPO / "1-method" / "framework.md", REPO / "2-evidence" / "bofm-cleared-switches.json"))
-    miss = _uncarried(log.read_text(encoding="utf-8"), carried)
-    return [("WARN", f"wiki rulings not carried (cited nowhere in framework.md or the ledger): {', '.join(miss)}")
-            ] if miss else [("ok", f"every wiki ruling from w{WIKI_CARRY_FROM} on is cited")]
+def _rulings_md_missing(logs: dict, rulings_md: str) -> list:
+    return [f"{l}{n}" for l, text in logs.items()
+            for n in sorted({int(x) for x in re.findall(rf"^\| \*\*{l}(\d+)\*\* \|", text, re.M)})
+            if not re.search(rf"\b{l}{n}\b", rulings_md)]
+
+
+def check_sibling_carry() -> list:
+    """Calibrated before reporting: an uncited untriaged ruling, a cited ruling still triaged and an owed one must
+    each be flagged; a cited untriaged and a no-bearing one must not. Rulings.md must hold every logged ID."""
+    cal = _sibling_findings({"w": "| **w1** | x |\n| **w2** | y |\n| **w3** | z |\n",
+                             "a": "| **a1** | x |\n| **a2** | y |\n"},
+                            "carries w1 and w2", {"w2": "no-bearing", "a1": "owed", "a2": "no-bearing"})
+    want = [("WARN", "w2 is now cited; delete its triage row"),
+            ("WARN", f"w3 is neither cited in atu-method nor triaged in {TRIAGE.name}"),
+            ("WARN", "sibling rulings owed to the canon: a1")]
+    if cal != want or _rulings_md_missing({"m": "| **m1** | x |\n| **m2** | y |\n"}, "| m1 |") != ["m2"]:
+        return [("FAIL", "sibling-carry check failed its calibration; not reporting")]
+    paths = {"w": WIKI / "Decision-Log.md", "a": BOFM / "Decision-Log.md", "m": REPO / "Decision-Log.md"}
+    if not all(p.exists() for p in paths.values()):
+        return [("WARN", "a sibling Decision-Log is missing: " + ", ".join(str(p) for p in paths.values() if not p.exists()))]
+    logs = {k: p.read_text(encoding="utf-8") for k, p in paths.items()}
+    carried = "".join((REPO / x).read_text(encoding="utf-8") for x in
+                      ("1-method/framework.md", "Decision-Log.md", "4-process/log.md", "2-evidence/bofm-cleared-switches.json"))
+    triage = {}
+    if TRIAGE.exists():
+        for line in TRIAGE.read_text(encoding="utf-8").splitlines()[1:]:
+            c = line.split("\t")
+            if len(c) >= 2:
+                triage[c[0]] = c[1]
+    rows = _sibling_findings({"w": logs["w"], "a": logs["a"]}, carried, triage)
+    miss = _rulings_md_missing(logs, (REPO / "Rulings.md").read_text(encoding="utf-8"))
+    if miss:
+        rows.append(("WARN", f"Rulings.md lacks {len(miss)} logged ID(s): {', '.join(miss[:12])}"
+                             f"{' …' if len(miss) > 12 else ''} - run 5-machinery/scripts/rulings_list.py"))
+    return rows or [("ok", "every wiki and readers-bofm ruling is cited or triaged; Rulings.md is current")]
 
 
 def check_queue() -> list:
@@ -780,7 +818,7 @@ def main() -> int:
         # rule left out of the batches is "an unacceptable failure in your core duty").
         ("BoFM cleared vs shipped", check_cleared_vs_shipped),
         ("rulings ruled vs carried out", check_rulings_execution),
-        ("atu-nlp-wiki rulings carried into canon", check_wiki_carry),
+        ("wiki + reader rulings carried into canon (Stan: in sync)", check_sibling_carry),
         ("environment (can the checks below run at all?)", check_environment),
         ("hook wiring (do installed safeguards still fire?)", check_hooks),
         ("dormancy since last check", check_dormancy),
