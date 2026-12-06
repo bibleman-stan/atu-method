@@ -89,7 +89,7 @@
     },
     "m121": {
       "status": "owed",
-      "tracker": "CORRECTED 2026-12-06 (was 'done', readers-bofm 20adc96): the engine code landed, but Mosiah 26:17 never split live. v5 has joined it since 387b213; readers-bofm fed9cef added M119_SITE_HELD = {'mosiah 26:17'} as 'Stan's a19 line (m92)', against m121's 'no per-verse exception'; live-checked joined on sw v426. Mosiah 2:26 is also joined live (UD-fold held). Owed: drop the hold, publish 26:17 split before 'because' (pin track, m147 (2)), and 2:26 split before 'for' when its UD-fold hold lifts; atu-method live-checks."
+      "tracker": "Mosiah 26:17 DONE: pinned split before 'because' (readers-bofm 2da63f9, M119_SITE_HELD dropped), live MATCH sw v427, atu-method 2026-12-06. Still owed: Mosiah 2:26 split before 'for' when its UD-fold hold lifts (HOLD_LIFT_QUEUE). The silent band's 13-word size step joins 26:17; m121 governs the published read-aloud band only (as m122's scope note), so that is no defect. CORRECTED 2026-12-06 (was 'done', readers-bofm 20adc96): the engine code landed, but Mosiah 26:17 never split live. v5 has joined it since 387b213; readers-bofm fed9cef added M119_SITE_HELD = {'mosiah 26:17'} as 'Stan's a19 line (m92)', against m121's 'no per-verse exception'; live-checked joined on sw v426. Mosiah 2:26 is also joined live (UD-fold held). Owed: drop the hold, publish 26:17 split before 'because' (pin track, m147 (2)), and 2:26 split before 'for' when its UD-fold hold lifts; atu-method live-checks."
     },
     "m122": {
       "status": "owed",

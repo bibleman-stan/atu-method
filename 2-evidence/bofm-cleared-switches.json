@@ -940,7 +940,7 @@
       "SPEECH_ADVCL_MISFIRES": {
         "found": "2026-12-06 release-train gate on SEAM_SPEECH_ADVCL (wf_5aaaae09-8b6; 2-evidence/bofm-gates-2026-12-05.md section 13)",
         "verses": "Jacob 4:13, Alma 36:7, Alma 36:26, Alma 36:30, 3 Ne 27:27 (held at v5)",
-        "status": "built: readers-bofm speech-misfires 0b070fe (_speech_advcl_misfire, three shapes), cleared v5-unchanged (gate section 18); lives until it ships and the four held verses (Jacob 4:13, Alma 36:7, 36:30, 3 Ne 27:27) are verified to build as v5",
+        "status": "shipped (readers-bofm eae14be); closes when hold_lift shows Jacob 4:13, Alma 36:7, 36:30, 3 Ne 27:27 build as v5 and lifts them",
         "notes": []
       },
       "LONE_REFORMULATION_MARKER": {
@@ -964,7 +964,7 @@
       "M119_SITE_REASON_JOIN": {
         "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
         "verses": "2 Ne 9:27, 9:33, 9:34, 13:9, 13:11, Alma 1:18, Alma 5:31, Moroni 8:21 (held at v5)",
-        "status": "built: readers-bofm m119-reason ea89215 (FW-RBAR-FLOOR measured on the clause, not the governor's subtree), cleared v5-unchanged (gate section 19); closes when it ships and the 8 held verses build as v5",
+        "status": "shipped (readers-bofm eae14be); closes when hold_lift shows the 8 held verses build as v5 and lifts them",
         "notes": []
       },
       "W135_BELOW_BOUND": {
@@ -989,7 +989,9 @@
         "found": "2026-12-06 atu-method backlog review (880 entries on switch-gate-held; the train releases switches but drains no holds)",
         "verses": "first entries: Mosiah 14:3 (wiki: v5 'and we hid / as it were our faces' breaks FW-SEAM-SF / FW-BAR-COMP; a61 readers split on the object reading); Jacob 4:12 (m140 packet); Jacob 4:13, Alma 36:7, 36:30, 3 Ne 27:27 once the SPEECH_ADVCL fix ships (they build as v5, so the holds can simply lift)",
         "status": "owed: a hold-lift step in the train (m147): after each fix ships, the held verses whose cause it fixed are re-gated (two lenses) against main and either released or kept; verses that now build as v5 leave the hold list with no line change",
-        "notes": []
+        "notes": [
+          "2026-12-06 Jacob 4:12: after W135 the engine splits before 'as to attain' (v5 has it) and no longer cuts 'attain / to', so both lines are below the bound and m140 does not reach it; the published barred cut is still live (v427), so it moves from the m140 track to the hold-lift gate. Mosiah 2:26 added (m121, UD-fold held)."
+        ]
       }
     }
   },
@@ -1155,9 +1157,7 @@
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [
-      "SEAM_W135"
-    ],
+    "in_flight": [],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
@@ -1218,6 +1218,27 @@
         "commit": "readers-bofm 7807344",
         "v5": "exactly 7 of the 8 gated (section 17); Ether 13:11's gated lines already equal v5 (its hold lifted)",
         "live": "MATCH on sw v426: 1 Ne 8:4, 2 Ne 24:29, Jacob 5:75, Alma 45:16, 3 Ne 27:22, 28:3, 28:7 changed; Ether 13:11 and the 8 held (2 Ne 9:27, 9:33, 9:34, 13:9, 13:11, Alma 1:18, 5:31, Moroni 8:21) as published; Mosiah 26:17 joined, which m121 does not allow (rulings-execution m121 corrected to owed)",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_W135",
+        "commit": "readers-bofm d173138",
+        "v5": "unchanged (verified: 0 v5 files); the 6 released already read as published",
+        "live": "MATCH on sw v427: Alma 17:8, 17:12, 30:19, 43:47, 3 Ne 1:22, 6:26; held 1 Ne 18:18, Mosiah 1:18, Alma 31:26, 51:5, 51:17, 10:14, Jacob 4:5, 4:12 as published",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "M119 floor fix + SPEECH_ADVCL misfire fix (merge)",
+        "commit": "readers-bofm eae14be (ea89215, 0b070fe)",
+        "v5": "unchanged (verified: 0 v5 lines from 7807344 to 2da63f9~1)",
+        "live": "no page change",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "PIN Mosiah 26:17 (m121)",
+        "commit": "readers-bofm 2da63f9",
+        "v5": "exactly Mosiah 26:17 ('And blessed art thou / because thou hast established ...'); M119_SITE_HELD dropped",
+        "live": "MATCH on sw v427",
         "date": "2026-12-06"
       }
     ]
