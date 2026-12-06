@@ -1366,10 +1366,8 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "FRAME_JOIN re-cut at 2370a0c (families A w100 (a) / B w106 (f) / C w101 (a)); W124 v3 building",
-      "PIN 1 Ne 11:7 (Stan, m148)",
-      "PIN 1 Ne 11:11 (Stan, m148)",
-      "W124 v3 release of 7 (gate section 30)"
+      "FRAME_JOIN stratified-sample gate wf_a895b850-f7b (A/B/C/D + 4 pin-adjacent)",
+      "W124 v3 release of 7 (readers-bofm e541879; gate section 30)"
     ],
     "landed": [
       {
@@ -1557,6 +1555,20 @@
         "commit": "readers-bofm 157d51c",
         "v5": "1 Ne 10:17 only (verified: 01-1_nephi 2 lines out, 2 in; books/1nephi.html)",
         "live": "sw v437 - 10:16, 10:17, 10:18 MATCH",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "PIN 1 Ne 11:7 (Stan, m148, stan_lines [0,1])",
+        "commit": "readers-bofm d5c12c8",
+        "v5": "1 Ne 11:7 only (verified: 2 lines out, 2 in)",
+        "live": "sw v439 - 11:6, 11:7, 11:8 MATCH",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "PIN 1 Ne 11:11 (Stan, m148, stan_lines [2,3,4,5])",
+        "commit": "readers-bofm 766a8e7",
+        "v5": "1 Ne 11:11 only (verified: 01-1_nephi 6 lines changed; books/1nephi.html)",
+        "live": "sw v439 - 11:10, 11:11, 11:12 MATCH",
         "date": "2026-12-06"
       }
     ]
