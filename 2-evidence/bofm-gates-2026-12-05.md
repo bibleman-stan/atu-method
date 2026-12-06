@@ -149,3 +149,11 @@ atu-method built both branches' scripts over main's current data, each with its 
 The packets stayed in a local temp folder (not tracked).
 
 **Live check, section 9** (atu-method livecheck.py vs bomreader.com after readers-bofm 5c0a47a, 2026-12-06): all 33 released verses MATCH v5. The polysyndetic validator's +8 was lag; readers-bofm taught it w150 (a) (must-not 1 Ne 1:11, must-find Alma 30:20), count 152 -> 138, no re-baseline.
+
+## 11. W119 fast-track, w119-liken b3e0eba (BOFM-R-LIKEN + SEAM_W119) (wf_9dbc6542-132, 2026-12-06)
+
+Stan, to atu-method: *"my ear says liken unto can't be split"* (w119 confirmed). readers-bofm's gated build (BOFM-R-LIKEN: liken forms lemmatized *like* get *liken*, verbal tags only, calibrated must-find 3 Ne 14:24, must-not Jacob 5:3's *like unto*; the repair alone changes no line) against v5, whole verses, oral band, one packet with two planted decoys (over-merge: Alma 63:8's *And it came to pass* joined to the line before; atomicity: Alma 2:26 cut after *of*). Both lenses rejected both decoys.
+
+**Released (ACCEPT from both lenses), 3:** 1 Ne 22:8 (*wherefore, it is likened unto their being nourished by the Gentiles*); 3 Ne 14:24 (*I will liken him unto a wise man, who built his house upon a rock--*); 3 Ne 14:26, the engine's long line past the bound (m140: the published *likened / unto* is barred and no seam leaves two complete parts; both holds lift for this verse). Jacob 5:3 is not W119's (address between); it ships as Stan's pin (m142).
+
+The packet stayed in a local temp folder (not tracked).
