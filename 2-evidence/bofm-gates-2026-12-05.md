@@ -246,4 +246,4 @@ Engine classes (Lane B):
 - W135_BELOW_BOUND (the switch opens the purpose-infinitive seam below the bound).
 - W135_NOT_PURPOSE (*to* + NP, a postponed subject, or an infinitive defining a noun is read as purpose).
 
-Open question for readers-bofm: why do the published lines of Jacob 4:12, the anchor of w164 (a)'s *attain to* bar, still break there after W164 shipped?
+Open question for readers-bofm: why do the published lines of Jacob 4:12, the anchor of w164 (a)'s *attain to* bar, still break there after W164 shipped? **Answered (readers-bofm, verified: `switch-gate-held.txt` line 686):** Jacob 4:12 is held (its engine line is past the bound, review list), so W164 could not reach it. It goes to the next m140 packet: past the bound, where the published break is barred and no seam is open, the engine's long line replaces the cut after the two-lens gate.
