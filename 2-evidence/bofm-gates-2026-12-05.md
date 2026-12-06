@@ -193,3 +193,9 @@ Lenses read readers-bofm's private packets for each switch (read-aloud band; ver
 | 3 Ne 27:27 | REJECT | REJECT | keep published: *even as I am* is the performative's elliptical content (FW-PERFORMATIVE join-default), not a free adverbial; *Verily I say unto you,* alone fails forward closure |
 
 Released: W164 7, SPEECH_ADVCL 4. SPEECH_ADVCL ships with Jacob 4:13, Alma 36:7, 36:26, 36:30 and 3 Ne 27:27 held at v5. Engine class SPEECH_ADVCL_MISFIRES (Lane B), one must-find each.
+
+## 14. Release train item 6: SEAM_W87B (wf_4d4696e6-dcc, 2026-12-06) — blocked, not released
+
+Lenses read readers-bofm's private W87B packet (the six "would publish" read-aloud verses) and two decoys; both lenses rejected both decoys. Over-merge: ACCEPT 2 Ne 8:15, 2 Ne 28:4, Jacob 7:9, Hel 9:27; DOUBT Alma 31:6, Ether 4:12 (joined lines past 13 words, where the pull rises). **Atomicity: REJECT all six, on the switch itself.** FW-ACT keeps the clause default for "a break before a describing or released relative clause with its own finite verb" (anchor Alma 10:19 *well did Mosiah say, / who was our last king*): taken unless a ratified join-default or the read-aloud test joins it. FW-GAUGE: "Theory still decides which seams and bars exist and which way each leans. Skousen sets only how strongly a weight pulls", and a curve "never supplies" a motivation. W87B's −2 lean toward the join reverses w87 (b)'s direction ("A relative w47 classes as describing leans toward a break"), so it is a new join-default, which needs a ruling, not a calibration. Nothing released; the switch stays default-off.
+
+**atu-method's error, recorded:** atu-method opened W87B_SHORT_DESCRIBING_REL as "a calibration under w87 (b), not a new rule" on Skousen's 25-of-29 joins, without reading FW-GAUGE and FW-ACT. The class goes to atu-nlp-wiki as a join-default question for Stan; 1 Ne 10:11 and 10:17 stay pins (m92).

@@ -924,8 +924,10 @@
       "W87B_SHORT_DESCRIBING_REL": {
         "found": "2026-12-06 Stan's 1 Ne 10:11 join ('the Messiah, who should come'); atu-nlp-wiki calibration count (message 2026-12-06, after f620167)",
         "verses": "relatives of at most 4 words on a name: 29 (research-agent filter, spot-checked by the wiki); published 9 break / 20 join, Skousen 4 / 25; published breaks: 2 Ne 8:15, 2 Ne 28:4, Mosiah 25:11, Alma 31:6, Alma 63:17, Hel 9:27, 3 Ne 5:26, 3 Ne 20:13, Mormon 7:7; 3-word relatives: published 2 of 8 break",
-        "status": "owed: Lane B calibration (m147): w87 (b) sizes a clause-final relative's pull 'against Skousen under w85'; Skousen joins 25 of 29 short describing relatives on a name, so the engine's lean toward a break at this length is too strong. Must-find: 1 Ne 10:11 joined from the engine (then its pin is dropped). Must-not: a describing relative that carries its own complement past 4 words keeps its lean. readers-bofm re-reads the 29 (the filter is the wiki's agent's) and reports which of the 9 published breaks the recalibration joins, for the two-lens gate. No source ties a nonrestrictive relative's length to its own unit (Quirk p.1258 'typical rather than obligatory'), so this is calibration under w87 (b), not a new rule.",
-        "notes": []
+        "status": "waiting on a ruling (atu-nlp-wiki, for Stan): a join-default for a short (at most 4 words) clause-final describing relative on a name, below the bound. NOT a calibration: FW-GAUGE lets Skousen size a weight, never set 'which way each leans', and FW-ACT keeps the clause default before a describing relative clause with its own finite verb. The built switch (readers-bofm 6f80009, SEAM_W87B) stays default-off; gate section 14. 1 Ne 10:11 and 10:17 stay pins.",
+        "notes": [
+          "2026-12-06 CORRECTION: atu-method opened this as 'a calibration under w87 (b), not a new rule' (41a4e7d) without reading FW-GAUGE / FW-ACT; the W87B gate's atomicity lens caught it (section 14). readers-bofm's data for the ruling: engine population 15 (which/who/whom/whose on a singular name, clause-final, <=4 words), Skousen joins all 15; published breaks 10; Skousen's first breaks at 5 words (2 of 6), 6+ words 27 of 35."
+        ]
       },
       "PARSE_20261206_LEVER2_GAPS": {
         "found": "2026-12-06 readers-bofm batch gate (main 3258772, 2-evidence/batch-gate-2026-12-06.md)",
@@ -1108,8 +1110,7 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_SPEECH_ADVCL",
-      "SEAM_W87B"
+      "SEAM_SPEECH_ADVCL"
     ],
     "landed": [
       {
