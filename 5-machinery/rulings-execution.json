@@ -1,163 +1,167 @@
 {
- "_readme": "Is each ruling CARRIED OUT? (Decision-Log says what was decided; rulings-status.json says whether it is still in force; this file says whether the work it ordered was done.) Built 2026-12-04 after Stan: 'So yet another thing I told you to do that slipped through the cracks' - m115's C2 apply, m128/m129 and, found by this sweep, m112 and m116 had all been ruled and then dropped, because nothing reconciled a ruling against its execution. status: done (evidence names the commit) | none (nothing to build) | owed (tracker must name where it is tracked: a ledger class, an Open-Work line, or a pending Stan action) | dropped (found untracked; must become owed with a tracker the same day). rulings_execution.py fails at session start on any ruling from FROM_ID up that has no row here, and on any dropped row. Rows m100-m130 classified 2026-12-04 from readers-bofm git log / Open-Work grep receipts.",
- "from_id": 100,
- "older_rows_unclassified": "m1-m99 not yet classified (mostly other corpora; several say 'on the board'). Owed: classify them against the board and their repos.",
- "rulings": {
-  "m100": {
-   "status": "done",
-   "evidence": "framework §2 (rev 3); readers-bofm ffa5130"
-  },
-  "m101": {
-   "status": "owed",
-   "tracker": "framework done; engine entry runs through the pair rules (m106 held off, Open-Work l.76; m107 shipped)"
-  },
-  "m102": {
-   "status": "done",
-   "evidence": "readers-bofm 99e2917 (D4 register weight on pairs)"
-  },
-  "m103": {
-   "status": "owed",
-   "tracker": "ledger A73_RUNS_AS_BAR (the weighed default form)"
-  },
-  "m104": {
-   "status": "owed",
-   "tracker": "readers-bofm Open-Work l.172 (Alma 11:25 fronted object)"
-  },
-  "m105": {
-   "status": "owed",
-   "tracker": "readers-bofm Open-Work l.182, l.186, l.196, l.254 (inverted order, S-c disjunct gap, inherited cuts)"
-  },
-  "m106": {
-   "status": "owed",
-   "tracker": "readers-bofm Open-Work l.76 (passed the audit gate, held off)"
-  },
-  "m107": {
-   "status": "done",
-   "evidence": "SEAM_PAIR_A67 default on; increment 9 a14de60"
-  },
-  "m108": {
-   "status": "done",
-   "evidence": "V2 shipped as SEAM_PAIR_N / SEAM_PAIR_VARIANT (ledger switches)"
-  },
-  "m109": {
-   "status": "done",
-   "evidence": "PPCHE acquired and measured: readers-bofm 2-evidence/m109-ppche-stanza-measurement-2026-12-03.md"
-  },
-  "m110": {
-   "status": "none",
-   "evidence": "parser-training route stays closed"
-  },
-  "m111": {
-   "status": "done",
-   "evidence": "held-out trial run: readers-bofm 2-evidence/m111-lever2-held-out-trial-2026-12-03.md"
-  },
-  "m112": {
-   "status": "owed",
-   "tracker": "ledger LEVER2_C5_NOT_BUILT (found dropped 2026-12-04: no C5 question type in lever2_trial.py; purpose_eval.py measures Stanza's call, not C5)"
-  },
-  "m113": {
-   "status": "done",
-   "evidence": "readers-bofm 2b7a325"
-  },
-  "m114": {
-   "status": "done",
-   "evidence": "readers-bofm overrides.json / final pin; anchor_report 9a93e0d"
-  },
-  "m115": {
-   "status": "owed",
-   "tracker": "ledger LEVER2_C2_NOT_APPLIED; readers-bofm Open-Work (f1f861d)"
-  },
-  "m116": {
-   "status": "owed",
-   "tracker": "ledger W72_FORCED_SPLIT_NOT_BUILT (found dropped 2026-12-04: no boundary-strength build, commit or Open-Work entry)"
-  },
-  "m117": {
-   "status": "done",
-   "evidence": "readers-bofm 1a1e3de"
-  },
-  "m118": {
-   "status": "done",
-   "evidence": "readers-bofm 84e45c5"
-  },
-  "m119": {
-   "status": "done",
-   "evidence": "SEAM_M119 shipped (increment 4, a5da2fe); WO_CLAUSE extension 4b914ea rides in the SA batch"
-  },
-  "m120": {
-   "status": "done",
-   "evidence": "readers-bofm 84e45c5 (final-pins.json)"
-  },
-  "m121": {
-   "status": "done",
-   "evidence": "readers-bofm 20adc96"
-  },
-  "m122": {
-   "status": "owed",
-   "tracker": "readers-bofm Open-Work l.179 (W57D_PURPOSE_CEIL default 17; inert while W57D is blocked)"
-  },
-  "m123": {
-   "status": "done",
-   "evidence": "SEAM_M123 shipped with M119"
-  },
-  "m124": {
-   "status": "done",
-   "evidence": "readers-bofm 20adc96 (a36 retired)"
-  },
-  "m125": {
-   "status": "owed",
-   "tracker": "ledger PAIR_SCORE_1NE_1_8"
-  },
-  "m126": {
-   "status": "none",
-   "evidence": "no engine change"
-  },
-  "m127": {
-   "status": "done",
-   "evidence": "SEAM_HEAVY_PAIR shipped, increment 4 a5da2fe"
-  },
-  "m128": {
-   "status": "owed",
-   "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
-  },
-  "m129": {
-   "status": "owed",
-   "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
-  },
-  "m130": {
-   "status": "done",
-   "evidence": "readers-bofm 1a1e866 (pages.yml: two retries, 30s / 60s); first run 47424409377 success, retry steps skipped"
-  },
-  "m136": {
-   "status": "done",
-   "evidence": "readers-bofm venv: pronouncing installed 2026-12-04 (reported with dictionary checks); used by the w102 reach"
-  },
-  "m135": {
-   "status": "owed",
-   "tracker": "ledger LEVER2_C2_NOT_APPLIED (C2 apply) and SHIFTED_OBJECT_READ_AS_APPOS (a61 fold); framework l.164-165 amended"
-  },
-  "m132": {
-   "status": "owed",
-   "tracker": "engine done (readers-bofm 361837c: shipped rules build Skousen's two lines at 1 Ne 4:17 on both parses); the verse ships when the Stage B held-verse gate (workflow 2026-12-05) clears it - a ruled Stan line governs if a lens objects (m92)"
-  },
-  "m134": {
-   "status": "owed",
-   "tracker": "ruled at atu-nlp-wiki as w135 (a)+(c) (cb837f4, Stan 2026-12-06) and carried into FW-KEEP-R7 / FW-SIZE-OUTER; build owed by readers-bofm: ledger PURPOSE_INFINITIVAL_VS_FINITE"
-  },
-  "m137": {
-   "status": "owed",
-   "tracker": "built: 5-machinery/hooks/canon_claim_check.py, registered in .claude/settings.json (Stop; PostToolUse SendMessage), warning mode from 2026-12-06; owed: the blocking decision on or after 2026-12-13 from its fire log, recorded in Decision-Log m137"
-  },
-  "m131": {
-   "status": "owed",
-   "tracker": "ruled via atu-nlp-wiki w141 (a) (Stan 2026-12-05, verified wiki transcript 05:38:36Z; row audited), carried into FW-WT-PAIR; engine owed: readers-bofm ledger W141_PURPOSE_PAIR_JOIN"
-  },
-  "m133": {
-   "status": "owed",
-   "tracker": "readers-bofm: pin 1 Ne 4:15 to Stan's lines (asked 2026-12-05); the S-h calibration that should produce the break stays owed, 1 Ne 4:15 its must-find (Decision-Log m133)"
-  },
-  "m138": {
-   "status": "owed",
-   "tracker": "class ruled at atu-nlp-wiki as w142 (b) (cb837f4, Stan 2026-12-06) and carried into FW-BAR-COMP; build owed by readers-bofm: ledger W142_WITH_OBJECT_BAR (1 Ne 6:6 its must-find; the pin asked 2026-12-05 stands until the class ships)"
+  "_readme": "Is each ruling CARRIED OUT? (Decision-Log says what was decided; rulings-status.json says whether it is still in force; this file says whether the work it ordered was done.) Built 2026-12-04 after Stan: 'So yet another thing I told you to do that slipped through the cracks' - m115's C2 apply, m128/m129 and, found by this sweep, m112 and m116 had all been ruled and then dropped, because nothing reconciled a ruling against its execution. status: done (evidence names the commit) | none (nothing to build) | owed (tracker must name where it is tracked: a ledger class, an Open-Work line, or a pending Stan action) | dropped (found untracked; must become owed with a tracker the same day). rulings_execution.py fails at session start on any ruling from FROM_ID up that has no row here, and on any dropped row. Rows m100-m130 classified 2026-12-04 from readers-bofm git log / Open-Work grep receipts.",
+  "from_id": 100,
+  "older_rows_unclassified": "m1-m99 not yet classified (mostly other corpora; several say 'on the board'). Owed: classify them against the board and their repos.",
+  "rulings": {
+    "m100": {
+      "status": "done",
+      "evidence": "framework §2 (rev 3); readers-bofm ffa5130"
+    },
+    "m101": {
+      "status": "owed",
+      "tracker": "framework done; engine entry runs through the pair rules (m106 held off, Open-Work l.76; m107 shipped)"
+    },
+    "m102": {
+      "status": "done",
+      "evidence": "readers-bofm 99e2917 (D4 register weight on pairs)"
+    },
+    "m103": {
+      "status": "owed",
+      "tracker": "ledger A73_RUNS_AS_BAR (the weighed default form)"
+    },
+    "m104": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work l.172 (Alma 11:25 fronted object)"
+    },
+    "m105": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work l.182, l.186, l.196, l.254 (inverted order, S-c disjunct gap, inherited cuts)"
+    },
+    "m106": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work l.76 (passed the audit gate, held off)"
+    },
+    "m107": {
+      "status": "done",
+      "evidence": "SEAM_PAIR_A67 default on; increment 9 a14de60"
+    },
+    "m108": {
+      "status": "done",
+      "evidence": "V2 shipped as SEAM_PAIR_N / SEAM_PAIR_VARIANT (ledger switches)"
+    },
+    "m109": {
+      "status": "done",
+      "evidence": "PPCHE acquired and measured: readers-bofm 2-evidence/m109-ppche-stanza-measurement-2026-12-03.md"
+    },
+    "m110": {
+      "status": "none",
+      "evidence": "parser-training route stays closed"
+    },
+    "m111": {
+      "status": "done",
+      "evidence": "held-out trial run: readers-bofm 2-evidence/m111-lever2-held-out-trial-2026-12-03.md"
+    },
+    "m112": {
+      "status": "owed",
+      "tracker": "ledger LEVER2_C5_NOT_BUILT (found dropped 2026-12-04: no C5 question type in lever2_trial.py; purpose_eval.py measures Stanza's call, not C5)"
+    },
+    "m113": {
+      "status": "done",
+      "evidence": "readers-bofm 2b7a325"
+    },
+    "m114": {
+      "status": "done",
+      "evidence": "readers-bofm overrides.json / final pin; anchor_report 9a93e0d"
+    },
+    "m115": {
+      "status": "owed",
+      "tracker": "ledger LEVER2_C2_NOT_APPLIED; readers-bofm Open-Work (f1f861d)"
+    },
+    "m116": {
+      "status": "owed",
+      "tracker": "ledger W72_FORCED_SPLIT_NOT_BUILT (found dropped 2026-12-04: no boundary-strength build, commit or Open-Work entry)"
+    },
+    "m117": {
+      "status": "done",
+      "evidence": "readers-bofm 1a1e3de"
+    },
+    "m118": {
+      "status": "done",
+      "evidence": "readers-bofm 84e45c5"
+    },
+    "m119": {
+      "status": "done",
+      "evidence": "SEAM_M119 shipped (increment 4, a5da2fe); WO_CLAUSE extension 4b914ea rides in the SA batch"
+    },
+    "m120": {
+      "status": "done",
+      "evidence": "readers-bofm 84e45c5 (final-pins.json)"
+    },
+    "m121": {
+      "status": "done",
+      "evidence": "readers-bofm 20adc96"
+    },
+    "m122": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work l.179 (W57D_PURPOSE_CEIL default 17; inert while W57D is blocked)"
+    },
+    "m123": {
+      "status": "done",
+      "evidence": "SEAM_M123 shipped with M119"
+    },
+    "m124": {
+      "status": "done",
+      "evidence": "readers-bofm 20adc96 (a36 retired)"
+    },
+    "m125": {
+      "status": "owed",
+      "tracker": "ledger PAIR_SCORE_1NE_1_8"
+    },
+    "m126": {
+      "status": "none",
+      "evidence": "no engine change"
+    },
+    "m127": {
+      "status": "done",
+      "evidence": "SEAM_HEAVY_PAIR shipped, increment 4 a5da2fe"
+    },
+    "m128": {
+      "status": "owed",
+      "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
+    },
+    "m129": {
+      "status": "owed",
+      "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
+    },
+    "m130": {
+      "status": "done",
+      "evidence": "readers-bofm 1a1e866 (pages.yml: two retries, 30s / 60s); first run 47424409377 success, retry steps skipped"
+    },
+    "m136": {
+      "status": "done",
+      "evidence": "readers-bofm venv: pronouncing installed 2026-12-04 (reported with dictionary checks); used by the w102 reach"
+    },
+    "m135": {
+      "status": "owed",
+      "tracker": "ledger LEVER2_C2_NOT_APPLIED (C2 apply) and SHIFTED_OBJECT_READ_AS_APPOS (a61 fold); framework l.164-165 amended"
+    },
+    "m132": {
+      "status": "owed",
+      "tracker": "engine done (readers-bofm 361837c: shipped rules build Skousen's two lines at 1 Ne 4:17 on both parses); the verse ships when the Stage B held-verse gate (workflow 2026-12-05) clears it - a ruled Stan line governs if a lens objects (m92)"
+    },
+    "m134": {
+      "status": "owed",
+      "tracker": "ruled at atu-nlp-wiki as w135 (a)+(c) (cb837f4, Stan 2026-12-06) and carried into FW-KEEP-R7 / FW-SIZE-OUTER; build owed by readers-bofm: ledger PURPOSE_INFINITIVAL_VS_FINITE"
+    },
+    "m137": {
+      "status": "owed",
+      "tracker": "built: 5-machinery/hooks/canon_claim_check.py, registered in .claude/settings.json (Stop; PostToolUse SendMessage), warning mode from 2026-12-06; owed: the blocking decision on or after 2026-12-13 from its fire log, recorded in Decision-Log m137"
+    },
+    "m131": {
+      "status": "owed",
+      "tracker": "ruled via atu-nlp-wiki w141 (a) (Stan 2026-12-05, verified wiki transcript 05:38:36Z; row audited), carried into FW-WT-PAIR; engine owed: readers-bofm ledger W141_PURPOSE_PAIR_JOIN"
+    },
+    "m133": {
+      "status": "owed",
+      "tracker": "readers-bofm: pin 1 Ne 4:15 to Stan's lines (asked 2026-12-05); the S-h calibration that should produce the break stays owed, 1 Ne 4:15 its must-find (Decision-Log m133)"
+    },
+    "m138": {
+      "status": "owed",
+      "tracker": "class ruled at atu-nlp-wiki as w142 (b) (cb837f4, Stan 2026-12-06) and carried into FW-BAR-COMP; build owed by readers-bofm: ledger W142_WITH_OBJECT_BAR (1 Ne 6:6 its must-find; the pin asked 2026-12-05 stands until the class ships)"
+    },
+    "m140": {
+      "status": "owed",
+      "tracker": "FW-SIZE-OUTER amended (atu-method); readers-bofm packets the review-tier class (barred published break, no open seam past the bound: engine long line proposed) for the two-lens gate; ships verse by verse on ACCEPT from both lenses"
+    }
   }
- }
 }
