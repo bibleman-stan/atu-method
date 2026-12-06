@@ -400,3 +400,18 @@ All ten agents (5 packets × 2 lenses) rejected both decoys. Each lens checked t
   - Both found an open seam in the engine's "no open seam" long line in 24. Examples: a long content clause's *that* (w121 (b), as in 1 Ne 10:12), a clause-final w87 (b) relative (1 Ne 13:28), and a coordinated *or*-member with its own complement (1 Ne 10:14).
   - These feed ENGINE_BAR_MISFIRES and OUTER_ATU_CONTENT_RELEASE.
 - **Receipt caution:** one lens cited atu-method's own reading of 3 Ne 6:20 (section 19) as support. That reading is analysis, not canon, and the verdict it supported was a REJECT (keep published), so no release rests on it.
+
+## 26. SEAM_GAP_FLOOR_PRED and Mosiah 14:3 (wf_75b3d102-868, 2026-12-06)
+
+Both lenses rejected decoys X and Y. The packet is readers-bofm's private Lane B reach packet for gapfloor-pred 5ab2f0d.
+
+- **Switch: ACCEPT from both lenses.**
+  - *a man of sorrows* is a subject complement under the one *He … is*, so it is a conjoin of the same function as *despised and rejected of men* and *acquainted with grief*. That makes it a member of a three-part series (FW-MOT-D4: "members are conjoins of the same function under the same head"), not a gapped-clause remnant in the FW-TEST-FWD sense.
+  - The test only lifts a floor, so it cannot merge anything.
+  - The must-nots stay floored: 4 Ne 1:14, 1 Ne 19:24, Mosiah 25:4, Hel 14:20. In each the later conjunct has its own subject.
+  - So do the near-misses: Alma 31:18 (attributive adjectives in one noun phrase) and 1 Ne 10:6 (the conjunct has its own preposition).
+- **Mosiah 14:3: release** (ACCEPT from both lenses). Combined layout, this switch plus SEAM_ASIDE_STRANDED:
+  - The three series lines are the same as v5.
+  - The only change joins *and we hid as it were our faces from him*. That removes v5's break, which FW-SEAM-SF bars: "an aside never leaves at the end of a line … a verb whose required complement lies past the aside".
+  - This is the must-find recorded in section 21.
+  - Once it is live, GAP_FLOOR_PRED_SERIES and ASIDE_STRANDED_VERB close.

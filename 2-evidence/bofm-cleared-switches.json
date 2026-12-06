@@ -993,7 +993,8 @@
         "verses": "Mosiah 14:3 ('and we hid / as it were our faces from him', live; held at v5)",
         "status": "gated (section 24): SEAM_ASIDE_STRANDED releases Alma 26:1, 36:22, 36:29, Hel 13:12, 13:19 and lifts 2 Ne 10:24; ships after Alma 49:20 goes on switch-gate-held; closes when Mosiah 14:3 publishes (needs GAP_FLOOR_PRED_SERIES too)",
         "notes": [
-          "2026-12-06 CORRECTION to gate section 21 (readers-bofm probe): Mosiah 14:3's 'hid / as it were' is NOT an input break; v4-assembled has the line whole and the ENGINE adds it (S-a rank 3; the parse makes 'as it were' an advcl of 'hid')."
+          "2026-12-06 CORRECTION to gate section 21 (readers-bofm probe): Mosiah 14:3's 'hid / as it were' is NOT an input break; v4-assembled has the line whole and the ENGINE adds it (S-a rank 3; the parse makes 'as it were' an advcl of 'hid').",
+          "2026-12-06 gate section 26: the Mosiah 14:3 must-find is accepted by both lenses; closes when Mosiah 14:3 is live."
         ]
       },
       "ENGINE_BAR_MISFIRES": {
@@ -1001,14 +1002,17 @@
         "verses": "60 of 92 held verses where both lenses refuted the engine's bar on the published break; per-verse list in private regate-rerun-2026-12-06/2da63f9/gate-barred-cut-verdicts.tsv (OM_bar_ok / AT_bar_ok both False)",
         "status": "owed: Lane B (m147), one bar family per branch: RBAR-LONE / address (16 refuted: fires when the address shares its line), speech-frame bar (7: postposed tags are FW-QUOTE, not FW-PERFORMATIVE), complement-cut bar (7), defining-relative bar on clause-final relatives (5: w87 (b) seam, not a bar), others 1-2 each. Must-not: the refuted verses keep their published breaks; must-find: the 21 confirmed bars still fire. Reach report per family, since these bars shape non-held output too.",
         "notes": [
-          "2026-12-06 m140 gate (section 25): both lenses refuted the bar on the published break in 67 of 102 more; list in private gate-m140-verdicts.tsv."
+          "2026-12-06 m140 gate (section 25): both lenses refuted the bar on the published break in 67 of 102 more; list in private gate-m140-verdicts.tsv.",
+          "2026-12-06 family 2 (speech frame), bar-speechframe aa73eed: fixes the postposed-tag misfires (2 Ne 3:11, 28:32, 3 Ne 24:10). HELD by atu-method before gate: FW-QUOTE's a34 sentence ('A speech tag after the words it attributes ... joins their line') makes no final/medial split, so the switch must also join the tag to the words before it; without that, 2 Ne 24:22 and 3 Ne 25:1 get a lone tag line. Single-instance residuals kept as notes, not families: Alma 8:29 (pre-posed frame read as obj), Alma 5:25 ('Nay' in the performative slot), 3 Ne 20:11 (passive 'written'), Mormon 9:22 (break inside the frame's appositive subject)."
         ]
       },
       "GAP_FLOOR_PRED_SERIES": {
         "found": "2026-12-06 readers-bofm probe of Mosiah 14:3 (gate section 21's series join)",
         "verses": "Mosiah 14:3 ('a man of sorrows' joined to line 1)",
         "status": "owed: Lane B (m147): SEAM_GAP_FLOOR's gap_single_remnant vetoes the seam before 'a man of sorrows' because the parse hangs 'man' on 'despised' as conj, reading a gapped-clause remnant where it is a predicative series member under the shared 'is' (FW-MOT-D4 (ii), w48 / w84). Must-find: 14:3's series lines as v5; Mosiah 14:3 releases only with ASIDE_STRANDED_VERB as well.",
-        "notes": []
+        "notes": [
+          "2026-12-06 gate section 26 (wf_75b3d102-868): SEAM_GAP_FLOOR_PRED (readers-bofm 5ab2f0d) ACCEPT from both lenses; Mosiah 14:3 combined layout released. Closes when live."
+        ]
       },
       "ASIDE_STRANDED_OPTIONAL_INF": {
         "found": "2026-12-06 ASIDE_STRANDED gate (section 24)",
@@ -1206,7 +1210,9 @@
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [],
+    "in_flight": [
+      "SEAM_GAP_FLOOR_PRED + Mosiah 14:3 release (gate section 26)"
+    ],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
@@ -1316,6 +1322,13 @@
         "commit": "readers-bofm 4361f89",
         "v5": "exactly 10 (section 23 less Alma 11:25)",
         "live": "MATCH on sw v429",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_ASIDE_STRANDED",
+        "commit": "readers-bofm bbf7549",
+        "v5": "Alma 26:1, 36:22, 36:29, Hel 13:12, 13:19 released; 2 Ne 10:24 lifted (build = v5); Alma 49:20 to switch-gate-held; Alma 36:22's edition-flags hold lifted on the section 24 whole-layout ACCEPT",
+        "live": "MATCH on sw v430",
         "date": "2026-12-06"
       }
     ]
