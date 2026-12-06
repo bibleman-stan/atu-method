@@ -399,6 +399,25 @@
    "reason": "atu-method second pass: two roots in one sentence in v0-cache (merged orthographic sentences, readers-bofm trace 9bda09a); 'Now, I unfold unto you a mystery' is a juxtaposed sentence: parataxis on the first root",
    "ud_quote": "",
    "base": "confirmed"
+  },
+  {
+   "case": "helaman 16:24",
+   "sent": 0,
+   "id": 6,
+   "form": "year",
+   "head": 3,
+   "deprel": "nsubj",
+   "upos": "NOUN",
+   "old": {
+    "head": 3,
+    "deprel": "obj",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass: the g4 adjudicator, ruling the planted decoy at this token (obl, rejected), found the current obj wrong too: 'thus ended the ninetieth year' - the year ended; 'year' is the inverted subject of intransitive 'ended'. Every other 'ended ... the Nth year' token in the book is nsubj after the audit (39 of 39; Alma 3:25 'ended in the fifth year' is a true obl); decoy rulings never reach collect.py, so this one is added here",
+   "ud_quote": "nsubj: A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause.",
+   "base": "decoy site"
   }
  ]
 }
