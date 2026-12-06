@@ -269,12 +269,12 @@
       "SERIES_LAYOUT": {
         "found": "2026-12-04 read-ahead + Stan 1 Ne 2:10",
         "verses": "1 Ne 2:4, 2:11, 3:22, 3:24 gold/silver list; 2:10 trio",
-        "status": "W84 increment 2 (member + alike join-only) failed w85 hold-out (oral check 41%) and broke Stan's Mosiah 18:2 '/ and his resurrection'; alike parked for the w85 fit. Membership rebuilt as conjoin level (w84 design 2 in atu-nlp-wiki w89 batch, unaudited); waits on seam typing. LIVE 2026-12-04 (increment 9, a14de60): 1 Ne 3:22 on one line, re-read on bomreader.com by atu-method. Still open: 1 Ne 2:10, 2:4, 2:11, 3:24."
+        "status": "W84 increment 2 (member + alike join-only) failed w85 hold-out (oral check 41%) and broke Stan's Mosiah 18:2 '/ and his resurrection'; alike parked for the w85 fit. Membership rebuilt as conjoin level (w84 design 2 in atu-nlp-wiki w89 batch, unaudited); waits on seam typing. LIVE 2026-12-04 (increment 9, a14de60): 1 Ne 3:22 on one line, re-read on bomreader.com by atu-method. Still open: 1 Ne 2:10, 2:4, 2:11, 3:24. w133 (a) (FW-IU-NOT-ATU, 2026-12-05): w84 and w91 are being re-grounded on the ATU test by atu-nlp-wiki; build nothing new on their prosodic grounds meanwhile."
       },
       "TWO_RELATIVES_ON_ONE_NOUN": {
         "found": "2026-12-04 read-ahead",
         "verses": "1 Ne 2:13 'the Jews / who were at Jerusalem, / who sought'; 3:20",
-        "status": "W84 part 3; second relative to review; w87 with Stan"
+        "status": "W84 part 3; second relative to review; w87 with Stan w133 (a) (FW-IU-NOT-ATU, 2026-12-05): w84 and w91 are being re-grounded on the ATU test by atu-nlp-wiki; build nothing new on their prosodic grounds meanwhile."
       },
       "CLAUSE_SEAM_HELD": {
         "found": "2026-12-04 read-ahead",
@@ -360,7 +360,7 @@
       "W91_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w91 audited (8b79ed8)",
         "verses": "participle-clause series of 3+: a line per member; floor-barred member joins its next neighbour (previous if last); anchors 1 Ne 2:16, Mosiah 18:4; calibration Mosiah 26:37, 3 Ne 2:3 (one-plus-two, both join directions reported); Hel 7:4 review",
-        "status": "Framework l.27-28, l.107 updated (this commit). Owed: witness re-run under the audited membership + join, then build behind a flag, Skousen, two-lens audit; the six SA-batch holds (Mosiah 3:5, 26:37, Alma 1:1, 7:23, 12:31, 3 Ne 2:3) are released or kept by this build."
+        "status": "Framework l.27-28, l.107 updated (this commit). Owed: witness re-run under the audited membership + join, then build behind a flag, Skousen, two-lens audit; the six SA-batch holds (Mosiah 3:5, 26:37, Alma 1:1, 7:23, 12:31, 3 Ne 2:3) are released or kept by this build. w133 (a) (FW-IU-NOT-ATU, 2026-12-05): w84 and w91 are being re-grounded on the ATU test by atu-nlp-wiki; build nothing new on their prosodic grounds meanwhile."
       },
       "W90_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w90 audited (f1c5c2f, thirteenth audit)",
@@ -600,6 +600,12 @@
         "found": "atu-nlp-wiki w124 (a), Stan 2026-12-05 'w124 - a' (verified in the wiki transcript ae6672c8, origin human; row at 00b771d); carried into FW-BAR-COMP",
         "verses": "1 Ne 4:17 'And again, I knew / that the Lord had delivered Laban into my hands' (no longer barred; weighed)",
         "status": "owed (readers-bofm): extend W121_INDIRECT_SPEECH_WEIGHED's join-default from speech frames to thought and knowledge verbs (think, believe, know and the like) taking a content clause (that / whether / if): short joins, long may release at its that or whether. Infinitival complements (hope to, expect to, wish to) stay barred. Build after W121's; reach report through the two-lens gate before anything ships.",
+        "state": "owed"
+      },
+      "W108_EXTRAPOSED_SUBJECT": {
+        "found": "atu-nlp-wiki w108 (b), audited b13d4bc; Stan 2026-12-05 \"on w108, i don't agree w/skousen on this ...\" and \"i'd allow it here, but only because i'm reading 'according to...' as an interjection\" (both verified in the wiki transcript ae6672c8, his own words); carried into FW-BAR-COMP and FW-SEAM-SC",
+        "verses": "barred, published lines to change (m41 reports): Mosiah 9:10 'of king Laman, / to bring my people into bondage' (barred on either parse), Alma 37:12 'And it may suffice / if I only say'; 1 Ne 7:1's break before its apposition; licensed resumption: Alma 41:2 after 'according to the power and resurrection of Christ,'; kept resumptions 2 Ne 9:16, 3 Ne 19:2, 3 Ne 3:3; published if-clause breaks after anticipatory it not yet counted",
+        "status": "owed (readers-bofm): (1) FW-BAR-COMP bars a break between a predicate and its adjacent extraposed subject (that-, to-, if-clause after anticipatory it); 'And it came to pass that' untouched (w66). Build now; must-finds Mosiah 9:10, Alma 37:12 changed; report the if-clause count. (2) the S-f resumption after an interrupting adjunct (FW-SEAM-SC's new kind, structural, no punctuation): build waits on atu-nlp-wiki's check of atu-method's naming against Stan's condition. Reach report through the two-lens gate before anything ships.",
         "state": "owed"
       }
     }
