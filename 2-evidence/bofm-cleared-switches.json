@@ -1094,9 +1094,21 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_LINEEND_PREP",
-      "SEAM_W142",
       "SEAM_W146"
+    ],
+    "landed": [
+      {
+        "switch": "SEAM_LINEEND_PREP",
+        "commit": "readers-bofm 8a38062",
+        "v5": "unchanged (verified: the commit touches only edition-flags.json)",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_W142",
+        "commit": "readers-bofm 8a38062",
+        "v5": "unchanged (same check)",
+        "date": "2026-12-06"
+      }
     ]
   }
 }
