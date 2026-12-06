@@ -263,7 +263,8 @@
       "PLACE_PHRASE_AFTER_PASSIVE": {
         "found": "2026-12-04 read-ahead",
         "verses": "1 Ne 3:24 'engraven / upon the plates of brass' (3:12 keeps it whole)",
-        "status": "not reached by PREP_LIST; is engrave's place phrase required? to the wiki if not decidable by Quirk §10.9"
+        "status": "ruled: atu-nlp-wiki w126 (delegated, audited e8dfe0b) - decided by w122 (a): engrave's place phrase is optional (Quirk §10.9 p.730) and predicates nothing, so below the outer bound it joins. Carried into FW-KEEP-SCOPE with w130. Owed (readers-bofm): the 1 Ne 3:24 break is not licensed below the outer bound; reach report for 'engraven / upon'. Rides in W130's build.",
+        "state": "owed"
       },
       "SERIES_LAYOUT": {
         "found": "2026-12-04 read-ahead + Stan 1 Ne 2:10",
@@ -569,6 +570,12 @@
         "found": "parse audit 1 Nephi 2026-12-05: 1 Ne 14:25 ruled Lord head + God flat, 20:16 God head + Lord compound. Live parse, 115 'Lord God': 47 God-headed with Lord compound, 24 Lord-headed with God flat, the rest invalid (both nsubj or obl+nsubj of one verb, e.g. 2 Ne 1:5, Alma 5:32).",
         "verses": "1 Ne 1:14, 14:25, 21:22, 22:7, 22:8 held whole in collect; all 115",
         "status": "owed (readers-bofm): one deterministic parse repair - God heads, Lord compound (the parse's own majority), God takes the relation the pair has. NP-internal: no line effect expected, but the double-nsubj instances are invalid UD. collect.py holds overlay rulings against it. No ruling needed.",
+        "state": "owed"
+      },
+      "W130_TRAILING_ADJUNCT_JOIN": {
+        "found": "atu-method question to the wiki: does w123 (a) cover every trailing adjunct phrase after a clause's far edge? Alma 50:39 published joined, engine breaks on the S-a far edge of the infinitival clause plus S-h (score 3).",
+        "verses": "Alma 50:39 'appointed to fill the judgment-seat, / in the stead of his father' (must stay joined); 1 Ne 3:24 (w126); must-not: ANCHORS_SPLIT incl. Mosiah 18:10",
+        "status": "ruled: atu-nlp-wiki w130 (delegated, audited e8dfe0b), carried into FW-KEEP-SCOPE, FW-SEAM-SA, FW-SEAM-SH. Owed (readers-bofm): below the outer bound, no break before a trailing adjunct phrase that predicates nothing on length or seam typing alone, an S-a far edge of an embedded non-finite clause included; excluded where D4, D5, FW-MOT-REF, S-f or S-c (w53, w118) fires on its own; past the outer bound the forced split may take it. Reach report through the two-lens gate.",
         "state": "owed"
       }
     }

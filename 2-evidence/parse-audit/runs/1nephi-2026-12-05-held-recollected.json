@@ -1,0 +1,571 @@
+{
+ "about": "1 Nephi verses collect held under the two tree conventions, re-collected on readers-bofm's det repairs (526e5f8): det entries apply first and own their tokens; these audit entries apply after. 'old' is the value after the det repair.",
+ "entries": [
+  {
+   "case": "1nephi 19:19",
+   "sent": 0,
+   "id": 1,
+   "form": "Wherefore",
+   "head": 4,
+   "deprel": "advmod",
+   "upos": "ADV",
+   "old": {
+    "head": 4,
+    "deprel": "discourse",
+    "upos": "ADV"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "'Wherefore' (= therefore) is a connective adverb, analysed as advmod everywhere else in this file (19:1, 19:2, 19:4, 19:9, 19:21, 19:24). It is not an interjection or discourse particle.",
+   "ud_quote": "The discourse relation is used for interjections and other discourse particles and elements (which are not clearly linked to the structure of the sentence)",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:17",
+   "sent": 0,
+   "id": 12,
+   "form": "even",
+   "head": 16,
+   "deprel": "advmod",
+   "upos": "ADV",
+   "old": {
+    "head": 24,
+    "deprel": "advmod",
+    "upos": "ADV"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'even' modifies the conditional 'if it so be ...', which is headed by 'be'.",
+   "ud_quote": "advmod: An adverbial modifier of a word is a (non-clausal) adverb or adverbial phrase that serves to modify a predicate",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:17",
+   "sent": 1,
+   "id": 3,
+   "form": "the",
+   "head": 4,
+   "deprel": "det",
+   "upos": "DET",
+   "old": {
+    "head": 5,
+    "deprel": "det",
+    "upos": "DET"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'the righteous' is the subject nominal, so 'the' determines 'righteous'.",
+   "ud_quote": "det: The relation determiner (det) holds between a nominal head and its determiner.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:17",
+   "sent": 1,
+   "id": 4,
+   "form": "righteous",
+   "head": 7,
+   "deprel": "nsubj",
+   "upos": "ADJ",
+   "old": {
+    "head": 5,
+    "deprel": "amod",
+    "upos": "ADJ"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 'the righteous need not fear', the substantivised adjective is the subject.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:17",
+   "sent": 1,
+   "id": 5,
+   "form": "need",
+   "head": 7,
+   "deprel": "aux",
+   "upos": "AUX",
+   "old": {
+    "head": 7,
+    "deprel": "nsubj",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'need not fear' is the modal with a bare infinitive. The file has the same in 22:31 'ye need not suppose'.",
+   "ud_quote": "An aux (auxiliary) of a clause is a function word associated with a verbal predicate that expresses categories such as tense, mood, aspect, voice or evidentiality.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:17",
+   "sent": 1,
+   "id": 11,
+   "form": "saith",
+   "head": 7,
+   "deprel": "advcl",
+   "upos": "VERB",
+   "old": {
+    "head": 18,
+    "deprel": "advcl",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "The for-clause is headed by the reporting verb 'saith' and gives the reason for 'need not fear', so by convention it is advcl.",
+   "ud_quote": "project convention: inside a sentence the for-clause is advcl of the verb it gives the reason for",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:17",
+   "sent": 1,
+   "id": 13,
+   "form": "prophet",
+   "head": 11,
+   "deprel": "nsubj",
+   "upos": "NOUN",
+   "old": {
+    "head": 11,
+    "deprel": "obj",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 'thus saith the prophet', the prophet is the sayer, so it is the inverted subject.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:17",
+   "sent": 1,
+   "id": 18,
+   "form": "saved",
+   "head": 11,
+   "deprel": "ccomp",
+   "upos": "VERB",
+   "old": {
+    "head": 7,
+    "deprel": "parataxis",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'they shall be saved' is the content of 'thus saith', so it is the clausal complement of the speech verb.",
+   "ud_quote": "A clausal complement of a verb or adjective is a dependent clause which is a core argument.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:18",
+   "sent": 0,
+   "id": 26,
+   "form": "and",
+   "head": 27,
+   "deprel": "cc",
+   "upos": "CCONJ",
+   "old": {
+    "head": 31,
+    "deprel": "cc",
+    "upos": "CCONJ"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "This 'and' introduces 'vapor', the third subject conjunct.",
+   "ud_quote": "cc: A cc is the relation between a conjunct and a preceding coordinating conjunction.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:18",
+   "sent": 0,
+   "id": 27,
+   "form": "vapor",
+   "head": 21,
+   "deprel": "conj",
+   "upos": "NOUN",
+   "old": {
+    "head": 31,
+    "deprel": "nsubj",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 'blood, and fire, and vapor of smoke must come', 'vapor' is the third conjunct of one subject. The tree currently has two nsubj on 'come'.",
+   "ud_quote": "the first conjunction is by convention treated as the parent",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:18",
+   "sent": 0,
+   "id": 33,
+   "form": "and",
+   "head": 40,
+   "deprel": "cc",
+   "upos": "CCONJ",
+   "old": {
+    "head": 36,
+    "deprel": "cc",
+    "upos": "CCONJ"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "The current tree is invalid: 'be' is cop on 'face' while 'face' is an obl of 'needs'. Once 'face' heads the copular clause 'it must needs be upon the face', the cc moves to it. This clause has no that-clause, so it is outside the pending 'it must needs be that' ruling.",
+   "ud_quote": "cc: A cc is the relation between a conjunct and a preceding coordinating conjunction.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:18",
+   "sent": 0,
+   "id": 34,
+   "form": "it",
+   "head": 40,
+   "deprel": "nsubj",
+   "upos": "PRON",
+   "old": {
+    "head": 36,
+    "deprel": "nsubj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "Referential 'it' (the destruction) is the subject of the locative predicate 'upon the face'.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:18",
+   "sent": 0,
+   "id": 35,
+   "form": "must",
+   "head": 40,
+   "deprel": "aux",
+   "upos": "AUX",
+   "old": {
+    "head": 36,
+    "deprel": "aux",
+    "upos": "AUX"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "The modal attaches to the clause head 'face'.",
+   "ud_quote": "An aux (auxiliary) of a clause is a function word associated with a verbal predicate",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:18",
+   "sent": 0,
+   "id": 36,
+   "form": "needs",
+   "head": 40,
+   "deprel": "advmod",
+   "upos": "ADV",
+   "old": {
+    "head": 31,
+    "deprel": "conj",
+    "upos": "VERB"
+   },
+   "stan": true,
+   "single": true,
+   "reason": "In 'must needs be upon the face' (no that-clause), 'needs' is the adverb 'of necessity'; it is not a verb. A copula on a dependent obl is an invalid structure, so a change is required. Flagged because the 'needs' analysis will overlap with the pending 'it must needs be that' ruling; the two should be decided together.",
+   "ud_quote": "A cop (copula) is the relation of a function word used to link a subject to a nonverbal predicate",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:18",
+   "sent": 0,
+   "id": 40,
+   "form": "face",
+   "head": 7,
+   "deprel": "conj",
+   "upos": "NOUN",
+   "old": {
+    "head": 36,
+    "deprel": "obl",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "'face' heads 'it must needs be upon the face', with cop 'be' already on it. The current parse attaches the preceding conjunct 'come' (31) to 'say', so under the first-conjunct convention this clause also attaches to 'say'.",
+   "ud_quote": "the first conjunction is by convention treated as the parent",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:18",
+   "sent": 0,
+   "id": 46,
+   "form": "it",
+   "head": 47,
+   "deprel": "nsubj",
+   "upos": "PRON",
+   "old": {
+    "head": 47,
+    "deprel": "expl",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "In 'it cometh unto men', 'it' refers to the coming destruction, so it is a referential subject, not an expletive.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 22:18",
+   "sent": 0,
+   "id": 47,
+   "form": "cometh",
+   "head": 7,
+   "deprel": "conj",
+   "upos": "VERB",
+   "old": {
+    "head": 36,
+    "deprel": "conj",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "Its current head 'needs' becomes an adverb and cannot host a conjunct. A later conjunct attaches to the first conjunct, 'say'.",
+   "ud_quote": "the first conjunction is by convention treated as the parent",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 1:14",
+   "sent": 0,
+   "id": 27,
+   "form": "Lord",
+   "head": 22,
+   "deprel": "obl",
+   "upos": "PROPN",
+   "old": {
+    "head": 24,
+    "deprel": "nmod",
+    "upos": "PROPN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'unto the Lord' is the addressee of 'exclaim', not a modifier of 'things'.",
+   "ud_quote": "The obl relation is used for a nominal functioning as a non-core (oblique) argument or adjunct.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 1:14",
+   "sent": 0,
+   "id": 32,
+   "form": "Great",
+   "head": 22,
+   "deprel": "parataxis",
+   "upos": "ADJ",
+   "old": {
+    "head": 37,
+    "deprel": "nmod",
+    "upos": "ADJ"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'Great and marvelous are thy works' is an inverted copular clause. The adjectival predicate heads it, takes the slot 'works' held under 'exclaim', and is an example of the things exclaimed.",
+   "ud_quote": "In copular clauses the nonverbal predicate is the head; the copula attaches to it as cop.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 1:14",
+   "sent": 0,
+   "id": 35,
+   "form": "are",
+   "head": 32,
+   "deprel": "cop",
+   "upos": "AUX",
+   "old": {
+    "head": 37,
+    "deprel": "cop",
+    "upos": "AUX"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "The copula attaches to the nonverbal predicate 'Great'.",
+   "ud_quote": "cop: A cop (copula) is the relation of a function word used to link a subject to a nonverbal predicate.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 1:14",
+   "sent": 0,
+   "id": 37,
+   "form": "works",
+   "head": 32,
+   "deprel": "nsubj",
+   "upos": "NOUN",
+   "old": {
+    "head": 22,
+    "deprel": "parataxis",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'thy works' is the subject of the fronted predicate 'Great and marvelous'.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause.",
+   "base": "det-repairs"
+  },
+  {
+   "case": "1nephi 1:14",
+   "sent": 1,
+   "id": 46,
+   "form": "perish",
+   "head": 37,
+   "deprel": "ccomp",
+   "upos": "VERB",
+   "old": {
+    "head": 40,
+    "deprel": "ccomp",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'thou wilt not suffer those who come unto thee that they shall perish' means 'not allow them to perish'. The that-clause is the complement of 'suffer', not of 'come'.",
+   "ud_quote": "A clausal complement of a verb or adjective is a dependent clause which is a core argument.",
+   "base": "det-repairs"
+  }
+ ],
+ "dropped": [
+  [
+   "1nephi 19:19",
+   13,
+   "it",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:17",
+   13,
+   "if",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:17",
+   14,
+   "it",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:17",
+   15,
+   "so",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:17",
+   16,
+   "be",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:17",
+   24,
+   "come",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:18",
+   54,
+   "if",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:18",
+   55,
+   "it",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:18",
+   56,
+   "so",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:18",
+   57,
+   "be",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:18",
+   61,
+   "harden",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:28",
+   23,
+   "if",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:28",
+   24,
+   "it",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:28",
+   25,
+   "so",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:28",
+   26,
+   "be",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 22:28",
+   30,
+   "repent",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 1:14",
+   39,
+   "O",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 1:14",
+   40,
+   "Lord",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 14:25",
+   14,
+   "for",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 14:25",
+   16,
+   "Lord",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 14:25",
+   3,
+   "verse fails: tree"
+  ],
+  [
+   "1nephi 21:22",
+   4,
+   "Lord",
+   "det repair owns this token"
+  ],
+  [
+   "1nephi 21:22",
+   2,
+   "verse fails: tree"
+  ],
+  [
+   "1nephi 22:7",
+   5,
+   "verse fails: tree"
+  ],
+  [
+   "1nephi 22:8",
+   1,
+   "verse fails: tree"
+  ]
+ ]
+}
