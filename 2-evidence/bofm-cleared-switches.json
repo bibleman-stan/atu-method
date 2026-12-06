@@ -793,7 +793,8 @@
         "status": "owed (readers-bofm): extra_seams returns from its 'even' branch before the S-h test, so a heavy even-phrase never opens S-h. FW-SEAM-SC: 'Where even focuses a phrase that fills an empty slot, or a word inside a constituent (not even one), it opens no S-c seam; a heavy phrase may still open S-h.' The fix adds candidates, so it can add breaks: behind a switch, reach report with Skousen beside each changed line, two-lens gate. It licenses breaks only; it is no ground for any join.",
         "state": "owed",
         "notes": [
-          "2026-12-06 built as SEAM_EVEN_SH (readers-bofm even-slot 2f9c03b, default off). Its 4 line changes (2 Ne 27:3, Mosiah 12:3, Mormon 4:18, Ether 15:22: new breaks below the bound before clause-final 'even as' similes) are HELD: S-h opens no break there on its own, and w149 (c) withholds a2 from a clause-final empty-slot even. Whether 'even as' + NP is a phrase or a reduced comparative clause is with atu-nlp-wiki. Re-gate after that answer and after w149's _W130_AMP split."
+          "2026-12-06 built as SEAM_EVEN_SH (readers-bofm even-slot 2f9c03b, default off). Its 4 line changes (2 Ne 27:3, Mosiah 12:3, Mormon 4:18, Ether 15:22: new breaks below the bound before clause-final 'even as' similes) are HELD: S-h opens no break there on its own, and w149 (c) withholds a2 from a clause-final empty-slot even. Whether 'even as' + NP is a phrase or a reduced comparative clause is with atu-nlp-wiki. Re-gate after that answer and after w149's _W130_AMP split.",
+          "2026-12-06 filed as w155 (atu-nlp-wiki ea721da, audited; rec (a): even as + NP is a phrase, so all four similes stay joined). Held on published lines until Stan rules."
         ]
       },
       "PARSE_HEL_3_31_OBL": {
@@ -818,7 +819,10 @@
         "found": "2026-12-06 readers-bofm speech-frame reach (forced splits at a degree-result 'that')",
         "verses": "Hel 6:17 'the Lord had blessed them so long with the riches of the world / that they had not been stirred up'",
         "status": "owed (readers-bofm): FW-BAR-CORREL names so ... that, but the correlative detector misses so + adverb ('so long') ... that, so the published break and the forced split both cross the bar. Fix the detector, reach (published breaks between so + ADV and its that), two-lens gate. Distinct from 'sufficient ... that' (Mosiah 4:24), which is with atu-nlp-wiki.",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-06 atu-nlp-wiki ea721da: Quirk §15.75 p.1145 (an adverbial analysis) and p.1143 (a break is normal before a formal so, that) weigh on FW-BAR-CORREL's so ... that bar as a whole. The bar is in force (m86), but no join that rests on it ships until the wiki says whether its force exceeds its basis (w65). readers-bofm may build the detector fix default off; nothing ships. sufficient ... that is w154 (Stan's)."
+        ]
       }
     }
   },
