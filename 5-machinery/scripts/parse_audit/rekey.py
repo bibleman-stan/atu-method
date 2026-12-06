@@ -52,7 +52,12 @@ def resolver(book, ch, toks=None):
     def resent(x):  # 2 Nephi run: auditors wrote the verse number in "sent" (2 Ne 21 "1 9 of" = verse 1, token 9).
         # Only for a malformed key naming no verse whose (sent, id, form) finds no token at all: read sent as the verse,
         # and take the token only if (id, form) is unique in that verse; sent is corrected to the token's own.
-        if ok.match(x["case"]) or idx[(x["sent"], x["id"], x["form"])] or re.search(rf"(?:^|\D){ch}:\d+\b", x["case"]):
+        if ok.match(x["case"]):  # g2 run (Alma 4, auditor B): a well-formed key whose "sent" is its own verse number
+            if x["case"] in idx[(x["sent"], x["id"], x["form"])] or x["case"] != f"{book} {ch}:{x['sent']}":
+                return x
+            s = byv.get((x["case"], x["id"], x["form"]), [])
+            return dict(x, sent=s[0]) if len(s) == 1 else x
+        if idx[(x["sent"], x["id"], x["form"])] or re.search(rf"(?:^|\D){ch}:\d+\b", x["case"]):
             return x
         v = f"{book} {ch}:{x['sent']}"
         s = byv.get((v, x["id"], x["form"]), [])
@@ -85,7 +90,9 @@ def main(run, out):
     assert rk(fs, {"case": "label", "sent": 2, "id": 3, "form": "Zion", "reason": ""}) == {"case": "x 1:2", "sent": 0, "id": 3, "form": "Zion", "reason": ""}, "calibration: verse-as-sent unresolved"
     assert rk(fs, {"case": "label", "sent": 3, "id": 3, "form": "Zion", "reason": ""}) is None, "calibration: verse-as-sent resolved a verse without the token"
     assert rk(fs, {"case": "label", "sent": 0, "id": 3, "form": "Zion", "reason": ""}) == {"case": "x 1:2", "sent": 0, "id": 3, "form": "Zion", "reason": ""}, "calibration: a real sentence key changed"
-    f2 = resolver("x", "1", [{"case": "x 1:1", "sent": 0, "id": 1, "form": "Zion"}, {"case": "x 1:2", "sent": 1, "id": 1, "form": "Zion"}])
+    assert rk(fs, {"case": "x 1:2", "sent": 2, "id": 3, "form": "Zion", "reason": ""}) == {"case": "x 1:2", "sent": 0, "id": 3, "form": "Zion", "reason": ""}, "calibration: well-formed key with verse-as-sent unresolved"
+    assert rk(fs, {"case": "x 1:2", "sent": 5, "id": 3, "form": "Zion", "reason": ""}) is None, "calibration: well-formed key with a wrong sent resolved"
+    f2 = resolver("x", "1",[{"case": "x 1:1", "sent": 0, "id": 1, "form": "Zion"}, {"case": "x 1:2", "sent": 1, "id": 1, "form": "Zion"}])
     assert rk(f2, {"case": "label", "sent": 1, "id": 1, "form": "Zion", "reason": ""}) is None, "calibration: sentence-vs-verse ambiguity resolved"
     unresolved, conflicts, total, newly, moved = [], [], 0, 0, 0
     for r in data:
