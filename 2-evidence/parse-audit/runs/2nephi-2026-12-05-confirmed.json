@@ -31874,7 +31874,7 @@
     "upos": "ADJ"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'I will trust, and not be afraid': 'not be afraid' shares the subject 'I' and the auxiliary 'will' with 'trust', so it is coordinated with 'trust'. It is not coordinated with the separate clause 'God is my salvation'. Its first conjunct is 'trust' (10).",
    "ud_quote": "the first conjunct is by convention treated as the parent (head) of all other conjuncts (UD conj)"
   },
@@ -31892,7 +31892,7 @@
     "upos": "ADP"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "Causal 'for' opens the clause 'the Lord Jehovah is my strength'. It is not a preposition governing 'Lord'. Under the project convention it is SCONJ, mark on the clause's predicate, 'strength'.",
    "ud_quote": "A marker is the word marking a clause as subordinate to another clause. (UD mark)"
   },
@@ -31910,7 +31910,7 @@
     "upos": "PROPN"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'the Lord Jehovah' is the subject of the copular predicate 'my strength'. The obl reading came only from parsing 'for' as a preposition.",
    "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause. (UD nsubj)"
   },
@@ -31928,7 +31928,7 @@
     "upos": "NOUN"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "The for-clause gives the reason for 'I will trust, and not be afraid' (the Lord is my strength, so I trust and fear not). Under the project convention, a causal for-clause inside a sentence is advcl of the verb it gives the reason for, here the first conjunct 'trust'. The tree stays valid: salvation is the root, trust is parataxis of it, and strength is advcl of trust.",
    "ud_quote": "An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement. (UD advcl)"
   },
@@ -31946,7 +31946,7 @@
     "upos": "VERB"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'Praise..., call..., declare..., make mention...' is one list of four parallel imperatives without a conjunction. 'call' and 'declare' are already conj of 'Praise'. Making the fourth member parataxis is internally inconsistent. All later conjuncts attach to the first one.",
    "ud_quote": "the first conjunct is by convention treated as the parent (head) of all other conjuncts (UD conj)"
   },
@@ -31964,7 +31964,7 @@
     "upos": "VERB"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "In 'make mention that his name is exalted', the that-clause states the content of the noun 'mention', as 'of X' would in 'make mention of X' (nmod on 'mention'). 'make' does not license a that-clause object. UD English attaches a noun's content clause to the noun as acl.",
    "ud_quote": "acl stands for finite and non-finite clauses that modify a nominal. (UD acl)"
   },
@@ -31982,7 +31982,7 @@
     "upos": "PRON"
    },
    "stan": true,
-   "single": true,
+   "single": false,
    "reason": "Once 'inhabitant' is a vocative, nothing is predicated, so nsubj is impossible. 'thou' is the pronoun before the addressed noun ('thou inhabitant', like 'you fools'). UD English treats that pronoun as a determiner-like dependent of the noun. This is flagged stan because 'thou/O thou + noun' vocatives recur throughout scripture, so one class ruling (det vs. the alternative where 'thou' heads and the noun is appos) would settle many tokens.",
    "ud_quote": "The relation determiner (det) holds between a nominal head and its determiner. (UD det)"
   },
@@ -32000,7 +32000,7 @@
     "upos": "NOUN"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'thou inhabitant of Zion' names the person addressed by the imperatives 'Cry out and shout'. Nothing is predicated of it, so it is a vocative of the root 'Cry', not a paratactic clause.",
    "ud_quote": "The vocative relation is used to mark a dialogue participant addressed in text (UD vocative)"
   },
@@ -32018,7 +32018,7 @@
     "upos": "ADP"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "Causal 'for' opens the reason clause 'great is the Holy One of Israel'. Under the project convention it is SCONJ, mark on the clause predicate 'great'.",
    "ud_quote": "A marker is the word marking a clause as subordinate to another clause. (UD mark)"
   },
@@ -32036,7 +32036,7 @@
     "upos": "ADJ"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "This is an inverted copular clause meaning 'the Holy One of Israel is great'. 'great' is the nonverbal predicate and heads the clause, with cop 'is' and nsubj 'One'. The clause gives the reason for 'Cry out and shout', so under the convention it is advcl of the first conjunct, 'Cry'.",
    "ud_quote": "An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement. (UD advcl)"
   },
@@ -32054,7 +32054,7 @@
     "upos": "AUX"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "The copula depends on the nonverbal predicate 'great', not on the subject 'One'.",
    "ud_quote": "A cop is the relation of a function word used to link a subject to a nonverbal predicate (UD cop)"
   },
@@ -32072,7 +32072,7 @@
     "upos": "NOUN"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'the Holy One of Israel' is the subject of the inverted predicate 'great'. It does not head the clause and is not parataxis of 'Cry'. The resulting tree is valid: Cry is root, great is advcl of Cry, and One is nsubj of great.",
    "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause. (UD nsubj)"
   },

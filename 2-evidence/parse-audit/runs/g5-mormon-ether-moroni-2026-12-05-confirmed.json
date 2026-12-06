@@ -36284,7 +36284,7 @@
     "upos": "PRON"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'Now I, Moroni, ... I had supposed': the first 'I' is the speaker, and nobody is addressing him, so vocative is wrong. The second 'I' (0.21, nsubj) picks it up again, which makes it a fronted, left-dislocated subject. The appositive 'Moroni' stays on it, and the tree is still valid.",
    "ud_quote": "dislocated: 'This is used for fronted or postposed elements that do not fulfill the usual core grammatical relations of a sentence.' vocative: 'used to mark a dialogue participant addressed in text'."
   },
@@ -36302,7 +36302,7 @@
     "upos": "SCONJ"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'have not as yet perished': no subordinate clause follows 'as', because 'perished' heads a main conjunct, so mark/SCONJ is wrong. 'as yet' means 'so far', and 'as' is a degree adverb on 'yet', like 'as' in 'as soon'.",
    "ud_quote": "advmod: 'An adverbial modifier of a word is a (non-clausal) adverb or adverbial phrase that serves to modify a predicate or a modifier word.' mark: 'A marker is the word marking a clause as subordinate to another clause.'"
   },
@@ -36320,7 +36320,7 @@
     "upos": "PART"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "In 'I make not myself known' (EModE V-not = 'I do not make myself known'), the negation falls on the finite predicate 'make', not on the secondary predicate 'known'.",
    "ud_quote": "advmod: 'An adverbial modifier of a word is a (non-clausal) adverb or adverbial phrase that serves to modify a predicate or a modifier word.'"
   },
@@ -36374,7 +36374,7 @@
     "upos": "ADV"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'whithersoever I can [wander]' is an adverbial clause of place. The wh-ever adverb sits inside that clause, which is headed by the promoted auxiliary 'can' because the verb is elided. It does not modify 'wander' directly.",
    "ud_quote": "advmod: 'An adverbial modifier of a word is a (non-clausal) adverb or adverbial phrase that serves to modify a predicate or a modifier word.'"
   },
@@ -36392,7 +36392,7 @@
     "upos": "AUX"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'(whithersoever) I can' is subordinated by the wh-ever word and gives the place of the wandering. It is not a juxtaposed independent clause, so parataxis is wrong and advcl of 'wander' is right. 'can' heads it because the verb is elided.",
    "ud_quote": "advcl: 'An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement.'"
   },
@@ -36410,7 +36410,7 @@
     "upos": "NOUN"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "In meaning, 'for the safety of mine own life' is the purpose of the wandering: he wanders to keep his life safe. It does not belong to the short elliptical place clause 'whithersoever I can'.",
    "ud_quote": "obl: 'The obl relation is used for a nominal (noun, pronoun, noun phrase) functioning as a non-core (oblique) argument or adjunct.'"
   },
@@ -36428,7 +36428,7 @@
     "upos": "ADJ"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'contrary to that which I had supposed' describes the act of writing more: he had supposed he would write no more, as the following for-clause says. It does not describe the things themselves. It is a comma-set adjunct adjectival predicate on 'write', which UD English annotates as advcl, so amod of 'things' is wrong.",
    "ud_quote": "advcl: 'An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement.' amod: 'any adjective or adjectival phrase that serves to modify the meaning of the nominal.'"
   },
@@ -36446,7 +36446,7 @@
     "upos": "ADJ"
    },
    "stan": false,
-   "single": true,
+   "single": false,
    "reason": "'that perhaps they may be of worth' is an EModE purpose clause (that + may). 'write' already has its object ('things'), so the clause is a modifier, not a core complement, and advcl replaces ccomp. 'worth' is the object of 'of' and means 'value', so it is a NOUN.",
    "ud_quote": "advcl: 'An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement.' ccomp: 'A clausal complement of a verb or adjective is a dependent clause which is a core argument.'"
   },

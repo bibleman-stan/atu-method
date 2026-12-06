@@ -57,8 +57,13 @@ def resolver(book, ch, toks=None):
                 return x
             s = byv.get((x["case"], x["id"], x["form"]), [])
             return dict(x, sent=s[0]) if len(s) == 1 else x
-        if idx[(x["sent"], x["id"], x["form"])] or re.search(rf"(?:^|\D){ch}:\d+\b", x["case"]):
+        if idx[(x["sent"], x["id"], x["form"])]:
             return x
+        m = re.search(rf"(?:^|\D){ch}:(\d+)\b", x["case"])
+        if m:  # g1 run (Mosiah 14, auditor B): a label naming its verse, with a "sent" no sentence of the chapter has
+            v = f"{book} {ch}:{m.group(1)}"  # take the token only if (id, form) is unique in the named verse
+            s = byv.get((v, x["id"], x["form"]), [])
+            return dict(x, case=v, sent=s[0]) if len(s) == 1 else x
         v = f"{book} {ch}:{x['sent']}"
         s = byv.get((v, x["id"], x["form"]), [])
         return dict(x, case=v, sent=s[0]) if len(s) == 1 else x
@@ -92,6 +97,9 @@ def main(run, out):
     assert rk(fs, {"case": "label", "sent": 0, "id": 3, "form": "Zion", "reason": ""}) == {"case": "x 1:2", "sent": 0, "id": 3, "form": "Zion", "reason": ""}, "calibration: a real sentence key changed"
     assert rk(fs, {"case": "x 1:2", "sent": 2, "id": 3, "form": "Zion", "reason": ""}) == {"case": "x 1:2", "sent": 0, "id": 3, "form": "Zion", "reason": ""}, "calibration: well-formed key with verse-as-sent unresolved"
     assert rk(fs, {"case": "x 1:2", "sent": 5, "id": 3, "form": "Zion", "reason": ""}) is None, "calibration: well-formed key with a wrong sent resolved"
+    # label naming its verse with a sentence number no sentence has: resolves in the named verse only
+    assert rk(fs, {"case": "x 1:2 pair", "sent": 7, "id": 3, "form": "Zion", "reason": ""}) == {"case": "x 1:2", "sent": 0, "id": 3, "form": "Zion", "reason": ""}, "calibration: verse-named label with a bad sent unresolved"
+    assert rk(fs, {"case": "x 1:1 pair", "sent": 7, "id": 3, "form": "Zion", "reason": ""}) is None, "calibration: verse-named label resolved in a verse without the token"
     f2 = resolver("x", "1",[{"case": "x 1:1", "sent": 0, "id": 1, "form": "Zion"}, {"case": "x 1:2", "sent": 1, "id": 1, "form": "Zion"}])
     assert rk(f2, {"case": "label", "sent": 1, "id": 1, "form": "Zion", "reason": ""}) is None, "calibration: sentence-vs-verse ambiguity resolved"
     unresolved, conflicts, total, newly, moved = [], [], 0, 0, 0
