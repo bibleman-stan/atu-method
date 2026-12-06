@@ -708,6 +708,11 @@
         "found": "2026-12-05 readers-bofm validator repoint (branch validator-repoint 5d26f97): line_final_ud's new hits on the published text",
         "verses": "2 Ne 9:40 'for if ye do,', Mosiah 13:26 'for if ye had,', Alma 33:13 'if ye do,', Ether 11:8 'and inasmuch as they did' (Ether 11:8's line end is fixed in the Stage B release)",
         "status": "owed (parse audit): an auxiliary standing for an elided verb phrase ('if ye do') is hung on the next clause's verb; UD: the stranded auxiliary heads its own clause (ellipsis promotion). Sweep the class (two auditors + adjudicator), then the engine sees a complete conditional frame and w101 (a) joins it to its main clause. Alma 13:3 (right-node raising 'with, / and according to,') is a separate review item."
+      },
+      "W141_PURPOSE_PAIR_JOIN": {
+        "found": "atu-nlp-wiki w141 (a) = atu-method m131, Stan 2026-12-05 (verified); carried into {FW-WT-PAIR}",
+        "verses": "must-join: 1 Ne 4:36 (Stan's line 'that the Jews might not know concerning our flight into the wilderness, / lest they should pursue us and destroy us.'), Alma 26:25; must-split (size): Mosiah 2:4, Alma 58:15; must-split (outside the frame): Mosiah 19:29, Mosiah 18:16",
+        "status": "owed (readers-bofm): in the pair weight, m107's split does not act when the pair is inside a that / so that / in order that / lest / except / for fear that clause with a modal from {can, could, may, might, should, would} or none (or a purpose 'to' with one 'to'), and the second member repeats no subject or operator, has no own negation and keeps its tense; FW-WT-PAIR size (2) decides. Lifts the m131 freeze on the class-(b) m107 fix: build both together, default-off switch, reach + two-lens gate."
       }
     }
   },
