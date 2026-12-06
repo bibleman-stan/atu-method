@@ -815,7 +815,8 @@
         "state": "ruled; switch retirement owed",
         "notes": [
           "2026-12-06 built as SEAM_EVEN_SH (readers-bofm even-slot 2f9c03b, default off). Its 4 line changes (2 Ne 27:3, Mosiah 12:3, Mormon 4:18, Ether 15:22: new breaks below the bound before clause-final 'even as' similes) are HELD: S-h opens no break there on its own, and w149 (c) withholds a2 from a clause-final empty-slot even. Whether 'even as' + NP is a phrase or a reduced comparative clause is with atu-nlp-wiki. Re-gate after that answer and after w149's _W130_AMP split.",
-          "2026-12-06 filed as w155 (atu-nlp-wiki ea721da, audited; rec (a): even as + NP is a phrase, so all four similes stay joined). Held on published lines until Stan rules."
+          "2026-12-06 filed as w155 (atu-nlp-wiki ea721da, audited; rec (a): even as + NP is a phrase, so all four similes stay joined). Held on published lines until Stan rules.",
+          "2026-12-06: cause found (readers-bofm 6903d9c): not D5 but S-h 1 + FW-MOT-REF +1 (a simile's standard read as a new referent) + read-aloud 3 = threshold. atu-method: no -5 weight (the canon gives none); w163 (a) (ruled, audit pending) removes FW-MOT-REF at that seam, so the four stay joined; SEAM_EVEN_SH retires (never on main). Case sent to atu-nlp-wiki for w163."
         ]
       },
       "PARSE_HEL_3_31_OBL": {
@@ -841,7 +842,8 @@
         "notes": [
           "2026-12-06: FW-SEAM-SC carries w143 (b) after the reach report; the wiki's row expected 'hundreds of verses', the reach found 56 breaks. Relayed to atu-nlp-wiki.",
           "2026-12-06 atu-nlp-wiki 700721a recorded the reach on the w143 row. The flagged scope rows (19 run-on right lines; 2 Ne 2:30, 8:19; 3 with no separator; distributives Mosiah 18:27, Alma 11:44, 3 Ne 7:14, Mormon 4:9; 2 Ne 3:7) are under research at the wiki: they stay in review, out of the switch's release, until it answers.",
-          "2026-12-06 built as SEAM_W143 (readers-bofm w143-appos d18042a; W118 folded in, default off). atu-method: NOT gated - below the bound it CLOSES the host | appositive seam (260 seams barred), but FW-SEAM-SC says 'weighed by length ... a weight, not a bar (w65)'. Owed: a join weight (w118's -2 as the starting size, any host), the delta vs the closed build flagged 'weight overcome'; confirm SEAM_OUTER_ATU keeps the 2 past-bound seams closed (must-not 3 Ne 8:5). Engine items: Alma 29:11 silent moved break leaves a subject line-final (SUBJ guard must check moved breaks); Mormon 3:18 parse tags 'tribes' a vocative (lever 2). Held: the w159 13, 2 Ne 8:19 (w160), 2 Ne 3:7 (w161)."
+          "2026-12-06 built as SEAM_W143 (readers-bofm w143-appos d18042a; W118 folded in, default off). atu-method: NOT gated - below the bound it CLOSES the host | appositive seam (260 seams barred), but FW-SEAM-SC says 'weighed by length ... a weight, not a bar (w65)'. Owed: a join weight (w118's -2 as the starting size, any host), the delta vs the closed build flagged 'weight overcome'; confirm SEAM_OUTER_ATU keeps the 2 past-bound seams closed (must-not 3 Ne 8:5). Engine items: Alma 29:11 silent moved break leaves a subject line-final (SUBJ guard must check moved breaks); Mormon 3:18 parse tags 'tribes' a vocative (lever 2). Held: the w159 13, 2 Ne 8:19 (w160), 2 Ne 3:7 (w161).",
+          "2026-12-06: Stan ruled atu-nlp-wiki w159 (a) (relayed; batch audit pending, 914e077): a joined appositive's right edge opens no S-c / S-f seam of its own below the bound; what follows is decided by its own seam. Four rows join (2 Ne 2:30 on the appositive reading, Moroni 10:4, Mormon 9:22, 2 Ne 27:34). The w159 hold lifts on clearance."
         ]
       },
       "CORREL_SO_ADV_MISS": {
@@ -852,7 +854,8 @@
         "notes": [
           "2026-12-06 atu-nlp-wiki ea721da: Quirk §15.75 p.1145 (an adverbial analysis) and p.1143 (a break is normal before a formal so, that) weigh on FW-BAR-CORREL's so ... that bar as a whole. The bar is in force (m86), but no join that rests on it ships until the wiki says whether its force exceeds its basis (w65). readers-bofm may build the detector fix default off; nothing ships. sufficient ... that is w154 (Stan's).",
           "2026-12-06 atu-nlp-wiki acbf3e6 filed w156 (so/such ... that: bar or weight under w65; rec (b) weight; audit pending). Hel 6:17 joined is 29 words, 33 syllables (atu-method count, pronouncing dictionary): inside the bound, so the wiki reads it as joining under either answer; only the 25-word proxy puts it past (OUTER_BOUND_WORD_PROXY). Held until w156 is audited and ruled.",
-          "2026-12-06 atu-nlp-wiki 700721a: w156 audited, recommendation (b) unchanged, now stated to narrow w37's clarified correlative veto (Quirk §14.13 p.1000; §15.49 Note [b] p.1109). Awaits Stan; Hel 6:17 stays held."
+          "2026-12-06 atu-nlp-wiki 700721a: w156 audited, recommendation (b) unchanged, now stated to narrow w37's clarified correlative veto (Quirk §14.13 p.1000; §15.49 Note [b] p.1109). Awaits Stan; Hel 6:17 stays held.",
+          "2026-12-06 built as SEAM_W156 (readers-bofm w156-correl 6903d9c, default off); reach read-aloud 6 (1 Ne 7:8, Alma 16:11, 51:13, Hel 6:17, 3 Ne 1:27, 10:2). atu-method: the weight sits only on seams between the degree word and 'that' (not inside the result clause; 1 Ne 7:8's '/ should speak' is a subject cut, FW-GUARD-STATUS); the -5 must be shown overcomeable (FW-KEEP-CEIL calibration point) or lowered; parse class owed: result clause hung on the verb (1 Ne 15:27, Alma 22:30, Moroni 9:5, Alma 36:11, 52:36, 56:56). Gate with the reconciled bound."
         ]
       },
       "NOT_LINE_BAR_TOO_WIDE": {
