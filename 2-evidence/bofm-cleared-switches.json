@@ -984,7 +984,8 @@
           "2026-12-06 hold-lift gate 1 (section 21): Jacob 4:12 released; Mosiah 14:3 kept (build's series join rejected), its barred 'hid / as it were' break -> ASIDE_STRANDED_VERB.",
           "2026-12-06 section 22: 113 undecided-only verses stay published (review, m41); gating 92 barred-cut (wf_75743ef0-b33), then 96 m140-grammar + 6 open-seam.",
           "2026-12-06 section 23: barred-cut 92 gated - 11 released, 81 kept; next m140-grammar 96 + open-seam 6.",
-          "2026-12-06 section 24: barred-cut release 4361f89 live MATCH v429 (10); Alma 11:25 lifted layout (dash split after 'unto thee--') to the next hold-lift packet; 2 Ne 10:24 lifts with SEAM_ASIDE_STRANDED."
+          "2026-12-06 section 24: barred-cut release 4361f89 live MATCH v429 (10); Alma 11:25 lifted layout (dash split after 'unto thee--') to the next hold-lift packet; 2 Ne 10:24 lifts with SEAM_ASIDE_STRANDED.",
+          "2026-12-06 section 25: m140 set gated - release Alma 3:11, 22:29, 46:35, 58:41, 3 Ne 28:6, Moroni 5:2, 9:25 (long lines) and Alma 20:26, Mormon 5:10 (open-seam splits); 93 kept. The first full pass over the held queue is complete."
         ]
       },
       "ASIDE_STRANDED_VERB": {
@@ -999,7 +1000,9 @@
         "found": "2026-12-06 re-gate barred-cut set (gate section 23, wf_75743ef0-b33)",
         "verses": "60 of 92 held verses where both lenses refuted the engine's bar on the published break; per-verse list in private regate-rerun-2026-12-06/2da63f9/gate-barred-cut-verdicts.tsv (OM_bar_ok / AT_bar_ok both False)",
         "status": "owed: Lane B (m147), one bar family per branch: RBAR-LONE / address (16 refuted: fires when the address shares its line), speech-frame bar (7: postposed tags are FW-QUOTE, not FW-PERFORMATIVE), complement-cut bar (7), defining-relative bar on clause-final relatives (5: w87 (b) seam, not a bar), others 1-2 each. Must-not: the refuted verses keep their published breaks; must-find: the 21 confirmed bars still fire. Reach report per family, since these bars shape non-held output too.",
-        "notes": []
+        "notes": [
+          "2026-12-06 m140 gate (section 25): both lenses refuted the bar on the published break in 67 of 102 more; list in private gate-m140-verdicts.tsv."
+        ]
       },
       "GAP_FLOOR_PRED_SERIES": {
         "found": "2026-12-06 readers-bofm probe of Mosiah 14:3 (gate section 21's series join)",
@@ -1017,7 +1020,9 @@
         "found": "2026-12-06 ASIDE_STRANDED gate (section 24)",
         "verses": "1 Ne 18:25 ('...wilderness, / that there were beasts ...'); likely more in the m140 set",
         "status": "owed: Lane B: the OUTER_ATU / outer_open test fails a past-bound seam before a long content clause's 'that'/'whether', though FW-BAR-COMP lets 'a long one ... release at its *that* or *whether* without going to review' (w121 (b), w124 (a)). Must-find: 1 Ne 18:25's that-seam counts as open past the bound.",
-        "notes": []
+        "notes": [
+          "2026-12-06 m140 gate (section 25): both lenses found an open seam in 24 of 102 engine 'no open seam' long lines (content clause that, clause-final w87 (b) relative, or-member with its own complement); list in private gate-m140-verdicts.tsv (OM_open_seam / AT_open_seam both True)."
+        ]
       },
       "ASIDE_RESUMED_OBJ": {
         "found": "2026-12-06 ASIDE_STRANDED gate (section 24)",

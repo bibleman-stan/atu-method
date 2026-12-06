@@ -386,3 +386,17 @@ Both lenses rejected decoys X and Y. Basis: FW-SEAM-SF, "an aside never leaves a
 **Barred-cut re-gate release (readers-bofm 4361f89): live MATCH on sw v429** for 2 Ne 16:1, Jacob 4:4, Mosiah 25:4, Alma 23:3, 39:9, 51:30, 58:22, Hel 3:16, 14:20 and Ether 14:21.
 
 **Alma 11:25 is not released** (v5 unchanged, live MATCH). Its DASH_HELD hold also acts in the engine, so lifting it adds a break after *unto thee--* that the lenses never saw. atu-method does not add a per-hold exemption: that is a new integration shape and needs the §7.3 audit. The lifted layout goes to the next hold-lift packet.
+
+## 25. Re-gate, m140 set: 96 long-line + 6 open-seam held verses (wf_e00d6901-ed0, 2026-12-06)
+
+All ten agents (5 packets × 2 lenses) rejected both decoys. Each lens checked three things: that the published break is truly barred, that no seam in the build's long line is open, and that nothing is over-merged. Per-verse verdicts are in readers-bofm's private folder (regate-rerun-2026-12-06/2da63f9/gate-m140-verdicts.tsv).
+
+- **Release (ACCEPT from both):**
+  - m140 long lines, 7: Alma 3:11, Alma 22:29, Alma 46:35, Alma 58:41, 3 Ne 28:6, Moroni 5:2, Moroni 9:25.
+  - FW-SIZE-OUTER open-seam splits, 2: Alma 20:26, Mormon 5:10.
+- **Keep published, 93:** 74 REJECT from both, the rest DOUBT or split. Of the open-seam six, Alma 43:25, 56:37 and 57:28 were rejected by both lenses and Ether 2:1 had DOUBT / REJECT.
+- **The engine's claims failed here as they did in the barred-cut set:**
+  - Both lenses refuted the bar on the published break in 67 of 102.
+  - Both found an open seam in the engine's "no open seam" long line in 24. Examples: a long content clause's *that* (w121 (b), as in 1 Ne 10:12), a clause-final w87 (b) relative (1 Ne 13:28), and a coordinated *or*-member with its own complement (1 Ne 10:14).
+  - These feed ENGINE_BAR_MISFIRES and OUTER_ATU_CONTENT_RELEASE.
+- **Receipt caution:** one lens cited atu-method's own reading of 3 Ne 6:20 (section 19) as support. That reading is analysis, not canon, and the verdict it supported was a REJECT (keep published), so no release rests on it.
