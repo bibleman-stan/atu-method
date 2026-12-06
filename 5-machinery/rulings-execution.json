@@ -154,6 +154,10 @@
     "m133": {
       "status": "owed",
       "tracker": "readers-bofm: pin 1 Ne 4:15 to Stan's lines (asked 2026-12-05); the S-h calibration that should produce the break stays owed, 1 Ne 4:15 its must-find (Decision-Log m133)"
+    },
+    "m138": {
+      "status": "owed",
+      "tracker": "readers-bofm: pin 1 Ne 6:6 as one line (asked 2026-12-05); the wiki's Type II grading of the with-object class stays owed, 1 Ne 6:6 its must-find (Decision-Log m138)"
     }
   }
 }
