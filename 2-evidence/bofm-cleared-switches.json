@@ -821,7 +821,8 @@
         "status": "owed (readers-bofm): FW-BAR-CORREL names so ... that, but the correlative detector misses so + adverb ('so long') ... that, so the published break and the forced split both cross the bar. Fix the detector, reach (published breaks between so + ADV and its that), two-lens gate. Distinct from 'sufficient ... that' (Mosiah 4:24), which is with atu-nlp-wiki.",
         "state": "owed",
         "notes": [
-          "2026-12-06 atu-nlp-wiki ea721da: Quirk §15.75 p.1145 (an adverbial analysis) and p.1143 (a break is normal before a formal so, that) weigh on FW-BAR-CORREL's so ... that bar as a whole. The bar is in force (m86), but no join that rests on it ships until the wiki says whether its force exceeds its basis (w65). readers-bofm may build the detector fix default off; nothing ships. sufficient ... that is w154 (Stan's)."
+          "2026-12-06 atu-nlp-wiki ea721da: Quirk §15.75 p.1145 (an adverbial analysis) and p.1143 (a break is normal before a formal so, that) weigh on FW-BAR-CORREL's so ... that bar as a whole. The bar is in force (m86), but no join that rests on it ships until the wiki says whether its force exceeds its basis (w65). readers-bofm may build the detector fix default off; nothing ships. sufficient ... that is w154 (Stan's).",
+          "2026-12-06 atu-nlp-wiki acbf3e6 filed w156 (so/such ... that: bar or weight under w65; rec (b) weight; audit pending). Hel 6:17 joined is 29 words, 33 syllables (atu-method count, pronouncing dictionary): inside the bound, so the wiki reads it as joining under either answer; only the 25-word proxy puts it past (OUTER_BOUND_WORD_PROXY). Held until w156 is audited and ruled."
         ]
       },
       "NOT_LINE_BAR_TOO_WIDE": {
