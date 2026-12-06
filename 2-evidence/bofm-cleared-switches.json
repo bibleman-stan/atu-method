@@ -380,7 +380,7 @@
       "W93_REVIEW_LISTER_NOT_BUILT": {
         "found": "2026-12-04 w93 audited (atu-nlp-wiki 5e14c57); framework l.80, l.242, l.250 carried by atu-method",
         "verses": "1 Ne 4:17 and 4:36 (review first; then Stan as v4 reader chooses his three lines or Skousen two); restrictive-read published breaks wait for review: 2 Ne 29:8, Mosiah 19:25, Alma 7:3, Alma 46:21 x2, Alma 47:1, Alma 56:43, Alma 30:40; Mosiah 18:10 excepted (Stan line, m92)",
-        "status": "readers-bofm: detector as review lister (report only), every candidate to a two-reader review on stripped text (m95); published lines kept (m41) 2026-12-04: two-reader review done (readers-bofm w93-review-2026-12-04.md): 35 candidates, agreed 30 (nonrestrictive 21, complement 8, restrictive 1), split 5. 1 Ne 4:17 and 4:36 nonrestrictive confirmed -> Stan v4 choice put to him (his three lines vs Skousen two). Splits: Alma 12:32 needs nothing (break = aside resumption); 1 Ne 11:7, 2 Ne 3:5, Jacob 3:9, Alma 30:49 published joined, wait on the wiki l.95/l.100 activation answer."
+        "status": "readers-bofm: detector as review lister (report only), every candidate to a two-reader review on stripped text (m95); published lines kept (m41) 2026-12-04: two-reader review done (readers-bofm w93-review-2026-12-04.md): 35 candidates, agreed 30 (nonrestrictive 21, complement 8, restrictive 1), split 5. 1 Ne 4:17 and 4:36 nonrestrictive confirmed -> Stan v4 choice put to him (his three lines vs Skousen two). Splits: Alma 12:32 needs nothing (break = aside resumption); 1 Ne 11:7, 2 Ne 3:5, Jacob 3:9, Alma 30:49 published joined, wait on the wiki l.95/l.100 activation answer. m132 ruled 2026-12-05 (Stan: \"m132 - skousen's two is better\"): 1 Ne 4:17 takes Skousen's two lines, 'into my hands for this cause-- / that I might obtain the records', no pin; the published lines (break before 'for this cause') change once the rules build it."
       },
       "W98_FRAME_JOIN_NOT_BUILT": {
         "found": "2026-12-04 Stan ruled w98 (f) (verified: his \"while you work on that in tandem: w98 f\", atu-nlp-wiki session 22:32); framework l.104, l.182, ceiling bullet carried by atu-method",
@@ -599,7 +599,7 @@
       "W124_THOUGHT_VERB_CONTENT": {
         "found": "atu-nlp-wiki w124 (a), Stan 2026-12-05 'w124 - a' (verified in the wiki transcript ae6672c8, origin human; row at 00b771d); carried into FW-BAR-COMP",
         "verses": "1 Ne 4:17 'And again, I knew / that the Lord had delivered Laban into my hands' (no longer barred; weighed)",
-        "status": "owed (readers-bofm): extend W121_INDIRECT_SPEECH_WEIGHED's join-default from speech frames to thought and knowledge verbs (think, believe, know and the like) taking a content clause (that / whether / if): short joins, long may release at its that or whether. Infinitival complements (hope to, expect to, wish to) stay barred. Build after W121's; reach report through the two-lens gate before anything ships.",
+        "status": "owed (readers-bofm): extend W121_INDIRECT_SPEECH_WEIGHED's join-default from speech frames to thought and knowledge verbs (think, believe, know and the like) taking a content clause (that / whether / if): short joins, long may release at its that or whether. Infinitival complements (hope to, expect to, wish to) stay barred. Build after W121's; reach report through the two-lens gate before anything ships. Must-not: 1 Ne 4:17 keeps 'I knew that ...' joined (m132, Skousen's two).",
         "state": "owed"
       },
       "W108_EXTRAPOSED_SUBJECT": {
