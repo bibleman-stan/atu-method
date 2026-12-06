@@ -8,6 +8,8 @@ worry-beads, which is the documented failure mode of exactly this pattern.
 Promoted entries move to [[CLAUDE.md]], a guard in `5-machinery/hooks/`, or a check in `5-machinery/scripts/`, and are struck through
 here with the date and destination.
 
+**A lesson that recurs after it was promoted to prose is promoted next time to a check, never to more prose** (m137, Stan 2026-12-05). The evidence: standing default #7 was read every turn from 2026-08-09 and did not stop four recurrences; the promotions that held are the ones that became checks.
+
 **Promotion audit run 2026-08-09** — the first time this loop has fired in the
 program's history. Five captures became **two amendments, no new numbered rules**,
 per the schema-budget principle that a constitution should compound discipline
@@ -25,6 +27,7 @@ precedence claim about the methodology.
 
 ## Promoted
 
+- ~~**[2026-12-02] / [2026-12-05] A definition or ruling stated from recall**~~ → **mechanism** (m137): `5-machinery/hooks/canon_claim_check.py`. Narrow by measurement: a read-check catches only recall, and three of the four instances were misreadings after a read, so it flags only negative canon claims whose subject no recent framework search touched (10 fires in 2,715 messages on the calibration transcript, the cleft message among them). Warning week from 2026-12-06, then the blocking decision.
 - ~~**[2026-08-09] Proxy-trust — verify the artifact, never a stand-in**~~ → CLAUDE.md #7, 2026-08-09
 - ~~**[2026-08-09] Do not propose what the repo has already tried**~~ → CLAUDE.md #7 (same amendment), 2026-08-09
 - ~~**[2026-08-09] Do not architect from an uninventoried system**~~ → CLAUDE.md #7 (same amendment), 2026-08-09

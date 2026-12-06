@@ -142,6 +142,10 @@
     "m134": {
       "status": "owed",
       "tracker": "routed to atu-nlp-wiki as w135 (pending Stan there); readers-bofm queue: purpose counts re-run on the corrected parse; ledger PURPOSE_INFINITIVAL_VS_FINITE"
+    },
+    "m137": {
+      "status": "owed",
+      "tracker": "built: 5-machinery/hooks/canon_claim_check.py, registered in .claude/settings.json (Stop; PostToolUse SendMessage), warning mode from 2026-12-06; owed: the blocking decision on or after 2026-12-13 from its fire log, recorded in Decision-Log m137"
     }
   }
 }

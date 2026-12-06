@@ -112,5 +112,28 @@
     "additionalDirectories": [
       "c:\\Users\\bibleman\\work\\atu-nlp-wiki"
     ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 C:/Users/bibleman/repos/atu-method/5-machinery/hooks/canon_claim_check.py"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "SendMessage",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 C:/Users/bibleman/repos/atu-method/5-machinery/hooks/canon_claim_check.py"
+          }
+        ]
+      }
+    ]
   }
 }
