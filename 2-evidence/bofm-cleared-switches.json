@@ -990,7 +990,8 @@
         "verses": "first entries: Mosiah 14:3 (wiki: v5 'and we hid / as it were our faces' breaks FW-SEAM-SF / FW-BAR-COMP; a61 readers split on the object reading); Jacob 4:12 (m140 packet); Jacob 4:13, Alma 36:7, 36:30, 3 Ne 27:27 once the SPEECH_ADVCL fix ships (they build as v5, so the holds can simply lift)",
         "status": "owed: a hold-lift step in the train (m147): after each fix ships, the held verses whose cause it fixed are re-gated (two lenses) against main and either released or kept; verses that now build as v5 leave the hold list with no line change",
         "notes": [
-          "2026-12-06 Jacob 4:12: after W135 the engine splits before 'as to attain' (v5 has it) and no longer cuts 'attain / to', so both lines are below the bound and m140 does not reach it; the published barred cut is still live (v427), so it moves from the m140 track to the hold-lift gate. Mosiah 2:26 added (m121, UD-fold held)."
+          "2026-12-06 Jacob 4:12: after W135 the engine splits before 'as to attain' (v5 has it) and no longer cuts 'attain / to', so both lines are below the bound and m140 does not reach it; the published barred cut is still live (v427), so it moves from the m140 track to the hold-lift gate. Mosiah 2:26 added (m121, UD-fold held).",
+          "2026-12-06 triage of 1,494 held (gate section 20): lift 131 + 8 (build = v5); keep published 442 (within bound, v5 break open, m41) + 4; review, layout kept 582 + 21; gate 313 (155 barred-cut + 151 m140 grammar-barred + 7 open-seam), re-cut at current main, in workflow batches."
         ]
       }
     }

@@ -288,3 +288,19 @@ SEAM_SLOT_FILLED (class COMPLEMENT_BAR_SLOT_FILLED) is built, default off. It wo
 - Under the object reading the break is barred. FW-SEAM-SF says an aside never leaves at the end of a line "a verb whose required complement lies past the aside", and FW-BAR-COMP applies too.
 - But this verse was left out of SHIFTED_OBJECT_READ_AS_APPOS because its two blind readers split, and it is on switch-gate-held.
 - It is below the bound, so m140 does not reach it. It goes to the hold-lift gate (two lenses, with the a61 split shown) and does not change automatically (m41).
+
+## 20. Held-verse triage (readers-bofm re-gate rerun at 7807344, private reviews/regate-rerun-2026-12-06/; 2026-12-06)
+
+The 1,494 held, unpinned verses, sorted by what each needs:
+- **131: the default build equals v5.** Nothing to gate. The hold lifts, with no line change.
+- **442: within the bound, and the published break is not barred.** The engine would only pick a different open break. m41 keeps the published lines, so these are settled as published, and nothing is gated.
+- **582 ("outer_open only"): moved out of the m140 set into review, published layout kept.** The packet script counted a published break as "barred" when it merely fails FW-SIZE-OUTER's complete-ATU test past the bound. m140 is narrower: "where no seam is open AND the published break there is one the canon bars". FW-SIZE-OUTER: "Where no such seam exists, the line stays long and goes to review with its published layout kept (m41; FW-REVIEW). Except where the published break is one the canon bars". A seam that is not open is not a bar.
+- **21: review tier, past the bound** (FW-REVIEW). Published kept.
+- **To gate (two lenses, decoys):**
+  - Set 1: 155 barred cuts within the bound (bars: 72 undecided, 60 grammar, 26 ruling, 15 floor, 2 ours, 1 guard).
+  - m140: 151 past-bound lines where the published break is grammar-barred.
+  - 7 past-bound lines with a named open seam.
+  - 313 verses in all.
+- Other: 8 past-bound lines that already equal v5 (lift), and 4 past-bound lines with an open seam and no barred break (published kept).
+
+The packets were cut at 7807344, before W135. They are to be re-cut at current main before gating. Jacob 4:12, for one, leaves m140, because W135 opens *as to attain*; it goes to the hold-lift set.
