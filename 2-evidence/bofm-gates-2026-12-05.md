@@ -247,3 +247,18 @@ Engine classes (Lane B):
 - W135_NOT_PURPOSE (*to* + NP, a postponed subject, or an infinitive defining a noun is read as purpose).
 
 Open question for readers-bofm: why do the published lines of Jacob 4:12, the anchor of w164 (a)'s *attain to* bar, still break there after W164 shipped? **Answered (readers-bofm, verified: `switch-gate-held.txt` line 686):** Jacob 4:12 is held (its engine line is past the bound, review list), so W164 could not reach it. It goes to the next m140 packet: past the bound, where the published break is barred and no seam is open, the engine's long line replaces the cut after the two-lens gate.
+
+## 18. SPEECH_ADVCL misfire fix cleared as v5-unchanged; SLOT_FILLED queued (readers-bofm speech-misfires 0b070fe, 2026-12-06)
+
+readers-bofm's branch narrows the shipped SEAM_SPEECH_ADVCL. The speech-frame bar now holds in three shapes:
+- *as it were* read with the next noun as clause head (Alma 36:7);
+- an elliptical *as*-clause with a bare *be* (Jacob 4:13, 3 Ne 27:27);
+- an *as*-clause before the frame verb's own content clause (Alma 36:30).
+
+Those four now build as v5, which is what section 13's lenses held. The packet's read-aloud "would publish" list is exactly the four already released and live (1 Ne 11:11, Hel 9:1, 3 Ne 18:36, Moroni 7:1), so the published text does not move. Cleared on the footing of sections 16 and 1-2. Release condition: packet_release_check shows v5 changed in 0 verses.
+
+The four still sit on switch-gate-held; lifting their holds is a later step.
+
+readers-bofm's correction is recorded: Alma 36:26's *and have tasted* join comes from the default engine (the gate-misreads fixes, section 7), not from SPEECH_ADVCL, and section 13's REJECT stands on it. New class DEFAULT_SERIES_MEMBER_JOIN (FW-SERIES-W48).
+
+SEAM_SLOT_FILLED (class COMPLEMENT_BAR_SLOT_FILLED) is built, default off. It would publish 3 Ne 15:23 and 3 Ne 17:2, and its must-find is 1 Ne 10:9 (pinned). It takes the next train slot and is gated against main as it stands then.

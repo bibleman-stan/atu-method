@@ -918,7 +918,7 @@
       "COMPLEMENT_BAR_SLOT_FILLED": {
         "found": "2026-12-06 Stan's 1 Ne 10:9 flag; readers-bofm probe (the complement-cut bar has no slot-filled test)",
         "verses": "1 Ne 10:9 (must-find); reach by the batch's reach report",
-        "status": "owed: Lane B class (m147): a later ccomp of a verb whose earlier ccomp is already on the line is a restating member at an S-b seam (FW-BAR-COMP: 'A break between coordinated complements, with the first kept on its head's line, is an S-b seam, not a cut'), not a cut; reuse said_slot_filled; must-not: a single content clause after its verb (indirect speech stays w121 (b)'s join-default)",
+        "status": "built: SEAM_SLOT_FILLED (readers-bofm 0b070fe, default off); would publish 3 Ne 15:23, 3 Ne 17:2; must-find 1 Ne 10:9 (pin drops when it ships); must-nots Mosiah 1:9, 1:15, 1 Ne 22:7 (resumptive that); awaiting the next train slot and gate",
         "notes": []
       },
       "W87B_SHORT_DESCRIBING_REL": {
@@ -933,7 +933,9 @@
         "found": "2026-12-06 readers-bofm batch gate (main 3258772, 2-evidence/batch-gate-2026-12-06.md)",
         "verses": "Mosiah 4:20 ('begged' lemmatized 'begg', so W164's beg-for list misses it); Ether 14:21 (the parse hangs the result clause on 'so great')",
         "status": "owed: lever-2 UD corrections to v0-cache (a lemma fix and a correlative attachment), each with a must-find; then re-run W164's and the correlative switches' reach",
-        "notes": []
+        "notes": [
+          "2026-12-06 Alma 23:6 (readers-bofm): 'I say unto you, / as the Lord liveth' is speech shape (c), but the parse makes 'say' a side clause of 'fall'."
+        ]
       },
       "W146_SILENT_PAIR_OVERJOIN": {
         "found": "2026-12-06 release-train gate on SEAM_W146 (wf_2f3a3a0e-f06; 2-evidence/bofm-gates-2026-12-05.md section 12)",
@@ -946,7 +948,7 @@
       "SPEECH_ADVCL_MISFIRES": {
         "found": "2026-12-06 release-train gate on SEAM_SPEECH_ADVCL (wf_5aaaae09-8b6; 2-evidence/bofm-gates-2026-12-05.md section 13)",
         "verses": "Jacob 4:13, Alma 36:7, Alma 36:26, Alma 36:30, 3 Ne 27:27 (held at v5)",
-        "status": "owed: Lane B (m147), five shapes, each a must-find that keeps the published lines: (1) an 'as'-clause qualifying a noun inside its phrase is not an advcl seam (Jacob 4:13); (2) the 'as it were' exclusion misses a predicate-noun child (Alma 36:7; class also at atu-nlp-wiki w173); (3) the build must not join a member of a three-member series as a side effect (Alma 36:26, FW-SERIES-W48); (4) no break before an interrupting 'as I do know' that leaves a knowledge verb at a line's end, and the m119 (a) reason-clause break stays (Alma 36:30); (5) an elliptical 'even as I am' that answers the performative is its content, not an advcl (3 Ne 27:27). Must-not: the four released verses.",
+        "status": "built: readers-bofm speech-misfires 0b070fe (_speech_advcl_misfire, three shapes), cleared v5-unchanged (gate section 18); lives until it ships and the four held verses (Jacob 4:13, Alma 36:7, 36:30, 3 Ne 27:27) are verified to build as v5",
         "notes": []
       },
       "LONE_REFORMULATION_MARKER": {
@@ -983,6 +985,12 @@
         "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
         "verses": "Jacob 4:5 (postponed subject after 'it was accounted'), Jacob 4:12 ('attain / to a perfect knowledge', to + NP, w164 (a) bar), Alma 51:5 ('a manner to overthrow', FW-BAR-REL)",
         "status": "owed: Lane B (m147): the purpose detector reads to + NP, a postponed-subject infinitive and a noun-defining infinitive as purpose. Note: Jacob 4:12's published lines carry the break w164 (a) bars at its own anchor (asked of readers-bofm).",
+        "notes": []
+      },
+      "DEFAULT_SERIES_MEMBER_JOIN": {
+        "found": "2026-12-06 readers-bofm correction (section 18); section 13 REJECT",
+        "verses": "Alma 36:26 ('and have tasted', member of a three-member series under 'many'; held at v5 since readers-bofm c25a3c8)",
+        "status": "owed: Lane B (m147): the default engine (gate-misreads fixes) joins a series member; FW-SERIES-W48. Must-find Alma 36:26 keeps 'and have tasted' on its own line; must-not: the switch's sound 'of which I have spoken, / as I do know'.",
         "notes": []
       }
     }
@@ -1143,6 +1151,7 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
+      "SEAM_W146_PAIRFIX",
       "SEAM_M119_SITE",
       "SEAM_W135"
     ],
