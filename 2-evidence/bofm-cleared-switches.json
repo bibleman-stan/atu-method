@@ -1378,8 +1378,8 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "PIN AMEND 1 Ne 7:1 non-Stan lines 0-1 (m148; gate section 31)",
-      "FRAME_JOIN v2 (gate section 31 fixes) -> full waves"
+      "FRAME_JOIN v2 (gate section 31 fixes) -> full waves",
+      "SEAM_NOUN_APPOS gate wf_7014aa91-e8c"
     ],
     "landed": [
       {
@@ -1597,6 +1597,20 @@
         "live": "-",
         "date": "2026-12-06",
         "note": "Stan's OK verified in readers-bofm f9a8d221 23:10:20Z: 'Yes, lower to 32 (Recommended)'"
+      },
+      {
+        "switch": "PIN AMEND 1 Ne 7:1 non-Stan lines 0-1 (m148; gate section 31)",
+        "commit": "readers-bofm 7747ea0",
+        "v5": "1 Ne 7:1 only (verified: 2 lines out, 2 in)",
+        "live": "sw v441 - 6:6, 7:1, 7:2 MATCH",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "m148 stan_lines backfill (17 older pins)",
+        "commit": "readers-bofm 25ea0fc",
+        "v5": "unchanged (verified: all 40 pins' lines identical to the parent; 20 carry stan_lines)",
+        "live": "-",
+        "date": "2026-12-06"
       }
     ]
   }
