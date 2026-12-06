@@ -395,7 +395,8 @@
           "2026-12-06 SEAM_FRAME_JOIN (built, never gated): oral reach 932 verses, 1073 breaks removed (published away 1005; Skousen away 887 - the canon's anticipated Skousen divergence, step 4). Plan sent: re-cut at current main split by basis (w100 (a) / w106 (f) / w101 (a)), pinned/held excluded; stratified sample gate (~20 per family, 6 agents) first, then waves of <=10 agents; release only both-ACCEPT.",
           "2026-12-06 Stan's 1 Ne 8:7 and 10:3 lines pinned and live (readers-bofm 2370a0c, sw v436, MATCH). They remain the must-finds for SEAM_FRAME_JOIN; the switch itself stays owed (re-cut by basis at 2370a0c, pinned and held verses excluded).",
           "2026-12-06 must-find added: 1 Ne 11:7 'and after ye have witnessed him + ye shall bear record' (non-Stan line of Stan's 11:7 pin, m148; same w106 (f) shape as his 8:7 and 10:3).",
-          "2026-12-06 re-cut at 2370a0c: oral 933 changed, 726 packeted (A w100 (a) 177, B w106 (f) 267, C w101 (a) 272, D 22: oath / free-choice (w137 (b)) and fronted purpose (w139 (a)), so D has a basis). Stratified sample gate wf_a895b850-f7b (20 per A/B/C, 11 of D, plus the 4 m148 pin-adjacent items). Reach mode was needed: 3 Ne 28:3 collides with M119_SITE_REASON_JOIN's must-not; the gate decides it."
+          "2026-12-06 re-cut at 2370a0c: oral 933 changed, 726 packeted (A w100 (a) 177, B w106 (f) 267, C w101 (a) 272, D 22: oath / free-choice (w137 (b)) and fronted purpose (w139 (a)), so D has a basis). Stratified sample gate wf_a895b850-f7b (20 per A/B/C, 11 of D, plus the 4 m148 pin-adjacent items). Reach mode was needed: 3 Ne 28:3 collides with M119_SITE_REASON_JOIN's must-not; the gate decides it.",
+          "2026-12-06 stratified sample gate (gates section 31, wf_a895b850-f7b): both-lens ACCEPT A 14/20, B 15/20, C 16/20, D 6/11; core whole-frame join accepted; 3 Ne 28:3 ACCEPT (M119_SITE must-not over-broad). v2 owed before full waves: (1) syllable bound on joined lines (proxy hides >35; split at complete-ATU seam else review, layout kept); (2) whole-frame join, never tail-only (head stranded) - review where frame+clause passes 35; (3) no re-layout cut at barred seams (Alma 55:26, 3 Ne 28:33) - review; (4) Alma 11:20 attachment ambiguity - review; (5) except/save frames out (FW-KEEP-JD: 'Other fronted clause types (where, save, since) are not ruled'). Labels only: as-frames B->C, D relabel. No release from the sample."
         ]
       },
       "M122_MEASURED_AFTER_INNER_SPLIT": {
@@ -1171,6 +1172,16 @@
         "notes": [
           "The switch's verb test reads the lemma only: causative 'make known' (a declaring verb; the subject is not the knower) passes as know (1 Ne 13:40). 3 Ne 19:28 rests on a parse error (the purpose/request clause of 'pray' attached as ccomp of a relative-clause 'believe'): lever 2. Must-not both."
         ]
+      },
+      "M119_SITE_MUSTNOT_TOO_WIDE": {
+        "found": "2026-12-06 FRAME_JOIN sample (gates section 31)",
+        "verses": [
+          "3 Ne 28:3"
+        ],
+        "status": "owed (readers-bofm calibration)",
+        "notes": [
+          "M119_SITE_REASON_JOIN's must-not freezes every line of 3 Ne 28:3; gate section 17 ruled only its reason break. Narrow the must-not to that break; the w106 (f) frame join is ACCEPTed by both lenses."
+        ]
       }
     }
   },
@@ -1366,8 +1377,9 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "FRAME_JOIN stratified-sample gate wf_a895b850-f7b (A/B/C/D + 4 pin-adjacent)",
-      "W124 v3 release of 7 (readers-bofm e541879; gate section 30)"
+      "W124 v3 release of 7 (readers-bofm e541879; gate section 30)",
+      "PIN AMEND 1 Ne 7:1 non-Stan lines 0-1 (m148; gate section 31)",
+      "FRAME_JOIN v2 (gate section 31 fixes) -> full waves"
     ],
     "landed": [
       {
