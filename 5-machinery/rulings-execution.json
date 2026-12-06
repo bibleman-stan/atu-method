@@ -166,6 +166,10 @@
     "m141": {
       "status": "owed",
       "tracker": "readers-bofm: private ET parse of the structural verses (design note first), asterisk display on bomreader.com, per-verse adoption packets; atu-method gates each, Stan approves each wording change"
+    },
+    "m139": {
+      "status": "owed",
+      "tracker": "readers-bofm pins Ether 2:8 in final-pins.json (Stan's two lines + the published rest), publishes; atu-method live-checks"
     }
   }
 }
