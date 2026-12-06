@@ -454,3 +454,20 @@ Six agents (three verse groups × two lenses) all rejected decoys X and Y.
   - Silent Mosiah 18:30: an asyndetic series joined.
   - Silent Moroni 8:30: an m107 pair joined.
 - **DOUBT, kept:** 2 Ne 27:1, Alma 22:8, 3 Ne 22:5, oral Moroni 8:30, 1 Ne 22:14 (equals v5 anyway), silent 1 Ne 19:24, silent 2 Ne 27:1.
+
+## 29. SEAM_OUTER_CONTENT: the 38 published-changing oral verses (outer-content f3a098e; wf_71907fdd-172, 2026-12-06)
+
+Six agents (three groups × two lenses) all rejected decoys X and Y. readers-bofm's rebase on 96a1ce3 (930fc43) leaves all 38 on-builds word-for-word the same. Silent is not gated, since it isn't published.
+
+- **Release (ACCEPT from both lenses), 18:** 1 Ne 4:24, 16:29, 17:33, 2 Ne 18:18, 31:4, Mosiah 15:28, Alma 5:47, 10:22, 18:35, 49:4, 50:7, 54:22, Hel 3:28, 16:21, 3 Ne 12:20, 3 Ne 14:26, Mormon 7:8, Ether 8:15.
+  - 3 Ne 14:26 (m140-released) now splits before its clause-final relative *a foolish man, / who built his house …*. That is not the barred *likened / unto* that m140 removed.
+- **Keep published, 20:** 1 Ne 1:20, 9:2, Jacob 4:15, Mosiah 22:15, 23:39, Alma 5:61, 12:28, 27:22, 29:13, 37:44, 45:10, 52:8, 58:3, 61:8, Hel 3:25, 6:26, 8:18, 3 Ne 6:23, 10:18, 23:9.
+- **Q1, unanimous: the long-content-clause release does not reach perception verbs.** FW-BAR-COMP releases only speech frames (w121 (b)) and thought or knowledge verbs (w124 (a)), then: "The clausal-object bar above still covers every other clausal object." Treating *saw* like them is recorded only as "Claude's analysis in the ruling" (the w140 note). So part (a)'s PERCEPTION set is outside the canon. Alma 12:28 (*saw that*) and Alma 45:10 (*I perceive that*) fail on it. *show* (1 Ne 1:20, 3 Ne 10:18) and *found* (Mosiah 22:15) are in neither ruled class either.
+- **Q2, unanimous: a wh-relative that ends its clause is a seam, even when w47 cannot class it.** FW-BAR-REL: "For a relative clause this bar holds only inside its clause, wherever the relative does not end it", and "A relative w47's cues leave unclassed takes neither lean". FW-REL-W47's v3/v4 routing still governs undecided relatives inside their clause. This sharpens section 22: an undecided verdict is not a bar. At clause end it is a seam with no lean, and inside the clause it is a review case.
+- **Part (b) fired where the canon keeps a bar or sends the case to review.** The lenses found these heads or relatives:
+  - a *this / those / that*-led head (Alma 37:44, 58:3, Hel 6:26: w47's defining cue, or w88's review class);
+  - a *which* + noun relative (Alma 61:8, w88);
+  - a relative that does not end its clause (Hel 3:25, inside *so … that*);
+  - a third stacked relative (Alma 27:22);
+  - a defining relative whose head is identified only by it (1 Ne 9:2, Jacob 4:15, Alma 5:61: one lens each).
+- **The minimal cut ignored its own frame safeguard.** Mosiah 22:15 and 3 Ne 10:18 cut inside a w98 circumstance frame after *it came to pass*. Alma 52:8 ends a new line on a fronted *for as* frame.

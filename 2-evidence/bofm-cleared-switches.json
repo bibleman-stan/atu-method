@@ -1021,7 +1021,8 @@
           "2026-12-06 m140 gate (section 25): both lenses found an open seam in 24 of 102 engine 'no open seam' long lines (content clause that, clause-final w87 (b) relative, or-member with its own complement); list in private gate-m140-verdicts.tsv (OM_open_seam / AT_open_seam both True).",
           "2026-12-06: Alma 20:26 and Mormon 5:10 (section 25, ACCEPT from both lenses on an open-seam split) are must-finds: the engine does not find their seam, so they stay at v5 until this class ships (readers-bofm branch outer-content).",
           "2026-12-06 section 28: 1 Ne 20:1 (41), Alma 47:36 (46), Moroni 10:19 (49) - default-build long lines past the bound with open seams, rejected by both lenses.",
-          "2026-12-06 outer-content f3a098e: 11 of the 24 must-finds reached; Alma 20:26 needs a lever-2 parse fix ('I will grant' hung as ccomp of 'suffer'); Mormon 5:10 split out as OPEN_SEAM_ASIDE_CLOSE. Gate on the 38 published-changing oral verses: wf_71907fdd-172."
+          "2026-12-06 outer-content f3a098e: 11 of the 24 must-finds reached; Alma 20:26 needs a lever-2 parse fix ('I will grant' hung as ccomp of 'suffer'); Mormon 5:10 split out as OPEN_SEAM_ASIDE_CLOSE. Gate on the 38 published-changing oral verses: wf_71907fdd-172.",
+          "2026-12-06 gate section 29 (wf_71907fdd-172): release 18 (1 Ne 4:24, 16:29, 17:33, 2 Ne 18:18, 31:4, Mosiah 15:28, Alma 5:47, 10:22, 18:35, 49:4, 50:7, 54:22, Hel 3:28, 16:21, 3 Ne 12:20, 14:26, Mormon 7:8, Ether 8:15); keep 20 (switch-gate hold). Part 2 owed: drop PERCEPTION (and show / found) from (a) - FW-BAR-COMP releases only w121 (b) speech and w124 (a) thought/knowledge; in (b) keep the bar for this/those/that heads, which + noun (w88), relatives not ending their clause, stacked third relatives; enforce the frame safeguard (Mosiah 22:15, 3 Ne 10:18 inside a w98 frame; Alma 52:8 line ending on a fronted for-as frame). 2 Ne 6:4 fixture: Q2 says a clause-final unclassed wh-relative is a seam, so V3 must score with the same past-bound flag split_line used (option a)."
         ]
       },
       "ASIDE_RESUMED_OBJ": {
@@ -1306,7 +1307,9 @@
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [],
+    "in_flight": [
+      "SEAM_OUTER_CONTENT (gate section 29)"
+    ],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
