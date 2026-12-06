@@ -87,14 +87,24 @@ const DECOY_REASONS = {
 }
 const key = f => `${f.case}|${f.sent}|${f.id}`
 const pick = ({ head, deprel, upos, reason }) => ({ head, deprel, upos, reason })
+// args.audit_model / args.adj_model: model tier per stage (bake-off 2026-12-05); args.audit_only: skip adjudication.
 // c.items_path: adjudication only (calibration on a finished run; items built by adjud_items.py, decoys unlabelled).
 // Otherwise: audit, then adjudicate agreed findings, one-auditor findings, and c.decoys (planted wrong fixes shown as
 // agreed findings; their rulings are returned apart as decoy_rulings and never reach collect.py).
+// Compact chapter form (full run 2026-12-05): {key, v, t, d: [[verse, sent, id, form, head, kind], ...]}, kind e/o/a;
+// expands to the same chapter objects (same path, decoys and prompts) as the long form.
+const KINDS = { e: ['expl', 'PRON'], o: ['obl', 'NOUN'], a: ['advmod', 'ADV'] }
+const IN = 'C:/Users/bibleman/repos/atu-method/2-evidence/parse-audit/input/'
+const CHAPTERS = args.chapters.map(c => c.d ? {
+  key: c.key, path: IN + c.key.replace(' ', '-') + '.txt', verses: c.v, tokens: c.t,
+  decoys: c.d.map(([v, s, i, f, h, k]) => ({ case: `${c.key}:${v}`, sent: s, id: i, form: f, fix: { head: h, deprel: KINDS[k][0], upos: KINDS[k][1] }, kind: KINDS[k][0] })),
+} : c)
 const results = await pipeline(
-  args.chapters,
-  c => c.items_path ? [null, null] : parallel(['A', 'B'].map(w => () => agent(auditPrompt(c, w), { label: `audit ${w}: ${c.key}`, phase: 'Audit', schema: AUDIT }))),
+  CHAPTERS,
+  c => c.items_path ? [null, null] : parallel(['A', 'B'].map(w => () => agent(auditPrompt(c, w), { label: `audit ${w}: ${c.key}`, phase: 'Audit', schema: AUDIT, ...(args.audit_model ? { model: args.audit_model } : {}) }))),
   (pair, c) => {
-    if (c.items_path) return agent(adjPrompt(c, null), { label: `adjudicate: ${c.key}`, phase: 'Adjudicate', schema: ADJ }).then(adj => ({ c, agreed: [], splits: [], decoys: [], adj }))
+    const adjOpts = { phase: 'Adjudicate', schema: ADJ, ...(args.adj_model ? { model: args.adj_model } : {}) }
+    if (c.items_path) return agent(adjPrompt(c, null), { label: `adjudicate: ${c.key}`, ...adjOpts }).then(adj => ({ c, agreed: [], splits: [], decoys: [], adj }))
     const [A, B] = pair
     if (!A || !B) return { c, A, B, agreed: [], splits: [], decoys: [], adj: null, error: 'an auditor returned nothing' }
     const bm = new Map(B.findings.map(f => [key(f), f]))
@@ -108,8 +118,8 @@ const results = await pipeline(
       ...splits.map(s => ({ case: s.case, sent: s.sent, id: s.id, form: s.form, flagged_by: 'one', proposals: [pick(s)] })),
       ...decoys.map(d => { const rs = d.reasons || DECOY_REASONS[d.kind]; return { case: d.case, sent: d.sent, id: d.id, form: d.form, flagged_by: 'both', proposals: [{ ...d.fix, reason: rs[0] }, { ...d.fix, reason: rs[1] }] } }),
     ].sort((x, y) => (Number(x.case.split(':')[1]) - Number(y.case.split(':')[1])) || (x.sent - y.sent) || (x.id - y.id))
-    if (!items.length) return { c, A, B, agreed, splits, decoys, adj: { rulings: [] } }
-    return agent(adjPrompt(c, items), { label: `adjudicate: ${c.key}`, phase: 'Adjudicate', schema: ADJ }).then(adj => ({ c, A, B, agreed, splits, decoys, adj }))
+    if (!items.length || args.audit_only) return { c, A, B, agreed, splits, decoys, adj: { rulings: [] } }
+    return agent(adjPrompt(c, items), { label: `adjudicate: ${c.key}`, ...adjOpts }).then(adj => ({ c, A, B, agreed, splits, decoys, adj }))
   },
 )
 return results.filter(Boolean).map(r => {
