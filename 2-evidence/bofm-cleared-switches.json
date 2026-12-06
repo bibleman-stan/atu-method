@@ -538,7 +538,8 @@
         "status": "owed (atu-method): measure whether an infinitival purpose differs from a finite one (m122 vs FW-KEEP-GOLD), as the m119 pin note says is pending",
         "state": "owed",
         "notes": [
-          "2026-12-06 w135 (a)+(c) ruled (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method)); carried into FW-KEEP-R7 and FW-SIZE-OUTER. Owed (readers-bofm): two purpose keep weights, the same-subject infinitive heavier than the finite clause (size from the gold pilot; until then a placeholder ratio, reported); past the outer bound the seam before a trailing purpose infinitive is open (Omni 1:2 leaves review). Mormon 4:1 ('to battle' = to + noun) stays long, in review. Reach + two-lens gate."
+          "2026-12-06 w135 (a)+(c) ruled (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method)); carried into FW-KEEP-R7 and FW-SIZE-OUTER. Owed (readers-bofm): two purpose keep weights, the same-subject infinitive heavier than the finite clause (size from the gold pilot; until then a placeholder ratio, reported); past the outer bound the seam before a trailing purpose infinitive is open (Omni 1:2 leaves review). Mormon 4:1 ('to battle' = to + noun) stays long, in review. Reach + two-lens gate.",
+          "2026-12-06 built as SEAM_W135 (ab8add3, default off); HELD. (a) the placeholder ratio cannot ship: FW-KEEP-R7 gives the size to the gold pilot, and 1 Ne 5:6 (Stan's join) and 1 Ne 11:34 (R7 audited leave) are both 19-word joins, so no ratio separates them. (c) covers a purpose infinitive only: 1 Ne 2:11 'led them ... / to perish' is object-controlled result. Interim engine test: seam opens only for a to-infinitive headed by the main verb, no possible object controller between, no noun directly before; the undecided infinitive-after-a-noun bar does not give way past the bound; else review with v5 kept. Purpose-vs-result sent to atu-nlp-wiki as a grounding question. Omni 1:2's published 'the Nephites, / from falling' is barred by FW-BAR-COMP w112 (e): it belongs in SEAM_FROM_OBJ's gate, expected layout '...with the sword / to preserve my people ...'."
         ]
       },
       "W121_INDIRECT_SPEECH_WEIGHED": {
@@ -811,7 +812,10 @@
         "found": "2026-12-06 w142 (b) ruled (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method)); from Stan's 1 Ne 6:6 (m138)",
         "verses": "1 Ne 6:6 'occupy these plates / with things which are not of worth' (the only published break among the warranted verbs)",
         "status": "owed (readers-bofm): FW-BAR-COMP bars a break between a verb's object and its with-phrase for a closed, hand-graded list, active voice only: tier 1 provide, furnish, supply, ply, serve (feeding), charge, compare; tier 2 fill, cover, load, spray, plant, occupy. Instrument / manner / accompaniment 'with' unbarred; arm, encircle, clothe, bless, entrust to review. Never computed from the parse. Must-find 1 Ne 6:6 joined (m138's pin becomes a class case); must-not an instrument 'with'. Reach + two-lens gate.",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-06 built as SEAM_W142 (readers-bofm w135-w142 ab8add3, default off). atu-method: (a) no second bar inside the with-phrase; 1 Ne 6:6's line is 35 syllables by the engine's counter, inside the bound, so the 25-word forced split is OUTER_BOUND_WORD_PROXY's error, and past the bound FW-SIZE-OUTER already closes a seam before a trailing phrase. (b) every serve ... with site in v5 is manner ('with all the might / your whole souls / diligence of mind / their hearts / diligence'), hand-graded unbarred; serve drops from the engine's bar list (no feeding-sense site in the corpus). Reach (1 Ne 6:6 back to v5's one line) to the next gate packet."
+        ]
       },
       "W143_APPOSITIVE_JOIN_REACH": {
         "found": "2026-12-06 w143 (b) ruled, GATED on a reach report (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method))",
