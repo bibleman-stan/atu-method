@@ -31,7 +31,9 @@ The count alone cannot distinguish these, and guessing would be worse than waiti
 
 ## Retractions
 
-*(none yet — the hub has made no retraction since this log was created)*
+- **2026-12-05 — clefts "not ruled anywhere".** Claimed in ledger PARSE_IT_CLEFT (0bce994) and to atu-nlp-wiki. Falsified by framework FW-BAR-CLEFT ("cut a cleft"), which atu-nlp-wiki quoted back (its be8285d). Replaced in 6e796de: the cleft bar holds; the open work is the parse. Nothing was built on it.
+- **2026-12-05 — R-REL to fire only on "a noun head + *of*".** An instruction to readers-bofm. readers-bofm showed that 28 genitive *of him / them that* repairs it would have undone were right. Replaced by readers-bofm's partitive-only guard (98 → 82 firings; 3 Ne 19:36 the must-not). Nothing shipped on it.
+- Both, with the 2026-12-02 Mosiah 18:10 definition and the "length limit" correction, are one sub-pattern (canon or code stated from recall): see [[4-process/lessons.md]] 2026-12-05 and Pending-Decisions m137.
 
 Prior withdrawals predating this file, recorded here as pointers rather than backdated entries:
 

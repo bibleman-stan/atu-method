@@ -189,3 +189,12 @@ While deciding Stan's Mosiah 18:10 target ("serve him and keep his commandments"
 **Why it slipped past standing default #7:** the claim was about canon this repo owns and had cited all day, so it felt like knowledge rather than a claim about an artifact. The litmus test still applies: *if a sentence asserts what an artifact contains, open it this turn.* A canon term's definition is an artifact claim.
 
 **What caught it:** a sibling session that implements the canon and checked the quote, not this repo. That is the lanes design working (atu-method implements, readers-bofm measures), but the check should not have depended on it.
+
+### [2026-12-05] The 2026-12-02 lesson recurred three times in one session
+
+Same class as the entry above: a claim about this repo's own canon, or about readers-bofm's code, stated to Stan or a sibling from memory.
+- **Clefts "not ruled anywhere"** (ledger PARSE_IT_CLEFT, 0bce994, and a message to atu-nlp-wiki). FW-BAR-CLEFT has barred cutting a cleft all along. atu-nlp-wiki caught it (its be8285d); retracted in 6e796de.
+- **The R-REL instruction** "a noun head + *of*" to readers-bofm. Its own check showed 28 genitive *of him / them that* repairs were right; the partitive-only guard replaced it.
+- **"The length limit"**, said to Stan of the 35-syllable bound. FW-SIZE-OUTER calls it "a strong size pressure, not a law", and below it only weights act (FW-KEEP-CEIL, w114 (a)). Stan caught it.
+
+**What this shows:** two lessons on one class, and standing default #7 already states the rule. The rule is not missing. What is missing is a check: every gate this repo runs reads files, and none reads an outgoing message. All four instances were caught by a reader (the wiki, readers-bofm, Stan), never by the machinery. Enforcement proposal: Pending-Decisions m137.

@@ -220,6 +220,13 @@ What is still missing: an **out-of-session scheduler** (Windows Task Scheduler o
 
 **Update 2026-11-30 (m21) — a scheduler now exists, and it covers only part of this loop.** `.github/workflows/health.yml` runs `health_ci.py` weekly, on every push to atu-method and on demand, and emails Stan on any failure not already waived: pointer integrity across the hub and the reader orientation files, the five reader sites, readers-bofm's validators against their baseline, the calibration of every registered checker, and every guard's self-test. It does **not** run `loop_health.py`, which reads machine-local state (the `private/` junctions, the installed hooks, the dormancy stamp) and stays session-triggered through the restored SessionStart hook (m18). So the dormancy, retraction-log, baseline-age, yardstick-age and audit-due checks still have no out-of-session trigger.
 
+
+**Audit 2026-12-05 (Stan: *"You seem to have been making some errors; is there a need for you to do a lint or audit"*).**
+- **The mechanical lint is healthy:** 0 broken anchors; 55 broken doc paths (baseline 61); every memory indexed both ways. Two stale counts: advisory rose 81 → 211 (reader-repo script names), and the 3 execution rows owed for rulings are now 0 (m132, m134 added).
+- **The errors Stan saw are a class no part of this loop can see:** claims about the canon or a sibling's code, stated in messages from memory. That includes clefts "not ruled", the R-REL instruction and "the length limit" (lessons 2026-12-05). Every check here reads files; none reads what the session says. The class now has four instances across two lessons, and each was caught by a reader, never by a gate.
+- **Accepted:** recorded as lessons, retraction-log entries and Pending-Decisions m137, the proposal for a message check.
+- **Not done:** building that check. It is a hook, which needs Stan's ruling first, and its blast radius is every session.
+
 ## Loop 5 — Theory ↔ experiment (REDRAWN 2026-11-30, decision m12 — atu-method is the loop-closer; edges b and f fire routinely since 2026-12-02; d runs on the w37 simulation, c (deploy) gated by w37)
 
 > **The current design (Stan ratified m12, 2026-11-30).** The theory wiki (`atu-nlp-wiki`) is **write-protected from the field**: it improves only from its own `raw/` sources and synthesis grounded in them. **atu-method is the loop-closer** — the one layer with read access to both the theory and the measurements — and so carrying a measurement into a rule change is *this repo's* job. The old findings→theory edge is gone; a finding reaches the theory only by graduating into `raw/`, and only through Stan.

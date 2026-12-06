@@ -134,6 +134,14 @@
     "m135": {
       "status": "owed",
       "tracker": "ledger LEVER2_C2_NOT_APPLIED (C2 apply) and SHIFTED_OBJECT_READ_AS_APPOS (a61 fold); framework l.164-165 amended"
+    },
+    "m132": {
+      "status": "owed",
+      "tracker": "ledger W93_REVIEW_LISTER_NOT_BUILT (m132 note) and W132_FALL_INTO_HANDS; readers-bofm queue: m132 trace of 1 Ne 4:17 (Skousen's two lines) and 4:36 report"
+    },
+    "m134": {
+      "status": "owed",
+      "tracker": "routed to atu-nlp-wiki as w135 (pending Stan there); readers-bofm queue: purpose counts re-run on the corrected parse; ledger PURPOSE_INFINITIVAL_VS_FINITE"
     }
   }
 }
