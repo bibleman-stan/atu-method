@@ -304,7 +304,10 @@
       "CLAUSE_SEAM_TYPED_AS_MEMBER": {
         "found": "2026-12-04 the (c) lens batch (readers-bofm, both lenses)",
         "verses": "gapped: 2 Ne 12:3, 3 Ne 25:6, 2 Ne 8:3, Mosiah 2:9; m107 verb pairs: 3 Ne 11:19, Ether 11:13, Mosiah 18:34, Ether 11:16, Alma 8:31, 3 Ne 12:43; own-subject: 2 Ne 9:41, Alma 19:33; participle: Mosiah 29:45, Hel 16:4; 'and this because': Morm 5:15, Alma 59:12; two commands: 3 Ne 30:2; held from the l.45 increment: Mosiah 25:21 (two absolutes joined), Hel 13:23 ('and this because' joined; silent 'For this cause' alone), 3 Ne 15:24 (verb pair, m107), Alma 18:37 (resumption after the parenthesis)",
-        "status": "Clause-level seams the engine types S-b (member) where the canon makes them S-a or m107. Fix via PART_CONJ (w86) + G4 + PAIR_BAR, then CONJ_CLAUSE F1-F4 and the m107 guard; then remeasure (c). RULED 2026-12-04 (atu-method; atu-nlp-wiki no objection): coordinated imperatives (3 Ne 30:2) are NOT clause conjuncts (no overt subject) - must-pass in the w90/(c) remeasure, else a wiki theory question; verbless 'and this because' (Morm 5:15, Alma 59:12, Hel 13:23) IS (overt subject 'this'). Caveat: the reduced-clause reading rests on an understood 'is', untested for BoFM prose (framework fn 5); if a reader disputes these lines, look there."
+        "status": "Clause-level seams the engine types S-b (member) where the canon makes them S-a or m107. Fix via PART_CONJ (w86) + G4 + PAIR_BAR, then CONJ_CLAUSE F1-F4 and the m107 guard; then remeasure (c). RULED 2026-12-04 (atu-method; atu-nlp-wiki no objection): coordinated imperatives (3 Ne 30:2) are NOT clause conjuncts (no overt subject) - must-pass in the w90/(c) remeasure, else a wiki theory question; verbless 'and this because' (Morm 5:15, Alma 59:12, Hel 13:23) IS (overt subject 'this'). Caveat: the reduced-clause reading rests on an understood 'is', untested for BoFM prose (framework fn 5); if a reader disputes these lines, look there.",
+        "notes": [
+          "2026-12-05 (Stan flagged Mosiah 2:24: 'I thought questions get their own line'; readers-bofm 4ab0524): 'and are, and will be, forever and ever; / therefore, of what have ye to boast?' - 'have' is conj with its own subject 'ye', so FW-SEAM-SA (w83) makes the seam S-a whatever its label ('tests the conjunct's own subject, not its conj label'); the engine types it S-b because SEAM_CONJ_CLAUSE is off (owed since 2026-12-03, in the SA_DEFAULT batch). Walkthrough: the new line is forward-closed (own subject, finite, interrogative), backward-contained (its therefore relates to the line just before: FW-ASYM chain-continuity); clause-level connective, so no §2.2 marker is involved. Mosiah 2:24 is a CONJ_CLAUSE must-find."
+        ]
       },
       "SA_DEFAULT_NOT_LIVE": {
         "found": "2026-12-04 atu-method, reading readers-bofm's PART_CONJ lens result (PART_CONJ assumes S-a is taken by default)",
@@ -652,6 +655,14 @@
         "target": "battle NOUN obl of the motion verb, with 'to' ADP case; 'against / with X' after it is then the noun's nmod or the verb's obl. That attachment is a judgment, so the sweep goes through the parse audit's two lenses, not a blind rewrite.",
         "review": "Alma 49:8 'prepared for the Lamanites, to battle after the manner of the instructions of Moroni' and Alma 47:7 'in preparation to battle' can also read as infinitives, so they are adjudicated, not swept.",
         "effect": "Mormon 4:1 leaves w135: its trailing piece is a phrase, so under w134 (a) the line stays long, in review, whatever w135 rules (FW-SIZE-OUTER to be amended once the parse is fixed).",
+        "owner": "atu-method (parse audit)",
+        "status": "owed"
+      },
+      "PARSE_ASYNDETIC_CLAUSE_CONJ": {
+        "found": "2026-12-05, readers-bofm 4ab0524 (from Mosiah 2:24)",
+        "defect": "198 conj tokens with their own subject and no coordinator; 17 with verb or operator before the subject (questions; imperatives with 'ye'): 1 Ne 19:24, 2 Ne 24:22, Jacob 6:3, Mosiah 2:24, 12:8, Alma 18:38, 30:13, 32:5, 3 Ne 4:11, 19:34 and others. UD reserves conj for coordination; clauses set side by side with no coordinator are parataxis (u/dep/parataxis). Asyndetic coordination is real in lists, so each is judged, not swept.",
+        "seam_effect": "none under w83 once SEAM_CONJ_CLAUSE ships (own subject decides, not the label); the fix is for UD correctness and every other rule that reads conj.",
+        "route": "parse audit (two lenses + adjudicator), Mosiah 2:24 first; after CONJ_CLAUSE ships.",
         "owner": "atu-method (parse audit)",
         "status": "owed"
       }
