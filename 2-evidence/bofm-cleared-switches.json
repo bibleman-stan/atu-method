@@ -959,7 +959,8 @@
         "status": "owed: lever-2 UD corrections to v0-cache (a lemma fix and a correlative attachment), each with a must-find; then re-run W164's and the correlative switches' reach",
         "notes": [
           "2026-12-06 Alma 23:6 (readers-bofm): 'I say unto you, / as the Lord liveth' is speech shape (c), but the parse makes 'say' a side clause of 'fall'.",
-          "2026-12-06 W124 v3 gate (gates section 30; wf_aa4fe414-6a6): 3 Ne 19:28 'that they may be purified in me' attached as ccomp of 'believe' (acl:relcl inside 'them who shall believe on their words'); belongs to 'pray'."
+          "2026-12-06 W124 v3 gate (gates section 30; wf_aa4fe414-6a6): 3 Ne 19:28 'that they may be purified in me' attached as ccomp of 'believe' (acl:relcl inside 'them who shall believe on their words'); belongs to 'pray'.",
+          "2026-12-06 Mosiah 18:10: the live parse nests the that-members ('that ye will serve him' on covenant; 'that he may pour' as a purpose clause on serve) instead of reading FW-MARKER's parallel subordinator-stack (readers-bofm D4_CONJOIN calibration, aae4e8a; must-find moved to Alma 12:15)."
         ]
       },
       "LONE_REFORMULATION_MARKER": {
@@ -1210,7 +1211,8 @@
         ],
         "status": "owed (Lane B, noun-appos v2)",
         "notes": [
-          "'the time/day cometh that ...' is a relative of time (adverbial gap; Alma 40:10 writes 'when'), failing FW-BAR-REL's namely / that is test; w120 does not reach it; a clause-final one is w87 (b)'s defining-lean seam. Keep time/day/hour/season heads out of the postponed and appositive kinds. Must-find 1 Ne 18:5, Alma 45:19, 3 Ne 1:25; must-not the 18 kept verses. Jacob 5:77 also cuts inside a fronted when-frame; Jacob 3:4 also joins an unruled except-frame (w181)."
+          "'the time/day cometh that ...' is a relative of time (adverbial gap; Alma 40:10 writes 'when'), failing FW-BAR-REL's namely / that is test; w120 does not reach it; a clause-final one is w87 (b)'s defining-lean seam. Keep time/day/hour/season heads out of the postponed and appositive kinds. Must-find 1 Ne 18:5, Alma 45:19, 3 Ne 1:25; must-not the 18 kept verses. Jacob 5:77 also cuts inside a fronted when-frame; Jacob 3:4 also joins an unruled except-frame (w181).",
+          "2026-12-06 v2 built (readers-bofm fb0a585): 18 must-nots lay out as before the switch, must-finds hold, v5-unchanged. Alma 60:29 returns to review-held under the refuted 'complement is cut' label; the canon reading is w87 (b) (a clause-final relative of time), so its label is owed (held, no published effect)."
         ]
       }
     }
