@@ -1217,9 +1217,7 @@
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [
-      "SEAM_BAR_ADDRESS_FIX (gate section 28)"
-    ],
+    "in_flight": [],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
@@ -1357,6 +1355,13 @@
         "commit": "readers-bofm 3e4ead7 (merge 132f091)",
         "v5": "1 Ne 17:53, 2 Ne 24:22, 26:4, 26:5, Jacob 2:29, 3 Ne 21:29, 25:1, Mormon 8:20, Ether 4:8 (section 27); 2 Ne 10:8 switch-gate held; silent-band rejects need no hold (silent band is not published, verified on the live page)",
         "live": "MATCH on sw v433",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_BAR_ADDRESS_FIX",
+        "commit": "readers-bofm 96a1ce3 (merge e00e5c7)",
+        "v5": "1 Ne 19:24, Alma 34:39, Ether 2:11, Moroni 10:18 (section 28); the other ACCEPTs keep ud-fold holds (2 Ne 24:31 and Mosiah 18:30 lost their edition-flags / switch-gate holds); oral rejects Mosiah 2:9, Alma 22:8, 43:16, 56:29, Hel 13:29 switch-gate held; part 2 (SEAM_BAR_ADDRESS_FIX2) building with section 28's must-nots",
+        "live": "MATCH on sw v434",
         "date": "2026-12-06"
       }
     ]
