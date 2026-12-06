@@ -392,7 +392,8 @@
         "state": "owed",
         "notes": [
           "2026-12-06 Stan flags (readers-bofm session, verified in its JSONL 20:01Z and 22:28Z): 1 Ne 8:7 'And it came to pass that as I followed him / I beheld myself ...' ('another broken FAC + complement that are an ATU') and 1 Ne 10:3 'and after they should be brought back out of captivity + they should possess again ...'. atu-method default-#8 walkthrough: both are the canon join-default (w106 (f); w100 (a)), below the bound. Pinned (m92, m147 (2)); both are must-finds for SEAM_FRAME_JOIN. Observation for the class gate: 10:3's long opening frame vs w103 (d).",
-          "2026-12-06 SEAM_FRAME_JOIN (built, never gated): oral reach 932 verses, 1073 breaks removed (published away 1005; Skousen away 887 - the canon's anticipated Skousen divergence, step 4). Plan sent: re-cut at current main split by basis (w100 (a) / w106 (f) / w101 (a)), pinned/held excluded; stratified sample gate (~20 per family, 6 agents) first, then waves of <=10 agents; release only both-ACCEPT."
+          "2026-12-06 SEAM_FRAME_JOIN (built, never gated): oral reach 932 verses, 1073 breaks removed (published away 1005; Skousen away 887 - the canon's anticipated Skousen divergence, step 4). Plan sent: re-cut at current main split by basis (w100 (a) / w106 (f) / w101 (a)), pinned/held excluded; stratified sample gate (~20 per family, 6 agents) first, then waves of <=10 agents; release only both-ACCEPT.",
+          "2026-12-06 Stan's 1 Ne 8:7 and 10:3 lines pinned and live (readers-bofm 2370a0c, sw v436, MATCH). They remain the must-finds for SEAM_FRAME_JOIN; the switch itself stays owed (re-cut by basis at 2370a0c, pinned and held verses excluded)."
         ]
       },
       "M122_MEASURED_AFTER_INNER_SPLIT": {
@@ -1320,8 +1321,7 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "PINS 1 Ne 8:7, 10:3 (Stan)",
-      "ADDRESS_FIX2 a39c616 (v5-unchanged)"
+      "FRAME_JOIN re-cut at 2370a0c (families A w100 (a) / B w106 (f) / C w101 (a)); W124 v3 building"
     ],
     "landed": [
       {
@@ -1488,6 +1488,20 @@
         "commit": "readers-bofm 136fdfe",
         "v5": "unchanged (verified: no v5-published or books diff from be2f10a)",
         "live": "unchanged, sw v435",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "PINS 1 Ne 8:7, 10:3 (Stan's lines, m92)",
+        "commit": "readers-bofm 2370a0c",
+        "v5": "1 Ne 8:7 and 10:3 only (verified: v5 diff 2 insertions / 4 deletions in 01-1_nephi; books/1nephi.html)",
+        "live": "sw v436 - 8:7, 10:3, 8:6, 10:2 MATCH",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_BAR_ADDRESS_FIX2",
+        "commit": "readers-bofm a39c616 (merge 88e9bdd)",
+        "v5": "unchanged (verified: no v5-published, books or sw.js diff from 2370a0c; same command shows the pin diff)",
+        "live": "unchanged, sw v436",
         "date": "2026-12-06"
       }
     ]
