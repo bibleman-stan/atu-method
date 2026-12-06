@@ -638,7 +638,10 @@
         "found": "atu-nlp-wiki w124 (a), Stan 2026-12-05 'w124 - a' (verified in the wiki transcript ae6672c8, origin human; row at 00b771d); carried into FW-BAR-COMP",
         "verses": "1 Ne 4:17 'And again, I knew / that the Lord had delivered Laban into my hands' (no longer barred; weighed)",
         "status": "owed (readers-bofm): extend W121_INDIRECT_SPEECH_WEIGHED's join-default from speech frames to thought and knowledge verbs (think, believe, know and the like) taking a content clause (that / whether / if): short joins, long may release at its that or whether. Infinitival complements (hope to, expect to, wish to) stay barred. Build after W121's; reach report through the two-lens gate before anything ships. Must-not: 1 Ne 4:17 keeps 'I knew that ...' joined (m132, Skousen's two).",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-06 (bar-comp 525563b reach): the largest unfixed FW-BAR-COMP shape is this class - Jarom 1:10, Mosiah 28:6, 25:16, 23:36, Alma 9:24, 27:1, 28:11, 30:28, 39:5, Hel 15:7, Mormon 3:14, Ether 8:14, Moroni 8:3. SEAM_W121's calibration still asserts Alma 7:17 'I know / that' stays barred (seam_sim.py, 'calibration: SEAM_W121 - Alma 7:17'), against FW-BAR-COMP's w124 (a) sentence; that assertion must become a weighed must-find when this is built."
+        ]
       },
       "W108_EXTRAPOSED_SUBJECT": {
         "found": "atu-nlp-wiki w108 (b), audited b13d4bc; Stan 2026-12-05 \"on w108, i don't agree w/skousen on this ...\" and \"i'd allow it here, but only because i'm reading 'according to...' as an interjection\" (both verified in the wiki transcript ae6672c8, his own words); carried into FW-BAR-COMP and FW-SEAM-SC",
@@ -999,7 +1002,8 @@
           "2026-12-06 m140 gate (section 25): both lenses refuted the bar on the published break in 67 of 102 more; list in private gate-m140-verdicts.tsv.",
           "2026-12-06 family 2 (speech frame), bar-speechframe aa73eed: fixes the postposed-tag misfires (2 Ne 3:11, 28:32, 3 Ne 24:10). HELD by atu-method before gate: FW-QUOTE's a34 sentence ('A speech tag after the words it attributes ... joins their line') makes no final/medial split, so the switch must also join the tag to the words before it; without that, 2 Ne 24:22 and 3 Ne 25:1 get a lone tag line. Single-instance residuals kept as notes, not families: Alma 8:29 (pre-posed frame read as obj), Alma 5:25 ('Nay' in the performative slot), 3 Ne 20:11 (passive 'written'), Mormon 9:22 (break inside the frame's appositive subject).",
           "2026-12-06 gate section 27 (wf_b85e707a-853): speech-frame family + a34 join ACCEPTed; release oral 1 Ne 17:53, 2 Ne 24:22, 26:4, 26:5, Jacob 2:29, 3 Ne 21:29, 25:1, Mormon 8:20, Ether 4:8 and silent 2 Ne 24:22, 3 Ne 25:1, Ether 4:8; hold 2 Ne 10:8 (S-h knock-on below the bound), silent 2 Ne 26:5, 3 Ne 21:29 (default-build drift: series / m107 pair joins), silent Mormon 8:20 (knock-on drops the open reason-clause seam).",
-          "2026-12-06 gate section 28 (wf_f101f062-b29): address family ACCEPTed for oral 1 Ne 19:24, 2 Ne 24:31, 31:6, Mosiah 1:6, 18:30, Alma 34:39, Hel 14:30, 3 Ne 14:23, Ether 2:11, Moroni 10:8, 10:18 and silent 2 Ne 24:31, Mosiah 1:6, Alma 31:26, Hel 9:21. Switch must-nots for a part 2: Alma 56:29, 43:16 (bare topic line - w128 (ii) / m105 bar it), Mosiah 2:9 (B2 joins a w115 (c2) member), Hel 13:29 (cut inside a member), oral Hel 9:21 (subject alone), Alma 40:3, Moroni 7:37, oral Alma 31:26."
+          "2026-12-06 gate section 28 (wf_f101f062-b29): address family ACCEPTed for oral 1 Ne 19:24, 2 Ne 24:31, 31:6, Mosiah 1:6, 18:30, Alma 34:39, Hel 14:30, 3 Ne 14:23, Ether 2:11, Moroni 10:8, 10:18 and silent 2 Ne 24:31, Mosiah 1:6, Alma 31:26, Hel 9:21. Switch must-nots for a part 2: Alma 56:29, 43:16 (bare topic line - w128 (ii) / m105 bar it), Mosiah 2:9 (B2 joins a w115 (c2) member), Hel 13:29 (cut inside a member), oral Hel 9:21 (subject alone), Alma 40:3, Moroni 7:37, oral Alma 31:26.",
+          "2026-12-06 family 3 (FW-BAR-COMP), bar-comp 525563b: OPENED and COORDINATED fixes plus the frame join-default relabel; 0 published-changing (1 Ne 7:11, Mosiah 19:22 held) - a v5-unchanged release, no gate. Residuals mapped: thought/knowledge content clause -> W124_THOUGHT_VERB_CONTENT; extraposed subject (Alma 24:11, 3 Ne 3:3) -> W108_EXTRAPOSED_SUBJECT; from-complement scope (Mosiah 2:21, Alma 4:19, 2 Ne 31:16) -> FROM_COMPLEMENT_FORCE_UNGROUNDED (open at the wiki, not to build); naming governor with no POS check (Alma 44:5, 13:8) and governs scope (Mosiah 20:12, Hel 14:15) and noun appositive (2 Ne 31:18, Alma 60:29) -> Lane B as BAR_NAMING_SCOPE / BAR_GOVERNS_SCOPE / COMP_BAR_NOUN_APPOSITIVE; single instances kept as notes: Alma 5:10 (direct question), Alma 43:53 (coordination with no cc)."
         ]
       },
       "ASIDE_STRANDED_OPTIONAL_INF": {
@@ -1015,7 +1019,8 @@
         "notes": [
           "2026-12-06 m140 gate (section 25): both lenses found an open seam in 24 of 102 engine 'no open seam' long lines (content clause that, clause-final w87 (b) relative, or-member with its own complement); list in private gate-m140-verdicts.tsv (OM_open_seam / AT_open_seam both True).",
           "2026-12-06: Alma 20:26 and Mormon 5:10 (section 25, ACCEPT from both lenses on an open-seam split) are must-finds: the engine does not find their seam, so they stay at v5 until this class ships (readers-bofm branch outer-content).",
-          "2026-12-06 section 28: 1 Ne 20:1 (41), Alma 47:36 (46), Moroni 10:19 (49) - default-build long lines past the bound with open seams, rejected by both lenses."
+          "2026-12-06 section 28: 1 Ne 20:1 (41), Alma 47:36 (46), Moroni 10:19 (49) - default-build long lines past the bound with open seams, rejected by both lenses.",
+          "2026-12-06 outer-content f3a098e: 11 of the 24 must-finds reached; Alma 20:26 needs a lever-2 parse fix ('I will grant' hung as ccomp of 'suffer'); Mormon 5:10 split out as OPEN_SEAM_ASIDE_CLOSE. Gate on the 38 published-changing oral verses: wf_71907fdd-172."
         ]
       },
       "ASIDE_RESUMED_OBJ": {
@@ -1023,6 +1028,49 @@
         "verses": "Mosiah 17:18 ('ye shall suffer, as I suffer, / the pains of death by fire'); Alma 36:22 ('even as our father Lehi saw, / God sitting', in v5)",
         "status": "owed: Lane B: a break after an aside that parts the resumed verb from its object (FW-SEAM-SF: the resumed piece is tested with the piece before as one clause; FW-BAR-COMP covers its object).",
         "notes": []
+      },
+      "OPEN_SEAM_ASIDE_CLOSE": {
+        "found": "2026-12-06 (readers-bofm outer-content reach)",
+        "verses": [
+          "Mormon 5:10"
+        ],
+        "status": "owed (Lane B)",
+        "notes": [
+          "split_line's aside-close rule refuses the gated '/ who have care' seam because '/ that realize' is barred; even then the engine re-breaks 'that realize / and know', which both section-25 lenses called barred (a shared clausal object). Must-find: Mormon 5:10's section-25 ACCEPTed layout."
+        ]
+      },
+      "BAR_NAMING_SCOPE": {
+        "found": "2026-12-06 (readers-bofm bar-comp 525563b family table)",
+        "verses": [
+          "Alma 44:5",
+          "Alma 13:8"
+        ],
+        "status": "owed (Lane B)",
+        "notes": [
+          "FW-BAR-COMP fires outside its scope; both-lens refutations in gate-barred-cut / gate-m140 verdicts."
+        ]
+      },
+      "BAR_GOVERNS_SCOPE": {
+        "found": "2026-12-06 (readers-bofm bar-comp 525563b family table)",
+        "verses": [
+          "Mosiah 20:12",
+          "Hel 14:15"
+        ],
+        "status": "owed (Lane B)",
+        "notes": [
+          "FW-BAR-COMP fires outside its scope; both-lens refutations in gate-barred-cut / gate-m140 verdicts."
+        ]
+      },
+      "COMP_BAR_NOUN_APPOSITIVE": {
+        "found": "2026-12-06 (readers-bofm bar-comp 525563b family table)",
+        "verses": [
+          "2 Ne 31:18",
+          "Alma 60:29"
+        ],
+        "status": "owed (Lane B)",
+        "notes": [
+          "FW-BAR-COMP fires outside its scope; both-lens refutations in gate-barred-cut / gate-m140 verdicts."
+        ]
       }
     }
   },
