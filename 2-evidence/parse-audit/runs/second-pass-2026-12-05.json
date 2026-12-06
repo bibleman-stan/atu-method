@@ -1,0 +1,404 @@
+{
+ "about": "atu-method second pass 2026-12-05: parse items from the two-lens gate on the 1 Nephi line diff, and Alma 40:3's re-root (with the audit's 15 confirmed rulings, which failed collect's tree gate only on the two-root base). Apply after the books' confirmed files; 'old' is the value after them.",
+ "entries": [
+  {
+   "case": "1nephi 21:21",
+   "sent": 0,
+   "id": 15,
+   "form": "seeing",
+   "head": 18,
+   "deprel": "mark",
+   "upos": "SCONJ",
+   "old": {
+    "head": 11,
+    "deprel": "advcl",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass: two-lens gate 2026-12-05 (over-merge lens): 'seeing' = since, a subordinator; UD mark: 'the word marking a clause as subordinate'",
+   "ud_quote": "",
+   "base": "confirmed"
+  },
+  {
+   "case": "1nephi 21:21",
+   "sent": 0,
+   "id": 18,
+   "form": "lost",
+   "head": 11,
+   "deprel": "advcl",
+   "upos": "VERB",
+   "old": {
+    "head": 15,
+    "deprel": "ccomp",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass: two-lens gate 2026-12-05 (over-merge lens): 'seeing' = since, a subordinator; UD mark: 'the word marking a clause as subordinate'",
+   "ud_quote": "",
+   "base": "confirmed"
+  },
+  {
+   "case": "1nephi 21:21",
+   "sent": 0,
+   "id": 14,
+   "form": ",",
+   "head": 18,
+   "deprel": "punct",
+   "upos": "PUNCT",
+   "old": {
+    "head": 15,
+    "deprel": "punct",
+    "upos": "PUNCT"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass: two-lens gate 2026-12-05 (over-merge lens): 'seeing' = since, a subordinator; UD mark: 'the word marking a clause as subordinate'",
+   "ud_quote": "",
+   "base": "confirmed"
+  },
+  {
+   "case": "1nephi 12:7",
+   "sent": 0,
+   "id": 12,
+   "form": "fell",
+   "head": 4,
+   "deprel": "ccomp",
+   "upos": "VERB",
+   "old": {
+    "head": 7,
+    "deprel": "acl",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass: two-lens gate 2026-12-05 (atomicity lens): the that-clause is the shared object of 'saw' and 'bear record'; a shared dependent attaches to the first conjunct, as this run does at 11:36 and 14:27",
+   "ud_quote": "",
+   "base": "confirmed"
+  },
+  {
+   "case": "1nephi 18:18",
+   "sent": 0,
+   "id": 23,
+   "form": "carried",
+   "head": 19,
+   "deprel": "xcomp",
+   "upos": "VERB",
+   "old": {
+    "head": 18,
+    "deprel": "advcl",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass: two-lens gate 2026-12-05 (atomicity lens): 'near ... to be carried' as the same verse's 'near to be cast' (cast xcomp of near)",
+   "ud_quote": "",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 6,
+   "form": "pass",
+   "head": 4,
+   "deprel": "xcomp",
+   "upos": "VERB",
+   "old": {
+    "head": 4,
+    "deprel": "advcl",
+    "upos": "VERB"
+   },
+   "stan": true,
+   "single": false,
+   "reason": "'bring X to pass' means to cause X to happen. The resurrection is what passes, so 'to pass' is a complement controlled by the object of 'bringeth', not a purpose clause with its own object. This parallels the project's xcomp for 'come to pass'.",
+   "ud_quote": "The reference of the subject is necessarily determined by an argument external to the xcomp (normally by the object of the next higher clause, if there is one, or else by the subject of the next higher clause).",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 8,
+   "form": "resurrection",
+   "head": 4,
+   "deprel": "obj",
+   "upos": "NOUN",
+   "old": {
+    "head": 6,
+    "deprel": "obj",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'pass' is intransitive. The resurrection is what 'bringeth' brings about.",
+   "ud_quote": "The object of a verb is the second most core argument of a verb after the subject.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 13,
+   "form": "But",
+   "head": 21,
+   "deprel": "cc",
+   "upos": "CCONJ",
+   "old": {
+    "head": 23,
+    "deprel": "cc",
+    "upos": "CCONJ"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "Follows the change of head to existential 'is' (see id 21).",
+   "ud_quote": "A cc is the relation between a conjunct and a preceding coordinating conjunction.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 14,
+   "form": "behold",
+   "head": 21,
+   "deprel": "discourse",
+   "upos": "INTJ",
+   "old": {
+    "head": 23,
+    "deprel": "discourse",
+    "upos": "INTJ"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "Follows the change of head to 'is'.",
+   "ud_quote": "This is used for interjections and other discourse particles and elements (which are not clearly linked to the structure of the sentence, except in an expressive way).",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 17,
+   "form": "son",
+   "head": 21,
+   "deprel": "vocative",
+   "upos": "NOUN",
+   "old": {
+    "head": 23,
+    "deprel": "vocative",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "Follows the change of head to 'is'.",
+   "ud_quote": "The vocative relation is used to mark a dialogue participant addressed in text.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 20,
+   "form": "resurrection",
+   "head": 21,
+   "deprel": "nsubj",
+   "upos": "NOUN",
+   "old": {
+    "head": 23,
+    "deprel": "nsubj",
+    "upos": "NOUN"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "Subject of existential 'is'.",
+   "ud_quote": "A nominal subject (nsubj) is a nominal which is the syntactic subject and the proto-agent of a clause.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 21,
+   "form": "is",
+   "head": 4,
+   "deprel": "conj",
+   "upos": "VERB",
+   "old": {
+    "head": 23,
+    "deprel": "cop",
+    "upos": "AUX"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "'the resurrection is not yet' means it does not yet exist. 'yet' is a temporal adverb, not a nonverbal predicate, so 'is' is existential and heads the clause. The conj link to 'bringeth' keeps the parser's coordination.",
+   "ud_quote": "A cop (copula) is the relation of a function word used to link a subject to a nonverbal predicate",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 22,
+   "form": "not",
+   "head": 21,
+   "deprel": "advmod",
+   "upos": "PART",
+   "old": {
+    "head": 23,
+    "deprel": "advmod",
+    "upos": "PART"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "Negates 'is'.",
+   "ud_quote": "An adverb modifier of a word is a (non-clausal) adverb or adverbial phrase that serves to modify a predicate or a modifier word.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 23,
+   "form": "yet",
+   "head": 21,
+   "deprel": "advmod",
+   "upos": "ADV",
+   "old": {
+    "head": 4,
+    "deprel": "conj",
+    "upos": "ADV"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "Temporal adverb modifying existential 'is'.",
+   "ud_quote": "An adverb modifier of a word is a (non-clausal) adverb or adverbial phrase that serves to modify a predicate or a modifier word.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 47,
+   "form": "knoweth",
+   "head": 42,
+   "deprel": "advcl",
+   "upos": "VERB",
+   "old": {
+    "head": 37,
+    "deprel": "advcl",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": true,
+   "reason": "'which are kept, that no one knoweth them' says in what way the mysteries are kept: kept so that no one knows them. Bare 'kept' is incomplete without it. The clause modifies 'kept', not existential 'are'.",
+   "ud_quote": "An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement. This includes things such as a temporal clause, consequence, conditional clause, purpose clause, etc.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 49,
+   "form": "save",
+   "head": 50,
+   "deprel": "case",
+   "upos": "ADP",
+   "old": {
+    "head": 47,
+    "deprel": "xcomp",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'save God himself' means except God. 'save' is an exceptive preposition, not a verb.",
+   "ud_quote": "The case relation is used for any case-marking element which is treated as a separate syntactic word (including prepositions, postpositions, and clitic case markers).",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 50,
+   "form": "God",
+   "head": 47,
+   "deprel": "obl",
+   "upos": "PROPN",
+   "old": {
+    "head": 49,
+    "deprel": "obj",
+    "upos": "PROPN"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "An exceptive phrase separated from 'no one' by the verb and its object. Attaching it to 'knoweth' keeps the tree projective; the nmod-on-'one' alternative would cross the verb that heads 'one'.",
+   "ud_quote": "The obl relation is used for a nominal (noun, pronoun, noun phrase) functioning as a non-core (oblique) argument or adjunct.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 51,
+   "form": "himself",
+   "head": 50,
+   "deprel": "nmod:unmarked",
+   "upos": "PRON",
+   "old": {
+    "head": 49,
+    "deprel": "obl:unmarked",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "Intensive reflexive on 'God', which follows from 'save' becoming a preposition. English UD attaches emphatic reflexives to the nominal they intensify.",
+   "ud_quote": "The nmod relation is used for nominal dependents of another noun or noun phrase and functionally corresponds to an attribute, or genitive complement.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 67,
+   "form": "that",
+   "head": 70,
+   "deprel": "mark",
+   "upos": "SCONJ",
+   "old": {
+    "head": 70,
+    "deprel": "obj",
+    "upos": "PRON"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "'that I might know' is a purpose clause (that + might) of 'inquired'. It is not a relative clause on 'God'.",
+   "ud_quote": "A marker is the word marking a clause as subordinate to another clause.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 70,
+   "form": "know",
+   "head": 63,
+   "deprel": "advcl",
+   "upos": "VERB",
+   "old": {
+    "head": 66,
+    "deprel": "acl:relcl",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "A purpose clause of 'inquired'.",
+   "ud_quote": "An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement. This includes things such as a temporal clause, consequence, conditional clause, purpose clause, etc.",
+   "base": "confirmed"
+  },
+  {
+   "case": "alma 40:3",
+   "sent": 0,
+   "id": 28,
+   "form": "unfold",
+   "head": 4,
+   "deprel": "parataxis",
+   "upos": "VERB",
+   "old": {
+    "head": 0,
+    "deprel": "root",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass: two roots in one sentence in v0-cache (merged orthographic sentences, readers-bofm trace 9bda09a); 'Now, I unfold unto you a mystery' is a juxtaposed sentence: parataxis on the first root",
+   "ud_quote": "",
+   "base": "confirmed"
+  }
+ ]
+}
