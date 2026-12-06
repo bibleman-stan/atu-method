@@ -17,3 +17,6 @@ type: feedback
 - For research / open-ended synthesis, dispatch parallel agents with self-contained prompts. Pre-spawn next-wave verification/integration agents BEFORE the producing wave finishes when feasible.
 - Sequential is justified when (a) call B's input depends on call A's output, (b) edits would collide on the same lines, (c) one agent's verdict gates whether another runs — not just because that's how a human would describe the workflow.
 - Don't pad estimates with sequential thinking. The instinct to do so is a tell that the work is being mentally simulated as a single thread.
+
+**Restated 2026-12-05, and it is a standing Workflow opt-in** (Stan, atu-method session: *"i see you and readers-bofm doing lots of serial one offs; i want to see agentic hordes whenever appropriate"*). It counts as the explicit opt-in the Workflow tool requires for this workspace: fan work out through a Workflow script (or parallel Agent calls in one message) whenever it decomposes into independent units, such as per-packet gates, per-class audits, per-book sweeps or variant simulations. It does not cover judgment calls on methodology (default #2) or deploys. Tell readers-bofm the same, since it was named.
+

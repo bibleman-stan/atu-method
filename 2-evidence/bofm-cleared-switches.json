@@ -647,7 +647,8 @@
         "found": "readers-bofm W108 part 1 reach (49f55ca), 2026-12-05: Mormon 4:4 reached only because the parse hangs 'it' expl on 'went'",
         "verses": "Mormon 4:4 'And it was because the armies of the Nephites went up unto the Lamanites that they began to be smitten' (folded parse: root = 'went', inside the because-clause; the cleft unparsed)",
         "status": "owed (atu-method, parse): the it-cleft has no analysis in the parse. UD's expl pages (u/dep/expl, en/dep/expl, fetched 2026-12-05) cover extraposition it and say nothing about clefts, so the target analysis is to be grounded (UD English treebank practice) before any correction; then sweep the corpus for it-clefts (it + be + focus + that / who) and correct as one class. Out of w108's scope: a cleft's that-clause is not a postponed subject; SEAM_W108 must not reach Mormon 4:4. CORRECTED 2026-12-05 (atu-nlp-wiki be8285d): the break is already barred - FW-BAR-CLEFT ('cut a cleft') and seam's veto list; atu-method's 'not ruled anywhere' was an unchecked negative claim. Once the parse finds the cleft, Mormon 4:4 joins 'because ... Lamanites' to 'that they began to be smitten'. Quirk p.349 separates cleft (18.25ff) from extraposition (18.33ff); the cleft's second part 'resembles a relative clause' (p.89). Owed from readers-bofm: does the engine detect clefts for FW-BAR-CLEFT, and on which parse shape? A cleft focus running past the bound is a w103 (d) / w134 (a) review case.",
-        "state": "owed"
+        "state": "owed",
+        "target": "GROUNDED 2026-12-05 (2-evidence/ud-english-it-cleft-analysis.md): UD English en/dep/acl-relcl #it-clefts - the cleft clause is advcl:relcl on the focus head; expl it, cop on the focus; relativizer that = PRON (obl for an adjunct gap). Mormon 4:4 fixed in the second pass (began advcl:relcl, that PRON obl). Owed: (1) a cleft sweep over the corpus (two auditors + adjudicator); (2) readers-bofm's FW-BAR-CLEFT detector must accept advcl:relcl, not only acl:relcl."
       },
       "PARSE_TO_BATTLE_NOUN": {
         "found": "2026-12-05, atu-nlp-wiki 0761e47 (Mormon 4:1, on Stan's question: 'to battle' is to + the noun, as 'go to war'); measured by atu-method on the folded v0-cache",
@@ -656,7 +657,10 @@
         "review": "Alma 49:8 'prepared for the Lamanites, to battle after the manner of the instructions of Moroni' and Alma 47:7 'in preparation to battle' can also read as infinitives, so they are adjudicated, not swept.",
         "effect": "Mormon 4:1 leaves w135: its trailing piece is a phrase, so under w134 (a) the line stays long, in review, whatever w135 rules (FW-SIZE-OUTER to be amended once the parse is fixed).",
         "owner": "atu-method (parse audit)",
-        "status": "owed"
+        "status": "owed",
+        "notes": [
+          "2026-12-05 AUDITED (workflow wf_6d90195e-9c3, two auditors + adjudicator per packet): 59 'battle' VERB -> NOUN obl with their companion tokens (154 token changes, second pass); kept as verbs or unchanged: 3 Ne 4:7, 4:16, Alma 2:16, 47:1, 47:2, 47:7, 47:21, 48:3, 49:8, 55:10, 59:5, 61:7, Ether 14:28, 15:15, Mosiah 10:9, 21:6, 21:11 (incl. the 16 already NOUN, the calibration must-nots, all unchanged). Owed: readers-bofm folds; FW-SIZE-OUTER's Mormon 4:1 sentence amended after the fold."
+        ]
       },
       "PARSE_ASYNDETIC_CLAUSE_CONJ": {
         "found": "2026-12-05, readers-bofm 4ab0524 (from Mosiah 2:24)",
@@ -664,7 +668,10 @@
         "seam_effect": "none under w83 once SEAM_CONJ_CLAUSE ships (own subject decides, not the label); the fix is for UD correctness and every other rule that reads conj.",
         "route": "parse audit (two lenses + adjudicator), Mosiah 2:24 first; after CONJ_CLAUSE ships.",
         "owner": "atu-method (parse audit)",
-        "status": "owed"
+        "status": "owed",
+        "notes": [
+          "2026-12-05 AUDITED (same workflow): 156 token changes (conj -> parataxis 60, ccomp 25, other 11; Alma 32:12 found to be an it-cleft, advcl:relcl), tree gate passed on all 156 sentences; Mosiah 2:24 'have' parataxis. Undecided, not applied: 1 Ne 10:2, 2 Ne 14:3, 20:12, 20:20, Alma 60:19."
+        ]
       },
       "VALIDATOR_READS_STALE_PARSE": {
         "found": "2026-12-05, readers-bofm 2a4d3ce (regenerating v0-cache-conllu): line_mapping.py reads data/parses/llm-direct unless BOFM_CONLLU_DIR is set - readers-bofm's a26 repoint, owed and tracked nowhere until now",
