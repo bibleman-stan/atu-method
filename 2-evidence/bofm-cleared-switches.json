@@ -900,6 +900,12 @@
         "verses": "misses (_closed_bare False): Alma 14:25 (trailing advcl 'saying' after V2 counted as V1's own), Alma 50:7 (pre-dependent 'yea'), Alma 44:8 (fronted 'when' advcl), Hel 5:17 ('did' before V2); input breaks never re-judged: Mosiah 23:27, Alma 14:5, Mosiah 7:12, Alma 63:5",
         "status": "owed (readers-bofm, switch in the batch + two-lens gate): atu-method ruled the bareness walk reads only V1's phrase between V1 and the coordinator, per FW-WT-PAIR's 'nothing of its own follows it' - a dependent placed after V2 and pre-dependents of V1 are not V1's own; 'did' before V2 stays a block (canon: 'nothing between'), its amendment is sent to atu-nlp-wiki; input breaks at a closed-list bare pair are re-judged (input-guard tag), every changed verse gated",
         "notes": []
+      },
+      "STAN_FLAGS_20261206_1NE_8_10": {
+        "found": "2026-12-06 Stan's reading flags, 1 Ne 8-10 (readers-bofm f9a8d221 17:32-17:45, verified; and to atu-method directly)",
+        "verses": "1 Ne 8:18 (come unto me / and partake), 8:25 (as if), 8:26 (as it were), 8:30 (came forth and fell down / and partook), 8:35 (said my father), 9:1 (in the valley of Lemuel), 9:5 (for a wise purpose in him), 9:6 (Amen), 10:4 (frame / a prophet); found beside them: 10:5 'how great / a number' (FW-BAR-NP)",
+        "status": "owed: 8:30 -> PSEUDO_PAIR_BARENESS_WALK must-join; 8:35 -> SEAM_A34_TAG (a34, now in FW-QUOTE); 9:5 -> SEAM_W130 must-join (w123 (a)); 10:4 -> frame join (w54) pending readers-bofm's probe; 10:5 -> FW-BAR-NP probe + class sweep; 9:1 -> pin m143; at atu-nlp-wiki for Stan: 8:18 (come/go + goal, w171 with periphrastic did), 8:25 / 8:26 (as if, as it were, stand + place), 9:6 (closing Amen: FW-ADDRESS vs m37 (e)); all held at v5 until built and gated or ruled",
+        "notes": []
       }
     }
   },
