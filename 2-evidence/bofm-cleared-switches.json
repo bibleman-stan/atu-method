@@ -723,6 +723,16 @@
         "found": "2026-12-05 readers-bofm Ether 2 review",
         "verses": "input breaks never re-guarded: Ether 2:9 and 2:12 'whatsoever nation shall possess it / shall serve God' (m105), 2:7 'come forth / even unto', 2:13 'forth / even to' (no seam); naming-verb bar misfire at 2:1 ('called after the mighty hunter', seam_sim.py:1883-1886); W96 key misses 2:9 ('decree', w96_clause l.3110-3116); vocative at 2:11 'unto you, / O ye Gentiles' (FW-ADDRESS, w118); m105 at 2:17 'and the door thereof, / when it was shut,'",
         "status": "owed (readers-bofm, one batch, default-off switch, reach + two-lens gate). The input-break guard pass is a new mechanism: it needs a design audit before code (section 7.3), and it must answer the SEAM_REWEIGH_JD gate FAIL of 2026-12-05 (no displacement veto). Parse items are in PARSE_ASIDE_CONJ_AND_GLOSSED_NAME."
+      },
+      "OUTER_ATU_SPLIT_NOT_COMPLETE": {
+        "found": "2026-12-06 gate of SEAM_OUTER_ATU (bofm-gates-2026-12-05.md section 5, D)",
+        "verses": "2 Ne 3:24, Alma 35:15, Ether 13:18 (before a trailing phrase); Helaman 9:10, Mormon 2:8, 2 Ne 31:21 (inside a pair or series); 1 Ne 15:11, Alma 34:33, Helaman 14:20 (frame from clause); 25 rejects in all",
+        "status": "owed (readers-bofm): past the bound, OUTER_ATU splits at seams that do not leave two complete ATUs; {FW-SIZE-OUTER}: 'only at a licensed, guarded seam where both parts predicate and close, each a complete ATU'. Re-gate the rejects after the fix."
+      },
+      "GATE_20261206_ENGINE_MISREADS": {
+        "found": "2026-12-06 gates A, B, combined (bofm-gates-2026-12-05.md section 5)",
+        "verses": "clause conjunct joined: Helaman 11:21, 3 Ne 20:35, Ether 2:22, Moroni 7:36, Ether 13:11, Alma 22:6; gapped conjoin with two remnants joined: 2 Ne 17:8, Mosiah 21:9, Alma 1:20, Alma 41:5, Alma 14:22; series of three joined unlike: Mosiah 15:22, Alma 31:37, 3 Ne 19:2, 3 Ne 19:27; m107 pair joined: 1 Ne 8:22 ('come forth' not bare); short pair or pseudo-coordination split: Jacob 5:70, Mosiah 1:18, Mosiah 24:7, Helaman 9:6; lone fragment lines: Mosiah 10:13, Alma 48:15, 3 Ne 8:1; W141 reaching a w86 participle seam: Mosiah 23:14",
+        "status": "owed (readers-bofm): each shape is one class; fix by class, then re-gate the held verses (bofm-gate-2026-12-06-release.json hold_at_default)."
       }
     }
   },
