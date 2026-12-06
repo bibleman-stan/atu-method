@@ -107,3 +107,21 @@ atu-method built main 934b404 (default) and even-slot 2f9c03b (SEAM_EVEN_SH off,
 **SEAM_EVEN_SH:** its four changes are new breaks below the bound before clause-final *even as* similes (2 Ne 27:3, Mosiah 12:3, Mormon 4:18, Ether 15:22). Held, not gated. FW-SEAM-SH opens no break there on its typing alone, and w149 (c) withholds a2 from a clause-final empty-slot *even*. Whether *even as* + a noun phrase is a phrase or a reduced comparative clause went to atu-nlp-wiki.
 
 The packet stayed in a local temp folder (not tracked).
+
+## 9. Gate-misreads cfe138f: SEAM_ORPHAN_GAP + SEAM_PSEUDO_COORD, and the 1 Ne 8:22 re-gate (wf_610efd29-24e, 2026-12-06)
+
+atu-method built cfe138f twice, default and with both switches on (ORPHAN_GAP needs PSEUDO_COORD: with ORPHAN_GAP alone, 3 Ne 25:6 splits *come and smite*). Items: every read-aloud verse where the two builds differ, plus 1 Ne 8:22 (SEAM_PAIR_BARE retired; held on switch-gate-held for this re-gate). 16 verses where the switches put the default's change back to v5 ship nothing and were not gated. 38 verses were judged against v5-published, whole verse, in five packets. Each packet carried two planted decoys, built mechanically: a line opening *And it came to pass* joined to the line before (over-merge), and a line cut after *of* (atomicity). Both lenses rejected both decoys in every packet.
+
+**Released (ACCEPT from both lenses), 33:** 1 Ne 1:11, 8:22, 16:23, 17:7, 18:7, 21:4; 2 Ne 4:11, 8:8, 12:4, 13:25, 15:20, 15:28, 16:11, 20:27, 23:22; Alma 3:23, 7:15, 14:20, 31:14, 40:23, 47:3, 53:1, 57:11, 58:2, 59:8; Hel 6:10; 3 Ne 1:11, 11:15, 20:19, 27:2; 4 Ne 1:5; Ether 7:7; Mosiah 22:3. The pseudo pairs follow FW-WT-PAIR's w150 (a) (a pseudo pair is one member of a chain of three or more; 1 Ne 1:11 and 3 Ne 27:2 are its named cases); the gapped-conjoin splits follow FW-SEAM-SA's elliptical clause with two remnants (2 Ne 15:20, 1 Ne 21:4, Hel 6:10).
+
+| Verse | Over-merge | Atomicity | Result |
+|---|---|---|---|
+| Mosiah 3:5 | REJECT | DOUBT | review, published kept: the default build joins line 1 to 38 words, past the outer bound, with an open S-a seam before the postponed *that* clause (w120) still in it; it also joins the participle *working mighty miracles* to *go forth amongst men*. The published *the Lord Omnipotent / who reigneth* is itself a cut (m105), so neither layout stands. |
+| Mosiah 9:2 | REJECT | REJECT | keep published: *and we returned, / those of us that were spared, to the land of Zarahemla* puts the goal phrase of *returned* on the appositive's line. The reason-clause and gapped-conjoin breaks in the same item are sound and can ship apart from it. |
+| Alma 44:15 | REJECT | REJECT | keep published: *Now there were many, when they heard these words* joins across the trailing *when* clause and strands *that were struck with fear* from its head. The *came forth and threw down* join is sound (w150 (a)) and can ship apart from it. |
+| 3 Ne 13:25 | REJECT | REJECT | keep published: *ye are they / whom I have chosen* cuts the pronoun head from its defining relative, and *nor yet for your body, / what ye shall put on* cuts *body* from its *what* clause. The final gapped split (*and the body than raiment*) is sound. |
+| Alma 58:17 | REJECT | DOUBT | review, published kept: the default build joins the frame, clause, relative and *against the time* into one line of 38 words, past the bound. Atomicity names the seam where both parts close: *… in that same place / where we had first pitched our tents …*. The *on the right / and the others on the left* split is sound. |
+
+**Engine item.** Mosiah 3:5, Alma 58:17 and Alma 41:4 (not gated: the switches leave it as the default makes it) carry default-build lines past the outer bound. If these are verses the engine sends to review, its output there is not a layout and should not be packeted as one; readers-bofm to say which. Alma 41:4's release in section 7 was of misOP's lines, which never shipped, so it is void: the verse stays at v5.
+
+The packets stayed in a local temp folder (not tracked).
