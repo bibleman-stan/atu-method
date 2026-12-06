@@ -747,6 +747,18 @@
         "notes": [
           "2026-12-06 atu-nlp-wiki 2655cc6 answered the audit's scope questions. Settled under w53 (audited): a repeated-preposition even-phrase is w53's filled-slot afterthought, a licensed S-c, when an earlier phrase with the same role on the same predicate fills the slot (Alma 16:2 goal, Hel 3:31 place, Ether 14:23). The repeated preposition is a cue, not the test (Mormon 9:25: recipient then extent, no filled slot); the phrase must attach to the verb (check the parse at Hel 3:31); FW-WT-PAIR does not absorb it (no coordinator). Owed (readers-bofm): the candidate-list fix for this shape (audit Q2 RESTATE), reach + two-lens gate. Filed for Stan at the wiki: w147 (does a direction particle or a from...to range's first half fill w53's slot; TRAIL_BARE stays blocked on it) and w148 (does a phrase whose noun carries a clause predicate nothing under w130; TRAIL_DEP stays out, SEAM_W130's refusal stays as built). readers-bofm owes reach reports for both: the filings' counts are a wiki scan of published lines, not engine output. Skousen caveat: his lines never pass 88 characters, so a break of his inside a longer joined line (Ether 2:13) is forced, not evidence of a unit."
         ]
+      },
+      "ORPHAN_GAP_REMNANT_TEST": {
+        "found": "2026-12-06 SEAM_ORPHAN_GAP + SEAM_PSEUDO_COORD gate (wf_e32f6acf-568), gates record section 7",
+        "verses": "over-fires (one counterpart only): 1 Ne 15:13, 2 Ne 20:25, Mosiah 12:12, Ether 3:14, Hel 11:13; not gapped: Alma 5:1; lone member: 2 Ne 21:6 'and the calf'; under-fire: 2 Ne 15:20 'and good evil' joined while the other two conjoins break; 3 Ne 25:6 'come / and smite'",
+        "status": "owed (readers-bofm): a two-remnant gapped conjoin needs both remnants to contrast with counterparts in the first conjoin (FW-SEAM-SA m37 (a); FW-WT-PAIR 'a gapped conjoin included'); the must-finds above as must-nots, 2 Ne 15:20's three conjoins as must-finds; pseudo-coordination's closed list keeps 'come and smite'. Re-gate. 19 verses released meanwhile (bofm-gate-2026-12-06-branches.json).",
+        "state": "owed"
+      },
+      "M119_R3_SUBJ_COMP_INVERSION": {
+        "found": "readers-bofm gate-misreads doc (a3ec128) item 5; confirmed by the 2026-12-06 gate (over-merge REJECT)",
+        "verses": "Ether 13:11 'blessed are they, / for they have been washed' (must-find break); 3 Ne 12:8 (already splits)",
+        "status": "owed (readers-bofm): SEAM_M119 _m119_site R3 reads a pronoun subject after an inverted copula ('blessed are they') as the inverted operator of 'neither is it', so a21's reason join holds where m119 (a) lifted it (FW-REASON). Fix in the shipped switch, then gate.",
+        "state": "owed"
       }
     }
   },

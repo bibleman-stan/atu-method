@@ -56,3 +56,33 @@ Each set was judged against the default build at the same commit, both lenses pe
 ## 6. Released verses still held by the UD fold (wf_232cfa1f-f17)
 
 My section 5 gate judged the default build against E. A verse the fold still holds was therefore never judged against its published lines, since the fold's own change sat in the default. 90 released verses are fold-held. In 38 of them, E's lines equal the published text, so the hold is lifted with no line changed. The other 52 were gated, published v5 against E: cleared 16 (1 Ne 1:8 "in the attitude of singing and praising their God" among them), rejected 28 (2 Ne 20:7's three main clauses joined; Enos 1:13 a w93 review case joined automatically), doubted 8. The rejected and doubted verses stay held. Lists: `bofm-gate-2026-12-06-release.json`, `fold_held_followup`.
+
+## 7. The two fix branches: outer-split 6af03b9 and gate-misreads a3ec128 (wf_757474e8-bae, wf_9274a121-bc1, wf_e32f6acf-568)
+
+Both branches were built from main's data, with the twelve shipped switches on in every build. Each lens caught its planted decoys in every packet. Three gates ran:
+- **outer-split** against base: 16 verses. 328 more go to review and keep their published lines.
+- **gate-misreads** at default flags against base: 19 verses.
+- **SEAM_ORPHAN_GAP + SEAM_PSEUDO_COORD** on that branch against its default: 49 verses.
+
+**Release rule.** It is chained from the published text. A verse is released only if every step from v5 to the branch build is unchanged or released by both lenses. The first step (v5 to base) passes only where base equals v5, or where the verse is on the twelve-switch release with E's lines. A verse whose base change comes from the UD fold or the switch gate's holds stays held by that list (calibration: 2 Ne 15:20 must be held, 1 Ne 21:4 must be released).
+
+The chaining fixes a gap in section 5's method. The ORPHAN_GAP gate released 2 Ne 15:20 against the base build, but the base had already joined the published break before *and good evil*, and nothing had judged that join.
+
+**Released** (lists in `bofm-gate-2026-12-06-branches.json`):
+- outer-split (5): 1 Ne 16:17, 2 Ne 8:16, Alma 13:13, Alma 14:8, Hel 7:5.
+- gate-misreads at default (2): Mosiah 23:24, 3 Ne 9:14.
+- with ORPHAN_GAP + PSEUDO_COORD (19): 1 Ne 21:4; 2 Ne 4:11, 8:8, 12:4, 13:25, 16:11, 20:27, 23:22; Mosiah 23:24; Alma 40:23, 41:4, 57:11; Hel 6:10; 3 Ne 9:14, 13:25, 20:19, 27:2; 4 Ne 1:5; Ether 7:7.
+
+**Rejected or doubted by the lenses** (held):
+- **outer-split:** 2 Ne 25:8 (a *for* clause joined); 2 Ne 26:20 (an object pair split); Alma 1:27 (a 3+1 series); Moroni 7:27 (a trailing *because* clause joined: m119 (a) lifted that join); doubted Alma 52:17 and 58:24.
+- **gate-misreads:** Alma 36:26 (duo + 1 series); Alma 48:15 (*or in other words* joined back); Mosiah 7:8 (an m107 pair joined); Mosiah 10:13 (orphan gapping misread, *and all this*); Ether 3:2 (a pair split inside a content clause); Ether 13:11 (M119 R3 reads *are they* as an inverted operator, so a21's reason join fires; readers-bofm's own note found this); doubted Jacob 7:26, Mosiah 17:17, 23:14, Hel 4:13.
+- **ORPHAN_GAP + PSEUDO_COORD:**
+  - The widened remnant test fires where only one constituent has a counterpart: 1 Ne 15:13, 2 Ne 20:25, Mosiah 12:12, Ether 3:14, Hel 11:13. It also fires on a coordinated adjunct pair that is not gapped (Alma 5:1) and leaves a lone subject member, *and the calf* (2 Ne 21:6).
+  - 3 Ne 25:6 splits *come / and smite*.
+  - Doubted: PSEUDO_COORD inside a longer chain (1 Ne 1:11 *came and stood*, 1 Ne 17:7 *arose and went*), whose reach beyond a pair is `[ours]` by readers-bofm's record; 2 Ne 13:5.
+  - In the switch build, 2 Ne 15:20 still joins *and good evil* while it breaks before the other two gapped conjoins. That is an under-fire to fix with the over-fires.
+
+**Assertions readers-bofm asked to confirm on outer-split:**
+- Mosiah 7:1 breaks at "/ for his people had heard nothing", in review.
+- Mosiah 25:13 is the same in base, outer and v5.
+- 2 Ne 9:15 goes to review, so it keeps its published lines.
