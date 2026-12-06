@@ -589,6 +589,12 @@
         "verses": "must split: Mosiah 19:29 'did not molest them / nor seek to destroy them' (m107), Alma 12:31 'whether to do evil / or to do good' (m107; an or-clause conjoin is S-a), Alma 22:17 (first member 8 words); must join within the bound: Mosiah 23:17 'to preach or to teach', Alma 32:19 'only believeth, or only hath cause to believe'; count calibration: Alma 31:26 'and cried, saying:' = 2 words",
         "status": "owed (readers-bofm): (1) the pair rule takes or / nor as it takes and; (2) whether ... or is a pair, not a FW-BAR-CORREL correlative; (3) the 6-word count runs on each member's own words, whole, a shared subject in the first member, the coordinator out, a direct quote after the second verb out, never the UD subtree (a misattached dependent is a parse repair). Reach report through the two-lens gate. Held open, build nothing: a corrective or opening an afterthought seam (Quirk §13.29).",
         "state": "owed"
+      },
+      "W132_FALL_INTO_HANDS": {
+        "found": "atu-nlp-wiki w132 (a), Stan 2026-12-05 'w132-a' after asking 'your rec is the reading that doesn't split falling / into, yes?' (both verified in the wiki transcript ae6672c8; row at ec82147); carried into FW-KEEP-SCOPE and FW-SIZE-OUTER",
+        "verses": "Omni 1:2 'from falling / into the hands of' (w112 (e) reach run) must not break; the fall-into-the-hands family (Skousen 0 of 19 breaks: fall 6, falling 7, fallen 5, fell 1)",
+        "status": "owed (readers-bofm): (1) below the outer bound no new bar - w122 (a)'s trailing-phrase join (W130's build) keeps it joined; (2) past the bound a heavy join weight on fall ... into the hands of, any form of fall (a weight, w65); (3) Omni 1:2 past the bound: the forced split takes the S-a before 'to preserve', know / that stays barred, else review (w112 (e)). Reach report through the two-lens gate.",
+        "state": "owed"
       }
     }
   },
