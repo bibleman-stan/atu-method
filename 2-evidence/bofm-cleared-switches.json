@@ -461,7 +461,7 @@
       "A21_JD_ON_CORRELATIVE": {
         "found": "2026-12-04 W102 over-merge lens + readers-bofm probe (in-bound joins the 25-word proxy had hidden)",
         "verses": "Alma 38:2 'for as you have commenced in your youth to look to the Lord your God, / even so I hope'",
-        "status": "owed: a21's reason join-default (JD -2) fires on an as ... even so correlative; l.77 makes the as-clause an S-d frame and l.105 keeps S-a's default for a clause frame. Probe the JD_SITE classifier on 'for as'; reach report + switch."
+        "status": "owed: a21's reason join-default (JD -2) fires on an as ... even so correlative; l.77 makes the as-clause an S-d frame and l.105 keeps S-a's default for a clause frame. Probe the JD_SITE classifier on 'for as'; reach report + switch. 2026-12-05: w101 (a) makes a fronted proportional as ... even so clause join its main clause by default, so Alma 38:2's join is now the ruled outcome; owed is only that it join by the w101 frame rule, not by a21's reason join-default."
       },
       "CLAUSE_FRAME_TYPED_SD": {
         "found": "2026-12-04 W102 over-merge lens + readers-bofm probe (in-bound joins the 25-word proxy had hidden)",
@@ -620,6 +620,12 @@
         "found": "atu-method 2026-12-05, reading readers-bofm's fold exceptions (2-evidence/parse-audit-fold-exceptions-2026-12-05.md, 9c37974): parse_repair.py's BOFM-R-REL undid 24 audited corrections",
         "verses": "all 24 read in context, the audit right in each: quantifier or indefinite + among / of / in + pronoun + relative (Alma 1:22, 5:29, 5:30, 10:13, 19:25, 19:32, 32:25, 57:25 x2, 60:27; 1 Ne 10:8; 2 Ne 3:24, 7:10; Helaman 5:35; 3 Ne 8:15, 14:9, 15:2; Moroni 10:25) and noun heads (Mosiah 5:11, 21:30; Alma 10:14, 12:29, 32:4; 3 Ne 20:40)",
         "status": "owed (readers-bofm): (1) a load-time repair steps aside on any token an audited entry sets (calibrated: Alma 5:29 must-find; an unaudited token still repaired); (2) fix BOFM-R-REL as a class - never re-hang a relative from a quantifier, indefinite or noun head onto the pronoun of a following among / of / in / with / unto phrase; keep 'them that' = 'those who' (must-not); report its other firings on the shape. Also report BOFM-R-CROSS-N, R-CMP, R-CROSS total firings (the audit reversed 13, 6, 1). parse_repairs_det.py: stop typing causal 'for' as case of 'Lord' and misplacing 'so' (11 conflicts, audit wins).",
+        "state": "owed"
+      },
+      "W101_FRONTED_FRAMES_JOIN": {
+        "found": "atu-nlp-wiki w101 (a), audited 714d007 (Stan 2026-12-05 'w101 - a', verified in the wiki transcript ae6672c8); carried into FW-KEEP-JD, FW-CALIB, FW-REASON, FW-SEAM-SA's example note",
+        "verses": "1 Ne 2:20 'inasmuch as ye shall keep my commandments, / ye shall prosper' (now joins); Alma 38:5 and readers-bofm a27's correlative family; readers-bofm inventory 2026-12-04: 338 of 424 fronted if published with the break",
+        "status": "owed (readers-bofm): a fronted conditional (if, inasmuch as), causal (because), concessive or proportional (as (much as) ... (even) so (much)) clause joins its main clause by default, as a temporal one does (W98's build, as w106 (f) amended); no content release; below the outer bound length never releases it; past the bound, review with layout kept until w103 is carried. Trailing clauses unchanged (w57; m119 still lifts a trailing reason join). Not reached: purpose, where, save, since fronted clauses; Konig's three kinds (speech-act qualifier incl. oath formulas, whether ... or not, free-choice incl. whosoever) keep the clause default until w137 (b) is relayed audited. Build with W98's frame join (one frame mechanism); reach report through the two-lens gate.",
         "state": "owed"
       }
     }
