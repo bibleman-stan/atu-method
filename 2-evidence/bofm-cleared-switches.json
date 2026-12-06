@@ -690,6 +690,16 @@
         "found": "2026-12-05 atu-method SEAM_CONJ_CLAUSE gate (wf_cfd3c74b-1aa, wf_95467e5d-816; 2-evidence/bofm-gates-2026-12-05.md)",
         "verses": "1 Ne 17:52, Ether 7:4, Mormon 5:15, Alma 34:13, Mormon 5:24",
         "status": "owed (readers-bofm): with SEAM_CONJ_CLAUSE on, the engine also breaks before conjuncts with NO subject of their own (w48's hold lifted for them too). {FW-SEAM-SA}: 'A conjunct without its own subject stays under the member rules'. Must-finds: the five verses; must-pass: 1 Ne 1:6. Blocks shipping the switch."
+      },
+      "W140_COMPLEMENT_CONJUNCT": {
+        "found": "atu-nlp-wiki w140 (a), Stan 2026-12-05 'w140-a' (verified in the wiki transcript ae6672c8 04:50:34Z; audited 712e0c2); carried into {FW-SEAM-SA}",
+        "verses": "must-not break: 1 Ne 3:25, 1 Ne 4:28 (both held from the SEAM_CONJ_CLAUSE gate); must-pass: 1 Ne 1:6, Omni 1:26",
+        "status": "owed (readers-bofm): the clause-conjunct test (SEAM_CONJ_CLAUSE's F1) excludes a conjunct whose first member is the verb's object or complement clause; that seam is S-b and FW-WT-PAIR decides it. Subjectless predicates stay under the member rules (w140 does not widen w83). Blocks shipping SEAM_CONJ_CLAUSE with the two classes already owed."
+      },
+      "W139_FRONTED_PURPOSE_JOIN": {
+        "found": "atu-nlp-wiki w139 (a), Stan 2026-12-05 'w139-a' (verified, 04:51:59Z; audited 712e0c2); carried into {FW-KEEP-JD}",
+        "verses": "none named yet: a reach report first (fronted 'to'-infinitive / 'that ... may' purpose clauses before their main clause, BoFM)",
+        "status": "owed (readers-bofm): add the fronted purpose clause to the fronted-frame join-default (w101 (a) / w137 (b) machinery), switch default off, reach report + two-lens gate before shipping"
       }
     }
   },
