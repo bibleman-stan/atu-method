@@ -46,7 +46,34 @@ def convention_breach(x, t0):
     return ""
 
 
+def convention_tree(vt, touched):
+    """Classes one rule decides, checked on a verse's tree after its changes (1 Nephi run, 2026-12-05: per-chapter
+    adjudicators split on both). Fires only where the changes touch the construction. 'if it so be that': UD cop - be
+    linking a subject to a non-verbal predicate, adverbial included, is cop, so 'so' heads with 'it' expl. 'the Lord
+    God': the live parse's own majority (47 God-headed with Lord compound, 24 Lord-headed with God flat, of 115)."""
+    by = {(t["sent"], t["id"]): t for t in vt}
+    for t in vt:
+        s, i = t["sent"], t["id"]
+        a, b = by.get((s, i + 1)), by.get((s, i + 2))
+        if t["form"].lower() == "it" and a and b and a["form"].lower() == "so" and b["form"].lower() == "be" \
+                and touched & {(s, i), (s, i + 1), (s, i + 2)}:
+            if not (b["deprel"] == "cop" and b["head"] == a["id"] and t["deprel"] == "expl" and t["head"] == a["id"]):
+                return "convention: 'if it so be that': so heads, be is cop, it is expl"
+        if t["form"] == "Lord" and a and a["form"] == "God" and touched & {(s, i), (s, i + 1)}:
+            if not (t["head"] == a["id"] and t["deprel"] == "compound"):
+                return "convention: 'the Lord God': God heads, Lord is compound"
+    return ""
+
+
 def main(run, out):
+    # calibration of the tree conventions: the 1 Ne 7:13 shape passes, the 1 Ne 22:17 shape and a Lord-headed pair are held
+    tk = lambda i, f, h, d: {"sent": 0, "id": i, "form": f, "head": h, "deprel": d}
+    good = [tk(1, "it", 2, "expl"), tk(2, "so", 0, "root"), tk(3, "be", 2, "cop")]
+    badt = [tk(1, "it", 3, "expl"), tk(2, "so", 3, "advmod"), tk(3, "be", 0, "root")]
+    assert not convention_tree(good, {(0, 2)}), "calibration: conforming 'it so be' held"
+    assert convention_tree(badt, {(0, 3)}), "calibration: be-headed 'it so be' passed"
+    assert convention_tree([tk(1, "Lord", 0, "root"), tk(2, "God", 1, "flat")], {(0, 2)}), "calibration: Lord-headed pair passed"
+    assert not convention_tree([tk(1, "Lord", 2, "compound"), tk(2, "God", 0, "root")], {(0, 1)}), "calibration: God-headed pair held"
     data = json.loads(Path(run).read_text(encoding="utf-8"))
     # calibration of the convention hold: it must catch causal For as cc and must pass For as mark
     assert convention_breach({"form": "For", "deprel": "cc", "upos": "CCONJ"}, None), "calibration: For/cc not held"
@@ -107,7 +134,12 @@ def main(run, out):
                            "deprel": t["deprel"], "upos": t["upos"], "old": old, "stan": bool(x.get("stan")),
                            "single": x.get("flagged_by") == "one",
                            "reason": x.get("reason", ""), "ud_quote": x.get("ud_quote", "")})
-            if valid(vt):
+            why = convention_tree(vt, {(x["sent"], x["id"]) for x in xs})
+            if why:
+                review.extend({"case": e["case"], "sent": e["sent"], "id": e["id"], "form": e["form"],
+                               "final": {f: e[f] for f in ("head", "deprel", "upos")}, "current": e["old"],
+                               "proposals": [], "why_held": ["verse: " + why], "reason": e["reason"]} for e in es)
+            elif valid(vt):
                 entries.extend(es)
             else:
                 failed.append((case, len(es), "tree gate"))
