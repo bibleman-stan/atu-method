@@ -39,3 +39,42 @@ Design: `readers-bofm/2-evidence/input-break-guard-design-2026-12-05.md`. Predec
 4. **1 Ne 7:12 and 1 Ne 6:6 go to OUTER_BOUND_WORD_PROXY.** Hand counts: 33 and 35 syllables, within the 35-syllable bound.
 5. ***yea*-led lines with no seam.** Fix the candidate list first ({FW-SEAM-SE}). Where a1's conditions fail, a calibrated a1 tag may join. "Never a join" overstates it.
 6. **A vetoed join** keeps the published lines and goes to review (m41; {FW-SIZE-OUTER}).
+
+## Revision 2 re-audit (readers-bofm e18df85), 2026-12-06
+
+Both lenses ran in parallel, with receipts, and edited no repo files. The tactical lens re-ran `input_break_guard_scan2.py` on HEAD 15ba9dd: every prototype verdict was identical to the rev2 TSV, and every count reproduced (v5 has 18,830 breaks, one more than the note, from the 15ba9dd release).
+
+### Verdict
+
+- **SUBJ: cleared to build.** All nine sites are canon-correct, and none touches a Stan line (`overrides.json`, `final-pins.json`, `stan-overrides.json`) or an ANCHORS_SPLIT key.
+- **TRAIL_BARE: still blocked,** on new blockers N1 and N3 below. The first audit's B1 (w53's slot test runs first) is closed as written.
+- **TRAIL_DEP: removed from the note** (closed).
+- **No tag ships** through `switch_gate_hold.py` until T1 is fixed.
+
+### Blocking
+
+- **T1 (tactical, blocks shipping).** `switch_gate_hold.py` l.43 rewrites `switch-gate-held.txt` with only the current run's held verses (588 entries today). A per-tag run, as §5 specifies, would drop the twelve-switch release's holds and publish those verses unreleased. The script must take the union with the existing list, and its calibration must check that the earlier held set survives a run. The same applies to any further switch release, including the two branches gated today.
+- **N1 (strategic, blocks TRAIL_BARE).** a2 is in force: `Rulings.md:61` reads "Approved: even is an amplifier like yea". The engine registers *even* as a §2.2 marker (`bofm_decisions.py:34`). {FW-SEAM-SC} keeps a2 out of w53's reach: "w53 adds no §2.2 marker, and readers-bofm's a2 (*even* is an amplifier like *yea*) is untouched." {FW-KEEP-SCOPE} excludes "D5 (a registry marker)" from w130. Three of the four joins (Alma 27:27, Alma 44:12, Moroni 9:10) remove breaks that a2 may license, and the note never mentions a2. The scope question goes to atu-nlp-wiki: does a2 reach an *even* that focuses a phrase filling an empty w53 slot? Alternatively, the note may apply to *even* the test it already applies to *yea*: join only where a1's conditions fail.
+- **N3 (strategic + tactical, default #6).** The slot test is uncalibrated:
+  - Its "filled" branch has no corpus hit and no fixture.
+  - The Ether 2:13 and 2:7 fixtures return `E-PP-DEP` before the slot test runs, so they pass on `tag_of is None` and cannot fail.
+  - Fix: calibrate on Mosiah 18:9 (w53's anchor, filled) and one known empty case, in-script. Relabel Ether 2:13 and 2:7 "held: particle question with the wiki (w147)", not "S-c".
+
+### Should-fix
+
+- **N2 (strategic).** Mosiah 15:7, TRAIL_BARE's only must-find, is an adjective-complement case: *subject* is ADJ and *death* is its `obl`. {FW-BAR-ADJCOMP} governs, at any length. Exclude an `obl` whose head is an adjective from TRAIL_BARE, and refile the verse under the adjective-complement tag (INPUT_BREAK_BARS_UNCALIBRATED).
+- **V6 under-fires** (tactical N2). At 1 Ne 4:35, "which I spake. / Now Zoram was the name" passes as a pure join. Map each token to its independent clause through its head chain, or keep the parser-sentence test as a floor. Make the site a must-not.
+- **Re-entrancy** (tactical N3). A pass inside `_simulate_inner` that calls `simulate()` recurses. Specify a guard-off flag during trials. Also, `simulate` resets `PAIR_SCORE_LIVE` in a `finally`.
+- **Asserts and fixtures** (tactical N4, N5):
+  - Put the no-candidate assert inside `subj_cut` and `even_class`; the present one cannot fail. Plant a call at a candidate to prove it fires.
+  - Replace 1 Ne 19:1, which is protected by the switch gate.
+  - Use Hel 4:7 for RANGE (Hel 8:16 is `E-PP-DEP`).
+  - Assert in `calibrate()`: the Hel 9:36 must-not, the V1–V6 fixtures and ANCHORS_SPLIT.
+- **V3 is calibrated only on a false veto** (both lenses). Its one fire is SEAM_G4 at Alma 20:23, an uncleared switch whose own calibration never runs in the trial, and the Alma 20:23 row joins a speech frame no tag would make. Drop G4 from V3, or run G4's calibration and add a true V3 must-find. V4 and V5 need fixtures (V5 by planting).
+- **Filler scope** (strategic N4). The scan counts only `obl` phrases as slot fillers. {FW-SEAM-SC} looks "in the *even*-phrase's own clause and the clauses it is embedded in". State the scope, and send any site with a slot-bearing adverbial clause in an embedding clause to review (Moroni 9:10).
+- **RANGE keys on punctuation** (strategic N5). It uses `[^,;:]` after *from*. Detect a *from*-phrase sibling from the tree ({FW-PUNCT}).
+- **Skousen** (strategic S5). The §5 reach report must list him beside every changed line ({FW-WITNESS}). The three breaks of his at SUBJ sites (Ether 2:12, Alma 42:27, 3 Ne 18:25) are counter-evidence on m105 for the gold pilot, not divergences under a source-grounded bar.
+- **Low** (tactical N7–N9):
+  - Snapshot the report logs, which take rows from vetoed trials (`SPLIT_DROPS`, `DO_AS_REVIEW`, `PART_REVIEW_LIST`, `W99_JOINED`).
+  - §3 should say whether the guard judges input lines or published lines.
+  - Name the file the v3/v4 queue writes to.
