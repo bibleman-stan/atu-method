@@ -982,13 +982,20 @@
           "2026-12-06 triage of 1,494 held (gate section 20): lift 131 + 8 (build = v5); keep published 442 (within bound, v5 break open, m41) + 4; review, layout kept 582 + 21; gate 313 (155 barred-cut + 151 m140 grammar-barred + 7 open-seam), re-cut at current main, in workflow batches.",
           "2026-12-06 batch 1 lifted 12 (ce4b30d); hold-lift-1 gate (Jacob 4:12, Mosiah 14:3) running, wf_d48bb05f-a8b. Mosiah 14:3's build does NOT remove 'we hid / as it were'; it only joins 'a man of sorrows' to line 1.",
           "2026-12-06 hold-lift gate 1 (section 21): Jacob 4:12 released; Mosiah 14:3 kept (build's series join rejected), its barred 'hid / as it were' break -> ASIDE_STRANDED_VERB.",
-          "2026-12-06 section 22: 113 undecided-only verses stay published (review, m41); gating 92 barred-cut (wf_75743ef0-b33), then 96 m140-grammar + 6 open-seam."
+          "2026-12-06 section 22: 113 undecided-only verses stay published (review, m41); gating 92 barred-cut (wf_75743ef0-b33), then 96 m140-grammar + 6 open-seam.",
+          "2026-12-06 section 23: barred-cut 92 gated - 11 released, 81 kept; next m140-grammar 96 + open-seam 6."
         ]
       },
       "ASIDE_STRANDED_VERB": {
         "found": "2026-12-06 atu-nlp-wiki flag; hold-lift gate 1 (section 21), both lenses",
         "verses": "Mosiah 14:3 ('and we hid / as it were our faces from him', live; held at v5)",
         "status": "owed: Lane B (m147): the engine keeps an input break that leaves a verb at line end with its required object past an aside (FW-SEAM-SF: 'an aside never leaves at the end of a line ... a verb whose required complement lies past the aside'; FW-BAR-COMP). Must-find Mosiah 14:3 joins 'and we hid as it were our faces from him;' with v5's series lines kept; must-not: an aside after a verb whose complement is complete before it. Reach report expected (other input breaks of this shape).",
+        "notes": []
+      },
+      "ENGINE_BAR_MISFIRES": {
+        "found": "2026-12-06 re-gate barred-cut set (gate section 23, wf_75743ef0-b33)",
+        "verses": "60 of 92 held verses where both lenses refuted the engine's bar on the published break; per-verse list in private regate-rerun-2026-12-06/2da63f9/gate-barred-cut-verdicts.tsv (OM_bar_ok / AT_bar_ok both False)",
+        "status": "owed: Lane B (m147), one bar family per branch: RBAR-LONE / address (16 refuted: fires when the address shares its line), speech-frame bar (7: postposed tags are FW-QUOTE, not FW-PERFORMATIVE), complement-cut bar (7), defining-relative bar on clause-final relatives (5: w87 (b) seam, not a bar), others 1-2 each. Must-not: the refuted verses keep their published breaks; must-find: the 21 confirmed bars still fire. Reach report per family, since these bars shape non-held output too.",
         "notes": []
       }
     }

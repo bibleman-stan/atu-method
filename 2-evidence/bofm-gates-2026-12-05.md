@@ -343,3 +343,24 @@ The first launch of this gate (wf_053d5d9f-dc8) was stopped before any lens repo
 Landed:
 - Jacob 4:12 (readers-bofm 9d67736; v5 changed in exactly that verse; live MATCH sw v428).
 - Hold-lift batch 2 (fe44669): 140 verses whose build equals v5, with 114 hold rows lifted and v5 unchanged.
+
+## 23. Re-gate, barred-cut set: 92 held verses (wf_75743ef0-b33, 2026-12-06)
+
+All eight agents (4 packets × 2 lenses) rejected both decoys. Each lens also had to verify the bar the packet named on the published break against the framework. Per-verse verdicts and reasons are in readers-bofm's private folder (regate-rerun-2026-12-06/2da63f9/gate-barred-cut-verdicts.tsv).
+
+- **Release, 11 (ACCEPT from both):** 2 Ne 16:1, Jacob 4:4, Mosiah 25:4, Alma 11:25, Alma 23:3, Alma 39:9, Alma 51:30, Alma 58:22, Hel 3:16, Hel 14:20, Ether 14:21.
+- **Keep published, 81:**
+  - 48 REJECT from both;
+  - 15 DOUBT from both;
+  - 18 split.
+
+**Finding: the engine's bar is wrong far more often than right on these published breaks.** Both lenses refuted the named bar in 60 of 92 verses and confirmed it in 21. Bars both lenses refuted, by the engine's reason text:
+- "an address, interjection or conjunct never stands" (alone): 16 refuted, 6 confirmed. It fires when the address shares its line, for example 1 Ne 22:14.
+- "a speech frame is cut from what it says": 7, which includes postposed tags (*saith the Lord*) that are FW-QUOTE, not FW-PERFORMATIVE.
+- "a complement is cut from what requires it": 7 refuted, 2 confirmed.
+- "a relative that defines its noun": 5. Several are clause-final, where w87 (b) makes the relative a weighed seam, not a bar.
+- Others: 1-2 each.
+
+Several builds also fail the canon on their own. In 1 Ne 22:14 and 2 Ne 10:10, for example, a subject is left alone at a line's end (m105).
+
+These bars shape the engine's output everywhere, not only on held verses. New Lane B class ENGINE_BAR_MISFIRES (calibrate each bar on the refuted verses as must-not and the confirmed ones as must-find).
