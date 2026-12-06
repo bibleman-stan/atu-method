@@ -532,6 +532,44 @@
    "reason": "atu-method second pass 2026-12-05, from readers-bofm's W108 part 2 (8064239): 'it was noised abroad among the people immediately, before it was yet dark, that the multitude had seen Jesus, and that he had ministered unto them, and that he would also show himself on the morrow' - what was noised abroad is the three postposed that-clauses; 'and that he would also show himself' is the third conjunct",
    "ud_quote": "conj: \"the first conjunction is by convention treated as the parent (or 'technical head') of all subsequent coordinated clauses via the conj relation\"; He came home, took a shower and immediately went to bed: conj(came, took), conj(came, went) (universaldependencies.org/u/dep/conj.html)",
    "base": "folded"
+  },
+  {
+   "case": "1nephi 17:10",
+   "sent": 0,
+   "id": 22,
+   "form": "make",
+   "head": 14,
+   "deprel": "advcl",
+   "upos": "VERB",
+   "old": {
+    "head": 9,
+    "deprel": "advcl",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass 2026-12-05, speech/thought-verb that-clause audit (two auditors + adjudicator, from readers-bofm 82d6625's purpose trace): Both auditors agree it is a purpose clause, not content: 'told' already has iobj 'me' (10) and its content, the indirect question 'whither I should go' (14 ccomp). Auditor B's head change to 'go' (14) is confirmed. The verse answers 1 Ne 17:9, 'whither shall I go that I may find ore ..., that I may make tools'. In the live parse (readers-bofm v0-cache 1nephi.json, 17:9) 'make' (22) is advcl under 'go' (10), so attaching to 'go' here keeps the answer consistent with the question. Tokens 15-21 are all under 14 or 22, so the arc stays projective.",
+   "ud_quote": "An adverbial clause modifier is a clause which modifies a verb or other predicate (adjective, etc.), as a modifier not as a core complement. This includes things such as a temporal clause, consequence, conditional clause, purpose clause, etc. (u/dep/advcl)",
+   "base": "folded"
+  },
+  {
+   "case": "alma 30:54",
+   "sent": 0,
+   "id": 22,
+   "form": "taken",
+   "head": 13,
+   "deprel": "ccomp",
+   "upos": "VERB",
+   "old": {
+    "head": 13,
+    "deprel": "advcl",
+    "upos": "VERB"
+   },
+   "stan": false,
+   "single": false,
+   "reason": "atu-method second pass 2026-12-05, speech/thought-verb that-clause audit (two auditors + adjudicator, from readers-bofm 82d6625's purpose trace): CONTENT. Both auditors agree the head is 'pray' (13), because 'besought' already has its content in 'that Alma should pray' (13 ccomp). Auditor B's relabel to ccomp is confirmed. 'pray' has only the addressee 'unto God' (15) and no other content, and 'that the curse might be taken from him' is the petition Korihor wants Alma to pray. The class rule says an indirect request with should/might is content, and the class brief cites this very clause as its content example. The corpus treats the same construction as ccomp: lemma 'pray' with a that-clause dependent is ccomp in 18 cases (for example 1 Ne 8:8 'pray unto the Lord that he would have mercy on me', 2 Ne 33:12 'I pray the Father ... that many of us ... may be saved'). Auditor A's purpose reading would leave a request verb with no content.",
+   "ud_quote": "A clausal complement of a verb or adjective is a dependent clause which is a core argument. That is, it functions like an object of the verb, or adjective. ... With a speech verb like say, the content of reported speech is considered to be part of the verb's valency. (u/dep/ccomp)",
+   "base": "folded"
   }
  ]
 }
