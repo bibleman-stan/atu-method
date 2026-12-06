@@ -182,16 +182,19 @@
       "tracker": "readers-bofm pins 1 Ne 9:1 (Stan's two lines) and publishes; atu-method live-checks; the speech-frame misfire on 'as he dwelt' goes to the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06"
     },
     "m144": {
-      "status": "owed",
-      "tracker": "readers-bofm pins 1 Ne 10:4 (Stan's line) and publishes; atu-method live-checks; the engine's FW-MOT-REF a/an test is replaced by introduction-then-mention in the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06; AMENDED 2026-12-06 to Stan's three lines - republish and live-check again"
+      "status": "done",
+      "tracker": "readers-bofm pins 1 Ne 10:4 (Stan's line) and publishes; atu-method live-checks; the engine's FW-MOT-REF a/an test is replaced by introduction-then-mention in the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06; AMENDED 2026-12-06 to Stan's three lines - republish and live-check again",
+      "evidence": "1 Ne 10:4 amended: live-check MATCH on bomreader.com sw v418 (readers-bofm aa9ec0c), atu-method 2026-12-06"
     },
     "m145": {
-      "status": "owed",
-      "tracker": "readers-bofm pins 1 Ne 8:30 and 9:5 (Stan's lines) and publishes; atu-method live-checks; atu-nlp-wiki on FW-WT-PAIR (2)'s 6-word bound with 8:30 as anchor"
+      "status": "done",
+      "tracker": "readers-bofm pins 1 Ne 8:30 and 9:5 (Stan's lines) and publishes; atu-method live-checks; atu-nlp-wiki on FW-WT-PAIR (2)'s 6-word bound with 8:30 as anchor",
+      "evidence": "1 Ne 8:30, 9:5: live-check MATCH on bomreader.com sw v418 (readers-bofm aa9ec0c), atu-method 2026-12-06"
     },
     "m146": {
-      "status": "owed",
-      "tracker": "readers-bofm pins 1 Ne 10:5 (Stan's lines) and publishes; atu-method live-checks; SEAM_GUARD_NP next batch"
+      "status": "done",
+      "tracker": "readers-bofm pins 1 Ne 10:5 (Stan's lines) and publishes; atu-method live-checks; SEAM_GUARD_NP next batch",
+      "evidence": "1 Ne 10:5: live-check MATCH on bomreader.com sw v418 (readers-bofm aa9ec0c), atu-method 2026-12-06"
     },
     "m147": {
       "status": "owed",
