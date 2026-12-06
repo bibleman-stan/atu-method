@@ -1161,7 +1161,8 @@
         ],
         "status": "owed (Lane B)",
         "notes": [
-          "The 'repeated opener (D4) (+1)' sign fires on thats that are not conjoins of one function under one head (w84: 'members are conjoins of the same function under the same head'): nested content clauses (Alma 55:1), purpose then content (Hel 16:4), a purpose series member then know's content (3 Ne 11:14). Must-not: those three. Must-find: a true that-series (FW-MARKER parallel subordinator-stack, e.g. Mosiah 18:10's later members)."
+          "The 'repeated opener (D4) (+1)' sign fires on thats that are not conjoins of one function under one head (w84: 'members are conjoins of the same function under the same head'): nested content clauses (Alma 55:1), purpose then content (Hel 16:4), a purpose series member then know's content (3 Ne 11:14). Must-not: those three. Must-find: a true that-series (FW-MARKER parallel subordinator-stack, e.g. Mosiah 18:10's later members).",
+          "2026-12-06 W124 v4 (readers-bofm ebe746f) built the structural conjoin test. atu-method call: it is canon at every D4 site (FW-MOT-D4 (i) 'in the same function'; w84 'conjoins of the same function under the same head'), but ships as its own switch SEAM_D4_CONJOIN (m147 one switch per release): W124 v4 applies it only at W124 seams; SEAM_D4_CONJOIN gated separately on its 8 (1 Ne 6:3, 2 Ne 32:9, Alma 17:8 published-changing; Alma 20:1, 20:13 silent; 2 Ne 25:18, Mosiah 2:36, Mormon 9:31 held). Alma 17:8 is a W135 release; the gate judges whether it stands without D4."
         ]
       },
       "W124_VERB_IDENTITY": {
