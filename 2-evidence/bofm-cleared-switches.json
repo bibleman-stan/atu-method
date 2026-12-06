@@ -645,6 +645,15 @@
         "verses": "Mormon 4:4 'And it was because the armies of the Nephites went up unto the Lamanites that they began to be smitten' (folded parse: root = 'went', inside the because-clause; the cleft unparsed)",
         "status": "owed (atu-method, parse): the it-cleft has no analysis in the parse. UD's expl pages (u/dep/expl, en/dep/expl, fetched 2026-12-05) cover extraposition it and say nothing about clefts, so the target analysis is to be grounded (UD English treebank practice) before any correction; then sweep the corpus for it-clefts (it + be + focus + that / who) and correct as one class. Out of w108's scope: a cleft's that-clause is not a postponed subject; SEAM_W108 must not reach Mormon 4:4. CORRECTED 2026-12-05 (atu-nlp-wiki be8285d): the break is already barred - FW-BAR-CLEFT ('cut a cleft') and seam's veto list; atu-method's 'not ruled anywhere' was an unchecked negative claim. Once the parse finds the cleft, Mormon 4:4 joins 'because ... Lamanites' to 'that they began to be smitten'. Quirk p.349 separates cleft (18.25ff) from extraposition (18.33ff); the cleft's second part 'resembles a relative clause' (p.89). Owed from readers-bofm: does the engine detect clefts for FW-BAR-CLEFT, and on which parse shape? A cleft focus running past the bound is a w103 (d) / w134 (a) review case.",
         "state": "owed"
+      },
+      "PARSE_TO_BATTLE_NOUN": {
+        "found": "2026-12-05, atu-nlp-wiki 0761e47 (Mormon 4:1, on Stan's question: 'to battle' is to + the noun, as 'go to war'); measured by atu-method on the folded v0-cache",
+        "defect": "'to battle' occurs 77 times. 'battle' is never a verb elsewhere in the text: no token outside 'to battle' is tagged VERB. The parse tags 61 of the 77 VERB (51 advcl, 9 xcomp, 1 acl) and 16 NOUN obl. The governors are motion or gathering verbs (go, come, went, came, march, gather, led, invite, receive): the noun reading, as the 16 already have it.",
+        "target": "battle NOUN obl of the motion verb, with 'to' ADP case; 'against / with X' after it is then the noun's nmod or the verb's obl. That attachment is a judgment, so the sweep goes through the parse audit's two lenses, not a blind rewrite.",
+        "review": "Alma 49:8 'prepared for the Lamanites, to battle after the manner of the instructions of Moroni' and Alma 47:7 'in preparation to battle' can also read as infinitives, so they are adjudicated, not swept.",
+        "effect": "Mormon 4:1 leaves w135: its trailing piece is a phrase, so under w134 (a) the line stays long, in review, whatever w135 rules (FW-SIZE-OUTER to be amended once the parse is fixed).",
+        "owner": "atu-method (parse audit)",
+        "status": "owed"
       }
     }
   },
