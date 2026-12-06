@@ -415,3 +415,19 @@ Both lenses rejected decoys X and Y. The packet is readers-bofm's private Lane B
   - The only change joins *and we hid as it were our faces from him*. That removes v5's break, which FW-SEAM-SF bars: "an aside never leaves at the end of a line … a verb whose required complement lies past the aside".
   - This is the must-find recorded in section 21.
   - Once it is live, GAP_FLOOR_PRED_SERIES and ASIDE_STRANDED_VERB close.
+
+## 27. SEAM_BAR_SPEECHFRAME_FIX with a34's join (bar-speechframe 50fadc0; wf_b85e707a-853, 2026-12-06)
+
+Four agents (two bands × two lenses) all rejected decoys X and Y. Basis: FW-QUOTE's a34 sentence, "A speech tag after the words it attributes (…, saith the Lord; 1 Ne 8:35 …, said my father) joins their line". It makes no final / medial split, so atu-method held part 1 (aa73eed) until the join was built into the same switch.
+
+- **Release (ACCEPT from both lenses):**
+  - Oral: 1 Ne 17:53, 2 Ne 24:22, 26:4, 26:5, Jacob 2:29, 3 Ne 21:29, 25:1, Mormon 8:20, Ether 4:8. Also accepted, but they lift only switch-gate holds: 2 Ne 3:11, 28:32, Hel 13:10, 3 Ne 24:10.
+  - Silent: 2 Ne 24:22, 3 Ne 25:1, Ether 4:8. Also accepted, holds as above: 2 Ne 3:11, 28:32, 3 Ne 24:10.
+- **Keep published (REJECT from both lenses):**
+  - 2 Ne 10:8, both bands. The re-laid line adds *shall be great / in the eyes of me*. That is an S-h seam below the bound with no motivation of its own: "An S-h seam types a break; it does not motivate one" (FW-SEAM-SH). The tag join itself is right.
+  - Silent 2 Ne 26:5. The candidate carries default-build drift that joins *crush them to pieces and grind them to powder*, a two-plus-one split of a broken series (w48 / w84), and an m107 pair.
+  - Silent 3 Ne 21:29. Drift again: it joins *not go out in haste, / nor go by flight*, two verbs that each carry an oblique (m107).
+  - Silent Mormon 8:20. The knock-on drops *neither shall he judge; / for judgment is mine*. That is an open S-a reason-clause seam, which FW-ACT takes.
+  - Hel 13:11 is pinned (m92); both lenses also preferred v5.
+- **3 Ne 24:10's question:** both lenses in both bands read the *if*-clause as *prove*'s clausal object, an indirect yes/no question. FW-BAR-COMP's "clausal-object bar … still covers every other clausal object" holds the join, so the 24-syllable line is right.
+- In each rejected verse the tag join alone was judged right. What failed was the other change riding with it, so these join the Lane B residuals: the S-h knock-on, plus drift into series and m107 pairs.

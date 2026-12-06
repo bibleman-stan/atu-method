@@ -971,7 +971,9 @@
         "found": "2026-12-06 readers-bofm correction (section 18); section 13 REJECT",
         "verses": "Alma 36:26 ('and have tasted', member of a three-member series under 'many'; held at v5 since readers-bofm c25a3c8)",
         "status": "owed: Lane B (m147): the default engine (gate-misreads fixes) joins a series member; FW-SERIES-W48. Must-find Alma 36:26 keeps 'and have tasted' on its own line; must-not: the switch's sound 'of which I have spoken, / as I do know'.",
-        "notes": []
+        "notes": [
+          "2026-12-06 section 27: silent 2 Ne 26:5 (fall upon them / crush them to pieces and grind them to powder: two-plus-one) and silent 3 Ne 21:29 (not go out in haste, nor go by flight: m107 pair with obliques) - default-build joins both lenses rejected; must-finds."
+        ]
       },
       "HOLD_LIFT_QUEUE": {
         "found": "2026-12-06 atu-method backlog review (880 entries on switch-gate-held; the train releases switches but drains no holds)",
@@ -995,7 +997,8 @@
         "status": "owed: Lane B (m147), one bar family per branch: RBAR-LONE / address (16 refuted: fires when the address shares its line), speech-frame bar (7: postposed tags are FW-QUOTE, not FW-PERFORMATIVE), complement-cut bar (7), defining-relative bar on clause-final relatives (5: w87 (b) seam, not a bar), others 1-2 each. Must-not: the refuted verses keep their published breaks; must-find: the 21 confirmed bars still fire. Reach report per family, since these bars shape non-held output too.",
         "notes": [
           "2026-12-06 m140 gate (section 25): both lenses refuted the bar on the published break in 67 of 102 more; list in private gate-m140-verdicts.tsv.",
-          "2026-12-06 family 2 (speech frame), bar-speechframe aa73eed: fixes the postposed-tag misfires (2 Ne 3:11, 28:32, 3 Ne 24:10). HELD by atu-method before gate: FW-QUOTE's a34 sentence ('A speech tag after the words it attributes ... joins their line') makes no final/medial split, so the switch must also join the tag to the words before it; without that, 2 Ne 24:22 and 3 Ne 25:1 get a lone tag line. Single-instance residuals kept as notes, not families: Alma 8:29 (pre-posed frame read as obj), Alma 5:25 ('Nay' in the performative slot), 3 Ne 20:11 (passive 'written'), Mormon 9:22 (break inside the frame's appositive subject)."
+          "2026-12-06 family 2 (speech frame), bar-speechframe aa73eed: fixes the postposed-tag misfires (2 Ne 3:11, 28:32, 3 Ne 24:10). HELD by atu-method before gate: FW-QUOTE's a34 sentence ('A speech tag after the words it attributes ... joins their line') makes no final/medial split, so the switch must also join the tag to the words before it; without that, 2 Ne 24:22 and 3 Ne 25:1 get a lone tag line. Single-instance residuals kept as notes, not families: Alma 8:29 (pre-posed frame read as obj), Alma 5:25 ('Nay' in the performative slot), 3 Ne 20:11 (passive 'written'), Mormon 9:22 (break inside the frame's appositive subject).",
+          "2026-12-06 gate section 27 (wf_b85e707a-853): speech-frame family + a34 join ACCEPTed; release oral 1 Ne 17:53, 2 Ne 24:22, 26:4, 26:5, Jacob 2:29, 3 Ne 21:29, 25:1, Mormon 8:20, Ether 4:8 and silent 2 Ne 24:22, 3 Ne 25:1, Ether 4:8; hold 2 Ne 10:8 (S-h knock-on below the bound), silent 2 Ne 26:5, 3 Ne 21:29 (default-build drift: series / m107 pair joins), silent Mormon 8:20 (knock-on drops the open reason-clause seam)."
         ]
       },
       "ASIDE_STRANDED_OPTIONAL_INF": {
@@ -1212,7 +1215,9 @@
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [],
+    "in_flight": [
+      "SEAM_BAR_SPEECHFRAME_FIX (gate section 27)"
+    ],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
