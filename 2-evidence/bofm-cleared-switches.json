@@ -549,7 +549,10 @@
         "found": "atu-nlp-wiki w121 (b), Stan 2026-12-05 'w121 - b' (verified in the wiki transcript); canon FW-BAR-COMP and FW-PERFORMATIVE updated by atu-method",
         "verses": "Ether 13:20 at 'prophesy unto Coriantumr / that, if he would repent' (moves from w102 review to weighing; its first seam 'came to Ether, / that he should go' is w120's, not this); INDIRECT_SPEECH_CUT's 1 Ne 3:5 ('saying / it is a hard thing which I have required of them', the reporter's pronoun) is indirect speech and is now weighed, not barred",
         "status": "owed (readers-bofm): indirect speech (a speech frame's that/whether/if content clause, an indirect request) stops being a bar and becomes a join-default weighed by length, heavy weight from Croft-1995 Table 12 (91%, 135/149; not Table 17, corrected by atu-nlp-wiki); a long line may release at its that/whether without review. Build change and a reach report before anything ships; other FW-BAR-COMP bars unchanged. w123 (a) needs no build change.",
-        "state": "owed"
+        "state": "owed",
+        "notes": [
+          "2026-12-06: W121's release measures the whole line past 14 words, but FW-BAR-COMP says 'A short content clause ... joins. A long one may release' - the measure must be the content clause; fixed alongside W124. Mormon 3:14, Ether 8:14, Moroni 8:3 are W121 (speech verbs) must-finds."
+        ]
       },
       "W48_CLAUSE_REACH": {
         "found": "two-lens gate 2026-12-05 on readers-bofm w48-clause-reach-2026-12-05 (SEAM_W48_CLAUSE)",
@@ -640,7 +643,8 @@
         "status": "owed (readers-bofm): extend W121_INDIRECT_SPEECH_WEIGHED's join-default from speech frames to thought and knowledge verbs (think, believe, know and the like) taking a content clause (that / whether / if): short joins, long may release at its that or whether. Infinitival complements (hope to, expect to, wish to) stay barred. Build after W121's; reach report through the two-lens gate before anything ships. Must-not: 1 Ne 4:17 keeps 'I knew that ...' joined (m132, Skousen's two).",
         "state": "owed",
         "notes": [
-          "2026-12-06 (bar-comp 525563b reach): the largest unfixed FW-BAR-COMP shape is this class - Jarom 1:10, Mosiah 28:6, 25:16, 23:36, Alma 9:24, 27:1, 28:11, 30:28, 39:5, Hel 15:7, Mormon 3:14, Ether 8:14, Moroni 8:3. SEAM_W121's calibration still asserts Alma 7:17 'I know / that' stays barred (seam_sim.py, 'calibration: SEAM_W121 - Alma 7:17'), against FW-BAR-COMP's w124 (a) sentence; that assertion must become a weighed must-find when this is built."
+          "2026-12-06 (bar-comp 525563b reach): the largest unfixed FW-BAR-COMP shape is this class - Jarom 1:10, Mosiah 28:6, 25:16, 23:36, Alma 9:24, 27:1, 28:11, 30:28, 39:5, Hel 15:7, Mormon 3:14, Ether 8:14, Moroni 8:3. SEAM_W121's calibration still asserts Alma 7:17 'I know / that' stays barred (seam_sim.py, 'calibration: SEAM_W121 - Alma 7:17'), against FW-BAR-COMP's w124 (a) sentence; that assertion must become a weighed must-find when this is built.",
+          "2026-12-06 w124-content 699e7e2+1c0ca57 sent back before gate: (1) FW-BAR-COMP measures the CONTENT CLAUSE ('A short content clause ... joins. A long one may release at its that or whether'); W121 measures the whole line - fix both under the sub-switch, W121's threshold applied to the clause and marked [ours]; (2) verb set = canon core (think, believe, know) + suppose (FW's 1 Ne 4:28 note); perception out (section 29 Q1; must-not 1 Ne 13:38); show/promise/teach out; other cognition verbs and threaten/inquire/exhort asked of atu-nlp-wiki 2026-12-06; (3) Alma 7:1 'seeing that' is a subordinator, must-not; (4) 1 Ne 3:29 and Omni 1:2 calibration conflicts go to the gate as items, not flipped."
         ]
       },
       "W108_EXTRAPOSED_SUBJECT": {
