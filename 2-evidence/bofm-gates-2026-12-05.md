@@ -86,3 +86,5 @@ The chaining fixes a gap in section 5's method. The ORPHAN_GAP gate released 2 N
 - Mosiah 7:1 breaks at "/ for his people had heard nothing", in review.
 - Mosiah 25:13 is the same in base, outer and v5.
 - 2 Ne 9:15 goes to review, so it keeps its published lines.
+
+**Reversal, 2026-12-06 (section 5, gate B):** the reject of 1 Ne 8:22 (*come forth* not bare) applied FW-WT-PAIR's sentence as written then, which was stricter than m108 V2 as ruled. The canon now reads "nothing of its own … but a particle or adverb" (atu-nlp-wiki e8f5fd5, audited). 1 Ne 8:22 is to be re-gated, and SEAM_PAIR_BARE is retired.
