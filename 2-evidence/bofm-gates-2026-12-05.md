@@ -136,6 +136,8 @@ atu-method built both branches' scripts over main's current data, each with its 
 - RANGE (a verb-hung *from … to* range joins, w147 (a)): Hel 4:7, Hel 6:29, 3 Ne 5:15.
 - W146: 1 Ne 3:29 (*and this because of your iniquities*, w146's named appended clause).
 
+**1 Ne 3:29's release is void** (atu-method, 2026-12-06, before it shipped): it is the same class as Mosiah 12:12 and Ether 3:14, held below, and the record already named 3:29 and 12:12 one class question. Ruled by applying FW-TEST-FWD: an appended *this* / *that* is not a remnant (a remnant "contrasts with a counterpart in the earlier conjoin"; an anaphoric pro-form stands for the whole earlier clause), and an appended *and this / that* + adverbial with no *be* is a verbless clause, which does not close under the copula working default (w34). The S-a seam w146 (a) (1) types is licensed but guarded: all three keep their joined published lines. Released: 16.
+
 | Verse | Over-merge | Atomicity | Result |
 |---|---|---|---|
 | Alma 19:11 | REJECT | REJECT | keep published: the range joins rightly, but the 25-word proxy then forces *she watched / over the bed of her husband*, cutting a prepositional object (FW-BAR-COMP). Engine item: OUTER_BOUND_WORD_PROXY. |
@@ -145,3 +147,5 @@ atu-method built both branches' scripts over main's current data, each with its 
 | Mosiah 11:16 | REJECT | REJECT | keep published: the build joins *and while they were tending their flocks*, a clause conjunct with its own subject and finite verb (S-a); no join-default reaches a trailing clause (w57). Engine item. |
 
 The packets stayed in a local temp folder (not tracked).
+
+**Live check, section 9** (atu-method livecheck.py vs bomreader.com after readers-bofm 5c0a47a, 2026-12-06): all 33 released verses MATCH v5. The polysyndetic validator's +8 was lag; readers-bofm taught it w150 (a) (must-not 1 Ne 1:11, must-find Alma 30:20), count 152 -> 138, no re-baseline.
