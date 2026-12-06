@@ -515,3 +515,18 @@ Eight agents (four groups × two lenses) all rejected decoys X and Y. The sample
   - **1 Ne 7:1: ACCEPT from both lenses.** Amend the pin's lines 0–1 to the engine's (*And now I would that ye might know, / that after my father, Lehi, … his seed, it came to pass that the Lord spake unto him again,*, 34 syllables). Keep Stan's line [2] and the published lines after it.
   - **Kept:** 1 Ne 9:1 (DOUBT / ACCEPT; its added break before *which cannot be written* is an unclassed relative on an indefinite head), 1 Ne 10:11 (DOUBT / ACCEPT; the joined line is 48 syllables with no open seam), 1 Ne 10:17 (both REJECT; the join removes a break before a describing relative that m88 keeps taken, and the circumstance alone is past the bound).
 - **Decision:** no release from the sample. FRAME_JOIN v2 fixes shapes 1–5. Then full waves (10 agents at most each) run over all 726, using the same decoys plus the shapes above as must-nots and 1 Ne 8:7, 10:3 and 11:7's later lines as must-finds.
+
+## 32. SEAM_NOUN_APPOS: the 26 published-changing oral verses (noun-appos 7e88bf1; wf_7014aa91-e8c, 2026-12-06)
+
+Four agents (two groups × two lenses) all rejected decoys X and Y. The verse lists were read from the packet's `### oral` headers (PUBLISHED-CHANGING) and match readers-bofm's file.
+
+- **Release (ACCEPT from both lenses), 8:**
+  - Postponed appositives with a content noun (w120, Ether 13:20's shape): 1 Ne 18:5 (*the voice of the Lord came unto my father, / that we should arise*), Words of Mormon 1:8 (*my prayer … is concerning my brethren, / that*), Alma 45:19 (*the saying went abroad in the church / that*), 3 Ne 1:25 (*the word came unto them / that*).
+  - w93-agreed nonrestrictive appositives that shipped W96 never reached: Jacob 2:21 (*end*; its *keep his commandments / and glorify him* join is FW-WT-SHAREDAUX's −1 pair), Mosiah 5:8 (*covenant*; 44 syllables split 29 / 15), Alma 56:6 (*covenant*), Ether 2:9 (*decrees*).
+- **Keep published, 18:** 1 Ne 22:15, 22:16, 22:19, 22:24, 2 Ne 27:11, Jacob 3:4, 5:77 (both REJECT), Mosiah 15:28, Alma 5:31, 5:36 (REJECT / DOUBT), 9:28, Hel 13:20, 13:31, Mormon 8:41, Ether 3:21, 4:16, 8:26, Moroni 10:27.
+- **Q1, all four lenses independently: a *time* / *day* head is not an appositive.** In *the time cometh that …*, the *that*-clause is a relative of time with an adverbial gap (*the time [when] …*). The corpus writes the same construction with *when* (Alma 40:10). It fails the canon's own test (FW-BAR-REL: "a nonrestrictive one (it passes the *namely* / *that is* test) opens S-c"), so w120's "no defining lean" does not reach it. A clause-final relative falls under w87 (b): "One it classes as defining leans toward a join, more weakly as the line grows". That is weighed, not settled here, so the published lines are kept (m41).
+- **Other rejects:**
+  - Jacob 5:77 cuts inside a fronted temporal frame (*And when the time cometh / that …*), leaving the frame alone on a line (w106 (f)).
+  - Jacob 3:4 also removes the break after a fronted *except* frame, which is unruled (w181).
+- **Q2, Mosiah 15:28:** DOUBT from both lenses. With the inner seam read as a w87 (b) relative, Croft's indirect-speech join (w121 (b)) and a defining relative's join lean compete, and the canon does not rank them. Gate section 29's release (*I say unto you / that the time shall come that …*) stays.
+- **Engine fix owed (NOUN_APPOS_TIME_RELATIVE):** keep time and day heads (*time, day, hour, season*) out of the postponed and appositive kinds. They are relatives, so their bars stay as they were. Must-finds: 1 Ne 18:5, Alma 45:19, 3 Ne 1:25. Must-nots: the 18 above.

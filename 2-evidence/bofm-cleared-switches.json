@@ -1096,7 +1096,8 @@
         "status": "owed (Lane B)",
         "notes": [
           "FW-BAR-COMP fires outside its scope; both-lens refutations in gate-barred-cut / gate-m140 verdicts.",
-          "2026-12-06 Stan flags 1 Ne 11:7 (readers-bofm f9a8d221 22:44Z, 22:45Z, verified): 'for a sign, / that after ... tasted, + thou shalt also behold ...' and 'the sign here has an English equivalent of a colon: (i.e. \"[namely] that...\")'. The canon already gives this, so no wiki question: FW-BAR-REL (w93) makes a that-clause on an abstract noun the noun's complement under the bar only when restrictive; a nonrestrictive one (it passes the namely / that is test) opens S-c, and FW-ACT keeps the clause default for it once review reads it nonrestrictive, where it follows its main clause's verb (w96). Engine fix owed: route a that-clause on an abstract noun to the w93 namely review (stripped text, second reader, m95; published kept while waiting, m41), never to a bar; a postponed one past the predicate is S-a (w120). Must-find: 1 Ne 11:7 'sign, / that' (Stan). Must-not: a restrictive appositive (Mosiah 18:10 is a Stan break, kept)."
+          "2026-12-06 Stan flags 1 Ne 11:7 (readers-bofm f9a8d221 22:44Z, 22:45Z, verified): 'for a sign, / that after ... tasted, + thou shalt also behold ...' and 'the sign here has an English equivalent of a colon: (i.e. \"[namely] that...\")'. The canon already gives this, so no wiki question: FW-BAR-REL (w93) makes a that-clause on an abstract noun the noun's complement under the bar only when restrictive; a nonrestrictive one (it passes the namely / that is test) opens S-c, and FW-ACT keeps the clause default for it once review reads it nonrestrictive, where it follows its main clause's verb (w96). Engine fix owed: route a that-clause on an abstract noun to the w93 namely review (stripped text, second reader, m95; published kept while waiting, m41), never to a bar; a postponed one past the predicate is S-a (w120). Must-find: 1 Ne 11:7 'sign, / that' (Stan). Must-not: a restrictive appositive (Mosiah 18:10 is a Stan break, kept).",
+          "2026-12-06 noun-appos gate (gates section 32; wf_7014aa91-e8c): release 8 (1 Ne 18:5, Words of Mormon 1:8, Alma 45:19, 3 Ne 1:25 postponed; Jacob 2:21, Mosiah 5:8, Alma 56:6, Ether 2:9 w93-nonrestrictive); keep 18 (switch-gate-held). Mosiah 15:28 keeps its section 29 release. Owed: NOUN_APPOS_TIME_RELATIVE."
         ]
       },
       "BAR_COMP_XCOMP_OBJ": {
@@ -1182,6 +1183,33 @@
         "status": "owed (readers-bofm calibration)",
         "notes": [
           "M119_SITE_REASON_JOIN's must-not freezes every line of 3 Ne 28:3; gate section 17 ruled only its reason break. Narrow the must-not to that break; the w106 (f) frame join is ACCEPTed by both lenses."
+        ]
+      },
+      "NOUN_APPOS_TIME_RELATIVE": {
+        "found": "2026-12-06 noun-appos gate (gates section 32; wf_7014aa91-e8c)",
+        "verses": [
+          "1 Ne 22:15",
+          "22:16",
+          "22:19",
+          "22:24",
+          "2 Ne 27:11",
+          "Jacob 3:4",
+          "Jacob 5:77",
+          "Mosiah 15:28",
+          "Alma 5:31",
+          "5:36",
+          "9:28",
+          "Hel 13:20",
+          "13:31",
+          "Mormon 8:41",
+          "Ether 3:21",
+          "4:16",
+          "8:26",
+          "Moroni 10:27"
+        ],
+        "status": "owed (Lane B, noun-appos v2)",
+        "notes": [
+          "'the time/day cometh that ...' is a relative of time (adverbial gap; Alma 40:10 writes 'when'), failing FW-BAR-REL's namely / that is test; w120 does not reach it; a clause-final one is w87 (b)'s defining-lean seam. Keep time/day/hour/season heads out of the postponed and appositive kinds. Must-find 1 Ne 18:5, Alma 45:19, 3 Ne 1:25; must-not the 18 kept verses. Jacob 5:77 also cuts inside a fronted when-frame; Jacob 3:4 also joins an unruled except-frame (w181)."
         ]
       }
     }
@@ -1379,7 +1407,7 @@
     "cap": 3,
     "in_flight": [
       "FRAME_JOIN v2 (gate section 31 fixes) -> full waves",
-      "SEAM_NOUN_APPOS gate wf_7014aa91-e8c"
+      "SEAM_NOUN_APPOS release of 8 (gate section 32)"
     ],
     "landed": [
       {
