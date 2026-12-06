@@ -165,7 +165,7 @@
     },
     "m141": {
       "status": "owed",
-      "tracker": "readers-bofm: private ET parse of the structural verses (design note first), asterisk display on bomreader.com, per-verse adoption packets; atu-method gates each, Stan approves each wording change"
+      "tracker": "readers-bofm: private ET parse of the structural verses (design note first), asterisk display on bomreader.com, per-verse adoption packets; atu-method gates each, Stan approves each wording change; 2026-12-06 readers-bofm design note (2-evidence/et-parse-design-2026-12-06.md) audited by atu-method: passed with amendments A1 candidate scan, A2 leak guard (junction + check-ignore + health check), A3 uncorrected flag, A4 register-cue flag; Q1-Q7 answered; folder not written until atu-nlp-wiki amends its earliest-text README placement line"
     },
     "m139": {
       "status": "owed",
