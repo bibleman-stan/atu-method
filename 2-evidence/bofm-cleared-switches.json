@@ -1218,7 +1218,6 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_BAR_SPEECHFRAME_FIX (gate section 27)",
       "SEAM_BAR_ADDRESS_FIX (gate section 28)"
     ],
     "landed": [
@@ -1351,6 +1350,13 @@
         "commit": "readers-bofm f1c1651",
         "v5": "exactly Mosiah 14:3 oral (gate section 26 combined layout)",
         "live": "MATCH on sw v432",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_BAR_SPEECHFRAME_FIX",
+        "commit": "readers-bofm 3e4ead7 (merge 132f091)",
+        "v5": "1 Ne 17:53, 2 Ne 24:22, 26:4, 26:5, Jacob 2:29, 3 Ne 21:29, 25:1, Mormon 8:20, Ether 4:8 (section 27); 2 Ne 10:8 switch-gate held; silent-band rejects need no hold (silent band is not published, verified on the live page)",
+        "live": "MATCH on sw v433",
         "date": "2026-12-06"
       }
     ]
