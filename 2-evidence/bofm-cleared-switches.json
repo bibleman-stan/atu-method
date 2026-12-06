@@ -985,7 +985,8 @@
           "2026-12-06 section 22: 113 undecided-only verses stay published (review, m41); gating 92 barred-cut (wf_75743ef0-b33), then 96 m140-grammar + 6 open-seam.",
           "2026-12-06 section 23: barred-cut 92 gated - 11 released, 81 kept; next m140-grammar 96 + open-seam 6.",
           "2026-12-06 section 24: barred-cut release 4361f89 live MATCH v429 (10); Alma 11:25 lifted layout (dash split after 'unto thee--') to the next hold-lift packet; 2 Ne 10:24 lifts with SEAM_ASIDE_STRANDED.",
-          "2026-12-06 section 25: m140 set gated - release Alma 3:11, 22:29, 46:35, 58:41, 3 Ne 28:6, Moroni 5:2, 9:25 (long lines) and Alma 20:26, Mormon 5:10 (open-seam splits); 93 kept. The first full pass over the held queue is complete."
+          "2026-12-06 section 25: m140 set gated - release Alma 3:11, 22:29, 46:35, 58:41, 3 Ne 28:6, Moroni 5:2, 9:25 (long lines) and Alma 20:26, Mormon 5:10 (open-seam splits); 93 kept. The first full pass over the held queue is complete.",
+          "2026-12-06: section 25's m140 seven live on v431 (d7de8da); Alma 20:26, Mormon 5:10 held for OUTER_ATU_CONTENT_RELEASE."
         ]
       },
       "ASIDE_STRANDED_VERB": {
@@ -1025,7 +1026,8 @@
         "verses": "1 Ne 18:25 ('...wilderness, / that there were beasts ...'); likely more in the m140 set",
         "status": "owed: Lane B: the OUTER_ATU / outer_open test fails a past-bound seam before a long content clause's 'that'/'whether', though FW-BAR-COMP lets 'a long one ... release at its *that* or *whether* without going to review' (w121 (b), w124 (a)). Must-find: 1 Ne 18:25's that-seam counts as open past the bound.",
         "notes": [
-          "2026-12-06 m140 gate (section 25): both lenses found an open seam in 24 of 102 engine 'no open seam' long lines (content clause that, clause-final w87 (b) relative, or-member with its own complement); list in private gate-m140-verdicts.tsv (OM_open_seam / AT_open_seam both True)."
+          "2026-12-06 m140 gate (section 25): both lenses found an open seam in 24 of 102 engine 'no open seam' long lines (content clause that, clause-final w87 (b) relative, or-member with its own complement); list in private gate-m140-verdicts.tsv (OM_open_seam / AT_open_seam both True).",
+          "2026-12-06: Alma 20:26 and Mormon 5:10 (section 25, ACCEPT from both lenses on an open-seam split) are must-finds: the engine does not find their seam, so they stay at v5 until this class ships (readers-bofm branch outer-content)."
         ]
       },
       "ASIDE_RESUMED_OBJ": {
@@ -1329,6 +1331,13 @@
         "commit": "readers-bofm bbf7549",
         "v5": "Alma 26:1, 36:22, 36:29, Hel 13:12, 13:19 released; 2 Ne 10:24 lifted (build = v5); Alma 49:20 to switch-gate-held; Alma 36:22's edition-flags hold lifted on the section 24 whole-layout ACCEPT",
         "live": "MATCH on sw v430",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "HOLD-LIFT m140 re-gate release",
+        "commit": "readers-bofm d7de8da",
+        "v5": "Alma 3:11, 22:29, 46:35, 58:41, 3 Ne 28:6, Moroni 5:2, 9:25 (section 25); Alma 20:26 and Mormon 5:10 not released - the engine cannot build their gated split, so they stay at v5 under hold",
+        "live": "MATCH on sw v431",
         "date": "2026-12-06"
       }
     ]
