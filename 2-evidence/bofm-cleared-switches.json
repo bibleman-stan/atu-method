@@ -1283,7 +1283,7 @@
       "A21_INNER_SEAM": {
         "found": "2026-12-06 readers-bofm REASON_JD census; gates section 35",
         "verses": "80 seam scorings inside reason clauses (2 Ne 25:25 'For for this end / was the law given', 3 Ne 27:5)",
-        "status": "owed: the reason -2 must not fall back at a seam inside a reason clause (FW-REASON: a21's join lifted by m119 (a)); purpose keeps a21; reach report then gate"
+        "status": "switch SEAM_REASON_JD_INNER built (readers-bofm 04694fe); gate section 36: both published-changing verses held (Jacob 1:18, Moroni 7:16), so the switch ships v5-unchanged with both in switch-gate-held. Closes when that release is verified."
       },
       "CHECKER_FRAME_SPLIT_WHOLE_FRAME": {
         "found": "2026-12-06 atu-method read of readers-bofm checker-frame bcf5125 (Rules 6 / 28 learning w101 (a) / w100 (a) / w106 (f))",
@@ -1294,6 +1294,11 @@
         "found": "2026-12-06 readers-bofm diagnosis of the 11 FRAME_JOIN verses held by NOUN_APPOS_REVIEW (review-held-11.md)",
         "verses": "1 Ne 10:10, 17:41, 2 Ne 26:30, 3 Ne 15:2, 18:5, 18:39, Alma 18:5, 19:33, 57:24, Ether 1:4, 3:22 (noun sites)",
         "status": "owed (leads, not ruled): 'bear record that' may be speech/thought content (w121 (b) / w124 (a)); 'gave orders / given a commandment that' speech-noun content; 'a way / a language that' relative or result. Reach before build. Meanwhile the 11 ship as class pins at their gate-section-34 on-build (no partial review hold: a new shape under m41 / m148 needs §7.3)."
+      },
+      "INNER_SEAM_SUBJECT_BAR": {
+        "found": "2026-12-06 gate section 36 (SEAM_REASON_JD_INNER)",
+        "verses": "Jacob 1:18 ('For I, Jacob, and my brother Joseph / had been consecrated'), Moroni 7:16 ('for every thing which inviteth ... , / is sent forth')",
+        "status": "owed: with a21's -2 lifted inside a reason clause, the subject bar (m105, m117; m127 keeps the bar before the verb) did not fire there. Bar the subject-verb break at every seam, reason clause included; reach report, then gate; the two section-36 holds lift when it lands."
       }
     }
   },
@@ -1490,7 +1495,8 @@
     "cap": 3,
     "in_flight": [
       "SEAM_A21_STACK (a21-stack b70c248) -> reach re-cut at 120e969, then gate",
-      "11 FRAME_JOIN class pins at gated on-build (NOUN_APPOS_REVIEW noun sites held) -> readers-bofm pins-only release"
+      "11 FRAME_JOIN class pins at gated on-build (NOUN_APPOS_REVIEW noun sites held) -> readers-bofm pins-only release",
+      "SEAM_REASON_JD_INNER (04694fe) -> v5-unchanged release, Jacob 1:18 + Moroni 7:16 in switch-gate-held (gate section 36)"
     ],
     "landed": [
       {
