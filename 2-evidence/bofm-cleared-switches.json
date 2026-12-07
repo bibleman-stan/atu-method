@@ -2029,6 +2029,14 @@
         "live": "sw v468; all 4 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "rule_17 complement_integrity and rule_17_ud brought to FW-BAR-COMP's S-b sentence (flag a cognition verb only when no content clause of it is on its own line), calibrated, no re-baseline; extra clears Mosiah 26:26 and Alma 32:34 read and confirmed by atu-method. Sec. 45's 11 releases are all shipped except Alma 13:14 (held, outer review). Flag retired c6491dc (SLOT_FILLED = True constant, flags {}, 110 retired, v5 0 files changed; verified by atu-method 2026-12-07)."
+      },
+      {
+        "switch": "SEAM_W115A, de-stacked (class W115_PERFORMATIVE_JOIN_DEFAULT; gate section 46)",
+        "commit": "readers-bofm 2df3e5a (merge fab99be of 5159ad8)",
+        "v5": "exactly the 19 of gates sec. 46, each equal to the packet candidate, words identical",
+        "live": "sw v469; all 19 MATCH (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "Held: Mosiah 26:29 (atu-nlp-wiki w186, precedence vs floor, in audit), Alma 24:13, 26:36, 3 Ne 14:1 (re-lays outside the switch's seam), Alma 37:45, 3 Ne 13:25 (already held). Owed: the w186 probe at Mosiah 26:32 / 27:16 (does the precedence fire at 26:32?); the re-lay question for the four; Mosiah 4:24 under SPEECHFRAME_PARATAXIS_REACH. Flag retirement owed."
       }
     ]
   }
