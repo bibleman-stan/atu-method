@@ -1289,6 +1289,11 @@
         "found": "2026-12-06 atu-method read of readers-bofm checker-frame bcf5125 (Rules 6 / 28 learning w101 (a) / w100 (a) / w106 (f))",
         "verses": "Alma 20:26 (stacked frame, 43 syllables whole: review, not violation), 1 Ne 19:14 (interposed 'saith the prophet'), 3 Ne 23:6 (after-clause between two speech verbs); Alma 32:13 PARSE-KNOWN",
         "status": "owed: FRAME-SPLIT-BELOW-BOUND must measure the whole frame + first main clause and treat interposed pieces as review; violation_diff 4b834eb cleared. Baseline lowering to Stan after the re-run. Hold-lift candidates (via hold-lift path, after A21_STACK): Ether 3:13, Hel 9:24, Mosiah 13:4, Jacob 5:37, Alma 1:9, Mormon 3:15, Hel 13:28, 2 Ne 2:26, Hel 13:20, 2 Ne 9:6 (because-frame only), 1 Ne 2:1 (INV_COP pin, m148 pin gate)"
+      },
+      "NOUN_APPOS_REVIEW_SUBCLASSES": {
+        "found": "2026-12-06 readers-bofm diagnosis of the 11 FRAME_JOIN verses held by NOUN_APPOS_REVIEW (review-held-11.md)",
+        "verses": "1 Ne 10:10, 17:41, 2 Ne 26:30, 3 Ne 15:2, 18:5, 18:39, Alma 18:5, 19:33, 57:24, Ether 1:4, 3:22 (noun sites)",
+        "status": "owed (leads, not ruled): 'bear record that' may be speech/thought content (w121 (b) / w124 (a)); 'gave orders / given a commandment that' speech-noun content; 'a way / a language that' relative or result. Reach before build. Meanwhile the 11 ship as class pins at their gate-section-34 on-build (no partial review hold: a new shape under m41 / m148 needs §7.3)."
       }
     }
   },
@@ -1484,7 +1489,8 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_A21_STACK (a21-stack b70c248) -> reach re-cut at 120e969, then gate"
+      "SEAM_A21_STACK (a21-stack b70c248) -> reach re-cut at 120e969, then gate",
+      "11 FRAME_JOIN class pins at gated on-build (NOUN_APPOS_REVIEW noun sites held) -> readers-bofm pins-only release"
     ],
     "landed": [
       {
