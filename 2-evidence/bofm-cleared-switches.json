@@ -2037,7 +2037,7 @@
         "v5": "exactly the 19 of gates sec. 46, each equal to the packet candidate, words identical",
         "live": "sw v469; all 19 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
-        "notes": "Held: Mosiah 26:29 (atu-nlp-wiki w186, precedence vs floor, in audit), Alma 24:13, 26:36, 3 Ne 14:1 (re-lays outside the switch's seam), Alma 37:45, 3 Ne 13:25 (already held). Owed: the w186 probe at Mosiah 26:32 / 27:16 (does the precedence fire at 26:32?); the re-lay question for the four; Mosiah 4:24 under SPEECHFRAME_PARATAXIS_REACH. Flag retirement owed."
+        "notes": "Held: Mosiah 26:29 (atu-nlp-wiki w186, precedence vs floor, in audit), Alma 24:13, 26:36, 3 Ne 14:1 (re-lays outside the switch's seam), Alma 37:45, 3 Ne 13:25 (already held). Owed: the w186 probe at Mosiah 26:32 / 27:16 (does the precedence fire at 26:32?); the re-lay question for the four; Mosiah 4:24 under SPEECHFRAME_PARATAXIS_REACH. Flag retired 1c6bcea (W115A = True constant, flags {}, 111 retired, v5 0 files changed; verified by atu-method 2026-12-07)."
       }
     ]
   }
