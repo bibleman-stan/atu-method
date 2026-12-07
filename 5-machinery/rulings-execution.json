@@ -213,7 +213,7 @@
     "m150": {
       "status": "done",
       "tracker": "readers-bofm pins Jacob 3:10 to Stan's three lines; the class question goes to atu-nlp-wiki (w189)",
-      "evidence": "readers-bofm 3cbc35d (sw v475); v5 diff exactly Jacob 3:10, Stan's lines; live MATCH (atu-method livecheck 2026-12-07). The canon conflict stays recorded until w189 is ruled."
+      "evidence": "readers-bofm 3cbc35d (sw v475); v5 diff exactly Jacob 3:10, Stan's lines; live MATCH (atu-method livecheck 2026-12-07). Class question closed: atu-nlp-wiki w189 (a), cad8eee (Stan 'w189 - a', 17:19Z, verified) - intonation units stay distinct from ATUs in quoted speech; the pin stands recording the bars it crosses; nothing to build."
     },
     "m151": {
       "status": "owed",
