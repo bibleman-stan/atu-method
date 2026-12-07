@@ -1030,7 +1030,7 @@
       "ENGINE_BAR_MISFIRES": {
         "found": "2026-12-06 re-gate barred-cut set (gate section 23, wf_75743ef0-b33)",
         "verses": "60 of 92 held verses where both lenses refuted the engine's bar on the published break; per-verse list in private regate-rerun-2026-12-06/2da63f9/gate-barred-cut-verdicts.tsv (OM_bar_ok / AT_bar_ok both False)",
-        "status": "partly gated: the sentence-end part (SEAM_BAR_BOUNDARY) released for 5 oral verses (gates sec. 44); remaining families owed on Lane B (m147). owed: Lane B (m147), one bar family per branch: RBAR-LONE / address (16 refuted: fires when the address shares its line), speech-frame bar (7: postposed tags are FW-QUOTE, not FW-PERFORMATIVE), complement-cut bar (7), defining-relative bar on clause-final relatives (5: w87 (b) seam, not a bar), others 1-2 each. Must-not: the refuted verses keep their published breaks; must-find: the 21 confirmed bars still fire. Reach report per family, since these bars shape non-held output too.",
+        "status": "sentence-end part LANDED 2a00b28 (v466) for 4 oral verses (gates sec. 44; Moroni 8:22 held under the fold); remaining families owed on Lane B (m147). owed: Lane B (m147), one bar family per branch: RBAR-LONE / address (16 refuted: fires when the address shares its line), speech-frame bar (7: postposed tags are FW-QUOTE, not FW-PERFORMATIVE), complement-cut bar (7), defining-relative bar on clause-final relatives (5: w87 (b) seam, not a bar), others 1-2 each. Must-not: the refuted verses keep their published breaks; must-find: the 21 confirmed bars still fire. Reach report per family, since these bars shape non-held output too.",
         "notes": [
           "2026-12-06 m140 gate (section 25): both lenses refuted the bar on the published break in 67 of 102 more; list in private gate-m140-verdicts.tsv.",
           "2026-12-06 family 2 (speech frame), bar-speechframe aa73eed: fixes the postposed-tag misfires (2 Ne 3:11, 28:32, 3 Ne 24:10). HELD by atu-method before gate: FW-QUOTE's a34 sentence ('A speech tag after the words it attributes ... joins their line') makes no final/medial split, so the switch must also join the tag to the words before it; without that, 2 Ne 24:22 and 3 Ne 25:1 get a lone tag line. Single-instance residuals kept as notes, not families: Alma 8:29 (pre-posed frame read as obj), Alma 5:25 ('Nay' in the performative slot), 3 Ne 20:11 (passive 'written'), Mormon 9:22 (break inside the frame's appositive subject).",
@@ -1984,6 +1984,14 @@
         "live": "sw v465; all 13 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "Validator d1e8011 committed alone first: rule_12 brought to FW-RBAR-SHAREDAUX's bare-verb scope, calibrated in-script, no re-baseline (14 -> 12 on HEAD; extra clears Mosiah 27:32, Alma 63:13 read and confirmed by atu-method). Mosiah 25:12 in m140-released.txt (both sec. 43 lenses applied m140). Holds kept: Alma 46:14, 18:34, Jacob 1:11, Hel 1:3, Alma 34:7, 2 Ne 4:3, Ether 2:1, Alma 5:37, Ether 3:2. Flag retirement owed."
+      },
+      {
+        "switch": "SEAM_BAR_BOUNDARY (class ENGINE_BAR_MISFIRES, sentence / clause-seam part; gate section 44)",
+        "commit": "readers-bofm 2a00b28 (merge e775b67 of 7e17f56; the commit message's 'Merged at 3c(merge)' is a placeholder slip, corrected by readers-bofm in message)",
+        "v5": "exactly 1 Ne 22:25, Mosiah 27:17, 3 Ne 7:23, Moroni 7:21, each equal to the packet candidate, words identical; Moroni 8:22 unchanged",
+        "live": "sw v466; all 4 MATCH, Moroni 8:22 MATCH at v5 (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "Moroni 8:22 held under ud-fold-held (subject split under the fold; see ENGINE_BAR_MISFIRES notes). Input-guard veto fixtures re-derived in 7e17f56 (V1 Alma 45:18, V2 Jacob 1:11, V4b 3 Ne 1:8), same verdict off and on. Pre-existing, logged by readers-bofm: the guard calibration stops at Mosiah 4:30 (also at 392d626); fixtures Mosiah 26:32 and 4:30 owe re-deriving. Flag retirement owed."
       }
     ]
   }
