@@ -1821,7 +1821,7 @@
         "date": "2026-12-06"
       },
       {
-        "switch": "retire-flags (all 102 shipped SEAM_ switches retired, release train §3 "A switch that has shipped becomes the default")",
+        "switch": "retire-flags (all 102 shipped SEAM_ switches retired, release train §4 "A switch that has shipped becomes the default")",
         "commit": "readers-bofm eed649a (merge 7d9910b, on origin/main)",
         "v5": "byte-identical (atu-method worktree build and readers-bofm's own); run_all identical; edition-flags.json flags {} with 102 under 'retired'",
         "live": "no published change",
