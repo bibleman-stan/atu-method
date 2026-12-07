@@ -1367,7 +1367,7 @@
       "FJ_SPAN_EXTENT": {
         "found": "2026-12-07 readers-bofm, re-deriving the input-guard fixtures (60f9536, report lane-b/guard-fixtures-2026-12-07.md)",
         "verses": "3 Ne 11:33 (an existing guard fixture), 3 Ne 23:5 (held at v5; reach owed)",
-        "status": "gated (sec. 48): 14 released, 8 held; three engine fixes owed (see notes). owed (readers-bofm, Lane B): frame_join_site reads a frame's extent from its token span (first to last token), not its subtree, so a stray period the parse hangs inside a frame stops a ruled frame join. A parser decision conditioned on punctuation decides the layout, against FW-PUNCT ('Punctuation has ZERO force - including parser decisions conditioned on it'). Fix: read the extent from the frame's subtree, punctuation excluded. The fix ADDS joins, so over-merge is the risk: calibrate in the script (must-find 3 Ne 11:33, 3 Ne 23:5; must-not a frame whose own subtree really does end before the main clause), reach report, two-lens gate on every changed verse, and re-derive 3 Ne 11:33's guard fixture in the same build.",
+        "status": "LANDED b894463 (v471): 14 released per gates sec. 48, v5 diff + live MATCH by atu-method; 8 held; flag retirement owed; the class stays owed for follow-ups (1)-(3). gated (sec. 48): 14 released, 8 held; three engine fixes owed (see notes). owed (readers-bofm, Lane B): frame_join_site reads a frame's extent from its token span (first to last token), not its subtree, so a stray period the parse hangs inside a frame stops a ruled frame join. A parser decision conditioned on punctuation decides the layout, against FW-PUNCT ('Punctuation has ZERO force - including parser decisions conditioned on it'). Fix: read the extent from the frame's subtree, punctuation excluded. The fix ADDS joins, so over-merge is the risk: calibrate in the script (must-find 3 Ne 11:33, 3 Ne 23:5; must-not a frame whose own subtree really does end before the main clause), reach report, two-lens gate on every changed verse, and re-derive 3 Ne 11:33's guard fixture in the same build.",
         "state": "owed",
         "notes": [
           "2026-12-07 gate section 48 (wf_a88bc6ee-9e2) on SEAM_FJ_SPAN_EXTENT (12a11f1): release oral 1 Ne 8:13, 19:20, 2 Ne 1:24, 2:13, Mosiah 9:11, 11:25, Alma 12:35, 3 Ne 11:23, 11:33, 13:30, 18:20, 23:5, 27:6, Mormon 4:4; hold Hel 10:9, 12:14, 12:16, 12:20, 12:21 (frame join swallows a direct quotation, m33), 3 Ne 3:8 (join taken away at 'with an oath', protasis split below the bound), Mosiah 21:23 ('And the king' alone, m105), Mormon 9:25 (fronted-object resumption, with CLAUSE_SEAM_TYPED_AS_MEMBER). Owed with the switch: (1) the frame join stands aside where a quotation with its own speaker sits inside the frame (must-find Hel 12:14 keeps its quotation line; must-not 3 Ne 11:33 joins); (2) a non-clausal piece between frame and clause (3 Ne 3:8 'with an oath') does not take the w101 join away (must-not Mosiah 16:6's interposed participle clause, which equals v5); (3) the re-laid Mosiah 21:23 must not strand its subject head."
@@ -2052,6 +2052,14 @@
         "live": "sw v470; all 7 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "Held: Mosiah 3:4 (a32 that-series; added to switch-gate) and 3 Ne 21:2 (break inside a when-frame; already held). Hel 9:16's override break is now licensed, layout unchanged. Flag retirement owed, then close the class. Flag retired 10c394d (SPEECHFRAME_PURPOSE = True constant, flags {}, 112 retired, v5 0 files changed; verified by atu-method 2026-12-07)."
+      },
+      {
+        "switch": "SEAM_FJ_SPAN_EXTENT (class FJ_SPAN_EXTENT; gate section 48)",
+        "commit": "readers-bofm b894463 (merge 6b35f9c)",
+        "v5": "exactly the 14 of gates sec. 48 (1 Ne 8:13, 19:20, 2 Ne 1:24, 2:13, Mosiah 9:11, 11:25, Alma 12:35, 3 Ne 11:23, 11:33, 13:30, 18:20, 23:5, 27:6, Mormon 4:4), each equal to the packet candidate, words identical",
+        "live": "sw v471; all 14 MATCH (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "Held on switch-gate: Hel 10:9, 12:14, 12:16, 12:20, 12:21 (quotation inside the frame, m33), 3 Ne 3:8, Mosiah 21:23, Mormon 9:25. 31 review-held verses keep published layout. Mosiah 9:11, 3 Ne 11:23, 3 Ne 18:20 left ud-fold-held on the whole-verse check. Fixtures re-keyed (2 Ne 30:1, 3 Ne 11:40). Follow-ups (1)-(3) owed (FJ_SPAN_EXTENT notes). Flag retirement owed."
       }
     ]
   }
