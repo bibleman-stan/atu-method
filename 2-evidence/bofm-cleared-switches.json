@@ -1284,6 +1284,11 @@
         "found": "2026-12-06 readers-bofm REASON_JD census; gates section 35",
         "verses": "80 seam scorings inside reason clauses (2 Ne 25:25 'For for this end / was the law given', 3 Ne 27:5)",
         "status": "owed: the reason -2 must not fall back at a seam inside a reason clause (FW-REASON: a21's join lifted by m119 (a)); purpose keeps a21; reach report then gate"
+      },
+      "CHECKER_FRAME_SPLIT_WHOLE_FRAME": {
+        "found": "2026-12-06 atu-method read of readers-bofm checker-frame bcf5125 (Rules 6 / 28 learning w101 (a) / w100 (a) / w106 (f))",
+        "verses": "Alma 20:26 (stacked frame, 43 syllables whole: review, not violation), 1 Ne 19:14 (interposed 'saith the prophet'), 3 Ne 23:6 (after-clause between two speech verbs); Alma 32:13 PARSE-KNOWN",
+        "status": "owed: FRAME-SPLIT-BELOW-BOUND must measure the whole frame + first main clause and treat interposed pieces as review; violation_diff 4b834eb cleared. Baseline lowering to Stan after the re-run. Hold-lift candidates (via hold-lift path, after A21_STACK): Ether 3:13, Hel 9:24, Mosiah 13:4, Jacob 5:37, Alma 1:9, Mormon 3:15, Hel 13:28, 2 Ne 2:26, Hel 13:20, 2 Ne 9:6 (because-frame only), 1 Ne 2:1 (INV_COP pin, m148 pin gate)"
       }
     }
   },
