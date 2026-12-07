@@ -952,7 +952,7 @@
       "COMPLEMENT_BAR_SLOT_FILLED": {
         "found": "2026-12-06 Stan's 1 Ne 10:9 flag; readers-bofm probe (the complement-cut bar has no slot-filled test)",
         "verses": "1 Ne 10:9 (must-find); reach by the batch's reach report",
-        "status": "gated (sec. 45): 11 released, 13 held. built: SEAM_SLOT_FILLED (readers-bofm 0b070fe, default off); would publish 3 Ne 15:23, 3 Ne 17:2; must-find 1 Ne 10:9 (pin drops when it ships); must-nots Mosiah 1:9, 1:15, 1 Ne 22:7 (resumptive that); awaiting the next train slot and gate",
+        "status": "switch shipped and retired (e8269b2, c6491dc): 10 of sec. 45's 11 live. Still owed: the slot test must not free a content or purpose clause (must-nots 1 Ne 7:15, Jacob 2:12, 3 Ne 18:33); re-lay fragments under their own classes; Alma 13:14's outer-split probe. gated (sec. 45): 11 released, 13 held. built: SEAM_SLOT_FILLED (readers-bofm 0b070fe, default off); would publish 3 Ne 15:23, 3 Ne 17:2; must-find 1 Ne 10:9 (pin drops when it ships); must-nots Mosiah 1:9, 1:15, 1 Ne 22:7 (resumptive that); awaiting the next train slot and gate",
         "notes": [
           "2026-12-06 overrides-bar audit (readers-bofm; private reviews/overrides-bar-audit-2026-12-06/, atu-method triage atu-method-triage.tsv): 5 more must-finds: Hel 9:15, Hel 9:16, Jarom 1:9, Omni 1:6, Hel 5:9.",
           "2026-12-07 readers-bofm 68cf392 (Lane B slot-filled, off e6f9b35): all five triage rows were held by the SPEECH-FRAME bar, not the complement bar - its line trigger counted only an object after the verb. Part (b) extends the slot test to that bar ((b2) an echoed verb carrying the complement, Hel 5:9); atu-method keeps it in the same switch (one test, FW-BAR-COMP's). Reach 25 oral / 19 silent; 24 oral verses change v5. Gate packet slot-filled-gate.md, two-lens gate wf_40455db4-2a9 running. Hel 9:16 is not this class: SPEECHFRAME_PURPOSE_EXEMPT.",
@@ -2027,7 +2027,7 @@
         "v5": "exactly 3 Ne 15:23, 3 Ne 17:2, Alma 6:5, Alma 62:50, each equal to the packet candidate, words identical; e77577f and cfaddfa change 0 v5 files",
         "live": "sw v468; all 4 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
-        "notes": "rule_17 complement_integrity and rule_17_ud brought to FW-BAR-COMP's S-b sentence (flag a cognition verb only when no content clause of it is on its own line), calibrated, no re-baseline; extra clears Mosiah 26:26 and Alma 32:34 read and confirmed by atu-method. Sec. 45's 11 releases are all shipped except Alma 13:14 (held, outer review). Flag retirement owed."
+        "notes": "rule_17 complement_integrity and rule_17_ud brought to FW-BAR-COMP's S-b sentence (flag a cognition verb only when no content clause of it is on its own line), calibrated, no re-baseline; extra clears Mosiah 26:26 and Alma 32:34 read and confirmed by atu-method. Sec. 45's 11 releases are all shipped except Alma 13:14 (held, outer review). Flag retired c6491dc (SLOT_FILLED = True constant, flags {}, 110 retired, v5 0 files changed; verified by atu-method 2026-12-07)."
       }
     ]
   }
