@@ -1372,9 +1372,11 @@
       "SPEECHFRAME_PURPOSE_EXEMPT": {
         "found": "2026-12-07 readers-bofm slot-filled probe (68cf392; lane-b/slot-filled-reach.md sec. 8)",
         "verses": "Hel 9:16 #3 (overrides-bar triage row; published break barred by the engine)",
-        "status": "owed (readers-bofm, Lane B): the speech-frame bar's line trigger lacks the PURPOSE_EXEMPT its advcl branch has, so a purpose that-clause after a speech frame with a pronoun object ('declare it unto us, / that he might ...', is_purpose_that True) is read as the frame's content and barred. A purpose clause is not what is said. Fix: apply the same purpose exemption at the line trigger. Calibrate in the script (must-find Hel 9:16 licensed; must-not a content that-clause after a speech frame, e.g. 'this much I can tell you, / that' Mosiah 4:30 stays barred); reach report; two-lens gate on every changed verse.",
+        "status": "gated (sec. 47): 7 released, 2 held. owed (readers-bofm, Lane B): the speech-frame bar's line trigger lacks the PURPOSE_EXEMPT its advcl branch has, so a purpose that-clause after a speech frame with a pronoun object ('declare it unto us, / that he might ...', is_purpose_that True) is read as the frame's content and barred. A purpose clause is not what is said. Fix: apply the same purpose exemption at the line trigger. Calibrate in the script (must-find Hel 9:16 licensed; must-not a content that-clause after a speech frame, e.g. 'this much I can tell you, / that' Mosiah 4:30 stays barred); reach report; two-lens gate on every changed verse.",
         "state": "owed",
-        "notes": []
+        "notes": [
+          "2026-12-07 gate section 47 (wf_ea80c687-22b) on SEAM_SPEECHFRAME_PURPOSE (b826279): release oral 2 Ne 6:4, 2 Ne 9:3, Mosiah 2:15, 11:28, 20:19, Alma 30:34, 3 Ne 5:13 (each past m122's 17-word calibration point); hold Mosiah 3:4 (a32 that-series; nested purpose pair under a21) and 3 Ne 21:2 (break inside a fronted when-frame). Hel 9:16 licensed, layout unchanged."
+        ]
       }
     }
   },
