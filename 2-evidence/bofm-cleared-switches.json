@@ -1529,9 +1529,7 @@
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [
-      "SEAM_SUBJECT_BAR_ALL (7bc83e0, re-verify on main after retire-flags) -> 16 released, 6 in switch-gate-held (gate section 38); Jacob 1:18 + Moroni 7:16 holds lift"
-    ],
+    "in_flight": [],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
@@ -1821,11 +1819,19 @@
         "date": "2026-12-06"
       },
       {
-        "switch": "retire-flags (all 102 shipped SEAM_ switches retired, release train §4 "A switch that has shipped becomes the default")",
+        "switch": "retire-flags (all 102 shipped SEAM_ switches retired, release train §4 'A switch that has shipped becomes the default')",
         "commit": "readers-bofm eed649a (merge 7d9910b, on origin/main)",
         "v5": "byte-identical (atu-method worktree build and readers-bofm's own); run_all identical; edition-flags.json flags {} with 102 under 'retired'",
         "live": "no published change",
         "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_SUBJECT_BAR_ALL (class INNER_SEAM_SUBJECT_BAR; gate section 38)",
+        "commit": "readers-bofm beb865b (merge 6b9fbe0)",
+        "v5": "exactly the 16 gate-released verses, words equal: 2 Ne 3:14, 31:1, 3 Ne 12:28, Alma 2:22, 3:10, 7:17, 25:10, 31:14, 46:3, 50:22, 51:4, 51:6, 62:10, Ether 4:12, Hel 1:7, 8:10. Held on switch-gate: 3 Ne 5:5, Alma 14:29, 41:11, 46:18, Hel 11:21, Jacob 3:13. Lifted holds Jacob 1:18, Moroni 7:16, Ether 7:19 unchanged in v5 (Ether 7:19, Jacob 5:54, 6:2, Enos 1:3 stay on ud-fold).",
+        "live": "sw v448; the 16 plus Jacob 1:18, Moroni 7:16, Ether 7:19 all MATCH",
+        "date": "2026-12-06",
+        "owed": "the flag ships via edition-flags.json flags; release train section 4 (Switch hygiene) retires it in the next release"
       }
     ]
   }

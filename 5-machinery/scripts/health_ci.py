@@ -150,6 +150,28 @@ def load_waivers() -> dict:
     return {"pointers": {}, "bofm_validators": {}}
 
 
+def json_findings(texts: dict) -> list:
+    """texts: {path: content}. A tracked JSON file that does not parse breaks every script that loads
+    it (c2e8323 shipped the release ledger with unescaped quotes; loop_health and cleared_vs_shipped
+    then failed). Flags each file that json.loads rejects."""
+    bad = []
+    for path, t in sorted(texts.items()):
+        try:
+            json.loads(t)
+        except json.JSONDecodeError as e:
+            bad.append(f"{path}: {e.msg} at line {e.lineno} col {e.colno}")
+    return bad
+
+
+def json_valid(report: list) -> bool:
+    files = run(["git", "ls-files", "*.json"], cwd=REPO)[1].split()
+    texts = {f: (REPO / f).read_text(encoding="utf-8") for f in files if (REPO / f).exists()}
+    bad = json_findings(texts)
+    report.append(f"{'ok  ' if not bad else 'FAIL'} json: {len(texts)} tracked JSON file(s) parsed, {len(bad)} invalid")
+    report += [f"     {x}" for x in bad]
+    return not bad
+
+
 def compare(found: set, waived: dict):
     """(new, stale): findings not waived; waivers whose finding is gone."""
     return sorted(found - set(waived)), sorted(set(waived) - found)
@@ -189,7 +211,11 @@ def calibrate() -> bool:
                          [("Pending-Decisions.md", "the bar at l.75 holds")])
     ok6 = len(c) == 2 and "l.80" in c[0] and "l.75" in c[1] and kept == []
     print(f"  [{'PASS' if ok6 else 'FAIL'}] framework cites: l.NN flagged in live files; other files' lines, IDs and archival files pass ({c})")
-    return ok and ok2 and ok3 and ok4 and ok5 and ok6
+    j = json_findings({"good.json": '{"switch": "x \\"quoted\\" y"}',
+                       "bad.json": '{"switch": "§4 "A switch" y"}'})
+    ok7 = len(j) == 1 and j[0].startswith("bad.json:")
+    print(f"  [{'PASS' if ok7 else 'FAIL'}] json: escaped quotes parse; the c2e8323 unescaped-quote shape is flagged ({j})")
+    return ok and ok2 and ok3 and ok4 and ok5 and ok6 and ok7
 
 
 # Consolidation plan v2 step 4 (Stan 2026-12-04, "compounding improvement"): framework rules carry
@@ -394,6 +420,7 @@ def main() -> int:
     ok &= proposals(report)
     ok &= decision_ids(report)
     ok &= framework_cites(report)
+    ok &= json_valid(report)
     if a.sites:
         ok &= sites(report)
     if a.bofm_validators:
