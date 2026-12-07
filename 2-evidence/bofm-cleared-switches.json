@@ -1539,9 +1539,7 @@
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [
-      "SEAM_W181 (dea98bb; re-check at the merge target after SUBJECT_BAR_ALL) -> 28 released, Hel 4:25 held (gate section 39)"
-    ],
+    "in_flight": [],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
@@ -1858,6 +1856,14 @@
         "v5": "no line or word change; reach: 6 data-mod spans, all 1 Ne 12:17 (line + verse view); original view byte-identical",
         "live": "sw v451; blind / harden / lead in both views; 1 Ne 12:18 divideth -> divides unchanged; no mark character (U+2061..2064) in the live page",
         "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_W181 (class W181_EXCEPT_FRAMES; gate section 39)",
+        "commit": "readers-bofm 122c75a (then 52d36ce, web only, v5 unchanged)",
+        "v5": "exactly the 28 gate-released verses, words equal; Hel 4:25 held (switch-gate-held), unchanged",
+        "live": "sw v453; the 28 plus Hel 4:25 all MATCH",
+        "date": "2026-12-06",
+        "owed": "SEAM_SUBJECT_BAR_ALL and SEAM_W181 retire from edition-flags in the next release (section 4); hold-lift path for 2 Ne 9:7, Alma 21:6, 61:20, Hel 15:1, Moroni 10:21 (return to v5 whole under W181)"
       }
     ]
   }
