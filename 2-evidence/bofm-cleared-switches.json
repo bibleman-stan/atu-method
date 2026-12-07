@@ -1382,15 +1382,6 @@
           "2026-12-07 Mosiah 21:23's dropped S-a break traced to a period hung inside the interposed clause (seam_probe far edge on span); SEAM_SA_DEFAULT_KEEP (443acfe) restores it, zero-diff alone; Mosiah 21:23 released on sec. 48/49 lens verdicts (gates sec. 51). Gaps filed: FJ_WALK_SPAN, FJ_KIND_WERE_IT_NOT, FJ_CLOSED_VETO_RELAY, SA_FAR_EDGE_SPAN."
         ]
       },
-      "FJ_RESUMPTIVE_OBJ": {
-        "found": "2026-12-07 readers-bofm clause-fronted-obj probe (65485b6), on atu-method's gates sec. 48 question",
-        "verses": "Mormon 9:25 (held, sec. 48), Mosiah 26:35, 3 Ne 15:1, Mosiah 26:29 (w186-held)",
-        "status": "LANDED 41b9174 (v473): 6 released per gates sec. 50, v5 diff + live MATCH by atu-method; flag retirement owed, then close. gated (sec. 50): 6 released, Mormon 8:14 held. owed (readers-bofm, Lane B): frame_join_site's walk over what stands between a fronted frame and its predicate lets a resumptive OBL through (seam_sim l.6318, Mormon 9:25 'unto him will I confirm': site found) but stops at a resumptive OBJ as 'an interrupting piece' (l.6323; Mosiah 26:35 'them', 3 Ne 15:1 'him will I raise up': no site). The line is drawn by the parser's obl/obj label; no canon sentence draws it. w137 (b) joins every free-choice frame to its main clause (w136: 'Whether a fronted whosoever frame joins its main clause: w137 (b) joins every free-choice frame, so it does'), and a resumptive pronoun fronted in the main clause is that clause's own word, not an interposed piece (FW-KEEP-JD's interrupting piece is an interposed for-clause, 2 Ne 9:16). Fix: a resumptive obj/obl/iobj coreferent with the frame's topic does not stop the walk. Calibrate in the script: must-find Mosiah 26:35 and 3 Ne 15:1 sites found; must-not 2 Ne 9:16 (interposed for-clause still stops it). FJ_SPAN_EXTENT's Mosiah 26:35 must-not and the guard row 3 Ne 15:1 will move and need re-keying. Reach against v5; two-lens gate on every published change (Mosiah 26:29 stays w186-held).",
-        "state": "owed",
-        "notes": [
-          "2026-12-07 gate section 50 (wf_fca69cae-ee5) on SEAM_FJ_RESUMPTIVE_OBJ (readers-bofm 96c04ac): release oral Mosiah 26:35, 3 Ne 9:14, 9:20, 9:22, 15:1, Mormon 9:25; hold Mormon 8:14 (its candidate also carries the shipped engine's 'them / to get gain' split, W135_BELOW_BOUND). Re-keyed fixtures: FJ_SPAN_EXTENT must-not Mosiah 26:35 -> Mosiah 1:6; guard rows 3 Ne 15:1, Mosiah 26:35 -> Mosiah 18:30, Mosiah 1:6. Out of scope, listed by readers-bofm: a fronted object after an if-frame (Mosiah 26:29 = w186's verse; 3 Ne 27:16 with 'behold' between) and wh-/whatsoever objects (Mosiah 18:10, Alma 30:34, 42:21, 18:21, 43:10); atu-method to decide after release."
-        ]
-      },
       "FJ_WALK_SPAN": {
         "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
         "verses": "Mosiah 14:10",
@@ -1659,6 +1650,15 @@
         "state": "owed",
         "notes": [
           "2026-12-07 gate section 47 (wf_ea80c687-22b) on SEAM_SPEECHFRAME_PURPOSE (b826279): release oral 2 Ne 6:4, 2 Ne 9:3, Mosiah 2:15, 11:28, 20:19, Alma 30:34, 3 Ne 5:13 (each past m122's 17-word calibration point); hold Mosiah 3:4 (a32 that-series; nested purpose pair under a21) and 3 Ne 21:2 (break inside a fronted when-frame). Hel 9:16 licensed, layout unchanged."
+        ]
+      },
+      "FJ_RESUMPTIVE_OBJ": {
+        "found": "2026-12-07 readers-bofm clause-fronted-obj probe (65485b6), on atu-method's gates sec. 48 question",
+        "verses": "Mormon 9:25 (held, sec. 48), Mosiah 26:35, 3 Ne 15:1, Mosiah 26:29 (w186-held)",
+        "status": "CLOSED 2026-12-07: landed 41b9174 (v473; 6 per gates sec. 50, v5 diff + live MATCH by atu-method); flag retired 91acaf6 (verified). Mormon 8:14 held under W135_BELOW_BOUND. Out of scope and not filed: an if-frame + fronted object (3 Ne 27:16; Mosiah 26:29 waits on w186) and wh-/whatsoever objects. LANDED 41b9174 (v473): 6 released per gates sec. 50, v5 diff + live MATCH by atu-method; flag retirement owed, then close. gated (sec. 50): 6 released, Mormon 8:14 held. owed (readers-bofm, Lane B): frame_join_site's walk over what stands between a fronted frame and its predicate lets a resumptive OBL through (seam_sim l.6318, Mormon 9:25 'unto him will I confirm': site found) but stops at a resumptive OBJ as 'an interrupting piece' (l.6323; Mosiah 26:35 'them', 3 Ne 15:1 'him will I raise up': no site). The line is drawn by the parser's obl/obj label; no canon sentence draws it. w137 (b) joins every free-choice frame to its main clause (w136: 'Whether a fronted whosoever frame joins its main clause: w137 (b) joins every free-choice frame, so it does'), and a resumptive pronoun fronted in the main clause is that clause's own word, not an interposed piece (FW-KEEP-JD's interrupting piece is an interposed for-clause, 2 Ne 9:16). Fix: a resumptive obj/obl/iobj coreferent with the frame's topic does not stop the walk. Calibrate in the script: must-find Mosiah 26:35 and 3 Ne 15:1 sites found; must-not 2 Ne 9:16 (interposed for-clause still stops it). FJ_SPAN_EXTENT's Mosiah 26:35 must-not and the guard row 3 Ne 15:1 will move and need re-keying. Reach against v5; two-lens gate on every published change (Mosiah 26:29 stays w186-held).",
+        "state": "owed",
+        "notes": [
+          "2026-12-07 gate section 50 (wf_fca69cae-ee5) on SEAM_FJ_RESUMPTIVE_OBJ (readers-bofm 96c04ac): release oral Mosiah 26:35, 3 Ne 9:14, 9:20, 9:22, 15:1, Mormon 9:25; hold Mormon 8:14 (its candidate also carries the shipped engine's 'them / to get gain' split, W135_BELOW_BOUND). Re-keyed fixtures: FJ_SPAN_EXTENT must-not Mosiah 26:35 -> Mosiah 1:6; guard rows 3 Ne 15:1, Mosiah 26:35 -> Mosiah 18:30, Mosiah 1:6. Out of scope, listed by readers-bofm: a fronted object after an if-frame (Mosiah 26:29 = w186's verse; 3 Ne 27:16 with 'behold' between) and wh-/whatsoever objects (Mosiah 18:10, Alma 30:34, 42:21, 18:21, 43:10); atu-method to decide after release."
         ]
       }
     }
@@ -2137,7 +2137,7 @@
         "v5": "exactly the 6 of gates sec. 50 (Mosiah 26:35, 3 Ne 9:14, 9:20, 9:22, 15:1, Mormon 9:25), each equal to the packet candidate, words identical",
         "live": "sw v473; all 6 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
-        "notes": "Mormon 9:25 off switch-gate-held. Mormon 8:14 held (ud-fold + switch-gate; W135_BELOW_BOUND). Re-keyed fixtures hold with the switch on. Flag retirement owed."
+        "notes": "Mormon 9:25 off switch-gate-held. Mormon 8:14 held (ud-fold + switch-gate; W135_BELOW_BOUND). Re-keyed fixtures hold with the switch on. Flag retired 91acaf6 (FJ_RESUMPTIVE_OBJ = True, flags {}, 119 retired, v5 0 files; verified by atu-method)."
       },
       {
         "switch": "SEAM_SA_DEFAULT_KEEP (Mosiah 21:23's dropped S-a; gate section 51)",
@@ -2145,7 +2145,7 @@
         "v5": "exactly Mosiah 21:23, equal to the sec. 51 candidate (v5 lines 1-4, then the w101 join), words identical",
         "live": "sw v474; MATCH (atu-method livecheck)",
         "date": "2026-12-07",
-        "notes": "Mosiah 21:23 off switch-gate-held and ud-fold-held. _NAMING_LINE_BAR defined once at 97bbdb0 (verified). Flag retirement owed (read in seam_sim and seam_probe)."
+        "notes": "Mosiah 21:23 off switch-gate-held and ud-fold-held. _NAMING_LINE_BAR defined once at 97bbdb0 (verified). Flag retired 91acaf6 (SA_DEFAULT_KEEP = True in seam_sim and seam_probe, flags {}, 119 retired, v5 0 files; verified by atu-method)."
       }
     ]
   }
