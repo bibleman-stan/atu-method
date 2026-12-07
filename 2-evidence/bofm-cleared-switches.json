@@ -1083,10 +1083,11 @@
           "Alma 44:5",
           "Alma 13:8"
         ],
-        "status": "owed (Lane B)",
+        "status": "gated (atu-method gates sec. 43, wf_bc10e772-fec): SEAM_BAR_NAMING_SCOPE (readers-bofm a8eae96) released for 13 verses; 9 held at published lines with causes named in sec. 43 (Alma 46:14 PASSIVE_AGENT_CUT, Alma 18:34 parse, 2 Ne 4:3 LONE_ADDRESS_LINE, Jacob 1:11 name remnant + m105, Hel 1:3 W143, Ether 2:1 aside, Alma 5:37 W115_ADDRESS_MEMBERS, Alma 34:7 / Ether 3:2 review). Awaiting release and verification.",
         "notes": [
           "FW-BAR-COMP fires outside its scope; both-lens refutations in gate-barred-cut / gate-m140 verdicts.",
-          "2026-12-06 overrides-bar audit (readers-bofm; private reviews/overrides-bar-audit-2026-12-06/, atu-method triage atu-method-triage.tsv): 6 more: 1 Ne 20:12, 2 Ne 22:4, 3 Ne 12:1, Hel 8:18, Mosiah 18:8, Mosiah 4:11."
+          "2026-12-06 overrides-bar audit (readers-bofm; private reviews/overrides-bar-audit-2026-12-06/, atu-method triage atu-method-triage.tsv): 6 more: 1 Ne 20:12, 2 Ne 22:4, 3 Ne 12:1, Hel 8:18, Mosiah 18:8, Mosiah 4:11.",
+          "Hel 8:18 #1 stays barred by the obligatory-PP bar (another misfire, ENGINE_BAR_MISFIRES); 8 'called / to <verb>' rows hold correctly as complement cuts under the naming message (label only)."
         ]
       },
       "BAR_GOVERNS_SCOPE": {

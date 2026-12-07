@@ -657,3 +657,19 @@ Both lenses rejected decoys X and Y; every verdict carried a verbatim quote. The
   - Mormon 9:15: *And now, O all ye that have imagined up unto yourselves a god who can do no miracles, I would ask of you,*. It closes the published *imagined up unto yourselves / a god* cut, a verb cut from its object (FW-BAR-COMP), and joins the one-member address to the frame it opens; the direct question keeps its own line (FW-PERFORMATIVE's precedence). The line is about 29 syllables.
 - **Hold lifts:** 3 Ne 11:40 (build now equals v5) and 3 Ne 9:13 leave switch-gate-held. 3 Ne 7:18 stays held under W156_BREAK_BELOW_BOUND: its *Jesus Christ / that angels* cut is W156's length release, not this class.
 - **Noted, not this change:** the overmerge lens flags 3 Ne 9:13's *and repent of your sins, and be converted,* (a pre-existing break in both layouts) as a possible m37 (c) shared-auxiliary series; it is outside this gate.
+
+## 43. SEAM_BAR_NAMING_SCOPE (BAR_NAMING_SCOPE): the 22 published-changing oral verses (readers-bofm Lane B a8eae96 off 392d626; wf_bc10e772-fec, 2026-12-07)
+
+Both lenses rejected decoys X and Y; every verdict carried a verbatim quote. The switch narrows the engine's naming bar to where the verb's own name or object is at or after the break; must-nots Jacob 1:11 *called by the people, / second Nephi*, 1 Ne 16:34 *which was called / Nahom*, Alma 27:26, Ether 9:31 keep it (calibrated in-script; a 219-split census keeps the bar at every real name). The packet showed v5 against the switch-on build, whole verse.
+
+- **Release (ACCEPT from both lenses), 13 verses:** 2 Ne 6:2, 2 Ne 8:2, Mosiah 4:20 (*calling on his name, / and begging for a remission of your sins*: the published *begging / for* cut a verb from its prepositional object), Mosiah 16:12, Mosiah 25:12, Alma 13:4, Alma 13:6, Alma 13:8, Alma 19:16, Alma 23:17, Alma 29:13, Alma 42:31, 3 Ne 5:12. Most are m107 splits between two verbs that each carry a complement, or clause seams the bar wrongly held.
+- **Hold at published lines (both REJECT or split), 9 verses, each with its own cause:**
+  - Alma 46:14 (both REJECT): *called / by those who …* cuts a passive from its by-agent, which FW-SEAM-SC excludes from any seam; the naming bar held it by accident. Class PASSIVE_AGENT_CUT.
+  - Alma 18:34 (both REJECT): *called by his Holy Spirit / to teach* cuts the verb from its open infinitival complement (FW-BAR-COMP); the parse varies (Alma 8:24, 42:31 have xcomp). A lever-2 parse repair.
+  - 2 Ne 4:3 (both REJECT): the build leaves the address *Behold, my sons, and my daughters, who are …* standing alone (FW-ADDRESS); not the naming bar. Class LONE_ADDRESS_LINE.
+  - Jacob 1:11 (both REJECT): the build cuts the coordinated names *second Nephi, / third Nephi, and so forth …*, a single remnant (FW-TEST-FWD, m37 (b)). The published *whoso should reign in his stead /* subject-alone cut (m105) is a separate defect to fix by a join only.
+  - Hel 1:3 (both REJECT): the build splits off *Pahoran, Paanchi, and Pacumeni.*, an appositive with no clause, at the bound. Class W143_APPOSITIVE_JOIN_REACH.
+  - Ether 2:1 (both REJECT): the class 1 (vii) failure the canon names. Aside classes.
+  - Alma 5:37 (REJECT / ACCEPT): the build joins three address members into a 50-syllable line; w115 (c2) licenses splits between members. Class W115_ADDRESS_MEMBERS.
+  - Alma 34:7 (DOUBT / REJECT) and Ether 3:2 (both DOUBT): a noun cut from its content clause, a review call (FW-BAR-REL, m95); both go to review in the build. Ether 3:2's lenses also flag the build's *art holy / and dwellest* pair split (6-word pair rule) and the published last line past the bound with an open seam.
+- **Release condition:** the five held verses not on switch-gate-held today (Alma 46:14, Alma 18:34, Jacob 1:11, Hel 1:3, plus 2 Ne 4:3 if not already held) go on it before the switch ships, so the v5 diff is exactly the 13.
