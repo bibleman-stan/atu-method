@@ -975,7 +975,7 @@
       "W87B_SHORT_DESCRIBING_REL": {
         "found": "2026-12-06 Stan's 1 Ne 10:11 join ('the Messiah, who should come'); atu-nlp-wiki calibration count (message 2026-12-06, after f620167)",
         "verses": "relatives of at most 4 words on a name: 29 (research-agent filter, spot-checked by the wiki); published 9 break / 20 join, Skousen 4 / 25; published breaks: 2 Ne 8:15, 2 Ne 28:4, Mosiah 25:11, Alma 31:6, Alma 63:17, Hel 9:27, 3 Ne 5:26, 3 Ne 20:13, Mormon 7:7; 3-word relatives: published 2 of 8 break",
-        "status": "waiting on a ruling (atu-nlp-wiki, for Stan): a join-default for a short (at most 4 words) clause-final describing relative on a name, below the bound. NOT a calibration: FW-GAUGE lets Skousen size a weight, never set 'which way each leans', and FW-ACT keeps the clause default before a describing relative clause with its own finite verb. The built switch (readers-bofm 6f80009, SEAM_W87B) stays default-off; gate section 14. 1 Ne 10:11 and 10:17 stay pins.",
+        "status": "ruled: atu-nlp-wiki w178 (a) (0322efe; Stan 'w178-a' 18:45Z, verified), carried into FW-BAR-REL / FW-ACT 2026-12-07. owed (readers-bofm): re-run SEAM_W87B's reach against w178 (a)'s wording (at most 4 words with the relative word, clause-final, singular name outside a prepositional or of-phrase; lean -2); must-find 2 Ne 8:15, 2 Ne 28:4, Jacob 7:9, Hel 9:27, Ether 4:12, 1 Ne 10:11, 10:17; must-not 1 Ne 5:11, 3 Ne 20:13, Alma 31:6, Alma 10:19, Mosiah 16:15; Alma 63:17 waits on its parse hold. Then two-lens gate; on release the 1 Ne 10:11 / 10:17 pins are released by rule (m152).",
         "notes": [
           "2026-12-06 CORRECTION: atu-method opened this as 'a calibration under w87 (b), not a new rule' (41a4e7d) without reading FW-GAUGE / FW-ACT; the W87B gate's atomicity lens caught it (section 14). readers-bofm's data for the ruling: engine population 15 (which/who/whom/whose on a singular name, clause-final, <=4 words), Skousen joins all 15; published breaks 10; Skousen's first breaks at 5 words (2 of 6), 6+ words 27 of 35."
         ]
@@ -1405,19 +1405,6 @@
         "state": "owed",
         "notes": []
       },
-      "SHORT_QUOTE_FRAME_JOIN": {
-        "found": "2026-12-07 Stan's flag in readers-bofm f9a8d221 15:22:05Z (\"\\\"And the angel said unto me: Look\\\" you're not consistent about look being on its own line or not\"); census bom-reader-private/reviews/short-quote-after-frame-2026-12-07/ (12 alone, 19 joined)",
-        "verses": "1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 (join); to read one by one: 1 Ne 21:9 (x2), Jacob 5:23, Alma 5:33, Alma 20:4, Ether 12:26",
-        "status": "owed (readers-bofm, Lane B), after W187, W186, W174. Ruled (a) by Stan in readers-bofm f9a8d221 15:30:14Z (\"We'll go with your recommendation\", verified; the marked recommendation was (a)): after a third-person speech frame a one- or two-word direct quote stays on its frame's line; FW-RBAR-FLOOR wins over m33's own-line start, as w186 (a) for a first-person frame; the S-a seam after it stays ('saying: Look! / And I looked'). Logged as atu-nlp-wiki w188 (a) (9cbd535, seam s198); carried into FW-ADDRESS and FW-PERFORMATIVE by atu-method. Engine: apply the floor to the input break after a speech frame (INPUT_BREAK_BARS_UNCALIBRATED class). Read each of the six other alone verses first: some may open a longer quote. Moves published lines: two-lens gate.",
-        "state": "owed",
-        "notes": [
-          "2026-12-07 scope edge (atu-method census, punctuation used only as a rough finder): about 25 verses publish the frame alone and a short command opening a longer quote on the next line (1 Ne 14:9 'he said unto me: / Look, and behold ...', 1 Ne 12:1, 17:7, Jacob 5:15, 5:19, 5:24, Alma 5:50, Hel 5:26, 3 Ne 20:36), while Alma 20:7 'said unto Ammon: Come,' keeps the command on the frame's line. The ruling does not reach them: no one- or two-word line stands there, so the floor is not engaged; which layout they take is an activation question, not this class. 1 Ne 14:9 stays W186's must-not.",
-          "2026-12-07 atu-nlp-wiki (9cbd535): Chafe-1994's direct-speech transcriptions keep a short quote in its attribution's intonation unit (p.217 (25) 'I said look,'; p.218 (28) 'Bill Thornhill said no, / just check your injector'), so an IU reading favours w188 (a) (Claude's analysis, after the ruling).",
-          "2026-12-07 correction (atu-nlp-wiki 0a9f83c): the Chafe gloss above overreached. His ex. (24) keeps a long quote in the frame's unit too ('I said well hell you'd be done with it now,', p.217), and (28) begins its quote there; he groups by function, not length. His data support w188's join for a one-word quote but set no length past which a quote takes its own unit. The ruling is unaffected.",
-          "2026-12-07 gates sec. 55 (wf_6cf72857-829): 1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 ACCEPT by both lenses - release; 3 Ne 12:22 ACCEPT / DOUBT (subject cut, m105) - held at v5, class SUBJECT_BAR_FREE_RELATIVE. Decoys caught. Merge: union the three wiring conflicts with main (58a3729), re-run the off byte check on the merged base.",
-          "2026-12-07 landed 4b11c06 (sw v479): the six 1 Ne joins live MATCH; 3 Ne 12:22 held (SUBJECT_BAR_FREE_RELATIVE). Flag retirement owed; 1 Ne 21:9 waits on PARSE_QUOTE_SENTENCE_SPLIT."
-        ]
-      },
       "FRONTED_OBL_NO_SD": {
         "found": "2026-12-07 readers-bofm probe of 1 Ne 12:19 (beside Stan's flag, f9a8d221 15:33:52Z; bom-reader-private pair_1219_probe.py)",
         "verses": "1 Ne 12:19 'and because of the pride of my seed, and the temptations of the devil, I beheld that ...'",
@@ -1458,6 +1445,21 @@
         "verses": "wiki count, 11 published breaks: 1 Ne 12:19, 14:27; 2 Ne 2:30, 6:9; Alma 12:22, 30:50; Hel 8:20, 9:15; 3 Ne 1:20, 28:23; Mormon 8:16. Must-not: 1 Ne 19:8, Alma 41:2, 1 Ne 19:10 (angel), Jarom 1:10 (interrupting); 2 Ne 25:19, Ether 1:33 (fronted); past-bound sites (1 Ne 19:10 Zenos, WoM 1:11, 3 Ne 1:26, Moroni 7:30) under FW-SIZE-OUTER",
         "status": "owed (Lane B): a join weight (not a bar, w143 (b)'s form) on a trailing 'according to the word(s) of' + speaker below the outer bound, in FW-SEAM-SC as carried 2026-12-07; no sense detector needed for trailing sites (conformity joins under w130 too). Reach report first, with Skousen beside each changed line (he splits 7 of 11), then two-lens gate. 1 Ne 12:19 was released under m140 with the reason pair whole - read its whole verse against the new line in the reach.",
         "notes": []
+      },
+      "INV_COP_SWITCH_RELEASE": {
+        "found": "2026-12-07 readers-bofm pin sweep (m152; private pin-sweep-2026-12-07/exits.md)",
+        "verses": "releases the pins of Alma 19:10, Ether 13:10, Jacob 6:3 (engine trial matches with SEAM_INV_COP on)",
+        "status": "owed, next in queue after the W135_BELOW_BOUND + A21_NEG_SCOPE build: reach report for SEAM_INV_COP, then two-lens gate; on ACCEPT the switch ships and the three pins are released (0 v5 change for them). INV_COP was closed 2026-12-05 on its pinned live sites; the switch itself never shipped, which under m152 is the open work.",
+        "notes": []
+      },
+      "PIN_SWEEP_20261207": {
+        "found": "2026-12-07 readers-bofm pin sweep under m152 (private pin-sweep-2026-12-07/exits.md)",
+        "verses": "(a) released as the engine reproduces them: 1 Ne 5:8, 8:7, 10:9, 11:7; Mosiah 26:17; Alma 49:1; 3 Ne 12:37; Ether 2:8 (0 v5 change expected). (b) true m92 (no rule reaches): Jacob 3:10, Jacob 5:3, 1 Ne 11:11, Hel 3:33, 1 Ne 4:15, Ether 1:43, Mosiah 18:23, 18:25, Mosiah 4:24, 1 Ne 1:4, and Alma 38:5 (atu-method's call: FW-SIZE-OUTER names 'Alma 38:5's second line' a must-hold Stan line under m92; past the bound a frame never leaves its main clause, so no rule reaches it; FW-KEEP-JD cites the verse only for the proportional family).",
+        "status": "owed: each remaining pin is released by its exit, largest first after the current builds - INV_COP_SWITCH_RELEASE (3 pins), then NOUN_APPOS_REVIEW_SUBCLASSES (9 pins; atu-method reads the leads against w121 (b) / w124 (a) and either rules the build classes or files the question at atu-nlp-wiki), then the m148 gate of non-Stan lines copied into class pins (1 Ne 9:1 and 9 others), SEAM_SYLLABLE_BOUND, SEAM_W130, W88_NOT_BUILT, SEAM_W143, w175 and the singles. Five class pins froze published lines that later rulings changed (w101 (a), m107, m33, FW-RBAR-SUBJ, w181 (a)): their non-Stan lines go to the next two-lens gate as pin-adjacent items (m148). readers-bofm corrects stale exits in final-pins.json (1 Ne 9:1, Mosiah 4:24 from W121, 1 Ne 11:11 from w180).",
+        "notes": [
+          "Hel 3:33: the engine's line splits a noun from its defining relative ('the / people who professed'); a fix to read before the pin could ever release.",
+          "w178 (a) (Stan 2026-12-07) is expected to move 1 Ne 10:11 and 10:17 off the m92 path: they follow by rule."
+        ]
       }
     }
   },
@@ -1471,7 +1473,7 @@
     "SEAM_W79 appos": "OWED - framework l.34 (w79 (4), w81); oral 32 verses, Skousen 33/7; ships in the SA_DEFAULT batch",
     "SEAM_W79 conj / floor / tail": "INERT - act only under MIN_WEIGHT; the 3-word floor bar gives framework l.89-90's lines anyway",
     "SEAM_TITLE_NAME": "OWED - framework l.34; far-edge bar + calibration owed (Open-Work l.235), then the SA_DEFAULT batch (Skousen 20/4)",
-    "SEAM_INV_COP": "OWED - see INV_COP",
+    "SEAM_INV_COP": "OWED - reach and gate under INV_COP_SWITCH_RELEASE (m152 pin release); INV_COP's own class closed on pins 2026-12-05",
     "SEAM_PAIR_SCORE": "OWED - see PAIR_SCORE_1NE_1_8; m125 builds into it",
     "SEAM_PART_CONJ": "OWED - w86; held for SA_DEFAULT (lens batch 2026-12-04)",
     "SEAM_W57D": "BLOCKED - w77 ship condition (R7 passes w74 (b) 0.90 per opener, or Stan's Mosiah 18:32 splits)",
@@ -1522,7 +1524,7 @@
     "SEAM_FRAME_JOIN_EXCEPT": "TOOL - measurement only, never a publish (seam_sim comment: lists the reach of fronted except / unless frames for a w181 ruling); the build is W181_EXCEPT_FRAMES. classified by atu-method 2026-12-07 from seam_sim HEAD comments, the ledger and readers-bofm's private switch classification 2026-12-06",
     "SEAM_SYLLABLE_BOUND": "OWED - the outer bound in syllables (FW-SIZE-OUTER), tracked under OUTER_BOUND_WORD_PROXY (and part of INPUT_BREAK_GUARD: Alma 19:11's hold ships after it); retires W102 (B); reach report and gate before it ships. classified by atu-method 2026-12-07 from seam_sim HEAD comments, the ledger and readers-bofm's private switch classification 2026-12-06",
     "SEAM_W143 / W143_SUBJ": "OWED - w143 (b) appositive join with w118 folded in (FW-SEAM-SC), and m105's subject guard; tracked under W143_APPOSITIVE_JOIN_REACH (build + two-lens gate). classified by atu-method 2026-12-07 from seam_sim HEAD comments, the ledger and readers-bofm's private switch classification 2026-12-06",
-    "SEAM_W87B": "WAITING ON A RULING - w87 (b)'s short describing relative on a name; the W87B gate (sec. 14) found it needs a join-default ruling, not a calibration (FW-GAUGE, FW-ACT); tracked under W87B_SHORT_DESCRIBING_REL. Stays off. classified by atu-method 2026-12-07 from seam_sim HEAD comments, the ledger and readers-bofm's private switch classification 2026-12-06"
+    "SEAM_W87B": "OWED - ruled by w178 (a) 2026-12-07; reach + two-lens gate under W87B_SHORT_DESCRIBING_REL, then ship (releases the 1 Ne 10:11 / 10:17 pins)"
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
@@ -1764,6 +1766,19 @@
           "2026-12-07 m151: Design A (post-layout attach at simulate()'s exit, token-keyed; same attach in publish after holds). bd6ff4b (join before layout) never publishes: 6 verses lose breaks and Moroni 5:2 would ship as one line via m140-released.txt. 25d2f39 not merged. Calibration per the tactical audit; no two-lens gate (ruled by name, nothing else moves asserted). Expected v5 diff: exactly the 42 closing Amens joined.",
           "2026-12-07 landed fb1c458 (sw v478; 42 joins, 0 other; live MATCH). Closes when retirement is verified with the 42 kept.",
           "2026-12-07 retired 4b11c06 (W174_AMEN = True; name in retired), verified: v5 kept all 42 joins, 0 lone Amen lines; live MATCH sw v479."
+        ]
+      },
+      "SHORT_QUOTE_FRAME_JOIN": {
+        "found": "2026-12-07 Stan's flag in readers-bofm f9a8d221 15:22:05Z (\"\\\"And the angel said unto me: Look\\\" you're not consistent about look being on its own line or not\"); census bom-reader-private/reviews/short-quote-after-frame-2026-12-07/ (12 alone, 19 joined)",
+        "verses": "1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 (join); to read one by one: 1 Ne 21:9 (x2), Jacob 5:23, Alma 5:33, Alma 20:4, Ether 12:26",
+        "status": "closed: shipped 4b11c06, retired 2801e04 (1 Ne 21:9 carried by PARSE_QUOTE_SENTENCE_SPLIT; 3 Ne 12:22 by SUBJECT_BAR_FREE_RELATIVE)",
+        "state": "owed",
+        "notes": [
+          "2026-12-07 scope edge (atu-method census, punctuation used only as a rough finder): about 25 verses publish the frame alone and a short command opening a longer quote on the next line (1 Ne 14:9 'he said unto me: / Look, and behold ...', 1 Ne 12:1, 17:7, Jacob 5:15, 5:19, 5:24, Alma 5:50, Hel 5:26, 3 Ne 20:36), while Alma 20:7 'said unto Ammon: Come,' keeps the command on the frame's line. The ruling does not reach them: no one- or two-word line stands there, so the floor is not engaged; which layout they take is an activation question, not this class. 1 Ne 14:9 stays W186's must-not.",
+          "2026-12-07 atu-nlp-wiki (9cbd535): Chafe-1994's direct-speech transcriptions keep a short quote in its attribution's intonation unit (p.217 (25) 'I said look,'; p.218 (28) 'Bill Thornhill said no, / just check your injector'), so an IU reading favours w188 (a) (Claude's analysis, after the ruling).",
+          "2026-12-07 correction (atu-nlp-wiki 0a9f83c): the Chafe gloss above overreached. His ex. (24) keeps a long quote in the frame's unit too ('I said well hell you'd be done with it now,', p.217), and (28) begins its quote there; he groups by function, not length. His data support w188's join for a one-word quote but set no length past which a quote takes its own unit. The ruling is unaffected.",
+          "2026-12-07 gates sec. 55 (wf_6cf72857-829): 1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 ACCEPT by both lenses - release; 3 Ne 12:22 ACCEPT / DOUBT (subject cut, m105) - held at v5, class SUBJECT_BAR_FREE_RELATIVE. Decoys caught. Merge: union the three wiring conflicts with main (58a3729), re-run the off byte check on the merged base.",
+          "2026-12-07 landed 4b11c06 (sw v479): the six 1 Ne joins live MATCH; 3 Ne 12:22 held (SUBJECT_BAR_FREE_RELATIVE). Flag retirement owed; 1 Ne 21:9 waits on PARSE_QUOTE_SENTENCE_SPLIT."
         ]
       }
     }
@@ -2291,6 +2306,14 @@
         "live": "sw v479; the six, 1 Ne 9:6 and 3 Ne 12:22 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "W174 retired here (W174_AMEN = True; publish attach also reads retired). The publish attach did not fire (0 verses): hold_drift restores held verses from v5, which already carries the joins; the retired-read fix is correct by reading but unexercised. SHORT_QUOTE retirement owed."
+      },
+      {
+        "switch": "pin sweep (a) (m152)",
+        "commit": "readers-bofm c759064",
+        "v5": "0 files changed; final-pins 53 -> 45, exactly 1 Ne 5:8, 8:7, 10:9, 11:7; Mosiah 26:17; Alma 49:1; 3 Ne 12:37; Ether 2:8 removed (atu-method diff of final-pins)",
+        "live": "no line change",
+        "date": "2026-12-07",
+        "notes": "Also SHORT_QUOTE retired 2801e04 (constant True, flags {}, v5 0 files; verified)."
       }
     ]
   }
