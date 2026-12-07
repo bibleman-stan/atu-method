@@ -1530,7 +1530,6 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "retire-flags eed649a (all 102 shipped flags retired; v5 byte-identical, run_all identical) -> readers-bofm merge",
       "SEAM_SUBJECT_BAR_ALL (7bc83e0, re-verify on main after retire-flags) -> 16 released, 6 in switch-gate-held (gate section 38); Jacob 1:18 + Moroni 7:16 holds lift"
     ],
     "landed": [
@@ -1819,6 +1818,13 @@
         "commit": "readers-bofm dab5fa7",
         "v5": "exactly Moroni 10:8 ('... unto men, to profit them.')",
         "live": "sw v446 MATCH",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "retire-flags (all 102 shipped SEAM_ switches retired, release train §3 "A switch that has shipped becomes the default")",
+        "commit": "readers-bofm eed649a (merge 7d9910b, on origin/main)",
+        "v5": "byte-identical (atu-method worktree build and readers-bofm's own); run_all identical; edition-flags.json flags {} with 102 under 'retired'",
+        "live": "no published change",
         "date": "2026-12-06"
       }
     ]
