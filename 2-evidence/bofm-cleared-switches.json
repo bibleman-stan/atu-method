@@ -1088,7 +1088,8 @@
         "notes": [
           "FW-BAR-COMP fires outside its scope; both-lens refutations in gate-barred-cut / gate-m140 verdicts.",
           "2026-12-06 overrides-bar audit (readers-bofm; private reviews/overrides-bar-audit-2026-12-06/, atu-method triage atu-method-triage.tsv): 6 more: 1 Ne 20:12, 2 Ne 22:4, 3 Ne 12:1, Hel 8:18, Mosiah 18:8, Mosiah 4:11.",
-          "Hel 8:18 #1 stays barred by the obligatory-PP bar (another misfire, ENGINE_BAR_MISFIRES); 8 'called / to <verb>' rows hold correctly as complement cuts under the naming message (label only)."
+          "Hel 8:18 #1 stays barred by the obligatory-PP bar (another misfire, ENGINE_BAR_MISFIRES); 8 'called / to <verb>' rows hold correctly as complement cuts under the naming message (label only).",
+          "2026-12-07 release handling: readers-bofm shipping 10 of the 13 first. Mosiah 25:12 was held by the engine's w102 review list; both sec. 43 lenses applied m140 by name (published 'displeased / with' barred, joined line has no open seam), so atu-method directed m140-released.txt plus lifting the review hold. Alma 13:6 and 13:8 tripped validate_rule_12_compound_verb (15 -> 16); rule_12 flags any coordinated participle split from a shared auxiliary, against FW-RBAR-SHAREDAUX ('A bare verb') and FW-WT-PAIR's m107 sentence. Directed: fix rule_12 to bare members only (calibrated: must-find a bare shared verb such as Mosiah 2:21; must-not Alma 13:6, 13:8), with a full set-diff; no re-baseline."
         ]
       },
       "BAR_GOVERNS_SCOPE": {
