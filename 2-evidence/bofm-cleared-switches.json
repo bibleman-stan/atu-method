@@ -1222,7 +1222,7 @@
         "verses": [
           "1 Ne 6:3"
         ],
-        "status": "gated 2026-12-06 (section 35): SEAM_REASON_JD (readers-bofm a59e231) releases Moroni 8:4; closes when live",
+        "status": "closed 2026-12-06: Moroni 8:4 live MATCH at sw v444 (readers-bofm 2111126; gate section 35). Inner-seam residue is A21_INNER_SEAM.",
         "notes": [
           "The engine's 'join-default: reason / purpose (-2)' still fires on a finite trailing reason clause (for / because), which m119 lifted to an ordinary clause seam taken by default. Must-not: 1 Ne 6:3 'upon these plates, / for I desire the room'."
         ]
@@ -1479,7 +1479,6 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_REASON_JD (Moroni 8:4; gate section 35) -> readers-bofm to ship",
       "SEAM_A21_STACK (a21-stack b70c248) -> reach re-cut at 120e969, then gate"
     ],
     "landed": [
@@ -1740,6 +1739,13 @@
         "v5": "atu-method verse-by-verse diff d18a074..120e969: exactly the expected 611 verses changed (gate release minus 1 Ne 10:10, 17:41, 2 Ne 26:30, 3 Ne 15:2, 18:5, 18:39, Alma 18:5, 19:33, 57:24, Ether 1:4, 3:22, held by the engine's review list; plus 1 Ne 11:7), none of the 38 held, 0 word changes ('--word' joins match house style, 68:1)",
         "live": "sw v443 - sample MATCH: 1 Ne 1:6, 3:15, 4:14, 4:20, 11:7, Mosiah 2:16, 18:11, Alma 8:23, 30:10, 3 Ne 3:21, 28:3, Moroni 7:47, 2 Ne 29:3, 29:10; held MATCH published: 1 Ne 10:10, Mosiah 15:6, Alma 32:13, 44:11, 3 Ne 18:5, Moroni 7:6 (the same released verses were DIFF on v442)",
         "baselines": "rule_06_ud 57, rule_28_speech_act 10, rule_28_ud 15 - Stan's OK verified in readers-bofm JSONL 2026-12-07T00:32:48Z ('Yes, raise and ship (Recommended)', Mosiah 18:11 named)",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_REASON_JD (class REASON_JD_AFTER_M119)",
+        "commit": "readers-bofm 2111126 (merge 015d02e)",
+        "v5": "exactly Moroni 8:4 (one line split before 'for it grieveth me', 21 + 16); atu-method diff 120e969..2111126: only 15-moroni v5 + books/moroni.html + sw.js",
+        "live": "sw v444 - Moroni 8:4 MATCH; held 2 Ne 25:8, Alma 32:6, Moroni 7:37 MATCH published",
         "date": "2026-12-06"
       }
     ]
