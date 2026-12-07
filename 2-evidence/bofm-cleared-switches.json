@@ -1863,12 +1863,19 @@
         "v5": "exactly the 28 gate-released verses, words equal; Hel 4:25 held (switch-gate-held), unchanged",
         "live": "sw v453; the 28 plus Hel 4:25 all MATCH",
         "date": "2026-12-06",
-        "owed": "flags retired (0700b12); hold-lift path for 2 Ne 9:7, Alma 21:6, 61:20, Hel 15:1, Moroni 10:21 (return to v5 whole under W181)"
+        "owed": "flags retired (0700b12); hold-lifts done (e448d2e)"
       },
       {
         "switch": "retire SEAM_SUBJECT_BAR_ALL and SEAM_W181 (release train section 4)",
         "commit": "readers-bofm 0700b12",
         "v5": "byte-identical (0 v5 / books files changed); edition-flags flags {}, retired 104 incl. both; no script reads either from the environment",
+        "live": "no published change",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "hold-lift: ud-fold holds on 2 Ne 9:7, Alma 21:6, Alma 61:20, Hel 15:1, Moroni 10:21 (raw engine build equals v5 since W181)",
+        "commit": "readers-bofm e448d2e",
+        "v5": "byte-identical (0 v5 / books files changed); the commit only removes the five lines from ud-fold-held.txt",
         "live": "no published change",
         "date": "2026-12-06"
       }
