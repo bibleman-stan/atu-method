@@ -1438,7 +1438,8 @@
         "state": "owed",
         "notes": [
           "2026-12-07 scope edge (atu-method census, punctuation used only as a rough finder): about 25 verses publish the frame alone and a short command opening a longer quote on the next line (1 Ne 14:9 'he said unto me: / Look, and behold ...', 1 Ne 12:1, 17:7, Jacob 5:15, 5:19, 5:24, Alma 5:50, Hel 5:26, 3 Ne 20:36), while Alma 20:7 'said unto Ammon: Come,' keeps the command on the frame's line. The ruling does not reach them: no one- or two-word line stands there, so the floor is not engaged; which layout they take is an activation question, not this class. 1 Ne 14:9 stays W186's must-not.",
-          "2026-12-07 atu-nlp-wiki (9cbd535): Chafe-1994's direct-speech transcriptions keep a short quote in its attribution's intonation unit (p.217 (25) 'I said look,'; p.218 (28) 'Bill Thornhill said no, / just check your injector'), so an IU reading favours w188 (a) (Claude's analysis, after the ruling)."
+          "2026-12-07 atu-nlp-wiki (9cbd535): Chafe-1994's direct-speech transcriptions keep a short quote in its attribution's intonation unit (p.217 (25) 'I said look,'; p.218 (28) 'Bill Thornhill said no, / just check your injector'), so an IU reading favours w188 (a) (Claude's analysis, after the ruling).",
+          "2026-12-07 correction (atu-nlp-wiki 0a9f83c): the Chafe gloss above overreached. His ex. (24) keeps a long quote in the frame's unit too ('I said well hell you'd be done with it now,', p.217), and (28) begins its quote there; he groups by function, not length. His data support w188's join for a one-word quote but set no length past which a quote takes its own unit. The ruling is unaffected."
         ]
       },
       "FRONTED_OBL_NO_SD": {
@@ -1507,7 +1508,8 @@
     "SEAM_W130": "IN-BATCH - rides the batch in flight; w130 trailing adjunct join below the bound (W130_TRAILING_ADJUNCT_JOIN) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
     "SEAM_W144": "IN-BATCH - rides the batch in flight; w144 chain nesting cues for the pair rule (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
     "SEAM_W146": "IN-BATCH - rides the batch in flight; w146 complement-conjunct seam with FW-WT-PAIR (W140_COMPLEMENT_CONJUNCT) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
-    "SEAM_W157": "IN-BATCH - rides the batch in flight; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)"
+    "SEAM_W157": "IN-BATCH - rides the batch in flight; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
+    "SEAM_FJ_KIND_WERE_IT_NOT": "CLEARED zero-diff 2026-12-07 (merge 2de0e84; see FJ_KIND_WERE_IT_NOT): retire with no lens gate, Ether 13:10 must-not."
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
