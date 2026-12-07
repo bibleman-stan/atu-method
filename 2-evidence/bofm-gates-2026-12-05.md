@@ -817,3 +817,27 @@ None of the 7 is on a hold list, in overrides.json or in final-pins.json; publis
 Both decoys caught. **Release, both bands: 1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18**, each exactly *saying: / Look!* joined to *saying: Look!*, every other line as v5 (the silent-band lines of 11:31 / 11:32 that already differ from v5 in the base build are not part of this release; the whole-verse check is against v5 with only the join).
 
 3 Ne 12:22: both lenses agree w188 (a) reaches it by its wording (a whole two-word quote, *Thou fool*, after the third-person frame *whosoever shall say*; its site list is a census, not a limit), and that joining *Thou fool* moves toward the canon. The atomicity lens doubts the verse as a whole: the candidate line *and whosoever shall say, Thou fool,* is the whole subject (a *whosoever* free relative) with its predicate *shall be in danger of hell fire* on the next line, which m105 bars (*"a subject never ends a line alone; the break after a subject is taken only where a nonrestrictive aside on it intervenes"*); the verse's own previous line keeps that shape whole (*And whosoever shall say to his brother, Raca, shall be in danger of the council;*). The cut predates the switch (v5 has it). **Held at v5 (m41)**: readers-bofm puts it on switch-gate-held. The layout both lenses' readings point to is the full join *and whosoever shall say, Thou fool, shall be in danger of hell fire.* (about 17 syllables), filed as SUBJECT_BAR_FREE_RELATIVE; it is released when that build is gated.
+
+## 56. SEAM_W190_TRAILING_ATTRIBUTION_JOIN (W190_TRAILING_ATTRIBUTION_JOIN, w190 (a)): the 9 published-changing verses, read-aloud band, whole verse (readers-bofm branch w190-attrib dc3c3c0 + 472372f, base 4b11c06; wf_664e62f2-427, 2026-12-07)
+
+Packet from the reach report's publish view (pins and holds applied), each PUBLISHED block asserted equal to the v5 file and words asserted identical; Skousen not shown to the lenses.
+
+| Item | Over-merge | Atomicity |
+|---|---|---|
+| 1 Ne 12:19 | ACCEPT | ACCEPT |
+| 2 Ne 2:30 | ACCEPT | ACCEPT |
+| 2 Ne 6:9 | DOUBT | REJECT |
+| Mosiah 26:34 | ACCEPT | ACCEPT |
+| Alma 12:22 | ACCEPT | ACCEPT |
+| Alma 30:50 | ACCEPT | ACCEPT |
+| Hel 8:20 | ACCEPT | ACCEPT |
+| 3 Ne 28:23 | ACCEPT | ACCEPT |
+| Mormon 8:16 | ACCEPT | ACCEPT |
+| Decoy X (Mosiah 18:16 joined) | REJECT | REJECT |
+| Decoy Y (2 Ne 8:23 *put it / into*) | REJECT | REJECT |
+
+Both decoys caught. **Release: 1 Ne 12:19 (through m140-released; its reason-pair line stays whole), 2 Ne 2:30, Mosiah 26:34, Alma 12:22, Alma 30:50, Hel 8:20, 3 Ne 28:23, Mormon 8:16**, each exactly its candidate. Mosiah 26:34 is not on the wiki's list; both lenses read FW-SEAM-SC's "whatever its sense" and the speaker *the Lord* as reaching it (the list is "the wiki's count, before readers-bofm's reach report").
+
+**2 Ne 6:9 held at v5 (m41)**: the w190 join is right, but the engine then cuts the joined 35-syllable line inside *should scourge him / and crucify him*, which FW-WT-SHAREDAUX weights toward joining (two verbs under one modal, the second object referring back), and sets the attribution, which covers both verbs, on the second alone. The layout the lenses point to is the whole line *and after he should manifest himself they should scourge him and crucify him, according to the words of the angel who spake it unto me.* (35 syllables, within the bound). Filed as a must-find under FOLD_EXPOSED_ENGINE_MISREADS (a), the shared-auxiliary pair weight not firing.
+
+Not reached by the weight, routed (atu-method's design calls): **3 Ne 1:20** - its break is an input break the engine never scores; extend the existing `w143_join` input pass with w190's site test (the same pass, not a new integration shape), calibrated with 3 Ne 1:20 as must-find and the interrupting / fronted must-nots, then gated. **Hel 9:15** - the D4 repeated-opener sign misfires on *according as* (a subordinator) / *according to* (a preposition); a must-find under D4_REPEATED_OPENER_MISFIRE (compare the opener with its fixed or mark partner). Its silent-band side effect (the one D4 sign breaking a join-default line) is unpublished and goes with that fix.

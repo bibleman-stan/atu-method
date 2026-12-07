@@ -521,7 +521,8 @@
         "verses": "1 Ne 13:34, Mosiah 12:11, Alma 2:23, Mosiah 6:3, Alma 57:28, 1 Ne 12:1, Alma 50:39",
         "status": "owed (readers-bofm): five engine rules misapply on the corrected trees - (a) m107 (FW-WT-PAIR) not firing on a pair under a shared auxiliary (1 Ne 13:34, Mosiah 12:11); (b) FW-SEAM-SA's coordinated participle clause S-a missed (Alma 2:23); (c) the w98 frame join (FW-KEEP-JD) lost once the frame's coordination is parsed right (Mosiah 6:3, Alma 57:28); (d) a remnant stranded by a coordinated-object parse (1 Ne 12:1, Alma 57:28; FW-TEST-FWD m37 (b)); (e) S-h before 'in the stead of' (Alma 50:39, FW-SEAM-SH). Calibrated fixes with these as must-finds, before more switch work.",
         "notes": [
-          "2026-12-05 more m107 must-finds from the post-fold gates (pair of verbs each carrying a complement, joined): 2 Ne 15:14, 2 Ne 28:22, Mosiah 19:6, Alma 33:10, Jacob 3:6 (CONJ_CLAUSE gate), Alma 58:15 (fold re-gate). Blocks shipping SEAM_CONJ_CLAUSE."
+          "2026-12-05 more m107 must-finds from the post-fold gates (pair of verbs each carrying a complement, joined): 2 Ne 15:14, 2 Ne 28:22, Mosiah 19:6, Alma 33:10, Jacob 3:6 (CONJ_CLAUSE gate), Alma 58:15 (fold re-gate). Blocks shipping SEAM_CONJ_CLAUSE.",
+          "2026-12-07 gates sec. 56: 2 Ne 6:9 must-find for (a) - with w190 on, the 35-syllable line 'and after he should manifest himself they should scourge him and crucify him, according to the words of the angel who spake it unto me.' is cut at 'scourge him / and crucify him' against FW-WT-SHAREDAUX; held at v5 until this lands."
         ]
       },
       "FROM_COMPLEMENT_FORCE_UNGROUNDED": {
@@ -1182,7 +1183,8 @@
         "verses": [
           "Alma 55:1",
           "Hel 16:4",
-          "3 Ne 11:14"
+          "3 Ne 11:14",
+          "Hel 9:15 ('according as' vs 'according to': not one opener; 2026-12-07 gates sec. 56)"
         ],
         "status": "owed (Lane B)",
         "notes": [
@@ -1444,7 +1446,9 @@
         "found": "2026-12-07 atu-nlp-wiki w190 (a) (a2325c7; Stan 'w190 - a', wiki session ae6672c8 18:15Z, verified by atu-method), from Stan's 1 Ne 12:19 flag",
         "verses": "wiki count, 11 published breaks: 1 Ne 12:19, 14:27; 2 Ne 2:30, 6:9; Alma 12:22, 30:50; Hel 8:20, 9:15; 3 Ne 1:20, 28:23; Mormon 8:16. Must-not: 1 Ne 19:8, Alma 41:2, 1 Ne 19:10 (angel), Jarom 1:10 (interrupting); 2 Ne 25:19, Ether 1:33 (fronted); past-bound sites (1 Ne 19:10 Zenos, WoM 1:11, 3 Ne 1:26, Moroni 7:30) under FW-SIZE-OUTER",
         "status": "owed (Lane B): a join weight (not a bar, w143 (b)'s form) on a trailing 'according to the word(s) of' + speaker below the outer bound, in FW-SEAM-SC as carried 2026-12-07; no sense detector needed for trailing sites (conformity joins under w130 too). Reach report first, with Skousen beside each changed line (he splits 7 of 11), then two-lens gate. 1 Ne 12:19 was released under m140 with the reason pair whole - read its whole verse against the new line in the reach.",
-        "notes": []
+        "notes": [
+          "2026-12-07 gates sec. 56 (wf_664e62f2-427): release 1 Ne 12:19, 2 Ne 2:30, Mosiah 26:34, Alma 12:22, Alma 30:50, Hel 8:20, 3 Ne 28:23, Mormon 8:16 (both ACCEPT); 2 Ne 6:9 held at v5 (DOUBT / REJECT: the engine cuts the shared-modal pair). 1 Ne 14:27 ud-fold-held. 3 Ne 1:20: extend w143_join's input pass with w190's site test (owed here). Hel 9:15: D4_REPEATED_OPENER_MISFIRE."
+        ]
       },
       "INV_COP_SWITCH_RELEASE": {
         "found": "2026-12-07 readers-bofm pin sweep (m152; private pin-sweep-2026-12-07/exits.md)",
