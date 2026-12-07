@@ -242,8 +242,11 @@
     "classes": {
       "PAIR_UNDER_SHARED_MODIFIER": {
         "found": "2026-12-04 read-ahead",
-        "verses": "1 Ne 3:20 'by the Spirit / and power of God' (Stan flagged); held from the l.45 increment: Alma 50:21 ('their wars / and their destructions.'), Alma 38:3 ('thy patience / and thy long-suffering'), 3 Ne 17:9 ('/ and with their dumb,' alone)",
-        "status": "SEAM_PAIR_BAR built, off: measure, lenses"
+        "verses": "1 Ne 3:20 'by the Spirit / and power of God' (Stan flagged); held from the l.45 increment: Alma 50:21 ('their wars / and their destructions.'), Alma 38:3 ('thy patience / and thy long-suffering'), 3 Ne 17:9 ('/ and with their dumb,' alone); 1 Ne 12:19 'and because of the pride of my seed, / and the temptations of the devil, I beheld ...' (found beside Stan's 12:19 flag, readers-bofm f9a8d221 15:33:52Z; no pin, override or hold)",
+        "status": "SEAM_PAIR_BAR built, off: measure, lenses",
+        "notes": [
+          "2026-12-07 1 Ne 12:19: a pair under one 'because of' (each member within 6 words, FW-WT-PAIR) split, its second member carried onto the main clause's line. readers-bofm probes SEAM_PAIR_BAR on it first: if it joins, 12:19 is a must-find in that switch's gate; if not, a sub-class is filed. Stan's own question on that verse (the attribution 'according to the word of the angel' S-c break) went to atu-nlp-wiki as a class question; the published break stays under m41."
+        ]
       },
       "PASSIVE_AGENT_CUT": {
         "found": "2026-12-04 Stan via wiki",
