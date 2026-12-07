@@ -647,3 +647,13 @@ readers-bofm placed every `overrides.json` break on the live parse and asked `gr
   - Mosiah 4:2 (both DOUBT): *even less than the dust of the earth* is an afterthought, or it fills *viewed themselves*' predicative slot.
   - Ether 15:5 (both DOUBT): the published line leaves the content clause's protasis without its apodosis, and the candidate is about 40 syllables, past the bound. The likely right cut is at *Coriantumr, / that if …*, which is a new candidate and needs its own gate.
 - **Engine:** the rejected rows are must-nots for the bar fixes (FW-BAR-LINEEND's citing-complementizer exemption, FW-BAR-REL on unique heads, a conditional's apodosis, *yea* second members).
+
+## 42. SEAM_THAN_END_FIX (THAN_END_SIDE_EFFECTS): the 2 published-changing verses (readers-bofm Lane B 33eff30 off 21a00c6; wf_d80e531c-c48, 2026-12-07)
+
+Both lenses rejected decoys X and Y; every verdict carried a verbatim quote. The switch withholds section 40's *than X, /* release where the than-term or a word above it is a subject, dislocated or vocative word whose head comes after the break (m105), and keeps an opening address that carries a clause from standing alone or in pieces before the clause it addresses (FW-ADDRESS: "Inside a longer turn the address stays with its clause (m65 ...)"). At 3 Ne 11:40, Alma 30:13 and 3 Ne 10:6 the build comes out equal to v5; 2 Ne 33:14 stays on review.
+
+- **Release (ACCEPT from both lenses), 2 verses:**
+  - 3 Ne 9:13: *O all ye that are spared because ye were more righteous than they, will ye not now return unto me,* / *and repent of your sins, and be converted,* / *that I may heal you?*. It closes the published *more righteous / than they* cut (FW-BAR-CORREL) and the address split from its clause. Line 1 is about 24 syllables. The purpose clause splits off because it belongs to the whole list (a31).
+  - Mormon 9:15: *And now, O all ye that have imagined up unto yourselves a god who can do no miracles, I would ask of you,*. It closes the published *imagined up unto yourselves / a god* cut, a verb cut from its object (FW-BAR-COMP), and joins the one-member address to the frame it opens; the direct question keeps its own line (FW-PERFORMATIVE's precedence). The line is about 29 syllables.
+- **Hold lifts:** 3 Ne 11:40 (build now equals v5) and 3 Ne 9:13 leave switch-gate-held. 3 Ne 7:18 stays held under W156_BREAK_BELOW_BOUND: its *Jesus Christ / that angels* cut is W156's length release, not this class.
+- **Noted, not this change:** the overmerge lens flags 3 Ne 9:13's *and repent of your sins, and be converted,* (a pre-existing break in both layouts) as a possible m37 (c) shared-auxiliary series; it is outside this gate.

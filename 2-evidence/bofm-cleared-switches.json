@@ -1355,7 +1355,7 @@
       "THAN_END_SIDE_EFFECTS": {
         "found": "2026-12-06 gate section 40",
         "verses": "3 Ne 11:40 (break inside a whoso subject clause), 3 Ne 9:13 (address left alone, FW-ADDRESS), 3 Ne 7:18 (so ... that result clause cut below the bound, w156 (b))",
-        "status": "owed: narrow SEAM_COMPARATIVE_THAN's second half (no release for a pronoun inside a subject clause) and check the relayout keeps FW-ADDRESS and the w156 (b) join; reach then gate; the three hold until it lands"
+        "status": "gated (atu-method gates sec. 42, wf_d80e531c-c48): SEAM_THAN_END_FIX (readers-bofm 33eff30) released, both lenses ACCEPT on 3 Ne 9:13 and Mormon 9:15; holds lift for 3 Ne 9:13 and 3 Ne 11:40 (equal to v5); 3 Ne 7:18 stays held under W156_BREAK_BELOW_BOUND. Awaiting merge, release and verification."
       },
       "OVERRIDE_BAR_CROSSINGS": {
         "found": "2026-12-06 overrides-bar audit (readers-bofm, private reviews/overrides-bar-audit-2026-12-06/); gated in atu-method gates sec. 41 (wf_a43ea555-145)",
