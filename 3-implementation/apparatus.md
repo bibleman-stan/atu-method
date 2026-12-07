@@ -36,6 +36,8 @@ The apparatus produces five sibling readers sharing one design language. When co
 
 **Two offerings, two pills** (Stan 2026-12-06: *"the lines and the word swaps are truly two different value-added propositions"*; *"we might do the same with the other readers, but for now, send the directive to BofM reader"*). The lines change layout and never a word; the swaps change words and so carry meaning risk. bomreader gets a *Lines* pill (on = ATU lines, off = traditional verses) beside *Modern*, the two combining freely and described as separate offerings, and the swaps get their own review starting from an inventory. BoFM first; the other readers may follow.
 
+**Who the modern words are for** (Stan 2026-12-06: *"This is this children and non-native readers, so the most natural reading for them"*, ruling atu-nlp-wiki w185). The Modern layer serves children and non-native readers of English. Where a modern form must be chosen, it is the reading most natural to them: a plainly plural subject takes the plural (*What mean the words*), and a site the original leaves two-way takes the form those readers would most naturally read, chosen by two-lens review, with disagreements and doctrinally loaded sites (1 Ne 20:16) going to Stan.
+
 ## How the KJV-anchored English layer is produced
 
 For non-English readers (gnt, tanakh), the English layer is **not generated translation**. It is KJV verbatim text distributed per source-language ATU line by Strong's-number matching:
