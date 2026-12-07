@@ -1008,7 +1008,9 @@
         "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
         "verses": "1 Ne 18:18, Mosiah 1:18, Alma 31:26, Alma 51:5, Alma 51:17 (held at v5); Alma 10:14 split lenses (held)",
         "status": "owed: Lane B (m147): SEAM_W135 opens the seam before a trailing purpose infinitive below the 35-syllable bound; w135 (c) opens it only past the bound, and w135 (a) is a heavier keep weight toward the join. Alma 31:26 also adds an unlisted break before 'and cried, saying'. Must-find: the five keep published lines; must-not: Alma 17:8, 17:12, 30:19, 43:47, 3 Ne 1:22, 6:26.",
-        "notes": []
+        "notes": [
+          "2026-12-07 gate section 50: Mormon 8:14 'For he truly saith that no one shall have them / to get gain;' (14 syllables) - the shipped engine splits a same-subject purpose infinitive below the bound, with FJ_RESUMPTIVE_OBJ off too; both lenses reject it (w135 (a) keep; w135 (c) only past the bound). readers-bofm to confirm the source is W135's seam; add Mormon 8:14 as a must-find (keeps v5's line)."
+        ]
       },
       "W135_NOT_PURPOSE": {
         "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
@@ -1382,9 +1384,11 @@
       "FJ_RESUMPTIVE_OBJ": {
         "found": "2026-12-07 readers-bofm clause-fronted-obj probe (65485b6), on atu-method's gates sec. 48 question",
         "verses": "Mormon 9:25 (held, sec. 48), Mosiah 26:35, 3 Ne 15:1, Mosiah 26:29 (w186-held)",
-        "status": "owed (readers-bofm, Lane B): frame_join_site's walk over what stands between a fronted frame and its predicate lets a resumptive OBL through (seam_sim l.6318, Mormon 9:25 'unto him will I confirm': site found) but stops at a resumptive OBJ as 'an interrupting piece' (l.6323; Mosiah 26:35 'them', 3 Ne 15:1 'him will I raise up': no site). The line is drawn by the parser's obl/obj label; no canon sentence draws it. w137 (b) joins every free-choice frame to its main clause (w136: 'Whether a fronted whosoever frame joins its main clause: w137 (b) joins every free-choice frame, so it does'), and a resumptive pronoun fronted in the main clause is that clause's own word, not an interposed piece (FW-KEEP-JD's interrupting piece is an interposed for-clause, 2 Ne 9:16). Fix: a resumptive obj/obl/iobj coreferent with the frame's topic does not stop the walk. Calibrate in the script: must-find Mosiah 26:35 and 3 Ne 15:1 sites found; must-not 2 Ne 9:16 (interposed for-clause still stops it). FJ_SPAN_EXTENT's Mosiah 26:35 must-not and the guard row 3 Ne 15:1 will move and need re-keying. Reach against v5; two-lens gate on every published change (Mosiah 26:29 stays w186-held).",
+        "status": "gated (sec. 50): 6 released, Mormon 8:14 held. owed (readers-bofm, Lane B): frame_join_site's walk over what stands between a fronted frame and its predicate lets a resumptive OBL through (seam_sim l.6318, Mormon 9:25 'unto him will I confirm': site found) but stops at a resumptive OBJ as 'an interrupting piece' (l.6323; Mosiah 26:35 'them', 3 Ne 15:1 'him will I raise up': no site). The line is drawn by the parser's obl/obj label; no canon sentence draws it. w137 (b) joins every free-choice frame to its main clause (w136: 'Whether a fronted whosoever frame joins its main clause: w137 (b) joins every free-choice frame, so it does'), and a resumptive pronoun fronted in the main clause is that clause's own word, not an interposed piece (FW-KEEP-JD's interrupting piece is an interposed for-clause, 2 Ne 9:16). Fix: a resumptive obj/obl/iobj coreferent with the frame's topic does not stop the walk. Calibrate in the script: must-find Mosiah 26:35 and 3 Ne 15:1 sites found; must-not 2 Ne 9:16 (interposed for-clause still stops it). FJ_SPAN_EXTENT's Mosiah 26:35 must-not and the guard row 3 Ne 15:1 will move and need re-keying. Reach against v5; two-lens gate on every published change (Mosiah 26:29 stays w186-held).",
         "state": "owed",
-        "notes": []
+        "notes": [
+          "2026-12-07 gate section 50 (wf_fca69cae-ee5) on SEAM_FJ_RESUMPTIVE_OBJ (readers-bofm 96c04ac): release oral Mosiah 26:35, 3 Ne 9:14, 9:20, 9:22, 15:1, Mormon 9:25; hold Mormon 8:14 (its candidate also carries the shipped engine's 'them / to get gain' split, W135_BELOW_BOUND). Re-keyed fixtures: FJ_SPAN_EXTENT must-not Mosiah 26:35 -> Mosiah 1:6; guard rows 3 Ne 15:1, Mosiah 26:35 -> Mosiah 18:30, Mosiah 1:6. Out of scope, listed by readers-bofm: a fronted object after an if-frame (Mosiah 26:29 = w186's verse; 3 Ne 27:16 with 'behold' between) and wh-/whatsoever objects (Mosiah 18:10, Alma 30:34, 42:21, 18:21, 43:10); atu-method to decide after release."
+        ]
       }
     }
   },
