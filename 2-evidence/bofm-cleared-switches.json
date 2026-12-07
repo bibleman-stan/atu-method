@@ -1386,16 +1386,6 @@
           "2026-12-07 Mosiah 21:23's dropped S-a break traced to a period hung inside the interposed clause (seam_probe far edge on span); SEAM_SA_DEFAULT_KEEP (443acfe) restores it, zero-diff alone; Mosiah 21:23 released on sec. 48/49 lens verdicts (gates sec. 51). Gaps filed: FJ_WALK_SPAN, FJ_KIND_WERE_IT_NOT, FJ_CLOSED_VETO_RELAY, SA_FAR_EDGE_SPAN."
         ]
       },
-      "FJ_KIND_WERE_IT_NOT": {
-        "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
-        "verses": "Jacob 2:22, Mosiah 29:19, Alma 60:4",
-        "status": "cleared zero-diff (93afe98); owed (readers-bofm, Lane B): frame_kind does not read the inverted conditional 'were it not (that / for)' at Jacob 2:22, Mosiah 29:19, Alma 60:4, so their w101 (a) join is missed; 'had they been' (Mosiah 21:23) and 'were it not for him/that' at 2 Ne 1:24 / Mormon 4:4 (joined in sec. 48) are read. Find why these three differ; fix by the class, tree only. Calibrate: must-find Jacob 2:22; must-not a non-conditional 'were' clause. Prerequisite of SA_FAR_EDGE_SPAN.",
-        "state": "owed",
-        "notes": [
-          "2026-12-07 built SEAM_FJ_KIND_WERE_IT_NOT (readers-bofm 93afe98, branch fj-were-it-not off 91acaf6; lane-b/fj-were-it-not-reach.md): the census premise was mostly a stray-period artefact - Mosiah 29:19 and Alma 60:4 already read conditional with sites; only Jacob 2:22 missed ('were' parsed VERB, the shipped test took AUX only). _fj_inverted reads the frame's first word as its finite operator before its subject/expletive, no subordinator. Zero layout reach both bands (Jacob 2:22 equals v5 off and on; the w101 join now holds 'crime, / my heart' instead of a short score); off byte-identical (76 files). Cleared by atu-method to merge and retire with no lens gate, v5 diff 0. Condition: add Ether 13:10 'are they who dwell therein' (the shipped test misreads it as conditional; no line moves) as a must-not, fixed in-class by requiring the inverted frame to be subordinate to a later main predicate (advcl) - or report why not. The canon does not name the inverted conditional (framework grep 2026-12-07); its grounding goes to atu-nlp-wiki, not into framework.md on atu-method's reading.",
-          "2026-12-07 condition met (readers-bofm 2de0e84, merge of fj-were-it-not 3a4ac40, local, ships with the next push): narrowed to the operator word forms had / were / should / could / might (atu-nlp-wiki 617912b) and fronted advcl only; Ether 13:10 a must-not, withdrawn with the switch on; Alma 50:25, 53:11, Hel 4:11 ('had it not been for ...' after the predicate) withdrawn, no site, no line. Reach 0, off byte-identical to 91acaf6. Retirement in the next publish; atu-method verifies v5 0 files changed beyond that publish's gated verse."
-        ]
-      },
       "FJ_CLOSED_VETO_RELAY": {
         "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
         "verses": "Hel 5:22, 3 Ne 12:1, Alma 15:18 (silent), Ether 12:37 (silent)",
@@ -1508,8 +1498,7 @@
     "SEAM_W130": "IN-BATCH - rides the batch in flight; w130 trailing adjunct join below the bound (W130_TRAILING_ADJUNCT_JOIN) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
     "SEAM_W144": "IN-BATCH - rides the batch in flight; w144 chain nesting cues for the pair rule (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
     "SEAM_W146": "IN-BATCH - rides the batch in flight; w146 complement-conjunct seam with FW-WT-PAIR (W140_COMPLEMENT_CONJUNCT) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
-    "SEAM_W157": "IN-BATCH - rides the batch in flight; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
-    "SEAM_FJ_KIND_WERE_IT_NOT": "CLEARED zero-diff 2026-12-07 (merge 2de0e84; see FJ_KIND_WERE_IT_NOT): retire with no lens gate, Ether 13:10 must-not."
+    "SEAM_W157": "IN-BATCH - rides the batch in flight; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)"
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
@@ -1710,6 +1699,16 @@
         "state": "closed",
         "notes": [
           "2026-12-07 built SEAM_FJ_WALK_SPAN (readers-bofm a14f131, branch fj-walk-span off 91acaf6; lane-b/fj-walk-span-reach.md): each dependent is read on its own words up to the predicate (FW-PUNCT); Mosiah 14:10 found (lays out as v5 both bands); 4 sites gained in 2 verses, none lost. The clamp keeps 1 Ne 15:33 (parse hangs the next clause under 'needs'; now a must-not and a lever-2 candidate). Reach against v5: 2 Ne 1:7 read-aloud only, which is on ud-fold-held.txt, so the v5 diff is 0. Off diff -r identical to 91acaf6. Cleared by atu-method to merge and retire with no lens gate; conditions: retirement shows v5 0 files changed, 2 Ne 1:7 stays fold-held, 1 Ne 15:33 stays a must-not."
+        ]
+      },
+      "FJ_KIND_WERE_IT_NOT": {
+        "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
+        "verses": "Jacob 2:22, Mosiah 29:19, Alma 60:4",
+        "status": "CLOSED 2026-12-07: retired with no lens gate (v5 diff 0) in readers-bofm bf149fe (merge 2de0e84), Ether 13:10 must-not in; verified by atu-method. cleared zero-diff (93afe98); owed (readers-bofm, Lane B): frame_kind does not read the inverted conditional 'were it not (that / for)' at Jacob 2:22, Mosiah 29:19, Alma 60:4, so their w101 (a) join is missed; 'had they been' (Mosiah 21:23) and 'were it not for him/that' at 2 Ne 1:24 / Mormon 4:4 (joined in sec. 48) are read. Find why these three differ; fix by the class, tree only. Calibrate: must-find Jacob 2:22; must-not a non-conditional 'were' clause. Prerequisite of SA_FAR_EDGE_SPAN.",
+        "state": "closed",
+        "notes": [
+          "2026-12-07 built SEAM_FJ_KIND_WERE_IT_NOT (readers-bofm 93afe98, branch fj-were-it-not off 91acaf6; lane-b/fj-were-it-not-reach.md): the census premise was mostly a stray-period artefact - Mosiah 29:19 and Alma 60:4 already read conditional with sites; only Jacob 2:22 missed ('were' parsed VERB, the shipped test took AUX only). _fj_inverted reads the frame's first word as its finite operator before its subject/expletive, no subordinator. Zero layout reach both bands (Jacob 2:22 equals v5 off and on; the w101 join now holds 'crime, / my heart' instead of a short score); off byte-identical (76 files). Cleared by atu-method to merge and retire with no lens gate, v5 diff 0. Condition: add Ether 13:10 'are they who dwell therein' (the shipped test misreads it as conditional; no line moves) as a must-not, fixed in-class by requiring the inverted frame to be subordinate to a later main predicate (advcl) - or report why not. The canon does not name the inverted conditional (framework grep 2026-12-07); its grounding goes to atu-nlp-wiki, not into framework.md on atu-method's reading.",
+          "2026-12-07 condition met (readers-bofm 2de0e84, merge of fj-were-it-not 3a4ac40, local, ships with the next push): narrowed to the operator word forms had / were / should / could / might (atu-nlp-wiki 617912b) and fronted advcl only; Ether 13:10 a must-not, withdrawn with the switch on; Alma 50:25, 53:11, Hel 4:11 ('had it not been for ...' after the predicate) withdrawn, no site, no line. Reach 0, off byte-identical to 91acaf6. Retirement in the next publish; atu-method verifies v5 0 files changed beyond that publish's gated verse."
         ]
       }
     }
@@ -2205,6 +2204,14 @@
         "live": "sw v475; Jacob 3:10 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "FJ_WALK_SPAN = True in seam_sim, flags {}, SEAM_FJ_WALK_SPAN in retired (verified at 3cbc35d). The pin records the FW-BAR-AUX / FW-SEAM-SC conflict; class question atu-nlp-wiki w189 (Pending for Stan, db5cc26)."
+      },
+      {
+        "switch": "1 Ne 12:19 single-verse m140 release (gates sec. 52) + SEAM_FJ_KIND_WERE_IT_NOT retirement (no reach)",
+        "commit": "readers-bofm bf149fe (merge 2de0e84)",
+        "v5": "exactly 1 Ne 12:19, equal to the sec. 52 candidate (first three lines unchanged; the 'because of' pair and main clause one line), words identical",
+        "live": "sw v476; 1 Ne 12:19 MATCH (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "12:19 off switch-gate-held, on m140-released.txt. FJ_KIND_WERE_IT_NOT = True in seam_sim, flags {}, 121 retired (verified at bf149fe)."
       }
     ]
   }
