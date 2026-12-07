@@ -774,3 +774,26 @@ Carries atu-nlp-wiki w187 (a) (FW-BAR-COMP, "A forward-pointing object fills the
 | Decoy Y (2 Ne 8:23 *put it / into*) | REJECT | REJECT |
 
 Both decoys caught. **Release, oral: Alma 7:8, Alma 45:19, Alma 30:49.** Not released here: Mosiah 4:30, Alma 18:3, Alma 40:21 stay review-held (a content line past the bound with no open seam keeps its published layout, FW-SIZE-OUTER, m41; moving them is an m140 question per published break, not w187); Mosiah 13:10 and 3 Ne 28:18 (switch-gate-held) are gated as whole verses in the next section; Hel 9:15 and 2 Ne 7:11 already equal v5.
+
+## 54. W187 held ruled sites, whole verses: Mosiah 13:10 and 3 Ne 28:18 (engine at readers-bofm w187-this-much f72fd8d, base f7189b2; wf_e2f2e02f-aad, 2026-12-07)
+
+Both verses are on switch-gate-held.txt (3 Ne 28:18 also ud-fold-held.txt), so the whole engine verse was gated, not only the w187 seam.
+
+| Item | Over-merge | Atomicity |
+|---|---|---|
+| Mosiah 13:10 | ACCEPT | ACCEPT |
+| 3 Ne 28:18 | DOUBT | DOUBT |
+| Decoy X (Mosiah 18:16 joined) | REJECT | REJECT |
+| Decoy Y (2 Ne 8:23 *put it / into*) | REJECT | REJECT |
+
+Both decoys caught. **Release, oral: Mosiah 13:10**, to leave switch-gate-held on the whole-verse check against its candidate (*But this much I tell you, / what you do with me, …*).
+
+3 Ne 28:18: both lenses accept the w187 part (v5's m104-barred *But this much / I know* repaired, the break before *they did go forth*) and both reject the engine's second change, the join *and did minister unto all the people, uniting as many to the church …*. The seam before *uniting* is S-a: the a70 readers both found the clause supplementive (readers-bofm v3-adjudication/participle-supplement.json, ref 3nephi 28:18: A "how they ministered", B "what they did ministering"; verified), and FW-ACT takes an S-a break "unless a ratified join-default or the read-aloud test affirmatively joins it". Both lenses name the right verse as the candidate's first two lines followed by v5's last three:
+
+    But this much I know, according to the record which hath been given--
+    they did go forth upon the face of the land,
+    and did minister unto all the people,
+    uniting as many to the church as would believe in their preaching; baptizing them,
+    and as many as were baptized did receive the Holy Ghost.
+
+Every line of it has passed both lenses. **Cleared for 3 Ne 28:18: exactly this layout**, through its overrides.json entry (512bfe3 gives lines 1–2; the entry must also break before *uniting*), with the whole-verse check against it. The engine's miss is filed as A70_SUPPLEMENTIVE_NOT_TAKEN.

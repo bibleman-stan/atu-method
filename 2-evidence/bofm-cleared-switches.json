@@ -1405,7 +1405,9 @@
         "verses": "Mosiah 4:30, 13:10, Alma 7:8, 18:3, 40:21, 45:19, Hel 9:15, 3 Ne 28:18",
         "status": "owed (readers-bofm, Lane B): a forward-pointing object (this much / this before its verb) fills the slot; the content, with or without 'that', is in apposition and the break before it is an S-a seam taken by default (FW-BAR-COMP, w187 (a)). Split Mosiah 4:30, 13:10, Alma 7:8, 18:3, 40:21, 45:19; Hel 9:15 stays; 3 Ne 28:18: repair the barred 'But this much / I know' cut (m104) and open the break before 'they did go forth'. The shipped SLOT_REOPEN / SLOT_FILLED reopen and the speech-frame bar must stand aside for this class (Alma 7:8 is barred today); the Mosiah 4:30 must-not in the calibrations reverses (mark it as reversed by w187, not deleted silently). overrides.json: Alma 45:19 (551651c), Hel 9:15, 3 Ne 28:18 (a73b5fe). Must-not: Alma 7:9 (quotation frame), 3 Ne 15:16, Mosiah 27:27, Alma 34:36. Reach against v5; two-lens gate on every changed verse (it checks the build applies the ruling, not the ruling).",
         "state": "owed",
-        "notes": []
+        "notes": [
+          "2026-12-07 gates sec. 53 (wf_7ef47b38-5f0): Alma 7:8, 45:19, 30:49 released (30:49 by the ruling's wording). Sec. 54 (wf_e2f2e02f-aad): Mosiah 13:10 released (whole verse); 3 Ne 28:18 cleared for the hybrid layout (engine lines 1-2 + v5's break before 'uniting', the a70 verdict) via its overrides entry. Mosiah 4:30, Alma 18:3, Alma 40:21 stay review-held (FW-SIZE-OUTER; m140 per published break, not w187)."
+        ]
       },
       "W174_AMEN_JOIN": {
         "found": "2026-12-07 Stan's rulings w187 (a), w174 (a), w186 (a) (atu-nlp-wiki 340be20; Stan's words verified in session ae6672c8 at 15:13:11Z); framework.md carried by atu-method",
@@ -1440,6 +1442,13 @@
         "notes": [
           "2026-12-07 correction: the first text of this entry said m140 does not reach 12:19 (FW-WT-PAIR a weight). Wrong: m140's ruled question counted the published breaks 'barred only by the outer-bound closure' (the 565), and 12:19's cut is one. readers-bofm's pushback; gate sec. 52 (wf_6a2d0977-787) ACCEPT by both lenses, decoys caught; 1 Ne 12:19 released."
         ]
+      },
+      "A70_SUPPLEMENTIVE_NOT_TAKEN": {
+        "found": "2026-12-07 gates sec. 54 (wf_e2f2e02f-aad), both lenses",
+        "verses": "3 Ne 28:18 'and did minister unto all the people, / uniting as many to the church ...'",
+        "status": "owed (readers-bofm, Lane B): the engine joins a participle clause the a70 readers both found supplementive (v3-adjudication/participle-supplement.json), so the S-a break FW-SEAM-SA sends to them is not taken (FW-ACT: taken unless a ratified join-default or the read-aloud test joins it). At 3 Ne 28:18 the override input (512bfe3) has no break there; find whether the a70 verdict is not consumed or an input join outranks it, and measure the class over every supplementive verdict. Must-find 3 Ne 28:18; must-not an 'identifies' verdict in describe-identify.json.",
+        "state": "owed",
+        "notes": []
       }
     }
   },
