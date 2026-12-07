@@ -2020,6 +2020,14 @@
         "live": "sw v467; all 6 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "Of the 11 released by sec. 45: 3 Ne 15:23, 3 Ne 17:2, Alma 6:5, Alma 62:50 wait on the rule_17 validator fix (branch rule17-fix); Alma 13:14 held at v5 (outer review, not m140). The 13 gate holds are on switch-gate-held. Flag stays until the 4 ship."
+      },
+      {
+        "switch": "SEAM_SLOT_FILLED, last 4 gated verses (class COMPLEMENT_BAR_SLOT_FILLED; gate section 45)",
+        "commit": "readers-bofm e8269b2 (after validators e77577f, merge of ac0d91c; _note_ok sweep cfaddfa)",
+        "v5": "exactly 3 Ne 15:23, 3 Ne 17:2, Alma 6:5, Alma 62:50, each equal to the packet candidate, words identical; e77577f and cfaddfa change 0 v5 files",
+        "live": "sw v468; all 4 MATCH (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "rule_17 complement_integrity and rule_17_ud brought to FW-BAR-COMP's S-b sentence (flag a cognition verb only when no content clause of it is on its own line), calibrated, no re-baseline; extra clears Mosiah 26:26 and Alma 32:34 read and confirmed by atu-method. Sec. 45's 11 releases are all shipped except Alma 13:14 (held, outer review). Flag retirement owed."
       }
     ]
   }
