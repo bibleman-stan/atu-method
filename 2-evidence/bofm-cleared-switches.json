@@ -242,10 +242,10 @@
     "classes": {
       "PAIR_UNDER_SHARED_MODIFIER": {
         "found": "2026-12-04 read-ahead",
-        "verses": "1 Ne 3:20 'by the Spirit / and power of God' (Stan flagged); held from the l.45 increment: Alma 50:21 ('their wars / and their destructions.'), Alma 38:3 ('thy patience / and thy long-suffering'), 3 Ne 17:9 ('/ and with their dumb,' alone); 1 Ne 12:19 'and because of the pride of my seed, / and the temptations of the devil, I beheld ...' (found beside Stan's 12:19 flag, readers-bofm f9a8d221 15:33:52Z; no pin, override or hold)",
-        "status": "SEAM_PAIR_BAR built, off: measure, lenses",
+        "verses": "1 Ne 3:20 'by the Spirit / and power of God' (Stan flagged); held from the l.45 increment: Alma 50:21 ('their wars / and their destructions.'), Alma 38:3 ('thy patience / and thy long-suffering'), 3 Ne 17:9 ('/ and with their dumb,' alone)",
+        "status": "SEAM_PAIR_BAR shipped and retired (readers-bofm PAIR_BAR = True, edition-flags 'retired'; verified 2026-12-07). Owed: re-read the held verses above against the current engine and release or name their cause.",
         "notes": [
-          "2026-12-07 1 Ne 12:19: a pair under one 'because of' (each member within 6 words, FW-WT-PAIR) split, its second member carried onto the main clause's line. readers-bofm probes SEAM_PAIR_BAR on it first: if it joins, 12:19 is a must-find in that switch's gate; if not, a sub-class is filed. Stan's own question on that verse (the attribution 'according to the word of the angel' S-c break) went to atu-nlp-wiki as a class question; the published break stays under m41."
+          "2026-12-07 CORRECTION: 1 Ne 12:19 is not this class. atu-method filed it here from loop-health's stale 'cleared but not shipped' list (cleared_vs_shipped.py read only edition-flags 'flags', so every retired switch showed as unshipped; fixed and calibrated the same day). readers-bofm's probe: the current engine joins the pair; v5 keeps a pre-12-05 layout because 1 Ne 12:19 is on switch-gate-held.txt since 014152d. Moved to FRONTED_OBL_NO_SD."
         ]
       },
       "PASSIVE_AGENT_CUT": {
@@ -1448,6 +1448,13 @@
           "2026-12-07 scope edge (atu-method census, punctuation used only as a rough finder): about 25 verses publish the frame alone and a short command opening a longer quote on the next line (1 Ne 14:9 'he said unto me: / Look, and behold ...', 1 Ne 12:1, 17:7, Jacob 5:15, 5:19, 5:24, Alma 5:50, Hel 5:26, 3 Ne 20:36), while Alma 20:7 'said unto Ammon: Come,' keeps the command on the frame's line. The ruling does not reach them: no one- or two-word line stands there, so the floor is not engaged; which layout they take is an activation question, not this class. 1 Ne 14:9 stays W186's must-not.",
           "2026-12-07 atu-nlp-wiki (9cbd535): Chafe-1994's direct-speech transcriptions keep a short quote in its attribution's intonation unit (p.217 (25) 'I said look,'; p.218 (28) 'Bill Thornhill said no, / just check your injector'), so an IU reading favours w188 (a) (Claude's analysis, after the ruling)."
         ]
+      },
+      "FRONTED_OBL_NO_SD": {
+        "found": "2026-12-07 readers-bofm probe of 1 Ne 12:19 (beside Stan's flag, f9a8d221 15:33:52Z; bom-reader-private pair_1219_probe.py)",
+        "verses": "1 Ne 12:19 'and because of the pride of my seed, and the temptations of the devil, I beheld that ...'",
+        "status": "owed (readers-bofm, Lane B, after W174): a fronted obl in a conjoined clause (cc before it) gets no S-d seam before the subject, though FW-SEAM-SD licenses one 'after a fronted element: ... a fronted adverbial or clause' (12:19 parse: 'pride' obl of 'beheld', fronted, 'temptations' its conj, 'and' cc of 'beheld', 'I' nsubj). Find why seam_probe drops it (cc-first clause? the conj inside the obl's span?) and measure the class corpus-wide. NOT a layout fix for 12:19: the joined line is about 39 syllables, and past the bound a line splits 'only at a licensed, guarded seam where both parts predicate and close' (FW-SIZE-OUTER); the fronted phrase does not predicate, so the line stays long and goes to review with the published layout kept (m41). m140 does not reach it: the published pair split crosses FW-WT-PAIR, a weight [ours], not a bar. 12:19 stays on switch-gate-held.txt. Calibrate: must-find the S-d seam typed at 12:19 (and not taken past the bound); must-not a fronted object before its verb (m104, Mosiah 18:3) and a fronted relative or interrogative word.",
+        "state": "owed",
+        "notes": []
       }
     }
   },
@@ -1506,7 +1513,8 @@
     "SEAM_W130": "IN-BATCH - rides the batch in flight; w130 trailing adjunct join below the bound (W130_TRAILING_ADJUNCT_JOIN) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
     "SEAM_W144": "IN-BATCH - rides the batch in flight; w144 chain nesting cues for the pair rule (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
     "SEAM_W146": "IN-BATCH - rides the batch in flight; w146 complement-conjunct seam with FW-WT-PAIR (W140_COMPLEMENT_CONJUNCT) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
-    "SEAM_W157": "IN-BATCH - rides the batch in flight; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)"
+    "SEAM_W157": "IN-BATCH - rides the batch in flight; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
+    "SEAM_FJ_WALK_SPAN": "CLEARED zero-diff 2026-12-07 (a14f131; see FJ_WALK_SPAN): merge and retire with no lens gate, v5 0 files changed."
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."

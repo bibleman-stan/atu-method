@@ -34,7 +34,7 @@ def unshipped(cleared: dict, shipped: dict) -> list:
         have = shipped.get(name)
         if have is None:
             out.append((name, want, None, entry.get("cleared", "")))
-        elif str(have) != want:
+        elif have != RETIRED and str(have) != want:
             out.append((name, want, have, entry.get("cleared", "")))
     return out
 
@@ -123,17 +123,39 @@ def calibrate_train() -> None:
         "must-not: a queue at its cap"
 
 
+RETIRED = "retired"  # a retired switch is shipped: its flag became the engine's default constant (m147 (4))
+
+
+def merge_retired(flags: dict, retired: list) -> dict:
+    """Shipped set = live flags plus retired names. Before 2026-12-07 only `flags` was read, so once flags emptied
+    into `retired` every retired switch was reported 'cleared but not shipped' (SEAM_PAIR_BAR among them)."""
+    out = {n: RETIRED for n in retired}
+    out.update(flags)
+    return out
+
+
+def calibrate_retired() -> None:
+    cl = {"SEAM_ZZ_RET": {"value": "1"}, "SEAM_ZZ_LIVE": {"value": "1"}, "SEAM_ZZ_GONE": {"value": "1"}}
+    shipped = merge_retired({"SEAM_ZZ_LIVE": "1"}, ["SEAM_ZZ_RET"])
+    got = [r[0] for r in unshipped(cl, shipped)]
+    assert got == ["SEAM_ZZ_GONE"], f"must-find only the switch neither flagged nor retired, got {got}"
+    assert train_findings({}, {"SEAM_ZZ_RET": "0"}, shipped) == [], "must-not: a retired switch is not 'not retired'"
+
+
 def shipped_flags() -> dict:
     txt = subprocess.run(["git", "-C", str(BOFM), "show", f"HEAD:{FLAGS_PATH}"],
                          capture_output=True, text=True, encoding="utf-8", check=True).stdout
-    return json.loads(txt)["flags"]
+    d = json.loads(txt)
+    return merge_retired(d["flags"], d.get("retired", []))
 
 
 def check() -> list:
     """Rows for loop_health: (flag, message)."""
     cleared = json.loads(LEDGER.read_text(encoding="utf-8"))["switches"]
     calibrate(cleared)
+    calibrate_retired()
     gaps = unshipped(cleared, shipped_flags())
+    assert "SEAM_PAIR_BAR" not in [g[0] for g in gaps], "known-good: SEAM_PAIR_BAR is retired (readers-bofm PAIR_BAR = True)"
     waiting = json.loads(LEDGER.read_text(encoding="utf-8")).get("awaiting_atu_method_read", {}).get("verses", {})
     rows = [("WARN", f"BoFM verses held for atu-method's read: {', '.join(waiting)}")] if waiting else []
     owed = json.loads(LEDGER.read_text(encoding="utf-8")).get("defect_classes_owed", {}).get("classes", {})
@@ -162,6 +184,7 @@ def main() -> int:
     cleared = json.loads(LEDGER.read_text(encoding="utf-8"))["switches"]
     try:
         calibrate(cleared)
+        calibrate_retired()
     except AssertionError as e:
         print(f"CALIBRATION FAILED, refusing to report: {e}")
         return 2
