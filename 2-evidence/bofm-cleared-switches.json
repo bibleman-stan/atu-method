@@ -1386,22 +1386,14 @@
           "2026-12-07 Mosiah 21:23's dropped S-a break traced to a period hung inside the interposed clause (seam_probe far edge on span); SEAM_SA_DEFAULT_KEEP (443acfe) restores it, zero-diff alone; Mosiah 21:23 released on sec. 48/49 lens verdicts (gates sec. 51). Gaps filed: FJ_WALK_SPAN, FJ_KIND_WERE_IT_NOT, FJ_CLOSED_VETO_RELAY, SA_FAR_EDGE_SPAN."
         ]
       },
-      "FJ_WALK_SPAN": {
-        "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
-        "verses": "Mosiah 14:10",
-        "status": "cleared zero-diff (a14f131); owed (readers-bofm, Lane B): frame_join_site's walk over the governor's other dependents tests their parser span (span[x][0] < lo), so a stray mark hung on a dependent stops a frame join: Mosiah 14:10 (';' on 'prolong', a w106 temporal join missed). FJ_SPAN_EXTENT fixed the frame's own extent, not this walk. FW-PUNCT. Fix: read each dependent on its own words. Calibrate: must-find Mosiah 14:10 joins; must-not 2 Ne 9:16 (interposed for-clause) and Alma 6:3. Prerequisite of SA_FAR_EDGE_SPAN.",
-        "state": "owed",
-        "notes": [
-          "2026-12-07 built SEAM_FJ_WALK_SPAN (readers-bofm a14f131, branch fj-walk-span off 91acaf6; lane-b/fj-walk-span-reach.md): each dependent is read on its own words up to the predicate (FW-PUNCT); Mosiah 14:10 found (lays out as v5 both bands); 4 sites gained in 2 verses, none lost. The clamp keeps 1 Ne 15:33 (parse hangs the next clause under 'needs'; now a must-not and a lever-2 candidate). Reach against v5: 2 Ne 1:7 read-aloud only, which is on ud-fold-held.txt, so the v5 diff is 0. Off diff -r identical to 91acaf6. Cleared by atu-method to merge and retire with no lens gate; conditions: retirement shows v5 0 files changed, 2 Ne 1:7 stays fold-held, 1 Ne 15:33 stays a must-not."
-        ]
-      },
       "FJ_KIND_WERE_IT_NOT": {
         "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
         "verses": "Jacob 2:22, Mosiah 29:19, Alma 60:4",
         "status": "cleared zero-diff (93afe98); owed (readers-bofm, Lane B): frame_kind does not read the inverted conditional 'were it not (that / for)' at Jacob 2:22, Mosiah 29:19, Alma 60:4, so their w101 (a) join is missed; 'had they been' (Mosiah 21:23) and 'were it not for him/that' at 2 Ne 1:24 / Mormon 4:4 (joined in sec. 48) are read. Find why these three differ; fix by the class, tree only. Calibrate: must-find Jacob 2:22; must-not a non-conditional 'were' clause. Prerequisite of SA_FAR_EDGE_SPAN.",
         "state": "owed",
         "notes": [
-          "2026-12-07 built SEAM_FJ_KIND_WERE_IT_NOT (readers-bofm 93afe98, branch fj-were-it-not off 91acaf6; lane-b/fj-were-it-not-reach.md): the census premise was mostly a stray-period artefact - Mosiah 29:19 and Alma 60:4 already read conditional with sites; only Jacob 2:22 missed ('were' parsed VERB, the shipped test took AUX only). _fj_inverted reads the frame's first word as its finite operator before its subject/expletive, no subordinator. Zero layout reach both bands (Jacob 2:22 equals v5 off and on; the w101 join now holds 'crime, / my heart' instead of a short score); off byte-identical (76 files). Cleared by atu-method to merge and retire with no lens gate, v5 diff 0. Condition: add Ether 13:10 'are they who dwell therein' (the shipped test misreads it as conditional; no line moves) as a must-not, fixed in-class by requiring the inverted frame to be subordinate to a later main predicate (advcl) - or report why not. The canon does not name the inverted conditional (framework grep 2026-12-07); its grounding goes to atu-nlp-wiki, not into framework.md on atu-method's reading."
+          "2026-12-07 built SEAM_FJ_KIND_WERE_IT_NOT (readers-bofm 93afe98, branch fj-were-it-not off 91acaf6; lane-b/fj-were-it-not-reach.md): the census premise was mostly a stray-period artefact - Mosiah 29:19 and Alma 60:4 already read conditional with sites; only Jacob 2:22 missed ('were' parsed VERB, the shipped test took AUX only). _fj_inverted reads the frame's first word as its finite operator before its subject/expletive, no subordinator. Zero layout reach both bands (Jacob 2:22 equals v5 off and on; the w101 join now holds 'crime, / my heart' instead of a short score); off byte-identical (76 files). Cleared by atu-method to merge and retire with no lens gate, v5 diff 0. Condition: add Ether 13:10 'are they who dwell therein' (the shipped test misreads it as conditional; no line moves) as a must-not, fixed in-class by requiring the inverted frame to be subordinate to a later main predicate (advcl) - or report why not. The canon does not name the inverted conditional (framework grep 2026-12-07); its grounding goes to atu-nlp-wiki, not into framework.md on atu-method's reading.",
+          "2026-12-07 condition met (readers-bofm 2de0e84, merge of fj-were-it-not 3a4ac40, local, ships with the next push): narrowed to the operator word forms had / were / should / could / might (atu-nlp-wiki 617912b) and fronted advcl only; Ether 13:10 a must-not, withdrawn with the switch on; Alma 50:25, 53:11, Hel 4:11 ('had it not been for ...' after the predicate) withdrawn, no site, no line. Reach 0, off byte-identical to 91acaf6. Retirement in the next publish; atu-method verifies v5 0 files changed beyond that publish's gated verse."
         ]
       },
       "FJ_CLOSED_VETO_RELAY": {
@@ -1515,8 +1507,7 @@
     "SEAM_W130": "IN-BATCH - rides the batch in flight; w130 trailing adjunct join below the bound (W130_TRAILING_ADJUNCT_JOIN) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
     "SEAM_W144": "IN-BATCH - rides the batch in flight; w144 chain nesting cues for the pair rule (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
     "SEAM_W146": "IN-BATCH - rides the batch in flight; w146 complement-conjunct seam with FW-WT-PAIR (W140_COMPLEMENT_CONJUNCT) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
-    "SEAM_W157": "IN-BATCH - rides the batch in flight; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)",
-    "SEAM_FJ_WALK_SPAN": "CLEARED zero-diff 2026-12-07 (a14f131; see FJ_WALK_SPAN): merge and retire with no lens gate, v5 0 files changed."
+    "SEAM_W157": "IN-BATCH - rides the batch in flight; w157 (b) corrective not ... but (CORRECTIVE_NOT_BUT_GAP) (readers-bofm classification 2026-12-06, private reviews/switch-classification-2026-12-06.md)"
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
@@ -1708,6 +1699,15 @@
         "state": "owed",
         "notes": [
           "2026-12-07 gate section 50 (wf_fca69cae-ee5) on SEAM_FJ_RESUMPTIVE_OBJ (readers-bofm 96c04ac): release oral Mosiah 26:35, 3 Ne 9:14, 9:20, 9:22, 15:1, Mormon 9:25; hold Mormon 8:14 (its candidate also carries the shipped engine's 'them / to get gain' split, W135_BELOW_BOUND). Re-keyed fixtures: FJ_SPAN_EXTENT must-not Mosiah 26:35 -> Mosiah 1:6; guard rows 3 Ne 15:1, Mosiah 26:35 -> Mosiah 18:30, Mosiah 1:6. Out of scope, listed by readers-bofm: a fronted object after an if-frame (Mosiah 26:29 = w186's verse; 3 Ne 27:16 with 'behold' between) and wh-/whatsoever objects (Mosiah 18:10, Alma 30:34, 42:21, 18:21, 43:10); atu-method to decide after release."
+        ]
+      },
+      "FJ_WALK_SPAN": {
+        "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
+        "verses": "Mosiah 14:10",
+        "status": "CLOSED 2026-12-07: retired with no lens gate (v5 diff 0; 2 Ne 1:7 fold-held) in readers-bofm 3cbc35d (merge d0ef3b5), verified by atu-method. cleared zero-diff (a14f131); owed (readers-bofm, Lane B): frame_join_site's walk over the governor's other dependents tests their parser span (span[x][0] < lo), so a stray mark hung on a dependent stops a frame join: Mosiah 14:10 (';' on 'prolong', a w106 temporal join missed). FJ_SPAN_EXTENT fixed the frame's own extent, not this walk. FW-PUNCT. Fix: read each dependent on its own words. Calibrate: must-find Mosiah 14:10 joins; must-not 2 Ne 9:16 (interposed for-clause) and Alma 6:3. Prerequisite of SA_FAR_EDGE_SPAN.",
+        "state": "closed",
+        "notes": [
+          "2026-12-07 built SEAM_FJ_WALK_SPAN (readers-bofm a14f131, branch fj-walk-span off 91acaf6; lane-b/fj-walk-span-reach.md): each dependent is read on its own words up to the predicate (FW-PUNCT); Mosiah 14:10 found (lays out as v5 both bands); 4 sites gained in 2 verses, none lost. The clamp keeps 1 Ne 15:33 (parse hangs the next clause under 'needs'; now a must-not and a lever-2 candidate). Reach against v5: 2 Ne 1:7 read-aloud only, which is on ud-fold-held.txt, so the v5 diff is 0. Off diff -r identical to 91acaf6. Cleared by atu-method to merge and retire with no lens gate; conditions: retirement shows v5 0 files changed, 2 Ne 1:7 stays fold-held, 1 Ne 15:33 stays a must-not."
         ]
       }
     }
@@ -2195,6 +2195,14 @@
         "live": "sw v474; MATCH (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "Mosiah 21:23 off switch-gate-held and ud-fold-held. _NAMING_LINE_BAR defined once at 97bbdb0 (verified). Flag retired 91acaf6 (SA_DEFAULT_KEEP = True in seam_sim and seam_probe, flags {}, 119 retired, v5 0 files; verified by atu-method)."
+      },
+      {
+        "switch": "Jacob 3:10 pin (m150) + SEAM_FJ_WALK_SPAN retirement (class FJ_WALK_SPAN, no reach)",
+        "commit": "readers-bofm 3cbc35d (merge d0ef3b5)",
+        "v5": "exactly Jacob 3:10, equal to Stan's m150 lines ('and also, remember that ye may, / because of your filthiness, / bring your children unto destruction,'), words identical",
+        "live": "sw v475; Jacob 3:10 MATCH (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "FJ_WALK_SPAN = True in seam_sim, flags {}, SEAM_FJ_WALK_SPAN in retired (verified at 3cbc35d). The pin records the FW-BAR-AUX / FW-SEAM-SC conflict; class question atu-nlp-wiki w189 (Pending for Stan, db5cc26)."
       }
     ]
   }
