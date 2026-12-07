@@ -1340,6 +1340,11 @@
         "found": "2026-12-06 gate section 39 (W181, Hel 4:25)",
         "verses": "Hel 4:25 'exceedingly more numerous / than they', Hel 13:26 'ye are worse / than they', 3 Ne 9:13 'were more righteous / than they' (every v5 line opening with 'than')",
         "status": "owed: the engine bars FW-BAR-CORREL's comparative ... than (the default build makes the Hel 4:25 break); fix, reach report, then gate; Hel 4:25's W181 hold lifts and re-gates when it lands"
+      },
+      "ETH_PLURAL_SWAP": {
+        "found": "2026-12-06 Stan flag, 1 Ne 12:17 'the temptations of the devil, which blindeth' shown in Modern as 'blinds' (he reads plural 'blind'); readers-bofm census eth-plural-census.tsv (34 hits, 32 verses, about half parse misreads; misses 12:17 itself)",
+        "verses": "1 Ne 12:17 (blindeth, hardeneth, leadeth: one subject), Hel 15:7 (leadeth; 'faith and repentance bringeth'), Hel 5:11, Mosiah 12:20, Moroni 7:24, plus the adjudicated census",
+        "status": "owed: mode (c), per-verse antecedent judgment. Not a parse-driven rule. Wider candidate generation (calibrated on 1 Ne 12:17 and a singular decoy, 1 Ne 12:18 'gulf divideth'), two-lens adjudication of each antecedent, a per-occurrence swap override table (section 7.3 audit first), and the genuinely two-way cases go to Stan. 1 Ne 12:17 ships Stan's reading now. Grounding question relayed to atu-nlp-wiki."
       }
     }
   },
@@ -1839,6 +1844,13 @@
         "live": "sw v448; the 16 plus Jacob 1:18, Moroni 7:16, Ether 7:19 all MATCH",
         "date": "2026-12-06",
         "owed": "the flag ships via edition-flags.json flags; release train section 4 (Switch hygiene) retires it in the next release"
+      },
+      {
+        "switch": "Lines / Modern pills independent (Stan 2026-12-06, two offerings; display only, no gate)",
+        "commit": "readers-bofm 6fe9a71",
+        "v5": "no line or word change",
+        "live": "sw bomreader-v450; headless Chrome over CDP on live Alma 44:11: fresh browser opens Lines on / Modern off; all four combinations PASS and persist across reload; verse view shows punctuation",
+        "date": "2026-12-06"
       }
     ]
   }
