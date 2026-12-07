@@ -1393,9 +1393,11 @@
       "FJ_KIND_WERE_IT_NOT": {
         "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
         "verses": "Jacob 2:22, Mosiah 29:19, Alma 60:4",
-        "status": "owed (readers-bofm, Lane B): frame_kind does not read the inverted conditional 'were it not (that / for)' at Jacob 2:22, Mosiah 29:19, Alma 60:4, so their w101 (a) join is missed; 'had they been' (Mosiah 21:23) and 'were it not for him/that' at 2 Ne 1:24 / Mormon 4:4 (joined in sec. 48) are read. Find why these three differ; fix by the class, tree only. Calibrate: must-find Jacob 2:22; must-not a non-conditional 'were' clause. Prerequisite of SA_FAR_EDGE_SPAN.",
+        "status": "cleared zero-diff (93afe98); owed (readers-bofm, Lane B): frame_kind does not read the inverted conditional 'were it not (that / for)' at Jacob 2:22, Mosiah 29:19, Alma 60:4, so their w101 (a) join is missed; 'had they been' (Mosiah 21:23) and 'were it not for him/that' at 2 Ne 1:24 / Mormon 4:4 (joined in sec. 48) are read. Find why these three differ; fix by the class, tree only. Calibrate: must-find Jacob 2:22; must-not a non-conditional 'were' clause. Prerequisite of SA_FAR_EDGE_SPAN.",
         "state": "owed",
-        "notes": []
+        "notes": [
+          "2026-12-07 built SEAM_FJ_KIND_WERE_IT_NOT (readers-bofm 93afe98, branch fj-were-it-not off 91acaf6; lane-b/fj-were-it-not-reach.md): the census premise was mostly a stray-period artefact - Mosiah 29:19 and Alma 60:4 already read conditional with sites; only Jacob 2:22 missed ('were' parsed VERB, the shipped test took AUX only). _fj_inverted reads the frame's first word as its finite operator before its subject/expletive, no subordinator. Zero layout reach both bands (Jacob 2:22 equals v5 off and on; the w101 join now holds 'crime, / my heart' instead of a short score); off byte-identical (76 files). Cleared by atu-method to merge and retire with no lens gate, v5 diff 0. Condition: add Ether 13:10 'are they who dwell therein' (the shipped test misreads it as conditional; no line moves) as a must-not, fixed in-class by requiring the inverted frame to be subordinate to a later main predicate (advcl) - or report why not. The canon does not name the inverted conditional (framework grep 2026-12-07); its grounding goes to atu-nlp-wiki, not into framework.md on atu-method's reading."
+        ]
       },
       "FJ_CLOSED_VETO_RELAY": {
         "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
