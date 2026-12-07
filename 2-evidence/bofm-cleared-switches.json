@@ -1289,7 +1289,7 @@
       "CHECKER_FRAME_SPLIT_WHOLE_FRAME": {
         "found": "2026-12-06 atu-method read of readers-bofm checker-frame bcf5125 (Rules 6 / 28 learning w101 (a) / w100 (a) / w106 (f))",
         "verses": "Alma 20:26 (stacked frame, 43 syllables whole: review, not violation), 1 Ne 19:14 (interposed 'saith the prophet'), 3 Ne 23:6 (after-clause between two speech verbs); Alma 32:13 PARSE-KNOWN",
-        "status": "owed: FRAME-SPLIT-BELOW-BOUND must measure the whole frame + first main clause and treat interposed pieces as review; violation_diff 4b834eb cleared. Baseline lowering to Stan after the re-run. Hold-lift candidates (via hold-lift path, after A21_STACK): Ether 3:13, Hel 9:24, Mosiah 13:4, Jacob 5:37, Alma 1:9, Mormon 3:15, Hel 13:28, 2 Ne 2:26, Hel 13:20, 2 Ne 9:6 (because-frame only), 1 Ne 2:1 (INV_COP pin, m148 pin gate)"
+        "status": "cleared by atu-method 2026-12-06 (checker-frame 7d63eea; set-diff lane-b/checker-frame-setdiff.md): the whole frame plus its main clause is measured via within_bound; past 35 syllables or an interposed piece goes to FRAME-REVIEW-EXEMPT; calibrations pass. The disappeared needs-break-after records are fronted because-frames joined on lines of about 13-27 syllables (the 'combined~N words' in each record is the old whole-matrix measure). Remaining FRAME-SPLIT: 1 Ne 2:1, 2 Ne 2:26, Jacob 5:37, Mosiah 13:4, Alma 1:9, Alma 32:38, Hel 13:28, Mormon 3:15, Ether 3:13, Hel 9:24, 2 Ne 9:6, Alma 32:13 [PARSE-KNOWN], all held. Moved to review: Hel 13:20 (whole frame 50), 2 Ne 6:11 (parenthetical). Next: readers-bofm merges it and asks Stan to lower the baselines rule_06_ud 57->35, rule_28_speech_act 10->1, rule_28_ud 15->3. Hold-lift candidates go through the hold-lift path. Cosmetic: Hel 13:20's review record prints twice."
       },
       "NOUN_APPOS_REVIEW_SUBCLASSES": {
         "found": "2026-12-06 readers-bofm diagnosis of the 11 FRAME_JOIN verses held by NOUN_APPOS_REVIEW (review-held-11.md)",
@@ -1500,7 +1500,6 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "11 FRAME_JOIN class pins at gated on-build (NOUN_APPOS_REVIEW noun sites held) -> readers-bofm pins-only release",
       "SEAM_REASON_JD_INNER (04694fe) -> v5-unchanged release, Jacob 1:18 + Moroni 7:16 in switch-gate-held (gate section 36)"
     ],
     "landed": [
@@ -1768,6 +1767,13 @@
         "commit": "readers-bofm 2111126 (merge 015d02e)",
         "v5": "exactly Moroni 8:4 (one line split before 'for it grieveth me', 21 + 16); atu-method diff 120e969..2111126: only 15-moroni v5 + books/moroni.html + sw.js",
         "live": "sw v444 - Moroni 8:4 MATCH; held 2 Ne 25:8, Alma 32:6, Moroni 7:37 MATCH published",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "11 FRAME_JOIN v2 class pins (NOUN_APPOS_REVIEW noun sites held)",
+        "commit": "readers-bofm 01e8bd9",
+        "v5": "exactly the 11 (1 Ne 10:10, 17:41, 2 Ne 26:30, Alma 18:5, 19:33, 57:24, 3 Ne 15:2, 18:5, 18:39, Ether 1:4, 3:22), words equal; atu-method verse diff 01e8bd9^1..01e8bd9; 3 Ne 18:39 and Ether 3:22 checked line-for-line against their frame-join-v2 packet on-build",
+        "live": "sw v445 - all 11 MATCH",
         "date": "2026-12-06"
       }
     ]
