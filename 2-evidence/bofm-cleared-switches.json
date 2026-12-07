@@ -1922,6 +1922,12 @@
         "live": "sw v458; the 2 released plus the 5 held all MATCH",
         "date": "2026-12-06",
         "owed": "flag retirement (section 4); THAN_END_SIDE_EFFECTS; Hel 13:26 / Jacob 3:8 may lift: section 40 ACCEPTed their WHOLE verse (v5 vs the full switch-on build), so lift where the current main build equals the gated lines exactly"
+      },
+      {
+        "switch": "HOLD_LIFT Jacob 3:8 (SEAM_COMPARATIVE_THAN)",
+        "commit": "readers-bofm b55d6ff",
+        "v5": "exactly Jacob 3:8, the two lines gated in atu-method gates sec. 40; sw v459; livecheck MATCH (atu-method, 2026-12-06)",
+        "notes": "Hel 13:26 stays held by the engine's review list (second line past the bound); atu-method released it under m140 (sec. 40 ACCEPT x2, FW-BAR-CORREL cut, no open seam); awaiting readers-bofm's republish."
       }
     ]
   }
