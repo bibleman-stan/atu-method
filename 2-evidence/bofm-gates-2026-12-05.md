@@ -564,3 +564,11 @@ Thirty-six agents ran in four workflows, one agent per lens for each of the 18 p
 - **The wiki question raised:** does w101 (a)'s family reach causal *as* (the twin of *since*, which is unruled) and similarity *as … so* (not proportional)? Until it rules, both stay out of the switch.
 - **m148 pin-adjacent: 1 Ne 11:7, ACCEPT from both lenses (wf_b335135c-798; decoys rejected).** Amend the pin's lines [3]–[4] (as published, not Stan's) to the engine's *and after ye have witnessed him ye shall bear record that it is the Son of God.* (20 syllables; w106 (f)). Stan's lines [0]–[1] and line [2] are unchanged. 1 Ne 8:7 reproduces its pin. 1 Ne 10:3 goes to review under the switch, and its pin keeps it.
 - **Decision:** release the 621 under SEAM_FRAME_JOIN with the 38 held in switch-gate-held, plus the 1 Ne 11:7 pin amendment, as one train release. The held verses' engine classes are owed in Lane B.
+
+## 35. SEAM_REASON_JD: the one published-changing oral verse (reason-jd a59e231; wf_a7ff42f0-4f4, 2026-12-06)
+
+Both lenses rejected decoys X and Y.
+
+- **Moroni 8:4, ACCEPT from both lenses. Release.** The 37-syllable published line splits before *for it grieveth me that …* (21 + 16). In this reason clause the *that*-clause is the extraposed subject of *grieveth*, not a complement of *speak*. m119 (a): "Finite trailing reason clauses (*for*, *because*): a21's join is lifted." If the *for* instead opens a new sentence, a22 has it stand anyway.
+- Held verses with no published effect: 2 Ne 25:8, Alma 32:6 (both back to v5), and Moroni 7:37 (adds *Nay; / for it is by faith*, not in v5). They stay on their holds.
+- **A21_INNER_SEAM is an engine class, not an open canon question.** readers-bofm's census found the engine putting a21's reason join (−2) at 80 seam scorings inside a reason clause (2 Ne 25:25 *For for this end / was the law given*). FW-REASON: "BoFM: a21–a23's join is lifted by m119 (a), so the break is taken by default like any clause seam". A lifted join has no force at any seam of a reason clause, so the −2 there is a fallback the canon does not allow. Each such seam scores as its own type (an S-d fronted adverbial is taken "only on size or another motivation", w54). A finite purpose clause keeps a21's join (m119 (a)). Fix, reach report, then gate.
