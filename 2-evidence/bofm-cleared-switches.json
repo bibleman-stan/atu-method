@@ -1013,7 +1013,8 @@
         "verses": "1 Ne 18:18, Mosiah 1:18, Alma 31:26, Alma 51:5, Alma 51:17 (held at v5); Alma 10:14 split lenses (held)",
         "status": "owed: Lane B (m147): SEAM_W135 opens the seam before a trailing purpose infinitive below the 35-syllable bound; w135 (c) opens it only past the bound, and w135 (a) is a heavier keep weight toward the join. Alma 31:26 also adds an unlisted break before 'and cried, saying'. Must-find: the five keep published lines; must-not: Alma 17:8, 17:12, 30:19, 43:47, 3 Ne 1:22, 6:26.",
         "notes": [
-          "2026-12-07 gate section 50: Mormon 8:14 'For he truly saith that no one shall have them / to get gain;' (14 syllables) - the shipped engine splits a same-subject purpose infinitive below the bound, with FJ_RESUMPTIVE_OBJ off too; both lenses reject it (w135 (a) keep; w135 (c) only past the bound). readers-bofm to confirm the source is W135's seam; add Mormon 8:14 as a must-find (keeps v5's line)."
+          "2026-12-07 gate section 50: Mormon 8:14 'For he truly saith that no one shall have them / to get gain;' (14 syllables) - the shipped engine splits a same-subject purpose infinitive below the bound, with FJ_RESUMPTIVE_OBJ off too; both lenses reject it (w135 (a) keep; w135 (c) only past the bound). readers-bofm to confirm the source is W135's seam; add Mormon 8:14 as a must-find (keeps v5's line).",
+          "2026-12-07 Stan flags Mosiah 2:9 (readers-bofm f9a8d221 18:13Z, verified: 'explain this break choice: \"for I have not commanded you to come up hither / to trifle with the words which I shall speak,\" it feels like it should be together'). atu-method's default #8 walkthrough: the line is inside the canon - w135 (a) same-subject purpose infinitive keep below the bound (about 23 syllables), and the break also falls inside the negation's scope (a21; A21_NEG_SCOPE), since 'not' denies the purpose ('but that you should hearken' corrects it), so 'I have not commanded you to come up hither' alone says the opposite; 2:10 keeps the same frame whole. Pinned to Stan's line under release-train sec. 2 (ledger note, no Decision-Log row); '/ but that you should hearken unto me,' and the rest as published (m148). Must-find: Mosiah 2:9 joined at 'hither to trifle', '/ but that' kept, beside Mormon 8:14. The shipped engine gives the same break in both bands (readers-bofm probe), so the pin is not only a stale hold."
         ]
       },
       "W135_NOT_PURPOSE": {
@@ -1326,7 +1327,10 @@
       "A21_NEG_SCOPE": {
         "found": "2026-12-06 gate section 37 (SEAM_A21_STACK, Q2)",
         "verses": "Ether 1:34 ('will not confound us, / that we may not understand'), Alma 33:21 ('would not cast about your eyes, / that ye might perish')",
-        "status": "owed: a21 'Never split inside the scope of a negation' is not built; both lenses read the scope as the negated predicate's subtree. Bar any a21 release there; must-not the two verses; build with the A21_STACK re-cut."
+        "status": "owed: a21 'Never split inside the scope of a negation' is not built; both lenses read the scope as the negated predicate's subtree. Bar any a21 release there; must-not the two verses; build with the A21_STACK re-cut.",
+        "notes": [
+          "2026-12-07 Mosiah 2:9 ('have not commanded you to come up hither / to trifle', the purpose inside the negated predicate's subtree; Stan's pin): a must-not for any split, with Ether 1:34 and Alma 33:21."
+        ]
       },
       "W179_VERB_CLASSES": {
         "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
