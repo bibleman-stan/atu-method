@@ -1335,6 +1335,11 @@
         "found": "2026-12-06 gate section 38",
         "verses": "3 Ne 5:5 (yea restatement), Alma 14:29 (describing participle), Alma 41:11 (parenthetical with its own comment clause), Alma 46:18 (relative on 'we'), Hel 11:21 (both ... and apposition), Jacob 3:13 (describing relative on a noun inside the subject)",
         "status": "owed: widen SEAM_SUBJECT_BAR_ALL's aside test to these kinds; reach report then gate; the six section-38 holds lift when it lands"
+      },
+      "COMPARATIVE_THAN_SPLIT": {
+        "found": "2026-12-06 gate section 39 (W181, Hel 4:25)",
+        "verses": "Hel 4:25 'exceedingly more numerous / than they', Hel 13:26 'ye are worse / than they', 3 Ne 9:13 'were more righteous / than they' (every v5 line opening with 'than')",
+        "status": "owed: the engine bars FW-BAR-CORREL's comparative ... than (the default build makes the Hel 4:25 break); fix, reach report, then gate; Hel 4:25's W181 hold lifts and re-gates when it lands"
       }
     }
   },
@@ -1529,7 +1534,9 @@
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [],
+    "in_flight": [
+      "SEAM_W181 (dea98bb; re-check at the merge target after SUBJECT_BAR_ALL) -> 28 released, Hel 4:25 held (gate section 39)"
+    ],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
