@@ -1401,16 +1401,6 @@
         "state": "owed",
         "notes": []
       },
-      "W174_AMEN_JOIN": {
-        "found": "2026-12-07 Stan's rulings w187 (a), w174 (a), w186 (a) (atu-nlp-wiki 340be20; Stan's words verified in session ae6672c8 at 15:13:11Z); framework.md carried by atu-method",
-        "verses": "42 closing Amens; 1 Ne 9:6, 1 Ne 14:30, Moroni 4:3",
-        "status": "owed (readers-bofm, Lane B): a closing Amen joins the sentence before it (FW-RBAR-LONE, w174 (a); FW-GUARD). All 42 published closing Amens, each now alone; 1 Ne 9:6, 1 Ne 14:30 (break in overrides.json), Moroni 4:3. First probe why the engine breaks before it (an input sentence break? a bar missing from the lone-word list?); prefer an existing bar (FW-RBAR-LONE's closed per-corpus list) over a new join pass; a new mechanism goes through the audit gate first (default #6). Must-not: an Amen that is not closing (if any). Reach against v5; two-lens gate.",
-        "state": "owed",
-        "notes": [
-          "2026-12-07 m151: Design A (post-layout attach at simulate()'s exit, token-keyed; same attach in publish after holds). bd6ff4b (join before layout) never publishes: 6 verses lose breaks and Moroni 5:2 would ship as one line via m140-released.txt. 25d2f39 not merged. Calibration per the tactical audit; no two-lens gate (ruled by name, nothing else moves asserted). Expected v5 diff: exactly the 42 closing Amens joined.",
-          "2026-12-07 landed fb1c458 (sw v478; 42 joins, 0 other; live MATCH). Closes when retirement is verified with the 42 kept."
-        ]
-      },
       "SHORT_QUOTE_FRAME_JOIN": {
         "found": "2026-12-07 Stan's flag in readers-bofm f9a8d221 15:22:05Z (\"\\\"And the angel said unto me: Look\\\" you're not consistent about look being on its own line or not\"); census bom-reader-private/reviews/short-quote-after-frame-2026-12-07/ (12 alone, 19 joined)",
         "verses": "1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 (join); to read one by one: 1 Ne 21:9 (x2), Jacob 5:23, Alma 5:33, Alma 20:4, Ether 12:26",
@@ -1420,7 +1410,8 @@
           "2026-12-07 scope edge (atu-method census, punctuation used only as a rough finder): about 25 verses publish the frame alone and a short command opening a longer quote on the next line (1 Ne 14:9 'he said unto me: / Look, and behold ...', 1 Ne 12:1, 17:7, Jacob 5:15, 5:19, 5:24, Alma 5:50, Hel 5:26, 3 Ne 20:36), while Alma 20:7 'said unto Ammon: Come,' keeps the command on the frame's line. The ruling does not reach them: no one- or two-word line stands there, so the floor is not engaged; which layout they take is an activation question, not this class. 1 Ne 14:9 stays W186's must-not.",
           "2026-12-07 atu-nlp-wiki (9cbd535): Chafe-1994's direct-speech transcriptions keep a short quote in its attribution's intonation unit (p.217 (25) 'I said look,'; p.218 (28) 'Bill Thornhill said no, / just check your injector'), so an IU reading favours w188 (a) (Claude's analysis, after the ruling).",
           "2026-12-07 correction (atu-nlp-wiki 0a9f83c): the Chafe gloss above overreached. His ex. (24) keeps a long quote in the frame's unit too ('I said well hell you'd be done with it now,', p.217), and (28) begins its quote there; he groups by function, not length. His data support w188's join for a one-word quote but set no length past which a quote takes its own unit. The ruling is unaffected.",
-          "2026-12-07 gates sec. 55 (wf_6cf72857-829): 1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 ACCEPT by both lenses - release; 3 Ne 12:22 ACCEPT / DOUBT (subject cut, m105) - held at v5, class SUBJECT_BAR_FREE_RELATIVE. Decoys caught. Merge: union the three wiring conflicts with main (58a3729), re-run the off byte check on the merged base."
+          "2026-12-07 gates sec. 55 (wf_6cf72857-829): 1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 ACCEPT by both lenses - release; 3 Ne 12:22 ACCEPT / DOUBT (subject cut, m105) - held at v5, class SUBJECT_BAR_FREE_RELATIVE. Decoys caught. Merge: union the three wiring conflicts with main (58a3729), re-run the off byte check on the merged base.",
+          "2026-12-07 landed 4b11c06 (sw v479): the six 1 Ne joins live MATCH; 3 Ne 12:22 held (SUBJECT_BAR_FREE_RELATIVE). Flag retirement owed; 1 Ne 21:9 waits on PARSE_QUOTE_SENTENCE_SPLIT."
         ]
       },
       "FRONTED_OBL_NO_SD": {
@@ -1752,6 +1743,17 @@
         "notes": [
           "2026-12-07 built (readers-bofm branch w186-floor 5cff75e + fc77671, base 3cbc35d; lane-b/w186-floor-reach.md). atu-method ruling on Alma 7:15 ('Yea, I say unto you / come and fear not,'): w186 (a) does not reach it; v5 stays. The command's coordinated clause must be one that can stand as a line: Mosiah 27:16's 'and remember the captivity of thy fathers ...' carries its own object, so 'Go' is a one-word command (the ruled site), while 7:15's 'and fear not' is a bare coordinated verb, 'a tail and not a line' (FW-TEST-FWD), so the command is 'come and fear not', four words, and 'Not reached: ... a command of three words or more' (FW-PERFORMATIVE). Alma 7:15 becomes a must-not; the switch then has no live layout change of its own (26:29, 26:32 correct-by-ruling; 27:16 by its override, ud-fold-held).",
           "2026-12-07: merged 58a3729 (zero reach, no lens gate; Alma 7:15 must-not by FW-TEST-FWD's bare conjunct) and retired 8f280c5 (W186_FLOOR = True; flags {}; name in retired; v5 0 files changed since bda5d35), verified by atu-method. Still owed elsewhere: Mosiah 27:16 ships through its override when its ud-fold hold lifts - whole-verse gate then."
+        ]
+      },
+      "W174_AMEN_JOIN": {
+        "found": "2026-12-07 Stan's rulings w187 (a), w174 (a), w186 (a) (atu-nlp-wiki 340be20; Stan's words verified in session ae6672c8 at 15:13:11Z); framework.md carried by atu-method",
+        "verses": "42 closing Amens; 1 Ne 9:6, 1 Ne 14:30, Moroni 4:3",
+        "status": "closed: shipped fb1c458, retired 4b11c06",
+        "state": "owed",
+        "notes": [
+          "2026-12-07 m151: Design A (post-layout attach at simulate()'s exit, token-keyed; same attach in publish after holds). bd6ff4b (join before layout) never publishes: 6 verses lose breaks and Moroni 5:2 would ship as one line via m140-released.txt. 25d2f39 not merged. Calibration per the tactical audit; no two-lens gate (ruled by name, nothing else moves asserted). Expected v5 diff: exactly the 42 closing Amens joined.",
+          "2026-12-07 landed fb1c458 (sw v478; 42 joins, 0 other; live MATCH). Closes when retirement is verified with the 42 kept.",
+          "2026-12-07 retired 4b11c06 (W174_AMEN = True; name in retired), verified: v5 kept all 42 joins, 0 lone Amen lines; live MATCH sw v479."
         ]
       }
     }
@@ -2271,6 +2273,14 @@
         "live": "sw v478; 1 Ne 9:6, 14:30, 2 Ne 31:21, 33:15, Jacob 6:13, Mosiah 5:15, Alma 7:27 (held), 13:9, 42:31, 3 Ne 11:25, Moroni 5:2, 10:34 MATCH (atu-method livecheck); Jacob 6:13 keeps 'Finally, I bid you farewell,'; Moroni 5:2 not one line",
         "date": "2026-12-07",
         "notes": "Retirement trap found by readers-bofm before it fired: publish_edition's attach read only flags; fixed so the attach step also reads retired. Release-train sec. 4 now requires the check. Retirement rides the next publish with SHORT_QUOTE; that v5 diff must be exactly the six 1 Ne joins (13 extra verses would mean the attach stopped)."
+      },
+      {
+        "switch": "SEAM_SHORT_QUOTE_FRAME_JOIN (class SHORT_QUOTE_FRAME_JOIN; w188 (a); gates sec. 55) + SEAM_W174_AMEN_JOIN retired",
+        "commit": "readers-bofm 4b11c06 (merge c3764ef of short-quote 669e462)",
+        "v5": "exactly 1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18, each 'saying: / Look!' joined and every other line v5's (atu-method check: 6 joins, 0 other); 42 Amen joins kept (0 lone Amen lines); 3 Ne 12:22 = v5 (switch-gate-held)",
+        "live": "sw v479; the six, 1 Ne 9:6 and 3 Ne 12:22 MATCH (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "W174 retired here (W174_AMEN = True; publish attach also reads retired). The publish attach did not fire (0 verses): hold_drift restores held verses from v5, which already carries the joins; the retired-read fix is correct by reading but unexercised. SHORT_QUOTE retirement owed."
       }
     ]
   }
