@@ -760,3 +760,17 @@ Found beside Stan's 1 Ne 12:19 flag (readers-bofm f9a8d221 15:33:52Z, on the *ac
 | Decoy Y (2 Ne 8:23 *put it / into*) | REJECT | REJECT |
 
 Both decoys caught. **Release, oral: 1 Ne 12:19**, to leave switch-gate-held on the whole-verse check against this candidate. The line stays a gold-pilot calibration item (m140).
+
+## 53. SEAM_W187_THIS_MUCH_SPLIT (W187_THIS_MUCH_SPLIT): the 3 published-changing oral verses on no hold list (readers-bofm branch w187-this-much f72fd8d + overrides 512bfe3, base f7189b2; wf_7ef47b38-5f0, 2026-12-07)
+
+Carries atu-nlp-wiki w187 (a) (FW-BAR-COMP, "A forward-pointing object fills the slot"). Alma 30:49 is reached by the ruling's wording, not its site list: *This will I give unto thee for a sign, / that thou shalt be struck dumb*, *this* the fronted object of *give* with the content in apposition; both lenses read the wording as covering it (the ruling names no verb class; its ground is apposition to a demonstrative). Packet: the private lane-b gate packet for this switch (words identical).
+
+| Item | Over-merge | Atomicity |
+|---|---|---|
+| Alma 7:8 | ACCEPT | ACCEPT |
+| Alma 45:19 | ACCEPT | ACCEPT |
+| Alma 30:49 | ACCEPT | ACCEPT |
+| Decoy X (Mosiah 18:16 joined) | REJECT | REJECT |
+| Decoy Y (2 Ne 8:23 *put it / into*) | REJECT | REJECT |
+
+Both decoys caught. **Release, oral: Alma 7:8, Alma 45:19, Alma 30:49.** Not released here: Mosiah 4:30, Alma 18:3, Alma 40:21 stay review-held (a content line past the bound with no open seam keeps its published layout, FW-SIZE-OUTER, m41; moving them is an m140 question per published break, not w187); Mosiah 13:10 and 3 Ne 28:18 (switch-gate-held) are gated as whole verses in the next section; Hel 9:15 and 2 Ne 7:11 already equal v5.
