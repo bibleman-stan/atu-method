@@ -199,6 +199,15 @@
     "m147": {
       "status": "owed",
       "tracker": "readers-bofm runs the train from 4-process/bofm-release-train.md: splits the in-flight batch into single releases, retires the 68 shipped flags, measures per-book rebuilds; atu-method writes Lane B specs; review 2026-12-13"
+    },
+    "m148": {
+      "status": "done",
+      "tracker": "4-process/bofm-release-train.md §2",
+      "evidence": "applied to Stan's 1 Ne 10:17, 11:7, Moroni 10:8 pins (readers-bofm dab5fa7; Moroni 10:8 live MATCH sw v446, atu-method 2026-12-06)"
+    },
+    "m149": {
+      "status": "owed",
+      "tracker": "readers-bofm builds the v6-stan sync after its §7.3 audit; atu-method verifies the first sync's pins and reports the edit rate; review 2026-12-13"
     }
   }
 }
