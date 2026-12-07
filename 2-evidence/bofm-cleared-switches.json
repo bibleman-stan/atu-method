@@ -1372,7 +1372,7 @@
       "SPEECHFRAME_PURPOSE_EXEMPT": {
         "found": "2026-12-07 readers-bofm slot-filled probe (68cf392; lane-b/slot-filled-reach.md sec. 8)",
         "verses": "Hel 9:16 #3 (overrides-bar triage row; published break barred by the engine)",
-        "status": "gated (sec. 47): 7 released, 2 held. owed (readers-bofm, Lane B): the speech-frame bar's line trigger lacks the PURPOSE_EXEMPT its advcl branch has, so a purpose that-clause after a speech frame with a pronoun object ('declare it unto us, / that he might ...', is_purpose_that True) is read as the frame's content and barred. A purpose clause is not what is said. Fix: apply the same purpose exemption at the line trigger. Calibrate in the script (must-find Hel 9:16 licensed; must-not a content that-clause after a speech frame, e.g. 'this much I can tell you, / that' Mosiah 4:30 stays barred); reach report; two-lens gate on every changed verse.",
+        "status": "LANDED 7c0b219 (v470): 7 released per gates sec. 47, v5 diff + live MATCH by atu-method; 2 held. Flag retirement owed, then close. gated (sec. 47): 7 released, 2 held. owed (readers-bofm, Lane B): the speech-frame bar's line trigger lacks the PURPOSE_EXEMPT its advcl branch has, so a purpose that-clause after a speech frame with a pronoun object ('declare it unto us, / that he might ...', is_purpose_that True) is read as the frame's content and barred. A purpose clause is not what is said. Fix: apply the same purpose exemption at the line trigger. Calibrate in the script (must-find Hel 9:16 licensed; must-not a content that-clause after a speech frame, e.g. 'this much I can tell you, / that' Mosiah 4:30 stays barred); reach report; two-lens gate on every changed verse.",
         "state": "owed",
         "notes": [
           "2026-12-07 gate section 47 (wf_ea80c687-22b) on SEAM_SPEECHFRAME_PURPOSE (b826279): release oral 2 Ne 6:4, 2 Ne 9:3, Mosiah 2:15, 11:28, 20:19, Alma 30:34, 3 Ne 5:13 (each past m122's 17-word calibration point); hold Mosiah 3:4 (a32 that-series; nested purpose pair under a21) and 3 Ne 21:2 (break inside a fronted when-frame). Hel 9:16 licensed, layout unchanged."
@@ -2040,6 +2040,14 @@
         "live": "sw v469; all 19 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "Held: Mosiah 26:29 (atu-nlp-wiki w186, precedence vs floor, in audit), Alma 24:13, 26:36, 3 Ne 14:1 (re-lays outside the switch's seam), Alma 37:45, 3 Ne 13:25 (already held). Owed: the w186 probe at Mosiah 26:32 / 27:16 (does the precedence fire at 26:32?); the re-lay question for the four; Mosiah 4:24 under SPEECHFRAME_PARATAXIS_REACH. Flag retired 1c6bcea (W115A = True constant, flags {}, 111 retired, v5 0 files changed; verified by atu-method 2026-12-07)."
+      },
+      {
+        "switch": "SEAM_SPEECHFRAME_PURPOSE (class SPEECHFRAME_PURPOSE_EXEMPT; gate section 47)",
+        "commit": "readers-bofm 7c0b219 (merge ec84c4d of b826279)",
+        "v5": "exactly the 7 of gates sec. 47 (2 Ne 6:4, 2 Ne 9:3, Mosiah 2:15, 11:28, 20:19, Alma 30:34, 3 Ne 5:13), each equal to the packet candidate, words identical",
+        "live": "sw v470; all 7 MATCH (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "Held: Mosiah 3:4 (a32 that-series; added to switch-gate) and 3 Ne 21:2 (break inside a when-frame; already held). Hel 9:16's override break is now licensed, layout unchanged. Flag retirement owed, then close the class."
       }
     ]
   }
