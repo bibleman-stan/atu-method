@@ -1878,6 +1878,14 @@
         "v5": "byte-identical (0 v5 / books files changed); the commit only removes the five lines from ud-fold-held.txt",
         "live": "no published change",
         "date": "2026-12-06"
+      },
+      {
+        "switch": "w185 Modern plurals: 18 plain plurals (step 1) + 7 two-way sites (step 2); eth-plural.json now 24 verses / 28 occurrences, phrase-aware (hath beheld -> have seen, doth bind -> bind)",
+        "commit": "readers-bofm 4e41b03 (v455) + 4ad95d6 (v456)",
+        "v5": "no line or word change",
+        "live": "sw v456; every live swap span diffed against 4e41b03^1: exactly 50 changed (the 25 ruled occurrences x 2 views), span counts and originals identical in every book",
+        "date": "2026-12-06",
+        "owed": "Stan's calls on Ether 13:12, Alma 42:26, 1 Ne 20:5 second hath, Mosiah 3:25, 1 Ne 20:16"
       }
     ]
   }
