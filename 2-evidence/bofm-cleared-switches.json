@@ -1544,9 +1544,7 @@
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [
-      "SEAM_COMPARATIVE_THAN (Lane B feec921; merge at current main) -> release 1 Ne 17:34, Hel 4:25 (+ Hel 13:26, Jacob 3:8 if their holds lift); hold 3 Ne 11:40, 3 Ne 9:13, 3 Ne 7:18 (gate section 40)"
-    ],
+    "in_flight": [],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
@@ -1893,6 +1891,14 @@
         "live": "sw v456; every live swap span diffed against 4e41b03^1: exactly 50 changed (the 25 ruled occurrences x 2 views), span counts and originals identical in every book",
         "date": "2026-12-06",
         "owed": "Stan's calls on Ether 13:12, Alma 42:26, 1 Ne 20:5 second hath, Mosiah 3:25, 1 Ne 20:16"
+      },
+      {
+        "switch": "SEAM_COMPARATIVE_THAN (class COMPARATIVE_THAN_SPLIT; gate section 40)",
+        "commit": "readers-bofm fe687d7 (merge of Lane B feec921)",
+        "v5": "exactly 1 Ne 17:34 and Hel 4:25, words equal; 3 Ne 11:40, 3 Ne 9:13 newly held, 3 Ne 7:18 already held; Hel 13:26, Jacob 3:8 stay held (earlier releases' holds)",
+        "live": "sw v458; the 2 released plus the 5 held all MATCH",
+        "date": "2026-12-06",
+        "owed": "flag retirement (section 4); THAN_END_SIDE_EFFECTS; Hel 13:26 / Jacob 3:8 may lift: section 40 ACCEPTed their WHOLE verse (v5 vs the full switch-on build), so lift where the current main build equals the gated lines exactly"
       }
     ]
   }
