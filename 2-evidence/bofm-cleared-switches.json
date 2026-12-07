@@ -1233,9 +1233,10 @@
           "2 Ne 32:9",
           "Mosiah 18:10"
         ],
-        "status": "owed (Lane B; before D4 is narrowed)",
+        "status": "owed: sent back for re-cut (gate section 37); reach report then gate",
         "notes": [
-          "a21 (i) releases a finite purpose clause that is part of a stack of that-clauses (a32: 'Purpose stacks (that ... may/might) are a21 and unchanged'); the engine had D4 standing in for it. Build a21 (i)'s release structurally; must-find 2 Ne 32:9 '/ that thy performance may be', Mosiah 18:10 '/ that he may pour out his Spirit'."
+          "a21 (i) releases a finite purpose clause that is part of a stack of that-clauses (a32: 'Purpose stacks (that ... may/might) are a21 and unchanged'); the engine had D4 standing in for it. Build a21 (i)'s release structurally; must-find 2 Ne 32:9 '/ that thy performance may be', Mosiah 18:10 '/ that he may pour out his Spirit'.",
+          "2026-12-06 gate section 37 (a21-stack b70c248): 0 of 12 released; the purpose-chain test is wider than the anchor. Re-cut: release only a purpose on a coordinate indicative that-stack that belongs to the whole stack (a31's structural test); Alma 32:12 (a21 (ii) purpose series) reported separately."
         ]
       },
       "FJ_AS_UNNAMED_FRAME": {
@@ -1299,6 +1300,11 @@
         "found": "2026-12-06 gate section 36 (SEAM_REASON_JD_INNER)",
         "verses": "Jacob 1:18 ('For I, Jacob, and my brother Joseph / had been consecrated'), Moroni 7:16 ('for every thing which inviteth ... , / is sent forth')",
         "status": "owed: with a21's -2 lifted inside a reason clause, the subject bar (m105, m117; m127 keeps the bar before the verb) did not fire there. Bar the subject-verb break at every seam, reason clause included; reach report, then gate; the two section-36 holds lift when it lands."
+      },
+      "A21_NEG_SCOPE": {
+        "found": "2026-12-06 gate section 37 (SEAM_A21_STACK, Q2)",
+        "verses": "Ether 1:34 ('will not confound us, / that we may not understand'), Alma 33:21 ('would not cast about your eyes, / that ye might perish')",
+        "status": "owed: a21 'Never split inside the scope of a negation' is not built; both lenses read the scope as the negated predicate's subtree. Bar any a21 release there; must-not the two verses; build with the A21_STACK re-cut."
       }
     }
   },
@@ -1494,7 +1500,6 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "SEAM_A21_STACK (a21-stack b70c248) -> reach re-cut at 120e969, then gate",
       "11 FRAME_JOIN class pins at gated on-build (NOUN_APPOS_REVIEW noun sites held) -> readers-bofm pins-only release",
       "SEAM_REASON_JD_INNER (04694fe) -> v5-unchanged release, Jacob 1:18 + Moroni 7:16 in switch-gate-held (gate section 36)"
     ],
