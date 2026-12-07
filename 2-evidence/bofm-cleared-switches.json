@@ -952,7 +952,8 @@
         "verses": "1 Ne 10:9 (must-find); reach by the batch's reach report",
         "status": "built: SEAM_SLOT_FILLED (readers-bofm 0b070fe, default off); would publish 3 Ne 15:23, 3 Ne 17:2; must-find 1 Ne 10:9 (pin drops when it ships); must-nots Mosiah 1:9, 1:15, 1 Ne 22:7 (resumptive that); awaiting the next train slot and gate",
         "notes": [
-          "2026-12-06 overrides-bar audit (readers-bofm; private reviews/overrides-bar-audit-2026-12-06/, atu-method triage atu-method-triage.tsv): 5 more must-finds: Hel 9:15, Hel 9:16, Jarom 1:9, Omni 1:6, Hel 5:9."
+          "2026-12-06 overrides-bar audit (readers-bofm; private reviews/overrides-bar-audit-2026-12-06/, atu-method triage atu-method-triage.tsv): 5 more must-finds: Hel 9:15, Hel 9:16, Jarom 1:9, Omni 1:6, Hel 5:9.",
+          "2026-12-07 readers-bofm 68cf392 (Lane B slot-filled, off e6f9b35): all five triage rows were held by the SPEECH-FRAME bar, not the complement bar - its line trigger counted only an object after the verb. Part (b) extends the slot test to that bar ((b2) an echoed verb carrying the complement, Hel 5:9); atu-method keeps it in the same switch (one test, FW-BAR-COMP's). Reach 25 oral / 19 silent; 24 oral verses change v5. Gate packet slot-filled-gate.md, two-lens gate wf_40455db4-2a9 running. Hel 9:16 is not this class: SPEECHFRAME_PURPOSE_EXEMPT."
         ]
       },
       "W87B_SHORT_DESCRIBING_REL": {
@@ -1358,6 +1359,13 @@
         "found": "2026-12-07 readers-bofm, re-deriving the input-guard fixtures (60f9536, report lane-b/guard-fixtures-2026-12-07.md)",
         "verses": "3 Ne 11:33 (an existing guard fixture), 3 Ne 23:5 (held at v5; reach owed)",
         "status": "owed (readers-bofm, Lane B): frame_join_site reads a frame's extent from its token span (first to last token), not its subtree, so a stray period the parse hangs inside a frame stops a ruled frame join. A parser decision conditioned on punctuation decides the layout, against FW-PUNCT ('Punctuation has ZERO force - including parser decisions conditioned on it'). Fix: read the extent from the frame's subtree, punctuation excluded. The fix ADDS joins, so over-merge is the risk: calibrate in the script (must-find 3 Ne 11:33, 3 Ne 23:5; must-not a frame whose own subtree really does end before the main clause), reach report, two-lens gate on every changed verse, and re-derive 3 Ne 11:33's guard fixture in the same build.",
+        "state": "owed",
+        "notes": []
+      },
+      "SPEECHFRAME_PURPOSE_EXEMPT": {
+        "found": "2026-12-07 readers-bofm slot-filled probe (68cf392; lane-b/slot-filled-reach.md sec. 8)",
+        "verses": "Hel 9:16 #3 (overrides-bar triage row; published break barred by the engine)",
+        "status": "owed (readers-bofm, Lane B): the speech-frame bar's line trigger lacks the PURPOSE_EXEMPT its advcl branch has, so a purpose that-clause after a speech frame with a pronoun object ('declare it unto us, / that he might ...', is_purpose_that True) is read as the frame's content and barred. A purpose clause is not what is said. Fix: apply the same purpose exemption at the line trigger. Calibrate in the script (must-find Hel 9:16 licensed; must-not a content that-clause after a speech frame, e.g. 'this much I can tell you, / that' Mosiah 4:30 stays barred); reach report; two-lens gate on every changed verse.",
         "state": "owed",
         "notes": []
       }
