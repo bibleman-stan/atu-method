@@ -1347,11 +1347,6 @@
         "verses": "3 Ne 5:5 (yea restatement), Alma 14:29 (describing participle), Alma 41:11 (parenthetical with its own comment clause), Alma 46:18 (relative on 'we'), Hel 11:21 (both ... and apposition), Jacob 3:13 (describing relative on a noun inside the subject)",
         "status": "owed: widen SEAM_SUBJECT_BAR_ALL's aside test to these kinds; reach report then gate; the six section-38 holds lift when it lands"
       },
-      "COMPARATIVE_THAN_SPLIT": {
-        "found": "2026-12-06 gate section 39 (W181, Hel 4:25)",
-        "verses": "Hel 4:25 'exceedingly more numerous / than they', Hel 13:26 'ye are worse / than they', 3 Ne 9:13 'were more righteous / than they' (every v5 line opening with 'than')",
-        "status": "gated section 40 (wf_aca5bd43-a73): release 1 Ne 17:34, Hel 4:25 (its W181 hold lifts), Hel 13:26 and Jacob 3:8 (each only if its own hold lifts); hold 3 Ne 11:40, 3 Ne 9:13, 3 Ne 7:18 (THAN_END_SIDE_EFFECTS). The three targets are input breaks (section 39 corrected)."
-      },
       "ETH_PLURAL_SWAP": {
         "found": "2026-12-06 Stan flag, 1 Ne 12:17 'the temptations of the devil, which blindeth' shown in Modern as 'blinds' (he reads plural 'blind'); readers-bofm census eth-plural-census.tsv (34 hits, 32 verses, about half parse misreads; misses 12:17 itself)",
         "verses": "1 Ne 12:17 (blindeth, hardeneth, leadeth: one subject), Hel 15:7 (leadeth; 'faith and repentance bringeth'), Hel 5:11, Mosiah 12:20, Moroni 7:24, plus the adjudicated census",
@@ -1372,24 +1367,6 @@
           "2 Ne 29:14"
         ],
         "status": "landed (readers-bofm 551651c, verified v5 + live). Kept: Mosiah 4:24, 2 Ne 8:13, Mosiah 1:5, Alma 30:46 (bar misfires, must-nots). Queued (m41): Jacob 6:2, Mosiah 4:2, Ether 15:5 (new candidate: cut at 'Coriantumr, / that if', needs its own gate).",
-        "notes": []
-      },
-      "MODERN_ECHO": {
-        "found": "Stan 2026-12-06 (readers-bofm session): '\"I saw / and saw\" - you need to do this archaic word swap clean ups discussed' (1 Ne 12:19/20)",
-        "verses": [
-          "1 Ne 12:19",
-          "1 Ne 12:20",
-          "Alma 4:8",
-          "1 Ne 5:12",
-          "1 Ne 5:13",
-          "1 Ne 11:8",
-          "3 Ne 14:14",
-          "3 Ne 27:33",
-          "2 Ne 31:9",
-          "2 Ne 33:9",
-          "Jacob 6:11"
-        ],
-        "status": "shipped readers-bofm 2083ba7 (sw v460); the strait-beside-narrow exception reverted to Stan's ruling (sw v462, live spans verified by atu-method: strait -> narrow, straitness -> narrowness, doublet kept). Closed. Record: the ruling is the chosen option's wording, 'Every \"strait\" -> \"narrow\" except the doublet stays \"strait and narrow\"' (it had no preview); the 'for narrow is the gate' preview was on the Mix option shown beside it (readers-bofm f9a8d221, 2026-12-07T02:09Z).",
         "notes": []
       }
     }
@@ -1579,6 +1556,31 @@
           "2026-12-06 CORRECTION to gate section 21 (readers-bofm probe): Mosiah 14:3's 'hid / as it were' is NOT an input break; v4-assembled has the line whole and the ENGINE adds it (S-a rank 3; the parse makes 'as it were' an advcl of 'hid').",
           "2026-12-06 gate section 26: the Mosiah 14:3 must-find is accepted by both lenses; closes when Mosiah 14:3 is live."
         ]
+      },
+      "COMPARATIVE_THAN_SPLIT": {
+        "found": "2026-12-06 gate section 39 (W181, Hel 4:25)",
+        "verses": "Hel 4:25 'exceedingly more numerous / than they', Hel 13:26 'ye are worse / than they', 3 Ne 9:13 'were more righteous / than they' (every v5 line opening with 'than')",
+        "status": "gated section 40 (wf_aca5bd43-a73): release 1 Ne 17:34, Hel 4:25 (its W181 hold lifts), Hel 13:26 and Jacob 3:8 (each only if its own hold lifts); hold 3 Ne 11:40, 3 Ne 9:13, 3 Ne 7:18 (THAN_END_SIDE_EFFECTS). The three targets are input breaks (section 39 corrected).",
+        "closed": "closed 2026-12-06: switch shipped fe687d7 (1 Ne 17:34, Hel 4:25), holds lifted b55d6ff (Jacob 3:8) and 55b66e4 (Hel 13:26, m140), flags retired 21a00c6 (v5 byte-identical); side effects continue as THAN_END_SIDE_EFFECTS"
+      },
+      "MODERN_ECHO": {
+        "found": "Stan 2026-12-06 (readers-bofm session): '\"I saw / and saw\" - you need to do this archaic word swap clean ups discussed' (1 Ne 12:19/20)",
+        "verses": [
+          "1 Ne 12:19",
+          "1 Ne 12:20",
+          "Alma 4:8",
+          "1 Ne 5:12",
+          "1 Ne 5:13",
+          "1 Ne 11:8",
+          "3 Ne 14:14",
+          "3 Ne 27:33",
+          "2 Ne 31:9",
+          "2 Ne 33:9",
+          "Jacob 6:11"
+        ],
+        "status": "shipped readers-bofm 2083ba7 (sw v460); the strait-beside-narrow exception reverted to Stan's ruling (sw v462, live spans verified by atu-method: strait -> narrow, straitness -> narrowness, doublet kept). Closed. Record: the ruling is the chosen option's wording, 'Every \"strait\" -> \"narrow\" except the doublet stays \"strait and narrow\"' (it had no preview); the 'for narrow is the gate' preview was on the Mix option shown beside it (readers-bofm f9a8d221, 2026-12-07T02:09Z).",
+        "notes": [],
+        "closed": "closed 2026-12-06: shipped 2083ba7, strait exception reverted to Stan's ruling (v462), all verified live by atu-method"
       }
     }
   },
