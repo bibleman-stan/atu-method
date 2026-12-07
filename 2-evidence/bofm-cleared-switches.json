@@ -1953,6 +1953,14 @@
         "v5": "exactly Mosiah 12:2, Alma 45:19, Alma 30:44, 2 Ne 15:11, 2 Ne 29:14; words identical; lines as gated",
         "live": "sw v461; all 5 MATCH (atu-method livecheck)",
         "date": "2026-12-06"
+      },
+      {
+        "switch": "m140 release Hel 13:26 (SEAM_COMPARATIVE_THAN; gate section 40)",
+        "commit": "readers-bofm 55b66e4",
+        "v5": "exactly Hel 13:26, words identical: the published first 5 lines become the gated 2 ('Behold ye are worse than they;' / the 45-syllable 'for as the Lord liveth, if a prophet come ... ye are angry with him,'); the rest unchanged",
+        "live": "sw v463; livecheck MATCH (atu-method)",
+        "date": "2026-12-06",
+        "notes": "Correction to atu-method's release message: it said only the first two lines change and that the long line was 'already past the bound before the switch'. That was true of the switch-off build, not of the published lines, which broke the long line in three places. The release rests on section 40's two-lens ACCEPT of exactly this v5 -> on-build change (no open seam in the long line), the m140 basis."
       }
     ]
   }
