@@ -748,3 +748,15 @@ Both lenses rejected decoys X and Y; every verdict carried a verbatim quote. The
 ## 51. Mosiah 21:23 released on the verdicts of sections 48 and 49 (SEAM_SA_DEFAULT_KEEP, readers-bofm branch sa-default-drop 443acfe off 3760415; no new lens run, 2026-12-07)
 
 SEAM_SA_DEFAULT_KEEP reads an interposed clause's far edge on its own last word, not a parser span stretched by the sentence-final period hung on *gates* (FW-PUNCT); the S-a default (m87) then takes v5's *... with his guard, / discovered*. Its only reach is Mosiah 21:23 (Alma 13:18 and 43:25 sit past the outer bound with a non-predicating left side, unchanged). With the switch on, Mosiah 21:23 equals v5 except its last sentence, the shipped w101 join *And had they been the priests of Noah he would have caused that they should be put to death.* That exact join was judged right by both lenses at section 48 (each rejecting the verse only for *And the king* alone, now gone) and by both at section 49 (the over-merge lens's DOUBT rested only on the dropped *guard, / discovered* break, now restored: "carry the w101 join alone and keep 'guard, / discovered'"). Every part of the candidate has therefore passed both lenses. **Release, oral: Mosiah 21:23**, to leave switch-gate-held on the whole-verse check against this candidate.
+
+## 52. 1 Ne 12:19 single-verse release under m140 (engine at readers-bofm d0ef3b5 + FJ_WALK_SPAN retired; wf_6a2d0977-787, 2026-12-07)
+
+Found beside Stan's 1 Ne 12:19 flag (readers-bofm f9a8d221 15:33:52Z, on the *according to the word of the angel* break, which is unchanged here and went to atu-nlp-wiki as a class question). The verse has been on switch-gate-held.txt since 014152d, so v5 keeps a pre-12-05 cut, *and because of the pride of my seed, / and the temptations of the devil, I beheld …*. The current engine joins the sentence into one line of about 39 syllables. It has no seam open past the bound: the *because of* pair (FW-WT-PAIR) and the S-d seam after the fronted phrase both leave a first part that does not predicate, and *beheld / that* is barred (FW-BAR-COMP). The published cut is in m140's "barred only by the outer-bound closure" group, so the engine's long line replaces it after the gate. atu-method's first reading (ledger d586070: "m140 does not reach it") left that group out, and readers-bofm's pushback corrected it. Packet: the private lane-b gate packet for this verse (words identical).
+
+| Item | Over-merge | Atomicity |
+|---|---|---|
+| 1 Ne 12:19 | ACCEPT | ACCEPT |
+| Decoy X (Mosiah 18:16 joined) | REJECT | REJECT |
+| Decoy Y (2 Ne 8:23 *put it / into*) | REJECT | REJECT |
+
+Both decoys caught. **Release, oral: 1 Ne 12:19**, to leave switch-gate-held on the whole-verse check against this candidate. The line stays a gold-pilot calibration item (m140).
