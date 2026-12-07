@@ -2138,6 +2138,14 @@
         "live": "sw v473; all 6 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "Mormon 9:25 off switch-gate-held. Mormon 8:14 held (ud-fold + switch-gate; W135_BELOW_BOUND). Re-keyed fixtures hold with the switch on. Flag retirement owed."
+      },
+      {
+        "switch": "SEAM_SA_DEFAULT_KEEP (Mosiah 21:23's dropped S-a; gate section 51)",
+        "commit": "readers-bofm 97bbdb0 (merge b376efe of 443acfe)",
+        "v5": "exactly Mosiah 21:23, equal to the sec. 51 candidate (v5 lines 1-4, then the w101 join), words identical",
+        "live": "sw v474; MATCH (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "Mosiah 21:23 off switch-gate-held and ud-fold-held. _NAMING_LINE_BAR defined once at 97bbdb0 (verified). Flag retirement owed (read in seam_sim and seam_probe)."
       }
     ]
   }
