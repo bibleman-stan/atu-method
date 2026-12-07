@@ -626,3 +626,24 @@ Both lenses rejected decoys X and Y; every verdict carried a verbatim quote. The
   - 3 Ne 9:13 (REJECT / DOUBT): *O all ye that are spared because ye were more righteous than they,* left alone as a line. FW-ADDRESS: "Inside a longer turn the address stays with its clause (m65 ...)". The published layout breaks the correlative, so neither layout is right; it stays published (m41) until re-cut.
   - 3 Ne 7:18 (REJECT / DOUBT): the relayout also cuts *so great was his faith … / that angels did minister*, which FW-BAR-CORREL's w156 (b) weight joins below the bound.
 - **Class THAN_END_SIDE_EFFECTS:** half (2) must not release the bar for a pronoun inside a subject clause (3 Ne 11:40), and the relayout it frees must still keep an address with its clause (3 Ne 9:13) and a *so … that* result clause with its degree word below the bound (3 Ne 7:18). Fix, then reach report, then gate; the three hold until it lands.
+
+## 41. Overrides-bar audit: 13 published override breaks the engine bar refuses (readers-bofm audit 2026-12-06 at 2691989; wf_a43ea555-145, 2026-12-06)
+
+readers-bofm placed every `overrides.json` break on the live parse and asked `grammar_bar` about it. Of the breaks it refuses, atu-method's triage (ledger notes on the classes named below, commit 875dcbb) found most are engine misfires on right lines: direct quotes read as indirect (W121_DIRECT_QUOTE_AS_INDIRECT), slot-filled frames, medial tags, bars read across a sentence end (ENGINE_BAR_MISFIRES), the naming bar (BAR_NAMING_SCOPE). Stan's and Stan-gold lines are kept (m92). The batch-set breaks that might be real crossings came here, each with the bar's own fix as the candidate. Both lenses rejected decoys X and Y; every verdict carried a verbatim quote.
+
+- **Release (ACCEPT from both lenses), 6 verses:**
+  - Mosiah 12:2: *Thus saith / the Lord, it shall come to pass …* becomes *Thus saith the Lord, / it shall come to pass …*. The frame takes its subject and closes by the cataphoric carve-out.
+  - Alma 45:19: (a) *Behold, this / we know, that he was a righteous man;* joins; a fronted object waits for its verb (m104, FW-SEAM-SD's "bare pronoun or demonstrative"). (b) *the scriptures saith / the Lord took Moses unto himself;* joins. The words are not in any KJV verse (MetaV probe, with a calibration hit on Deut 34:5), so FW-QUOTE's citation clause does not make them a quotation and BoFM's a42 default binds.
+  - Alma 30:44: *The scriptures are laid before thee, yea, / and all things denote / there is a God;* becomes *… before thee, / yea, and all things denote there is a God;*. FW-SEAM-SE keeps *yea* "on the line of the clause it opens", and FW-BAR-COMP's clausal object joins.
+  - 2 Ne 15:11: *Wo unto them that rise up early in the morning,* joins a bare pronoun to its defining relative (FW-BAR-REL, FW-REL-BIND). The purpose line and the second relative keep their lines.
+  - 2 Ne 29:14: *And I will show unto them that fight against my word and against my people, who are of the house of Israel,* joins. A defining relative on a bare pronoun, inside its clause; the line is under the bound.
+- **Keep published (both REJECT; the bar misfires):**
+  - Mosiah 4:24 *that: / I give not*: FW-BAR-LINEEND exempts "a citing complementizer that the corpus's quote-line practice keeps on the frame line". The overmerge lens notes the practice is stated in the citation clause, so its reach to a non-scripture quote is a reading.
+  - 2 Ne 8:13: a relative on the unique *the Lord thy maker* describes; it does not define.
+  - Mosiah 1:5: *that even our fathers would have dwindled* is the apodosis of *were it not for these things …*; the candidate would join it to the protasis's last purpose conjunct.
+  - Alma 30:46: *yea, that ye will still resist …* is a reformulating second member.
+- **Keep published, queued (m41):**
+  - Jacob 6:2 (DOUBT / REJECT): the relative's head is *the day* or *the last time*.
+  - Mosiah 4:2 (both DOUBT): *even less than the dust of the earth* is an afterthought, or it fills *viewed themselves*' predicative slot.
+  - Ether 15:5 (both DOUBT): the published line leaves the content clause's protasis without its apodosis, and the candidate is about 40 syllables, past the bound. The likely right cut is at *Coriantumr, / that if …*, which is a new candidate and needs its own gate.
+- **Engine:** the rejected rows are must-nots for the bar fixes (FW-BAR-LINEEND's citing-complementizer exemption, FW-BAR-REL on unique heads, a conditional's apodosis, *yea* second members).

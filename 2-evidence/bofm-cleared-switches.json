@@ -1361,6 +1361,18 @@
         "found": "2026-12-06 gate section 40",
         "verses": "3 Ne 11:40 (break inside a whoso subject clause), 3 Ne 9:13 (address left alone, FW-ADDRESS), 3 Ne 7:18 (so ... that result clause cut below the bound, w156 (b))",
         "status": "owed: narrow SEAM_COMPARATIVE_THAN's second half (no release for a pronoun inside a subject clause) and check the relayout keeps FW-ADDRESS and the w156 (b) join; reach then gate; the three hold until it lands"
+      },
+      "OVERRIDE_BAR_CROSSINGS": {
+        "found": "2026-12-06 overrides-bar audit (readers-bofm, private reviews/overrides-bar-audit-2026-12-06/); gated in atu-method gates sec. 41 (wf_a43ea555-145)",
+        "verses": [
+          "Mosiah 12:2",
+          "Alma 45:19 (two breaks)",
+          "Alma 30:44 (two breaks)",
+          "2 Ne 15:11",
+          "2 Ne 29:14"
+        ],
+        "status": "released to readers-bofm as overrides.json edits (both lenses ACCEPT); atu-method verifies the v5 diff (exactly these verses) and the live site. Kept: Mosiah 4:24, 2 Ne 8:13, Mosiah 1:5, Alma 30:46 (bar misfires, must-nots). Queued (m41): Jacob 6:2, Mosiah 4:2, Ether 15:5 (new candidate: cut at 'Coriantumr, / that if', needs its own gate).",
+        "notes": []
       }
     }
   },
