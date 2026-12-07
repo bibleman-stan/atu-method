@@ -1426,7 +1426,8 @@
         "notes": [
           "2026-12-07 scope edge (atu-method census, punctuation used only as a rough finder): about 25 verses publish the frame alone and a short command opening a longer quote on the next line (1 Ne 14:9 'he said unto me: / Look, and behold ...', 1 Ne 12:1, 17:7, Jacob 5:15, 5:19, 5:24, Alma 5:50, Hel 5:26, 3 Ne 20:36), while Alma 20:7 'said unto Ammon: Come,' keeps the command on the frame's line. The ruling does not reach them: no one- or two-word line stands there, so the floor is not engaged; which layout they take is an activation question, not this class. 1 Ne 14:9 stays W186's must-not.",
           "2026-12-07 atu-nlp-wiki (9cbd535): Chafe-1994's direct-speech transcriptions keep a short quote in its attribution's intonation unit (p.217 (25) 'I said look,'; p.218 (28) 'Bill Thornhill said no, / just check your injector'), so an IU reading favours w188 (a) (Claude's analysis, after the ruling).",
-          "2026-12-07 correction (atu-nlp-wiki 0a9f83c): the Chafe gloss above overreached. His ex. (24) keeps a long quote in the frame's unit too ('I said well hell you'd be done with it now,', p.217), and (28) begins its quote there; he groups by function, not length. His data support w188's join for a one-word quote but set no length past which a quote takes its own unit. The ruling is unaffected."
+          "2026-12-07 correction (atu-nlp-wiki 0a9f83c): the Chafe gloss above overreached. His ex. (24) keeps a long quote in the frame's unit too ('I said well hell you'd be done with it now,', p.217), and (28) begins its quote there; he groups by function, not length. His data support w188's join for a one-word quote but set no length past which a quote takes its own unit. The ruling is unaffected.",
+          "2026-12-07 gates sec. 55 (wf_6cf72857-829): 1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 ACCEPT by both lenses - release; 3 Ne 12:22 ACCEPT / DOUBT (subject cut, m105) - held at v5, class SUBJECT_BAR_FREE_RELATIVE. Decoys caught. Merge: union the three wiring conflicts with main (58a3729), re-run the off byte check on the merged base."
         ]
       },
       "FRONTED_OBL_NO_SD": {
@@ -1450,6 +1451,18 @@
         "verses": "Alma, 3 Nephi (~1,900 lines)",
         "status": "owed (readers-bofm): bofm_generate --write no longer reproduces the committed v4-assembled lines, so an overrides.json edit cannot be regenerated into v4-assembled; W187's two overrides were spliced verbatim. Find the source of the drift (which commits changed v4-assembled without the generator, or the generator since), and restore one path so overrides.json edits regenerate cleanly. Calibrate: regenerate at HEAD equals committed v4-assembled byte-for-byte.",
         "state": "owed",
+        "notes": []
+      },
+      "PARSE_QUOTE_SENTENCE_SPLIT": {
+        "found": "2026-12-07 readers-bofm SHORT_QUOTE_FRAME_JOIN build (669e462; private review short-quote-reach.md, Step 1)",
+        "verses": "1 Ne 21:9 (must-find: 'Go forth;' and 'Show yourselves.' each a whole quote of 'say', the second with 'say' gapped); Alma 18:18 (watch: 'Who art thou?' reads as whole only because the parse ends the sentence inside the quotation)",
+        "status": "owed: lever-2 UD corrections to v0-cache / a61 parse repair - the parse cuts a sentence between a speech frame and its quotation (1 Ne 21:9: three sentences, no tree link from either quote to 'say'), or inside a quotation; each repair with a must-find, then re-run SHORT_QUOTE_FRAME_JOIN's reach. 1 Ne 21:9 is in w188 (a)'s class by its reading (whole quotes of one or two words) but the frame is second person ('thou mayest say'), so its join also needs atu-method's read of whether w188 (a)'s third-person wording reaches it.",
+        "notes": []
+      },
+      "SUBJECT_BAR_FREE_RELATIVE": {
+        "found": "2026-12-07 gates sec. 55 (SHORT_QUOTE_FRAME_JOIN, atomicity lens)",
+        "verses": "3 Ne 12:22 (must-find: 'and whosoever shall say, Thou fool, shall be in danger of hell fire.' one line; must-not: the verse's line 2 'And whosoever shall say to his brother, Raca, shall be in danger of the council;' unchanged)",
+        "status": "owed (Lane B): the subject bar (m105, FW-GUARD-STATUS; SEAM_SUBJECT_BAR_ALL) misses a whosoever free-relative subject cut from its predicate below the bound; probe why it does not fire here, census the class, reach report, then two-lens gate. 3 Ne 12:22 stays switch-gate-held until then.",
         "notes": []
       }
     }

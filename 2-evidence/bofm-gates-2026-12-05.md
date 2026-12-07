@@ -797,3 +797,23 @@ Both decoys caught. **Release, oral: Mosiah 13:10**, to leave switch-gate-held o
     and as many as were baptized did receive the Holy Ghost.
 
 Every line of it has passed both lenses. **Cleared for 3 Ne 28:18: exactly this layout**, through its overrides.json entry (512bfe3 gives lines 1–2; the entry must also break before *uniting*), with the whole-verse check against it. The engine's miss is filed as A70_SUPPLEMENTIVE_NOT_TAKEN.
+
+## 55. SEAM_SHORT_QUOTE_FRAME_JOIN (SHORT_QUOTE_FRAME_JOIN, w188 (a)): the 7 published-changing verses, read-aloud band, whole verse (readers-bofm branch short-quote 669e462, base bda5d35; wf_6cf72857-829, 2026-12-07)
+
+None of the 7 is on a hold list, in overrides.json or in final-pins.json; publish view on = v5 except exactly these 7 (readers-bofm reach report). Packet built from the reach report with each PUBLISHED block asserted equal to the v5 file and words asserted identical.
+
+| Item | Over-merge | Atomicity |
+|---|---|---|
+| 1 Ne 11:19 | ACCEPT | ACCEPT |
+| 1 Ne 11:30 | ACCEPT | ACCEPT |
+| 1 Ne 11:31 | ACCEPT | ACCEPT |
+| 1 Ne 11:32 | ACCEPT | ACCEPT |
+| 1 Ne 13:1 | ACCEPT | ACCEPT |
+| 1 Ne 14:18 | ACCEPT | ACCEPT |
+| 3 Ne 12:22 | ACCEPT | DOUBT |
+| Decoy X (Mosiah 18:16 joined) | REJECT | REJECT |
+| Decoy Y (2 Ne 8:23 *put it / into*) | REJECT | REJECT |
+
+Both decoys caught. **Release, both bands: 1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18**, each exactly *saying: / Look!* joined to *saying: Look!*, every other line as v5 (the silent-band lines of 11:31 / 11:32 that already differ from v5 in the base build are not part of this release; the whole-verse check is against v5 with only the join).
+
+3 Ne 12:22: both lenses agree w188 (a) reaches it by its wording (a whole two-word quote, *Thou fool*, after the third-person frame *whosoever shall say*; its site list is a census, not a limit), and that joining *Thou fool* moves toward the canon. The atomicity lens doubts the verse as a whole: the candidate line *and whosoever shall say, Thou fool,* is the whole subject (a *whosoever* free relative) with its predicate *shall be in danger of hell fire* on the next line, which m105 bars (*"a subject never ends a line alone; the break after a subject is taken only where a nonrestrictive aside on it intervenes"*); the verse's own previous line keeps that shape whole (*And whosoever shall say to his brother, Raca, shall be in danger of the council;*). The cut predates the switch (v5 has it). **Held at v5 (m41)**: readers-bofm puts it on switch-gate-held. The layout both lenses' readings point to is the full join *and whosoever shall say, Thou fool, shall be in danger of hell fire.* (about 17 syllables), filed as SUBJECT_BAR_FREE_RELATIVE; it is released when that build is gated.
