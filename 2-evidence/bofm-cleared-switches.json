@@ -1386,9 +1386,11 @@
       "FJ_WALK_SPAN": {
         "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
         "verses": "Mosiah 14:10",
-        "status": "owed (readers-bofm, Lane B): frame_join_site's walk over the governor's other dependents tests their parser span (span[x][0] < lo), so a stray mark hung on a dependent stops a frame join: Mosiah 14:10 (';' on 'prolong', a w106 temporal join missed). FJ_SPAN_EXTENT fixed the frame's own extent, not this walk. FW-PUNCT. Fix: read each dependent on its own words. Calibrate: must-find Mosiah 14:10 joins; must-not 2 Ne 9:16 (interposed for-clause) and Alma 6:3. Prerequisite of SA_FAR_EDGE_SPAN.",
+        "status": "cleared zero-diff (a14f131); owed (readers-bofm, Lane B): frame_join_site's walk over the governor's other dependents tests their parser span (span[x][0] < lo), so a stray mark hung on a dependent stops a frame join: Mosiah 14:10 (';' on 'prolong', a w106 temporal join missed). FJ_SPAN_EXTENT fixed the frame's own extent, not this walk. FW-PUNCT. Fix: read each dependent on its own words. Calibrate: must-find Mosiah 14:10 joins; must-not 2 Ne 9:16 (interposed for-clause) and Alma 6:3. Prerequisite of SA_FAR_EDGE_SPAN.",
         "state": "owed",
-        "notes": []
+        "notes": [
+          "2026-12-07 built SEAM_FJ_WALK_SPAN (readers-bofm a14f131, branch fj-walk-span off 91acaf6; lane-b/fj-walk-span-reach.md): each dependent is read on its own words up to the predicate (FW-PUNCT); Mosiah 14:10 found (lays out as v5 both bands); 4 sites gained in 2 verses, none lost. The clamp keeps 1 Ne 15:33 (parse hangs the next clause under 'needs'; now a must-not and a lever-2 candidate). Reach against v5: 2 Ne 1:7 read-aloud only, which is on ud-fold-held.txt, so the v5 diff is 0. Off diff -r identical to 91acaf6. Cleared by atu-method to merge and retire with no lens gate; conditions: retirement shows v5 0 files changed, 2 Ne 1:7 stays fold-held, 1 Ne 15:33 stays a must-not."
+        ]
       },
       "FJ_KIND_WERE_IT_NOT": {
         "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
@@ -1433,6 +1435,15 @@
         "status": "owed (readers-bofm, Lane B): the floor wins over FW-PERFORMATIVE's precedence for a one- or two-word command after a first-person frame with a coordinated clause after it (w186 (a)): Mosiah 26:29 and 26:32 keep their published lines (their holds become correct-by-ruling); Mosiah 27:16 becomes 'Now I say unto thee: Go; / and remember ...' (overrides.json l.441; a join with a split). Engine: the precedence break must not fire where FW-RBAR-FLOOR bars the command's own line. Must-not: 3 Ne 14:1 (command with its own dependent), a third-person quotation frame (1 Ne 14:9), a 3+-word command. The Mosiah 26:29 S-b mistyping fix already shipped (SEAM_CONJ_FRONTED_OBJ c06d300). Reach against v5; two-lens gate.",
         "state": "owed",
         "notes": []
+      },
+      "SHORT_QUOTE_FRAME_JOIN": {
+        "found": "2026-12-07 Stan's flag in readers-bofm f9a8d221 15:22:05Z (\"\\\"And the angel said unto me: Look\\\" you're not consistent about look being on its own line or not\"); census bom-reader-private/reviews/short-quote-after-frame-2026-12-07/ (12 alone, 19 joined)",
+        "verses": "1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 (join); to read one by one: 1 Ne 21:9 (x2), Jacob 5:23, Alma 5:33, Alma 20:4, Ether 12:26",
+        "status": "owed (readers-bofm, Lane B), after W187, W186, W174. Ruled (a) by Stan in readers-bofm f9a8d221 15:30:14Z (\"We'll go with your recommendation\", verified; the marked recommendation was (a)): after a third-person speech frame a one- or two-word direct quote stays on its frame's line; FW-RBAR-FLOOR wins over m33's own-line start, as w186 (a) for a first-person frame; the S-a seam after it stays ('saying: Look! / And I looked'). w-number and canon (FW-ADDRESS, FW-PERFORMATIVE's 'Not reached: a quotation after a third-person frame') owed from atu-nlp-wiki/atu-method. Engine: apply the floor to the input break after a speech frame (INPUT_BREAK_BARS_UNCALIBRATED class). Read each of the six other alone verses first: some may open a longer quote. Moves published lines: two-lens gate.",
+        "state": "owed",
+        "notes": [
+          "2026-12-07 scope edge (atu-method census, punctuation used only as a rough finder): about 25 verses publish the frame alone and a short command opening a longer quote on the next line (1 Ne 14:9 'he said unto me: / Look, and behold ...', 1 Ne 12:1, 17:7, Jacob 5:15, 5:19, 5:24, Alma 5:50, Hel 5:26, 3 Ne 20:36), while Alma 20:7 'said unto Ammon: Come,' keeps the command on the frame's line. The ruling does not reach them: no one- or two-word line stands there, so the floor is not engaged; which layout they take is an activation question, not this class. 1 Ne 14:9 stays W186's must-not."
+        ]
       }
     }
   },
