@@ -1421,7 +1421,9 @@
         "verses": "Mosiah 26:29, 26:32, 27:16",
         "status": "owed (readers-bofm, Lane B): the floor wins over FW-PERFORMATIVE's precedence for a one- or two-word command after a first-person frame with a coordinated clause after it (w186 (a)): Mosiah 26:29 and 26:32 keep their published lines (their holds become correct-by-ruling); Mosiah 27:16 becomes 'Now I say unto thee: Go; / and remember ...' (overrides.json l.441; a join with a split). Engine: the precedence break must not fire where FW-RBAR-FLOOR bars the command's own line. Must-not: 3 Ne 14:1 (command with its own dependent), a third-person quotation frame (1 Ne 14:9), a 3+-word command. The Mosiah 26:29 S-b mistyping fix already shipped (SEAM_CONJ_FRONTED_OBJ c06d300). Reach against v5; two-lens gate.",
         "state": "owed",
-        "notes": []
+        "notes": [
+          "2026-12-07 built (readers-bofm branch w186-floor 5cff75e + fc77671, base 3cbc35d; lane-b/w186-floor-reach.md). atu-method ruling on Alma 7:15 ('Yea, I say unto you / come and fear not,'): w186 (a) does not reach it; v5 stays. The command's coordinated clause must be one that can stand as a line: Mosiah 27:16's 'and remember the captivity of thy fathers ...' carries its own object, so 'Go' is a one-word command (the ruled site), while 7:15's 'and fear not' is a bare coordinated verb, 'a tail and not a line' (FW-TEST-FWD), so the command is 'come and fear not', four words, and 'Not reached: ... a command of three words or more' (FW-PERFORMATIVE). Alma 7:15 becomes a must-not; the switch then has no live layout change of its own (26:29, 26:32 correct-by-ruling; 27:16 by its override, ud-fold-held)."
+        ]
       },
       "SHORT_QUOTE_FRAME_JOIN": {
         "found": "2026-12-07 Stan's flag in readers-bofm f9a8d221 15:22:05Z (\"\\\"And the angel said unto me: Look\\\" you're not consistent about look being on its own line or not\"); census bom-reader-private/reviews/short-quote-after-frame-2026-12-07/ (12 alone, 19 joined)",
@@ -1447,6 +1449,13 @@
         "found": "2026-12-07 gates sec. 54 (wf_e2f2e02f-aad), both lenses",
         "verses": "3 Ne 28:18 'and did minister unto all the people, / uniting as many to the church ...'",
         "status": "owed (readers-bofm, Lane B): the engine joins a participle clause the a70 readers both found supplementive (v3-adjudication/participle-supplement.json), so the S-a break FW-SEAM-SA sends to them is not taken (FW-ACT: taken unless a ratified join-default or the read-aloud test joins it). At 3 Ne 28:18 the override input (512bfe3) has no break there; find whether the a70 verdict is not consumed or an input join outranks it, and measure the class over every supplementive verdict. Must-find 3 Ne 28:18; must-not an 'identifies' verdict in describe-identify.json.",
+        "state": "owed",
+        "notes": []
+      },
+      "ASSEMBLE_DRIFT_OVERRIDES": {
+        "found": "2026-12-07 readers-bofm, shipping W187 (bda5d35)",
+        "verses": "Alma, 3 Nephi (~1,900 lines)",
+        "status": "owed (readers-bofm): bofm_generate --write no longer reproduces the committed v4-assembled lines, so an overrides.json edit cannot be regenerated into v4-assembled; W187's two overrides were spliced verbatim. Find the source of the drift (which commits changed v4-assembled without the generator, or the generator since), and restore one path so overrides.json edits regenerate cleanly. Calibrate: regenerate at HEAD equals committed v4-assembled byte-for-byte.",
         "state": "owed",
         "notes": []
       }
@@ -2221,6 +2230,14 @@
         "live": "sw v476; 1 Ne 12:19 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "12:19 off switch-gate-held, on m140-released.txt. FJ_KIND_WERE_IT_NOT = True in seam_sim, flags {}, 121 retired (verified at bf149fe)."
+      },
+      {
+        "switch": "SEAM_W187_THIS_MUCH_SPLIT (class W187_THIS_MUCH_SPLIT; gates sec. 53 and 54)",
+        "commit": "readers-bofm bda5d35 (merge of w187-this-much f72fd8d + 512bfe3)",
+        "v5": "exactly Alma 7:8, 30:49, 45:19, Mosiah 13:10, 3 Ne 28:18, each equal to its gated candidate (3 Ne 28:18 the sec. 54 hybrid, break before 'uniting' kept), words identical",
+        "live": "sw v477; all 5 MATCH, and every verse of Alma (1975), Mosiah (785) and 3 Nephi (785) MATCH v5 (atu-method livecheck; books/alma.html's 345-line diff checked)",
+        "date": "2026-12-07",
+        "notes": "Mosiah 13:10 off switch-gate-held; 3 Ne 28:18 off switch-gate-held and ud-fold-held. Mosiah 4:30, Alma 18:3, Alma 40:21 stay held. Overrides for 45:19 and 28:18 spliced into v4-assembled verbatim because bofm_generate --write has drifted from the committed assembled lines (~1,900 lines in Alma and 3 Ne; readers-bofm's finding: any overrides.json edit meets it). Retirement owed."
       }
     ]
   }
