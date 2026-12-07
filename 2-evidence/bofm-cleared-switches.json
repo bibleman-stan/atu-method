@@ -1478,7 +1478,10 @@
   "release_train": {
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
-    "in_flight": [],
+    "in_flight": [
+      "SEAM_REASON_JD (Moroni 8:4; gate section 35) -> readers-bofm to ship",
+      "SEAM_A21_STACK (a21-stack b70c248) -> reach re-cut at 120e969, then gate"
+    ],
     "landed": [
       {
         "switch": "SEAM_LINEEND_PREP",
