@@ -10,9 +10,12 @@ Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short 
 - A failed gate drops only that item. The others carry on.
 - **Order:** pins first (they are cheap, and Stan has already seen the lines), then switches by reach (fewest changed verses first), so that the gates stay small.
 
-## 2. Stan's lines are pinned first and checked after
+## 2. Stan's lines: a class fix first, a pin only as the fallback (m152)
 
-- When Stan gives explicit lines for a verse (m92: his lines outrank the engine), readers-bofm pins them **directly** and ships them in the next release.
+- **A Stan-flagged verse gets a class fix first** (m152, on Stan 2026-12-07: *"ideally we should be dealing w/few pins and many 'ah, this tweaked the rules and we can release the pins' moments"*). Where the canon already gives his lines, the class that misses them goes to the **front** of the build queue, with his verse as its must-find, and the verse ships from the rule through a whole-verse gate. Until then the published lines stand.
+- **A pin is the fallback,** only where no ruled or buildable rule reaches his lines: an m92 judgment that crosses the canon (Jacob 3:10, Jacob 5:3). **Every pin names its exit,** the class or atu-nlp-wiki question whose landing would retire it.
+- **Pin sweep:** readers-bofm measures every pin against the current engine. A pin the engine now reproduces exactly is released (0 v5 change is the check); a pin that still differs is named against the class that would release it.
+- When a pin is made (fallback only), readers-bofm pins Stan's lines **directly** and ships them in the next release (m92: his lines outrank the engine).
 - atu-method then records them: a Decision-Log row if the lines cross the canon, or a ledger note if the canon already gives them. It also live-checks them. It does **not** approve them first.
 - readers-bofm still writes the §2.1 walkthrough (default #8) and sends it with the pin. If the walkthrough finds that the lines cross the canon, the conflict goes to atu-method's record and the class goes to atu-nlp-wiki. The pin ships anyway.
 - Before that verse is published, its ruling must still be verified in the source session's JSONL.

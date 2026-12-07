@@ -219,6 +219,10 @@
       "status": "done",
       "tracker": "ledger class W174_AMEN_JOIN",
       "evidence": "readers-bofm fb1c458 (sw v478): v5 diff exactly the 42 closing Amens joined, 0 other changes (13 held verses joined by publish after holds); live MATCH on 12 checked incl. Jacob 6:13, Moroni 5:2, Alma 7:27 (atu-method 2026-12-07). Retirement keeps the publish attach (publish_edition reads retired)."
+    },
+    "m152": {
+      "status": "owed",
+      "tracker": "readers-bofm: W135_BELOW_BOUND + A21_NEG_SCOPE build (ledger classes, Mosiah 2:9 must-find) and the pin sweep (each pin released or named with its exit); atu-method gates; release-train §2 amended"
     }
   }
 }
