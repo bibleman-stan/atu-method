@@ -1353,6 +1353,13 @@
         ],
         "status": "landed (readers-bofm 551651c, verified v5 + live). Kept: Mosiah 4:24, 2 Ne 8:13, Mosiah 1:5, Alma 30:46 (bar misfires, must-nots). Queued (m41): Jacob 6:2, Mosiah 4:2, Ether 15:5 (new candidate: cut at 'Coriantumr, / that if', needs its own gate).",
         "notes": []
+      },
+      "FJ_SPAN_EXTENT": {
+        "found": "2026-12-07 readers-bofm, re-deriving the input-guard fixtures (60f9536, report lane-b/guard-fixtures-2026-12-07.md)",
+        "verses": "3 Ne 11:33 (an existing guard fixture), 3 Ne 23:5 (held at v5; reach owed)",
+        "status": "owed (readers-bofm, Lane B): frame_join_site reads a frame's extent from its token span (first to last token), not its subtree, so a stray period the parse hangs inside a frame stops a ruled frame join. A parser decision conditioned on punctuation decides the layout, against FW-PUNCT ('Punctuation has ZERO force - including parser decisions conditioned on it'). Fix: read the extent from the frame's subtree, punctuation excluded. The fix ADDS joins, so over-merge is the risk: calibrate in the script (must-find 3 Ne 11:33, 3 Ne 23:5; must-not a frame whose own subtree really does end before the main clause), reach report, two-lens gate on every changed verse, and re-derive 3 Ne 11:33's guard fixture in the same build.",
+        "state": "owed",
+        "notes": []
       }
     }
   },
