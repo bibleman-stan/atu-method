@@ -1431,9 +1431,7 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "FRAME_JOIN v2 (gate section 31 fixes) -> full waves",
-      "W124 v4 (split per D4 call)",
-      "NOUN_APPOS v2 (time heads out)"
+      "FRAME_JOIN v2 (readers-bofm 1b9d43f) -> full two-lens waves running (4 workflows, 18 packets, 659 verses)"
     ],
     "landed": [
       {
@@ -1671,6 +1669,20 @@
         "commit": "readers-bofm e2450be (merge 4329ca6)",
         "v5": "1 Ne 18:5, Words of Mormon 1:8, Alma 45:19, 3 Ne 1:25, Jacob 2:21, Mosiah 5:8, Alma 56:6, Ether 2:9 (packet_release_check 8/8, 0 mismatches); 18 switch-gate-held",
         "live": "sw v442 - all 8 MATCH; held 1 Ne 22:15, Jacob 5:77, Mosiah 15:28 (section 29 layout), Alma 5:36, Ether 3:21 MATCH published",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_NOUN_APPOS_V2 (class NOUN_APPOS_TIME_RELATIVE)",
+        "commit": "readers-bofm e9bddf7 (merge 9449789)",
+        "v5": "unchanged: atu-method verified 0 files under v5-published, books or sw.js changed by e9bddf7 or its merge against the first parent (calibrated: d5c12c8, the 1 Ne 11:7 pin, shows 3)",
+        "live": "sw stays v442 (no books change)",
+        "date": "2026-12-06"
+      },
+      {
+        "switch": "SEAM_W124_V4 (gate section 30 classes; SEAM_D4_CONJOIN merged default off per section 33)",
+        "commit": "readers-bofm d18a074 (merge 2a718f7)",
+        "v5": "unchanged: same check, 0 files for d18a074 and its merge (calibrated as above)",
+        "live": "sw stays v442 (no books change)",
         "date": "2026-12-06"
       }
     ]
