@@ -1325,6 +1325,11 @@
         "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
         "verses": "Alma 55:1, Hel 16:4, 3 Ne 11:14, 2 Ne 32:9 earn no D4 (i)",
         "status": "owed: the D4 (i) sister test; the narrowing waits at 2 Ne 32:9 while A21_STACK_RELEASE is parked (published lines kept)"
+      },
+      "W184_DO_AS_JOIN": {
+        "found": "2026-12-06 Stan ruled w184 (a) (atu-nlp-wiki 2ade34b; verified ae6672c8 02:10Z); canon carried in framework.md",
+        "verses": "bare as / even as / according as after an active objectless do; Mosiah 12:16, Omni 1:13, Hel 9:37 join (Skousen joins all three); Mosiah 29:13 may release on length; 1 Ne 11:11 stays Stan's pin",
+        "status": "owed: SEAM_DO_AS (now a retired constant) from bar to join-default weighed by length, 'according as' accepted; a38 S3 exclusion aligned; reach report for the whole class (m41), then gate"
       }
     }
   },
