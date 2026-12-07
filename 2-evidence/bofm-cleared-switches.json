@@ -1299,7 +1299,7 @@
       "INNER_SEAM_SUBJECT_BAR": {
         "found": "2026-12-06 gate section 36 (SEAM_REASON_JD_INNER)",
         "verses": "Jacob 1:18 ('For I, Jacob, and my brother Joseph / had been consecrated'), Moroni 7:16 ('for every thing which inviteth ... , / is sent forth')",
-        "status": "built as SEAM_SUBJECT_BAR_ALL (readers-bofm reason-jd 7bc83e0): 22 published-changing oral verses to atu-method's two-lens gate"
+        "status": "gated (section 38): SEAM_SUBJECT_BAR_ALL releases 16 of 22; 6 held (SUBJECT_BAR_ASIDE_MISS); Jacob 1:18 and Moroni 7:16 holds lift on its release. Closes when the release is verified."
       },
       "A21_NEG_SCOPE": {
         "found": "2026-12-06 gate section 37 (SEAM_A21_STACK, Q2)",
@@ -1330,6 +1330,11 @@
         "found": "2026-12-06 Stan ruled w184 (a) (atu-nlp-wiki 2ade34b; verified ae6672c8 02:10Z); canon carried in framework.md",
         "verses": "bare as / even as / according as after an active objectless do; Mosiah 12:16, Omni 1:13, Hel 9:37 join (Skousen joins all three); Mosiah 29:13 may release on length; 1 Ne 11:11 stays Stan's pin",
         "status": "owed: SEAM_DO_AS (now a retired constant) from bar to join-default weighed by length, 'according as' accepted; a38 S3 exclusion aligned; reach report for the whole class (m41), then gate"
+      },
+      "SUBJECT_BAR_ASIDE_MISS": {
+        "found": "2026-12-06 gate section 38",
+        "verses": "3 Ne 5:5 (yea restatement), Alma 14:29 (describing participle), Alma 41:11 (parenthetical with its own comment clause), Alma 46:18 (relative on 'we'), Hel 11:21 (both ... and apposition), Jacob 3:13 (describing relative on a noun inside the subject)",
+        "status": "owed: widen SEAM_SUBJECT_BAR_ALL's aside test to these kinds; reach report then gate; the six section-38 holds lift when it lands"
       }
     }
   },
@@ -1525,7 +1530,8 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "retire-flags eed649a (all 102 shipped flags retired; v5 byte-identical, run_all identical) -> readers-bofm merge"
+      "retire-flags eed649a (all 102 shipped flags retired; v5 byte-identical, run_all identical) -> readers-bofm merge",
+      "SEAM_SUBJECT_BAR_ALL (7bc83e0, re-verify on main after retire-flags) -> 16 released, 6 in switch-gate-held (gate section 38); Jacob 1:18 + Moroni 7:16 holds lift"
     ],
     "landed": [
       {

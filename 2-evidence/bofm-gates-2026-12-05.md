@@ -592,3 +592,18 @@ Both lenses rejected decoys X and Y. **No verse has ACCEPT from both lenses, so 
 - **Q2 negation: barred.** a21: "Never split inside the scope of a negation." Both lenses read the scope as the negated predicate's subtree. Ether 1:34's *that we may not understand* depends on *will not confound*, and Alma 33:21's *that ye might perish* depends on *would not cast*. Both stay joined. The engine has no such bar (class A21_NEG_SCOPE).
 - **Alma 32:12 is the one open reach question.** *that ye may be humble, / and that ye may learn wisdom* is a two-member purpose series. a32 hands purpose stacks to a21 ("Purpose stacks (that … may/might) are a21 and unchanged"), and a21 (ii) lets "one member of a parallel series" start its own line. The lenses split on whether that reaches the first member. It stays held (m41), and the re-cut reports it alone so it can be re-gated on that one question.
 - **Re-cut order:** (1) release a purpose clause only when it hangs on a coordinate stack of ≥2 indicative *that*-clauses **and** belongs to the whole stack under a31's structural test (attached to the stack's head, not its last member). Must-find Mosiah 18:10 and 2 Ne 32:9; must-not the 11 held here other than Alma 32:12. (2) Build A21_NEG_SCOPE: no a21 release inside the subtree of a predicate carrying *not*. Must-not Ether 1:34 and Alma 33:21. (3) Report Alma 32:12 under a21 (ii) separately. Then a fresh reach report and gate.
+
+## 38. SEAM_SUBJECT_BAR_ALL: the 22 published-changing oral verses (readers-bofm reason-jd 7bc83e0; wf_d57a644e-eaf, 2026-12-06)
+
+Both lenses rejected decoys X and Y in both packets. Each verse loses a published break between a subject and its verb, the cost Stan accepted under m105 ("The cost is that long subjects with no aside lose their break. - agreed"). The lenses checked each one for an aside the engine missed.
+
+- **Release (ACCEPT from both lenses), 16 verses:** 2 Ne 3:14, 31:1, 3 Ne 12:28, Alma 2:22, 3:10, 7:17, 25:10, 31:14, 46:3, 50:22, 51:4, 51:6, 62:10, Ether 4:12, Hel 1:7, 8:10. Each removed break is a plain subject|verb break with no aside. FW-SEAM-SG-RETIRED: "A subject never ends a line alone." 2 Ne 31:1 *I, Nephi, / make* is the shape m117 names: "A subject with a bare name (*I, Nephi,*) never ends a line, at any length". 3 Ne 12:28 counts under the bound with its speech frame uncounted (FW-SIZE-FORMULAS).
+- **Hold (REJECT from both lenses), 6 verses: the engine missed an aside, so the published break is its resumption.** FW-SEAM-SG-RETIRED: "The break between a subject and its predicate is taken only where a nonrestrictive aside on the subject stands between them, and it is then that aside's resumption".
+  - 3 Ne 5:5: a *yea* restatement of the subject (*yea, as many as were found breathing out threatenings …*).
+  - Alma 14:29: a describing participle clause on *the people* (*having heard a great noise*).
+  - Alma 41:11: a parenthetical reformulation (*or I would say, in a carnal state*).
+  - Alma 46:18: a describing *who*-relative on the pronoun *we*.
+  - Hel 11:21: the apposition *both the Nephites and the Lamanites*.
+  - Jacob 3:13: a describing relative on *this people* (*which now began to be numerous*).
+- **Holds that lift:** Jacob 1:18 and Moroni 7:16 come back to v5 in oral with the switch on, so their section-36 holds can lift. Jacob 5:54, 6:2, Enos 1:3 and Ether 7:19 also return to v5.
+- **Class SUBJECT_BAR_ASIDE_MISS:** the switch's aside test misses a *yea* restatement, a describing participle, a parenthetical with its own comment clause, a relative on a personal pronoun, a correlative apposition, and a describing relative on a noun inside the subject. Fix, reach report, then gate. The six holds lift when it lands.
