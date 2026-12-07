@@ -1378,7 +1378,8 @@
         "notes": [
           "2026-12-07 gate section 48 (wf_a88bc6ee-9e2) on SEAM_FJ_SPAN_EXTENT (12a11f1): release oral 1 Ne 8:13, 19:20, 2 Ne 1:24, 2:13, Mosiah 9:11, 11:25, Alma 12:35, 3 Ne 11:23, 11:33, 13:30, 18:20, 23:5, 27:6, Mormon 4:4; hold Hel 10:9, 12:14, 12:16, 12:20, 12:21 (frame join swallows a direct quotation, m33), 3 Ne 3:8 (join taken away at 'with an oath', protasis split below the bound), Mosiah 21:23 ('And the king' alone, m105), Mormon 9:25 (fronted-object resumption, with CLAUSE_SEAM_TYPED_AS_MEMBER). Owed with the switch: (1) the frame join stands aside where a quotation with its own speaker sits inside the frame (must-find Hel 12:14 keeps its quotation line; must-not 3 Ne 11:33 joins); (2) a non-clausal piece between frame and clause (3 Ne 3:8 'with an oath') does not take the w101 join away (must-not Mosiah 16:6's interposed participle clause, which equals v5); (3) the re-laid Mosiah 21:23 must not strand its subject head.",
           "2026-12-07 follow-ups built (readers-bofm 96a6122, branch fj-followups off 311bbd9): (2) SEAM_FJ_NONCLAUSAL_PIECE moves only 3 Ne 3:8, to v5's lines; cleared with no lens gate. (3) re-scoped as SEAM_SUBJ_INTERPOSED (the strand is split_line's, FJ off too); gate section 48's successor sec. 49: release oral 1 Ne 21:20, 2 Ne 10:10, Jacob 4:17, Alma 2:30, 19:22, 26:20, 35:2, 51:20, Mormon 6:15; hold Mosiah 21:23 (the candidate also drops v5's S-a break '... with his guard, / discovered', which m87 takes by default; owed: the w101 join alone). Follow-up (1), the quotation stand-aside, waits for W121.",
-          "2026-12-07 follow-ups (2) and (3) LANDED e759e0c (v472): 9 per gates sec. 49, v5 diff + live MATCH by atu-method; retirements owed. Still owed: (1) quotation stand-aside (after W121); Mosiah 21:23's S-a re-lay."
+          "2026-12-07 follow-ups (2) and (3) LANDED e759e0c (v472): 9 per gates sec. 49, v5 diff + live MATCH by atu-method; retirements owed. Still owed: (1) quotation stand-aside (after W121); Mosiah 21:23's S-a re-lay.",
+          "2026-12-07 Mosiah 21:23's dropped S-a break traced to a period hung inside the interposed clause (seam_probe far edge on span); SEAM_SA_DEFAULT_KEEP (443acfe) restores it, zero-diff alone; Mosiah 21:23 released on sec. 48/49 lens verdicts (gates sec. 51). Gaps filed: FJ_WALK_SPAN, FJ_KIND_WERE_IT_NOT, FJ_CLOSED_VETO_RELAY, SA_FAR_EDGE_SPAN."
         ]
       },
       "FJ_RESUMPTIVE_OBJ": {
@@ -1389,6 +1390,34 @@
         "notes": [
           "2026-12-07 gate section 50 (wf_fca69cae-ee5) on SEAM_FJ_RESUMPTIVE_OBJ (readers-bofm 96c04ac): release oral Mosiah 26:35, 3 Ne 9:14, 9:20, 9:22, 15:1, Mormon 9:25; hold Mormon 8:14 (its candidate also carries the shipped engine's 'them / to get gain' split, W135_BELOW_BOUND). Re-keyed fixtures: FJ_SPAN_EXTENT must-not Mosiah 26:35 -> Mosiah 1:6; guard rows 3 Ne 15:1, Mosiah 26:35 -> Mosiah 18:30, Mosiah 1:6. Out of scope, listed by readers-bofm: a fronted object after an if-frame (Mosiah 26:29 = w186's verse; 3 Ne 27:16 with 'behold' between) and wh-/whatsoever objects (Mosiah 18:10, Alma 30:34, 42:21, 18:21, 43:10); atu-method to decide after release."
         ]
+      },
+      "FJ_WALK_SPAN": {
+        "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
+        "verses": "Mosiah 14:10",
+        "status": "owed (readers-bofm, Lane B): frame_join_site's walk over the governor's other dependents tests their parser span (span[x][0] < lo), so a stray mark hung on a dependent stops a frame join: Mosiah 14:10 (';' on 'prolong', a w106 temporal join missed). FJ_SPAN_EXTENT fixed the frame's own extent, not this walk. FW-PUNCT. Fix: read each dependent on its own words. Calibrate: must-find Mosiah 14:10 joins; must-not 2 Ne 9:16 (interposed for-clause) and Alma 6:3. Prerequisite of SA_FAR_EDGE_SPAN.",
+        "state": "owed",
+        "notes": []
+      },
+      "FJ_KIND_WERE_IT_NOT": {
+        "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
+        "verses": "Jacob 2:22, Mosiah 29:19, Alma 60:4",
+        "status": "owed (readers-bofm, Lane B): frame_kind does not read the inverted conditional 'were it not (that / for)' at Jacob 2:22, Mosiah 29:19, Alma 60:4, so their w101 (a) join is missed; 'had they been' (Mosiah 21:23) and 'were it not for him/that' at 2 Ne 1:24 / Mormon 4:4 (joined in sec. 48) are read. Find why these three differ; fix by the class, tree only. Calibrate: must-find Jacob 2:22; must-not a non-conditional 'were' clause. Prerequisite of SA_FAR_EDGE_SPAN.",
+        "state": "owed",
+        "notes": []
+      },
+      "FJ_CLOSED_VETO_RELAY": {
+        "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
+        "verses": "Hel 5:22, 3 Ne 12:1, Alma 15:18 (silent), Ether 12:37 (silent)",
+        "status": "owed (readers-bofm, Lane B): FRAME_JOIN's closed-only veto compares against a FRAME_JOIN-off layout that takes a newly visible frame edge first, then rejoins the frame and drops a later v5 break (Hel 5:22, 3 Ne 12:1; silent Alma 15:18, Ether 12:37). The comparison layout should hold the frame seam, not take it. Calibrate on those four. Prerequisite of SA_FAR_EDGE_SPAN.",
+        "state": "owed",
+        "notes": []
+      },
+      "SA_FAR_EDGE_SPAN": {
+        "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
+        "verses": "the 10-verse unscoped reach; 2 Ne 15:3, Moroni 5:1",
+        "status": "owed (readers-bofm, Lane B): the general rule: seam_probe reads every clause's far edge off its parser span, punctuation included (434 far edges stretched past their own words; 122 carry no S-a from any other rule). FW-PUNCT. The unscoped fix moves 10 verses, 8 away from v5, through FJ_WALK_SPAN, FJ_KIND_WERE_IT_NOT and FJ_CLOSED_VETO_RELAY; build only after those three land, then re-measure. Also owed with it: w130 at a parataxis tag's far edge (2 Ne 15:3 'I pray you, / betwixt me and my vineyard') and a verbless heading given its own line (Moroni 5:1); both appear only under this rule. Alma 32:26's guard row and 3 Ne 3:8's NONCLAUSAL liveness check move under it. The interposed case shipped as SEAM_SA_DEFAULT_KEEP.",
+        "state": "owed",
+        "notes": []
       }
     }
   },
