@@ -1339,7 +1339,7 @@
       "COMPARATIVE_THAN_SPLIT": {
         "found": "2026-12-06 gate section 39 (W181, Hel 4:25)",
         "verses": "Hel 4:25 'exceedingly more numerous / than they', Hel 13:26 'ye are worse / than they', 3 Ne 9:13 'were more righteous / than they' (every v5 line opening with 'than')",
-        "status": "owed: the engine bars FW-BAR-CORREL's comparative ... than (the default build makes the Hel 4:25 break); fix, reach report, then gate; Hel 4:25's W181 hold lifts and re-gates when it lands"
+        "status": "owed: the three are INPUT breaks (v4-assembled; Hel 13:26 from overrides.json, batch spray 162e364), not engine breaks (section 39 corrected); readers-bofm SEAM_COMPARATIVE_THAN (Lane B feec921) joins a barred input break and narrows the m105 word bar after 'than'; reach 7 oral verses; two-lens gate running (wf_aca5bd43-a73); Hel 4:25's W181 hold lifts on ACCEPT"
       },
       "ETH_PLURAL_SWAP": {
         "found": "2026-12-06 Stan flag, 1 Ne 12:17 'the temptations of the devil, which blindeth' shown in Modern as 'blinds' (he reads plural 'blind'); readers-bofm census eth-plural-census.tsv (34 hits, 32 verses, about half parse misreads; misses 12:17 itself)",
