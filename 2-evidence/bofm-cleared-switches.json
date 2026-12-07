@@ -1352,11 +1352,6 @@
         "verses": "1 Ne 12:17 (blindeth, hardeneth, leadeth: one subject), Hel 15:7 (leadeth; 'faith and repentance bringeth'), Hel 5:11, Mosiah 12:20, Moroni 7:24, plus the adjudicated census",
         "status": "1 Ne 12:17 landed (efe4bd8, v451) as Stan's reading of that verse. Everything else HELD for atu-nlp-wiki w185 (04237e0, audit pending; Stan to rule: (a) plural for plain plural subjects + N-of-N relative sites to a human list, (b) follow the head noun, (d) no change). Two-lens adjudication 2026-12-06 (wf_51137563-a4c; plural + skeptic lenses, decoys passed, 79 occurrences, 0 problems; private reviews/eth-plural-2026-12-06/eth-adjudication.json): PLURAL agreed 13 (1 Ne 14:28, 21:7, 22:1, 2 Ne 6:17, 11:1, 27:4, 31:2, Mosiah 12:20, Alma 51:37 second endeth, Hel 15:7 bringeth, Ether 12:28, Moroni 7:12 first cometh, 7:24); SINGULAR agreed 50 (no change); TWO_WAY agreed 10 (2 Ne 19:13, 27:14, Jacob 5:77 second cometh, Alma 34:15 x2, Hel 5:11, Mormon 9:34 x2, Ether 13:12, Moroni 8:28); SPLIT 6 (1 Ne 12:17 x3, which Stan ruled; Alma 42:26, Hel 14:2 first cometh, Hel 15:7 leadeth: treat as two-way). hath/doth round (readers-bofm census v2 4ba8ebd; wf_d994a2a1-4fd, decoys passed, 34 occurrences, 0 problems; eth-adjudication-v2.json): PLURAL agreed 5 (2 Ne 25:5 'mine eyes hath', 2 Ne 25:6 'the judgments of God, which hath', Alma 31:17 first 'traditions ..., which doth', 3 Ne 1:6 'your joy and your faith ... hath', 3 Ne 13:19 'moth and rust doth'); SINGULAR 24; TWO_WAY 4 (1 Ne 20:5 second hath 'my graven image, and my molten image', 1 Ne 20:16 'the Lord God, and his Spirit, hath sent me', Mosiah 3:25, Alma 31:17 second doth); SPLIT 1 (1 Ne 19:20 'workings ..., which doth weary me'). FINAL for w185 (both rounds, 1 Ne 12:17 excluded as ruled): plain plural 18, two-way 18, singular 74. All held for Stan's w185 ruling. w185 RULED (Stan 2026-12-06 'This is this children and non-native readers, so the most natural reading for them'; wiki 0db06f7, plain plurals confirmed 2940eb3): the 18 plain plurals ship. Two-way review (wf_44ad0772-4ac; naturalness + fidelity lenses, decoys passed, 0 problems; eth-twoway-result.json): agreed 13 - PLURAL (ship) 2 Ne 19:13 turn, 2 Ne 27:14 seem, Mormon 9:34 know x2, Hel 14:2 first come, Hel 15:7 lead, 1 Ne 19:20 do; SINGULAR (no change) Jacob 5:77 second comes, Alma 34:15 overpowers / brings, Hel 5:11 brings, Moroni 8:28 comes, Alma 31:17 second does. To Stan: Ether 13:12, Alma 42:26, 1 Ne 20:5 second hath, Mosiah 3:25 (lens split / unclear), and 1 Ne 20:16 (doctrinal)."
       },
-      "THAN_END_SIDE_EFFECTS": {
-        "found": "2026-12-06 gate section 40",
-        "verses": "3 Ne 11:40 (break inside a whoso subject clause), 3 Ne 9:13 (address left alone, FW-ADDRESS), 3 Ne 7:18 (so ... that result clause cut below the bound, w156 (b))",
-        "status": "landed (readers-bofm 32f6b6f, v464; verified v5 + live by atu-method). Close when the SEAM_THAN_END_FIX flag is retired. 3 Ne 7:18 continues under W156_BREAK_BELOW_BOUND."
-      },
       "OVERRIDE_BAR_CROSSINGS": {
         "found": "2026-12-06 overrides-bar audit (readers-bofm, private reviews/overrides-bar-audit-2026-12-06/); gated in atu-method gates sec. 41 (wf_a43ea555-145)",
         "verses": [
@@ -1581,6 +1576,12 @@
         "status": "shipped readers-bofm 2083ba7 (sw v460); the strait-beside-narrow exception reverted to Stan's ruling (sw v462, live spans verified by atu-method: strait -> narrow, straitness -> narrowness, doublet kept). Closed. Record: the ruling is the chosen option's wording, 'Every \"strait\" -> \"narrow\" except the doublet stays \"strait and narrow\"' (it had no preview); the 'for narrow is the gate' preview was on the Mix option shown beside it (readers-bofm f9a8d221, 2026-12-07T02:09Z).",
         "notes": [],
         "closed": "closed 2026-12-06: shipped 2083ba7, strait exception reverted to Stan's ruling (v462), all verified live by atu-method"
+      },
+      "THAN_END_SIDE_EFFECTS": {
+        "found": "2026-12-06 gate section 40",
+        "verses": "3 Ne 11:40 (break inside a whoso subject clause), 3 Ne 9:13 (address left alone, FW-ADDRESS), 3 Ne 7:18 (so ... that result clause cut below the bound, w156 (b))",
+        "status": "landed (readers-bofm 32f6b6f, v464; verified v5 + live by atu-method). Close when the SEAM_THAN_END_FIX flag is retired. 3 Ne 7:18 continues under W156_BREAK_BELOW_BOUND.",
+        "closed": "closed 2026-12-07: shipped 32f6b6f (3 Ne 9:13, Mormon 9:15; 3 Ne 11:40 lifted unchanged), flag retired 392d626 (v5 byte-identical); 3 Ne 7:18 continues under W156_BREAK_BELOW_BOUND"
       }
     }
   },
