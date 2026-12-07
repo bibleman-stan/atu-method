@@ -2009,6 +2009,14 @@
         "live": "sw v466; all 4 MATCH, Moroni 8:22 MATCH at v5 (atu-method livecheck)",
         "date": "2026-12-07",
         "notes": "Moroni 8:22 held under ud-fold-held (subject split under the fold; see ENGINE_BAR_MISFIRES notes). Input-guard veto fixtures re-derived in 7e17f56 (V1 Alma 45:18, V2 Jacob 1:11, V4b 3 Ne 1:8), same verdict off and on. Pre-existing, logged by readers-bofm: the guard calibration stops at Mosiah 4:30 (also at 392d626); fixtures Mosiah 26:32 and 4:30 owe re-deriving. Flag retired e6f9b35 (BAR_BOUNDARY = True constant, flags {}, 109 retired, v5 0 files changed; verified by atu-method 2026-12-07)."
+      },
+      {
+        "switch": "SEAM_SLOT_FILLED parts (a) + (b) (class COMPLEMENT_BAR_SLOT_FILLED; gate section 45)",
+        "commit": "readers-bofm ef0ce93 (merge 3cbf37d of 68cf392)",
+        "v5": "exactly 1 Ne 5:21, Mosiah 3:3, 18:29, 29:9, Alma 34:36, 37:32, each equal to the packet candidate, words identical",
+        "live": "sw v467; all 6 MATCH (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "Of the 11 released by sec. 45: 3 Ne 15:23, 3 Ne 17:2, Alma 6:5, Alma 62:50 wait on the rule_17 validator fix (branch rule17-fix); Alma 13:14 held at v5 (outer review, not m140). The 13 gate holds are on switch-gate-held. Flag stays until the 4 ship."
       }
     ]
   }
