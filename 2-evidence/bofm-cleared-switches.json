@@ -1043,7 +1043,8 @@
           "2026-12-06 section 23: barred-cut 92 gated - 11 released, 81 kept; next m140-grammar 96 + open-seam 6.",
           "2026-12-06 section 24: barred-cut release 4361f89 live MATCH v429 (10); Alma 11:25 lifted layout (dash split after 'unto thee--') to the next hold-lift packet; 2 Ne 10:24 lifts with SEAM_ASIDE_STRANDED.",
           "2026-12-06 section 25: m140 set gated - release Alma 3:11, 22:29, 46:35, 58:41, 3 Ne 28:6, Moroni 5:2, 9:25 (long lines) and Alma 20:26, Mormon 5:10 (open-seam splits); 93 kept. The first full pass over the held queue is complete.",
-          "2026-12-06: section 25's m140 seven live on v431 (d7de8da); Alma 20:26, Mormon 5:10 held for OUTER_ATU_CONTENT_RELEASE."
+          "2026-12-06: section 25's m140 seven live on v431 (d7de8da); Alma 20:26, Mormon 5:10 held for OUTER_ATU_CONTENT_RELEASE.",
+          "2026-12-07: Mosiah 27:16 (ud-fold-held) - its override carries w186 (a)'s lines ('Now I say unto thee: Go, / and remember …'; readers-bofm 58a3729). When the ud-fold hold lifts, atu-method gates the whole verse before it publishes (class W186_FLOOR_OVER_PRECEDENCE closed 8f280c5)."
         ]
       },
       "ENGINE_BAR_MISFIRES": {
@@ -1409,15 +1410,6 @@
           "2026-12-07 m151: Design A (post-layout attach at simulate()'s exit, token-keyed; same attach in publish after holds). bd6ff4b (join before layout) never publishes: 6 verses lose breaks and Moroni 5:2 would ship as one line via m140-released.txt. 25d2f39 not merged. Calibration per the tactical audit; no two-lens gate (ruled by name, nothing else moves asserted). Expected v5 diff: exactly the 42 closing Amens joined."
         ]
       },
-      "W186_FLOOR_OVER_PRECEDENCE": {
-        "found": "2026-12-07 Stan's rulings w187 (a), w174 (a), w186 (a) (atu-nlp-wiki 340be20; Stan's words verified in session ae6672c8 at 15:13:11Z); framework.md carried by atu-method",
-        "verses": "Mosiah 26:29, 26:32, 27:16",
-        "status": "owed (readers-bofm, Lane B): the floor wins over FW-PERFORMATIVE's precedence for a one- or two-word command after a first-person frame with a coordinated clause after it (w186 (a)): Mosiah 26:29 and 26:32 keep their published lines (their holds become correct-by-ruling); Mosiah 27:16 becomes 'Now I say unto thee: Go; / and remember ...' (overrides.json l.441; a join with a split). Engine: the precedence break must not fire where FW-RBAR-FLOOR bars the command's own line. Must-not: 3 Ne 14:1 (command with its own dependent), a third-person quotation frame (1 Ne 14:9), a 3+-word command. The Mosiah 26:29 S-b mistyping fix already shipped (SEAM_CONJ_FRONTED_OBJ c06d300). Reach against v5; two-lens gate.",
-        "state": "owed",
-        "notes": [
-          "2026-12-07 built (readers-bofm branch w186-floor 5cff75e + fc77671, base 3cbc35d; lane-b/w186-floor-reach.md). atu-method ruling on Alma 7:15 ('Yea, I say unto you / come and fear not,'): w186 (a) does not reach it; v5 stays. The command's coordinated clause must be one that can stand as a line: Mosiah 27:16's 'and remember the captivity of thy fathers ...' carries its own object, so 'Go' is a one-word command (the ruled site), while 7:15's 'and fear not' is a bare coordinated verb, 'a tail and not a line' (FW-TEST-FWD), so the command is 'come and fear not', four words, and 'Not reached: ... a command of three words or more' (FW-PERFORMATIVE). Alma 7:15 becomes a must-not; the switch then has no live layout change of its own (26:29, 26:32 correct-by-ruling; 27:16 by its override, ud-fold-held)."
-        ]
-      },
       "SHORT_QUOTE_FRAME_JOIN": {
         "found": "2026-12-07 Stan's flag in readers-bofm f9a8d221 15:22:05Z (\"\\\"And the angel said unto me: Look\\\" you're not consistent about look being on its own line or not\"); census bom-reader-private/reviews/short-quote-after-frame-2026-12-07/ (12 alone, 19 joined)",
         "verses": "1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 (join); to read one by one: 1 Ne 21:9 (x2), Jacob 5:23, Alma 5:33, Alma 20:4, Ether 12:26",
@@ -1749,6 +1741,16 @@
         "notes": [
           "2026-12-07 gates sec. 53 (wf_7ef47b38-5f0): Alma 7:8, 45:19, 30:49 released (30:49 by the ruling's wording). Sec. 54 (wf_e2f2e02f-aad): Mosiah 13:10 released (whole verse); 3 Ne 28:18 cleared for the hybrid layout (engine lines 1-2 + v5's break before 'uniting', the a70 verdict) via its overrides entry. Mosiah 4:30, Alma 18:3, Alma 40:21 stay review-held (FW-SIZE-OUTER; m140 per published break, not w187).",
           "2026-12-07: retired, readers-bofm c39ee1e (W187_THIS_MUCH_SPLIT = True; flags {}; name in retired; v5 0 files changed), verified by atu-method. Shipped bda5d35 (v477, live MATCH). Held sites Mosiah 4:30, Alma 18:3, Alma 40:21 stay held as m140 questions, not w187."
+        ]
+      },
+      "W186_FLOOR_OVER_PRECEDENCE": {
+        "found": "2026-12-07 Stan's rulings w187 (a), w174 (a), w186 (a) (atu-nlp-wiki 340be20; Stan's words verified in session ae6672c8 at 15:13:11Z); framework.md carried by atu-method",
+        "verses": "Mosiah 26:29, 26:32, 27:16",
+        "status": "closed: merged 58a3729, flag retired 8f280c5; Mosiah 27:16 waits on its ud-fold hold",
+        "state": "owed",
+        "notes": [
+          "2026-12-07 built (readers-bofm branch w186-floor 5cff75e + fc77671, base 3cbc35d; lane-b/w186-floor-reach.md). atu-method ruling on Alma 7:15 ('Yea, I say unto you / come and fear not,'): w186 (a) does not reach it; v5 stays. The command's coordinated clause must be one that can stand as a line: Mosiah 27:16's 'and remember the captivity of thy fathers ...' carries its own object, so 'Go' is a one-word command (the ruled site), while 7:15's 'and fear not' is a bare coordinated verb, 'a tail and not a line' (FW-TEST-FWD), so the command is 'come and fear not', four words, and 'Not reached: ... a command of three words or more' (FW-PERFORMATIVE). Alma 7:15 becomes a must-not; the switch then has no live layout change of its own (26:29, 26:32 correct-by-ruling; 27:16 by its override, ud-fold-held).",
+          "2026-12-07: merged 58a3729 (zero reach, no lens gate; Alma 7:15 must-not by FW-TEST-FWD's bare conjunct) and retired 8f280c5 (W186_FLOOR = True; flags {}; name in retired; v5 0 files changed since bda5d35), verified by atu-method. Still owed elsewhere: Mosiah 27:16 ships through its override when its ud-fold hold lifts - whole-verse gate then."
         ]
       }
     }
