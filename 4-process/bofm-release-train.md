@@ -33,6 +33,7 @@ Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short 
 
 - A switch that has shipped becomes the default. Its environment flag is **deleted** in the next release, not kept as a dead option.
 - Every default-off switch has a classification in the ledger's `unshipped_switch_status`. A switch with no classification is a finding (`loop_health.py`).
+- A switch read outside the engine (for example by `publish_edition.py`) must also count as on when its name is in edition-flags `retired`, not only in `flags`. Otherwise retiring it silently turns it off. W174's publish-step attach (m151 (3)) read only `flags`; readers-bofm caught it before retirement, 2026-12-07. Before retiring any switch, grep every script that reads edition-flags for its name. The publish after retirement must show v5 unchanged for that switch's verses.
 - Measurement modes (for example `SEAM_REACH_MODE`) are tools, not switches. They are classified as TOOL and never ship.
 
 ## 5. Stan's questions go out in one queue

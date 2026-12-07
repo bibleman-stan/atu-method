@@ -1407,7 +1407,8 @@
         "status": "owed (readers-bofm, Lane B): a closing Amen joins the sentence before it (FW-RBAR-LONE, w174 (a); FW-GUARD). All 42 published closing Amens, each now alone; 1 Ne 9:6, 1 Ne 14:30 (break in overrides.json), Moroni 4:3. First probe why the engine breaks before it (an input sentence break? a bar missing from the lone-word list?); prefer an existing bar (FW-RBAR-LONE's closed per-corpus list) over a new join pass; a new mechanism goes through the audit gate first (default #6). Must-not: an Amen that is not closing (if any). Reach against v5; two-lens gate.",
         "state": "owed",
         "notes": [
-          "2026-12-07 m151: Design A (post-layout attach at simulate()'s exit, token-keyed; same attach in publish after holds). bd6ff4b (join before layout) never publishes: 6 verses lose breaks and Moroni 5:2 would ship as one line via m140-released.txt. 25d2f39 not merged. Calibration per the tactical audit; no two-lens gate (ruled by name, nothing else moves asserted). Expected v5 diff: exactly the 42 closing Amens joined."
+          "2026-12-07 m151: Design A (post-layout attach at simulate()'s exit, token-keyed; same attach in publish after holds). bd6ff4b (join before layout) never publishes: 6 verses lose breaks and Moroni 5:2 would ship as one line via m140-released.txt. 25d2f39 not merged. Calibration per the tactical audit; no two-lens gate (ruled by name, nothing else moves asserted). Expected v5 diff: exactly the 42 closing Amens joined.",
+          "2026-12-07 landed fb1c458 (sw v478; 42 joins, 0 other; live MATCH). Closes when retirement is verified with the 42 kept."
         ]
       },
       "SHORT_QUOTE_FRAME_JOIN": {
@@ -2262,6 +2263,14 @@
         "live": "sw v477; all 5 MATCH, and every verse of Alma (1975), Mosiah (785) and 3 Nephi (785) MATCH v5 (atu-method livecheck; books/alma.html's 345-line diff checked)",
         "date": "2026-12-07",
         "notes": "Mosiah 13:10 off switch-gate-held; 3 Ne 28:18 off switch-gate-held and ud-fold-held. Mosiah 4:30, Alma 18:3, Alma 40:21 stay held. Overrides for 45:19 and 28:18 spliced into v4-assembled verbatim because bofm_generate --write has drifted from the committed assembled lines (~1,900 lines in Alma and 3 Ne; readers-bofm's finding: any overrides.json edit meets it). Retirement owed."
+      },
+      {
+        "switch": "SEAM_W174_AMEN_JOIN (class W174_AMEN_JOIN; m151 Design A; no lens gate, ruled by name)",
+        "commit": "readers-bofm fb1c458 (merge b02d25d of 252ab28; bd6ff4b / 25d2f39 parked, never merged)",
+        "v5": "exactly 42 verses, each HEAD v5 with its last two lines joined, the last a lone Amen (atu-method amen_diff check: 42 joins, 0 other changes; 29 by the engine, 13 held verses by publish's attach after holds)",
+        "live": "sw v478; 1 Ne 9:6, 14:30, 2 Ne 31:21, 33:15, Jacob 6:13, Mosiah 5:15, Alma 7:27 (held), 13:9, 42:31, 3 Ne 11:25, Moroni 5:2, 10:34 MATCH (atu-method livecheck); Jacob 6:13 keeps 'Finally, I bid you farewell,'; Moroni 5:2 not one line",
+        "date": "2026-12-07",
+        "notes": "Retirement trap found by readers-bofm before it fired: publish_edition's attach read only flags; fixed so the attach step also reads retired. Release-train sec. 4 now requires the check. Retirement rides the next publish with SHORT_QUOTE; that v5 diff must be exactly the six 1 Ne joins (13 extra verses would mean the attach stopped)."
       }
     ]
   }
