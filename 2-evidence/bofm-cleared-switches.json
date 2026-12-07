@@ -1355,7 +1355,7 @@
       "THAN_END_SIDE_EFFECTS": {
         "found": "2026-12-06 gate section 40",
         "verses": "3 Ne 11:40 (break inside a whoso subject clause), 3 Ne 9:13 (address left alone, FW-ADDRESS), 3 Ne 7:18 (so ... that result clause cut below the bound, w156 (b))",
-        "status": "gated (atu-method gates sec. 42, wf_d80e531c-c48): SEAM_THAN_END_FIX (readers-bofm 33eff30) released, both lenses ACCEPT on 3 Ne 9:13 and Mormon 9:15; holds lift for 3 Ne 9:13 and 3 Ne 11:40 (equal to v5); 3 Ne 7:18 stays held under W156_BREAK_BELOW_BOUND. Awaiting merge, release and verification."
+        "status": "landed (readers-bofm 32f6b6f, v464; verified v5 + live by atu-method). Close when the SEAM_THAN_END_FIX flag is retired. 3 Ne 7:18 continues under W156_BREAK_BELOW_BOUND."
       },
       "OVERRIDE_BAR_CROSSINGS": {
         "found": "2026-12-06 overrides-bar audit (readers-bofm, private reviews/overrides-bar-audit-2026-12-06/); gated in atu-method gates sec. 41 (wf_a43ea555-145)",
@@ -1963,6 +1963,14 @@
         "live": "sw v463; livecheck MATCH (atu-method)",
         "date": "2026-12-06",
         "notes": "Correction to atu-method's release message: it said only the first two lines change and that the long line was 'already past the bound before the switch'. That was true of the switch-off build, not of the published lines, which broke the long line in three places. The release rests on section 40's two-lens ACCEPT of exactly this v5 -> on-build change (no open seam in the long line), the m140 basis."
+      },
+      {
+        "switch": "SEAM_THAN_END_FIX (class THAN_END_SIDE_EFFECTS; gate section 42)",
+        "commit": "readers-bofm 32f6b6f (merge of Lane B 33eff30)",
+        "v5": "exactly 3 Ne 9:13 and Mormon 9:15, words identical, whole verses equal to the gated lines; 3 Ne 11:40 lifted, unchanged",
+        "live": "sw v464; 3 Ne 9:13, 11:40, Mormon 9:15 MATCH (atu-method livecheck)",
+        "date": "2026-12-07",
+        "notes": "Mormon 9:15 was also on ud-fold-held.txt; readers-bofm lifted that hold too. Safe here only because the whole published verse equals the gated packet lines (verified by atu-method), so the fold hold guarded no other change in it. Flag retirement owed (release train sec. 4)."
       }
     ]
   }
