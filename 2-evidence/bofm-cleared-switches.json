@@ -1389,7 +1389,7 @@
           "2 Ne 33:9",
           "Jacob 6:11"
         ],
-        "status": "shipped readers-bofm 2083ba7 (sw v460), live spans verified by atu-method. OPEN: the six strait-beside-narrow sites keep 'strait', readers-bofm's extension of Stan's strait ruling; that ruling (AskUserQuestion answer 2026-12-07T02:10Z, readers-bofm f9a8d221) reads 'Every \"strait\" -> \"narrow\" except the doublet stays \"strait and narrow\"'. To Stan.",
+        "status": "shipped readers-bofm 2083ba7 (sw v460); the strait-beside-narrow exception reverted to Stan's ruling (sw v462, live spans verified by atu-method: strait -> narrow, straitness -> narrowness, doublet kept). Closed. Record: the ruling is the chosen option's wording, 'Every \"strait\" -> \"narrow\" except the doublet stays \"strait and narrow\"' (it had no preview); the 'for narrow is the gate' preview was on the Mix option shown beside it (readers-bofm f9a8d221, 2026-12-07T02:09Z).",
         "notes": []
       }
     }
