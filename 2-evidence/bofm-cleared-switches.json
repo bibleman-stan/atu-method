@@ -1452,6 +1452,12 @@
         "verses": "3 Ne 12:22 (must-find: 'and whosoever shall say, Thou fool, shall be in danger of hell fire.' one line; must-not: the verse's line 2 'And whosoever shall say to his brother, Raca, shall be in danger of the council;' unchanged)",
         "status": "owed (Lane B): the subject bar (m105, FW-GUARD-STATUS; SEAM_SUBJECT_BAR_ALL) misses a whosoever free-relative subject cut from its predicate below the bound; probe why it does not fire here, census the class, reach report, then two-lens gate. 3 Ne 12:22 stays switch-gate-held until then.",
         "notes": []
+      },
+      "W190_TRAILING_ATTRIBUTION_JOIN": {
+        "found": "2026-12-07 atu-nlp-wiki w190 (a) (a2325c7; Stan 'w190 - a', wiki session ae6672c8 18:15Z, verified by atu-method), from Stan's 1 Ne 12:19 flag",
+        "verses": "wiki count, 11 published breaks: 1 Ne 12:19, 14:27; 2 Ne 2:30, 6:9; Alma 12:22, 30:50; Hel 8:20, 9:15; 3 Ne 1:20, 28:23; Mormon 8:16. Must-not: 1 Ne 19:8, Alma 41:2, 1 Ne 19:10 (angel), Jarom 1:10 (interrupting); 2 Ne 25:19, Ether 1:33 (fronted); past-bound sites (1 Ne 19:10 Zenos, WoM 1:11, 3 Ne 1:26, Moroni 7:30) under FW-SIZE-OUTER",
+        "status": "owed (Lane B): a join weight (not a bar, w143 (b)'s form) on a trailing 'according to the word(s) of' + speaker below the outer bound, in FW-SEAM-SC as carried 2026-12-07; no sense detector needed for trailing sites (conformity joins under w130 too). Reach report first, with Skousen beside each changed line (he splits 7 of 11), then two-lens gate. 1 Ne 12:19 was released under m140 with the reason pair whole - read its whole verse against the new line in the reach.",
+        "notes": []
       }
     }
   },
