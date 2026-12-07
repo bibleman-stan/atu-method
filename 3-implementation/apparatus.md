@@ -34,6 +34,8 @@ The apparatus produces five sibling readers sharing one design language. When co
 
 **Cross-sibling unification.** KJV is the unifying English voice across NT (gnt-reader) and OT (tanakh-reader). The swap-system is the unifying accessibility layer across the English-bearing readers. The ATU break is the unifying reading rhythm. The topbar / pill / settings sheet UX is identical.
 
+**Two offerings, two pills** (Stan 2026-12-06: *"the lines and the word swaps are truly two different value-added propositions"*; *"we might do the same with the other readers, but for now, send the directive to BofM reader"*). The lines change layout and never a word; the swaps change words and so carry meaning risk. bomreader gets a *Lines* pill (on = ATU lines, off = traditional verses) beside *Modern*, the two combining freely and described as separate offerings, and the swaps get their own review starting from an inventory. BoFM first; the other readers may follow.
+
 ## How the KJV-anchored English layer is produced
 
 For non-English readers (gnt, tanakh), the English layer is **not generated translation**. It is KJV verbatim text distributed per source-language ATU line by Strong's-number matching:
