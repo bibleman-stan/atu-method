@@ -1236,6 +1236,48 @@
         "notes": [
           "a21 (i) releases a finite purpose clause that is part of a stack of that-clauses (a32: 'Purpose stacks (that ... may/might) are a21 and unchanged'); the engine had D4 standing in for it. Build a21 (i)'s release structurally; must-find 2 Ne 32:9 '/ that thy performance may be', Mosiah 18:10 '/ that he may pour out his Spirit'."
         ]
+      },
+      "FJ_AS_UNNAMED_FRAME": {
+        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
+        "verses": "2 Ne 15:24, 20:14, Mosiah 14:7, 17:15, 3 Ne 22:9, Ether 3:16, Alma 13:10, 22:34, 42:6, 44:11; consistency holds 2 Ne 9:6, 10:21, 20:26, 24:24, Mosiah 1:17, Alma 38:2, 42:10, 44:14, 46:24, 49:15, 54:8, Hel 8:14 (held at v5)",
+        "status": "owed: the engine joins non-temporal 'as' frames (simile/manner, similarity as...so, comment, causal) that FW-KEEP-JD does not name; question to atu-nlp-wiki 2026-12-06. Until it rules: keep these kinds out of frame_join_site (temporal 'as', 'as soon as', 'as often as', 'inasmuch/insomuch as', the oath and the proportional as...so stay in)",
+        "state": "owed",
+        "notes": []
+      },
+      "FJ_TAIL_ONLY_STACK": {
+        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
+        "verses": "Mosiah 15:6, Alma 30:29, 56:41, 1 Ne 4:32 (held at v5)",
+        "status": "owed: tail-only joins v2 still makes: stacked or restating frame, a past-bound frame with only its last piece joined (Alma 30:29, about 41 syllables, should go to review), formula plus adverb head, an oath inside a resumed protasis",
+        "state": "owed",
+        "notes": []
+      },
+      "FJ_WRONG_MAIN_CLAUSE": {
+        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
+        "verses": "Alma 14:27, 32:13, 37:43, 22:6, 2 Ne 31:20 (held at v5)",
+        "status": "owed: a frame joined to a clause it does not front: the formula's own content read as a frame; a join across '; for'; an interposed parenthetical, quotative tag or direct quotation absorbed",
+        "state": "owed",
+        "notes": []
+      },
+      "FJ_EXCEPT_LEAK": {
+        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
+        "verses": "Moroni 7:6 (held at v5)",
+        "status": "owed: an 'if' frame reaches its clause by taking an 'except' frame along; fix (5) must also block a join whose span includes an except/unless/save frame",
+        "state": "owed",
+        "notes": []
+      },
+      "FJ_NONFRAME_RELAYOUT": {
+        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
+        "verses": "Jacob 7:14, Alma 19:29, 1 Ne 13:37, 1 Ne 4:32 (oath line) (held at v5)",
+        "status": "owed: a removed break with frame_join_site none (an 'inferred re-layout'); the switch has no basis for it, so it must not remove breaks outside the frame-clause seam",
+        "state": "owed",
+        "notes": []
+      },
+      "FJ_ASIDE_IN_FRAME": {
+        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
+        "verses": "Mosiah 16:6, Alma 56:46 (held at v5)",
+        "status": "owed: an interposed aside folded into the 'whole frame'; whether w105 reaches a w101 frame is asked of atu-nlp-wiki; Alma 14:18's added break at an unclassified relative is held with it",
+        "state": "owed",
+        "notes": []
       }
     }
   },
@@ -1431,7 +1473,7 @@
     "about": "m147 (Stan 2026-12-06): each switch or pin set is gated against current main and released alone; at most `cap` in flight (built, not yet live-checked). readers-bofm keeps in_flight current; loop_health warns past the cap. 4-process/bofm-release-train.md.",
     "cap": 3,
     "in_flight": [
-      "FRAME_JOIN v2 (readers-bofm 1b9d43f) -> full two-lens waves running (4 workflows, 18 packets, 659 verses)"
+      "SEAM_FRAME_JOIN v2 release of 621 (38 held) + 1 Ne 11:7 pin amend (gate section 34) -> readers-bofm to ship"
     ],
     "landed": [
       {
