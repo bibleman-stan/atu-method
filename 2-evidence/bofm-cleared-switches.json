@@ -2096,7 +2096,7 @@
         "v5": "exactly the 9 of gates sec. 49 (1 Ne 21:20, 2 Ne 10:10, Jacob 4:17, Alma 2:30, 19:22, 26:20, 35:2, 51:20, Mormon 6:15), each equal to the packet candidate, words identical; 3 Ne 3:8 unchanged (equals v5)",
         "live": "sw v472; all 9 MATCH (atu-method livecheck)",
         "date": "2026-12-07",
-        "notes": "3 Ne 3:8 off switch-gate-held; 2 Ne 10:10, Alma 19:22 off ud-fold-held on the whole-verse check. Mosiah 21:23 held (its S-a re-lay owed). Flag retirements owed for both."
+        "notes": "3 Ne 3:8 off switch-gate-held; 2 Ne 10:10, Alma 19:22 off ud-fold-held on the whole-verse check. Mosiah 21:23 held (its S-a re-lay owed). Both flags retired 3760415 (FJ_NONCLAUSAL_PIECE and SUBJ_INTERPOSED = True constants, flags {}, 117 retired, v5 0 files; verified by atu-method 2026-12-07)."
       }
     ]
   }
