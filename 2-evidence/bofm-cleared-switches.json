@@ -545,7 +545,8 @@
           "2026-12-06: Mosiah 4:24's 'sufficient, that ye remain' is now ruled a correlative (w154 (a)) and joins; Stan's pin (readers-bofm c25a3c8) verified live 2026-12-06. Still a must-find for W115's re-gate ('/ I mean all you').",
           "2026-12-06 overrides-bar audit (readers-bofm; private reviews/overrides-bar-audit-2026-12-06/, atu-method triage atu-method-triage.tsv): Alma 9:18 'I say unto you / that if ye persist' is barred, not weighed.",
           "2026-12-07 readers-bofm w115a f4d48eb (calibration + one fixture; reach lane-b/w115a-reach.md, 34 oral / 26 silent): Alma 9:18 'I say unto you / that if ye persist' is not W115A's - it is a performative's 'that'-content, licensed by SEAM_W121's w121 (b) weight; triage row moved to W121_INDIRECT_SPEECH_WEIGHED. atu-method ruling on the weight overlap: FW-BAR-COMP's w121 (b) sentence names the performative's content clause with or without the complementizer ('I say unto you [that] ...'), so one seam carries ONE join-default - w121 (b)'s - and W115A must not add its own -2 where w121 (b) applies (2 Ne 31:6's indirect question included). W115A's own work is FW-PERFORMATIVE's precedence (a direct question, command or wish after a first-person frame takes a clause seam by default). Rebuild without stacking, then reach and gate.",
-          "2026-12-07 gate section 46 (wf_cf97d4b3-93e) on the rebuilt, de-stacked SEAM_W115A (5159ad8): release oral Mosiah 4:23, 12:1, 12:26, 29:8, Alma 5:6, 5:9, 5:11, 5:16, 5:19, 5:20, 5:30, 5:57, 7:15, 26:33, 32:10, 39:17, Hel 9:26, 3 Ne 12:34, 12:44; hold Mosiah 26:29 (precedence vs floor, to atu-nlp-wiki), Alma 24:13, 26:36, 37:45, 3 Ne 13:25, 3 Ne 14:1 (re-lays outside the switch's seam; W115A's own break right in all six)."
+          "2026-12-07 gate section 46 (wf_cf97d4b3-93e) on the rebuilt, de-stacked SEAM_W115A (5159ad8): release oral Mosiah 4:23, 12:1, 12:26, 29:8, Alma 5:6, 5:9, 5:11, 5:16, 5:19, 5:20, 5:30, 5:57, 7:15, 26:33, 32:10, 39:17, Hel 9:26, 3 Ne 12:34, 12:44; hold Mosiah 26:29 (precedence vs floor, to atu-nlp-wiki), Alma 24:13, 26:36, 37:45, 3 Ne 13:25, 3 Ne 14:1 (re-lays outside the switch's seam; W115A's own break right in all six).",
+          "2026-12-07 w186 (a) ruled (Stan): Mosiah 26:29 and 26:32 keep their published lines; the build is W186_FLOOR_OVER_PRECEDENCE."
         ]
       },
       "W115_ADDRESS_MEMBERS": {
@@ -1407,6 +1408,27 @@
         "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
         "verses": "the 10-verse unscoped reach; 2 Ne 15:3, Moroni 5:1",
         "status": "owed (readers-bofm, Lane B): the general rule: seam_probe reads every clause's far edge off its parser span, punctuation included (434 far edges stretched past their own words; 122 carry no S-a from any other rule). FW-PUNCT. The unscoped fix moves 10 verses, 8 away from v5, through FJ_WALK_SPAN, FJ_KIND_WERE_IT_NOT and FJ_CLOSED_VETO_RELAY; build only after those three land, then re-measure. Also owed with it: w130 at a parataxis tag's far edge (2 Ne 15:3 'I pray you, / betwixt me and my vineyard') and a verbless heading given its own line (Moroni 5:1); both appear only under this rule. Alma 32:26's guard row and 3 Ne 3:8's NONCLAUSAL liveness check move under it. The interposed case shipped as SEAM_SA_DEFAULT_KEEP.",
+        "state": "owed",
+        "notes": []
+      },
+      "W187_THIS_MUCH_SPLIT": {
+        "found": "2026-12-07 Stan's rulings w187 (a), w174 (a), w186 (a) (atu-nlp-wiki 340be20; Stan's words verified in session ae6672c8 at 15:13:11Z); framework.md carried by atu-method",
+        "verses": "Mosiah 4:30, 13:10, Alma 7:8, 18:3, 40:21, 45:19, Hel 9:15, 3 Ne 28:18",
+        "status": "owed (readers-bofm, Lane B): a forward-pointing object (this much / this before its verb) fills the slot; the content, with or without 'that', is in apposition and the break before it is an S-a seam taken by default (FW-BAR-COMP, w187 (a)). Split Mosiah 4:30, 13:10, Alma 7:8, 18:3, 40:21, 45:19; Hel 9:15 stays; 3 Ne 28:18: repair the barred 'But this much / I know' cut (m104) and open the break before 'they did go forth'. The shipped SLOT_REOPEN / SLOT_FILLED reopen and the speech-frame bar must stand aside for this class (Alma 7:8 is barred today); the Mosiah 4:30 must-not in the calibrations reverses (mark it as reversed by w187, not deleted silently). overrides.json: Alma 45:19 (551651c), Hel 9:15, 3 Ne 28:18 (a73b5fe). Must-not: Alma 7:9 (quotation frame), 3 Ne 15:16, Mosiah 27:27, Alma 34:36. Reach against v5; two-lens gate on every changed verse (it checks the build applies the ruling, not the ruling).",
+        "state": "owed",
+        "notes": []
+      },
+      "W174_AMEN_JOIN": {
+        "found": "2026-12-07 Stan's rulings w187 (a), w174 (a), w186 (a) (atu-nlp-wiki 340be20; Stan's words verified in session ae6672c8 at 15:13:11Z); framework.md carried by atu-method",
+        "verses": "42 closing Amens; 1 Ne 9:6, 1 Ne 14:30, Moroni 4:3",
+        "status": "owed (readers-bofm, Lane B): a closing Amen joins the sentence before it (FW-RBAR-LONE, w174 (a); FW-GUARD). All 42 published closing Amens, each now alone; 1 Ne 9:6, 1 Ne 14:30 (break in overrides.json), Moroni 4:3. First probe why the engine breaks before it (an input sentence break? a bar missing from the lone-word list?); prefer an existing bar (FW-RBAR-LONE's closed per-corpus list) over a new join pass; a new mechanism goes through the audit gate first (default #6). Must-not: an Amen that is not closing (if any). Reach against v5; two-lens gate.",
+        "state": "owed",
+        "notes": []
+      },
+      "W186_FLOOR_OVER_PRECEDENCE": {
+        "found": "2026-12-07 Stan's rulings w187 (a), w174 (a), w186 (a) (atu-nlp-wiki 340be20; Stan's words verified in session ae6672c8 at 15:13:11Z); framework.md carried by atu-method",
+        "verses": "Mosiah 26:29, 26:32, 27:16",
+        "status": "owed (readers-bofm, Lane B): the floor wins over FW-PERFORMATIVE's precedence for a one- or two-word command after a first-person frame with a coordinated clause after it (w186 (a)): Mosiah 26:29 and 26:32 keep their published lines (their holds become correct-by-ruling); Mosiah 27:16 becomes 'Now I say unto thee: Go; / and remember ...' (overrides.json l.441; a join with a split). Engine: the precedence break must not fire where FW-RBAR-FLOOR bars the command's own line. Must-not: 3 Ne 14:1 (command with its own dependent), a third-person quotation frame (1 Ne 14:9), a 3+-word command. The Mosiah 26:29 S-b mistyping fix already shipped (SEAM_CONJ_FRONTED_OBJ c06d300). Reach against v5; two-lens gate.",
         "state": "owed",
         "notes": []
       }
