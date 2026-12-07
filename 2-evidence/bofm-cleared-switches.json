@@ -1305,6 +1305,26 @@
         "found": "2026-12-06 gate section 37 (SEAM_A21_STACK, Q2)",
         "verses": "Ether 1:34 ('will not confound us, / that we may not understand'), Alma 33:21 ('would not cast about your eyes, / that ye might perish')",
         "status": "owed: a21 'Never split inside the scope of a negation' is not built; both lenses read the scope as the negated predicate's subtree. Bar any a21 release there; must-not the two verses; build with the A21_STACK re-cut."
+      },
+      "W179_VERB_CLASSES": {
+        "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
+        "verses": "speech class gains show, promise, teach, exhort, threaten, inquire (finite content clause); thought class = the mental verbs; perception stays out (1 Ne 13:38 must-not)",
+        "status": "owed: readers-bofm reach report on the widened speech class, then gate"
+      },
+      "W181_EXCEPT_FRAMES": {
+        "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
+        "verses": "fronted except / unless / save clauses; wiki census: 41 published splits close (43 less Mosiah 11:23, 12:8)",
+        "status": "owed: except / unless / save into frame_kind under the site test; reach report before the flag (m41), then gate"
+      },
+      "W183_AS_SINCE_FRAMES": {
+        "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
+        "verses": "every fronted finite adverbial as (causal, analogy, simile / manner, comment) and fronted causal since; w105 lift kept off w101 frames (Alma 56:46). Overlaps FJ_AS_UNNAMED_FRAME",
+        "status": "owed: reach report by kind (m41), then gate; folds FJ_AS_UNNAMED_FRAME"
+      },
+      "W182_D4_SISTER": {
+        "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
+        "verses": "Alma 55:1, Hel 16:4, 3 Ne 11:14, 2 Ne 32:9 earn no D4 (i)",
+        "status": "owed: the D4 (i) sister test; the narrowing waits at 2 Ne 32:9 while A21_STACK_RELEASE is parked (published lines kept)"
       }
     }
   },
