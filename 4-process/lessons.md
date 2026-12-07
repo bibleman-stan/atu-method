@@ -201,3 +201,11 @@ Same class as the entry above: a claim about this repo's own canon, or about rea
 - **"The length limit"**, said to Stan of the 35-syllable bound. FW-SIZE-OUTER calls it "a strong size pressure, not a law", and below it only weights act (FW-KEEP-CEIL, w114 (a)). Stan caught it.
 
 **What this shows:** two lessons on one class, and standing default #7 already states the rule. The rule is not missing. What is missing is a check: every gate this repo runs reads files, and none reads an outgoing message. All four instances were caught by a reader (the wiki, readers-bofm, Stan), never by the machinery. Enforcement proposal: Pending-Decisions m137.
+
+### [2026-12-07] A calibration that could not fail, because its exemption list only grew
+
+readers-bofm's input-guard calibration demotes a failed fixture to a printed note while any unshipped switch is on, since a reach run under a new switch may legitimately move a fixture. The list it checked (`_batch_on`) also counted retired switches, which are constants and always on. From the first retirement onward, every publish run had a "switch on", so **no fixture failure could ever fail a build**. That is how merge e775b67 silently blinded two veto fixtures (Jacob 1:11, 1 Ne 4:35) that SEAM_BAR_NAMING_SCOPE turned into no-ops, while the release still built. readers-bofm found it while re-deriving fixtures (60f9536); fixed in 6c165fd: shipped switches never count, and the calibration first asserts that a planted failure raises.
+
+**The class:** an escape hatch whose trigger set grows monotonically (here, a list the release train appends to on every retirement) ends up always open. The litmus extends default #6's "a zero is a claim too": a gate that has not failed in a long time must show that it *can* fail. Any check with a "demote to note when X" branch must assert in its own calibration that, in a normal run, X is false and a planted failure raises.
+
+**What caught it:** readers-bofm's own fixture work, prompted by atu-method's "no-op notes are not allowed". Not a release check: the v5 diff and the live check see output, never whether a self-check still bites.
