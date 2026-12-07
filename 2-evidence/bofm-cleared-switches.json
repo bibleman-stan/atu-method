@@ -1414,7 +1414,9 @@
         "verses": "42 closing Amens; 1 Ne 9:6, 1 Ne 14:30, Moroni 4:3",
         "status": "owed (readers-bofm, Lane B): a closing Amen joins the sentence before it (FW-RBAR-LONE, w174 (a); FW-GUARD). All 42 published closing Amens, each now alone; 1 Ne 9:6, 1 Ne 14:30 (break in overrides.json), Moroni 4:3. First probe why the engine breaks before it (an input sentence break? a bar missing from the lone-word list?); prefer an existing bar (FW-RBAR-LONE's closed per-corpus list) over a new join pass; a new mechanism goes through the audit gate first (default #6). Must-not: an Amen that is not closing (if any). Reach against v5; two-lens gate.",
         "state": "owed",
-        "notes": []
+        "notes": [
+          "2026-12-07 m151: Design A (post-layout attach at simulate()'s exit, token-keyed; same attach in publish after holds). bd6ff4b (join before layout) never publishes: 6 verses lose breaks and Moroni 5:2 would ship as one line via m140-released.txt. 25d2f39 not merged. Calibration per the tactical audit; no two-lens gate (ruled by name, nothing else moves asserted). Expected v5 diff: exactly the 42 closing Amens joined."
+        ]
       },
       "W186_FLOOR_OVER_PRECEDENCE": {
         "found": "2026-12-07 Stan's rulings w187 (a), w174 (a), w186 (a) (atu-nlp-wiki 340be20; Stan's words verified in session ae6672c8 at 15:13:11Z); framework.md carried by atu-method",
