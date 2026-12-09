@@ -1478,6 +1478,12 @@
         "verses": "within-bound census of input lines: 996 unclassed, 45 a70-defining, 2 that-relative clause-final seams barred",
         "status": "owed: w87 (b) states no outer-bound floor; trial lifting the bar with line lengths before/after running; no release until atu-method has read it; the numbers go to atu-nlp-wiki for Stan's size question",
         "notes": []
+      },
+      "W196_PURPOSE_MODALS": {
+        "found": "2026-12-09 atu-nlp-wiki w196 (a) (Stan 'w196 - a', 23:36Z, verified), from Alma 58:20",
+        "verses": "must-find Alma 58:20 last line joins (its first break stays held, w195); must-not: complement and result that-clauses with should/could/would",
+        "status": "owed (Lane B): widen is_purpose_that to that + should / can / could / would beside may / might, 17-word cap (m122); reach report first, then two-lens gate",
+        "notes": []
       }
     }
   },
