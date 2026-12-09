@@ -1463,13 +1463,20 @@
         "notes": [
           "Hel 3:33: the engine's line splits a noun from its defining relative ('the / people who professed'); a fix to read before the pin could ever release.",
           "w178 (a) (Stan 2026-12-07) is expected to move 1 Ne 10:11 and 10:17 off the m92 path: they follow by rule.",
-          "2026-12-09 w194 / m153: 1 Ne 10:5 pin becomes three lines (m92, no exit)."
+          "2026-12-09 w194 / m153: 1 Ne 10:5 pin becomes three lines (m92, no exit).",
+          "2026-12-09: Alma 58:20 break before 'that they should not return' stands because BOFM-R7 / is_purpose_that name only 'that ... may/might'; whether 'should' purpose clauses join is asked of atu-nlp-wiki. No build."
         ]
       },
       "W176_COORD_FRAMES_BREAK": {
         "found": "2026-12-09 atu-nlp-wiki w176 (a) + w193 (a) (3563cb4, 20730f2; Stan verified in wiki session ae6672c8)",
         "verses": "must-find Alma 22:18, Hel 15:12 (published joined, readers-bofm a7bb298), 1 Ne 10:11 (already so); Alma 58:20 HELD (w195 open)",
         "status": "owed (Lane B): the frame join reaches only the frame next to the main clause when two fronted frames joined by and/or, the second with its own subject, stand before it, formula verses included; reach report, then two-lens gate",
+        "notes": []
+      },
+      "W87B_BELOW_BOUND_FLOOR": {
+        "found": "2026-12-09 atu-nlp-wiki build-gap reading, confirmed by readers-bofm run (private w87b-floor-2026-12-09)",
+        "verses": "within-bound census of input lines: 996 unclassed, 45 a70-defining, 2 that-relative clause-final seams barred",
+        "status": "owed: w87 (b) states no outer-bound floor; trial lifting the bar with line lengths before/after running; no release until atu-method has read it; the numbers go to atu-nlp-wiki for Stan's size question",
         "notes": []
       }
     }
