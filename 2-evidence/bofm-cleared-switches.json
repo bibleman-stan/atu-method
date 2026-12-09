@@ -1462,8 +1462,15 @@
         "status": "owed: each remaining pin is released by its exit, largest first after the current builds - INV_COP_SWITCH_RELEASE (3 pins), then NOUN_APPOS_REVIEW_SUBCLASSES (9 pins; atu-method reads the leads against w121 (b) / w124 (a) and either rules the build classes or files the question at atu-nlp-wiki), then the m148 gate of non-Stan lines copied into class pins (1 Ne 9:1 and 9 others), SEAM_SYLLABLE_BOUND, SEAM_W130, W88_NOT_BUILT, SEAM_W143, w175 and the singles. Five class pins froze published lines that later rulings changed (w101 (a), m107, m33, FW-RBAR-SUBJ, w181 (a)): their non-Stan lines go to the next two-lens gate as pin-adjacent items (m148). readers-bofm corrects stale exits in final-pins.json (1 Ne 9:1, Mosiah 4:24 from W121, 1 Ne 11:11 from w180).",
         "notes": [
           "Hel 3:33: the engine's line splits a noun from its defining relative ('the / people who professed'); a fix to read before the pin could ever release.",
-          "w178 (a) (Stan 2026-12-07) is expected to move 1 Ne 10:11 and 10:17 off the m92 path: they follow by rule."
+          "w178 (a) (Stan 2026-12-07) is expected to move 1 Ne 10:11 and 10:17 off the m92 path: they follow by rule.",
+          "2026-12-09 w194 / m153: 1 Ne 10:5 pin becomes three lines (m92, no exit)."
         ]
+      },
+      "W176_COORD_FRAMES_BREAK": {
+        "found": "2026-12-09 atu-nlp-wiki w176 (a) + w193 (a) (3563cb4, 20730f2; Stan verified in wiki session ae6672c8)",
+        "verses": "must-find Alma 22:18, Hel 15:12 (published joined, readers-bofm a7bb298), 1 Ne 10:11 (already so); Alma 58:20 HELD (w195 open)",
+        "status": "owed (Lane B): the frame join reaches only the frame next to the main clause when two fronted frames joined by and/or, the second with its own subject, stand before it, formula verses included; reach report, then two-lens gate",
+        "notes": []
       }
     }
   },
@@ -1528,7 +1535,8 @@
     "SEAM_FRAME_JOIN_EXCEPT": "TOOL - measurement only, never a publish (seam_sim comment: lists the reach of fronted except / unless frames for a w181 ruling); the build is W181_EXCEPT_FRAMES. classified by atu-method 2026-12-07 from seam_sim HEAD comments, the ledger and readers-bofm's private switch classification 2026-12-06",
     "SEAM_SYLLABLE_BOUND": "OWED - the outer bound in syllables (FW-SIZE-OUTER), tracked under OUTER_BOUND_WORD_PROXY (and part of INPUT_BREAK_GUARD: Alma 19:11's hold ships after it); retires W102 (B); reach report and gate before it ships. classified by atu-method 2026-12-07 from seam_sim HEAD comments, the ledger and readers-bofm's private switch classification 2026-12-06",
     "SEAM_W143 / W143_SUBJ": "OWED - w143 (b) appositive join with w118 folded in (FW-SEAM-SC), and m105's subject guard; tracked under W143_APPOSITIVE_JOIN_REACH (build + two-lens gate). classified by atu-method 2026-12-07 from seam_sim HEAD comments, the ledger and readers-bofm's private switch classification 2026-12-06",
-    "SEAM_W87B": "OWED - ruled by w178 (a) 2026-12-07; reach + two-lens gate under W87B_SHORT_DESCRIBING_REL, then ship (releases the 1 Ne 10:11 / 10:17 pins)"
+    "SEAM_W87B": "OWED - ruled by w178 (a) 2026-12-07; reach + two-lens gate under W87B_SHORT_DESCRIBING_REL, then ship (releases the 1 Ne 10:11 / 10:17 pins)",
+    "SEAM_W190_TRAILING_ATTRIBUTION_JOIN": "OWED - gated sec. 56 (8 release, 2 Ne 6:9 held); readers-bofm publishing 2026-12-09, class W190_TRAILING_ATTRIBUTION_JOIN"
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
