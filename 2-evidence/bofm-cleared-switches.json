@@ -1505,7 +1505,8 @@
         "status": "owed (Lane B, front of queue): every relative clause on a noun starts a line, restrictive or not, before or after the main verb; 'they who' / 'that which' / 'all those that' stay joined (w198, w204). 1 Ne 13 ships as Stan-ordered pins; book-wide only after a reach report to atu-nlp-wiki.",
         "notes": [
           "2026-12-10 w200/w202/w203: Stan's 13:29-30 lines are must-finds, including relatives before the main verb at 'the Gentiles / which|who'; the class must-not 'relative before the main verb' is no longer absolute (w201 open).",
-          "2026-12-10 reach (private w198-reach): 3,121 relatives outside 1 Ne 13 before the scope fix. atu-nlp-wiki: bare pronoun heads stay joined (those who, those of whom, all those that, every one that; Quirk p.373, line rule the wiki's inference); demonstrative + noun counted separately, not decided. Book-wide waits on Stan."
+          "2026-12-10 reach (private w198-reach): 3,121 relatives outside 1 Ne 13 before the scope fix. atu-nlp-wiki: bare pronoun heads stay joined (those who, those of whom, all those that, every one that; Quirk p.373, line rule the wiki's inference); demonstrative + noun counted separately, not decided. Book-wide waits on Stan.",
+          "2026-12-10 position split (readers-bofm, tree-based, approximate): of 2,671 outside 1 Ne 13, clause-final 2,023, inside the clause 637, unparsed 11; Mosiah 214 / 57 / 2. The inside count includes some with only a trailing appositive (Mosiah 7:26). Question to Stan open: do mid-clause relatives split outside 1 Ne 13. No book-wide build until answered."
         ]
       },
       "PAIR_JOIN_AT_CLAUSE_SEAM": {
