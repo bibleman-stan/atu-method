@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 340, amended 67, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 439.
+Counts: in force 342, amended 67, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 441.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -325,7 +325,7 @@ Counts: in force 340, amended 67, reversed 12, overtaken 7, superseded 7, retire
 | 312 | 2026-12-05 | **a77** (readers-bofm) | Ruled: keep the break . 1 Ne 5:11 "and also of Adam and Eve, / who were our first parents;" stays two lines. His question answered: the clause is not restrictive - it … | in force | - |  |
 | 313 | 2026-12-05 | **w100** (atu-nlp-wiki) | Ruled (a): w98 (2), as w106 (f) left it (no content release), covers And it shall come to pass as it covers And it came to pass: the formula keeps its clause on its line … | amended | applied | amended by w193 |
 | 314 | 2026-12-05 | **w101** (atu-nlp-wiki) | Ruled (a), generalizing w98 as w106 (f) left it: a fronted adverbial clause of the kinds option (a) names joins its main clause by default: conditional (if, and inasmuch … | reversed | - | amended by w137; amended by w180; amended by w176; reversed by w211 |
-| 315 | 2026-12-05 | **w103** (atu-nlp-wiki) | Ruled (d), amending w37 (1) and w102 (1)–(2): for English lines the outer bound (Marschall's L2, 35 syllables; about 25 words, our proxy) is a strong size pressure, not … | amended | - | amended by w233 |
+| 315 | 2026-12-05 | **w103** (atu-nlp-wiki) | Ruled (d), amending w37 (1) and w102 (1)–(2): for English lines the outer bound (Marschall's L2, 35 syllables; about 25 words, our proxy) is a strong size pressure, not … | amended | - | amended by w233; amended by w235 |
 | 316 | 2026-12-05 | **w106** (atu-nlp-wiki) | Ruled (f), amending w98: every fronted temporal clause joins its main clause below the outer bound, given or new. w98 (1)'s "wholly given" limit is withdrawn (the option … | reversed | - | amended by w176; reversed by w211 |
 | 317 | 2026-12-05 | **w108** (atu-nlp-wiki) | Ruled (b), on Stan's ATU test: (1) The bar reaches an extraposed subject that stands next to its predicate. it is expedient / that … never breaks, since it is expedient … | in force | pending |  |
 | 318 | 2026-12-05 | **w112** (atu-nlp-wiki) | Ruled: FW-BAR-COMP is amended to bar separating a verb from "a prepositional object (Quirk's Type II), whether or not it can be omitted". preserve, save, deliver … | in force | - |  |
@@ -350,7 +350,7 @@ Counts: in force 340, amended 67, reversed 12, overtaken 7, superseded 7, retire
 | 337 | 2026-12-05 | **w131** (atu-nlp-wiki) | Ruled (a), adopting Claude's fixed w125 text: (1) The pair rule covers or and nor as it covers and. Quirk: "And and or are central coordinators" (§13.5 p.920). nor falls … | in force | - |  |
 | 338 | 2026-12-05 | **w132** (atu-nlp-wiki) | Ruled (a), adopting Claude's fixed w127 text: no bar is needed below the outer bound; past it, a heavy join weight. Below the outer bound w122 (a) already keeps falling … | in force | applied |  |
 | 339 | 2026-12-05 | **w133** (atu-nlp-wiki) | Ruled (a): the method statement. They are different units. An intonation unit (IU) is a spoken spurt that verbalizes one focus of consciousness, typically about four … | in force | applied |  |
-| 340 | 2026-12-05 | **w134** (atu-nlp-wiki) | Ruled (a), the strict reading of w103 (d): past the outer bound, only a seam where both parts predicate and close is open; a seam before a trailing phrase is not (w122 … | amended | pending | amended by m140; amended by w233 |
+| 340 | 2026-12-05 | **w134** (atu-nlp-wiki) | Ruled (a), the strict reading of w103 (d): past the outer bound, only a seam where both parts predicate and close is open; a seam before a trailing phrase is not (w122 … | amended | pending | amended by m140; amended by w233; amended by w235 |
 | 341 | 2026-12-05 | **w136** (atu-nlp-wiki) | Closed as overtaken by w137 (b). Whether a fronted whosoever frame joins its main clause: w137 (b) joins every free-choice frame, so it does. | in force | - |  |
 | 342 | 2026-12-05 | **w137** (atu-nlp-wiki) | Ruled (b), amending w101 (a): the three kinds w101 kept apart (after König-1988) join their main clause by default too: a speech-act qualifier, oath formulas (as the … | amended | - | amended by w176 |
 | 343 | 2026-12-05 | **w138** (atu-nlp-wiki) | Ruled (c): a fronted frame joins its first main clause even when its scope runs past it, and the gold pilot records each frame's scope so the annotators' choices can be … | amended | - | amended by w176 |
@@ -450,3 +450,5 @@ Counts: in force 340, amended 67, reversed 12, overtaken 7, superseded 7, retire
 | 437 | 2026-12-10 | **w231** (atu-nlp-wiki) | Ruled: these 32 set expressions stay whole where the form in the verse is about 8 words or fewer; longer forms follow the ordinary rules; the Abraham formula stays whole … | in force | - |  |
 | 438 | 2026-12-10 | **w232** (atu-nlp-wiki) | Ruled (b): the other strong set expressions (about 110, such as Holy Ghost and flocks and herds) are left out until one reads wrong. Only the 32 of w231, and the Abraham … | in force | - |  |
 | 439 | 2026-12-10 | **w233** (atu-nlp-wiki) | Ruled (a): a break a ruling has expressly opened, the kinds in w219 (a later member of a series of three or more, a renaming phrase, a to + verb phrase), passes the … | in force | - | amended w103; amended w134 |
+| 440 | 2026-12-10 | **w234** (atu-nlp-wiki) | Ruled: the reader sites say that sentence and, for now, nothing more: no claim of a benefit to speed or comprehension. | in force | pending |  |
+| 441 | 2026-12-10 | **w235** (atu-nlp-wiki) | Ruled (a): any break a ruling names passes the older "complete unit" tests at any length, not only the w219 kinds of w233: among them the side description between … | in force | - | amended w103; amended w134 |
