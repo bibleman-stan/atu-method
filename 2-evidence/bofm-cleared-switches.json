@@ -1481,7 +1481,9 @@
         "found": "2026-12-09 atu-nlp-wiki build-gap reading, confirmed by readers-bofm run (private w87b-floor-2026-12-09)",
         "verses": "within-bound census of input lines: 996 unclassed, 45 a70-defining, 2 that-relative clause-final seams barred",
         "status": "owed: run the w85 fit (atu-nlp-wiki 2026-12-09: the seam is weighed by length, not taken by the S-a clause default; the describing / defining leans must act; unclassed takes neither lean; w178 (a) still joins). Report lines and verses changed, syllables on changed lines before and after, new lines under 8 syllables, anchors Ether 1:43, 1 Ne 2:13, 3:12, 3:20, and Skousen agreement on the held-out books (counts only). Hold release until atu-nlp-wiki has shown Stan the numbers.",
-        "notes": []
+        "notes": [
+          "2026-12-10: w198 sets aside the length weighting at its sites; the w85 fit is no longer ahead of W198_RELATIVE_SPLIT and covers only what w198 does not."
+        ]
       },
       "W196_PURPOSE_MODALS": {
         "found": "2026-12-09 atu-nlp-wiki w196 (a) (Stan 'w196 - a', 23:36Z, verified), from Alma 58:20",
@@ -1495,6 +1497,12 @@
         "found": "2026-12-09 gate sec. 58 (Mosiah 2:9)",
         "verses": "must-not: 'which he spake / and caused to be written, saying:' (published line stays)",
         "status": "owed: the engine takes an S-b break between two predicates sharing one relative word and subject; both lenses reject it at Mosiah 2:9. Exit for the Mosiah 2:9 pin.",
+        "notes": []
+      },
+      "W198_RELATIVE_SPLIT": {
+        "found": "2026-12-10 atu-nlp-wiki w198 (Stan, 'get to it', verified)",
+        "verses": "must-find: the 1 Ne 13 breaks that pass gate 61; must-not: 1 Ne 13:37 'they / who shall seek', 13:41 'the words / which shall be established', 13:24-25 'the truth / which is in', 13:23 'the engravings / which are upon', relatives before the main verb (13:16, 13:30, 13:34, 13:40)",
+        "status": "owed (Lane B, front of queue): break before a relative where what precedes can be understood alone. 1 Ne 13 ships first as gated pins (exit: this class); then the class build with a reach report to atu-nlp-wiki before any book-wide release.",
         "notes": []
       }
     }

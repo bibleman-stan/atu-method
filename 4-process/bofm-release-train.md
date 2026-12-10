@@ -1,6 +1,6 @@
 # BoFM release train — how ruled work reaches bomreader.com
 
-Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short of bringing the second machine into the mix; we'll do that later if it looks like it's still a need"*). It replaces big-batch releases. **What stays the same:** the two-lens gate (over-merge + atomicity, with decoys), the over-merge red line, m41 (when in doubt, keep the published lines) and the live-check after every publish.
+Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short of bringing the second machine into the mix; we'll do that later if it looks like it's still a need"*). It replaces big-batch releases. **What stays the same:** the two-lens gate (over-merge + atomicity, with decoys, on text with the punctuation removed, m95), the over-merge red line, m41 (when in doubt, keep the published lines) and the live-check after every publish.
 
 ## 1. One switch, one release
 

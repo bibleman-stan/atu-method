@@ -226,7 +226,7 @@
     },
     "m153": {
       "status": "done",
-      "tracker": "readers-bofm 83864f6, sw v481; live-checked by atu-method 2026-12-10"
+      "tracker": "ledger class PIN_SWEEP_20261207", "evidence": "readers-bofm 83864f6 (sw v481): v5 diff exactly 1 Ne 10:5 in Stan's three lines; live 1 Nephi matches the repo build (atu-method 2026-12-10)."
     }
   }
 }

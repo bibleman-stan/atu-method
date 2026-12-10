@@ -873,3 +873,7 @@ Two-lens gate, both bad decoys rejected by both lenses:
 ## 59. Alma 58:20 (2026-12-10)
 
 Stan's three lines (w195) ship as a pin without a gate (m92). The last line, *and did cut off the spies of the Lamanites that they should not return to the city.* (w196 join), passed both lenses; both bad decoys were rejected. The whole verse is pinned as those four lines.
+
+## 60. Re-run of gates 57 to 59 without punctuation (2026-12-10)
+
+Those three packets showed the edition's punctuation, against m95. Re-run stripped, every item returned the same verdict (Alma 18:5, 19:33, 58:20 last line and Mormon 5:11 accepted; Ether 3:14 and the Mosiah 2:9 *and caused* break rejected; bad decoys rejected). Packets from here on are punctuation-stripped.
