@@ -900,3 +900,7 @@ Both lenses accept, bad decoys rejected (text without punctuation):
 The Ether 13:10 and 1 Ne 2:1 class pins (atu-method, 2026-12-04) release to these lines.
 
 Addendum to sec. 61 (2026-12-10): Stan set 13:29 and 13:30 in their own lines (w200, w202, w203), over the 13:29 rejection; they ship without a gate (m92). 13:38, 13:40 and 13:30 *lands / which*, *thy seed / which* stay held (w201).
+
+## 63. Alma 56:22 (W135/A21, 2026-12-10)
+
+*that they might not pass us by night nor by day to make an attack …* on one line: both lenses accept, the bad decoy rejected. Mormon 5:11 passed at secs. 58 and 60. The reading of *past the bound* stays as built (readers-bofm's measurement: the line reading loses three gated breaks and fixes neither target); 1 Ne 18:18, Alma 31:26, 51:5 and 51:17 stay held.
