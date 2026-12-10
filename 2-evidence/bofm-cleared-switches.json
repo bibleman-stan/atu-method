@@ -1463,14 +1463,6 @@
           "2026-12-10: w198 sets aside the length weighting at its sites; the w85 fit is no longer ahead of W198_RELATIVE_SPLIT and covers only what w198 does not."
         ]
       },
-      "W196_PURPOSE_MODALS": {
-        "found": "2026-12-09 atu-nlp-wiki w196 (a) (Stan 'w196 - a', 23:36Z, verified), from Alma 58:20",
-        "verses": "must-find Alma 58:20 last line joins (its first break stays held, w195); must-not: complement and result that-clauses with should/could/would",
-        "status": "owed (Lane B): widen is_purpose_that to that + should / can / could / would beside may / might, weighed by length exactly as may / might (17 words is a calibration point, not a cut-off: w114 (a), FW-KEEP-CEIL; corrected by atu-nlp-wiki 142ef1c). should is common after command, desire and cause verbs, so the reach report must include a measured complement detector. Reach first, then two-lens gate.",
-        "notes": [
-          "2026-12-10 gate sec. 59: Alma 58:20 is pinned whole (Stan's w195 lines + the w196 join, both lenses ACCEPT); supersedes any 'first break held' wording. The pin's break before the main clause is a verse reading, not a build target (w197 (a))."
-        ]
-      },
       "SB_PRED_PAIR_IN_RELATIVE": {
         "found": "2026-12-09 gate sec. 58 (Mosiah 2:9)",
         "verses": "must-not: 'which he spake / and caused to be written, saying:' (published line stays)",
@@ -1481,6 +1473,18 @@
         "found": "2026-12-10 readers-bofm trace (Ether 13:10 with SEAM_INV_COP on)",
         "verses": "must-find: Ether 13:10 keeps 'New Jerusalem; / and blessed are they who dwell therein,' (gate 62 accepted two lines); canon anchor 3 Ne 9:15",
         "status": "owed: pair_join in _simulate_r7 joins across a clause seam; FW-WT-PAIR: the pair rule never acts at a clause seam (S-a), a gapped conjoin included. Reach not measured.",
+        "notes": []
+      },
+      "W205_FINITE_PURPOSE_BREAKS": {
+        "found": "2026-12-10 atu-nlp-wiki w205 (Stan's delegation)",
+        "verses": "must-find: Mosiah 18:3, 18:8, 18:25 shapes; must-not: Mosiah 18:9 'places that ye may be in', fronted purpose, complements, Stan's pins (1 Ne 13:27, 16:3, Alma 58:20)",
+        "status": "owed: reach report first, then two-lens gate; replaces W196_PURPOSE_MODALS",
+        "notes": []
+      },
+      "W208_ASIDE_IN_SUBJECT_BREAKS": {
+        "found": "2026-12-10 atu-nlp-wiki w208 (Stan's delegation)",
+        "verses": "must-find: Mosiah 18:1, 18:18, 18:32, 1 Ne 14:12 shapes; must-not: identifying or unclassed relatives, bare-name appositive, relative of 4 words or fewer on a singular name",
+        "status": "owed: reach report first, then two-lens gate",
         "notes": []
       }
     }
@@ -1833,6 +1837,14 @@
         "found": "2026-12-09 atu-nlp-wiki w176 (a) + w193 (a) (3563cb4, 20730f2; Stan verified in wiki session ae6672c8)",
         "verses": "must-find Alma 22:18, Hel 15:12 (published joined, readers-bofm a7bb298), 1 Ne 10:11 (already so); Alma 58:20 HELD (w195 open)",
         "status": "2026-12-10 shipped, readers-bofm 2725a91 (sw v486), verified by atu-method (six verses, live match). 2 Ne 26:15 held (gate sec. 64).",
+        "notes": [
+          "2026-12-10 gate sec. 59: Alma 58:20 is pinned whole (Stan's w195 lines + the w196 join, both lenses ACCEPT); supersedes any 'first break held' wording. The pin's break before the main clause is a verse reading, not a build target (w197 (a))."
+        ]
+      },
+      "W196_PURPOSE_MODALS": {
+        "found": "2026-12-09 atu-nlp-wiki w196 (a) (Stan 'w196 - a', 23:36Z, verified), from Alma 58:20",
+        "verses": "must-find Alma 58:20 last line joins (its first break stays held, w195); must-not: complement and result that-clauses with should/could/would",
+        "status": "2026-12-10 withdrawn: w205 reverses w196 (a).",
         "notes": [
           "2026-12-10 gate sec. 59: Alma 58:20 is pinned whole (Stan's w195 lines + the w196 join, both lenses ACCEPT); supersedes any 'first break held' wording. The pin's break before the main clause is a verse reading, not a build target (w197 (a))."
         ]
