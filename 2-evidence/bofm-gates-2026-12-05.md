@@ -904,3 +904,9 @@ Addendum to sec. 61 (2026-12-10): Stan set 13:29 and 13:30 in their own lines (w
 ## 63. Alma 56:22 (W135/A21, 2026-12-10)
 
 *that they might not pass us by night nor by day to make an attack …* on one line: both lenses accept, the bad decoy rejected. Mormon 5:11 passed at secs. 58 and 60. The reading of *past the bound* stays as built (readers-bofm's measurement: the line reading loses three gated breaks and fixes neither target); 1 Ne 18:18, Alma 31:26, 51:5 and 51:17 stay held.
+
+## 64. W176 / W193, coordinated opening clauses (2026-12-10)
+
+Release: 1 Ne 3:15, Alma 5:26, Alma 21:5, Alma 22:18, Hel 15:12, Moroni 6:7 (both lenses accept; bad decoys rejected). At Alma 22:18 the atomicity lens called the new join of *when the king had said these words* with *he was struck* right and objected only to the published break before *as if he were dead*, which this change does not touch; that break goes to a later class.
+
+Held: 2 Ne 26:15 (over-merge rejects the line from *and after they shall have been brought down* to *shall be written*).
