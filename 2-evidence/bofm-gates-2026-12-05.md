@@ -898,3 +898,5 @@ Both lenses accept, bad decoys rejected (text without punctuation):
 - 1 Ne 2:1: *and said unto him: / Blessed art thou Lehi, because of the things which thou hast done;*.
 
 The Ether 13:10 and 1 Ne 2:1 class pins (atu-method, 2026-12-04) release to these lines.
+
+Addendum to sec. 61 (2026-12-10): Stan set 13:29 and 13:30 in their own lines (w200, w202, w203), over the 13:29 rejection; they ship without a gate (m92). 13:38, 13:40 and 13:30 *lands / which*, *thy seed / which* stay held (w201).
