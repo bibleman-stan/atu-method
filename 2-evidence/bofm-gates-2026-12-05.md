@@ -984,3 +984,5 @@ Correction (atu-nlp-wiki): of the seven "pairs", Mormon 2:12 is a three-member s
 Two lenses (cut units; mislabelled phrase), punctuation stripped, 10 decoys, all caught by both. 122 real breaks: 109 pass, 13 rejected by either lens. Held whole: 2 Ne 17:1, 24:12, 27:34; 3 Ne 6:17; Alma 7:23, 43:10, 51:18; Ether 15:15; Hel 5:12, 16:7; Mormon 8:14; Mosiah 20:5.
 
 Series (419 breaks) are not gated and not released: Stan's marks laid out all four overlapping verses differently (Hel 1:14 grouped two by two), and dropping pairs leaves some series uneven (1 Ne 18:25). Asked Stan how long series should lay out.
+
+Released and verified (2026-12-10): renaming and "to" breaks, readers-bofm b736e4d (104 verses; no words changed, no joins, no held verse changed, no break outside the gate list; 1 Ne 2:11, 2 Ne 5:6 and 2:14 also held). Stan's pasted lines, ebde537 (39 verses; Alma 47:2 kept as written on Stan's word to readers-bofm). Helaman 1, d73a83a (7 verses, matching Stan's file plus the 1:12 break). Live sw v493.
