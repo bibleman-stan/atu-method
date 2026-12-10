@@ -916,3 +916,7 @@ Held: 2 Ne 26:15 (over-merge rejects the line from *and after they shall have be
 ## 65. Stan's hand edits, round 1 (2026-12-10)
 
 No gate (m92, m149). readers-bofm cf7edda, sw v485: 79 verses, 1 Ne 11:34 to 16:21, published as pins. Verified by atu-method: the v5 changes are exactly the edited verses in the folder snapshot against base 562f43f, each equals Stan's lines, words unchanged, live files match the commit. Pushed with --no-verify on Stan's OK (the validators counted some of Stan's breaks).
+
+## 66. Stan's read: a second phrase of the same role (2026-12-10)
+
+Not a gate and not a ruling; nothing changed. After 1 Ne 16:12 (*into the wilderness, / across the river Laman*), Stan read nine marked sites and said *"those 9 all feel right"*: Alma 8:3, 43:32, 43:51, 50:10, 52:22, Mormon 1:10, Mosiah 18:30, Alma 22:28, 3 Ne 6:25. The break is before a second place or goal phrase on the same verb that narrows the first; 3 Ne 6:25 (*unto the land of Zarahemla, / to the governor of the land*) shows it is not only place. Limit of the evidence: every site was shown with the break already marked and no contrary cases. The current rule joins these below the outer bound (w130, w122 (a)). Theory question with atu-nlp-wiki.
