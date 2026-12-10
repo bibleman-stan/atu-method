@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 322, amended 66, overtaken 7, superseded 7, reversed 4, retired 2, merged 2, obsolete 1, withdrawn 1; total 412.
+Counts: in force 328, amended 66, overtaken 7, superseded 7, reversed 4, retired 2, merged 2, obsolete 1, withdrawn 1; total 418.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -423,3 +423,9 @@ Counts: in force 322, amended 66, overtaken 7, superseded 7, reversed 4, retired
 | 410 | 2026-12-09 | **w195** (atu-nlp-wiki) | Ruled: those three lines, as Stan's reading of this verse. It is not a class rule: opening clauses stay joined (w197 (a)). It sets aside, for this verse, the join to the … | in force | - |  |
 | 411 | 2026-12-09 | **w196** (atu-nlp-wiki) | Ruled (a): the finite purpose join-default covers that … should purpose clauses too, with can, could and would, not only may / might and lest, weighed by length as that … | in force | - |  |
 | 412 | 2026-12-09 | **w197** (atu-nlp-wiki) | Ruled (a): an opening clause keeps joining its main clause, and a proper test of the join, built on the literature, is to be built. The join stands until that test … | in force | applied |  |
+| 413 | 2026-12-10 | **w198** (atu-nlp-wiki) | Origin: Stan's direction. Stan (atu-nlp-wiki session ae6672c8, 2026-12-10): "relative pronouns are now prime candidates for a split; look at 1 ne 13, there are lots of … | in force | - |  |
+| 414 | 2026-12-10 | **w200** (atu-nlp-wiki) | Ruled: 13:29 breaks before which have gone forth out of captivity (after with the Gentiles) and before which were plain, with which were plain unto the understanding of … | in force | - |  |
+| 415 | 2026-12-10 | **w201** (atu-nlp-wiki) | Overtaken by w204 (Stan: "These should be obvious, right?"): all five split. | in force | - |  |
+| 416 | 2026-12-10 | **w202** (atu-nlp-wiki) | Ruled: 13:29 breaks after according to the plainness which is in the Lamb of God, before because of these things which are taken away. A verse reading. | in force | - |  |
+| 417 | 2026-12-10 | **w203** (atu-nlp-wiki) | Ruled: 13:30 breaks after captivity, before and have been lifted up; the published break before by the power of God stays (Claude's reading of the line break Stan sent). … | in force | - |  |
+| 418 | 2026-12-10 | **w204** (atu-nlp-wiki) | Ruled: those breaks. Claude's reading, shown to Stan for correction: in 1 Ne 13 every relative clause on a noun starts a line, restrictive or not, before or after the … | in force | - |  |
