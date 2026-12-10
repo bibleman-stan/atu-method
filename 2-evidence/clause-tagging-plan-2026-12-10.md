@@ -37,3 +37,5 @@ Steps 1 and 2 run in parallel; neither waits on the other.
 ## Caution: spans and head nouns are unverified (2026-12-10)
 
 atu-nlp-wiki hand-checked 60 sampled relatives (its own check, not audited) and found 27 with a parse fault: no relative clause as marked, the wrong head noun, or a span running past the clause end. The sample leans to the unsure bands, so this is not a book-wide rate. Treat the spans and head nouns under any relative tag as unverified: a trial should check them before it scores the describing / identifying call. Details are held privately by the wiki.
+
+Same day: atu-nlp-wiki dropped the hand labeling (w210, no gold sheet, on Stan's word to the wiki: ground it firmly or dump it). The identifying / describing tags therefore get no accuracy figure: they stay provisional, for queries only, and no line rule may read them. The trials and the Text-Fabric rebuild do not wait on this.
