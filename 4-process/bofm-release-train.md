@@ -54,6 +54,6 @@ At one week (2026-12-13), compare the backlog numbers below with `loop_health.py
 
 Baseline (loop_health, 2026-12-06): 99 owed ledger classes, 26 rulings ruled but not carried out, 23 switches never classified.
 
-## Lens rules for relative clauses (atu-nlp-wiki w192, w198, w204)
+## Lens rules for relative clauses (atu-nlp-wiki w87 (b), w206)
 
-Every gate packet that touches a relative states: a relative clause on a noun may start a line, restrictive or not, before or after the main verb; only *they who*, *that which* and their like stay joined. A lens does not reject such a break because the head needs the relative or because the main verb is still to come.
+Every gate packet that touches a relative states: at the end of its clause a describing relative leans to a break and an identifying one to a join, more weakly as the line grows; inside its clause an identifying or unclassed relative stays joined. Stan's own lines need no gate (m92).

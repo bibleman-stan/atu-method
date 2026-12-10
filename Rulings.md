@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 328, amended 66, overtaken 7, superseded 7, reversed 4, retired 2, merged 2, obsolete 1, withdrawn 1; total 418.
+Counts: in force 329, amended 66, overtaken 7, superseded 7, reversed 4, retired 2, merged 2, obsolete 1, withdrawn 1; total 419.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -429,3 +429,4 @@ Counts: in force 328, amended 66, overtaken 7, superseded 7, reversed 4, retired
 | 416 | 2026-12-10 | **w202** (atu-nlp-wiki) | Ruled: 13:29 breaks after according to the plainness which is in the Lamb of God, before because of these things which are taken away. A verse reading. | in force | - |  |
 | 417 | 2026-12-10 | **w203** (atu-nlp-wiki) | Ruled: 13:30 breaks after captivity, before and have been lifted up; the published break before by the power of God stays (Claude's reading of the line break Stan sent). … | in force | - |  |
 | 418 | 2026-12-10 | **w204** (atu-nlp-wiki) | Ruled: those breaks. Claude's reading, shown to Stan for correction: in 1 Ne 13 every relative clause on a noun starts a line, restrictive or not, before or after the … | in force | - |  |
+| 419 | 2026-12-10 | **w206** (atu-nlp-wiki) | Origin: Stan's delegation. Stan (atu-nlp-wiki session ae6672c8, 2026-12-10), asked whether his relative rule was "a describing one starts a line; an identifying one … | in force | - |  |
