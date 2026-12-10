@@ -948,3 +948,5 @@ Verses drawn at random (seed 121002), punctuation removed; the published lines w
 - **Removed breaks** are mostly between short clauses or before a short piece.
 
 No rule is built from this section.
+
+Released: readers-bofm 458947d (sw v488). Verified: exactly the 67 verses changed, each reads as Stan broke it, no words changed; live page spot-checked at 2 Ne 10:16.
