@@ -913,6 +913,8 @@ Release: 1 Ne 3:15, Alma 5:26, Alma 21:5, Alma 22:18, Hel 15:12, Moroni 6:7 (bot
 
 Held: 2 Ne 26:15 (over-merge rejects the line from *and after they shall have been brought down* to *shall be written*).
 
+Released: readers-bofm 2725a91, sw v486. v5 changes exactly the six verses; live files match the commit. Hel 15:12's 12-03 SEAM_BARE_AUX hold was lifted with it; its rejoined *and be hunted* was in the packet and accepted (m37 (c)). The polysyndetic validator now skips a bare member under a shared modal.
+
 ## 65. Stan's hand edits, round 1 (2026-12-10)
 
 No gate (m92, m149). readers-bofm cf7edda, sw v485: 79 verses, 1 Ne 11:34 to 16:21, published as pins. Verified by atu-method: the v5 changes are exactly the edited verses in the folder snapshot against base 562f43f, each equals Stan's lines, words unchanged, live files match the commit. Pushed with --no-verify on Stan's OK (the validators counted some of Stan's breaks).

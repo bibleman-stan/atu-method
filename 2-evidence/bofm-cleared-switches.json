@@ -1455,14 +1455,6 @@
           "2026-12-09: Alma 58:20 break before 'that they should not return' stands because BOFM-R7 / is_purpose_that name only 'that ... may/might'; whether 'should' purpose clauses join is asked of atu-nlp-wiki. No build."
         ]
       },
-      "W176_COORD_FRAMES_BREAK": {
-        "found": "2026-12-09 atu-nlp-wiki w176 (a) + w193 (a) (3563cb4, 20730f2; Stan verified in wiki session ae6672c8)",
-        "verses": "must-find Alma 22:18, Hel 15:12 (published joined, readers-bofm a7bb298), 1 Ne 10:11 (already so); Alma 58:20 HELD (w195 open)",
-        "status": "owed (Lane B): the frame join reaches only the frame next to the main clause when two fronted frames joined by and/or, the second with its own subject, stand before it, formula verses included; reach report, then two-lens gate",
-        "notes": [
-          "2026-12-10 gate sec. 59: Alma 58:20 is pinned whole (Stan's w195 lines + the w196 join, both lenses ACCEPT); supersedes any 'first break held' wording. The pin's break before the main clause is a verse reading, not a build target (w197 (a))."
-        ]
-      },
       "W87B_BELOW_BOUND_FLOOR": {
         "found": "2026-12-09 atu-nlp-wiki build-gap reading, confirmed by readers-bofm run (private w87b-floor-2026-12-09)",
         "verses": "within-bound census of input lines: 996 unclassed, 45 a70-defining, 2 that-relative clause-final seams barred",
@@ -1835,6 +1827,14 @@
           "2026-12-10 w200/w202/w203: Stan's 13:29-30 lines are must-finds, including relatives before the main verb at 'the Gentiles / which|who'; the class must-not 'relative before the main verb' is no longer absolute (w201 open).",
           "2026-12-10 reach (private w198-reach): 3,121 relatives outside 1 Ne 13 before the scope fix. atu-nlp-wiki: bare pronoun heads stay joined (those who, those of whom, all those that, every one that; Quirk p.373, line rule the wiki's inference); demonstrative + noun counted separately, not decided. Book-wide waits on Stan.",
           "2026-12-10 position split (readers-bofm, tree-based, approximate): of 2,671 outside 1 Ne 13, clause-final 2,023, inside the clause 637, unparsed 11; Mosiah 214 / 57 / 2. The inside count includes some with only a trailing appositive (Mosiah 7:26). Question to Stan open: do mid-clause relatives split outside 1 Ne 13. No book-wide build until answered."
+        ]
+      },
+      "W176_COORD_FRAMES_BREAK": {
+        "found": "2026-12-09 atu-nlp-wiki w176 (a) + w193 (a) (3563cb4, 20730f2; Stan verified in wiki session ae6672c8)",
+        "verses": "must-find Alma 22:18, Hel 15:12 (published joined, readers-bofm a7bb298), 1 Ne 10:11 (already so); Alma 58:20 HELD (w195 open)",
+        "status": "2026-12-10 shipped, readers-bofm 2725a91 (sw v486), verified by atu-method (six verses, live match). 2 Ne 26:15 held (gate sec. 64).",
+        "notes": [
+          "2026-12-10 gate sec. 59: Alma 58:20 is pinned whole (Stan's w195 lines + the w196 join, both lenses ACCEPT); supersedes any 'first break held' wording. The pin's break before the main clause is a verse reading, not a build target (w197 (a))."
         ]
       }
     }
