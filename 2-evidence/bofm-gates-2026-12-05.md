@@ -929,7 +929,7 @@ Blind test, same day (40 unmarked, punctuation-free lines, predictions written f
 
 ## 67. Stan's blind marking of 100 random verses (2026-12-10)
 
-Verses drawn at random (seed 121002), punctuation removed; the published lines were saved before Stan answered. All 3,506 words came back unchanged. These are test marks, not hand edits to publish.
+Verses drawn at random (seed 121002), punctuation removed; the published lines were saved before Stan answered. All 3,506 words came back unchanged. Marked as a test; Stan then approved publishing them as hand edits ("yes, publish them"). The 67 verses that differ from the published lines go out as pins.
 
 | | Published | Stan |
 |---|---|---|
@@ -947,4 +947,4 @@ Verses drawn at random (seed 121002), punctuation removed; the published lines w
 - **"It came to pass that"**: no break directly after it anywhere.
 - **Removed breaks** are mostly between short clauses or before a short piece.
 
-Nothing is built from this section.
+No rule is built from this section.
