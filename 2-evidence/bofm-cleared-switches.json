@@ -1501,8 +1501,8 @@
       },
       "W198_RELATIVE_SPLIT": {
         "found": "2026-12-10 atu-nlp-wiki w198 (Stan, 'get to it', verified)",
-        "verses": "must-find: the 1 Ne 13 breaks that pass gate 61; must-not: 1 Ne 13:37 'they / who shall seek', 13:41 'the words / which shall be established', 13:24-25 'the truth / which is in', 13:23 'the engravings / which are upon', relatives before the main verb (13:16, 13:30, 13:34, 13:40)",
-        "status": "owed (Lane B, front of queue): break before a relative where what precedes can be understood alone. 1 Ne 13 ships first as gated pins (exit: this class); then the class build with a reach report to atu-nlp-wiki before any book-wide release.",
+        "verses": "must-find: the 1 Ne 13 breaks in the w204 release; must-not: 13:18 'those / that', 13:37 'they / who', 13:29 'these things / which are taken away' (w202)",
+        "status": "owed (Lane B, front of queue): every relative clause on a noun starts a line, restrictive or not, before or after the main verb; 'they who' / 'that which' / 'all those that' stay joined (w198, w204). 1 Ne 13 ships as Stan-ordered pins; book-wide only after a reach report to atu-nlp-wiki.",
         "notes": [
           "2026-12-10 w200/w202/w203: Stan's 13:29-30 lines are must-finds, including relatives before the main verb at 'the Gentiles / which|who'; the class must-not 'relative before the main verb' is no longer absolute (w201 open)."
         ]
