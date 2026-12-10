@@ -990,3 +990,5 @@ Released and verified (2026-12-10): renaming and "to" breaks, readers-bofm b736e
 ## 71. Series in twos, gate (2026-12-10)
 
 Two lenses (groups fit by meaning; glued or cut lines), punctuation stripped, 8 decoys, all caught by both. Of 65 verses, 14 rejected by either lens, 51 pass. (The two hand-set verses listed in the file were judged too and are left out.) The main fault: counting off in twos from the first item splits natural couples (gold / silver at 1 Ne 2:11, 2 Ne 5:15, Mosiah 4:19, Alma 1:29; thunderings / lightnings at 3 Ne 8:17). Nothing published; Stan reads the file first.
+
+Series released (readers-bofm 3afa951, sw v495, on Stan's word to readers-bofm) and verified: exactly the 51 passing verses changed, no words changed, no held verse changed. Ether 9:17 and Mormon 8:39 now split a w231 set expression; a republish would undo their grouping.
