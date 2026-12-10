@@ -13,6 +13,7 @@ Tag only what a break rule reads. UD stays; tags sit in a file beside it, keyed 
 | Purpose or complement | trial C5 (m112) | design approved |
 | Adverbial type (time, condition, reason, purpose, result, exception …) | subordinator plus a paraphrase test | not built |
 | Relative: identifying or describing | stated grammatical tests, then a hand-made answer key; no gold treebank labels it | first classifier decides about 47% on stated grounds |
+| Phrase on a verb: required by the verb (goal, recipient …) or not | asked by atu-nlp-wiki from Stan's 100-verse marking, where the parse labels both `obl`; its analysis is unaudited | not designed; no source chosen |
 
 ## Order
 
