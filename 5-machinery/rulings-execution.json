@@ -225,8 +225,8 @@
       "tracker": "readers-bofm: W135_BELOW_BOUND + A21_NEG_SCOPE build (ledger classes, Mosiah 2:9 must-find) and the pin sweep (each pin released or named with its exit); atu-method gates; release-train §2 amended"
     },
     "m153": {
-      "status": "owed",
-      "tracker": "readers-bofm amends the 1 Ne 10:5 pin (ledger PIN_SWEEP_20261207); atu-method live-checks"
+      "status": "done",
+      "tracker": "readers-bofm 83864f6, sw v481; live-checked by atu-method 2026-12-10"
     }
   }
 }

@@ -21,7 +21,6 @@ a66	no-bearing		UD series convention in the parse (substrate)
 a68	no-bearing		held verses wait for the w37 engine (sequencing)
 a75	no-bearing		Rule 15 validator rewritten to m65
 a76	no-bearing		purpose-clause validator allowance reset
-a77	no-bearing		1 Ne 5:11 one-verse keep
 w1	no-bearing		wiki telos (wiki-internal)
 w2	no-bearing		wiki rollout (wiki-internal)
 w3	no-bearing		loop layering (wiki-internal)
@@ -62,4 +61,3 @@ w117	no-bearing		no new rule (Jarom 1:14 is an ordinary S-h seam)
 w125	no-bearing		superseded by w131
 w127	no-bearing		superseded by w132
 w129	no-bearing		figures not pinned as rules; framework already says they only activate
-w191	no-bearing		atu-nlp-wiki process: a pre-commit canon sweep hook in that repo, no BoFM line or method change
