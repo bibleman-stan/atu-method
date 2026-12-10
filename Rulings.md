@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 337, amended 66, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 435.
+Counts: in force 338, amended 66, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 436.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -446,3 +446,4 @@ Counts: in force 337, amended 66, reversed 12, overtaken 7, superseded 7, retire
 | 433 | 2026-12-10 | **w226** (atu-nlp-wiki) | Ruled (b): a printed mark adds a little toward a break; a missing mark counts for nothing. A mark never overrides a bar or a Stan line, and atu-method reports what would … | in force | - |  |
 | 434 | 2026-12-10 | **w227** (atu-nlp-wiki) | Ruled (a): a line running past about 10 words loosens no join-by-default beyond what other rulings already release; and a piece under about 4 words needs a reason to … | in force | - |  |
 | 435 | 2026-12-10 | **w230** (atu-nlp-wiki) | Ruled: that. Claude's limits: no break inside such a group, so the series breaks of w219 and w223 and the pair cue under question at w222 do not reach it; the formula … | in force | - |  |
+| 436 | 2026-12-10 | **w231** (atu-nlp-wiki) | Ruled: these 32 set expressions stay whole where the form in the verse is about 8 words or fewer; longer forms follow the ordinary rules; the Abraham formula stays whole … | in force | - |  |
