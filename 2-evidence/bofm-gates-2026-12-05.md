@@ -986,3 +986,7 @@ Two lenses (cut units; mislabelled phrase), punctuation stripped, 10 decoys, all
 Series (419 breaks) are not gated and not released: Stan's marks laid out all four overlapping verses differently (Hel 1:14 grouped two by two), and dropping pairs leaves some series uneven (1 Ne 18:25). Asked Stan how long series should lay out.
 
 Released and verified (2026-12-10): renaming and "to" breaks, readers-bofm b736e4d (104 verses; no words changed, no joins, no held verse changed, no break outside the gate list; 1 Ne 2:11, 2 Ne 5:6 and 2:14 also held). Stan's pasted lines, ebde537 (39 verses; Alma 47:2 kept as written on Stan's word to readers-bofm). Helaman 1, d73a83a (7 verses, matching Stan's file plus the 1:12 break). Live sw v493.
+
+## 71. Series in twos, gate (2026-12-10)
+
+Two lenses (groups fit by meaning; glued or cut lines), punctuation stripped, 8 decoys, all caught by both. Of 65 verses, 14 rejected by either lens, 51 pass. (The two hand-set verses listed in the file were judged too and are left out.) The main fault: counting off in twos from the first item splits natural couples (gold / silver at 1 Ne 2:11, 2 Ne 5:15, Mosiah 4:19, Alma 1:29; thunderings / lightnings at 3 Ne 8:17). Nothing published; Stan reads the file first.
