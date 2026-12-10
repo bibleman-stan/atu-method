@@ -859,3 +859,13 @@ Two-lens gate on the candidates (both bad decoys rejected by both lenses):
 
 - Alma 18:5 and Alma 19:33: both lenses accept. Release.
 - Ether 3:14 (w177 (a), break before *and that eternally*): over-merge accepts, atomicity rejects (*even they who shall believe on my name* would follow a line it does not amplify). Held at the published lines (m41).
+
+## 58. W135_BELOW_BOUND and A21_NEG_SCOPE (2026-12-09)
+
+Scope of the negation hold, decided by atu-method: the walk stops at a clause with its own subject; negative questions (2 Ne 4:32), *lest* clauses (Alma 34:40) and *save* / *except* clauses (Alma 61:9) are outside it.
+
+Two-lens gate, both bad decoys rejected by both lenses:
+
+- Mosiah 2:9, *for I have not commanded you to come up hither to trifle with the words which I shall speak,* on one line: both accept.
+- Mosiah 2:9, break before *and caused to be written, saying:* : both reject. The verse therefore ships as a pin of the join with the other lines as published (m148); exit is class SB_PRED_PAIR_IN_RELATIVE.
+- Mormon 5:11, *had not repented that they might have been clasped* on one line: both accept; releases with the switch once the exclusions are built.

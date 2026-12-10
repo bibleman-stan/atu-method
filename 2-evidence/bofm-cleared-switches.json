@@ -1015,7 +1015,8 @@
         "status": "owed: Lane B (m147): SEAM_W135 opens the seam before a trailing purpose infinitive below the 35-syllable bound; w135 (c) opens it only past the bound, and w135 (a) is a heavier keep weight toward the join. Alma 31:26 also adds an unlisted break before 'and cried, saying'. Must-find: the five keep published lines; must-not: Alma 17:8, 17:12, 30:19, 43:47, 3 Ne 1:22, 6:26.",
         "notes": [
           "2026-12-07 gate section 50: Mormon 8:14 'For he truly saith that no one shall have them / to get gain;' (14 syllables) - the shipped engine splits a same-subject purpose infinitive below the bound, with FJ_RESUMPTIVE_OBJ off too; both lenses reject it (w135 (a) keep; w135 (c) only past the bound). readers-bofm to confirm the source is W135's seam; add Mormon 8:14 as a must-find (keeps v5's line).",
-          "2026-12-07 Stan flags Mosiah 2:9 (readers-bofm f9a8d221 18:13Z, verified: 'explain this break choice: \"for I have not commanded you to come up hither / to trifle with the words which I shall speak,\" it feels like it should be together'). atu-method's default #8 walkthrough: the line is inside the canon - w135 (a) same-subject purpose infinitive keep below the bound (about 23 syllables), and the break also falls inside the negation's scope (a21; A21_NEG_SCOPE), since 'not' denies the purpose ('but that you should hearken' corrects it), so 'I have not commanded you to come up hither' alone says the opposite; 2:10 keeps the same frame whole. NOT pinned (m152, superseding atu-method's pin request): the class ships it, front of queue; '/ but that you should hearken unto me,' and the rest as published (m148). Must-find: Mosiah 2:9 joined at 'hither to trifle', '/ but that' kept, beside Mormon 8:14. The shipped engine gives the same break in both bands (readers-bofm probe), so the pin is not only a stale hold."
+          "2026-12-07 Stan flags Mosiah 2:9 (readers-bofm f9a8d221 18:13Z, verified: 'explain this break choice: \"for I have not commanded you to come up hither / to trifle with the words which I shall speak,\" it feels like it should be together'). atu-method's default #8 walkthrough: the line is inside the canon - w135 (a) same-subject purpose infinitive keep below the bound (about 23 syllables), and the break also falls inside the negation's scope (a21; A21_NEG_SCOPE), since 'not' denies the purpose ('but that you should hearken' corrects it), so 'I have not commanded you to come up hither' alone says the opposite; 2:10 keeps the same frame whole. NOT pinned (m152, superseding atu-method's pin request): the class ships it, front of queue; '/ but that you should hearken unto me,' and the rest as published (m148). Must-find: Mosiah 2:9 joined at 'hither to trifle', '/ but that' kept, beside Mormon 8:14. The shipped engine gives the same break in both bands (readers-bofm probe), so the pin is not only a stale hold.",
+          "2026-12-09 gate sec. 58: Mosiah 2:9 join passes both lenses; ships as a pin (rest as published) with exit SB_PRED_PAIR_IN_RELATIVE. Open: which span 'past the bound' is measured on (four verses held); numbers asked of readers-bofm."
         ]
       },
       "W135_NOT_PURPOSE": {
@@ -1331,7 +1332,8 @@
         "verses": "Ether 1:34 ('will not confound us, / that we may not understand'), Alma 33:21 ('would not cast about your eyes, / that ye might perish')",
         "status": "owed: a21 'Never split inside the scope of a negation' is not built; both lenses read the scope as the negated predicate's subtree. Bar any a21 release there; must-not the two verses; build with the A21_STACK re-cut.",
         "notes": [
-          "2026-12-07 Mosiah 2:9 ('have not commanded you to come up hither / to trifle', the purpose inside the negated predicate's subtree; Stan's pin): a must-not for any split, with Ether 1:34 and Alma 33:21."
+          "2026-12-07 Mosiah 2:9 ('have not commanded you to come up hither / to trifle', the purpose inside the negated predicate's subtree; Stan's pin): a must-not for any split, with Ether 1:34 and Alma 33:21.",
+          "2026-12-09 gate sec. 58: scope decided (stop at an own-subject clause; negative questions, lest, save / except outside: must-nots 2 Ne 4:32, Alma 34:40, Alma 61:9). Mormon 5:11 passes both lenses."
         ]
       },
       "W179_VERB_CLASSES": {
@@ -1483,6 +1485,12 @@
         "found": "2026-12-09 atu-nlp-wiki w196 (a) (Stan 'w196 - a', 23:36Z, verified), from Alma 58:20",
         "verses": "must-find Alma 58:20 last line joins (its first break stays held, w195); must-not: complement and result that-clauses with should/could/would",
         "status": "owed (Lane B): widen is_purpose_that to that + should / can / could / would beside may / might, weighed by length exactly as may / might (17 words is a calibration point, not a cut-off: w114 (a), FW-KEEP-CEIL; corrected by atu-nlp-wiki 142ef1c). should is common after command, desire and cause verbs, so the reach report must include a measured complement detector. Reach first, then two-lens gate.",
+        "notes": []
+      },
+      "SB_PRED_PAIR_IN_RELATIVE": {
+        "found": "2026-12-09 gate sec. 58 (Mosiah 2:9)",
+        "verses": "must-not: 'which he spake / and caused to be written, saying:' (published line stays)",
+        "status": "owed: the engine takes an S-b break between two predicates sharing one relative word and subject; both lenses reject it at Mosiah 2:9. Exit for the Mosiah 2:9 pin.",
         "notes": []
       }
     }
