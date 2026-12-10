@@ -1002,3 +1002,5 @@ Released (readers-bofm 69df158, sw v496) and verified: exactly the 27 passing ve
 ## 73. w240 two verbs under one "not", gate (2026-12-10)
 
 Reach: 24 joins (readers-bofm 84fb6e0), 50 unclear, 2 in Stan pins. Two lenses (over-merge; does one "not" cover both verbs), punctuation stripped, 8 decoys, all caught by both. 12 joins pass both lenses; Hel 13:33 is held anyway, because only the first of its two joins passed and that would leave a two-plus-one over three verbs. So 11 publish: 1 Ne 8:18; 2 Ne 33:14; Jacob 4:18; Mosiah 4:16, 9:11, 10:2, 10:7; Alma 26:19, 55:19, 61:11; Hel 13:25. Held: 6 where the verb pair is sound but the joined line is overloaded and wants a different break (Mosiah 4:30, 20:21; Alma 6:3, 57:9; 3 Ne 9:13, 24:10); and where the "not" does not cover the second verb or a series is cut (Mosiah 2:38; Ether 4:10; 3 Ne 14:22, 22:2; the second join at Mosiah 4:30).
+
+Released (readers-bofm a37ce5a, sw v497) and verified: exactly the 11 verses changed, no words changed, live.
