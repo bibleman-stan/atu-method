@@ -960,3 +960,19 @@ Released: readers-bofm eb4509c (sw v489), on Stan's word to readers-bofm after t
 Checked after release: 158 verses changed, no words changed, no pin or hand-edit file changed. The one removed break (Alma 2:1) moves a stranded "there" to the next line. atu-method read each new break in a short context window: each follows a date or a when/after/if clause; none cuts inside a phrase. One reader, not blind.
 
 Owed: w215 (not applied; Alma 1:1, 16:1, 56:1), a full publish confirming the flag reproduces the published text, and validators that still ask for the old join.
+
+## 69. Stan's marks on the w214 change list (2026-12-10)
+
+158 verses pasted to readers-bofm: 119 unchanged, 54 breaks added, 4 removed, no words changed (compared with the published text). Unchanged lines are not approvals. One removed break is a w214 break (Alma 22:15).
+
+Added breaks, sorted by hand by atu-method (one reader; the relative classes are judgment):
+
+| Added breaks | Count |
+|---|---:|
+| Already provided by a ruling, mostly not yet built (describing relative 10; openings w211/w214/w215/w176 4; renaming or "to" w218 4; w208 2; "according to" w212 2; purpose w205 1; ordinary clause seam 2) | 25 |
+| Pairs, which today's ruling keeps joined (mostly long second member or restating "or") | 7 |
+| Trailing phrase of a type not chosen under w218 | 6 |
+| Fronted phrase, or opening clause not led by when/after/if | 5 |
+| Relative that reads as identifying | 4 |
+| Phrase aside inside a clause, beyond w208 | 4 |
+| Address on its own line; content clause; "would not, / obey" (Alma 47:2, possibly a slip) | 3 |
