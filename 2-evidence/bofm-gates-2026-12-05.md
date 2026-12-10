@@ -952,3 +952,11 @@ No rule is built from this section.
 Released: readers-bofm 458947d (sw v488). Verified: exactly the 67 verses changed, each reads as Stan broke it, no words changed; live page spot-checked at 2 Ne 10:16.
 
 Caveat, relayed by atu-nlp-wiki (not verified here): Stan says the long joins at openings in these marks followed the idea that a line had to close the thought, so those joins are not evidence for joining.
+
+## 68. W214, long openings after "it came to pass" (2026-12-10)
+
+Released: readers-bofm eb4509c (sw v489), on Stan's word to readers-bofm after the preview (relayed by readers-bofm). **The two-lens gate did not run**, though this is a new after-layout step.
+
+Checked after release: 158 verses changed, no words changed, no pin or hand-edit file changed. The one removed break (Alma 2:1) moves a stranded "there" to the next line. atu-method read each new break in a short context window: each follows a date or a when/after/if clause; none cuts inside a phrase. One reader, not blind.
+
+Owed: w215 (not applied; Alma 1:1, 16:1, 56:1), a full publish confirming the flag reproduces the published text, and validators that still ask for the old join.
