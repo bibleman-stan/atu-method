@@ -869,3 +869,7 @@ Two-lens gate, both bad decoys rejected by both lenses:
 - Mosiah 2:9, *for I have not commanded you to come up hither to trifle with the words which I shall speak,* on one line: both accept.
 - Mosiah 2:9, break before *and caused to be written, saying:* : both reject. The verse therefore ships as a pin of the join with the other lines as published (m148); exit is class SB_PRED_PAIR_IN_RELATIVE.
 - Mormon 5:11, *had not repented that they might have been clasped* on one line: both accept; releases with the switch once the exclusions are built.
+
+## 59. Alma 58:20 (2026-12-10)
+
+Stan's three lines (w195) ship as a pin without a gate (m92). The last line, *and did cut off the spies of the Lamanites that they should not return to the city.* (w196 join), passed both lenses; both bad decoys were rejected. The whole verse is pinned as those four lines.
