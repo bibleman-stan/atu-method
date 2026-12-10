@@ -978,3 +978,9 @@ Added breaks, sorted by hand by atu-method (one reader; the relative classes are
 | Address on its own line; content clause; "would not, / obey" (Alma 47:2, possibly a slip) | 3 |
 
 Correction (atu-nlp-wiki): of the seven "pairs", Mormon 2:12 is a three-member series and 1 Ne 3:25 a clause pair, so five are phrase pairs. In four of them the second half repeats the preposition or article (Alma 51:13, 53:3, 53:13, Ether 9:35); 1 Ne 8:36 does not. Open as atu-nlp-wiki w222.
+
+## 70. W218 renaming and "to" phrases (2026-12-10)
+
+Two lenses (cut units; mislabelled phrase), punctuation stripped, 10 decoys, all caught by both. 122 real breaks: 109 pass, 13 rejected by either lens. Held whole: 2 Ne 17:1, 24:12, 27:34; 3 Ne 6:17; Alma 7:23, 43:10, 51:18; Ether 15:15; Hel 5:12, 16:7; Mormon 8:14; Mosiah 20:5.
+
+Series (419 breaks) are not gated and not released: Stan's marks laid out all four overlapping verses differently (Hel 1:14 grouped two by two), and dropping pairs leaves some series uneven (1 Ne 18:25). Asked Stan how long series should lay out.
