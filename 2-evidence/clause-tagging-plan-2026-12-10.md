@@ -33,3 +33,7 @@ Steps 1 and 2 run in parallel; neither waits on the other.
 - Its shared-subject corrections were audited and never applied (m115).
 - The first classifier read a parse made from punctuated text; the provisional tag file was remade from a punctuation-free one (the wiki's report).
 - One of its cues (a head led by *that* or *those* counts as identifying, w47) looks wrong for a pointer back to something already named (*that great church, / which …*). Narrowing it is the wiki's, with its own audit.
+
+## Caution: spans and head nouns are unverified (2026-12-10)
+
+atu-nlp-wiki hand-checked 60 sampled relatives (its own check, not audited) and found 27 with a parse fault: no relative clause as marked, the wrong head noun, or a span running past the clause end. The sample leans to the unsure bands, so this is not a book-wide rate. Treat the spans and head nouns under any relative tag as unverified: a trial should check them before it scores the describing / identifying call. Details are held privately by the wiki.
