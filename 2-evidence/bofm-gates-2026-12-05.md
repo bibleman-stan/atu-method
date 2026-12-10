@@ -888,3 +888,13 @@ Held at the published lines (m41), to be shown to Stan:
 - 13:30: *lands / which is the land* fails atomicity; *thy seed / which are among thy brethren* fails over-merge.
 - 13:38 *the book of the Lamb of God / which had proceeded*: atomicity rejects.
 - 13:40 *the truth of the first / which are of the twelve apostles*: atomicity rejects.
+
+## 62. INV_COP release (2026-12-10)
+
+Both lenses accept, bad decoys rejected (text without punctuation):
+
+- Alma 26:5: *Behold, the field was ripe, / and blessed are ye, / for ye did thrust in the sickle,* (a first candidate without the break before *for* failed over-merge).
+- Ether 13:10: *And then cometh the New Jerusalem; / and blessed are they who dwell therein,*.
+- 1 Ne 2:1: *and said unto him: / Blessed art thou Lehi, because of the things which thou hast done;*.
+
+The Ether 13:10 and 1 Ne 2:1 class pins (atu-method, 2026-12-04) release to these lines.
