@@ -97,9 +97,9 @@ Mechanical-first per `1-method/framework.md` §3. **Live state per reader = `2-e
 
 ## Methodology keystones (cross-corpus, load-bearing)
 
-- **The bidirectional test is the guard, not the sole arbiter** (m14 (b), applied as m35; w66 (7)): grammar *licenses* where a break may fall; the bidirectional test *guards* against stranded fragments; a read-aloud test decides which licensed breaks to *take*; success is measured against outside witnesses. A rule's force may not exceed its basis (w65). Gold is a candidate source, not a verdict; genre is never a criterion — never a genre label (m47); punctuation and external units are never criteria. → [[memories/operational/feedback_external_unit_is_not_atu.md|feedback_external_unit_is_not_atu.md]]
+- **The bidirectional test is the guard, not the sole arbiter** (m14 (b), applied as m35; w66 (7)): grammar *licenses* where a break may fall; the bidirectional test *guards* against stranded fragments; a read-aloud test decides which licensed breaks to *take*; success is measured against outside witnesses. A rule's force may not exceed its basis (w65). Gold is a candidate source, not a verdict; genre is never a criterion — never a genre label (m47); external units are never criteria (punctuation: see below). → [[memories/operational/feedback_external_unit_is_not_atu.md|feedback_external_unit_is_not_atu.md]]
 - **Conformance ≠ correctness** — reveal-by-reading on genre-spread sample; validator ticks are proxies, not regressions. → [[memories/operational/feedback_conformance_is_not_correctness.md|feedback_conformance_is_not_correctness.md]]
-- **Punctuation has ZERO force ALL corpora** — never split/bind on a mark; treat parataxis ≡ ccomp; punctuation is a symptom not cause.
+- **Punctuation: the rule is [[1-method/framework.md|framework.md]] `{FW-PUNCT}` — read it there, don't restate it.** The default is no force (treat parataxis ≡ ccomp; punctuation is a symptom, not a cause); any per-corpus exception is stated only there.
 - **Doctrine is QUALITY CONSTRAINT, not sequencing** — ship deployed products before infrastructure for zero-user corpora.
 
 ## Default decisions (don't surface as menus)
