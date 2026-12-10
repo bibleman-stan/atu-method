@@ -1492,7 +1492,8 @@
       "W214_AICTP_LONG_OPENINGS": "atu-nlp-wiki w214: after \"it came to pass\", break after an \"of the reign of\" date and after a 6+ syllable when/after/if clause. Reach list and preview for Stan before any publish.",
       "W215_STACKED_SETTINGS": "atu-nlp-wiki w215: in a w214-broken opening, each further time setting and absolute clause takes its own line. Build with w214.",
       "W218_PHRASE_BREAK_PAST_10_WORDS": "atu-nlp-wiki w218: past about 10 words a graspable phrase may break off. Stan chose series members, renamings, to-phrases (2026-12-10). Build switch off, before/after for Stan."
-    }
+    },
+    "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
   },
   "unshipped_switch_status": {
     "about": "Every default-off SEAM_* switch with a cited basis, classified by atu-method 2026-12-04 from a receipts-backed trace (code comment, edition-flags grep, ruling text, readers-bofm 2-evidence). A switch here is NOT owed unless its status says so; owed ones are also in defect_classes_owed or switches.",
