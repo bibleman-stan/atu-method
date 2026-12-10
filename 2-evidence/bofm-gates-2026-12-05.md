@@ -996,3 +996,5 @@ Series released (readers-bofm 3afa951, sw v495, on Stan's word to readers-bofm) 
 ## 72. Set-expression joins, gate (2026-12-10)
 
 Stan approved joining the 45 places (*"1 - yes"*). Two lenses (over-merge; real expression here), punctuation stripped, 8 decoys, all caught by both. 27 verses pass, including the five Abraham formula verses. 18 items held: false matches (the appositive "the Son of God / the Father of heaven and earth"; "I shake the heavens / and the earth shall remove"; formulas that do not straddle the break) and real expressions where the whole join is far too long and wants a different break.
+
+Released (readers-bofm 69df158, sw v496) and verified: exactly the 27 passing verses changed, no words changed, no held or false-match verse changed, live. Ether 9:17 and Mormon 8:39 are among them, so the republish risk noted in sec. 71 for those two now rests on the engine keeping set expressions whole (readers-bofm 8aade5f, report only).
