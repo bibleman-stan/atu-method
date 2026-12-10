@@ -841,3 +841,16 @@ Both decoys caught. **Release: 1 Ne 12:19 (through m140-released; its reason-pai
 **2 Ne 6:9 held at v5 (m41)**: the w190 join is right, but the engine then cuts the joined 35-syllable line inside *should scourge him / and crucify him*, which FW-WT-SHAREDAUX weights toward joining (two verbs under one modal, the second object referring back), and sets the attribution, which covers both verbs, on the second alone. The layout the lenses point to is the whole line *and after he should manifest himself they should scourge him and crucify him, according to the words of the angel who spake it unto me.* (35 syllables, within the bound). Filed as a must-find under FOLD_EXPOSED_ENGINE_MISREADS (a), the shared-auxiliary pair weight not firing.
 
 Not reached by the weight, routed (atu-method's design calls): **3 Ne 1:20** - its break is an input break the engine never scores; extend the existing `w143_join` input pass with w190's site test (the same pass, not a new integration shape), calibrated with 3 Ne 1:20 as must-find and the interrupting / fronted must-nots, then gated. **Hel 9:15** - the D4 repeated-opener sign misfires on *according as* (a subordinator) / *according to* (a preposition); a must-find under D4_REPEATED_OPENER_MISFIRE (compare the opener with its fixed or mark partner). Its silent-band side effect (the one D4 sign breaking a join-default line) is unpublished and goes with that fix.
+
+## 57. Noun *that*-clause review: the 11 sites held at the FRAME_JOIN release (2026-12-09)
+
+Two independent readers classed each site from the text without punctuation (m95). They agree on all 11.
+
+| class | verses | outcome |
+|---|---|---|
+| restrictive noun clause | 3 Ne 15:2, 18:5, Ether 1:4 | barred (w93); joined lines stand |
+| complement of a verb phrase | 1 Ne 10:10, 3 Ne 18:39, 2 Ne 26:30, Alma 57:24 | not an appositive; joined lines stand until indirect-speech weighing (w121 (b)) is built |
+| purpose or result | 1 Ne 17:41, Ether 3:22 | purpose join-default (w196, m122) |
+| nonrestrictive appositive | Alma 18:5, 19:33 | break licensed and taken by default (w93, w96); owed a two-lens gate on the candidate |
+
+Ledger class: NOUN_APPOS_REVIEW_SUBCLASSES.
