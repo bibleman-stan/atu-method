@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 333, amended 66, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 431.
+Counts: in force 334, amended 66, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 432.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -442,3 +442,4 @@ Counts: in force 333, amended 66, reversed 12, overtaken 7, superseded 7, retire
 | 429 | 2026-12-10 | **w219** (atu-nlp-wiki) | Ruled: in a line past about 10 words these may break off: a second or later member of a pair or series of phrases, a renaming phrase, and a to + verb phrase. Every w218 … | in force | - |  |
 | 430 | 2026-12-10 | **w221** (atu-nlp-wiki) | Ruled: in w219, "series" means three or more members; a pair of phrases stays joined. Stan's own lines that split a pair stand as verse readings. | in force | - |  |
 | 431 | 2026-12-10 | **w223** (atu-nlp-wiki) | Ruled: a long series with clear groups breaks between the groups, not between all its members (Hel 1:14: with swords, and with cimeters / and with bows, and with arrows … | in force | - |  |
+| 432 | 2026-12-10 | **w227** (atu-nlp-wiki) | Ruled (a): a line running past about 10 words loosens no join-by-default beyond what other rulings already release; and a piece under about 4 words needs a reason to … | in force | - |  |
