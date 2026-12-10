@@ -877,3 +877,14 @@ Stan's three lines (w195) ship as a pin without a gate (m92). The last line, *an
 ## 60. Re-run of gates 57 to 59 without punctuation (2026-12-10)
 
 Those three packets showed the edition's punctuation, against m95. Re-run stripped, every item returned the same verdict (Alma 18:5, 19:33, 58:20 last line and Mormon 5:11 accepted; Ether 3:14 and the Mosiah 2:9 *and caused* break rejected; bad decoys rejected). Packets from here on are punctuation-stripped.
+
+## 61. 1 Nephi 13 relative clauses (w198, 2026-12-10)
+
+Both lenses accept the breaks in 13:5, 12, 23, 24, 26, 28, 32, 34, 35 and 39 (13:23 also drops the old break inside *which he hath made unto the house of Israel*). All three bad decoys were rejected by both, *blessed are they / who shall seek* among them.
+
+Held at the published lines (m41), to be shown to Stan:
+
+- 13:29 *the book / which were plain*: both reject (the relative stands before the main verb and reads as modifying *book*).
+- 13:30: *lands / which is the land* fails atomicity; *thy seed / which are among thy brethren* fails over-merge.
+- 13:38 *the book of the Lamb of God / which had proceeded*: atomicity rejects.
+- 13:40 *the truth of the first / which are of the twelve apostles*: atomicity rejects.
