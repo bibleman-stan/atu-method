@@ -1486,7 +1486,9 @@
         "verses": "must-find: Mosiah 18:1, 18:18, 18:32, 1 Ne 14:12 shapes; must-not: identifying or unclassed relatives, bare-name appositive, relative of 4 words or fewer on a singular name",
         "status": "owed: reach report first, then two-lens gate",
         "notes": []
-      }
+      },
+      "W211_OPENING_CLAUSE_BREAKS": "atu-nlp-wiki w211: opening when/after/if clause of 6+ syllables outside \"it came to pass that\" breaks before its main clause. Reach report owed, then two-lens gate.",
+      "W212_ACCORDING_TO_BREAKS": "atu-nlp-wiki w212: trailing \"according to\" of 6+ syllables breaks where the joined line is 17+. Reach report owed, then two-lens gate."
     }
   },
   "unshipped_switch_status": {
