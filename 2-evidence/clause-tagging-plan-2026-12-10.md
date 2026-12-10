@@ -16,15 +16,19 @@ Tag only what a break rule reads. UD stays; tags sit in a file beside it, keyed 
 
 ## Order
 
+0. **Provisional tags, already made** (atu-nlp-wiki `admin/clause-tagging-2026-12-10/tags-provisional.tsv`, 18,941 clauses from a punctuation-free parse): by its own columns about 62% on a stated test, 19% guessed, 17% open. No accuracy is measured; it is for counting only and no rule reads it. Each trial that passes overwrites its class. A Text-Fabric rebuild can load it now, reliability column included.
+
+Steps 1 and 2 run in parallel; neither waits on the other.
+
 1. **Trials C5, C6, C7.** Punctuation-stripped, two independent readers, examples from Old Testament gold, test on New Testament gold and non-biblical prose. A class passes only if it fixes at least three for every one it breaks or churns, readers agree at 85% or more, and the non-biblical set shows no net loss. Cleft is reported but not gated (one worked example). Nothing here touches the Book of Mormon.
 2. **Answer key for identifying / describing.** 200 relatives sampled across the classifier's bands; two model passes; a person labels 60 before seeing any model label, 10 of them twice. The agreement threshold is fixed before the labels come back. No tag drives a bar in a band where agreement is poor. Stan labeling is filed as w210; a second labeler would be better, since Stan's breaks are what the tags will be used to predict.
 3. **Book of Mormon run**, only for classes that passed. Each needs Stan's approval; the size is set after the trials.
-4. **Text-Fabric rebuild** from the current parse plus the tag file. The existing build dates from 2026-06-03 and predates later parse corrections. TF stores and queries tags; it creates none.
+4. **Text-Fabric rebuild** from the current parse plus the tag file (first with the provisional tags, then as trials replace them). The existing build dates from 2026-06-03 and predates later parse corrections. TF stores and queries tags; it creates none.
 5. **Rules read the tags**, each change going through the usual review.
 
 ## Limits to keep in view
 
 - The one earlier trial of this method (coordination, 2026-12-03) passed on precision (261 fixed, 18 broken on New Testament questions) but reached only 25% and 45% of the parser's errors in its two classes.
 - Its shared-subject corrections were audited and never applied (m115).
-- The classifier read a parse made from punctuated text.
+- The first classifier read a parse made from punctuated text; the provisional tag file was remade from a punctuation-free one (the wiki's report).
 - One of its cues (a head led by *that* or *those* counts as identifying, w47) looks wrong for a pointer back to something already named (*that great church, / which …*). Narrowing it is the wiki's, with its own audit.
