@@ -912,3 +912,7 @@ Released (secs. 58, 62, 63): readers-bofm b578936, sw v484. v5 changes exactly A
 Release: 1 Ne 3:15, Alma 5:26, Alma 21:5, Alma 22:18, Hel 15:12, Moroni 6:7 (both lenses accept; bad decoys rejected). At Alma 22:18 the atomicity lens called the new join of *when the king had said these words* with *he was struck* right and objected only to the published break before *as if he were dead*, which this change does not touch; that break goes to a later class.
 
 Held: 2 Ne 26:15 (over-merge rejects the line from *and after they shall have been brought down* to *shall be written*).
+
+## 65. Stan's hand edits, round 1 (2026-12-10)
+
+No gate (m92, m149). readers-bofm cf7edda, sw v485: 79 verses, 1 Ne 11:34 to 16:21, published as pins. Verified by atu-method: the v5 changes are exactly the edited verses in the folder snapshot against base 562f43f, each equals Stan's lines, words unchanged, live files match the commit. Pushed with --no-verify on Stan's OK (the validators counted some of Stan's breaks).
