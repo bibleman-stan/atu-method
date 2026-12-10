@@ -8,7 +8,7 @@ Normative keywords (MUST, MUST NOT, SHOULD, MAY) follow RFC 2119.
 
 ## §1 Purpose
 
-The apparatus produces **colometric reading editions** of canonical texts: each line on the page renders one **atomic thought unit (ATU)** — a span a reader can take in as a single complete unit — a complete thought or a complete part of one (§2) — before needing the next. The unit is the **line**: the method adopts none of the senses of "colon". Where the word appears it carries its owner — Marschall's côlon, the Hebrew verse colon, the punctuation mark — as evidence and comparison, never as the method's unit (atu-nlp-wiki w22, Stan 2026-12-01).
+The apparatus produces **colometric reading editions** of canonical texts: each line on the page is a chunk a reader can grasp as it stands: usually one **atomic thought unit (ATU)** — a complete thought or a complete part of one (§2) — sometimes only part of one. The method no longer claims "one line, one ATU" (atu-nlp-wiki w199 (d), Stan 2026-12-10: *"w199-d"*); the ATU's definition (w9) and its distinction from the intonation unit (w133) stand, and no published line moves by this. Rules below that ask for each side to be complete (the guard of §2.1, the read-aloud test, the split past the outer bound) stand as written until ruled otherwise. The unit is the **line**: the method adopts none of the senses of "colon". Where the word appears it carries its owner — Marschall's côlon, the Hebrew verse colon, the punctuation mark — as evidence and comparison, never as the method's unit (atu-nlp-wiki w22, Stan 2026-12-01).
 
 The apparatus reveals ATU structure already present in the text. It does NOT:
 
