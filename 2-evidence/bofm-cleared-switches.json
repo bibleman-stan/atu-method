@@ -1494,7 +1494,8 @@
       "W218_PHRASE_BREAK_PAST_10_WORDS": "atu-nlp-wiki w218: past about 10 words a graspable phrase may break off. Stan chose series members, renamings, to-phrases (2026-12-10). Build switch off, before/after for Stan.",
       "W226_COMMA_WEAK_WEIGHT": "atu-nlp-wiki w207/w226 (Stan): a printed mark is a weak weight, below any other cue, tips even choices only. Reach report before any published line moves.",
       "W230_ABRAHAM_FORMULA": "atu-nlp-wiki w230 (Stan): no break inside the God of Abraham, Isaac and Jacob formula. Published splits: 1 Ne 6:4, Alma 36:2, 3 Ne 4:30, Mormon 9:11; change nothing until reported to Stan.",
-      "W231_SET_EXPRESSIONS": "atu-nlp-wiki w231 (Stan): 32 set expressions stay whole at about 8 words or fewer. Reach report before any publish; further candidates open (w232)."
+      "W231_SET_EXPRESSIONS": "atu-nlp-wiki w231 (Stan): 32 set expressions stay whole at about 8 words or fewer. Reach report before any publish; further candidates open (w232).",
+      "W236_THAT_WHICH_BAR": "atu-nlp-wiki w236 (a): bar between \"that\" and \"which\" where \"that which\" means \"what\". No published line splits it at last count; build as a bar so no later run opens one."
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
   },
