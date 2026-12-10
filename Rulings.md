@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 326, amended 66, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 424.
+Counts: in force 327, amended 66, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 425.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -309,7 +309,7 @@ Counts: in force 326, amended 66, reversed 12, overtaken 7, superseded 7, retire
 | 296 | 2026-12-04 | **w93** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); atu-method asked, from Stan's reading of 1 Ne 4:17 (… into my hands / for this cause / that I might obtain the records …), whether … | amended | pending | amended by w96 |
 | 297 | 2026-12-04 | **w96** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); atu-method asked whether a nonrestrictive appositive that-clause (w93, S-c) should take framework l.100's clause default, as a … | in force | applied | amended w93 |
 | 298 | 2026-12-04 | **w97** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); atu-method (ledger 220911e) asked, from Stan's flag on Alma 1:2 (And it came to pass that in the first year of the reign of Alma in … | in force | applied |  |
-| 299 | 2026-12-04 | **w98** (atu-nlp-wiki) | Ruled (f) (Stan: "w98 f"). A frame is not its own ATU unless it carries a focus of its own (w9: conceptual closure governs). (1) A fronted temporal clause whose content … | amended | applied | amended by w193 |
+| 299 | 2026-12-04 | **w98** (atu-nlp-wiki) | Ruled (f) (Stan: "w98 f"). A frame is not its own ATU unless it carries a focus of its own (w9: conceptual closure governs). (1) A fronted temporal clause whose content … | amended | applied | amended by w193; amended by w215 |
 | 300 | 2026-12-04 | **w99** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); atu-method, from readers-bofm's postposed-time-adverb sweep (Jacob 4:4 many hundred years / before his coming; Helaman 14:3 in the … | in force | applied |  |
 | 301 | 2026-12-04 | **w102** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); atu-method, on Stan's question (as atu-method reported it) whether "no length limits" contradicts the length limits applied, found … | in force | applied |  |
 | 302 | 2026-12-04 | **w104** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); atu-method, from readers-bofm's traces at 2 Ne 21:10 (which shall stand / for an ensign of the people), asked whether a role phrase … | in force | applied |  |
@@ -435,3 +435,4 @@ Counts: in force 326, amended 66, reversed 12, overtaken 7, superseded 7, retire
 | 422 | 2026-12-10 | **w211** (atu-nlp-wiki) | Origin: Stan's delegation. Stan (atu-nlp-wiki session ae6672c8, 2026-12-10): "i will leave it to you and the method to try and rationalize, quantify, make consistent … | in force | - | reversed w106; reversed w101 |
 | 423 | 2026-12-10 | **w212** (atu-nlp-wiki) | Origin: Stan's delegation. Stan (atu-nlp-wiki session ae6672c8, 2026-12-10): "i will leave it to you and the method to try and rationalize, quantify, make consistent … | in force | - | reversed w190; reversed w122; reversed w123 |
 | 424 | 2026-12-10 | **w214** (atu-nlp-wiki) | Ruled (a): after it came to pass, (1) a date carrying of the reign of … takes a break before what follows it, and (2) a when, after or if clause of six syllables or more … | in force | pending |  |
+| 425 | 2026-12-10 | **w215** (atu-nlp-wiki) | Ruled: in an opening broken under w214, each further time setting and each absolute clause takes its own line, and the main clause starts a new one. Ours: the wording of … | in force | - | amended w98 |
