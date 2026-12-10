@@ -926,3 +926,25 @@ Same day, Mosiah 18 (18 verses): readers-bofm a41303f, sw v487, pins, no gate. V
 Not a gate and not a ruling; nothing changed. After 1 Ne 16:12 (*into the wilderness, / across the river Laman*), Stan read nine marked sites and said *"those 9 all feel right"*: Alma 8:3, 43:32, 43:51, 50:10, 52:22, Mormon 1:10, Mosiah 18:30, Alma 22:28, 3 Ne 6:25. The break is before a second place or goal phrase on the same verb that narrows the first; 3 Ne 6:25 (*unto the land of Zarahemla, / to the governor of the land*) shows it is not only place. Limit of the evidence: every site was shown with the break already marked and no contrary cases. The current rule joins these below the outer bound (w130, w122 (a)). Theory question with atu-nlp-wiki.
 
 Blind test, same day (40 unmarked, punctuation-free lines, predictions written first; Stan marked it). atu-method's scoring at the tested point: narrowing places 5/6; one long trailing phrase 6/7; goal + person 3/6; other places 2/6; place + time 2/5; identifying 1/4; place + manner 0/6. By length: the piece broken off at 5 syllables or fewer 2/13, 6 or more 17/27; no line of 16 syllables or fewer broken (0/7). So length, not narrowing, carries most of it; the cells are small and tied to length. atu-nlp-wiki's scoring is under audit; nothing ruled.
+
+## 67. Stan's blind marking of 100 random verses (2026-12-10)
+
+Verses drawn at random (seed 121002), punctuation removed; the published lines were saved before Stan answered. All 3,506 words came back unchanged. These are test marks, not hand edits to publish.
+
+| | Published | Stan |
+|---|---|---|
+| Lines | 332 | 402 |
+| Mean syllables per line (estimate) | 13.9 | 11.5 |
+| Lines over 25 / over 35 | 32 / 5 | 8 / 0 |
+| Breaks | 232 | 302 |
+
+214 breaks are shared; Stan added 88 and removed 18; 33 verses are identical.
+
+- **atu-nlp-wiki's draft D1-D4, predictions frozen beforehand** (one row did not align): D1 4 of 4, D4 12 of 40, control places 2 of 62. Inside D4, the four *according to* places were all broken.
+- **Purpose clauses** (w205): broken at 1 Ne 17:5, 3 Ne 29:9, Hel 14:13, Alma 29:7 and 31:33 (second clause); complements and result clauses mostly joined. Two content clauses after a noun or report were broken (Ether 12:22, 3 Ne 2:7).
+- **Series and pairs** given a line each (2 Ne 10:16, 1 Ne 2:4, 16:27).
+- **Opening clauses**: of 14 checked, 10 broken from the main clause and 4 joined. Length does not fully explain it (3 Ne 19:1 joined at 18 syllables; Alma 58:21 broken at 12).
+- **"It came to pass that"**: no break directly after it anywhere.
+- **Removed breaks** are mostly between short clauses or before a short piece.
+
+Nothing is built from this section.
