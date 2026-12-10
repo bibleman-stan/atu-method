@@ -854,3 +854,8 @@ Two independent readers classed each site from the text without punctuation (m95
 | nonrestrictive appositive | Alma 18:5, 19:33 | break licensed and taken by default (w93, w96); owed a two-lens gate on the candidate |
 
 Ledger class: NOUN_APPOS_REVIEW_SUBCLASSES.
+
+Two-lens gate on the candidates (both bad decoys rejected by both lenses):
+
+- Alma 18:5 and Alma 19:33: both lenses accept. Release.
+- Ether 3:14 (w177 (a), break before *and that eternally*): over-merge accepts, atomicity rejects (*even they who shall believe on my name* would follow a line it does not amplify). Held at the published lines (m41).
