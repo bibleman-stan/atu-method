@@ -1016,7 +1016,8 @@
         "notes": [
           "2026-12-07 gate section 50: Mormon 8:14 'For he truly saith that no one shall have them / to get gain;' (14 syllables) - the shipped engine splits a same-subject purpose infinitive below the bound, with FJ_RESUMPTIVE_OBJ off too; both lenses reject it (w135 (a) keep; w135 (c) only past the bound). readers-bofm to confirm the source is W135's seam; add Mormon 8:14 as a must-find (keeps v5's line).",
           "2026-12-07 Stan flags Mosiah 2:9 (readers-bofm f9a8d221 18:13Z, verified: 'explain this break choice: \"for I have not commanded you to come up hither / to trifle with the words which I shall speak,\" it feels like it should be together'). atu-method's default #8 walkthrough: the line is inside the canon - w135 (a) same-subject purpose infinitive keep below the bound (about 23 syllables), and the break also falls inside the negation's scope (a21; A21_NEG_SCOPE), since 'not' denies the purpose ('but that you should hearken' corrects it), so 'I have not commanded you to come up hither' alone says the opposite; 2:10 keeps the same frame whole. NOT pinned (m152, superseding atu-method's pin request): the class ships it, front of queue; '/ but that you should hearken unto me,' and the rest as published (m148). Must-find: Mosiah 2:9 joined at 'hither to trifle', '/ but that' kept, beside Mormon 8:14. The shipped engine gives the same break in both bands (readers-bofm probe), so the pin is not only a stale hold.",
-          "2026-12-09 gate sec. 58: Mosiah 2:9 join passes both lenses; ships as a pin (rest as published) with exit SB_PRED_PAIR_IN_RELATIVE. Open: which span 'past the bound' is measured on (four verses held); numbers asked of readers-bofm."
+          "2026-12-09 gate sec. 58: Mosiah 2:9 join passes both lenses; ships as a pin (rest as published) with exit SB_PRED_PAIR_IN_RELATIVE. Open: which span 'past the bound' is measured on (four verses held); numbers asked of readers-bofm.",
+          "2026-12-10 shipped, readers-bofm b578936 (sw v484), verified by atu-method (v5 diff and live match). Switch on; Alma 56:22 released. Open: 1 Ne 18:18, Alma 31:26, 51:5, 51:17 stay held (gate sec. 63)."
         ]
       },
       "W135_NOT_PURPOSE": {
@@ -1327,15 +1328,6 @@
         "verses": "Jacob 1:18 ('For I, Jacob, and my brother Joseph / had been consecrated'), Moroni 7:16 ('for every thing which inviteth ... , / is sent forth')",
         "status": "gated (section 38): SEAM_SUBJECT_BAR_ALL releases 16 of 22; 6 held (SUBJECT_BAR_ASIDE_MISS); Jacob 1:18 and Moroni 7:16 holds lift on its release. Closes when the release is verified."
       },
-      "A21_NEG_SCOPE": {
-        "found": "2026-12-06 gate section 37 (SEAM_A21_STACK, Q2)",
-        "verses": "Ether 1:34 ('will not confound us, / that we may not understand'), Alma 33:21 ('would not cast about your eyes, / that ye might perish')",
-        "status": "owed: a21 'Never split inside the scope of a negation' is not built; both lenses read the scope as the negated predicate's subtree. Bar any a21 release there; must-not the two verses; build with the A21_STACK re-cut.",
-        "notes": [
-          "2026-12-07 Mosiah 2:9 ('have not commanded you to come up hither / to trifle', the purpose inside the negated predicate's subtree; Stan's pin): a must-not for any split, with Ether 1:34 and Alma 33:21.",
-          "2026-12-09 gate sec. 58: scope decided (stop at an own-subject clause; negative questions, lest, save / except outside: must-nots 2 Ne 4:32, Alma 34:40, Alma 61:9). Mormon 5:11 passes both lenses."
-        ]
-      },
       "W179_VERB_CLASSES": {
         "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
         "verses": "speech class gains show, promise, teach, exhort, threaten, inquire (finite content clause); thought class = the mental verbs; perception stays out (1 Ne 13:38 must-not)",
@@ -1451,12 +1443,6 @@
         "notes": [
           "2026-12-07 gates sec. 56 (wf_664e62f2-427): release 1 Ne 12:19, 2 Ne 2:30, Mosiah 26:34, Alma 12:22, Alma 30:50, Hel 8:20, 3 Ne 28:23, Mormon 8:16 (both ACCEPT); 2 Ne 6:9 held at v5 (DOUBT / REJECT: the engine cuts the shared-modal pair). 1 Ne 14:27 ud-fold-held. 3 Ne 1:20: extend w143_join's input pass with w190's site test (owed here). Hel 9:15: D4_REPEATED_OPENER_MISFIRE."
         ]
-      },
-      "INV_COP_SWITCH_RELEASE": {
-        "found": "2026-12-07 readers-bofm pin sweep (m152; private pin-sweep-2026-12-07/exits.md)",
-        "verses": "releases the pins of Alma 19:10, Ether 13:10, Jacob 6:3 (engine trial matches with SEAM_INV_COP on)",
-        "status": "owed, next in queue after the W135_BELOW_BOUND + A21_NEG_SCOPE build: reach report for SEAM_INV_COP, then two-lens gate; on ACCEPT the switch ships and the three pins are released (0 v5 change for them). INV_COP was closed 2026-12-05 on its pinned live sites; the switch itself never shipped, which under m152 is the open work.",
-        "notes": []
       },
       "PIN_SWEEP_20261207": {
         "found": "2026-12-07 readers-bofm pin sweep under m152 (private pin-sweep-2026-12-07/exits.md)",
@@ -1834,6 +1820,21 @@
           "2026-12-07 correction (atu-nlp-wiki 0a9f83c): the Chafe gloss above overreached. His ex. (24) keeps a long quote in the frame's unit too ('I said well hell you'd be done with it now,', p.217), and (28) begins its quote there; he groups by function, not length. His data support w188's join for a one-word quote but set no length past which a quote takes its own unit. The ruling is unaffected.",
           "2026-12-07 gates sec. 55 (wf_6cf72857-829): 1 Ne 11:19, 11:30, 11:31, 11:32, 13:1, 14:18 ACCEPT by both lenses - release; 3 Ne 12:22 ACCEPT / DOUBT (subject cut, m105) - held at v5, class SUBJECT_BAR_FREE_RELATIVE. Decoys caught. Merge: union the three wiring conflicts with main (58a3729), re-run the off byte check on the merged base.",
           "2026-12-07 landed 4b11c06 (sw v479): the six 1 Ne joins live MATCH; 3 Ne 12:22 held (SUBJECT_BAR_FREE_RELATIVE). Flag retirement owed; 1 Ne 21:9 waits on PARSE_QUOTE_SENTENCE_SPLIT."
+        ]
+      },
+      "INV_COP_SWITCH_RELEASE": {
+        "found": "2026-12-07 readers-bofm pin sweep (m152; private pin-sweep-2026-12-07/exits.md)",
+        "verses": "releases the pins of Alma 19:10, Ether 13:10, Jacob 6:3 (engine trial matches with SEAM_INV_COP on)",
+        "status": "2026-12-10 shipped, readers-bofm b578936 (sw v484), verified by atu-method (v5 diff and live match). Three pins released with no v5 change. Ether 13:10 stays one line: PAIR_JOIN_AT_CLAUSE_SEAM.",
+        "notes": []
+      },
+      "A21_NEG_SCOPE": {
+        "found": "2026-12-06 gate section 37 (SEAM_A21_STACK, Q2)",
+        "verses": "Ether 1:34 ('will not confound us, / that we may not understand'), Alma 33:21 ('would not cast about your eyes, / that ye might perish')",
+        "status": "2026-12-10 shipped, readers-bofm b578936 (sw v484), verified by atu-method (v5 diff and live match). Mormon 5:11 released.",
+        "notes": [
+          "2026-12-07 Mosiah 2:9 ('have not commanded you to come up hither / to trifle', the purpose inside the negated predicate's subtree; Stan's pin): a must-not for any split, with Ether 1:34 and Alma 33:21.",
+          "2026-12-09 gate sec. 58: scope decided (stop at an own-subject clause; negative questions, lest, save / except outside: must-nots 2 Ne 4:32, Alma 34:40, Alma 61:9). Mormon 5:11 passes both lenses."
         ]
       }
     }
