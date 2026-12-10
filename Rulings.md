@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 325, amended 66, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 423.
+Counts: in force 326, amended 66, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 424.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -434,3 +434,4 @@ Counts: in force 325, amended 66, reversed 12, overtaken 7, superseded 7, retire
 | 421 | 2026-12-10 | **w208** (atu-nlp-wiki) | Origin: Stan's delegation. Stan (atu-nlp-wiki session ae6672c8, 2026-12-10), after re-breaking Mosiah 18: "i am trying to only break what feel like "clear" instances … | in force | - | amended m105; amended m104 |
 | 422 | 2026-12-10 | **w211** (atu-nlp-wiki) | Origin: Stan's delegation. Stan (atu-nlp-wiki session ae6672c8, 2026-12-10): "i will leave it to you and the method to try and rationalize, quantify, make consistent … | in force | - | reversed w106; reversed w101 |
 | 423 | 2026-12-10 | **w212** (atu-nlp-wiki) | Origin: Stan's delegation. Stan (atu-nlp-wiki session ae6672c8, 2026-12-10): "i will leave it to you and the method to try and rationalize, quantify, make consistent … | in force | - | reversed w190; reversed w122; reversed w123 |
+| 424 | 2026-12-10 | **w214** (atu-nlp-wiki) | Ruled (a): after it came to pass, (1) a date carrying of the reign of … takes a break before what follows it, and (2) a when, after or if clause of six syllables or more … | in force | pending |  |

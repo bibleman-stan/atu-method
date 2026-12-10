@@ -1488,7 +1488,8 @@
         "notes": []
       },
       "W211_OPENING_CLAUSE_BREAKS": "atu-nlp-wiki w211: opening when/after/if clause of 6+ syllables outside \"it came to pass that\" breaks before its main clause. Reach report owed, then two-lens gate.",
-      "W212_ACCORDING_TO_BREAKS": "atu-nlp-wiki w212: trailing \"according to\" of 6+ syllables breaks where the joined line is 17+. Reach report owed, then two-lens gate."
+      "W212_ACCORDING_TO_BREAKS": "atu-nlp-wiki w212: trailing \"according to\" of 6+ syllables breaks where the joined line is 17+. Reach report owed, then two-lens gate.",
+      "W214_AICTP_LONG_OPENINGS": "atu-nlp-wiki w214: after \"it came to pass\", break after an \"of the reign of\" date and after a 6+ syllable when/after/if clause. Reach list and preview for Stan before any publish."
     }
   },
   "unshipped_switch_status": {
