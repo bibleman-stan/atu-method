@@ -1507,6 +1507,12 @@
           "2026-12-10 w200/w202/w203: Stan's 13:29-30 lines are must-finds, including relatives before the main verb at 'the Gentiles / which|who'; the class must-not 'relative before the main verb' is no longer absolute (w201 open).",
           "2026-12-10 reach (private w198-reach): 3,121 relatives outside 1 Ne 13 before the scope fix. atu-nlp-wiki: bare pronoun heads stay joined (those who, those of whom, all those that, every one that; Quirk p.373, line rule the wiki's inference); demonstrative + noun counted separately, not decided. Book-wide waits on Stan."
         ]
+      },
+      "PAIR_JOIN_AT_CLAUSE_SEAM": {
+        "found": "2026-12-10 readers-bofm trace (Ether 13:10 with SEAM_INV_COP on)",
+        "verses": "must-find: Ether 13:10 keeps 'New Jerusalem; / and blessed are they who dwell therein,' (gate 62 accepted two lines); canon anchor 3 Ne 9:15",
+        "status": "owed: pair_join in _simulate_r7 joins across a clause seam; FW-WT-PAIR: the pair rule never acts at a clause seam (S-a), a gapped conjoin included. Reach not measured.",
+        "notes": []
       }
     }
   },
