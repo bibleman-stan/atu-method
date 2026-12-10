@@ -950,3 +950,5 @@ Verses drawn at random (seed 121002), punctuation removed; the published lines w
 No rule is built from this section.
 
 Released: readers-bofm 458947d (sw v488). Verified: exactly the 67 verses changed, each reads as Stan broke it, no words changed; live page spot-checked at 2 Ne 10:16.
+
+Caveat, relayed by atu-nlp-wiki (not verified here): Stan says the long joins at openings in these marks followed the idea that a line had to close the thought, so those joins are not evidence for joining.
