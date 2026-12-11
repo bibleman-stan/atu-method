@@ -39,6 +39,7 @@ answer is no.** Do not conflate those again.
   for the 17 divergent verses + 5 audited interjection-detaches deployed 2026-05-28.
 - **Do NOT reopen *the parser-training route*** without genuinely new *real gold* (a real in-register treebank) — NOT another letters-trained bootstrap, NOT a bigger encoder over the same supervision. *(This is about training/fine-tuning a parser. LLM post-editing of baseline Stanza to `v0-cache/` is a distinct mechanism — lever 2 in HOW TO PROCEED.)*
 - The gate did its job: it prevented shipping a v0.2 that would have been *worse* than v0.1.
+- **2026-12-10: a trial is open in atu-nlp-wiki** (parse order, `admin/parse-priority-2026-12-10.md`): a parser trained on PPCEME converted to UD, which is not the letters corpus. Stan asked about PPCEME in the wiki session and said *"so this IS something you overlooked"*; the wiki answered that it was starting the trial. No decision ID. Trial only: nothing is swapped unless it beats the current parse and Stan has seen the lines that would move. PPCEME is licensed; keep it private.
 
 ## BANKED real-gold — do NOT re-prove
 
