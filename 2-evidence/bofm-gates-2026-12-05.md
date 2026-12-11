@@ -1072,3 +1072,5 @@ Builder guards owed: those five. They are grammar bars w212 already keeps (w235:
 Released (readers-bofm a46c159 sw v505, Alma 32:13; 3c3b5ac sw v506, w212) and verified: 180 verses, exactly the cleared set less Alma 12:17 (a line Stan set by hand, which stays, m92), no words changed, live. The old *according to* surfacer was narrowed and now reads 39 against a baseline of 89: slack until a re-baseline Stan approves.
 
 atu-nlp-wiki, same day: the w212 holds all stand; none should break anyway.
+
+w215 released (readers-bofm 2eff557, sw v507) and verified: Alma 1:1 only, the lines Stan quoted (m92, no gate), no words changed.
