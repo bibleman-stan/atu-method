@@ -38,7 +38,8 @@ if hasattr(sys.stdout, "reconfigure"):
 REPO = Path(__file__).resolve().parents[2]
 WIKI = REPO.parent.parent / "work" / "atu-nlp-wiki"
 BOFM = REPO.parent / "readers-bofm"
-LOGS = [WIKI / "Decision-Log.md", REPO / "Decision-Log.md", BOFM / "Decision-Log.md"]
+LOGS = [WIKI / "Decision-Log.md", REPO / "Decision-Log.md", BOFM / "Decision-Log.md",
+        WIKI / "Pending-Decisions.md", REPO / "Pending-Decisions.md"]
 RECORDS = [WIKI / "Pending-Decisions.md", REPO / "Pending-Decisions.md"] + sorted((REPO / "2-evidence").glob("*.md"))
 
 # ID -> why it is withdrawn (row that withdrew it). Add here when a ruling is withdrawn.
@@ -46,6 +47,7 @@ WITHDRAWN = {"w205": "w285", "w208": "w284 (c)", "w117": "w122", "w229": "wiki D
 STATUS = re.compile(r"withdr|suspend|struck|supersed|retire|overtaken|amend|narrow|revers|replac|no longer|lifted", re.I)
 ID_RE = re.compile(r"(?<![\w-])([wma]\d{1,3})(?![\w-])")
 ROW_RE = re.compile(r"^\|\s*\*\*([wma]\d{1,3})\*\*\s*\|", re.M)
+OPEN_RE = re.compile(r"^###\s+([wma]\d{1,3})\b", re.M)   # an open decision in Pending-Decisions resolves too
 QUOTE_RE = re.compile(r"Stan[^\"“”\n]{0,24}[\"“]([^\"“”\n]{12,}?)[\"”]")
 SPLIT = re.compile(r"(?<=[.;:?!])\s+|\n+")
 
@@ -60,19 +62,21 @@ def norm(s: str) -> str:
 def row_ids(texts) -> set:
     ids = set()
     for t in texts:
-        ids |= set(ROW_RE.findall(t))
+        ids |= set(ROW_RE.findall(t)) | set(OPEN_RE.findall(t))
     return ids
 
 
 def findings(text: str, ids: set, corpus_norm: str, name: str = "framework.md") -> list:
     out = []
     for n, line in enumerate(text.splitlines(), 1):
+        prev = ""
         for sent in SPLIT.split(line):
+            ctx, prev = prev + " " + sent, sent
             for i in sorted(set(ID_RE.findall(sent))):
                 if i not in ids:
                     out.append(f"ID {name}:{n}: {i} has no Decision-Log row")
             for i, why in WITHDRAWN.items():
-                if re.search(rf"(?<![\w-]){i}(?![\w-])", sent) and not STATUS.search(sent):
+                if re.search(rf"(?<![\w-]){i}(?![\w-])", sent) and not STATUS.search(ctx):
                     out.append(f"LIVE {name}:{n}: {i} (withdrawn: {why}) cited with no status word: {sent.strip()[:90]}")
             if re.search(r"(?<![\w-])w212(?![\w-])", sent) and re.search(r"revers", sent, re.I) \
                     and not re.search(r"suspend|w287", sent, re.I):
@@ -90,6 +94,7 @@ def calibrate(ids: set, corpus_norm: str) -> bool:
         m = QUOTE_RE.search(t.read_text(encoding="utf-8"))
         if m:
             real_q = m.group(1)
+    ok_open = any(i in ids for i in ("w287", "w288"))   # open decisions resolve (poles: a known open ID)
     ok = True
     bad_id = findings("The rule w998 holds.", ids, corpus_norm)
     ok &= any(f.startswith("ID") for f in bad_id)
@@ -101,7 +106,7 @@ def calibrate(ids: set, corpus_norm: str) -> bool:
     ok &= any(f.startswith("QUOTE") for f in findings('Stan: "a sentence nobody ever wrote in any row".', ids, corpus_norm))
     if real_q:
         ok &= findings(f'Stan: "{real_q}".', ids, corpus_norm) == []
-    return bool(ok and real_q)
+    return bool(ok and real_q and ok_open)
 
 
 def main(argv) -> int:
