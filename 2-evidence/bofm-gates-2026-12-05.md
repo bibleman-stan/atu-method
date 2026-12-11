@@ -1056,3 +1056,15 @@ Reach 19 verses, two lenses (parted thought; grammar fit) on punctuation-strippe
 Builder guards owed: no break that ends a line on a relative pronoun, auxiliary, copula or *not*; no lift of a clause out of a relative clause.
 
 Released (readers-bofm 9bd16bc, sw v504) and verified: 9 of the 10, no words changed, live. Alma 32:13 was stopped by the frame-predication check; the check is wrong there (w225, w250) and gets a narrow exemption.
+
+## 78. w212 trailing *according to* phrase, gate (2026-12-10)
+
+Reach 217 verses, all read (not sampled): two lenses (parted thought; grammar fit), each over two halves, on punctuation-stripped text with 6 decoys. Both lenses rejected all 6. Every proposed break sits directly before *according to*, and no words change.
+
+- **Publish (both pass): 181 verses.** Jarom 1:14, 1 Ne 7:12 and 8:8 are among them.
+- **Held, both fail (21):** 1nephi 18:6, 2nephi 31:18, 2nephi 5:18, 3nephi 28:18, 3nephi 5:14, alma 12:36, alma 12:9, alma 25:17, alma 29:4, alma 32:24, alma 37:16, alma 3:27, alma 55:3, alma 5:47, ether 3:2, ether 7:22, helaman 11:9, jacob 2:2, mosiah 2:5, mosiah 3:22, mosiah 4:13.
+- **Held, lenses split (15, w244):** 2nephi 10:2, 2nephi 1:18, 2nephi 25:6, alma 1:33, alma 23:6, alma 28:11, alma 29:5, alma 30:17, alma 3:26, alma 41:5, alma 43:2, alma 58:15, helaman 10:5, mosiah 1:16, mosiah 29:28.
+
+Causes: the phrase is what *be* says of its subject; the verb has no other complement (*do, give, grant, receive, say, render*); a line would end on *only*, *therefore* or *even so*; *every man / every one according to* is parted; the phrase stands mid-clause rather than trailing.
+
+Builder guards owed: those five. They are grammar bars w212 already keeps (w235: grammar bars stand), not new exceptions.
