@@ -1125,3 +1125,5 @@ Reach 33 verses, two lenses with 5 decoys (5 rejected by both).
 - **Held, lenses split (w244):** 1nephi 20:17, 3nephi 2:9, alma 2:30, alma 43:23, alma 43:25, helaman 14:16, helaman 2:2, mosiah 3:5.
 
 Causes: identifying relatives; the aside left on the subject's line so only the verb moves; an aside cut inside, or a line ending on *having*; a subject that never gets its own verb.
+
+Released (readers-bofm 7682df1, sw v512) and verified: exactly the 16 cleared verses, no words changed, live.
