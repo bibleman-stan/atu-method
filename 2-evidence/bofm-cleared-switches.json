@@ -1422,7 +1422,9 @@
         "verses": "Alma, 3 Nephi (~1,900 lines)",
         "status": "owed (readers-bofm): bofm_generate --write no longer reproduces the committed v4-assembled lines, so an overrides.json edit cannot be regenerated into v4-assembled; W187's two overrides were spliced verbatim. Find the source of the drift (which commits changed v4-assembled without the generator, or the generator since), and restore one path so overrides.json edits regenerate cleanly. Calibrate: regenerate at HEAD equals committed v4-assembled byte-for-byte.",
         "state": "owed",
-        "notes": []
+        "notes": [
+          "2026-12-10 cause found (readers-bofm 2-evidence/assemble-drift-2026-12-10.md): not a generator fault. v4-assembled is a 12-03 snapshot; most of the drift is the 12-05 parse-audit fold, which kept the edition identical by holding verses and never rebuilt v4. Also: the full publisher did not run on 12-10 (a self-test still expected a pre-w208 layout); the ruled steps went out one by one."
+        ]
       },
       "PARSE_QUOTE_SENTENCE_SPLIT": {
         "found": "2026-12-07 readers-bofm SHORT_QUOTE_FRAME_JOIN build (669e462; private review short-quote-reach.md, Step 1)",
