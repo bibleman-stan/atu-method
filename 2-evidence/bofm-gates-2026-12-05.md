@@ -1034,3 +1034,5 @@ Atu-nlp-wiki answers on the conflicts found in checking quoted breaks: w212 stan
 Released (readers-bofm 622c5bf, sw v501) and verified: 12 of the 15 w222 verses and Alma 16:1 (Stan's lines), no words changed. Held after release checks: 2 Ne 26:26, Mosiah 7:15, Alma 24:15, whose *or* may restate rather than add (the equivalence-*or* check); left joined under w244 pending the wiki's word.
 
 Atu-nlp-wiki answer: w222 reaches a restating *or*; Mosiah 7:15, Alma 24:15 and 2 Ne 26:26 release.
+
+Held three, same day: Mormon 6:9 passes both lenses (the set expression kept whole, breaks before series members) and releases. Alma 15:16 turns on whether *which were in the land of Ammonihah* is built in or added (to the wiki). 1 Ne 3:15 is a clash between w176 and the w231 oath pattern (to the wiki). 1 Ne 13:30: the wiki settled that Stan's marked file stands.
