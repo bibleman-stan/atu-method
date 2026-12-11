@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 358, amended 66, reversed 16, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 460.
+Counts: in force 359, amended 66, reversed 16, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 461.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -450,7 +450,7 @@ Counts: in force 358, amended 66, reversed 16, overtaken 7, superseded 7, retire
 | 437 | 2026-12-10 | **w225** (atu-nlp-wiki) | Origin: Stan's delegation (atu-nlp-wiki session ae6672c8, 2026-12-10: to "I'll check each table row on its page and then settle what the sources settle, bringing you … | in force | applied | amended m105 |
 | 438 | 2026-12-10 | **w226** (atu-nlp-wiki) | Ruled (b): a printed mark adds a little toward a break; a missing mark counts for nothing. A mark never overrides a bar or a Stan line, and atu-method reports what would … | in force | - |  |
 | 439 | 2026-12-10 | **w227** (atu-nlp-wiki) | Ruled (a): a line running past about 10 words loosens no join-by-default beyond what other rulings already release; and a piece under about 4 words needs a reason to … | in force | - |  |
-| 440 | 2026-12-10 | **w229** (atu-nlp-wiki) | Ruled: every opening clause of six syllables or more takes a break before its main clause, as if does (w211): Inasmuch as ye keep my commandments, / ye shall prosper in … | in force | - | reversed w101; reversed w137; reversed w139; reversed w181; reversed w183 |
+| 440 | 2026-12-10 | **w229** (atu-nlp-wiki) | Ruled: every opening clause of six syllables or more takes a break before its main clause, as if does (w211): Inasmuch as ye keep my commandments, / ye shall prosper in … | in force | pending | reversed w101; reversed w137; reversed w139; reversed w181; reversed w183 |
 | 441 | 2026-12-10 | **w230** (atu-nlp-wiki) | Ruled: that. Claude's limits: no break inside such a group, so the series breaks of w219 and w223 and the pair cue under question at w222 do not reach it; the formula … | in force | - |  |
 | 442 | 2026-12-10 | **w231** (atu-nlp-wiki) | Ruled: these 32 set expressions stay whole where the form in the verse is about 8 words or fewer; longer forms follow the ordinary rules; the Abraham formula stays whole … | in force | - |  |
 | 443 | 2026-12-10 | **w232** (atu-nlp-wiki) | Ruled (b): the other strong set expressions (about 110, such as Holy Ghost and flocks and herds) are left out until one reads wrong. Only the 32 of w231, and the Abraham … | in force | - |  |
@@ -470,4 +470,5 @@ Counts: in force 358, amended 66, reversed 16, overtaken 7, superseded 7, retire
 | 457 | 2026-12-10 | **w249** (atu-nlp-wiki) | Ruled: 1 Ne 3:24 reads and desired him … which were engraven upon the plates of brass, / for which we would give unto him our gold, and our silver, and all our precious … | in force | - |  |
 | 458 | 2026-12-10 | **w250** (atu-nlp-wiki) | Ruled: a ruling is deployed in full, to every verse it covers; a wrong result is undone afterward. Claude's reading: a ruling is not done until the published text shows … | in force | applied |  |
 | 459 | 2026-12-10 | **w252** (atu-nlp-wiki) | Ruled: split. As the Lord liveth, / and as we live, (1 Ne 3:15) and as the Lord liveth, / and as I live, (4:32). The set expression is as the Lord liveth alone. Grounds … | in force | applied |  |
-| 460 | 2026-12-10 | **w253** (atu-nlp-wiki) | Ruled: a line may break after a long subject (and as many as would hearken unto the voice of the Lord / should also depart …); a short subject stays with its verb. … | in force | - | amended m105 |
+| 460 | 2026-12-10 | **w253** (atu-nlp-wiki) | Ruled: a line may break after a long subject (and as many as would hearken unto the voice of the Lord / should also depart …); a short subject stays with its verb. … | in force | pending | amended m105 |
+| 461 | 2026-12-10 | **w254** (atu-nlp-wiki) | Ruled: Complete means nothing is still awaited. A predication, an act of its own (an address, an exclamation), or an addition to a predication already made is complete. … | in force | applied |  |
