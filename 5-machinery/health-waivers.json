@@ -1,219 +1,309 @@
 {
-  "pointers": {
-    "hub_doc_paths: 2-evidence/finding-claim4-is-grounded.md -> constraint_catalog_v1.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/finding-claim4-is-grounded.md -> wiki/clause-as-information-unit.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/finding-meta-wiki-adoption-2026-11-30.md -> proposal-loop-1/2/3.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/finding-requirements-phase-hole.md -> constraint_catalog_v1.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/_index.md -> methodology/audit-discipline.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/_index.md -> methodology/categories.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/_index.md -> methodology/framework.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/_index.md -> methodology/lineage.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/_index.md -> methodology/precedence.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/bofm/R1.md -> colometry-canon.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/bofm/R17.md -> R17-poc-operational.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/methodology/_index.md -> audit-discipline.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/methodology/_index.md -> categories.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/methodology/_index.md -> lineage.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 2-evidence/scholarship/methodology/_index.md -> precedence.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 3-implementation/substrate.md -> research/SUBSTRATE-INVENTORY.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/methodology-position.md -> vaults-nano/my_brain/10_Projects/Readers/00-ATU-research-program.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-1.md -> compounding-artifact.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-1.md -> drift.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-1.md -> growth-curve.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-1.md -> lint-workflow.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-1.md -> ops-improvement-loop.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-1.md -> schema-layer.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-2.md -> REPO/CLAUDE.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-2.md -> compounding-artifact.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-2.md -> drift.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-2.md -> growth-curve.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-2.md -> lint-workflow.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-2.md -> ops-improvement-loop.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-2.md -> schema-layer.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-2.md -> three-layer-architecture.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> Current-Docket.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> compounding-artifact.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> drift.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> emergent-structure.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> growth-curve.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> index.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> interchange-vs-operation.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> lint-workflow.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> ops-improvement-loop.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> schema-layer.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/records/proposal-loop-3.md -> three-layer-architecture.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: memories/_index.md -> project_book_specific_constructions.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: memories/feedback_check_existing_tooling.md -> data/syntax-reference/ud-taxonomy.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: memories/feedback_compaction_is_session_boundary.md -> feedback_taskmaster_propagation.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: memories/feedback_dont_over_engineer_orchestration.md -> feedback_taskmaster_propagation.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: memories/feedback_over_structuring_disposition.md -> project_imposing_vs_revealing.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_wikilinks: 4-process/records/compounding-vs-additive.md -> [[drift.md]]": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_wikilinks: 4-process/records/compounding-vs-additive.md -> [[drift]]": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_wikilinks: 4-process/records/proposal-loop-2.md -> [[drift.md]]": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_wikilinks: 4-process/records/proposal-loop-2.md -> [[drift]]": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
-    },
-    "hub_doc_paths: 4-process/maturation-loops.md -> _LOOP-AUDIT-2026-08-07.md": {
-      "since": "2026-11-30",
-      "why": "pre-existing when the health run was built (m21); fix, then delete the waiver Re-keyed 2026-11-30: the file was renamed (m12); same pointer."
-    }
+ "pointers": {
+  "hub_doc_paths: 2-evidence/finding-claim4-is-grounded.md -> constraint_catalog_v1.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
   },
-  "bofm_validators": {
-    "validate_doc_pointers.py": {
-      "max": 3,
-      "since": "2026-11-30",
-      "why": "GitHub-only: 3 doc references to Parry data that is gitignored by design (readers-bofm .gitignore:65 and :107; CLAUDE.md third-party rule) - resolves on Stan's machine (0 there)"
-    }
+  "hub_doc_paths: 2-evidence/finding-claim4-is-grounded.md -> wiki/clause-as-information-unit.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/finding-meta-wiki-adoption-2026-11-30.md -> proposal-loop-1/2/3.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/finding-requirements-phase-hole.md -> constraint_catalog_v1.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/_index.md -> methodology/audit-discipline.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/_index.md -> methodology/categories.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/_index.md -> methodology/framework.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/_index.md -> methodology/lineage.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/_index.md -> methodology/precedence.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/bofm/R1.md -> colometry-canon.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/bofm/R17.md -> R17-poc-operational.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/methodology/_index.md -> audit-discipline.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/methodology/_index.md -> categories.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/methodology/_index.md -> lineage.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 2-evidence/scholarship/methodology/_index.md -> precedence.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 3-implementation/substrate.md -> research/SUBSTRATE-INVENTORY.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/methodology-position.md -> vaults-nano/my_brain/10_Projects/Readers/00-ATU-research-program.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> compounding-artifact.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> drift.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> growth-curve.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> lint-workflow.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> ops-improvement-loop.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-1.md -> schema-layer.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> REPO/CLAUDE.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> compounding-artifact.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> drift.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> growth-curve.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> lint-workflow.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> ops-improvement-loop.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> schema-layer.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-2.md -> three-layer-architecture.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> Current-Docket.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> compounding-artifact.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> drift.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> emergent-structure.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> growth-curve.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> index.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> interchange-vs-operation.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> lint-workflow.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> ops-improvement-loop.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> schema-layer.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/records/proposal-loop-3.md -> three-layer-architecture.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: memories/_index.md -> project_book_specific_constructions.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: memories/feedback_check_existing_tooling.md -> data/syntax-reference/ud-taxonomy.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: memories/feedback_compaction_is_session_boundary.md -> feedback_taskmaster_propagation.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: memories/feedback_dont_over_engineer_orchestration.md -> feedback_taskmaster_propagation.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: memories/feedback_over_structuring_disposition.md -> project_imposing_vs_revealing.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_wikilinks: 4-process/records/compounding-vs-additive.md -> [[drift.md]]": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_wikilinks: 4-process/records/compounding-vs-additive.md -> [[drift]]": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_wikilinks: 4-process/records/proposal-loop-2.md -> [[drift.md]]": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_wikilinks: 4-process/records/proposal-loop-2.md -> [[drift]]": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver"
+  },
+  "hub_doc_paths: 4-process/maturation-loops.md -> _LOOP-AUDIT-2026-08-07.md": {
+   "since": "2026-11-30",
+   "why": "pre-existing when the health run was built (m21); fix, then delete the waiver Re-keyed 2026-11-30: the file was renamed (m12); same pointer."
   }
+ },
+ "bofm_validators": {
+  "validate_doc_pointers.py": {
+   "max": 3,
+   "since": "2026-11-30",
+   "why": "GitHub-only: 3 doc references to Parry data that is gitignored by design (readers-bofm .gitignore:65 and :107; CLAUDE.md third-party rule) - resolves on Stan's machine (0 there)"
+  }
+ },
+ "framework_integrity": {
+  "ID framework.md:220: w70 has no Decision-Log row": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "ID framework.md:224: w70 has no Decision-Log row": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "ID framework.md:35: w209 has no Decision-Log row": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "ID framework.md:70: w169 has no Decision-Log row": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "ID framework.md:89: w241 has no Decision-Log row": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:189: w229 (withdrawn: wiki Decision-Log) cited with no status word: {FW-OPEN-LONG}, w229.)": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:193: w205 (withdrawn: w285) cited with no status word: - {FW-KEEP-R7} **Since w205 only the infinitive of purpose has a keep-reason;": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:210: w229 (withdrawn: wiki Decision-Log) cited with no status word: every opening clause of six syllables or more takes a break before its main clause, as *if": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:234: w208 (withdrawn: w284 (c)) cited with no status word: w208, w225 and w215 stand, being things that come between.": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:238: w205 (withdrawn: w285) cited with no status word: A finite *that … may* purpose clause may still start a line (m119, w205);": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:262: w208 (withdrawn: w284 (c)) cited with no status word: *\"w235 - a\"*), the side description between subject and verb (w208), the opening dates and": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:293: w205 (withdrawn: w285) cited with no status word: The purpose rules (m119, w205) do not reach it:": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:293: w205 (withdrawn: w285) cited with no status word: it completes that word, so w205's break is not taken there (atu-nlp-wiki's analysis, 2026-": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:295: w205 (withdrawn: w285) cited with no status word: m119 and w205 open nothing there.": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:297: w205 (withdrawn: w285) cited with no status word: **a finite trailing purpose clause is an ordinary clause seam, taken by default, as the re": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:297: w205 (withdrawn: w285) cited with no status word: since w205 this holds no finite purpose clause).": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:35: w212's reversal given as live (suspended under w286; w287): **Reversed for *according to* by atu-nlp-wiki w212** (decided by the wiki under Stan's del": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "LIVE framework.md:81: w208 (withdrawn: w284 (c)) cited with no status word: A describing relative between subject and verb is decided (w208, FW-RBAR-SUBJ).": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "QUOTE framework.md:206: attributed to Stan, in no row or record: \"'A long line is a smaller fault than a broken thought, to my mind.' - \"": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "QUOTE framework.md:269: attributed to Stan, in no row or record: \"i ask (you all a question): did x happen? is different than 'he asked \"": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "QUOTE framework.md:321: attributed to Stan, in no row or record: \"through the power, and sufferings, and death of Christ,\"": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  },
+  "QUOTE framework.md:43: attributed to Stan, in no row or record: \"intrinsically a temporal framer … this IS a grammar thing\"": {
+   "since": "2026-12-11",
+   "why": "found when the check was built; the tightened framework merge removes the withdrawn cites (w205, w208, w229, w212 reversal); the four QUOTE items are nested-quote or ellipsis shapes to check against the rows"
+  }
+ }
 }

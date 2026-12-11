@@ -71,6 +71,7 @@ CHECKERS = {
     "swap_guard.py": "in-run",              # refuses a staged copy that won't compile or fails its self-test; restores the backup
     "check_broken_pointers.py": "in-run",   # reader-pass poles; prints MISCALIBRATED and exits 1
     "verify_pages_site.py": "in-run",       # index.html must be served, asserted every run
+    "check_framework_integrity.py": ["--calibrate"],   # Stan 2026-12-11: planted unresolved ID, live withdrawn ID, false quote, and their good twins
     "loop_health.py": "in-run",             # PARTIAL: only check_hooks and check_evidence_pins carry poles; machine-local, not run on GitHub
 }
 CHECKER_NAME = re.compile(r"^(check_|verify_|validate_|detect_|decision_log|sync_vault|loop_health|health_|swap_guard|retraction_threshold|measure_|rule_index|rulings_list)")
@@ -347,6 +348,31 @@ def pointers(report: list, waivers: dict, write: bool) -> bool:
     return not new
 
 
+def framework_integrity(report: list, waivers: dict, write: bool) -> bool:
+    """Stan 2026-12-11 (hooks over rule sentences): framework.md cites only rulings that have a row, cites no
+    withdrawn ruling as live, and attributes to Stan only words that are in a row or record. Machine-local: it
+    reads the wiki's and readers-bofm's Decision-Logs, so it skips on GitHub."""
+    with tempfile.TemporaryDirectory() as td:
+        out_json = Path(td) / "fi.json"
+        code, out = run([PY, str(SCRIPTS / "check_framework_integrity.py"), "--json", str(out_json)], cwd=REPO)
+        if "SKIP" in out:
+            report.append("skip framework integrity: Decision-Logs of the sibling repos are not here (machine-local check)")
+            return True
+        if "MISCALIBRATED" in out or not out_json.exists():
+            report.append("FAIL check_framework_integrity.py did not report: " + " | ".join(out.strip().splitlines()[-2:]))
+            return False
+        found = set(json.loads(out_json.read_text(encoding="utf-8")))
+    if write:
+        today = _dt.date.today().isoformat()
+        waivers["framework_integrity"] = {f: {"since": today, "why": "found when the check was built (2026-12-11); fixed by the tightened framework merge or ruled a false positive"}
+                                          for f in sorted(found)}
+    new, stale = compare(found, waivers.get("framework_integrity", {}))
+    report.append(f"{'ok  ' if not new else 'FAIL'} framework integrity: {len(found)} finding(s), {len(found) - len(new)} waived, {len(new)} NEW")
+    report += [f"     NEW  {x}" for x in new]
+    report += [f"     fixed - remove waiver: {x}" for x in stale]
+    return not new
+
+
 def sites(report: list) -> bool:
     ok = True
     for repo, domain in SITES:
@@ -420,6 +446,7 @@ def main() -> int:
     ok &= proposals(report)
     ok &= decision_ids(report)
     ok &= framework_cites(report)
+    ok &= framework_integrity(report, waivers, a.write_waivers)
     ok &= json_valid(report)
     if a.sites:
         ok &= sites(report)
