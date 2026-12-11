@@ -1154,3 +1154,9 @@ readers-bofm 3a88c45. Checked here: the commit touches nothing under the text ti
 Candidate: 307 verses, 308 breaks removed, none added; checked here that every "old" equals the published text and each "new" only removes breaks. Two lenses (completion rule; over-merge), two halves, punctuation-stripped, 24 planted wrong joins: both lenses caught all 24. **306 cleared; Alma 33:7 held** (rule lens: the address *O Lord* sits inside the setting and the join would leave it unmarked). Close calls passed: conditions whose main clause is a question (e.g. Alma 54:22). Not covered: older breaks after an opening clause made before w211 / w214; 55 held-set verses that stay as live (41 hand-set).
 
 Released: readers-bofm 350fb57, sw v515. Verified: exactly the 306 cleared verses changed, words identical, breaks only removed; live.
+
+## 89. Candidate 2: formerly hand-set completion rejoins and the purpose joins (w254, w259, w262), 2026-12-10
+
+248 verses, breaks only removed; checked here that every "old" equals the published text. Joins: two lenses, two halves, punctuation-stripped, 20 planted wrong joins (rule lens caught 19, over-merge 20). Held, a fail from either lens: 17 verses. Two patterns among them: a to-phrase that belongs to an earlier word, not the one before it (Alma 30:22 would read "no Christ to interrupt"); and a join that attaches only the last piece of a long setting to the main clause (1 Ne 18:4, 22:1, Alma 19:24, 53:13, Mosiah 6:3, Mormon 2:12), which needs a different layout, not this join. **231 cleared.**
+
+Long joined lines (246): two independent judges for breaks the rules already allow, 14 planted (13 found by both; the miss was a poor plant, a reason inside a content clause). **13 breaks added where both judges named the same place.** Places only one judge named are left alone.
