@@ -1202,3 +1202,7 @@ Alma 50:35, Ether 7:21 and 13:30 passed both lenses (sec. 96) but join two verbs
 ## 99. w279 ruled; sec. 98 hold lifted, 2026-12-11
 
 Stan agreed to w279, so Alma 50:35, Ether 7:21 and 13:30 return to the cleared set: **cleared 134, held 104.** Held pairs that were held only on the adjunct-*which* reading (Ether 14:3, 10:32, the Com case) need a fresh two-lens read before they can clear.
+
+## 100. w279 pairs, gate (nothing published), 2026-12-11
+
+Ether 10:32, 14:3 and Mosiah 11:9, with five planted wrong joins; both lenses caught 5 of 5. **Passed both:** Mosiah 11:9. **Split, held:** Ether 10:32 and 14:3 (rulebook: join under w279; over-merge: two events in sequence). Ether 10:32 is the example in the question Stan answered *agreed* (w279). **Verb pairs now: cleared 135, held 103.**
