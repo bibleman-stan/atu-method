@@ -52,3 +52,5 @@ atu-nlp-wiki's order (`admin/parse-priority-2026-12-10.md`) agrees with this pla
 - Rough sizes (estimates, not measured): step 1 one to two days of reader work, low confidence; step 2 a few hours; step 3 about a day.
 
 Step 5 input: narrator, speaker and quoted-material tags by verse, atu-nlp-wiki `admin/speaker-tags-2026-12-10/verse-tags.tsv` (first version, unaudited). Load its basis column as its own feature, so queries can keep to the hand-listed verses.
+
+atu-nlp-wiki, same day: **do not swap in the stripped `default_accurate` parse.** A blind model adjudication of 200 disagreements favored production (one reader, no gold, unlike conditions; `admin/parse-sweep-2026-12-10/parser-blind/report.md`), and the trial parse would stop the *it came to pass* reading. A like-for-like test with corrections carried over comes before any swap.
