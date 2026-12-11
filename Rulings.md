@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 356, amended 68, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 456.
+Counts: in force 357, amended 68, reversed 12, overtaken 7, superseded 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 457.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -467,3 +467,4 @@ Counts: in force 356, amended 68, reversed 12, overtaken 7, superseded 7, retire
 | 454 | 2026-12-10 | **w248** (atu-nlp-wiki) | Ruled: neither break stands. Confirms w126 (3:24) and the reading behind w132 and w122 (a) (fall into); both were still broken on the site. | in force | - |  |
 | 455 | 2026-12-10 | **w249** (atu-nlp-wiki) | Ruled: 1 Ne 3:24 reads and desired him … which were engraven upon the plates of brass, / for which we would give unto him our gold, and our silver, and all our precious … | in force | - |  |
 | 456 | 2026-12-10 | **w250** (atu-nlp-wiki) | Ruled: a ruling is deployed in full, to every verse it covers; a wrong result is undone afterward. Claude's reading: a ruling is not done until the published text shows … | in force | applied |  |
+| 457 | 2026-12-10 | **w252** (atu-nlp-wiki) | Ruled: split. As the Lord liveth, / and as we live, (1 Ne 3:15) and as the Lord liveth, / and as I live, (4:32). The set expression is as the Lord liveth alone. Grounds … | in force | applied |  |
