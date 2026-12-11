@@ -1100,3 +1100,10 @@ Open for atu-nlp-wiki: does w205's *lest* cover a *lest* clause that says what i
 The decoy both passed (*many places that the people might dwell in them*) was badly made: with *in them* it reads as purpose, so it is not evidence against the lenses.
 
 atu-nlp-wiki, same day: w205 does not reach the six *lest*-after-fear verses; they stay held (framework, FW-THAT-CONTENT).
+
+## 81. a79 short verbless lines, joins gate (2026-12-10)
+
+22 joins, two lenses (over-merge; atomicity) with 4 decoys, all 4 rejected by both. Run alongside the reader publishing on Stan's instruction.
+
+- **Join: 17**, including Alma 1:22, which one lens failed but which Stan was shown as a case to join before saying to implement.
+- **Keep the break (lenses split): Alma 13:7, 13:27; Hel 7:29, 8:5; 2 Ne 33:11.**
