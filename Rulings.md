@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 362, amended 66, reversed 16, superseded 8, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 465.
+Counts: in force 363, amended 66, reversed 16, superseded 8, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 466.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -476,3 +476,4 @@ Counts: in force 362, amended 66, reversed 16, superseded 8, overtaken 7, retire
 | 463 | 2026-12-10 | **w255** (atu-nlp-wiki) | Adopted: the Text-Fabric dataset records several witnesses separately on the same words (parsers, verb lists, period dictionaries, King James usage, model judgment, a … | in force | applied |  |
 | 464 | 2026-12-10 | **w256** (atu-nlp-wiki) | Ruled (a): a who / which clause whose kind is open is treated as built in: it leans to stay with its noun, less so as the line grows (w206). The clear cases keep their … | in force | applied |  |
 | 465 | 2026-12-10 | **w257** (atu-nlp-wiki) | Ruled: line breaks Stan set before the new definition of complete (w254) no longer override the rules. Each is kept as a test case: where the rules would set the verse … | in force | - | superseded m92 |
+| 466 | 2026-12-10 | **w258** (atu-nlp-wiki) | Ruled: publish what w254 changes without a prior side-by-side; Stan fixes what bothers him by exception. atu-method's checks still run; hand-set verses stay protected … | in force | pending |  |
