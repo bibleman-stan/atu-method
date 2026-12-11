@@ -1024,3 +1024,7 @@ Reader rebuilt the matcher from the approved patterns. Two lenses (over-merge; r
 w248, same day: Stan on *engraven / upon the plates of brass* (1 Ne 3:24) and *fall / into the hands of the Lamanites* (Alma 43:10): *"those sound unbreakable to me as well"*. Both were already ruled (w126; w122 (a), w132) and both were still live: a build defect. Alma 43:10 joins; the offending step and its other sites are to be found; 1 Ne 3:24 waits on Stan's choice of replacement break.
 
 Released (readers-bofm e561496, sw v499) and verified: exactly 17 verses changed, no words changed, live. Includes 1 Ne 3:24 and Alma 43:10. At 3 Ne 16:9 the break before *that after all this* was not taken (the speech-complement check); Jacob 2:12 was held (vocative and complement checks), replaced by the plain join, the only layout the checks allow.
+
+## 76. w222 repeated openers, gate (2026-12-10)
+
+Reach: 24 breaks, 30 held by the reader. Two lenses (does the break part a thought; are these two matched members), punctuation stripped, 6 decoys, all caught by both. Publish 15: 2 Ne 12:19, 13:5, 14:4, 26:26, 28:15; Mosiah 7:15; Alma 6:8, 24:15, 26:11, 59:6; Hel 4:16, 4:23; 3 Ne 16:7; Mormon 8:7; Moroni 10:11. Held 9: a member under four words (1 Ne 11:31, 2 Ne 8:2, Jacob 1:4), or a shared verb, tail or comparison stranded on one side (Mosiah 25:3; Alma 40:15, 57:6, 57:8; Hel 11:31; Moroni 8:22).
