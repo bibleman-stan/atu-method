@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 362, amended 67, reversed 16, superseded 9, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 467.
+Counts: in force 363, amended 67, reversed 16, superseded 9, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 468.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -478,3 +478,4 @@ Counts: in force 362, amended 67, reversed 16, superseded 9, overtaken 7, retire
 | 465 | 2026-12-10 | **w257** (atu-nlp-wiki) | Ruled: line breaks Stan set before the new definition of complete (w254) no longer override the rules. Each is kept as a test case: where the rules would set the verse … | in force | - | superseded m92 |
 | 466 | 2026-12-10 | **w258** (atu-nlp-wiki) | Ruled: publish what w254 changes without a prior side-by-side; Stan fixes what bothers him by exception. atu-method's checks still run; hand-set verses stay protected … | in force | pending |  |
 | 467 | 2026-12-10 | **w259** (atu-nlp-wiki) | Ruled: a to + verb phrase of purpose stays with its verb however long the line gets, unless something comes between them. Narrows w219 and supersedes w135 (c). Finite … | in force | - | superseded w135; amended w219; amended w135 |
+| 468 | 2026-12-10 | **w260** (atu-nlp-wiki) | Ruled (a): in w254, a verb's required completion is what cannot be left out without breaking the sentence or changing the verb's sense (CGEL p.221). A phrase the verb … | in force | - |  |
