@@ -1127,3 +1127,10 @@ Reach 33 verses, two lenses with 5 decoys (5 rejected by both).
 Causes: identifying relatives; the aside left on the subject's line so only the verb moves; an aside cut inside, or a line ending on *having*; a subject that never gets its own verb.
 
 Released (readers-bofm 7682df1, sw v512) and verified: exactly the 16 cleared verses, no words changed, live.
+
+## 84. w238 denied reason or purpose clause stays with the denial, gate (2026-12-10)
+
+18 candidates, two lenses with 4 decoys (2 to join, 2 to keep; both lenses got all 4 right). The lenses agreed on every item.
+
+- **Join: alma 60:13, mormon 9:31, 2nephi 24:29** (Alma 60:13 is the case the ruling names). In Mormon 9:31 the line to join up is the one opening *because of his imperfection*; in 2 Ne 24:29, *because the rod*.
+- **Keep the break: the other 15** (Alma 14:15 among them, the arguable one). Mosiah 4:24 is pinned.
