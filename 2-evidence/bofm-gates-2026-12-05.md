@@ -1098,3 +1098,5 @@ Causes: result clauses (*so / such / so few ... that*); complements of *command,
 Open for atu-nlp-wiki: does w205's *lest* cover a *lest* clause that says what is feared or guarded against (1nephi 18:13, 2nephi 28:28, alma 22:21, alma 58:24, mormon 8:17, mormon 8:18)? Held meanwhile.
 
 The decoy both passed (*many places that the people might dwell in them*) was badly made: with *in them* it reads as purpose, so it is not evidence against the lenses.
+
+atu-nlp-wiki, same day: w205 does not reach the six *lest*-after-fear verses; they stay held (framework, FW-THAT-CONTENT).
