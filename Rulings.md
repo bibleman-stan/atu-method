@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 363, amended 68, reversed 16, superseded 10, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 470.
+Counts: in force 364, amended 68, reversed 16, superseded 10, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 471.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -242,7 +242,7 @@ Counts: in force 363, amended 68, reversed 16, superseded 10, overtaken 7, retir
 | 229 | 2026-12-03 | **m104** (atu-method) | Ruled . Stan, next message: "And as many as would hear his word - this is not a complete thought or even atu portion on its own (in my reading)". On Mosiah 18:1 he … | amended | - | amended by w208; reversed m96; reversed w49 |
 | 230 | 2026-12-03 | **m105** (atu-method) | Ruled (a) . m104 extends to subjects: a subject never ends a line alone; the break after a subject is taken only where a nonrestrictive aside on it intervenes, as the … | amended | - | amended by w208; amended by w225; amended by w253 |
 | 231 | 2026-12-03 | **m106** (atu-method) | Decided by Claude under Stan's delegation (the delegation quoted at m91), on Stan's approval of the layout of Mosiah 18:25: "And there was one day in every week that was … | in force | - |  |
-| 232 | 2026-12-03 | **m107** (atu-method) | Ruled (a) . m106's pair rule never joins two verbs that each carry an object, oblique or clausal complement: each names its own event, and a second event that results … | amended | - | amended by w141; amended by w240; amended by w261 |
+| 232 | 2026-12-03 | **m107** (atu-method) | Ruled (a) . m106's pair rule never joins two verbs that each carry an object, oblique or clausal complement: each names its own event, and a second event that results … | amended | - | amended by w141; amended by w240; amended by w261; amended by w263 |
 | 233 | 2026-12-03 | **m108** (atu-method) | Ruled V2 . The paired-verb rule takes readers-bofm's V2 shape (readers-bofm/2-evidence/m108-paired-verb-variants-2026-12-03.md). (1) A bare closed-class first verb (go … | in force | - |  |
 | 234 | 2026-12-03 | **m109** (atu-method) | Ruled (a), widened . Acquire the whole Penn Parsed Corpora of Historical English, 2024 release (CC BY-NC-SA 4.0): PPCME2 (Middle English), PPCEME release 4 (1500–1710 … | in force | - |  |
 | 235 | 2026-12-03 | **m110** (atu-method) | Ruled (b) and the revised (b), so it read both ways). The BoFM parser-training route stays closed. The PPCHE hand-parsed gold is used to measure Stanza (m109), to supply … | in force | - |  |
@@ -481,3 +481,4 @@ Counts: in force 363, amended 68, reversed 16, superseded 10, overtaken 7, retir
 | 468 | 2026-12-10 | **w260** (atu-nlp-wiki) | Ruled (a): in w254, a verb's required completion is what cannot be left out without breaking the sentence or changing the verb's sense (CGEL p.221). A phrase the verb … | in force | - |  |
 | 469 | 2026-12-10 | **w261** (atu-nlp-wiki) | Ruled (a): two verbs sharing one who or which stay on one line (a man who was large, and was noted for his much strength). A lean to join, not a bar; past the long-line … | in force | - | amended m107 |
 | 470 | 2026-12-10 | **w262** (atu-nlp-wiki) | Ruled: breaks Stan set by hand before w254 are not protected: ruled changes apply to those verses like any other, with no side-by-side. They remain test cases. … | in force | - | amended w257; superseded w258 |
+| 471 | 2026-12-10 | **w263** (atu-nlp-wiki) | Ruled (a): two verbs sharing a word written only once (a helping verb, to, began to) stay on one line when each verb phrase is six words or fewer (they began to support … | in force | - | amended m107 |
