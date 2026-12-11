@@ -1012,3 +1012,5 @@ atu-nlp-wiki w245: four lines, one per *and upon* member (Stan: *"this feels lik
 Same day, w246: 2 Ne 12:15 takes two lines, *And upon every high tower, / and upon every fenced wall;* (Stan: *"yes"*, asked whether they would also break it). A verse reading, pinned; it bears on w222.
 
 **Defect, same day:** the build matched narrower forms than the sheet Stan approved (only *I say unto you*, without a leading *verily, verily / behold / yea*; a dash joining two words also hid matches), and Stan hit it live at 3 Ne 11:29. This gate judged only the list the matcher produced and did not compare it with the sheet. From now on a set-expression gate checks the sheet's break counts against what moves.
+
+Released (readers-bofm 997f08f, sw v498) and verified: exactly 2 Ne 12:14 and 12:15 changed, no words changed, live. Same day the w71 bar for the three must-not anchors was committed (readers-bofm 7d605a2, moved nothing). Counts for review, nothing changed: 333 licensed S-h candidates stand before a goal or source phrase of a motion, placing or writing verb, with 38 published breaks among them.
