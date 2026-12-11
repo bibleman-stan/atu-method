@@ -1194,3 +1194,7 @@ readers-bofm's full-publisher list, 15 verses, blind two-layout items; both lens
 ## 97. Retired a/an new-referent point (FW-MOT-REF, w163), gate (nothing published), 2026-12-11
 
 41 verses where the published break depends on the retired point (`SEAM_MOTREF_RETIRED`). Blind two-layout items on punctuation-stripped text; two lenses (over-merge and stranding; rulebook); both caught 14 of 14 decoys. **Passed both (14):** Mosiah 2:41, 3:25, 8:8, 29:40, Alma 11:45, 31:12, 34:12, Hel 11:18, 3 Ne 3:12, 6:16, Mormon 2:18, 2:25, Omni 1:28, Ether 12:19. **Held: 27.** Most holds are trailing phrases the rulebook joins below the bound (w130, w163), where the over-merge lens preferred the break or was indifferent. 1 Ne 16:13, Stan's own flag, is held on that split (over-merge: current; rulebook: join). Alma 37:12 and 3 Ne 28:15 were preferred new by both but held: each layout keeps a break the rulebook lens finds barred (*it may suffice / if I only say*; a fronted *whether*-clause). Verdicts are in the private review folder.
+
+## 98. Verb-pair set reduced to 131 (w279 open), 2026-12-11
+
+Alma 50:35, Ether 7:21 and 13:30 passed both lenses (sec. 96) but join two verbs under a preposition + *which*, which is now w279, open. Held until Stan rules. **Cleared: 131. Held: 107.**
