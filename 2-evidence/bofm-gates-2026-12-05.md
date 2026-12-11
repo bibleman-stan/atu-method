@@ -1182,3 +1182,7 @@ Blind two-layout items on punctuation-stripped text, current and proposed in ran
 ## 94. Five quotation switches made default (no published change), 2026-12-11
 
 readers-bofm 600683f. Checked here: no change under the published text, book pages or service worker; live still v516. Mosiah 12:30 held. Reader reports the full dry run byte-identical. Accepted: two engine self-checks re-derived (1 Ne 13:3 is a direct quotation under FW-QUOTE; at 1 Ne 4:35 the break returns unaided). The Alma 61:8 must-not (sec. 29, resting on w88) is set aside only with the *which* + noun switch on, which waits on w267.
+
+## 95. *which* + noun, gate (nothing published), 2026-12-11
+
+readers-bofm's full-publisher list, 15 verses, blind two-layout items; both lenses caught 8 of 8 decoys; current layouts equal the published text, words identical. The rulebook lens assumed w267 (open). **Passed both (14):** 1 Ne 5:5, Jacob 4:9, 4:14, 6:13, 7:27, Alma 13:8, 31:3, 31:12, 37:12, 56:10, 61:8, 3 Ne 3:9, Mormon 5:4, Ether 9:11. **Held:** Alma 42:22 (the rulebook gives no verdict on a 7-word joined line). Publishing waits for Stan's yes to w267 and to the list.
