@@ -1558,6 +1558,11 @@
         "found": "2026-12-11 no-holds build (readers-bofm)",
         "verses": "Alma 1:1, 51:1, 57:28, 59:1, Mosiah 25:17",
         "status": "Owed: the build loses a published break in a long opening that already breaks inside (w264). The one-line openings that rejoin are the unbuilt w211/w214 classes, not this one. Also failing in the same build: Alma 50:39, 1 Ne 22:17 (one-build)."
+      },
+      "W110_KIN_NOT_EXTENDED": {
+        "found": "2026-12-11 code read (readers-bofm)",
+        "verses": "Moroni 4:3, 5:2, 7:48, 8:3",
+        "status": "Owed: BAR_NAME's kin test exempts only father/mother; w110's extension (possessor + capital Son/Child + name) is not built. The four lines are joined today and would only be allowed, not forced, to break."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
