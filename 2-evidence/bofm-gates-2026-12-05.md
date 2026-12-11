@@ -1107,3 +1107,5 @@ atu-nlp-wiki, same day: w205 does not reach the six *lest*-after-fear verses; th
 
 - **Join: 17**, including Alma 1:22, which one lens failed but which Stan was shown as a case to join before saying to implement.
 - **Keep the break (lenses split): Alma 13:7, 13:27; Hel 7:29, 8:5; 2 Ne 33:11.**
+
+Released and verified: a79 (readers-bofm 1ded5d9) 22 joins, five restored (5892099, sw v510); w205 (2e1c1c4, sw v511) exactly the 136 cleared. No words changed; live.
