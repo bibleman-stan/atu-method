@@ -140,3 +140,4 @@ The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on bib
 - [feedback_validator_rise_on_cleared_breaks.md](feedback_validator_rise_on_cleared_breaks.md) — a validator rise on breaks atu-method cleared gets read verse by verse before any re-baseline (increment 15 re-baselined the Alma 1:2 class unread; Stan then flagged it).
 - [No hash in first paragraph](feedback_no_hash_in_first_paragraph.md) — the stop hook reads an all-digit commit hash as a bare count; name verses/records first, hashes later
 - [Only ambiguous to Stan](feedback_only_ambiguous_to_stan.md) — questions go to Stan only when rulings/theory truly leave them open; otherwise apply, log, tell the wiki
+- [Every claim resolves to a citation](feedback_every_claim_resolves_to_citation.md) — Stan / scholarship / LLM, typed per rule; UNCITED gets grounded, marked ours, or dropped
