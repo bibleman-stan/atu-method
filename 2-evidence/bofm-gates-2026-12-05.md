@@ -1152,3 +1152,5 @@ readers-bofm 3a88c45. Checked here: the commit touches nothing under the text ti
 ## 88. The completion rule's rejoins (w254, released under w258), 2026-12-10
 
 Candidate: 307 verses, 308 breaks removed, none added; checked here that every "old" equals the published text and each "new" only removes breaks. Two lenses (completion rule; over-merge), two halves, punctuation-stripped, 24 planted wrong joins: both lenses caught all 24. **306 cleared; Alma 33:7 held** (rule lens: the address *O Lord* sits inside the setting and the join would leave it unmarked). Close calls passed: conditions whose main clause is a question (e.g. Alma 54:22). Not covered: older breaks after an opening clause made before w211 / w214; 55 held-set verses that stay as live (41 hand-set).
+
+Released: readers-bofm 350fb57, sw v515. Verified: exactly the 306 cleared verses changed, words identical, breaks only removed; live.
