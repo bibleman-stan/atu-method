@@ -1140,3 +1140,7 @@ Released (readers-bofm 08158b8, sw v513) and verified: exactly Alma 60:13, Mormo
 ## 85. Engine repairs against audited parse values (parse only; no line changes), 2026-12-10
 
 Proposal: the repairs-vs-audit note of 2026-12-10 in readers-bofm, on the 65 values from the wiki's integrity sweep. Read here against the verse text and the listed values. **All verdicts passed.** The "wo unto X" rows are only the head-word change ruled 2026-12-04. Repair stands also at Alma 47:31, 4 Ne 1:35, Mormon 7:7. Audit stands at Mosiah 3:24, 5:4, Alma 10:12, 38:9, Hel 5:9. Alma 16:1 is wrong both ways. Cleared to fix `repair_where_rel` and `repair_frame_time`. Conditions: the "audit stands" rows are enforced (a repair skips an audited token unless the row is a listed exception), not only the two bugs fixed; Alma 16:1 gets its right head as a correction; new heads are listed for the participle frames; moved lines are listed before any publish.
+
+## 86. Moroni 3:3 stray bracket (text defect fix), 2026-12-10
+
+readers-bofm e4ef29c: the "(" moved from the end of one line to the start of the next; no word or break changed. Verified in the v5 diff and live (sw v514).
