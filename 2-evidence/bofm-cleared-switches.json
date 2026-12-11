@@ -227,6 +227,26 @@
       "value": "1",
       "cleared": "atu-method 2026-12-04 (audit-skippable: reach is one verse, read in full; readers-bofm c55ac79, calibration in-script: must-find 3 Ne 7:1, 3 Ne 6:17 as weighed S-f seams; must-not Mosiah 9:14, Alma 34:33; Alma 9:26 and 4 Ne 1:35 misfires closed). Framework FW-KEEP-JD read this turn: 'the join-default is removed at that S-f seam, which is then weighed like any other (m123), not forced ... Reached: Mosiah 13:18 (published break stays), 3 Ne 7:1, 3 Ne 6:17'. Only read-aloud reach is 3 Ne 6:17 '...of this, the thirtieth year, / they were in a state of awful wickedness' (Skousen yes), and 3 Ne 6:17 is in seam_sim DASH_HELD (l.5495), restored at publish by hold_drift: switching W105 on changes no live line today. Ship it so the engine matches l.183; the break applies when the dash repair releases 3 Ne 6:17.",
       "live": "increment 27, readers-bofm c2d60c3, sw v399; 3nephi page = build (verified 2026-12-04)"
+    },
+    "SEAM_DQ_CROSS": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-11: CLEARED as an engine fix, not for publication: default on only with the published text byte-identical (movers are held; Mosiah 12:30 gets a hold until it passes a gate and Stan says yes). No lens audit yet: every layout it moves is gated before release. The speech frame is read in its own parsed sentence (a bug fix)."
+    },
+    "SEAM_DQ_LEADING": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-11: CLEARED as an engine fix, not for publication: default on only with the published text byte-identical (movers are held; Mosiah 12:30 gets a hold until it passes a gate and Stan says yes). No lens audit yet: every layout it moves is gated before release. A leading inverted frame is not a parenthetical tag; Jacob 5:8 is doubtful and held."
+    },
+    "SEAM_DQ_ANCHOR": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-11: CLEARED as an engine fix, not for publication: default on only with the published text byte-identical (movers are held; Mosiah 12:30 gets a hold until it passes a gate and Stan says yes). No lens audit yet: every layout it moves is gated before release. Stand-alone these / this (FW-QUOTE)."
+    },
+    "SEAM_DQ_MOOD": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-11: CLEARED as an engine fix, not for publication: default on only with the published text byte-identical (movers are held; Mosiah 12:30 gets a hold until it passes a gate and Stan says yes). No lens audit yet: every layout it moves is gated before release. Mood or address at the start of the quoted words (FW-QUOTE)."
+    },
+    "SEAM_DQ_LISTED": {
+      "value": "1",
+      "cleared": "atu-method 2026-12-11: CLEARED as an engine fix, not for publication: default on only with the published text byte-identical (movers are held; Mosiah 12:30 gets a hold until it passes a gate and Stan says yes). No lens audit yet: every layout it moves is gated before release. Thirteen listed quotations (atu-nlp-wiki 6f3b55c); not generalized."
     }
   },
   "awaiting_atu_method_read": {
@@ -1596,7 +1616,9 @@
     "SEAM_SYLLABLE_BOUND": "OWED - the outer bound in syllables (FW-SIZE-OUTER), tracked under OUTER_BOUND_WORD_PROXY (and part of INPUT_BREAK_GUARD: Alma 19:11's hold ships after it); retires W102 (B); reach report and gate before it ships. classified by atu-method 2026-12-07 from seam_sim HEAD comments, the ledger and readers-bofm's private switch classification 2026-12-06",
     "SEAM_W143 / W143_SUBJ": "OWED - w143 (b) appositive join with w118 folded in (FW-SEAM-SC), and m105's subject guard; tracked under W143_APPOSITIVE_JOIN_REACH (build + two-lens gate). classified by atu-method 2026-12-07 from seam_sim HEAD comments, the ledger and readers-bofm's private switch classification 2026-12-06",
     "SEAM_W87B": "OWED - ruled by w178 (a) 2026-12-07; reach + two-lens gate under W87B_SHORT_DESCRIBING_REL, then ship (releases the 1 Ne 10:11 / 10:17 pins)",
-    "SEAM_W190_TRAILING_ATTRIBUTION_JOIN": "OWED - gated sec. 56 (8 release, 2 Ne 6:9 held); readers-bofm publishing 2026-12-09, class W190_TRAILING_ATTRIBUTION_JOIN"
+    "SEAM_W190_TRAILING_ATTRIBUTION_JOIN": "OWED - gated sec. 56 (8 release, 2 Ne 6:9 held); readers-bofm publishing 2026-12-09, class W190_TRAILING_ATTRIBUTION_JOIN",
+    "SEAM_SPEECHFRAME_OUTSIDE": "WAITING on Stan - moves published 3 Ne 3:25, Ether 8:21 (passed gate sec. 93) and 3 Ne 18:33 (split; hold it if turned on).",
+    "SEAM_REL_WHICHNOUN": "WAITING on theory - framework w88 still sends which + noun to review; asked atu-nlp-wiki 2026-12-11."
   },
   "on_wiki_audit_pass": {
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
