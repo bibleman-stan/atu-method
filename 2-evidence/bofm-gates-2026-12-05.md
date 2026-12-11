@@ -1008,3 +1008,5 @@ Released (readers-bofm a37ce5a, sw v497) and verified: exactly the 11 verses cha
 ## 74. Stan's reading of 2 Ne 12:14 (2026-12-10)
 
 atu-nlp-wiki w245: four lines, one per *and upon* member (Stan: *"this feels like the right break"*; the repeated opener frames the members). A verse reading, pinned, no gate needed (m92). The class question (repeated openers, pairs and lists) is open (w222, w224).
+
+Same day, w246: 2 Ne 12:15 takes two lines, *And upon every high tower, / and upon every fenced wall;* (Stan: *"yes"*, asked whether they would also break it). A verse reading, pinned; it bears on w222.
