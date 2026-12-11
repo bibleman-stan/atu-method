@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 363, amended 66, reversed 16, superseded 8, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 466.
+Counts: in force 362, amended 67, reversed 16, superseded 9, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 467.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -369,7 +369,7 @@ Counts: in force 363, amended 66, reversed 16, superseded 8, overtaken 7, retire
 | 356 | 2026-12-06 | **m148** (atu-method) | Decided by atu-method under the m147 delegation: what a pin holds besides Stan's lines. readers-bofm found the gap on Stan's 1 Ne 10:17 flag (verified in readers-bofm … | in force | - |  |
 | 357 | 2026-12-06 | **m149** (atu-method) | Ruled: Stan edits line breaks directly in a v6 working folder . readers-bofm/data/text-files/v6-stan/ is a gitignored copy of v5 in the published format, opened in … | in force | - |  |
 | 358 | 2026-12-06 | **a76** (readers-bofm) | Ruled: yes, reset . The purpose-clause check's gate allowance (validate_rule_07_ud) comes down from the retired rule's 348. Already carried out before this answer: the … | in force | - |  |
-| 359 | 2026-12-06 | **w135** (atu-nlp-wiki) | Ruled (a) and (c). (a) A same-subject infinitive of purpose keeps its line more strongly than a finite purpose clause: a heavier keep weight, not a bar, its size set by … | in force | - |  |
+| 359 | 2026-12-06 | **w135** (atu-nlp-wiki) | Ruled (a) and (c). (a) A same-subject infinitive of purpose keeps its line more strongly than a finite purpose clause: a heavier keep weight, not a bar, its size set by … | superseded | - | superseded by w259; amended by w259 |
 | 360 | 2026-12-06 | **w142** (atu-nlp-wiki) | Ruled (b): FW-BAR-COMP's prepositional-object bar is graded for a closed set in two tiers, active voice only. Tier 1, Quirk's listed with verbs: provide, furnish … | in force | - |  |
 | 361 | 2026-12-06 | **w143** (atu-nlp-wiki) | Ruled (b), gated on atu-method's reach report: a nonrestrictive appositive noun phrase with no clause of its own joins its host below the outer bound, weighed by length … | in force | pending | amended w53 |
 | 362 | 2026-12-06 | **w144** (atu-nlp-wiki) | Ruled (a): nesting by cue, a weight that is ours (w65). When and and or (or nor) mix in one chain, the nested group is one member, counted whole (w131 (3)). Cues, in … | in force | - |  |
@@ -443,7 +443,7 @@ Counts: in force 363, amended 66, reversed 16, superseded 8, overtaken 7, retire
 | 430 | 2026-12-10 | **w215** (atu-nlp-wiki) | Ruled: in an opening broken under w214, each further time setting and each absolute clause takes its own line, and the main clause starts a new one. Ours: the wording of … | in force | - | amended w98 |
 | 431 | 2026-12-10 | **w216** (atu-nlp-wiki) | Ruled: lines aim at about 7 words. Claude's limits, corrected after audit: the aim only helps choose among breaks already allowed; it opens none, lifts no bar and … | in force | - |  |
 | 432 | 2026-12-10 | **w218** (atu-nlp-wiki) | Ruled: that. It is a permission, weighed, not a forced break. It ends, for lines past about 10 words, the rule that length never opens a phrase-level break below the … | in force | - |  |
-| 433 | 2026-12-10 | **w219** (atu-nlp-wiki) | Ruled: in a line past about 10 words these may break off: a second or later member of a pair or series of phrases, a renaming phrase, and a to + verb phrase. Every w218 … | in force | - |  |
+| 433 | 2026-12-10 | **w219** (atu-nlp-wiki) | Ruled: in a line past about 10 words these may break off: a second or later member of a pair or series of phrases, a renaming phrase, and a to + verb phrase. Every w218 … | amended | - | amended by w259 |
 | 434 | 2026-12-10 | **w221** (atu-nlp-wiki) | Ruled: in w219, "series" means three or more members; a pair of phrases stays joined. Stan's own lines that split a pair stand as verse readings. | amended | - | amended by w222 |
 | 435 | 2026-12-10 | **w222** (atu-nlp-wiki) | Ruled (a): members that repeat their opening word stand one to a line when each is about four words or more; shorter ones stay together, two to a line in a long list. … | in force | - | amended w221 |
 | 436 | 2026-12-10 | **w223** (atu-nlp-wiki) | Ruled: a long series with clear groups breaks between the groups, not between all its members (Hel 1:14: with swords, and with cimeters / and with bows, and with arrows … | in force | - |  |
@@ -477,3 +477,4 @@ Counts: in force 363, amended 66, reversed 16, superseded 8, overtaken 7, retire
 | 464 | 2026-12-10 | **w256** (atu-nlp-wiki) | Ruled (a): a who / which clause whose kind is open is treated as built in: it leans to stay with its noun, less so as the line grows (w206). The clear cases keep their … | in force | applied |  |
 | 465 | 2026-12-10 | **w257** (atu-nlp-wiki) | Ruled: line breaks Stan set before the new definition of complete (w254) no longer override the rules. Each is kept as a test case: where the rules would set the verse … | in force | - | superseded m92 |
 | 466 | 2026-12-10 | **w258** (atu-nlp-wiki) | Ruled: publish what w254 changes without a prior side-by-side; Stan fixes what bothers him by exception. atu-method's checks still run; hand-set verses stay protected … | in force | pending |  |
+| 467 | 2026-12-10 | **w259** (atu-nlp-wiki) | Ruled: a to + verb phrase of purpose stays with its verb however long the line gets, unless something comes between them. Narrows w219 and supersedes w135 (c). Finite … | in force | - | superseded w135; amended w219; amended w135 |
