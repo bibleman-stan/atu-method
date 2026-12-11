@@ -1115,3 +1115,13 @@ Released and verified: a79 (readers-bofm 1ded5d9) 22 joins, five restored (58920
 Run before the hold arrived; kept for when Stan decides. 63 verses, two lenses with 5 decoys (5 rejected by both). Both pass: 54. Held, both fail: alma 15:18, alma 34:33, alma 57:11, mormon 2:1, mosiah 27:11. Split: 2nephi 10:3, 3nephi 18:16, alma 23:6, ether 13:7.
 
 atu-nlp-wiki then held the build: Stan is reconsidering fronted clauses and *it came to pass* (*"i am still inclined to feel that AICTP and other FACs might actually really need to be joined"*). Nothing from this list is published; w211, w214 and w215 stay live for now.
+
+## 83. w208 describing aside between subject and verb, gate (2026-12-10)
+
+Reach 33 verses, two lenses with 5 decoys (5 rejected by both).
+
+- **Publish (both pass, 16):** 3nephi 28:2, 3nephi 4:14, 4nephi 1:48, alma 13:18, alma 14:29, alma 25:5, alma 43:48, alma 46:11, alma 52:36, alma 58:41, alma 62:14, ether 14:30, helaman 1:21, helaman 4:14, jacob 3:5, mosiah 21:23.
+- **Held, both fail:** 3nephi 2:12, alma 19:31, alma 22:22, alma 24:1, alma 30:12, ether 12:29, helaman 1:33, mormon 8:2, mosiah 7:21.
+- **Held, lenses split (w244):** 1nephi 20:17, 3nephi 2:9, alma 2:30, alma 43:23, alma 43:25, helaman 14:16, helaman 2:2, mosiah 3:5.
+
+Causes: identifying relatives; the aside left on the subject's line so only the verb moves; an aside cut inside, or a line ending on *having*; a subject that never gets its own verb.
