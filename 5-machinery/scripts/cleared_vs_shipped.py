@@ -149,6 +149,26 @@ def shipped_flags() -> dict:
     return merge_retired(d["flags"], d.get("retired", []))
 
 
+def stranded(ledger: dict, engine: dict, shipped: dict) -> list:
+    """Switches the ledger says are on their way (IN-BATCH, AWAITING-GATE) and that are still off. The class that
+    let w163's retirement of the a/an "new referent" point sit in SEAM_W130, "rides the batch in flight", from
+    2026-12-06 with nothing reporting it (Stan, 2026-12-11: "I thought we did the sweeps")."""
+    names = {}
+    for key, status in ledger.get("unshipped_switch_status", {}).items():
+        if key != "about" and status.startswith(("IN-BATCH", "AWAITING-GATE")):
+            for n in classified_names({"unshipped_switch_status": {key: status}}):
+                names[n] = status.split(" ")[0]
+    return sorted(n for n in names if engine.get(n) == "0" and n not in shipped)
+
+
+def calibrate_stranded() -> None:
+    led = {"unshipped_switch_status": {"SEAM_ZZ_A": "IN-BATCH - x", "SEAM_ZZ_B": "AWAITING-GATE - x",
+                                       "SEAM_ZZ_C": "REJECTED - x", "SEAM_ZZ_D": "IN-BATCH - x"}}
+    eng = {n: "0" for n in ("SEAM_ZZ_A", "SEAM_ZZ_B", "SEAM_ZZ_C", "SEAM_ZZ_D")}
+    got = stranded(led, eng, {"SEAM_ZZ_D": "retired"})
+    assert got == ["SEAM_ZZ_A", "SEAM_ZZ_B"], f"must-find the two still off, got {got}"
+
+
 def check() -> list:
     """Rows for loop_health: (flag, message)."""
     cleared = json.loads(LEDGER.read_text(encoding="utf-8"))["switches"]
@@ -173,6 +193,11 @@ def check() -> list:
                              f"unshipped_switch_status: {', '.join(loose)}"))
     calibrate_train()
     rows += train_findings(ledger, engine_switches(), shipped_flags())
+    calibrate_stranded()
+    stuck = stranded(ledger, engine_switches(), shipped_flags())
+    if stuck:
+        rows.append(("WARN", f"BoFM switches marked on their way but still off ({len(stuck)}) - rulings in them are not "
+                             f"live: {', '.join(stuck)}"))
     if not gaps:
         return rows + [("ok", f"all {len(cleared)} cleared BoFM switches are shipped")]
     names = ", ".join(n for n, *_ in gaps)
