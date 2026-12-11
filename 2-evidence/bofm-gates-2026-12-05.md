@@ -1170,3 +1170,7 @@ readers-bofm 50bdbcc: idle holds dropped (held verses 2,002 to 1,593). Checked h
 ## 91. One-build step 3 (no published change), 2026-12-11
 
 readers-bofm ffb1988: the assembled file is regenerated and reproduces. Checked here: no change under the published text, book pages or service worker; live still v516. Reader reports the dry run equal to the published text and self-tests passing; 183 verses held as "regeneration 2026-12" (1,788 held in all). Accepted departure: test-only cases read frozen old-input lines too, marked as such, since rewriting them would delete what they test (39 verses, 20 engine gaps). Of the moved breaks, 111 existed only because the 12-03 file supplied them and 87 are new input breaks the engine keeps: that is the work before step 4.
+
+## 92. Parse queue items 2-4 and the engine sizing (no published change), 2026-12-11
+
+readers-bofm fe3c018, 7d13254, 9f688cb, f4b1ddb. Checked here: nothing under the published text, assembled file, book pages or service worker changed since ffb1988; TF 0.2's gate log ends 17 pass, 0 fail (built privately; public 0.1 not replaced; licences owed first). Sizing in the private one-build folder: take the speech-frame bar, then the input-break refusals with a reach list, then the *which* + noun relative rule; series seams need a ruling first. Five published breaks are plainly wrong (2 Ne 16:5, 18:12, Jacob 5:20, Alma 55:11, Ether 12:6) and go in the next gated candidate with the five held w212 breaks.
