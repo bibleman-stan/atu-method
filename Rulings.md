@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 364, amended 68, reversed 16, superseded 10, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 471.
+Counts: in force 370, amended 68, reversed 16, superseded 10, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 477.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -301,7 +301,7 @@ Counts: in force 364, amended 68, reversed 16, superseded 10, overtaken 7, retir
 | 288 | 2026-12-04 | **w85** (atu-nlp-wiki) | Ruled: (b) Skousen becomes the gauge the weights are set against, extending w73. Theory still decides which seams and bars exist and which way each leans; each one's … | in force | - |  |
 | 289 | 2026-12-04 | **w86** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); atu-method asked, from Stan's flag on 1 Ne 2:16 (a break before nevertheless being large in stature), (a) whether w83's … | amended | applied | amended by w91; amended w83 |
 | 290 | 2026-12-04 | **w87** (atu-nlp-wiki) | Ruled (b): a relative clause that ends its clause is a seam whose pull rises with line length, sized against Skousen (w85); a describing relative leans toward a break, a … | amended | - | amended by w178; amended by w236; amended w47; amended w66; amended w88 |
-| 291 | 2026-12-04 | **w88** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); Stan asked whether the wiki has, or needs, sources for four kinds of relative clause (restrictive, nonrestrictive, sentential, free). … | amended | applied | amended by w87; amended by w236; amended w75 |
+| 291 | 2026-12-04 | **w88** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); Stan asked whether the wiki has, or needs, sources for four kinds of relative clause (restrictive, nonrestrictive, sentential, free). … | amended | applied | amended by w87; amended by w236; amended by w267; amended w75 |
 | 292 | 2026-12-04 | **w89** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); Stan's idea of inventorying every coordinated pair and trio, via atu-method, which asked whether a group's recurrence in the Book of … | in force | applied |  |
 | 293 | 2026-12-04 | **w90** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); atu-method asked whether w75's 0 for the member-with-its-own-dependent weight stands, against Stan's Mosiah 18:2 lines and the pair … | in force | pending | amended w75; amended w84 |
 | 294 | 2026-12-04 | **w91** (atu-nlp-wiki) | Origin: Stan's delegation (as w75); atu-method asked, from Mosiah 26:37 (walking circumspectly before God, receiving many, and baptizing many), whether a series of … | in force | applied | amended w86; amended w83 |
@@ -482,3 +482,9 @@ Counts: in force 364, amended 68, reversed 16, superseded 10, overtaken 7, retir
 | 469 | 2026-12-10 | **w261** (atu-nlp-wiki) | Ruled (a): two verbs sharing one who or which stay on one line (a man who was large, and was noted for his much strength). A lean to join, not a bar; past the long-line … | in force | - | amended m107 |
 | 470 | 2026-12-10 | **w262** (atu-nlp-wiki) | Ruled: breaks Stan set by hand before w254 are not protected: ruled changes apply to those verses like any other, with no side-by-side. They remain test cases. … | in force | - | amended w257; superseded w258 |
 | 471 | 2026-12-10 | **w263** (atu-nlp-wiki) | Ruled (a): two verbs sharing a word written only once (a helping verb, to, began to) stay on one line when each verb phrase is six words or fewer (they began to support … | in force | - | amended m107 |
+| 472 | 2026-12-11 | **w251** (atu-nlp-wiki) | Ruled (a): a batch that only releases what current rules produce publishes once it passes atu-method's two reviewers, with a short report to Stan afterward. Narrower … | in force | - |  |
+| 473 | 2026-12-11 | **w264** (atu-nlp-wiki) | Ruled (a): where an opening already has to break inside, it breaks again where it ends (1 Ne 18:4). Reading the later part as set off on both sides (w215, w254) is … | in force | - |  |
+| 474 | 2026-12-11 | **w265** (atu-nlp-wiki) | Ruled (a): a list of three or more takes its break whenever the joined line is past about 10 words and each side has three words or more; lists with clear groups break … | in force | - |  |
+| 475 | 2026-12-11 | **w266** (atu-nlp-wiki) | Ruled (a): Text-Fabric 0.2 stays private; the README claims only what is known about the base text; the Church's permission is requested. | in force | - |  |
+| 476 | 2026-12-11 | **w267** (atu-nlp-wiki) | Ruled (a): which directly before a noun is read as adding description (Huddleston-2002 p.1059; applying it to this text is Claude's analysis). Stan sees the list of … | in force | - | amended w88 |
+| 477 | 2026-12-11 | **w268** (atu-nlp-wiki) | Ruled: publish the verb-pair joins under w261 and w263 once they pass atu-method's checks, holding back joined lines past 25 words, 3 Ne 19:14, Alma 34:35, Alma 41:7 … | in force | - |  |
