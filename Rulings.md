@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 372, amended 68, reversed 16, superseded 11, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 480.
+Counts: in force 380, amended 68, reversed 16, superseded 11, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 488.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -490,4 +490,12 @@ Counts: in force 372, amended 68, reversed 16, superseded 11, overtaken 7, retir
 | 477 | 2026-12-11 | **w268** (atu-nlp-wiki) | Ruled: publish the verb-pair joins under w261 and w263 once they pass atu-method's checks, holding back joined lines past 25 words, 3 Ne 19:14, Alma 34:35, Alma 41:7 … | in force | - |  |
 | 478 | 2026-12-11 | **w269** (atu-nlp-wiki) | Ruled: the reader's base text moves from the current (2020) edition to a public-domain edition. Which edition is w270. Overtakes the permission request under w266. | in force | - |  |
 | 479 | 2026-12-11 | **w270** (atu-nlp-wiki) | Ruled (a): the 1920 edition is the base text, with its chapters and verses; readings from other public-domain witnesses may replace its wording where warranted (when … | superseded | - | superseded by w272 |
-| 480 | 2026-12-11 | **w272** (atu-nlp-wiki) | Ruled (a): the 1830 wording is the base text, with the later chapters and verses; departures only for stated reasons (rule: w271); the 2013/2020 text is consulted, not … | in force | - | superseded w270 |
+| 480 | 2026-12-11 | **w271** (atu-nlp-wiki) | Ruled (a): depart from the 1830 wording only for a printing error, or where another public-domain witness has a reading that changes the sense or sentence structure … | in force | - |  |
+| 481 | 2026-12-11 | **w272** (atu-nlp-wiki) | Ruled (a): the 1830 wording is the base text, with the later chapters and verses; departures only for stated reasons (rule: w271); the 2013/2020 text is consulted, not … | in force | - | superseded w270 |
+| 482 | 2026-12-11 | **w273** (atu-nlp-wiki) | Ruled (a): punctuation, capitals and paragraphs are the 1830 printing's own. | in force | - |  |
+| 483 | 2026-12-11 | **w274** (atu-nlp-wiki) | Ruled (a): 1830 spellings are kept. | in force | - |  |
+| 484 | 2026-12-11 | **w275** (atu-nlp-wiki) | Ruled (a): headings and summaries that are part of the 1830 text are shown; nothing later. | in force | - |  |
+| 485 | 2026-12-11 | **w276** (atu-nlp-wiki) | Ruled (a): the optional modern-words setting also changes which of people to who, saith to says, and the like. | in force | - |  |
+| 486 | 2026-12-11 | **w277** (atu-nlp-wiki) | Ruled (a): the modern-scripture file comes out of the public repository now, kept privately for the scripts that read it; the history is decided separately. | in force | - |  |
+| 487 | 2026-12-11 | **w278** (atu-nlp-wiki) | Ruled (a): the site stays on the current text until the swap. | in force | - |  |
+| 488 | 2026-12-11 | **w279** (atu-nlp-wiki) | Ruled (a): the w261 join reaches in which and during which, within the long-line bound; a repeated did does not split them. Carrying w261 to these is Claude's analysis. | in force | - |  |

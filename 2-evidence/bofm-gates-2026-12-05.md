@@ -1198,3 +1198,7 @@ readers-bofm's full-publisher list, 15 verses, blind two-layout items; both lens
 ## 98. Verb-pair set reduced to 131 (w279 open), 2026-12-11
 
 Alma 50:35, Ether 7:21 and 13:30 passed both lenses (sec. 96) but join two verbs under a preposition + *which*, which is now w279, open. Held until Stan rules. **Cleared: 131. Held: 107.**
+
+## 99. w279 ruled; sec. 98 hold lifted, 2026-12-11
+
+Stan agreed to w279, so Alma 50:35, Ether 7:21 and 13:30 return to the cleared set: **cleared 134, held 104.** Held pairs that were held only on the adjunct-*which* reading (Ether 14:3, 10:32, the Com case) need a fresh two-lens read before they can clear.
