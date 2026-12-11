@@ -1036,3 +1036,5 @@ Released (readers-bofm 622c5bf, sw v501) and verified: 12 of the 15 w222 verses 
 Atu-nlp-wiki answer: w222 reaches a restating *or*; Mosiah 7:15, Alma 24:15 and 2 Ne 26:26 release.
 
 Held three, same day: Mormon 6:9 passes both lenses (the set expression kept whole, breaks before series members) and releases. Alma 15:16 turns on whether *which were in the land of Ammonihah* is built in or added (to the wiki). 1 Ne 3:15 is a clash between w176 and the w231 oath pattern (to the wiki). 1 Ne 13:30: the wiki settled that Stan's marked file stands.
+
+Both answered: Alma 15:16's relative is added (w239), so it breaks before *which were in the land*; the oath includes *and as we live* and outranks w176 at 1 Ne 3:15. Both release.
