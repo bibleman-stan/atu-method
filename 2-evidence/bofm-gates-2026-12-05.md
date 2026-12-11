@@ -1040,3 +1040,7 @@ Held three, same day: Mormon 6:9 passes both lenses (the set expression kept who
 Both answered: Alma 15:16's relative is added (w239), so it breaks before *which were in the land*; the oath includes *and as we live* and outranks w176 at 1 Ne 3:15. Both release.
 
 w252, same day: the oath splits, *As the Lord liveth, / and as we live,* (1 Ne 3:15) and the same at 4:32 (Stan's reading, which replaces the one-line answer above).
+
+Released (readers-bofm ddb7eb7 sw v502; 672e665 sw v503) and verified: the three *or* pairs; Mormon 6:9, Alma 15:16, 1 Ne 3:15 and 4:32; no words changed; live. The equivalence-*or* exemption also cleared 26 findings already standing, so that check has slack until a baseline Stan approves.
+
+**Holds dry run** (reader, nothing published): releasing the whole-edition holds would move 604 of 6604 verses (+483 / -531 breaks), undo a Stan reading (1 Ne 22:17), and raise eight check counts while the total falls. Not released; the choice is with Stan.
