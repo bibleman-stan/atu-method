@@ -1136,3 +1136,7 @@ Released (readers-bofm 7682df1, sw v512) and verified: exactly the 16 cleared ve
 - **Keep the break: the other 15** (Alma 14:15 among them, the arguable one). Mosiah 4:24 is pinned.
 
 Released (readers-bofm 08158b8, sw v513) and verified: exactly Alma 60:13, Mormon 9:31, 2 Ne 24:29; no words changed; live.
+
+## 85. Engine repairs against audited parse values (parse only; no line changes), 2026-12-10
+
+Proposal: the repairs-vs-audit note of 2026-12-10 in readers-bofm, on the 65 values from the wiki's integrity sweep. Read here against the verse text and the listed values. **All verdicts passed.** The "wo unto X" rows are only the head-word change ruled 2026-12-04. Repair stands also at Alma 47:31, 4 Ne 1:35, Mormon 7:7. Audit stands at Mosiah 3:24, 5:4, Alma 10:12, 38:9, Hel 5:9. Alma 16:1 is wrong both ways. Cleared to fix `repair_where_rel` and `repair_frame_time`. Conditions: the "audit stands" rows are enforced (a repair skips an audited token unless the row is a listed exception), not only the two bugs fixed; Alma 16:1 gets its right head as a correction; new heads are listed for the participle frames; moved lines are listed before any publish.
