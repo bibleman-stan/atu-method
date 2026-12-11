@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 380, amended 68, reversed 16, superseded 11, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 488.
+Counts: in force 381, amended 68, reversed 16, superseded 11, overtaken 7, retired 2, merged 2, obsolete 1, withdrawn 1; total 489.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -499,3 +499,4 @@ Counts: in force 380, amended 68, reversed 16, superseded 11, overtaken 7, retir
 | 486 | 2026-12-11 | **w277** (atu-nlp-wiki) | Ruled (a): the modern-scripture file comes out of the public repository now, kept privately for the scripts that read it; the history is decided separately. | in force | - |  |
 | 487 | 2026-12-11 | **w278** (atu-nlp-wiki) | Ruled (a): the site stays on the current text until the swap. | in force | - |  |
 | 488 | 2026-12-11 | **w279** (atu-nlp-wiki) | Ruled (a): the w261 join reaches in which and during which, within the long-line bound; a repeated did does not split them. Carrying w261 to these is Claude's analysis. | in force | - |  |
+| 489 | 2026-12-11 | **w281** (atu-nlp-wiki) | Ruled (a): where copies of the 1830 differ, the base takes the corrected form; each place is listed with both forms and the copies that have them. | in force | - |  |
