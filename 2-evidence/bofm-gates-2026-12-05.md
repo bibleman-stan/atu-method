@@ -1096,3 +1096,5 @@ Reach 188 verses, all read: two lenses (parted thought; grammar fit), each over 
 Causes: result clauses (*so / such / so few ... that*); complements of *command, desire, would, beware, power*; a denied purpose; a *lest* clause after fearing; a fronted purpose clause given a break on one side only (w139 keeps it joined).
 
 Open for atu-nlp-wiki: does w205's *lest* cover a *lest* clause that says what is feared or guarded against (1nephi 18:13, 2nephi 28:28, alma 22:21, alma 58:24, mormon 8:17, mormon 8:18)? Held meanwhile.
+
+The decoy both passed (*many places that the people might dwell in them*) was badly made: with *in them* it reads as purpose, so it is not evidence against the lenses.
