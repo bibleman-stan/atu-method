@@ -1028,3 +1028,5 @@ Released (readers-bofm e561496, sw v499) and verified: exactly 17 verses changed
 ## 76. w222 repeated openers, gate (2026-12-10)
 
 Reach: 24 breaks, 30 held by the reader. Two lenses (does the break part a thought; are these two matched members), punctuation stripped, 6 decoys, all caught by both. Publish 15: 2 Ne 12:19, 13:5, 14:4, 26:26, 28:15; Mosiah 7:15; Alma 6:8, 24:15, 26:11, 59:6; Hel 4:16, 4:23; 3 Ne 16:7; Mormon 8:7; Moroni 10:11. Held 9: a member under four words (1 Ne 11:31, 2 Ne 8:2, Jacob 1:4), or a shared verb, tail or comparison stranded on one side (Mosiah 25:3; Alma 40:15, 57:6, 57:8; Hel 11:31; Moroni 8:22).
+
+Atu-nlp-wiki answers on the conflicts found in checking quoted breaks: w212 stands at Jarom 1:14 (it reverses w122 (a) by name; the wiki is telling Stan, who may reverse it); 1 Ne 3:12 is not an anchor (Stan's words were a question); Ether 13:20 and 1 Ne 4:28 are permitted breaks, not required. The ruled-case check requires only Stan's verse readings, pins and must-nots.
