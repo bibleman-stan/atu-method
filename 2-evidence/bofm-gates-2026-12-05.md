@@ -1162,3 +1162,7 @@ Released: readers-bofm 350fb57, sw v515. Verified: exactly the 306 cleared verse
 Long joined lines (246): two independent judges for breaks the rules already allow, 14 planted (13 found by both; the miss was a poor plant, a reason inside a content clause). **13 breaks added where both judges named the same place.** Places only one judge named are left alone.
 
 Released: readers-bofm 2863648, sw v516. Verified: 230 verses changed, all cleared or carrying an added break; no held verse changed; words identical; the 13 added breaks present (Mormon 1:11, whose join and added break coincide, ends unchanged); live. Reader held back five breaks the w212 step would add (Mosiah 16:10, Alma 12:8, 12:12, 33:22, Mormon 6:21: owed a gate) and Moroni 9:25 under w218.
+
+## 90. One-build steps 1-2 (no published change), 2026-12-11
+
+readers-bofm 50bdbcc: idle holds dropped (held verses 2,002 to 1,593). Checked here: no change under the published text, book pages or service worker; the reader reports its dry run equals the published text in every verse. Step 3 (regenerate the assembled file) is stopped: engine self-tests fail on the new input (41 distinct, a floor). Reader sorts the failures first; no test or engine change until read here.
