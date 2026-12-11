@@ -1054,3 +1054,5 @@ Reach 19 verses, two lenses (parted thought; grammar fit) on punctuation-strippe
 - **Held, both fail (7):** 1 Ne 21:20 and 3 Ne 28:6 (the clause belongs inside the relative clause); 2 Ne 20:11 and Alma 30:28 (a line would end on *not* or *should*); Alma 48:25 (the *if*-clause is inside the complement of *was*, before its own subject); Alma 47:32 (the queen's verb does not follow); Mosiah 12:12 (a line would end on *which*).
 
 Builder guards owed: no break that ends a line on a relative pronoun, auxiliary, copula or *not*; no lift of a clause out of a relative clause.
+
+Released (readers-bofm 9bd16bc, sw v504) and verified: 9 of the 10, no words changed, live. Alma 32:13 was stopped by the frame-predication check; the check is wrong there (w225, w250) and gets a narrow exemption.
