@@ -82,7 +82,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
 
    {FW-BAR-CLOSURE} The closure tests that are grammar also bar: pro-drop and verbless closure, gapping restoration, the backshift definitions, and deixis to the speech situation.
 
-   {FW-GUARD-BC} **(b) Backward containment** (`[ours]`) stays a guard (m86, m90). Its reach is a tuned number. **It stays a guard:** w37 (3) and w46 (Stan) keep it so, and w117 bars a delegated ruling from amending that (atu-method m156, atu-wiki agreeing). w75's weight form is parked; the engine already runs the guard.
+   {FW-GUARD-BC} **(b) Backward containment** (`[ours]`) stays a guard (m86, m90). Its reach is a tuned number. **It stays a guard:** w37 (3) and w46 (Stan) keep it so, and w75, a delegated ruling, never went to him (atu-method m156, atu-wiki agreeing; the principle that a delegated ruling does not amend one of his is filed with Stan as w286, no ruling yet). w75's weight form is parked; the engine already runs the guard.
 
    {FW-RBARS} **(c) Rulings that bar:**
    - {FW-RBAR-SHAREDAUX} A bare verb never splits from the auxiliary or modal it shares with the verbs before it (Mosiah 2:21 "may live and move and do"). **This is a bar by Stan's ruling m37 (c), not by grammar.** Moved here from (a) on 2026-12-03 under w65 (a): the label changed and the force did not. Keeping a bare verb with the verb before it across a coordinator is not a grammar dependency; atu-nlp-wiki's seam page lists "between coordinated members" under "Not grammar bars", and its matrix page now lists this as a ruled bar.
