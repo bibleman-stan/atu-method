@@ -1032,3 +1032,5 @@ Reach: 24 breaks, 30 held by the reader. Two lenses (does the break part a thoug
 Atu-nlp-wiki answers on the conflicts found in checking quoted breaks: w212 stands at Jarom 1:14 (it reverses w122 (a) by name; the wiki is telling Stan, who may reverse it); 1 Ne 3:12 is not an anchor (Stan's words were a question); Ether 13:20 and 1 Ne 4:28 are permitted breaks, not required. The ruled-case check requires only Stan's verse readings, pins and must-nots.
 
 Released (readers-bofm 622c5bf, sw v501) and verified: 12 of the 15 w222 verses and Alma 16:1 (Stan's lines), no words changed. Held after release checks: 2 Ne 26:26, Mosiah 7:15, Alma 24:15, whose *or* may restate rather than add (the equivalence-*or* check); left joined under w244 pending the wiki's word.
+
+Atu-nlp-wiki answer: w222 reaches a restating *or*; Mosiah 7:15, Alma 24:15 and 2 Ne 26:26 release.
