@@ -1134,3 +1134,5 @@ Released (readers-bofm 7682df1, sw v512) and verified: exactly the 16 cleared ve
 
 - **Join: alma 60:13, mormon 9:31, 2nephi 24:29** (Alma 60:13 is the case the ruling names). In Mormon 9:31 the line to join up is the one opening *because of his imperfection*; in 2 Ne 24:29, *because the rod*.
 - **Keep the break: the other 15** (Alma 14:15 among them, the arguable one). Mosiah 4:24 is pinned.
+
+Released (readers-bofm 08158b8, sw v513) and verified: exactly Alma 60:13, Mormon 9:31, 2 Ne 24:29; no words changed; live.
