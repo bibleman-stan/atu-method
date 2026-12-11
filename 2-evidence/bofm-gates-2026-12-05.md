@@ -1166,3 +1166,7 @@ Released: readers-bofm 2863648, sw v516. Verified: 230 verses changed, all clear
 ## 90. One-build steps 1-2 (no published change), 2026-12-11
 
 readers-bofm 50bdbcc: idle holds dropped (held verses 2,002 to 1,593). Checked here: no change under the published text, book pages or service worker; the reader reports its dry run equals the published text in every verse. Step 3 (regenerate the assembled file) is stopped: engine self-tests fail on the new input (41 distinct, a floor). Reader sorts the failures first; no test or engine change until read here.
+
+## 91. One-build step 3 (no published change), 2026-12-11
+
+readers-bofm ffb1988: the assembled file is regenerated and reproduces. Checked here: no change under the published text, book pages or service worker; live still v516. Reader reports the dry run equal to the published text and self-tests passing; 183 verses held as "regeneration 2026-12" (1,788 held in all). Accepted departure: test-only cases read frozen old-input lines too, marked as such, since rewriting them would delete what they test (39 verses, 20 engine gaps). Of the moved breaks, 111 existed only because the 12-03 file supplied them and 87 are new input breaks the engine keeps: that is the work before step 4.
