@@ -1084,3 +1084,15 @@ Reach 211 verses, all read: two lenses (parted thought; grammar fit), each over 
 - **Held, lenses split (w244):** 2nephi 31:5, 2nephi 6:11, ether 12:21, mormon 9:19, mosiah 22:13, mosiah 3:16.
 
 Released (readers-bofm fe77cfa, sw v508) and verified: exactly the 204 cleared verses, no words changed, live. Four frame checks were taught the ruled layout; no re-baseline.
+
+## 80. w205 trailing purpose clause (with w237), gate (2026-12-10)
+
+Reach 188 verses, all read: two lenses (parted thought; grammar fit), each over two halves, on punctuation-stripped text with 6 decoys (5 of 6 rejected by both). Every added break is before *that* or *lest*; no break removed, no words changed.
+
+- **Publish (both pass): 136 verses.**
+- **Held, both fail (25):** 1nephi 17:11, 1nephi 17:45, 1nephi 18:13, 1nephi 8:13, 2nephi 20:19, 2nephi 28:28, 2nephi 7:2, 3nephi 1:27, 3nephi 6:24, alma 22:21, alma 33:21, alma 44:2, alma 50:5, alma 58:24, alma 7:1, ether 1:34, helaman 13:33, helaman 6:28, mormon 8:17, mormon 8:18, moroni 7:15, mosiah 16:9, mosiah 24:14, mosiah 2:10, mosiah 2:32.
+- **Held, lenses split (27, w244):** 1nephi 17:52, 2nephi 15:8, 2nephi 25:4, 3nephi 12:1, 3nephi 26:14, 3nephi 7:15, alma 10:25, alma 15:17, alma 27:24, alma 30:46, alma 31:10, alma 32:28, alma 34:15, alma 40:3, alma 43:25, alma 56:24, alma 57:34, alma 8:17, ether 6:4, helaman 5:18, jacob 5:37, mormon 5:11, mormon 8:33, moroni 10:32, moroni 9:21, mosiah 3:4, mosiah 8:13.
+
+Causes: result clauses (*so / such / so few ... that*); complements of *command, desire, would, beware, power*; a denied purpose; a *lest* clause after fearing; a fronted purpose clause given a break on one side only (w139 keeps it joined).
+
+Open for atu-nlp-wiki: does w205's *lest* cover a *lest* clause that says what is feared or guarded against (1nephi 18:13, 2nephi 28:28, alma 22:21, alma 58:24, mormon 8:17, mormon 8:18)? Held meanwhile.
