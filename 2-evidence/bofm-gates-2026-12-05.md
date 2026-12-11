@@ -1144,3 +1144,7 @@ Proposal: the repairs-vs-audit note of 2026-12-10 in readers-bofm, on the 65 val
 ## 86. Moroni 3:3 stray bracket (text defect fix), 2026-12-10
 
 readers-bofm e4ef29c: the "(" moved from the end of one line to the start of the next; no word or break changed. Verified in the v5 diff and live (sw v514).
+
+## 87. Held lines stored as data (parse step 1; no published change), 2026-12-10
+
+readers-bofm 3a88c45. Checked here: the commit touches nothing under the text tiers, the book pages or the service worker, and the publisher now reads held verses from the stored file, with their reasons, and stops if one is missing. The reader's full dry run reports 0 verses differing from the published text; not rerun here.
