@@ -134,6 +134,7 @@ The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on bib
 - [feedback_lenses_read_unchanged_output.md](feedback_lenses_read_unchanged_output.md) — every lens pass also reads a seeded sample of unchanged lines; standing defects are otherwise seen only by Stan (2026-12-04)
 - [Read ahead of Stan](feedback_read_ahead_of_stan.md) — monitoring BoFM is proactive: read the live text ahead of his flags, find classes and inconsistencies, rule them first
 - [Relay only audited wiki answers](feedback_relay_only_audited_wiki_answers.md) — a preliminary wiki grade is not a finding; no Stan-facing recommendation on it
+- [Stan's words to the wiki count as his](feedback_stan_words_to_wiki_count.md) — act on a wiki-session answer once verified in its JSONL; scope stays what he answered
 - [Compound, not add](feedback_compound_not_add.md) — parse first, fold and retire, one rule source; judge by the agreement curve, not commit counts
 - [feedback_validator_rise_on_cleared_breaks.md](feedback_validator_rise_on_cleared_breaks.md) — a validator rise on breaks atu-method cleared gets read verse by verse before any re-baseline (increment 15 re-baselined the Alma 1:2 class unread; Stan then flagged it).
 - [No hash in first paragraph](feedback_no_hash_in_first_paragraph.md) — the stop hook reads an all-digit commit hash as a bare count; name verses/records first, hashes later
