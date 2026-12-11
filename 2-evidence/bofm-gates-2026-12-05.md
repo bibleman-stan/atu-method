@@ -1082,3 +1082,5 @@ Reach 211 verses, all read: two lenses (parted thought; grammar fit), each over 
 - **Publish (both pass): 204 verses.**
 - **Held, both fail:** moroni 8:29.
 - **Held, lenses split (w244):** 2nephi 31:5, 2nephi 6:11, ether 12:21, mormon 9:19, mosiah 22:13, mosiah 3:16.
+
+Released (readers-bofm fe77cfa, sw v508) and verified: exactly the 204 cleared verses, no words changed, live. Four frame checks were taught the ruled layout; no re-baseline.
