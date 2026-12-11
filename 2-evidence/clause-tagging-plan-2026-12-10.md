@@ -39,3 +39,14 @@ Steps 1 and 2 run in parallel; neither waits on the other.
 atu-nlp-wiki hand-checked 60 sampled relatives (its own check, not audited) and found 27 with a parse fault: no relative clause as marked, the wrong head noun, or a span running past the clause end. The sample leans to the unsure bands, so this is not a book-wide rate. Treat the spans and head nouns under any relative tag as unverified: a trial should check them before it scores the describing / identifying call. Details are held privately by the wiki.
 
 Same day: atu-nlp-wiki dropped the hand labeling (w210, no gold sheet, on Stan's word to the wiki: ground it firmly or dump it). The identifying / describing tags therefore get no accuracy figure: they stay provisional, for queries only, and no line rule may read them. The trials and the Text-Fabric rebuild do not wait on this.
+
+## The parse and Text-Fabric order of work, checked (2026-12-10)
+
+atu-nlp-wiki's order (`admin/parse-priority-2026-12-10.md`) agrees with this plan. Findings from this repo's check:
+
+- **Step 1's test is circular as worded.** `publish_edition.hold_drift` fills a held verse from the published files themselves, so "regeneration equals the committed files" passes for held verses by construction. Held lines need to be stored as data, each with its reason. The other break is upstream: the generator no longer reproduces `v4-assembled/`, the engine's input (ASSEMBLE_DRIFT_OVERRIDES; its line count is from 2026-12-07, not re-measured).
+- **Steps 2 and 3 are partly done.** `parse_trial.py` has parsed all books with both models on normalized text with punctuation tokens removed, with XPOS and features in side files. Missing: features beside the live corrected cache; the list of lines that move; carry-over of corrections; the bench and address checks. The trial still takes **sentence splits from the punctuated text**.
+- Step 3's report need not wait for step 1: compare two engine runs from regenerated input that differ only in the parse. Publishing anything does wait.
+- Step 4 can ride on the trial's two parses, but two Stanza models share their training data, so their agreement is weak evidence.
+- `tags-provisional.tsv` skipped the normalizer; remake it from the new parse before Text-Fabric loads it.
+- Rough sizes (estimates, not measured): step 1 one to two days of reader work, low confidence; step 2 a few hours; step 3 about a day.
