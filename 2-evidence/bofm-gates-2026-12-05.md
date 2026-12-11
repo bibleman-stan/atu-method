@@ -1044,3 +1044,13 @@ w252, same day: the oath splits, *As the Lord liveth, / and as we live,* (1 Ne 3
 Released (readers-bofm ddb7eb7 sw v502; 672e665 sw v503) and verified: the three *or* pairs; Mormon 6:9, Alma 15:16, 1 Ne 3:15 and 4:32; no words changed; live. The equivalence-*or* exemption also cleared 26 findings already standing, so that check has slack until a baseline Stan approves.
 
 **Holds dry run** (reader, nothing published): releasing the whole-edition holds would move 604 of 6604 verses (+483 / -531 breaks), undo a Stan reading (1 Ne 22:17), and raise eight check counts while the total falls. Not released; the choice is with Stan.
+
+## 77. w225 adverbial clause between subject and verb, gate (2026-12-10)
+
+Reach 19 verses, two lenses (parted thought; grammar fit) on punctuation-stripped text with 5 decoys. Both lenses rejected all 5 decoys.
+
+- **Publish (both pass, 10):** Alma 32:13, 35:2, 37:45, 43:36, 43:54, 44:19, 47:28, 54:15; 3 Ne 4:8; Ether 2:17.
+- **Held, lenses split (2, w244):** Alma 46:10 (the *because*-clause may run on into *and a man of many flattering words*), 62:30 (participle lines stand between the clause and the resumed *Moroni*).
+- **Held, both fail (7):** 1 Ne 21:20 and 3 Ne 28:6 (the clause belongs inside the relative clause); 2 Ne 20:11 and Alma 30:28 (a line would end on *not* or *should*); Alma 48:25 (the *if*-clause is inside the complement of *was*, before its own subject); Alma 47:32 (the queen's verb does not follow); Mosiah 12:12 (a line would end on *which*).
+
+Builder guards owed: no break that ends a line on a relative pronoun, auxiliary, copula or *not*; no lift of a clause out of a relative clause.
