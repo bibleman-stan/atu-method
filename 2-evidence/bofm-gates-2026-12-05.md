@@ -1109,3 +1109,9 @@ atu-nlp-wiki, same day: w205 does not reach the six *lest*-after-fear verses; th
 - **Keep the break (lenses split): Alma 13:7, 13:27; Hel 7:29, 8:5; 2 Ne 33:11.**
 
 Released and verified: a79 (readers-bofm 1ded5d9) 22 joins, five restored (5892099, sw v510); w205 (2e1c1c4, sw v511) exactly the 136 cleared. No words changed; live.
+
+## 82. w229 long opening clauses of every kind, gate (2026-12-10) -- ON HOLD, nothing to publish
+
+Run before the hold arrived; kept for when Stan decides. 63 verses, two lenses with 5 decoys (5 rejected by both). Both pass: 54. Held, both fail: alma 15:18, alma 34:33, alma 57:11, mormon 2:1, mosiah 27:11. Split: 2nephi 10:3, 3nephi 18:16, alma 23:6, ether 13:7.
+
+atu-nlp-wiki then held the build: Stan is reconsidering fronted clauses and *it came to pass* (*"i am still inclined to feel that AICTP and other FACs might actually really need to be joined"*). Nothing from this list is published; w211, w214 and w215 stay live for now.
