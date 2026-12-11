@@ -1010,3 +1010,5 @@ Released (readers-bofm a37ce5a, sw v497) and verified: exactly the 11 verses cha
 atu-nlp-wiki w245: four lines, one per *and upon* member (Stan: *"this feels like the right break"*; the repeated opener frames the members). A verse reading, pinned, no gate needed (m92). The class question (repeated openers, pairs and lists) is open (w222, w224).
 
 Same day, w246: 2 Ne 12:15 takes two lines, *And upon every high tower, / and upon every fenced wall;* (Stan: *"yes"*, asked whether they would also break it). A verse reading, pinned; it bears on w222.
+
+**Defect, same day:** the build matched narrower forms than the sheet Stan approved (only *I say unto you*, without a leading *verily, verily / behold / yea*; a dash joining two words also hid matches), and Stan hit it live at 3 Ne 11:29. This gate judged only the list the matcher produced and did not compare it with the sheet. From now on a set-expression gate checks the sheet's break counts against what moves.
