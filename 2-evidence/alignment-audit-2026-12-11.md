@@ -64,4 +64,14 @@ About 11.7% of the verses read show a line against a current rule; four in five 
 - Cuts inside a constituent: Alma 36:21, 42:16; Moroni 7:31; Helaman 9:30, 1:28.
 - Past the bound with an open seam: Alma 57:13, 3 Ne 1:23 (also Alma 22:29, 3:11). Aside not set off: Alma 44:13, 47:10.
 - Size check: use 35 syllables with the frame uncounted, not 25 words (the 25-word proxy over-reports).
-The 1 Nephi–Jacob slice report (published-text first half, af1e5a93c45ce0691) was not received when this note was written; add it as B3 when it lands.
+
+## B3. Published text, 1 Nephi–Jacob (748 verses sampled)
+
+115 verses (15.4%) show a violation; 32 have no pin or hold. Misses by class, for readers-bofm:
+- Rule names the verse as a join, site prints it split: Jacob 7:9, 2 Ne 28:4 (w178 (a)). Cut inside a constituent or verb from its object: Jacob 1:1, 1 Ne 8:14, 1 Ne 21:26, 2 Ne 32:7, 2 Ne 5:19.
+- Conditional/oath frames cut: 1 Ne 17:51, 2 Ne 6:12, 32:4, 33:11, 27:31, Jacob 4:6.
+- Who/which and shared-word pairs not in the verb-pair batch (12): 1 Ne 1:16, 17:52, 18:10, 21:22 (= 2 Ne 6:6), 2 Ne 2:8, 9:5, 15:26, 17:6, 18:22, 21:15, 24:1. Rule gap: FW-REL-PAIR covers *who/which* only; relative *that/whose* pairs (2 Ne 4:34, 28:31, 9:16, 1 Ne 21:1) unruled (wiki).
+- w208 aside not set off: 2 Ne 29:14, Jacob 3:3. Others: 2 Ne 32:9, 1 Ne 7:12, Jacob 5:23, 1 Ne 11:31, Jacob 2:13.
+- Committed pins that contradict rules (7): 2 Ne 26:30 and 1 Ne 17:41 (class pins, not Stan's), Jacob 7:14; Stan's lines 1 Ne 8:36, Jacob 5:16, 2 Ne 20:33, Jacob 3:10 (the last records its own conflict).
+- 57 held verses; 26 are opening clauses cut from their main clause under a switch-gate hold, against FW-DEPLOY "a hold may not keep a ruled change out"; 15 grammar-bar cuts; 6 subjects alone on a line; 8 verb pairs.
+- Rule gap: FW-RBAR-FLOOR (two-word side barred) vs FW-SHORT whole-utterance exception (1 Ne 21:9) (wiki).
