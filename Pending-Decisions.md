@@ -4,11 +4,6 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`Decision-Log.md`]
 
 ## Open
 
-### m66 — [2026-04-18] Where to publish a paper on the visual morphology method? (readers-gnt-morph)
-Stan 2026-04-18 asked about "some SLA journal"; Claude suggested SBL, JOSS, TCL or a digital-humanities venue, METHOD.md first. No METHOD.md exists yet (readers-gnt-morph).
-**Deferred** by Stan 2026-12-02 (*"m66 - defer that for a month"*): revisit on or after 2027-01-02.
-**Recommendation:** A language-pedagogy journal for the method, with JOSS for the software. **Why:** Your own framing is language learning, and JOSS gives the code a citable record cheaply. **Cons:** Pedagogy journals expect learner data, which the project does not have yet.
-
 ### m155 — [2026-12-11] FW-BASIS says only Established rules may be bars, yet w230, w259 and m37 (c) are ruled bars. Which gives way?
 Audit 2026-12-11 (2-evidence/alignment-audit-2026-12-11.md, B9/C).
 **Recommendation:** Amend FW-BASIS to say a bar needs either a grounded detector or a ruling of yours; the three ruled bars stand as bars by your ruling. **Why:** w65 aimed at no force without a basis, and your ruling is a basis; this removes the contradiction without dropping three bars you ruled. **Cons:** it loosens the discipline, since a ruling can now substitute for grounding.
