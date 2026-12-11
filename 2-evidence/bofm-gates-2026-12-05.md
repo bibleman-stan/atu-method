@@ -1074,3 +1074,11 @@ Released (readers-bofm a46c159 sw v505, Alma 32:13; 3c3b5ac sw v506, w212) and v
 atu-nlp-wiki, same day: the w212 holds all stand; none should break anyway.
 
 w215 released (readers-bofm 2eff557, sw v507) and verified: Alma 1:1 only, the lines Stan quoted (m92, no gate), no words changed.
+
+## 79. w211 long opening *when / after / if* clause, gate (2026-12-10)
+
+Reach 211 verses, all read: two lenses (parted thought; grammar fit), each over two halves, on punctuation-stripped text with 6 decoys (caught: 6 of 6 by both). No break removed, no words changed.
+
+- **Publish (both pass): 204 verses.**
+- **Held, both fail:** moroni 8:29.
+- **Held, lenses split (w244):** 2nephi 31:5, 2nephi 6:11, ether 12:21, mormon 9:19, mosiah 22:13, mosiah 3:16.
