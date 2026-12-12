@@ -79,5 +79,9 @@ atu-method reading, by layer (numbers are the wiki's):
 | 23 | Speaker and quotation structure (L7) | silver, trial first | private | clean dataset | overlaps the design's speaker tags; w287 consumes it |
 | 24 | Discourse-relation labels, RST-style (L8) | silver, trial first | private | layers 17-21 first | build only if the relation label adds something beyond UD |
 | 25 | Section type (L9) | derived | public | TF rebuild | **covariate for tests only, never a criterion or a label for rules (m47: genre is never an ATU criterion)**; the feature's docstring must say so |
+| 26 | Purpose vs complement (C5) | candidate parse correction (UD already contrasts ccomp/xcomp with advcl, row 2); reader output is silver | private until audited | clean dataset, then the C5/C6a audit gate | home is the correction log (rows 11/15, source `model reader (silver)`, kept apart from agent fold) plus the UD deprel, not a rival tag; the conflict rule between a reader value and the deprel is decided before anything is stored; consumer ruling to be named (engine JD_PURPOSE is a candidate). See `c5c6a-bom-design-audit-2026-12-12.md` |
+| 27 | Clause kind (C6a: relative / complement / free / cleft) | silver, trial first | private | same as 26 | partly in UD (acl:relcl vs ccomp); folds into rows 9 and 19, not a new layer |
+| 28 | Span check (ok / faulty:*) | derived from the parse, no gold | public once calibrated | before any C6a run | a parse-fault flag; belongs in the correction log so a faulty span is a recorded defect, not an excluded lane; one function shared by the relative-word tagger and the C6a builder |
+| 29 | KJV-parallel flag on a BoM item | derived from row 20 | public | TF rebuild | derive from the parallel edges, never a stored column of its own |
 
 Order of operations (Stan): clean dataset first. Layers 17, 20, 21 and 25 need no parse and can be designed now, but nothing is built before the TF rebuild's ordering gate clears.
