@@ -72,6 +72,7 @@ SCAN_GLOBS = [
     "README.md",
     "canon-index.md",
     "Pending-Decisions.md",
+    "method-pending-decisions.md",
     "00-start-here.md",
     "1-method/*.md",
     "2-evidence/*.md",

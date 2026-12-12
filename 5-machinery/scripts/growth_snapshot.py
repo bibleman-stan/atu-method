@@ -71,7 +71,7 @@ DATA = REPO / "2-evidence" / "growth-data.csv"
 # The compiled layer — the pages that are supposed to integrate.
 TIERS = ["1-method", "2-evidence", "3-implementation", "4-process"]
 ROOT_DOCS = ["00-start-here.md", "canon-index.md", "Current-Tasks.md",
-             "Pending-Decisions.md", "README.md"]
+             "Pending-Decisions.md", "method-pending-decisions.md", "README.md"]
 # memories/ is the capture buffer, not the compiled layer (per meta-wiki's
 # ops-improvement-loop: the log is a buffer between raw and compiled). Measured
 # separately so a growing buffer never flatters the compiled density.

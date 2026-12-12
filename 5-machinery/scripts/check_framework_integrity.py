@@ -38,9 +38,10 @@ if hasattr(sys.stdout, "reconfigure"):
 REPO = Path(__file__).resolve().parents[2]
 WIKI = REPO.parent.parent / "work" / "atu-nlp-wiki"
 BOFM = REPO.parent / "readers-bofm"
-LOGS = [WIKI / "Decision-Log.md", REPO / "Decision-Log.md", BOFM / "Decision-Log.md",
-        WIKI / "Pending-Decisions.md", REPO / "Pending-Decisions.md"]
-RECORDS = [WIKI / "Pending-Decisions.md", REPO / "Pending-Decisions.md"] + sorted((REPO / "2-evidence").glob("*.md"))
+from decision_paths import decision_file  # new names first, old names as a transition fallback
+LOGS = [decision_file(WIKI, "wiki"), decision_file(REPO, "method"), decision_file(BOFM, "bofm"),
+        decision_file(WIKI, "wiki", "pending"), decision_file(REPO, "method", "pending")]
+RECORDS = [decision_file(WIKI, "wiki", "pending"), decision_file(REPO, "method", "pending")] + sorted((REPO / "2-evidence").glob("*.md"))
 
 # ID -> why it is withdrawn (row that withdrew it). Add here when a ruling is withdrawn.
 WITHDRAWN = {"w205": "w285", "w208": "w284 (c)", "w117": "w122", "w229": "wiki Decision-Log"}

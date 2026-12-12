@@ -19,7 +19,8 @@ import sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-LOG = REPO / "Decision-Log.md"
+from decision_paths import decision_file
+LOG = decision_file(REPO, "method")
 EXEC = REPO / "5-machinery" / "rulings-execution.json"
 ROW_RE = re.compile(r"^\| \*\*m(\d+)\*\* \|", re.M)
 STATUSES = {"done", "none", "owed", "dropped"}

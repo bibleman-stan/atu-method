@@ -224,7 +224,7 @@ def calibrate() -> bool:
 # atu-method's LIVE files must cite the ID. Old cites stay as dated records (they were written against
 # earlier line numbers); archival files are out of scope.
 LIVE_CITE_FILES = ("2-evidence/bofm-cleared-switches.json", "5-machinery/rulings-execution.json",
-                   "Pending-Decisions.md", "CLAUDE.md", "1-method/")
+                   "Pending-Decisions.md", "method-pending-decisions.md", "CLAUDE.md", "1-method/")
 FW_LINE_CITE = re.compile(r"framework(?:\.md)?\s*(?:l\.|line\s+|:)\s*\d{1,3}\b|(?<![\w./-])l\.\s?\d{2,3}\b")
 OTHER_FILE = re.compile(r"[\w-]+\.(?:py|json|tsv|txt)\b|seam_sim|seam\.md|wiki|matrix|canon\b|Open-Work|validator")
 
@@ -269,8 +269,9 @@ def framework_cites(report: list) -> bool:
 
 
 def decision_ids(report: list) -> bool:
-    bad = id_findings((REPO / "Pending-Decisions.md").read_text(encoding="utf-8"),
-                      (REPO / "Decision-Log.md").read_text(encoding="utf-8"))
+    from decision_paths import decision_file
+    bad = id_findings(decision_file(REPO, "method", "pending").read_text(encoding="utf-8"),
+                      decision_file(REPO, "method").read_text(encoding="utf-8"))
     report.append(f"{'ok  ' if not bad else 'FAIL'} decision IDs: {len(bad)} reuse, counter or lost-ID problem(s)")
     report += [f"     {x}" for x in bad]
     return not bad

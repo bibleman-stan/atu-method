@@ -436,12 +436,13 @@ def check_sibling_carry() -> list:
             ("WARN", "sibling rulings owed to the canon: a1")]
     if cal != want or _rulings_md_missing({"m": "| **m1** | x |\n| **m2** | y |\n"}, "| m1 |") != ["m2"]:
         return [("FAIL", "sibling-carry check failed its calibration; not reporting")]
-    paths = {"w": WIKI / "Decision-Log.md", "a": BOFM / "Decision-Log.md", "m": REPO / "Decision-Log.md"}
+    from decision_paths import decision_file
+    paths = {"w": decision_file(WIKI, "wiki"), "a": decision_file(BOFM, "bofm"), "m": decision_file(REPO, "method")}
     if not all(p.exists() for p in paths.values()):
         return [("WARN", "a sibling Decision-Log is missing: " + ", ".join(str(p) for p in paths.values() if not p.exists()))]
     logs = {k: p.read_text(encoding="utf-8") for k, p in paths.items()}
     carried = "".join((REPO / x).read_text(encoding="utf-8") for x in
-                      ("1-method/framework.md", "Decision-Log.md", "4-process/log.md", "2-evidence/bofm-cleared-switches.json"))
+                      ("1-method/framework.md", decision_file(REPO, "method").name, "4-process/log.md", "2-evidence/bofm-cleared-switches.json"))
     triage = {}
     if TRIAGE.exists():
         for line in TRIAGE.read_text(encoding="utf-8").splitlines()[1:]:

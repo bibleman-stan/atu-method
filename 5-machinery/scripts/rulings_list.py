@@ -42,13 +42,14 @@ from pathlib import Path
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
+from decision_paths import decision_file
 HUB = Path(__file__).resolve().parents[2]
 REPOS = HUB.parent
 HOME = REPOS.parent
 LOGS = [
-    ("m", "atu-method", HUB / "Decision-Log.md", True),
-    ("a", "readers-bofm", REPOS / "readers-bofm" / "Decision-Log.md", True),
-    ("w", "atu-nlp-wiki", HOME / "work" / "atu-nlp-wiki" / "Decision-Log.md", True),
+    ("m", "atu-method", decision_file(HUB, "method"), True),
+    ("a", "readers-bofm", decision_file(REPOS / "readers-bofm", "bofm"), True),
+    ("w", "atu-nlp-wiki", decision_file(HOME / "work" / "atu-nlp-wiki", "wiki"), True),
 ]
 STATUS_FILE = HUB / "5-machinery" / "rulings-status.json"
 OUT_PUBLIC = HUB / "Rulings.md"

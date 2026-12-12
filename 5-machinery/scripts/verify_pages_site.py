@@ -142,7 +142,7 @@ def main() -> int:
               and not p.split("/")[-1].startswith(".")
               and not p.startswith((".", "_"))]
     priority = [p for p in others if p in ("CLAUDE.md", "README.md",
-                                           "Pending-Decisions.md")]
+                                           "Pending-Decisions.md", "method-pending-decisions.md")]
     by_top = {}
     for p in others:
         by_top.setdefault(p.split("/")[0], p)
