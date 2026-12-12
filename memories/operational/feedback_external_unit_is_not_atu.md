@@ -7,7 +7,7 @@ metadata:
   originSessionId: 87af68a0-0291-4910-962f-d0913b5722e6
 ---
 
-> **AMENDED 2026-11-30 — Stan's ruling (readers-bofm `Decision-Log.md` a5):** line length and syllable counts ARE admitted as a **detector** — a factor in analysis that ranks and flags lines for a closer look — but never as a criterion that licenses or places a break by itself. Read item 1's *"reject the granularity … (Marschall's syllable counts)"* as: reject them as a *break criterion*, not as *evidence*. A line flagged for length still has to earn any break through the method.
+> **AMENDED 2026-11-30 — Stan's ruling (readers-bofm `bofm-decision-log.md` a5):** line length and syllable counts ARE admitted as a **detector** — a factor in analysis that ranks and flags lines for a closer look — but never as a criterion that licenses or places a break by itself. Read item 1's *"reject the granularity … (Marschall's syllable counts)"* as: reject them as a *break criterion*, not as *evidence*. A line flagged for length still has to earn any break through the method.
 
 > **PROVENANCE**: recovered 2026-08-06 from Claude Code file-history (`bdb0f65c-d87a-4887-94b8-0f8e6422aa6d/ce6aa8c6a42c70f3@v2`); state as of 2026-05-26 (snapshot mtime); possibly stale — re-verify before relying.
 
