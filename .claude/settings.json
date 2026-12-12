@@ -120,6 +120,10 @@
           {
             "type": "command",
             "command": "py -3 C:/Users/bibleman/repos/atu-method/5-machinery/hooks/canon_claim_check.py"
+          },
+          {
+            "type": "command",
+            "command": "py -3 C:/Users/bibleman/repos/atu-method/5-machinery/hooks/udtf_checkin.py"
           }
         ]
       }
