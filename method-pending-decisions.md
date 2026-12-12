@@ -24,9 +24,9 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 
 **Options:** (a) re-baseline; (b) none, the fold's data stays unshipped; (c) fix the parse first.
 
-**Recommendation:** (a), conditional on one read: readers-bofm reads 3 Ne 5:1 and both trees and says the fold's tree is the more correct one. If it is not, (c). Per-violation set-diff to be written before this goes to you; the m164 and m165 precedent applies.
+**Recommendation:** (a), conditional on one read: readers-bofm reads 3 Ne 5:1 and both trees and says the fold's tree is the more correct one. If it is not, (c). Set-diff written (readers-bofm private rule10-setdiff-3ne5-1.md): one new STRONG site, 3 Ne 5:1 sentence 124, nothing cleared; readers-bofm read both trees and judges the fold tree more correct ("in the least" is an adverbial of 'doubt', 'words' its object, the relative hangs on 'soul'). No line in 3 Ne 5:1 moves in this release; whether the verse's break before "in the least the words" is right is a separate later layout read. The m164 and m165 precedent applies.
 
-**Why:** a build needs it (the 334 fold's data commit).
+**Why:** a build needs it: the 334 fold's data commit, blocked at the pre-commit gate; it gates the 334 fold, which gates the TF rebuild.
 
 **Cons:** a re-baseline hides the rise from the validator.
 
