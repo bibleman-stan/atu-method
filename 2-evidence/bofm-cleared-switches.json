@@ -1503,13 +1503,13 @@
       "W205_FINITE_PURPOSE_BREAKS": {
         "found": "2026-12-10 atu-nlp-wiki w205 (Stan's delegation)",
         "verses": "must-find: Mosiah 18:3, 18:8, 18:25 shapes; must-not: Mosiah 18:9 'places that ye may be in', fronted purpose, complements, Stan's pins (1 Ne 13:27, 16:3, Alma 58:20)",
-        "status": "owed: reach report first, then two-lens gate; replaces W196_PURPOSE_MODALS",
+        "status": "BUILT and LIVE in the 2026-12-11 release (80 verses touched); WITHDRAWN by Stan 2026-12-11 (w285 (c)): undo in the build, reach report done (93 verses with w208 and the w282 shape), two-lens gate next; w250 deployed in full. Re-baseline needs Stan's OK in the readers-bofm session. Replaces W196_PURPOSE_MODALS (restored).",
         "notes": []
       },
       "W208_ASIDE_IN_SUBJECT_BREAKS": {
         "found": "2026-12-10 atu-nlp-wiki w208 (Stan's delegation)",
         "verses": "must-find: Mosiah 18:1, 18:18, 18:32, 1 Ne 14:12 shapes; must-not: identifying or unclassed relatives, bare-name appositive, relative of 4 words or fewer on a singular name",
-        "status": "owed: reach report first, then two-lens gate",
+        "status": "BUILT and LIVE; WITHDRAWN by Stan 2026-12-11 (w284 (c)): undo in the build, reach report done (7 verses), two-lens gate next; asides in a subject follow m104, m105 and w87 (b).",
         "notes": []
       },
       "W211_OPENING_CLAUSE_BREAKS": "atu-nlp-wiki w211: opening when/after/if clause of 6+ syllables outside \"it came to pass that\" breaks before its main clause. Reach report owed, then two-lens gate.",
