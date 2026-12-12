@@ -1616,9 +1616,9 @@
       },
       "FOLD354_FOUR_TOKENS_REPAIRED_SINCE": {
         "found": "2026-12-12 readers-bofm gate check of the 338 fold (private folds354-2026-12-12/odd3-and-stan15.txt)",
-        "verses": "3 Ne 19:25 id 41 'white', 3 Ne 19:30 id 40 'white', 2 Ne 24:28 id 4 'that', Ether 13:2 id 70 'dwell': the cache value now matches neither the entry's old nor its new value (a later repair moved the token); the fold would overwrite that repair",
+        "verses": "3 Ne 19:25 id 41 'white', 3 Ne 19:30 id 40 'white', 2 Ne 24:28 id 4 'that', Ether 13:2 id 70 'dwell': the cache value now matches neither the entry's old nor its new value (a later repair moved the token); the fold would overwrite that repair | CORRECTED 2026-12-12 (334 fold dry run, readers-bofm): Ether 13:2 id 70 'dwell' was NOT repaired since the table was cut; the cache json is unchanged since a577d77 (2026-05-22) and the loaded head 68 comes from the load-time repair BOFM-R-REL (_repair_light_relative, 2026-12-01), which re-moves a forced 65 to 68. The other three (3 Ne 19:25 id 41, 19:30 id 40, 2 Ne 24:28 id 4) were moved by 953c2a9 and 00631e6 (2026-12-11), as stated.",
         "status": "HELD OUT of the 338 fold (334 fold); the four stay at today's cache value until adjudicated. Not a ruling: the fold entries are auditor-confirmed, the later repairs are rules.",
-        "exit": "per-item adjudication: read the verse, both trees (fold value vs repaired value), and the repair that moved it; keep the one that is right; if the entry is right, fix the repair rule, not the token alone. Report to atu-method before any of the four changes."
+        "exit": "per-item adjudication: read the verse, both trees (fold value vs repaired value), and the repair that moved it; keep the one that is right; if the entry is right, fix the repair rule, not the token alone. Report to atu-method before any of the four changes. For 'dwell': the repair side decides, so the exit is a class fix to BOFM-R-REL (or a ruling that 68 is right), not a token edit."
       },
       "JD_PURPOSE_FIRES_ON_SISTER_CLAUSE_LINE": {
         "found": "2026-12-12 atu-method two-lens audit of the as-much-as fold (over-merge and atomicity lenses, both REJECT Mormon 2:21)",
@@ -1631,6 +1631,18 @@
         "verses": "Jacob 2:9 (wound from wind: _w141_frame tests form==lemma, so 'to pierce ... and wound' would join; a pin masks it), Alma 55:19 (Lamanites to Lamanite: seam_sim.py l.1328 reads plural when form != lemma; not pinned or held, w240 happens to re-join it, so it ships only because w240 covers it), Ether 15:33 (beheld, see to behold: lemma-keyed rules such as _conj_own_subject now match and split 'And he went forth, / and beheld that'; the drift hold masks it, the split is unreviewed)",
         "status": "OPEN. The lemma fold ships with published output identical in all 15 books, but raw engine output moves in these three verses; holds, a pin and w240 hide them. 306 of 402 lemma rows flip the form==lemma test (read at about ten seam_sim sites plus other modules); only these three show in output. Do NOT report the lemma release as 'no layout moves'.",
         "exit": "lens read (over-merge and atomicity) on each of the three before any pin or hold on it lifts; Alma 55:19 must be re-read if w240 changes; replace form==lemma tests with an explicit plural/tense test where the intent is plural or tense (row 13, lemma-dependency registry)."
+      },
+      "FOLD334_APPLIED_FOLD_UNDONE_BY_REPAIR_CROSS": {
+        "found": "2026-12-12 readers-bofm 334 fold dry run (agent's reading, unaudited)",
+        "verses": "3 Ne 5:20 id 50 'given': the fold sets head 16 ('brought'); _repair_crossing_clause (BOFM-R-CROSS) re-hangs it to head 30 'knew' across the parenthesis. The agent judges 16 correct.",
+        "status": "Open. Blocks the 334 fold release for that verse. A repair rule must not undo a corrected tree it has no basis against; class fix on the repair side, no per-verse carve-out.",
+        "exit": "read the verse and both trees; if 16 is right, fix the repair's crossing test as a class, calibrate with a planted must-find and must-not, then re-run the fold dry run."
+      },
+      "FOLD334_FJ_KIND_WERE_IT_NOT_CALIBRATION_ASSERTS_MISPARSE": {
+        "found": "2026-12-12 readers-bofm 334 fold dry run",
+        "verses": "Ether 13:10 'are they who dwell therein': calibration SEAM_FJ_KIND_WERE_IT_NOT has this verse as a must-not and asserts the misparse itself (relative clause hung as advcl:relcl of 'blessed'); the fold corrects exactly that tree and the calibration aborts the fold.",
+        "status": "Open. The dry run skipped the calibration in a worktree-only patch for measurement; never committed.",
+        "exit": "re-derive the must-not on the corrected tree so it tests the rule rather than the misparse; calibrations that pin a parse error are themselves a defect class (a zero from a detector built on a wrong tree)."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
