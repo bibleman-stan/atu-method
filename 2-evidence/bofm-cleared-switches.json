@@ -1673,6 +1673,18 @@
         "verses": "Synthetic relabel test V1 (first that-member ccomp to advcl): newly flagged verses fall 152 to 145 after the fix; of the 145 left, 117 are modal complements (would/should/shall/may/might) relabelled advcl, which the helper reads as purpose; 27 are complements it finds but the flag still counts; 3 are other guards. Treating a complement label on a sibling as evidence joined the first member of nine purpose stacks on the current parse (Alma 4:19 and eight more) and was rejected.",
         "status": "Open, latent: only a parse that labels these clauses advcl reaches it, and the current parse does not do so outside 3 Ne 5:20. The agent calls it structurally undecidable; a lexical rule is a word list and is not used.",
         "exit": "if a later parse relabels modal complements advcl, the parse layer decides (feature-level: complement versus purpose by the parse's own labels), not a layout rule; revisit with the next parse change that could relabel first members."
+      },
+      "A32_CONJ_SERIES_FLAG_ONLY": {
+        "found": "2026-12-12 readers-bofm a32 landing (origin/main 0530a1f; default-off commit 6887a3c)",
+        "verses": "No published verse differs with it: 0 of 6,604 verses differ between the structural helper alone and the helper with it in the full no-holds pipeline. It has had no lens read of its own.",
+        "status": "Flag only, default off; NOT shipped (each switch is gated alone). A32_STRUCT (helper plus seam bar) is on and live: 3 Ne 28:39 joined 'and they were sanctified in the flesh, that they were holy,' (live check bomreader.com sw.js v526, page serves the joined line).",
+        "exit": "turn on only when a verse needs the V3 resilience it gives; then a line-blind two-lens read of the verses it moves (over-merge + atomicity) and a moved-line list first."
+      },
+      "MOSIAH_5_12_ENGINE_REVIEW_HOLD": {
+        "found": "2026-12-12 readers-bofm a32 dry run (stored lines 9db14e6)",
+        "verses": "Mosiah 5:12: with the a32 structural helper the engine keeps the verse whole (joined first line past the outer bound, no seam the outer test opens), so engine review w102 (2) holds it; published layout unchanged. Added to the a32 lens read: atomicity lens fails the published layout (break before 'that ye are not found' parts a32 (a)'s first member), passes the joined; over-merge lens passes both, prefers the joined.",
+        "status": "Open, held at published lines. The engine-review class decides it, not this verse; no carve-out.",
+        "exit": "decided with the w102 (2) engine-review class (outer_open reach, see OUTER_OPEN_FRAME_THAT_TOP); a moved-line list and both lenses before anything moves."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
