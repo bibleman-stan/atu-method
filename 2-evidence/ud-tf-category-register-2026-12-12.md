@@ -20,3 +20,21 @@
 | 12 | Rule fired at each line break | rule ID per boundary | unknown whether the engine stores it | to check |
 
 **Asked of readers-bofm (2026-12-12):** which rows already exist in the build or engine, which conflict with it, any category the list misses, and whether row 12 (rule ID per break) is stored. Rows 11 and 12 are the cheapest to start early because later loss cannot be recovered.
+
+## Build-side reading (readers-bofm, 2026-12-12; nothing built; only seam_sim.py signatures were grepped first-hand, the rest is its session's knowledge, TF build not re-read)
+
+**Exists, and where:** row 2 (UD advcl/obl/advmod in v0-cache and conllu). Row 3 partly: describe/identify relative calls are kept as v3-adjudication data, not a token feature. Row 5 lives in the engine as hand lists keyed on lemma (w112, w142, w164 bar lists in seam_sim.py): a home, but word lists, not a feature. Row 7: w231 set expressions and w222 repeated openers exist as code, not stored span features. Row 8: speech-frame logic in the engine, open as FORMULA_FRAMES_COUNTED_IN_CEILING. Row 9: lever-2, pool fix done, C5/C6a queued. Row 10: the w208 aside shape exists in the engine, withdrawn from the edition flags, nothing stored per token.
+
+**Conflicts with the build:** none seen. Rows 5 and 7 would replace word and set lists with features: a real migration, not a label.
+
+**Rows added (missing from the wiki's list):**
+
+| # | Category | What it is | Proposed home | Status |
+|---|---|---|---|---|
+| 13 | Lemma-dependency registry | the engine's lexicons and sets (participant nouns, time nouns, speech verbs) are keyed on lemma, and a lemma correction can silently drop a word out of one; each set should name the lemmas it relies on | a registry file next to each lexicon, checked by a calibration | draft (the lemma audit found two: `commencement`, `people`) |
+| 14 | Why a verse is at its published lines | pin, named hold or override, with reason and exit; today scattered across held-lines.json, fold-held.txt, undo-held.txt and the like | one table keyed by verse | draft |
+| 15 | Provenance of a token correction | which source fixed a token's parse or lemma (the 354 fold, the lemma table, lever 2, a repair rule); row 11's correction log applied to tokens, not only sentences | plain file keyed by sentence id and token id | draft |
+
+**Row 12 (rule ID per break): not stored.** `seam_sim.score()` returns (score, rank, why) per candidate seam, and the why list (e.g. JD_PURPOSE) is discarded after the decision. The v5 text carries no per-break data. Moderate to add for engine-chosen breaks (keep the why list through simulate(), write an optional sidecar: verse, offset, rule ID, source layer); post-step breaks (w212b, w218, w222, w225, w231) each need their step to log. Pins, overrides and holds are named already. **Row 11:** no flag exists; the de facto layout log is v6 against v5 plus timestamped snapshots in a private folder; a plain file keyed by sentence id is cheap if started before the first hand correction.
+
+**Plan (readers-bofm's proposal, atu-method accepts):** start rows 11 and 12 as sidecar files after the clean dataset lands; row 12 depends on whether the TF export wants rule IDs per break (to settle at the TF rebuild).
