@@ -1583,6 +1583,36 @@
         "found": "2026-12-12 readers-bofm w212b round 5",
         "verses": "Enos 1:18 ('it shall be done unto them according to their faith'; it = this thing)",
         "status": "Note: Enos 1:18 reads 14 syllables joined, so it joins by length and guard B is never consulted. The pure guard-B test would fire on it (same structure as Alma 29:5 and 62:28); that matters only for a passive of this shape at 20 syllables or more. Revisit with the antecedent reading above."
+      },
+      "SEAM_LEST_FEAR_LIST_MISSES": {
+        "found": "2026-12-12 readers-bofm undo release e2c16a7 (atu-method two-lens audit)",
+        "verses": "Misses four fear clauses where the fear word is an adjective or noun in a light frame (Mosiah 9:11, Alma 58:9, Hel 9:5, 3 Ne 1:7); inconsistent on 'fear to V lest' (Hel 15:9 excluded, Alma 27:23 and 47:2 kept). Four misses break the same in live v5 and the undo.",
+        "status": "shipped list is lexical (governor lemma only). RULED 2026-12-12: w299 (a), Stan: a fear-lest clause is a required content clause (FW-THAT-CONTENT); build the structural test; five breaking verses join (1 Ne 18:10, 1 Ne 20:5, Alma 36:11, Alma 50:28, Hel 4:20).",
+        "exit": "structural rule: lest clause is content when its governor is an apprehension/guard predicate or a light frame whose obl/nsubj is the noun fear/dread, and the complement slot is not filled by a to-infinitive. Needs reach run and both lenses."
+      },
+      "SEAM_LEST_FEAR_CALIBRATION_VACUOUS": {
+        "found": "2026-12-12 readers-bofm undo release e2c16a7 (atu-method two-lens audit)",
+        "verses": "The SEAM_LEST_FEAR must-not loop skips when seam_why finds no seam at lest (except ValueError: continue). A zero passes.",
+        "status": "open",
+        "exit": "add the 'r_ and' guard and assert that the gate-80 six were actually tested."
+      },
+      "UNDO_PURPOSE_JOIN_OVER_17_NOT_REACHED": {
+        "found": "2026-12-12 readers-bofm undo release e2c16a7 (atu-method two-lens audit)",
+        "verses": "Alma 17:11 adjective-complement bar over-broad; Alma 17:16 suffix test hits finite 'bring'; 1 Ne 20:7 speech-frame exemption does not cover lest/should; 1 Ne 21:6 and Alma 13:16 bars are right; Alma 24:5 awaits the FW-PURPOSE-TO reading; Alma 26:25, 3 Ne 18:31, Alma 24:15 not yet traced.",
+        "status": "13 verses held at published, named in undo-held.txt and held-lines.json",
+        "exit": "each bar/exemption fix is a new mechanism: reach run plus lens audit."
+      },
+      "ENGINE_REVIEW_HOLDS_NEW_IN_UNDO": {
+        "found": "2026-12-12 readers-bofm undo release e2c16a7 (atu-method two-lens audit)",
+        "verses": "1 Ne 17:33, 3 Ne 11:23, 3 Ne 12:20, Alma 10:22, Ether 2:8, Mosiah 15:28 entered the engine review list under the undo build; held at published.",
+        "status": "six verses stored at published",
+        "exit": "w103 ruling on the review list."
+      },
+      "FORMULA_FRAMES_COUNTED_IN_CEILING": {
+        "found": "2026-12-12 atu-method over-merge lens (undo release)",
+        "verses": "m122's 17-word ceiling for a finite purpose clause",
+        "status": "RULED, owed: framework FW-SIZE-FORMULAS (l.325, Stan w57 (d)): speech and performative frames and a lone 'behold' are not counted; engine W57D=0 counts them.",
+        "exit": "readers-bofm: closed speech/performative verb list with corpus evidence, no-count implementation with in-script calibrations, reach run vs live v5, two lenses. Not bundled with w212b."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
