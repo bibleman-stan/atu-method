@@ -24,7 +24,7 @@ cssclasses:
 >
 > **The pattern, stated plainly: every architectural claim I did not verify against the artifact was wrong.** I proposed rebuilding a system I had not inventoried — which is the same "not enough forethought given to the engineering design workflow" failure this document was written to fix.
 >
-> **What replaces it:** not a plan but a **next step** — the reproducibility gate in [[Pending-Decisions.md]]. It is path-independent, costs 1–2 days, and already found a live 789-line defect. The architecture decision should not be made until it reports.
+> **What replaces it:** not a plan but a **next step** — the reproducibility gate in [[method-pending-decisions.md]]. It is path-independent, costs 1–2 days, and already found a live 789-line defect. The architecture decision should not be made until it reports.
 
 **Status: WITHDRAWN.** Written 2026-08-09, withdrawn the same day. Sits above [[4-process/records/proposal-loop-1.md|proposal-loop-1.md]], [[4-process/records/proposal-loop-2.md|proposal-loop-2.md]] and [[4-process/records/proposal-loop-3.md|proposal-loop-3.md]], which argued the *loop*. This argued the *structure the loop runs on*, and argued it from an inventory that was wrong.
 

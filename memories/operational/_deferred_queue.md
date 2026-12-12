@@ -9,7 +9,7 @@ metadata:
 
 # Deferred queue — moved to the board (2026-11-30, decision m29)
 
-**Deferred and parked work now lives on the [colometry-project board](https://github.com/users/bibleman-stan/projects/1)** — one place for work, with `Pending-Decisions.md` holding only rulings Stan must make (m29). Every live item that was here went onto the board on 2026-11-30 by `5-machinery/scripts/board_sync_2026_11_30.py`; items already done were dropped. The full prior text is in git history (`git log -- memories/operational/_deferred_queue.md`), including the long enumerations (the 18 bare-`that` cross-verse verses, the Aramaic port-readiness recon, the parked μέν…δέ and B7 §7.3 findings) that the board items point back to.
+**Deferred and parked work now lives on the [colometry-project board](https://github.com/users/bibleman-stan/projects/1)** — one place for work, with `method-pending-decisions.md` holding only rulings Stan must make (m29). Every live item that was here went onto the board on 2026-11-30 by `5-machinery/scripts/board_sync_2026_11_30.py`; items already done were dropped. The full prior text is in git history (`git log -- memories/operational/_deferred_queue.md`), including the long enumerations (the 18 bare-`that` cross-verse verses, the Aramaic port-readiness recon, the parked μέν…δέ and B7 §7.3 findings) that the board items point back to.
 
 **Do not add work here.** Add a board item (skill: `colometry-board`).
 

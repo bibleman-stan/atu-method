@@ -20,7 +20,7 @@ description: Operate the colometry-project GitHub Project board — add, update,
 | Name | `colometry-project` |
 | Visibility | private (the six repos it points at are public) |
 
-**Why it is named for colometry and not ATU:** colometry is the deliverable; ATU is the contested explanation of it, and `framework-claim-inventory.md:38` types its hinge claim `[UNPROVEN]`. Full reasoning in [[Pending-Decisions.md]].
+**Why it is named for colometry and not ATU:** colometry is the deliverable; ATU is the contested explanation of it, and `framework-claim-inventory.md:38` types its hinge claim `[UNPROVEN]`. Full reasoning in [[method-pending-decisions.md]].
 
 ## The hard constraint that shapes everything
 
@@ -114,7 +114,7 @@ Mutations: `addProjectV2DraftIssue` · `addProjectV2ItemById` · `updateProjectV
 
 **Board:** items whose *status changes* — the rework/stale queue, per-corpus migration phase, adjudication backlog from the approval log, remediation steps.
 
-**`Pending-Decisions.md`:** decisions needing an *argument* — recommendation, why, cons. Prose, not a card.
+**`method-pending-decisions.md`:** decisions needing an *argument* — recommendation, why, cons. Prose, not a card.
 
 **If the same thing lands in both, one will rot.** That is the failure this board exists to fix, so do not recreate it.
 

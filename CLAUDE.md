@@ -106,7 +106,7 @@ Mechanical-first per `1-method/framework.md` §3. **Live state per reader = `2-e
 
 | Decision | Standing answer |
 |---|---|
-| **Any open decision** | **No decision hides** (Stan): it enters `Pending-Decisions.md` with a permanent, family-unique ID the moment it exists — never only in a proposal, board card or chat — and leaves for `Decision-Log.md` when ruled. `health_ci.py` checks proposals and IDs. |
+| **Any open decision** | **No decision hides** (Stan): it enters `method-pending-decisions.md` with a permanent, family-unique ID the moment it exists — never only in a proposal, board card or chat — and leaves for `method-decision-log.md` when ruled. `health_ci.py` checks proposals and IDs. |
 | Writing to Stan | Clear and concise: cite the artifact, give the decision; no recaps, no hedges on verified claims (`memories/operational/feedback_concise_cite_and_decide.md`). |
 | New binding rule | `1-method/binding-rules-hebrew.md` §"Adding a rule"; retest validated set; no regression = ship. |
 | Adversarial audit on non-trivial work | **Two lenses in parallel — over-merge + atomicity** (a `Workflow` only on Stan's opt-in; else both `Agent` calls in one message, receipts required). Override with `# audit-skippable: <reason>` only. |

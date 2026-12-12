@@ -9,4 +9,4 @@ A Pending-Decisions entry carries exactly **one** live recommendation. When new 
 
 **Why:** on 2026-12-03, m110 carried "Revised recommendation: (b) for now" *and*, lower down, the original "Recommendation: (a), decided on the measurement". Stan ruled "a" from the entry, then corrected himself once I restated (b): *"if you rec b, let's do b; i thought you said a"*. Two recommendations in one entry made his ruling ambiguous.
 
-**How to apply:** every edit that changes a recommendation in `Pending-Decisions.md`. Before committing, grep the entry for more than one `Recommendation` line. Related: [[feedback_concise_cite_and_decide]].
+**How to apply:** every edit that changes a recommendation in `method-pending-decisions.md`. Before committing, grep the entry for more than one `Recommendation` line. Related: [[feedback_concise_cite_and_decide]].

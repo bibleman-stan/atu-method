@@ -1,6 +1,6 @@
 # Proposal m45 — descriptive participial asides (draft for §7.3 audit)
 
-**Decision:** m45 — open while in `Pending-Decisions.md`, ruled once in `Decision-Log.md`.
+**Decision:** m45 — open while in `method-pending-decisions.md`, ruled once in `method-decision-log.md`.
 
 **Status:** entered framework §2.1 as named class 1 on 2026-12-01 (Decision-Log m80, m81); the revised text below is what landed. Ratified in principle by Stan 2026-12-01 (*"we'll go w/your recs on m39-m45"*); **enters `1-method/framework.md` only after** a §7.3 two-lens audit and a Greek/Hebrew check. Origin: readers-bofm a40 (`readers-bofm@564ff7e`), Mosiah 18.
 

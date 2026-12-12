@@ -74,7 +74,7 @@ None of these came from me. All three argue against the position I held through 
 ```
 atu-method/                     ← ONE repo
   CLAUDE.md                     the schema — BUDGETED; amendments name what they displace
-  00-start-here.md · Current-Tasks.md · Pending-Decisions.md
+  00-start-here.md · Current-Tasks.md · method-pending-decisions.md
 
   1-method/                     NORMATIVE — framework, rule catalogs (prose canon)
   2-evidence/                   MEASURED — findings · approval-log.jsonl · growth-data.csv

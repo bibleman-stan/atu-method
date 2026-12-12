@@ -84,6 +84,6 @@ the sibling's transcript — in that order, and first.
 
 Say what the other session decided, what it left open, and what that means here.
 If it queued something for Stan, check whether this repo's
-[`Pending-Decisions.md`](../../../Pending-Decisions.md) already carries it — an
+[`method-pending-decisions.md`](../../../method-pending-decisions.md) already carries it — an
 item living in only one repo's queue is precisely the file-back gap loop ⓪ exists
 to close.

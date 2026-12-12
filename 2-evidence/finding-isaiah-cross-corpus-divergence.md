@@ -51,4 +51,4 @@ One chapter, twenty verses, one book. Line counts, not boundary alignment — tw
 
 ## Bearing
 
-Feeds the §1/§2 reframe under discussion (Chafe / Givón / Fields / Louw / Marschall / Nässelqvist), and the non-finite predication ruling (decided as m1, `../Decision-Log.md`). Also a candidate first entry for a substrate loop, which [[4-process/maturation-loops.md|maturation-loops.md]] Gap 3 records as missing.
+Feeds the §1/§2 reframe under discussion (Chafe / Givón / Fields / Louw / Marschall / Nässelqvist), and the non-finite predication ruling (decided as m1, `../method-decision-log.md`). Also a candidate first entry for a substrate loop, which [[4-process/maturation-loops.md|maturation-loops.md]] Gap 3 records as missing.

@@ -311,7 +311,7 @@ A `findings/` folder inside the wiki was considered and **rejected** …
 **CONFIRMED — atu-method's own record of the sibling's state is wrong on every clause.**
 
 ```
-$ sed -n '19p' Pending-Decisions.md
+$ sed -n '19p' method-pending-decisions.md
 Verified 2026-08-08: `findings/F-001-marschall-1ne3.md` is still present,
 `admin/maturation-loops.md` was never created, and the wiki's `Pending-Decisions.md`
 still carries only the original "codify `findings/` or leave it a pilot?" question.

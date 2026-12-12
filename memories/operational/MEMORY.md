@@ -48,7 +48,7 @@ Loaded into every conversation. Keep under 200 lines.
 ## Operational feedback (how Claude works with Stan)
 
 ### Anti-parking
-- [feedback_audit_decisions_go_to_the_queue.md](feedback_audit_decisions_go_to_the_queue.md) — anything an audit/finding produces that needs Stan's ruling goes into Pending-Decisions.md at the TOP, one ID each, same turn; the finding file is evidence, not where he digs out the asks (Stan, 2026-11-30)
+- [feedback_audit_decisions_go_to_the_queue.md](feedback_audit_decisions_go_to_the_queue.md) — anything an audit/finding produces that needs Stan's ruling goes into method-pending-decisions.md at the TOP, one ID each, same turn; the finding file is evidence, not where he digs out the asks (Stan, 2026-11-30)
 - [feedback_gate_must_block_commit.md](feedback_gate_must_block_commit.md) — health_ci FAIL must stop the commit (no display-only grep in an && chain); cite sibling-repo files as `readers-bofm/…` (2026-12-03, twice in one session)
 - [feedback_rule_ids_keep_corpus_prefix.md](feedback_rule_ids_keep_corpus_prefix.md) — write BOFM-R7 / GNT-R7 / LXX-B8, never bare "R7"; Stan had to ask what a bare R7 was (2026-12-03)
 - [feedback_one_recommendation_per_entry.md](feedback_one_recommendation_per_entry.md) — a Pending entry carries one live recommendation; replace, never stack (m110 read both ways, 2026-12-03)

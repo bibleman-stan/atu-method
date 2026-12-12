@@ -108,7 +108,7 @@ The paragraph that stood here argued greenfield is wasteful because it would reb
 atu-method/                     ← ONE repo
   CLAUDE.md                     the schema — BUDGETED; amendments name what they displace
   00-start-here.md              front door
-  Current-Tasks.md · Pending-Decisions.md
+  Current-Tasks.md · method-pending-decisions.md
 
   1-method/                     NORMATIVE — framework, rule catalogs (prose canon)
   2-evidence/                   MEASURED — findings · decision-log.jsonl · growth-data.csv

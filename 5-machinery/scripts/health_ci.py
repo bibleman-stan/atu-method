@@ -282,9 +282,10 @@ def proposals(report: list) -> bool:
     if not files:  # a zero is a claim too: the glob must see the live proposals
         report.append("FAIL proposals: glob found no 4-process/proposal-*.md — the check is blind")
         return False
+    from decision_paths import decision_file
     bad = proposal_findings({p.name: p.read_text(encoding="utf-8") for p in files},
-                            (REPO / "Pending-Decisions.md").read_text(encoding="utf-8"),
-                            (REPO / "Decision-Log.md").read_text(encoding="utf-8"))
+                            decision_file(REPO, "method", "pending").read_text(encoding="utf-8"),
+                            decision_file(REPO, "method").read_text(encoding="utf-8"))
     report.append(f"{'ok  ' if not bad else 'FAIL'} proposals: {len(files)} checked, {len(bad)} without an open or ruled decision ID")
     report += [f"     {x}" for x in bad]
     return not bad

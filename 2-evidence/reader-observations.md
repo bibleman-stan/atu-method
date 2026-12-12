@@ -44,7 +44,7 @@ Four instruments, none of which reads, agreeing in direction with one that does.
 
 **Independent agreement:** the Marschall instrument flags this same verse as one of the chapter's seven L2 violations (42 syllables against a 35-syllable Law; 3:20 at 60 and 3:24 at 59 are worse, and 3:7 ties at 42 — `readers-bofm/2-evidence/research-marschall-1ne3.md`; corrected 2026-11-30 from "the worst violation"), selected mechanically and without reference to Stan's reading. Two instruments that could not have influenced each other picked the same line.
 
-**Canon status:** the break Stan's eye wants is currently *forbidden* — it needs a shared subject and modal restored, which `1-method/framework.md` §2.2(ii) permits only for a gapped finite verb. Ruling to relax that was given 2026-08-07 (m1, `../Decision-Log.md`); its §7.3 audit is still to run.
+**Canon status:** the break Stan's eye wants is currently *forbidden* — it needs a shared subject and modal restored, which `1-method/framework.md` §2.2(ii) permits only for a gapped finite verb. Ruling to relax that was given 2026-08-07 (m1, `../method-decision-log.md`); its §7.3 audit is still to run.
 
 ---
 

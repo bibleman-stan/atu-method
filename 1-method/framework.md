@@ -4,7 +4,7 @@ Canonical specification of the ATU methodology, shared across all reader edition
 
 Normative keywords (MUST, MUST NOT, SHOULD, MAY) follow RFC 2119.
 
-Ruling IDs: w = atu-nlp-wiki, m = atu-method, a = readers-bofm. Who ruled each, when, the ruler's words, sources and audit hashes are kept by {FW-...} tag in the provenance file.
+Ruling IDs: w = atu-nlp-wiki, m = atu-method, a = readers-bofm. To look one up: w-IDs are in `wiki-decision-log` (the .md file) (repo atu-nlp-wiki), m-IDs in `method-decision-log.md` (this repo), a-IDs in `bofm-decision-log` (the .md file) (repo readers-bofm); open questions are in the matching `*-pending-decisions.md`. Who ruled each, when, the ruler's words, sources and audit hashes are kept by {FW-...} tag in the provenance file.
 
 ---
 

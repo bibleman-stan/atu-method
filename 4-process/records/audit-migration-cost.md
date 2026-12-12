@@ -401,7 +401,7 @@ But row 1 also **understates** completion, badly, by missing the largest inherit
 
 ### The meta-finding on the retraction itself
 
-The author disclosed a bias — *"I am not neutral, and the recommendation conveniently concentrates everything in the repo I work in"* — which points at a pro-*completion* bias. But the retraction table, written **after** Stan pushed back, scores greenfield the winner on two of three axes including the one it declares decisive. And [[Pending-Decisions.md]] already recommends *"greenfield the CORE."* So the stated bias disclosure guards the wrong flank.
+The author disclosed a bias — *"I am not neutral, and the recommendation conveniently concentrates everything in the repo I work in"* — which points at a pro-*completion* bias. But the retraction table, written **after** Stan pushed back, scores greenfield the winner on two of three axes including the one it declares decisive. And [[method-pending-decisions.md]] already recommends *"greenfield the CORE."* So the stated bias disclosure guards the wrong flank.
 
 More importantly: **the retraction converted Stan's objection into support for a different build, rather than into support for building less.** Stan's words were about *cost* — "not COGNITIVELY cheaper for me… nor TIME cheaper." The honest response to a cost objection includes the option of not spending. At no point does "don't restructure" appear as a row, a column, or an option (F13, §9). That is the smuggle that matters more than any individual cell.
 
@@ -597,7 +597,7 @@ The only empirical evaluation I could find:
 
 **Read that against the migration proposal.** The documentation practice most reliably prescribed for a maintainer who cannot hold the system in his head is measured to work on culture, transfer and prioritisation — and to *stop working* precisely at the split-across-two-architectures boundary. A migration deliberately creates that boundary and holds it open for a year. **This is the closest thing to direct empirical support for Stan's own objection, and it points at the hybrid state rather than at either endpoint.**
 
-The second quote lands too. Decision documentation in this program is spread across [[Pending-Decisions.md]] in three repos, 106 memories, 10 [[CLAUDE.md]] files and 11 documents in `4-process/`. Storage location "has a massive influence on perceived usefulness," and this one is diffuse.
+The second quote lands too. Decision documentation in this program is spread across [[method-pending-decisions.md]] in three repos, 106 memories, 10 [[CLAUDE.md]] files and 11 documents in `4-process/`. Storage location "has a massive influence on perceived usefulness," and this one is diffuse.
 
 ### 6.3 So — how do you make either path legible to a non-full-time human?
 
@@ -605,7 +605,7 @@ Concrete and ordered by measured leverage:
 
 1. **Make state readable in one glance.** Five integers, all zero (§10). Nothing else in this audit competes on resumption cost.
 2. **Delete 25% of the code** (§9-C3). Extraneous load is the reducible kind; 127 one-off scripts are the purest example available.
-3. **Finish the decision records you already have.** [[Pending-Decisions.md]] is an ADR system in everything but name — decision, recommendation, why, cons, resolved-section. Its **Resolved section is empty**: *"(none yet — entries move here with date and outcome)"*. Six open entries, zero resolved. An ADR log that never resolves is a worry-bead. Nygard's value comes from the *Status* field moving.
+3. **Finish the decision records you already have.** [[method-pending-decisions.md]] is an ADR system in everything but name — decision, recommendation, why, cons, resolved-section. Its **Resolved section is empty**: *"(none yet — entries move here with date and outcome)"*. Six open entries, zero resolved. An ADR log that never resolves is a worry-bead. Nygard's value comes from the *Status* field moving.
 4. **One page per pipeline, verified by running it** (§9-C5). This audit's four biggest findings came from doing that for two of five.
 5. **Consolidate where decisions live.** Ahmeti et al.'s storage finding says the diffusion itself is costing comprehension, independent of content.
 6. **If you migrate anyway: write the hybrid-state invariant down first** — one page saying, for each corpus, which system is authoritative today and how to tell. The ADR study says this is exactly the case ADRs do *not* cover automatically, so it has to be authored deliberately.

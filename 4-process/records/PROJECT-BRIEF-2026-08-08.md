@@ -17,7 +17,7 @@ Produce colometric reading editions of canonical texts: each rendered line = one
 | EDITION | `repos/readers-{bofm,gnt,tanakh,lxx,vulgate,gnt-morph}`, `rev-reader` (public) | corpus, pipeline, validators, deploy | git [V] |
 | HUMAN | Stan | sole promoting authority (§7.1) | — |
 
-atu-method layout (reorganized 2026-08-07): `1-method/` (framework.md, cross-corpus-principles.md, glossary.md, binding-rules-hebrew.md, binding-rules-lxx.md), `2-evidence/` (scholarship/ per-rule rationale, framework-claim-inventory.md, deployment-status.md, findings), `3-implementation/`, `4-process/`, `_old/`, [[canon-index.md]] (264 lines, 119 file:line receipts), [[Pending-Decisions.md]]. [V]
+atu-method layout (reorganized 2026-08-07): `1-method/` (framework.md, cross-corpus-principles.md, glossary.md, binding-rules-hebrew.md, binding-rules-lxx.md), `2-evidence/` (scholarship/ per-rule rationale, framework-claim-inventory.md, deployment-status.md, findings), `3-implementation/`, `4-process/`, `_old/`, [[canon-index.md]] (264 lines, 119 file:line receipts), [[method-pending-decisions.md]]. [V]
 
 ## 3. METHOD
 

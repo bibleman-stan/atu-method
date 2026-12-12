@@ -150,5 +150,5 @@ If the gates thin along with everything else, the model has one node writing the
 ## Related
 
 - [`maturation-loops.md`](maturation-loops.md) — the current six loops and their measured status
-- [`../Pending-Decisions.md`](../Pending-Decisions.md) — the cross-repo design this depends on
+- [`../method-pending-decisions.md`](../method-pending-decisions.md) — the cross-repo design this depends on
 - [`deployment-status.md`](../2-evidence/deployment-status.md) — gate inventory lives with each reader

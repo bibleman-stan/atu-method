@@ -336,7 +336,7 @@ The project is aware of the tension and has a canon section for it ("The Te'amim
 
 ### 4b — Skousen: not a manuscript witness (CONFIRMED, FATAL as arbiter)
 
-The proposal calls this "**Skousen's** manuscript-tradition lineation" (:196) and "Skousen's manuscript lineation" ([[Pending-Decisions.md]]:59). **This is factually wrong, and the error is the whole point.**
+The proposal calls this "**Skousen's** manuscript-tradition lineation" (:196) and "Skousen's manuscript lineation" ([[method-pending-decisions.md]]:59). **This is factually wrong, and the error is the whole point.**
 
 Skousen's *The Book of Mormon: The Earliest Text* (Yale University Press, 2009; 2nd ed. 2022) sets the text in sense-lines. But the sense-lines are **Skousen's own editorial apparatus, introduced because the manuscripts have no such structure**:
 

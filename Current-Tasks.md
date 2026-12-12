@@ -4,7 +4,7 @@
 
 → **[colometry-project](https://github.com/users/bibleman-stan/projects/1)** — the single surface for anything whose *status* changes.
 
-Decisions needing an argument — a recommendation, a why, and its cons — go in [[Pending-Decisions.md]] instead. Those two, plus [[4-process/lessons.md]] for corrections, are the whole set.
+Decisions needing an argument — a recommendation, a why, and its cons — go in [[method-pending-decisions.md]] instead. Those two, plus [[4-process/lessons.md]] for corrections, are the whole set.
 
 ---
 

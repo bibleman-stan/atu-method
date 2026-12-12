@@ -15,6 +15,6 @@ Stan, 2026-12-03: *"the proverbial snowball should roll down-hill; make sure you
 
 **How to apply:**
 - Every open reader ask gets a board card, one per gate. A card closes only when the reader's commit is verified.
-- When a reader is blocked on something only Stan can decide, the question goes in Pending-Decisions.md. If it is a theory question, it also needs a wiki w-ID.
+- When a reader is blocked on something only Stan can decide, the question goes in method-pending-decisions.md. If it is a theory question, it also needs a wiki w-ID.
 - Scope as of 2026-12-03 is BoFM only: [[project_bofm_first_focus]].
 - This follows from the lanes rule m51 in CLAUDE.md.

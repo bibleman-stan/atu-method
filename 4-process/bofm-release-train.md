@@ -42,7 +42,7 @@ Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short 
 ## 5. Stan's questions go out in one queue
 
 - atu-nlp-wiki puts Stan's open rulings (w-rows waiting on him) in **one batched message**, in place of one per item. Each item carries the recommendation and the decisive anchor verse.
-- atu-method batches its own open decisions the same way in `Pending-Decisions.md`.
+- atu-method batches its own open decisions the same way in `method-pending-decisions.md`.
 
 ## 6. Build speed
 

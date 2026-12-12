@@ -1,6 +1,6 @@
 # Proposal — the m14 §2 amendment (framework §1–§2) — v2, after audit round 1
 
-**Decision:** m14, m35 — open while in `Pending-Decisions.md`, ruled once in `Decision-Log.md`.
+**Decision:** m14, m35 — open while in `method-pending-decisions.md`, ruled once in `method-decision-log.md`.
 
 **Status: RATIFIED by Stan 2026-11-30 (*"we'll go w/your recommendations"*) — Q1–Q4 as recommended, Q5 then closed as **m36** (deferred: collect GNT/Tanakh cases; board item) — and APPLIED to `1-method/framework.md` the same day (decision m35).** Audit round 2 runs on the applied text. This is m31's commit 2; commit 1, the relocation, landed as `df42567` and `4923b20`.
 
@@ -163,7 +163,7 @@ Both lenses re-read the applied §2 and checked each round-1 "Adopted" against l
 | over-merge | cross-corpus-principles (§1.1, §1.5) and binding-rules-lxx still named KEEP-AS-IS as the default | Restated to §2; M1's rhetorical-weight join flagged (m37 h) |
 | atomicity | Section D misdescribed Mosiah 28:3; missed Isa 9:1 and Alma 24:10 | Section D corrected |
 
-**New rules — queued as m37, then ratified as recommended and applied the same day (Stan: *"for m36/37 we'll go w/your recs"*)** (`Pending-Decisions.md`): (a) gapped parallel cola — the §2.2 parenthetical lets a cue split where no grammatical licence exists, against m27; (b) a floor on what a gapped clause must keep (καὶ Ἕλληνι); (c) bare coordinated verbs in every corpus (Mark 5:23 καὶ ζήσῃ) and verb series (Mosiah 2:21); (d) verbless scripture citations (Gal 3:10, 3:13 — the ratified "complete finite clause" leaves Gal 3:10 merged); (e) guard-forced joins across independent sentences (Rom 9:16); (f) m33's edges — a narrator quoting himself (1 Ne 11:17) and quotations with no deictic marker (2 Kgs 9:13, Acts 19:28); (g) argumentative כִּי treated like γάρ (Gen 2:5 vs LXX οὐ γάρ); (h) cross-corpus M1's rhetorical-weight join.
+**New rules — queued as m37, then ratified as recommended and applied the same day (Stan: *"for m36/37 we'll go w/your recs"*)** (`method-pending-decisions.md`): (a) gapped parallel cola — the §2.2 parenthetical lets a cue split where no grammatical licence exists, against m27; (b) a floor on what a gapped clause must keep (καὶ Ἕλληνι); (c) bare coordinated verbs in every corpus (Mark 5:23 καὶ ζήσῃ) and verb series (Mosiah 2:21); (d) verbless scripture citations (Gal 3:10, 3:13 — the ratified "complete finite clause" leaves Gal 3:10 merged); (e) guard-forced joins across independent sentences (Rom 9:16); (f) m33's edges — a narrator quoting himself (1 Ne 11:17) and quotations with no deictic marker (2 Kgs 9:13, Acts 19:28); (g) argumentative כִּי treated like γάρ (Gen 2:5 vs LXX οὐ γάρ); (h) cross-corpus M1's rhetorical-weight join.
 
 Audit reports: the round-2 agents' hand-backs in the 2026-11-30 session; scratch calibration scripts (each asserted a must-find and a must-skip before reporting) were not committed.
 

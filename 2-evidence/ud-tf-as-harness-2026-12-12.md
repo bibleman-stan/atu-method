@@ -15,4 +15,4 @@
 
 **Queryable today (no parse):** witness break rates at a lexical cue, length bands, pause tables. **After the clean TF:** reach counts, class counts, FAC/FAP/TAC/TAP counts, the "N verses change" in rulings, controlled-model inputs. **Never:** reasons for a ruling, Stan's words, literature (w12, checked in raw/), H-level theory.
 
-**Build (atu-method's; not started):** (a) a query store with the header and tuple format, after the TF rebuild; (b) a commit hook that flags numeric claims in `Decision-Log.md` and `Pending-Decisions.md` that carry no query ID ("unbacked", a warning, not a block). Nothing is built before the clean dataset.
+**Build (atu-method's; not started):** (a) a query store with the header and tuple format, after the TF rebuild; (b) a commit hook that flags numeric claims in `method-decision-log.md` and `method-pending-decisions.md` that carry no query ID ("unbacked", a warning, not a block). Nothing is built before the clean dataset.

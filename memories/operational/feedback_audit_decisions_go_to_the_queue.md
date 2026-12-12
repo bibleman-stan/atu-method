@@ -1,6 +1,6 @@
 ---
 name: feedback-audit-decisions-go-to-the-queue
-description: When an audit or finding produces anything that needs Stan's ruling or approval, each such item goes into Pending-Decisions.md as its own ID, at the top — the finding file is the evidence, not the place he has to dig the asks out of.
+description: When an audit or finding produces anything that needs Stan's ruling or approval, each such item goes into method-pending-decisions.md as its own ID, at the top — the finding file is the evidence, not the place he has to dig the asks out of.
 metadata:
   type: feedback
 ---
@@ -10,7 +10,7 @@ metadata:
 What had happened: the finding file held the ranked fixes, the board got the tasks, **one** decision (m16) went to the queue — and the hook approvals and two adoption candidates lived only in a chat message. That is the "many places to hide pending things" failure Stan named in August, recreated in one turn.
 
 **How to apply:**
-- Anything an audit/finding produces that **needs Stan** — an approval, a ruling, a permission Claude was refused, a candidate to adopt — gets **its own ID in `Pending-Decisions.md`, at the top**, with ask / options / recommendation / cons, *in the same turn as the finding*. One ID per decision, even when several come from one audit; a one-line pointer above them to the finding file for evidence.
+- Anything an audit/finding produces that **needs Stan** — an approval, a ruling, a permission Claude was refused, a candidate to adopt — gets **its own ID in `method-pending-decisions.md`, at the top**, with ask / options / recommendation / cons, *in the same turn as the finding*. One ID per decision, even when several come from one audit; a one-line pointer above them to the finding file for evidence.
 - The finding file (`2-evidence/`) stays the evidence record (standing default #5c), and the board holds status-changing tasks — but neither is where Stan should have to look to find out what is waiting on him.
 - A chat message is never the only home of a decision (ops10: *"A decision raised only in conversation is not raised"*).
 

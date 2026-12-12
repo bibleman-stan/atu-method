@@ -5,7 +5,7 @@ metadata:
   type: feedback
 ---
 
-Before ruling a reader's engine rule off as retired, or as not counting, grep that reader's `Decision-Log.md` for every ratified join-default that covers the same site. In readers-bofm these are the a-IDs: a21, a22 and a23 for reason and purpose clauses. Then read framework §2 step 3 (l.80) next to the size section (l.148–157).
+Before ruling a reader's engine rule off as retired, or as not counting, grep that reader's `method-decision-log.md` for every ratified join-default that covers the same site. In readers-bofm these are the a-IDs: a21, a22 and a23 for reason and purpose clauses. Then read framework §2 step 3 (l.80) next to the size section (l.148–157).
 
 **What l.153 governs.** "A keep-reason counts only once its detector is scored on gold" applies only to the keep-reason's job against w57 (d)'s length cost, which is holding a LONG line whole. At an ordinary clause seam, step 3 decides: a ratified join-default joins whatever its detector's score.
 
