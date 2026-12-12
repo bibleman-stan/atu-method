@@ -1655,6 +1655,18 @@
         "verses": "Alma 50:39 (the w130 join) and 1 Ne 22:17 (Stan's reading, a break): both fail as ruled cases when every hold list is off; with holds in place 0 fail.",
         "status": "Open. Each is held, so the published text is right; the rule set alone does not produce the ruled layout. The wider gap: 1,675 of 6,604 verses differ from v5 with holds off, all covered by a hold.",
         "exit": "per case: read the verse and the engine trace; fix the rule as a class (no per-verse carve-out) so the ruled case passes with the hold lifted, then lift the hold after a two-lens read. Do not lift holds in bulk."
+      },
+      "W265_LIST_DEFAULT_REACH_ONLY": {
+        "found": "2026-12-12 readers-bofm probe on 1 Ne 18:6 (run, not inferred)",
+        "verses": "1 Ne 18:6 (list 'much fruits and meat..., and honey..., and provisions...'): w265.py is a reach script only (docstring: 'Not connected to the publisher'); publish_edition.py has no w265 step; list detection works and offers breaks before 'and meat', 'and honey', 'and provisions' on the published lines. series_groups is blind to the shape by its own rule (needs 4+ members opened by the same word).",
+        "status": "Open by design: FW-LIST-DEFAULT (w265) says its reach is measured and reported before publishing. No reach report to Stan exists yet. w233 (a) has no script text at all and rests on the w218 phrase-break class, which is also off (ledger W218_PHRASE_BREAK_PAST_10_WORDS: only SEAM_W218_SINGLES shipped; the series class alone, run on the bare engine, gives the lines 1 Ne 18:6 would take).",
+        "exit": "reach report for w265 and for the w218 series class (moved-line list, counts, both lenses before anything publishes); Stan sees before/after as ruled. Layout work: parked until the UD/TF cleanup matures unless Stan asks for it."
+      },
+      "OUTER_OPEN_FRAME_THAT_TOP": {
+        "found": "2026-12-12 readers-bofm probe on 1 Ne 18:6 (seam_sim.py:9219-9220, observed)",
+        "verses": "1 Ne 18:6: in outer_open, a seam that falls between the frame-introducing 'that' (in the left part) and its head in the right part makes the left part's top 'that' (mark), which 'predicates nothing', so the seam is shut. The parse is the standard extraposed-frame analysis ('it came to pass [that clause]'), so the misreading is in the rule, not the parse.",
+        "status": "Open. Corpus-wide count of verses with the same refusal pending from readers-bofm (engine log, calibrated in-script). Effect: a long frame-introduced clause stays one long line because no outer-bound split can pass.",
+        "exit": "class fix in outer_open: a part whose only unattached top is the frame's 'that' mark counts as predicating through the frame (read by structure, not word); planted must-find/must-not; two-lens gate and moved-line list before anything moves."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
