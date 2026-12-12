@@ -4,20 +4,6 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 
 ## Open
 
-### m170 — Who judges the blind slice of the C5/C6a run (m169 (a) is a go; the protocol is written)
-
-**Ask:** the protocol is in `2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md`: about 100 blind A/B items for C6a (62 for C5, reported not powered) plus 40 control items per class. Will you judge it, or name someone who will? Judging is applying the grammars' written tests, about 280 items in total, with ties and unsure allowed.
-
-**Options:** (a) you judge; (b) someone you name judges; (c) judge only C6a (about 140 items) and leave C5 at its descriptive counts.
-
-**Recommendation:** (c) first. C6a is the class with enough both-differ items to reach the bar; C5's 62 cannot be powered.
-
-**Why:** without a human judge nothing moves above silver.
-
-**Cons:** (a) and (b) cost hours; (c) leaves C5 unjudged.
-
-**Evidence:** the protocol note above; readers-bofm's audit counts (same note).
-
 ### m166 — How to read the single-remnant exception in framework 2.1 (three 3 Ne 19 verses wait on it)
 
 **Ask:** the framework's single-remnant exception lets a remnant stand when "it and its parallel member each carry a clause or full complement of their own", glossed as "two parallel heavy members" (Mosiah 18:2). The two lenses on the 334-fold release read it literally and passed 3 Ne 19:23, 19:28 and 19:29; under the stricter "two heavy members" reading all three would be stranded fragments. Which reading governs?
