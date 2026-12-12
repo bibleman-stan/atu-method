@@ -1,6 +1,6 @@
 # Relative 'that' in four more grammars (delegated read, partly re-checked) — 2026-12-12
 
-**Status: raw/ text-layer scan folded in below; 39 image-only PDFs unsearched.** Stan (via the wiki session): "method failed to go broadly enough in the raw". The wiki is scanning all 304 PDFs in raw/ for the stems and will send per-file hits. Until that list is in, this file and [[2-evidence/relative-that-status-2026-12-12.md|relative-that-status-2026-12-12.md]] are not complete; no tagger convention or parse change until Stan rules w300 (wiki lane).
+**Status: raw/ text-layer scan folded in below; 39 image-only PDFs unsearched.** Stan (via the wiki session): "method failed to go broadly enough in the raw". The wiki then scanned all 304 PDFs in raw/ (section at the end). [[2-evidence/relative-that-status-2026-12-12.md|relative-that-status-2026-12-12.md]] is still the two-book note and should be read with this one; no tagger convention or parse change until Stan rules w300 (wiki lane).
 
 **Scope searched (so the wiki can check it):** four PDFs in `atu-nlp-wiki/raw/`, text layer via `pdftotext -layout`: Biber-1999 (LGSWE), Halliday-2014 (IFG4), Abbott-1884, Gorlach-1991. Stems: `relativ`, `that.*relative`, "the time/day/way/reason/place/year that", `relative adverb`, `conjunctional affix`, "in which / at which / for which". NOT searched: the other ~300 PDFs, including Halliday-1967/1976, Jespersen, Visser, Denison, Rissanen (the delegated agent's `find_reference.py` run showed none of the last four).
 
