@@ -142,3 +142,4 @@ The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on bib
 - [Only ambiguous to Stan](feedback_only_ambiguous_to_stan.md) — questions go to Stan only when rulings/theory truly leave them open; otherwise apply, log, tell the wiki
 - [Every claim resolves to a citation](feedback_every_claim_resolves_to_citation.md) — Stan / scholarship / LLM, typed per rule; UNCITED gets grounded, marked ours, or dropped
 - [feedback_idle_means_put_decision_to_stan.md](feedback_idle_means_put_decision_to_stan.md) — Stan 2026-12-12: put UD/TF-gating decisions (w217, w290) or build-needed ones to Stan when idle; layout/process questions parked until UD/TF matures
+- [CLAUDE.md edits need a check-in](feedback_claude_md_changes_need_checkin.md) — tell Stan before any CLAUDE.md change, even a mechanical path rewrite
