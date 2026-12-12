@@ -1573,6 +1573,16 @@
         "found": "2026-12-11 readers-bofm candidate 2 audit (2 Ne 9:44 'know')",
         "verses": "2 Ne 9:44 (verb 'know'), left as published",
         "status": "Owed, no fix yet: the w282 (a) content-clause join is not enforced where an aside stands between the verb and its clause, so the clause can be cut from 'know' (validate_rule_17_complement_integrity went 18 to 19 under the broad near-edge move). Reach not measured."
+      },
+      "W212B_ALMA_62_28_HOLD": {
+        "found": "2026-12-12 readers-bofm w212b round 5 (atu-method over-merge lens: Alma 62:28 keeps its own line)",
+        "verses": "Alma 62:28 (named hold 'own-line: alma 62:28' in w212b-held.txt); must-find Alma 29:5; calibration must-not Enos 1:18",
+        "status": "Named per-verse hold, a fallback pin. Guard B (a placeholder-'it' passive with a recipient before the phrase has no theme) cannot tell Alma 62:28 (its 'it' resumes a clause in verse 27) from Alma 29:5 ('it' has no referent); the step reads one verse, and the nouns before 'it' do not separate them (Alma 29:5 has more candidates than 62:28). Exit: a wiki reading that says how to tell a referring 'it' from a placeholder 'it' from the parse; build it into guard B, then delete the hold line."
+      },
+      "W212B_GUARD_B_ENOS_1_18": {
+        "found": "2026-12-12 readers-bofm w212b round 5",
+        "verses": "Enos 1:18 ('it shall be done unto them according to their faith'; it = this thing)",
+        "status": "Note: Enos 1:18 reads 14 syllables joined, so it joins by length and guard B is never consulted. The pure guard-B test would fire on it (same structure as Alma 29:5 and 62:28); that matters only for a passive of this shape at 20 syllables or more. Revisit with the antecedent reading above."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
