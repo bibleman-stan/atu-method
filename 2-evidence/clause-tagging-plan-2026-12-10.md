@@ -54,3 +54,20 @@ atu-nlp-wiki's order (`admin/parse-priority-2026-12-10.md`) agrees with this pla
 Step 5 input: narrator, speaker and quoted-material tags by verse, atu-nlp-wiki `admin/speaker-tags-2026-12-10/verse-tags.tsv` (first version, unaudited). Load its basis column as its own feature, so queries can keep to the hand-listed verses.
 
 atu-nlp-wiki, same day: **do not swap in the stripped `default_accurate` parse.** A blind model adjudication of 200 disagreements favored production (one reader, no gold, unlike conditions; `admin/parse-sweep-2026-12-10/parser-blind/report.md`), and the trial parse would stop the *it came to pass* reading. A like-for-like test with corrections carried over comes before any swap.
+
+## Lever-2 reader trial, first run: results (2026-12-11)
+
+Fresh, line-blind readers, two per batch, scored against Stanza and the gold by readers-bofm's leak-aware scorer. Pass rule: fixed at least 3 x (broke + churn) on New Testament questions, reader agreement at least 85%, and fixed at least broke + churn on non-biblical text. Aggregates only; the run folder is private.
+
+| Class | NT fixed : (broke + churn) | Non-biblical | Agreement | Gate |
+|---|---|---|---|---|
+| C5 purpose vs complement | 154 : 17 | 67 : 16 | 97% | PASS (also without the three example-conflicted questions: identical) |
+| C6a relative kind | 41 : 10 | 16 : 4 | 98% | PASS |
+| C6b relative attachment | 21 : 19 | 9 : 14 | 98% | FAIL |
+| C7 -ing clause, describes vs circumstance | 16 : 22 | 31 : 9 | 94% | FAIL on NT |
+
+- C7's failure is one shape: post-noun -ing phrases where the gold says circumstance (readers chose "describes" 20 times against 8 fixes). The wiki reads this as the criterion being ambiguous for that structure (hypothesis; no grammar source checked yet). C7 stays query-only under w210.
+- C6b's fail: in 43 NT items the gold head noun was in none of the options. Retry only with a free-text head slot and a fixed example pool, against the same gate.
+- C6 scoring needed a harness waiver (`--cal-ignore W`): both readers missed the C6b whole-clause calibration item every time, which the default scorer refuses. Eight of 50 C6b calls are not counted. The C6b fail holds either way; a pass would have been waiver-sensitive.
+- Example-pool defect (AV and Tyndale both in the pool): 22 of 86 C5 and 17 of 100 C6 calibration items leaked their answers, and a few real questions had conflicting worked examples. The scorer drops leaked items; the builder must be fixed before any rerun.
+- Decision: w298 (wiki Pending-Decisions) asks Stan to approve a BoM run for C5 and C6a only. Until Stan rules, no tag from these trials enters the live parse.

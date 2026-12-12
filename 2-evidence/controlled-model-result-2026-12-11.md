@@ -1,6 +1,6 @@
 # Controlled model result against Skousen's lines (wiki lane), 2026-12-11
 
-**Source:** atu-nlp-wiki session, relayed to atu-method 2026-12-11; wiki file `provenance/controlled-model.md` (not re-read by atu-method; the figures below are the wiki's). **Status: evidence for Stan's decisions, not a rule change.** Outcome is Skousen's lines only, so it is not independent of his reading.
+**Source:** atu-nlp-wiki session, relayed to atu-method 2026-12-11; the wiki's controlled-model provenance note (a file in atu-nlp-wiki, not this repo) (not re-read by atu-method; the figures below are the wiki's). **Status: evidence for Stan's decisions, not a rule change.** Outcome is Skousen's lines only, so it is not independent of his reading.
 
 **Method as relayed:** chapter-clustered, held out by book, Holm correction over 15 classes.
 
