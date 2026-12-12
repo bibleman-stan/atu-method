@@ -1613,6 +1613,12 @@
         "verses": "m122's 17-word ceiling for a finite purpose clause",
         "status": "RULED, owed: framework FW-SIZE-FORMULAS (l.325, Stan w57 (d)): speech and performative frames and a lone 'behold' are not counted; engine W57D=0 counts them.",
         "exit": "readers-bofm: closed speech/performative verb list with corpus evidence, no-count implementation with in-script calibrations, reach run vs live v5, two lenses. Not bundled with w212b."
+      },
+      "FOLD354_FOUR_TOKENS_REPAIRED_SINCE": {
+        "found": "2026-12-12 readers-bofm gate check of the 338 fold (private folds354-2026-12-12/odd3-and-stan15.txt)",
+        "verses": "3 Ne 19:25 id 41 'white', 3 Ne 19:30 id 40 'white', 2 Ne 24:28 id 4 'that', Ether 13:2 id 70 'dwell': the cache value now matches neither the entry's old nor its new value (a later repair moved the token); the fold would overwrite that repair",
+        "status": "HELD OUT of the 338 fold (334 fold); the four stay at today's cache value until adjudicated. Not a ruling: the fold entries are auditor-confirmed, the later repairs are rules.",
+        "exit": "per-item adjudication: read the verse, both trees (fold value vs repaired value), and the repair that moved it; keep the one that is right; if the entry is right, fix the repair rule, not the token alone. Report to atu-method before any of the four changes."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
