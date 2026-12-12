@@ -141,3 +141,4 @@ The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on bib
 - [No hash in first paragraph](feedback_no_hash_in_first_paragraph.md) — the stop hook reads an all-digit commit hash as a bare count; name verses/records first, hashes later
 - [Only ambiguous to Stan](feedback_only_ambiguous_to_stan.md) — questions go to Stan only when rulings/theory truly leave them open; otherwise apply, log, tell the wiki
 - [Every claim resolves to a citation](feedback_every_claim_resolves_to_citation.md) — Stan / scholarship / LLM, typed per rule; UNCITED gets grounded, marked ours, or dropped
+- [UD/TF check-in every interaction](feedback_udtf_checkin_every_interaction.md) — Stan 2026-12-11: report UD/TF forward progress at every interaction, asked or not; atu-method owns plan and gates
