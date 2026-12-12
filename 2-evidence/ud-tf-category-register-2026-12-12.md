@@ -56,3 +56,7 @@ The wiki had not checked `wiki/seam.md` before drafting the register, and it alr
 - **Rows 2, 4, 5, 6, 10-12 stand.** The H9 four cells have no wiki match and may be ours.
 - **Storage:** if a seam's S-type is already a TF feature or derivable from one, rows 1 and 3 need no new storage. Check this at the TF rebuild (ask readers-bofm whether the S-type is derived or stored today).
 - **Wiki edits to seam.md** (position vocabulary, supplement umbrella): only if Stan agrees; no page changed.
+
+## Build answer on the S-type (readers-bofm, 2026-12-12)
+
+The S-type is **derived at run time** in `seam_sim.py` (score() reason text, e.g. "S-a rank 3", "S-f rank 1"; each candidate seam carries its type from the parse) and **not stored** in the edition; the v5 text holds no per-break data. Whether the TF export carries an S-type is unread (assumed not). **Decision (atu-method, delegated):** rows 1 and 3 need no new storage for the parse side (a query over UD plus the seam typology suffices); the S-type of each break is stored as one more field in the rule-ID sidecar (row 12), because that is where the run-time value is available. Sequenced with row 12, after the clean dataset.
