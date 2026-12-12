@@ -1,8 +1,22 @@
 # Pending Decisions — atu-method
 
-Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-log.md`](method-decision-log.md). How this file works: [`4-process/decisions-convention.md`](4-process/decisions-convention.md). (next: **m170**)
+Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-log.md`](method-decision-log.md). How this file works: [`4-process/decisions-convention.md`](4-process/decisions-convention.md). (next: **m171**)
 
 ## Open
+
+### m170 — Who judges the blind slice of the C5/C6a run (m169 (a) is a go; the protocol is written)
+
+**Ask:** the protocol is in `2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md`: about 100 blind A/B items for C6a (62 for C5, reported not powered) plus 40 control items per class. Will you judge it, or name someone who will? Judging is applying the grammars' written tests, about 280 items in total, with ties and unsure allowed.
+
+**Options:** (a) you judge; (b) someone you name judges; (c) judge only C6a (about 140 items) and leave C5 at its descriptive counts.
+
+**Recommendation:** (c) first. C6a is the class with enough both-differ items to reach the bar; C5's 62 cannot be powered.
+
+**Why:** without a human judge nothing moves above silver.
+
+**Cons:** (a) and (b) cost hours; (c) leaves C5 unjudged.
+
+**Evidence:** the protocol note above; readers-bofm's audit counts (same note).
 
 ### m166 — How to read the single-remnant exception in framework 2.1 (three 3 Ne 19 verses wait on it)
 
