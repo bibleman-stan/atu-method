@@ -17,17 +17,3 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 **Cons:** (a) may strand real clause-bearing remnants; (b) risks the over-merge red line on a contested reading.
 
 **Evidence:** readers-bofm private fold334-2026-12-12 folder (lens-overmerge.md, lens-atomicity.md, moved-combined.md); framework 2.1 text at the single-remnant bullet.
-
-### m167 — Re-baseline validate_rule_10_ud (21 to 22) from the 334 fold (built, will be blocked at the pre-commit gate)
-
-**Ask:** may readers-bofm re-baseline validate_rule_10_ud, whose one new site is 3 Ne 5:1 'doubt' becoming obj of 'words' under the fold? The rise comes from the parse change, not the layout.
-
-**Options:** (a) re-baseline; (b) none, the fold's data stays unshipped; (c) fix the parse first.
-
-**Recommendation:** (a), conditional on one read: readers-bofm reads 3 Ne 5:1 and both trees and says the fold's tree is the more correct one. If it is not, (c). Set-diff written (readers-bofm private rule10-setdiff-3ne5-1.md): one new STRONG site, 3 Ne 5:1 sentence 124, nothing cleared; readers-bofm read both trees and judges the fold tree more correct ("in the least" is an adverbial of 'doubt', 'words' its object, the relative hangs on 'soul'). No line in 3 Ne 5:1 moves in this release; whether the verse's break before "in the least the words" is right is a separate later layout read. The m164 and m165 precedent applies.
-
-**Why:** a build needs it: the 334 fold's data commit, blocked at the pre-commit gate; it gates the 334 fold, which gates the TF rebuild.
-
-**Cons:** a re-baseline hides the rise from the validator.
-
-**Evidence:** readers-bofm private fold334-2026-12-12 folder (violation-diff-combined.md).
