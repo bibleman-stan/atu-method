@@ -46,3 +46,13 @@
 - **Row 15 merged into row 11.** Token-level is the superset of sentence-level. One schema: token or sentence ID, field, before, after, date, batch, and a source-of-correction value with at least three kinds: **human (Stan)**, **agent**, **rule-based fix**. Only human-verified corrections count toward the gold treebank Stan plans (a solo annotator gives consistency, not inter-annotator agreement, and the gold says so wherever it is cited). The log must tell an agent fold from a human check. Plain files, importable by a later annotation tool.
 - **Row 12 (rule ID per break): yes, the TF export carries it.** Reasons: it joins each output line to the ruling that produced it (so "N verses change under w288 (c)" is a query); it lets a claim about a rule's reach be reproduced (see `ud-tf-as-harness-2026-12-12.md`); the order-of-operations rerun list becomes a diff of rule IDs between builds. Start as the optional sidecar (deciding rule ID, plus a flag when a pin or hold overrode it); competing candidate rules can wait. Sequenced after the clean dataset.
 - **Open:** the wiki asked Stan where category definitions live in the wiki (a concept page for the settled ones); the register will cite wiki names once answered.
+
+## Wiki correction (2026-12-12): read rows 1 and 3 against the S-types
+
+The wiki had not checked `wiki/seam.md` before drafting the register, and it already holds most of the "kind" layer: the seam typology **S-a to S-h**, each with a "detected from the parse (UD relation)" column: **S-a** clause-like (advcl, acl, xcomp); **S-b** member (conj); **S-c** non-integrated (appositions, parentheses, afterthoughts: nonrestrictive appos, vocative, interposed disjunct or conjunct); **S-d** fronted (obl, advcl, dislocated, discourse before the main verb); **S-e** regulatory; **S-f** resumption (the clause resuming after an aside); **S-g** retired; **S-h** adjunct phrase. **Use the S-type names as this register's vocabulary.**
+
+- **Row 1 (position):** fronted is S-d; a trailing adverbial clause is S-a; interposed is S-c plus S-f. Only the position words themselves are new (no wiki page uses FAC, TAC, FAP or TAP; "interposed" appears only in seam.md and one source page).
+- **Row 3 (supplement kind):** S-c is it. Only the umbrella name is new (Huddleston's "supplement", Ch. 15, for what Scheppers calls non-integrated).
+- **Rows 2, 4, 5, 6, 10-12 stand.** The H9 four cells have no wiki match and may be ours.
+- **Storage:** if a seam's S-type is already a TF feature or derivable from one, rows 1 and 3 need no new storage. Check this at the TF rebuild (ask readers-bofm whether the S-type is derived or stored today).
+- **Wiki edits to seam.md** (position vocabulary, supplement umbrella): only if Stan agrees; no page changed.
