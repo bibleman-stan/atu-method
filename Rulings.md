@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 406, amended 70, reversed 17, superseded 13, overtaken 7, retired 3, merged 2, obsolete 1, withdrawn 1; total 520.
+Counts: in force 407, amended 70, reversed 17, superseded 13, overtaken 7, retired 3, merged 2, obsolete 1, withdrawn 1; total 521.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -524,10 +524,11 @@ Counts: in force 406, amended 70, reversed 17, superseded 13, overtaken 7, retir
 | 511 | 2026-12-12 | **m164** (atu-method) | Ruled by Stan, option (a): "m164 - re-baselining approved" (typed in the readers-bofm session, 12:36Z; verified by atu-method in that session's JSONL). The three … | in force | applied |  |
 | 512 | 2026-12-12 | **m165** (atu-method) | Ruled by Stan, option (a): "Re-baseline approved" (typed in the readers-bofm session, 13:37Z; verified by atu-method in that session's JSONL). The three validator rises … | in force | applied |  |
 | 513 | 2026-12-12 | **m167** (atu-method) | Ruled by Stan, option (a): "m167 - a , rebaseline" (typed in the readers-bofm session, 18:25Z; verified by atu-method in that session's JSONL). validate_rule_10_ud is … | in force | applied |  |
-| 514 | 2026-12-12 | **w169** (atu-nlp-wiki) | Origin: Claude's question from Stan's Jacob 5:3 pin, closed as overtaken by w294 (b) (atu-nlp-wiki session ae6672c8, 2026-12-12). Closed: w294 (b) bars a break before an … | in force | - |  |
-| 515 | 2026-12-12 | **w175** (atu-nlp-wiki) | Ruled (a): no change. A renaming after or / or, in other words stays under w143 and w219; 1 Ne 10:4 and 10:5 stay as published. Claude's limits: the comma-before-or cue … | in force | - |  |
-| 516 | 2026-12-12 | **w241** (atu-nlp-wiki) | Ruled: Alma 47:2 (they would not, / or the more part of them would not, / obey) is read as an anacoluthon, a clause begun, abandoned and restarted, and w128 applies: the … | in force | - |  |
-| 517 | 2026-12-12 | **w288** (atu-nlp-wiki) | Ruled (c): w225 is replaced by a one-edge layout. No break before an adverbial clause that stands between a subject and its verb (m105 and w294 (b) stand). A break after … | in force | applied |  |
-| 518 | 2026-12-12 | **w294** (atu-nlp-wiki) | Ruled (b): w254 reaches an interposed piece only where its edges leave the awaited item with a complete line. Where the line before the piece would end on an auxiliary … | in force | - |  |
-| 519 | 2026-12-12 | **w298** (atu-nlp-wiki) | Ruled (a): the Book of Mormon run goes ahead for C5 (purpose vs complement) and C6a (relative-clause kind). C6b (attachment) and C7 (-ing clause) stay provisional and … | in force | applied |  |
-| 520 | 2026-12-12 | **w299** (atu-nlp-wiki) | Ruled (a): a lest clause that says what is feared is a required content clause: it stays with its fear word, with no break before lest, at any length below the outer … | in force | - |  |
+| 514 | 2026-12-12 | **m168** (atu-method) | Ruled by Stan, option (b): "m168b then yes 169c" (typed in the atu-method session, 2026-12-12). C5/C6a Book of Mormon run: public-domain Book of Mormon text (punctuation … | in force | applied |  |
+| 515 | 2026-12-12 | **w169** (atu-nlp-wiki) | Origin: Claude's question from Stan's Jacob 5:3 pin, closed as overtaken by w294 (b) (atu-nlp-wiki session ae6672c8, 2026-12-12). Closed: w294 (b) bars a break before an … | in force | - |  |
+| 516 | 2026-12-12 | **w175** (atu-nlp-wiki) | Ruled (a): no change. A renaming after or / or, in other words stays under w143 and w219; 1 Ne 10:4 and 10:5 stay as published. Claude's limits: the comma-before-or cue … | in force | - |  |
+| 517 | 2026-12-12 | **w241** (atu-nlp-wiki) | Ruled: Alma 47:2 (they would not, / or the more part of them would not, / obey) is read as an anacoluthon, a clause begun, abandoned and restarted, and w128 applies: the … | in force | - |  |
+| 518 | 2026-12-12 | **w288** (atu-nlp-wiki) | Ruled (c): w225 is replaced by a one-edge layout. No break before an adverbial clause that stands between a subject and its verb (m105 and w294 (b) stand). A break after … | in force | applied |  |
+| 519 | 2026-12-12 | **w294** (atu-nlp-wiki) | Ruled (b): w254 reaches an interposed piece only where its edges leave the awaited item with a complete line. Where the line before the piece would end on an auxiliary … | in force | - |  |
+| 520 | 2026-12-12 | **w298** (atu-nlp-wiki) | Ruled (a): the Book of Mormon run goes ahead for C5 (purpose vs complement) and C6a (relative-clause kind). C6b (attachment) and C7 (-ing clause) stay provisional and … | in force | applied |  |
+| 521 | 2026-12-12 | **w299** (atu-nlp-wiki) | Ruled (a): a lest clause that says what is feared is a required content clause: it stays with its fear word, with no break before lest, at any length below the outer … | in force | - |  |
