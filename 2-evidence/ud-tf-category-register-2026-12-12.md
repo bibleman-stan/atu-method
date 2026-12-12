@@ -74,7 +74,7 @@ atu-method reading, by layer (numbers are the wiki's):
 | 18 | Required-phrase tag (L2) | silver, trial first | private | clean dataset | the tag w209 and w220 wait on; the C5/C6/C7 pattern, trial before any citation |
 | 19 | Relative-word and clause tagging (L3) | silver, trial first | private | clean dataset | same layer as the relative-word prep (animacy from feats, row 16); not a new row beyond this pointer |
 | 20 | KJV-parallel edges (L4) | derived | public | TF rebuild | an edge feature; carries layer 21 |
-| 21 | Runge discourse labels on parallel passages (L5) | hand, licensed | private | Stan's call on raw/ | label names and counts only in any public repo; Stan decides whether the Logos export enters raw/ |
+| 21 | Lexham propositional-outline labels (Keaton 2014) plus Runge frame markers (TP, TM, CE, SP, CP, RR, LD, T; Runge 2010 ch.10) on parallel passages (L5) | hand, licensed | private | Stan's call on raw/ | label names and counts only in any public repo; Stan decides whether the Logos export enters raw/; correction from the wiki 2026-12-12: the clause labels (Cause, Result, Command, Beatitude, Accompaniment and about 90 more) match the Lexham Propositional Outlines Glossary, not Runge; the attribution rests on the names matching, since the export cites no source |
 | 22 | Oral reading pauses (L6) | witness | private until aligned | TF rebuild | LibriVox gaps where aligned |
 | 23 | Speaker and quotation structure (L7) | silver, trial first | private | clean dataset | overlaps the design's speaker tags; w287 consumes it |
 | 24 | Discourse-relation labels, RST-style (L8) | silver, trial first | private | layers 17-21 first | build only if the relation label adds something beyond UD |
