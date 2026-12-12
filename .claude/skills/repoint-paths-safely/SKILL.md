@@ -52,7 +52,7 @@ the record say something it never said. A pointer in an archive is *supposed* to
 name the world as it was. (On 2026-08-07 the first pass rewrote 11 such files and
 they had to be reverted.)
 
-Skip `.obsidian/` (volatile), `books/` and `audio/` (build output), `.git/`.
+Skip `.claude/worktrees/` (live checkouts of other branches; a repoint there overwrote three copies in readers-bofm on 2026-12-12 and had to be reversed), `.obsidian/` (volatile), `books/` and `audio/` (build output), `.git/`.
 
 Write the repointer to a **file** and run it — never a heredoc. Regex plus
 heredoc quoting is the recurring mangling failure; see the `safe-scripting` skill.
