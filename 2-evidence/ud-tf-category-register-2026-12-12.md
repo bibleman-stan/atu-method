@@ -61,3 +61,23 @@ The wiki had not checked the atu-nlp-wiki seam page (seam.md in its wiki folder)
 ## Build answer on the S-type (readers-bofm, 2026-12-12)
 
 The S-type is **derived at run time** in `seam_sim.py` (score() reason text, e.g. "S-a rank 3", "S-f rank 1"; each candidate seam carries its type from the parse) and **not stored** in the edition; the v5 text holds no per-break data. Whether the TF export carries an S-type is unread (assumed not). **Decision (atu-method, delegated):** rows 1 and 3 need no new storage for the parse side (a query over UD plus the seam typology suffices); the S-type of each break is stored as one more field in the rule-ID sidecar (row 12), because that is where the run-time value is available. Sequenced with row 12, after the clean dataset.
+
+## Layer draft from the wiki (2026-12-12; a design for atu-method to adopt, change or reject; not a ruling)
+
+Source: the wiki's draft layer list (`admin/tf-layers-draft.md` in atu-nlp-wiki, read in full this turn). Admission test proposed there, adopted here as the working rule for new rows, **proposed, not ruled**: a layer names the hypothesis or ruling that consumes it; carries a provenance class (hand, witness, silver); a silver layer passes a scored trial against hand labels before anything cites it; carries a license class; has one registered name here.
+
+atu-method reading, by layer (numbers are the wiki's):
+
+| # | Layer | Class | Module | Waits on | atu-method note |
+|---|---|---|---|---|---|
+| 17 | Line breaks by witness (L1) | witness | private | TF rebuild | Skousen, Parry and Earliest Text lines are local-only: yes/no and counts in anything public, never wording (w280). A feature per witness. Stan's pre-w254 hand lines only as a flagged test case (w257, w262) |
+| 18 | Required-phrase tag (L2) | silver, trial first | private | clean dataset | the tag w209 and w220 wait on; the C5/C6/C7 pattern, trial before any citation |
+| 19 | Relative-word and clause tagging (L3) | silver, trial first | private | clean dataset | same layer as the relative-word prep (animacy from feats, row 16); not a new row beyond this pointer |
+| 20 | KJV-parallel edges (L4) | derived | public | TF rebuild | an edge feature; carries layer 21 |
+| 21 | Runge discourse labels on parallel passages (L5) | hand, licensed | private | Stan's call on raw/ | label names and counts only in any public repo; Stan decides whether the Logos export enters raw/ |
+| 22 | Oral reading pauses (L6) | witness | private until aligned | TF rebuild | LibriVox gaps where aligned |
+| 23 | Speaker and quotation structure (L7) | silver, trial first | private | clean dataset | overlaps the design's speaker tags; w287 consumes it |
+| 24 | Discourse-relation labels, RST-style (L8) | silver, trial first | private | layers 17-21 first | build only if the relation label adds something beyond UD |
+| 25 | Section type (L9) | derived | public | TF rebuild | **covariate for tests only, never a criterion or a label for rules (m47: genre is never an ATU criterion)**; the feature's docstring must say so |
+
+Order of operations (Stan): clean dataset first. Layers 17, 20, 21 and 25 need no parse and can be designed now, but nothing is built before the TF rebuild's ordering gate clears.
