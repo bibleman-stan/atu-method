@@ -35,3 +35,21 @@ Stan approved w303 in the wiki session on 2026-12-13 ("w303 - approved"; verifie
 ## Order
 
 (a) and (c) now, after the TF 1.1 engine-edit commit. (b) before the first section closes. (d) after the parse cleanup and TF rebuild. Stan's marking runs meanwhile on the published lines.
+
+## Design audit, 2026-12-13: both lenses NOT APPROVED for (a); (b) and (c) need conditions
+
+readers-bofm's build design (private review folder) went to two parallel lenses. Probes and receipts are in the agents' reports; atu-method checked the load-bearing ones against readers-bofm 5c3222c: split_line returns before scoring when `p == 0` or `depth > 12` (seam_sim l.10231-10232); no script reads a `NO_PINS` / `--no-pins` switch (0 hits in `5-machinery/scripts`); publish_edition refuses when seam_sim's calibrations fail (l.432-434).
+
+**What fails in (a), the trace.** Measured on 1 Nephi + Jacob, with a wrapper whose layouts match a seeded engine run on all 1,642 verse-bands:
+- Settling each gap to the record at its final line's span mislabels 2,604 of 8,030 candidate gaps: 1,734 were never scored (the early return above) and 870 only at a wider span. These are the gaps the page would call a "new class".
+- Only 1,121 of 4,064 final breaks carry a key. 2,936 are input breaks the engine never decides (each input line is laid out on its own); 7 come from m107_split after split_line; overrides.json enters at the generator, outside the trace.
+- Alternative and counterfactual layouts write records after the real one: FRAME_JOIN off/on, R7INF twice, M119 hold re-runs, the W17X settle, and main()'s later review simulate() calls. 207 gaps hold conflicting records; 1 Ne 8:25 is laid out by the run whose records are overwritten.
+- So the "shares the TF 1.1 hook" line above is too small. The trace needs a record at every split_line exit (including "span needs no split"), records tagged by layout branch with only the returned branch kept, input-pass and input-guard verdicts recorded, and generator breaks labelled as such.
+
+**"Raw engine" is not raw.** Pins and holds live in many places, not one switch: final-pins.json read by six post-engine steps, final pins plus stan-overrides by three more, step hold lists (234 entries), and engine literals (STAN_OV for 8 verses, DASH_HELD 9, PAIR_HELD 3, M119_HELD 18). The scored run needs one shared off-switch read by every step, not edits scattered over nine files. Per the wiki's answer, verse-named exemptions are off in the scored run except where a ruling names the verse as a class anchor (m159), and a second, diagnostic score is reported with holds on ({FW-GOLD}).
+
+**Gold must not reach calibration.** seam_sim's v5 calibrations (11 sites) exempt only pinned or ruled-step verses (`_hand_set`, l.20984). Once gold is in v5, a gold verse the engine does not reproduce fails seam_sim and blocks every publish, and gold becomes an engine gate input, test sections included. 84 scripts read v5. Fix: freeze those calibrations to a pre-gold copy (the calib_freeze_published precedent) and exclude gold verses; the ruled-cases check needs a stated order against gold.
+
+**Conditions for (b) and (c).** The wall validator scans the repo root and the validators folder too, catches v5 readers on the calibration side, and carries its own must-find / must-not. Test-section exports live in their own subfolder that agents skip; no reveal and no tier-1 feedback in a test chapter until the whole chapter is committed; the commit must predate the chapter's opening (wiki). gold.json is append-only with reasons; the loader refuses unknown split labels. Gaps map on publish_edition's word tokens, since a dash break sits inside a whitespace token. Holds retire by a skip, not by deleting entries. The κ calibration bar is set from its standard error.
+
+**Next.** readers-bofm revises (a) and re-submits; (b) and (c) are re-audited with the conditions in. Nothing is built before that. w304 (score at close, then publish) waits for Stan.
