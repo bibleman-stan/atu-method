@@ -16,7 +16,7 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 
 **Cons:** (a) one judge; (c) costs Stan or a second person hours.
 
-**Evidence:** the result section of `2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md`.
+**Evidence:** the result section of `2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md`. Wiki position (not a ruling, 2026-12-12): one judge is the design w113 and w210 allow and the verdict stands as written; carry the limits (card wording from the readers' definitions, selected pool, same family, small cells descriptive) into every citation; items go to Stan as candidate corrections one class at a time, the slice licenses asking and not bulk application, and any conflict with a21, a32 or w298 goes to Stan as a conflict (w286).
 
 ### m166 — How to read the single-remnant exception in framework 2.1 (three 3 Ne 19 verses wait on it)
 
