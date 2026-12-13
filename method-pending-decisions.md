@@ -16,4 +16,4 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 
 **Cons:** (a) leaves the evidence documents' claims public until the list comes back; any history exposure remains until you decide on a rewrite.
 
-**Evidence:** readers-bofm report of 2026-12-12 (counts only); m180 in the decision log.
+**Evidence:** readers-bofm report of 2026-12-12 (counts only); m180 in the decision log. **Follow-up counts (readers-bofm, 2026-12-12, nothing edited):** the three evidence documents carry the clause 34 times, but only 3 verse keys sit beside it (2 in one document, 1 in another; the third document's 31 are per-rule rate rows with no verse key), so the exposure there is small. `v0-skousen-restorations.json` holds 10 word-level restoration readings (fields: reference, operation, anchor, inserted words, source, clausal warrant), not break positions; whether its inserted words come from Skousen's text is not yet established, and your w280 rule forbids Skousen's wording in the public base, so readers-bofm is asked to say, counts only, how many entries cite which kind of source (manuscript or edition versus Skousen) before you decide on that file.
