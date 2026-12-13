@@ -18,20 +18,6 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 
 **Wiki read (not a ruling, 2026-12-12):** agrees with (a); FW-BAR-LINEEND bars by word class, so labelling A free relative moves no line end through it; w298 keeps silver in a correction log but a live relabel needs your ruling; a32 does not touch A or B directly (the 2 'that' items stay listed as untested); the break engine does read ccomp versus acl:relcl (branches keyed on it in bofm_generate.py, grep only), so B is not a harmless live relabel and the count of verses whose lines move under B is owed; complement-wh does not wait on w300, the relative-that class does. **Evidence:** readers-bofm private complement-wh class brief; result section of `2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md`.
 
-### m174 — May the existence of pins and holds be public in TF 1.1 (register row 14)
-
-**Ask:** TF 1.1 labels each break between two atu nodes. Pins (408), Stan overrides (8) and holds (1,798 plus 63 flag holds) are curated, and a per-break `override` or `hold` label shows which verses carry one, even without reasons. The audit found the earlier plan to collapse them into one public `override` does not hide where they are. May the existence (position) of curated breaks be public?
-
-**Options:** (a) no: public values are `engine`, `input`, `derived` only; curated breaks are reported as `input`, with a private table; (b) yes, by mechanism only (`curated`, never a reason or witness), with a minimum-count rule; (c) yes, with the finer classes.
-
-**Recommendation:** (a) for 1.1. It costs nothing the first consumers need and keeps row 14 private; (b) can be reopened in 1.2 with the row-14 table.
-
-**Why:** pin and hold reasons carry Skousen-derived wording in a few entries; positions alone are not those words, but verse identity is what row 14 keeps private.
-
-**Cons:** (a) loses a curated-versus-engine rate in public; (b)/(c) expose which verses were hand-set.
-
-**Evidence:** `2-evidence/tf-1-1-design-v2-audit-2026-12-12.md`; register row 14.
-
 ### m166 — How to read the single-remnant exception in framework 2.1 (three 3 Ne 19 verses wait on it)
 
 **Ask:** the framework's single-remnant exception lets a remnant stand when "it and its parallel member each carry a clause or full complement of their own", glossed as "two parallel heavy members" (Mosiah 18:2). The two lenses on the 334-fold release read it literally and passed 3 Ne 19:23, 19:28 and 19:29; under the stricter "two heavy members" reading all three would be stranded fragments. Which reading governs?

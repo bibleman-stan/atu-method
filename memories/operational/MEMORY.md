@@ -144,3 +144,4 @@ The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on bib
 - [feedback_idle_means_put_decision_to_stan.md](feedback_idle_means_put_decision_to_stan.md) — Stan 2026-12-12: put UD/TF-gating decisions (w217, w290) or build-needed ones to Stan when idle; layout/process questions parked until UD/TF matures
 - [CLAUDE.md edits need a check-in](feedback_claude_md_changes_need_checkin.md) — tell Stan before any CLAUDE.md change, even a mechanical path rewrite
 - [Inventory raw/ before naming sources](feedback_inventory_raw_before_naming_sources.md) — list what raw/ holds on a topic before commissioning a grammar read; do not reuse the last pair
+- [Public product over public TF](feedback_public_product_over_public_tf.md) — Stan 2026-12-12: public TF/UD access is low priority; the bomreader product getting better is the point
