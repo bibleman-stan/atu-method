@@ -117,7 +117,7 @@ That gives three kinds of setting, and today the code does not tell them apart:
 - **A switch belongs to a thesis claim, not to a rule.** There are seven, TC1–TC7: openings, trailing clauses, complements that predicate, phrases past about 10 words, sub-clausal members and verb pairs, relatives, and cues. Each flips every rule listed under it. Stan's example, whether a finite adverbial clause takes its own line, is under TC1.
 - Chafe's bands are F. The 25-word bound is S, because it is a proxy. The subject bars are F, and w308 decides whether they may stay bars.
 
-**The collision to avoid:** m185 (3) retires switches. Applied to a theory switch, it would delete the one place where the theory stays open. **m187** (pending) asks Stan to separate the two before switch retirement runs.
+**The collision to avoid:** m185 (3) retires switches. Applied to a theory switch, it would delete the one place where the theory stays open. **m187 (a), ruled by Stan 2026-12-13,** keeps the three kinds apart. There is one theory switch per thesis claim. No flag that carries a T rule is retired.
 
 ```mermaid
 flowchart LR

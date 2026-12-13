@@ -226,7 +226,12 @@
     },
     "m153": {
       "status": "done",
-      "tracker": "ledger class PIN_SWEEP_20261207", "evidence": "readers-bofm 83864f6 (sw v481): v5 diff exactly 1 Ne 10:5 in Stan's three lines; live 1 Nephi matches the repo build (atu-method 2026-12-10)."
+      "tracker": "ledger class PIN_SWEEP_20261207",
+      "evidence": "readers-bofm 83864f6 (sw v481): v5 diff exactly 1 Ne 10:5 in Stan's three lines; live 1 Nephi matches the repo build (atu-method 2026-12-10)."
+    },
+    "m187": {
+      "status": "owed",
+      "tracker": "readers-bofm: theory-switch list in edition-flags.json, one entry per TC1-TC7, existing T-rule flags folded in (no T flag retired meanwhile; mapping of the 8 shipped flags checked 2026-12-13); atu-method: kind labels in framework.md from the wiki's kind list, then check the fold; Stan confirms the switch list under w309"
     }
   }
 }
