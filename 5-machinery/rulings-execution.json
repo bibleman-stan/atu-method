@@ -231,7 +231,7 @@
     },
     "m187": {
       "status": "owed",
-      "tracker": "design v2 passed atu-method's 7.3 gate 2026-12-13 (readers-bofm 4229f01, after both lenses NOT APPROVED v1 acc201f); kind list pinned at atu-nlp-wiki c6b1fe4. Owed, in order: per-claim site inventory + script-only tagging (identity vs dfa39e8), mechanism code (built-code gate), each claim's alternate branches through both lenses; TC5 (a)/(b) wait on w310/w305; Stan confirms the switch list under w309"
+      "tracker": "design v2 passed atu-method's 7.3 gate 2026-12-13 (readers-bofm 4229f01, after both lenses NOT APPROVED v1 acc201f); kind list pinned at atu-nlp-wiki c6b1fe4. TC1 tagging done (readers-bofm b3aaf72, comment-only: AST identical in all 5 files, checked by atu-method 2026-12-13); tc_current's universe is the kind list's T rows at the pinned hash, not framework tags (FW-W98-JOIN, FW-W176, FW-W215, FW-W293 are kind-list IDs with no framework tag). Owed, in order: site inventory + tagging for TC2-TC7, mechanism code (built-code gate), each claim's alternate branches through both lenses; TC5 (a)/(b) wait on w310/w305; Stan confirms the switch list under w309"
     }
   }
 }
