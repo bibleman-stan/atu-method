@@ -21,9 +21,14 @@ Stan approved w303 in the wiki session on 2026-12-13 ("w303 - approved"; verifie
 
 **(e) Witness panel after commit.** The page stays local. Witness text with restricted terms never goes to a public repo, a published artifact or the page's public data. The 1830 witness comes from a public-domain scan, never the Joseph Smith Papers transcription.
 
+## Pre-fill and calibration rules (wiki, 2026-12-13)
+
+- **Dev sections pre-fill with the raw engine**, unheld and unpinned, not the published text. The approved design measures the engine by fixes per verse; published pre-fill would measure the published layout, pins included (against w292's aim), and anchor Stan toward pre-w254 hand breaks (w257, w262: test cases, not evidence). The published lines go into the post-commit witness panel. The cost is real until the frame-guard and w264 work lands (1 Ne 18:6 pre-fills as one line of about 66 words). If Stan prefers speed over measurement meanwhile, that is his ruling. The current prototype's published pre-fill is practice only.
+- **Test sections stay out of all calibration and tuning**, the hotspot detector (m186) and the anchor registry (m185) included, or the held-out score is contaminated. Only closed dev sections calibrate anything.
+
 ## Ties to work already in flight
 
-- **Hotspot detector (m186).** Closed dev sections are the ground truth the detector's precision is measured on; the detector's hits are candidates for the order in which sections are opened.
+- **Hotspot detector (m186).** Closed *dev* sections are the ground truth the detector's precision is measured on (never test sections); the detector's hits are candidates for the order in which sections are opened.
 - **Anchor registry (m185).** A disagreement class that turns into a rule fix gets its gold verses as must-find and must-not anchors.
 - **TF 1.1.** The trace in (a) and the TF break key come from the same engine hook.
 
