@@ -1,5 +1,7 @@
 # Architecture — Four Planes
 
+> **2026-12-13:** how the components relate (theory, hypothesis, rulings, rules as written and as coded, settings, publication, consistency harness, witnesses, operators) is now in **[component-map.md](component-map.md)**, with diagrams. This page still lists the files in each plane, but it predates the m51 lanes and has no theory, ruling, witness or consistency-check component.
+
 The ATU apparatus separates concerns into four planes, not stacked layers. Each plane is internally coherent (all data, all spec, all tooling, or all delivery); planes interact through defined interfaces.
 
 This document is normative for any project consuming `atu-method`. Drift from this architecture indicates either a documentation gap or a design error.
