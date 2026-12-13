@@ -231,7 +231,7 @@
     },
     "m187": {
       "status": "owed",
-      "tracker": "readers-bofm: theory-switch list in edition-flags.json, one entry per TC1-TC7, existing T-rule flags folded in (no T flag retired meanwhile; mapping of the 8 shipped flags checked 2026-12-13); atu-method: kind labels in framework.md from the wiki's kind list, then check the fold; Stan confirms the switch list under w309"
+      "tracker": "design v2 passed atu-method's 7.3 gate 2026-12-13 (readers-bofm 4229f01, after both lenses NOT APPROVED v1 acc201f); kind list pinned at atu-nlp-wiki c6b1fe4. Owed, in order: per-claim site inventory + script-only tagging (identity vs dfa39e8), mechanism code (built-code gate), each claim's alternate branches through both lenses; TC5 (a)/(b) wait on w310/w305; Stan confirms the switch list under w309"
     }
   }
 }
