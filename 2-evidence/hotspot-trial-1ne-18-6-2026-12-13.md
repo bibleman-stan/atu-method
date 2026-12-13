@@ -48,6 +48,19 @@ Cause, by bin:
 
 Not proposed: a pin. The fix is the class build, measured and audited, then the holds lift.
 
+## Signal list after the wiki's check (2026-12-13, m186 approved by Stan)
+
+This is the wiki's analysis, from sources read on its pages, not a ruling.
+- **Dropped: SWING.** Breen-2011 pp.1554-1555 found balance models explained none of the segmentation effects, so unevenness is not evidence of a wrong break.
+- **Regrounded: CROSS becomes BAR-ARC.** It counts only severed arcs the canon bars or awaits: a verb from its required object or complement (FW-BAR-COMP, w218), det, case, aux, and a subject alone (m105), grounded on w254. Breaks between clauses (conj, advcl, parataxis) no longer count.
+- **Kept:** LONG, SHORT, OPEN_END, CHANGE.
+- **Added:**
+  - **WITNESS:** the external witnesses agree at a gap against the engine. It is a detector only, never a weight (w291 (b), FW-PUNCT). Its output stays in the private reviews folder as counts or yes/no flags; no witness wording and no verse list leave it.
+  - **PARSE-FLIP:** the punctuated and stripped parses disagree at a seam's deciding relation. This waits for the stripped parse.
+  - **CHANGE by WindowDiff** (Pevzner-2002), so a break moved by one word is a small change.
+  - **Optional:** a joined seam with large constituents on both sides (Breen-2011's recovery model), as a grounded "missed break" signal.
+- **Ranking:** the p95 cut is a fixed-in-advance "unusual" mark, never "wrong". Hits are ranked by combined score, and precision at k is reported on Stan's read and on closed gold-study dev sections, never test sections.
+
 ## What the trial says about the detector design
 
 - Detection plus diagnosis needs four inputs: TF (text, parse, lines), the current engine's raw output (what the rules would give unheld), the hold, pin and review lists (why the published line differs), and the canon (which ruling a shape violates). TF alone shows the symptom; the cause needs the other three.
