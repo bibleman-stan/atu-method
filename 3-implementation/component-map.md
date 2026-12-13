@@ -30,6 +30,13 @@ Diagrams are Mermaid. They render in Obsidian and on GitHub.
 | C12 | **Delivery** | The published edition and the site | readers-bofm | `v5-published/`, bomreader.com | — |
 | C13 | **Operators** | The sessions that read, relay, build and audit | each repo's session | session JSONLs; peer messages | a "rule problem" that is really a relay error |
 
+**Who runs what for BoFM (m189, 2026-12-13):**
+- readers-bofm makes every change to its repo and the site.
+- atu-method runs the read-only measurements (reach reports, gauges, sweeps, TF 1.1's leak and reader gates, and C15, which it now builds) and lever 2's trials, from an export of a named readers-bofm commit.
+- Procedure: `3-implementation/measurement-lane.md`.
+
+A measurement's report names both repos' commits. That way a fault in a measurement (C13) can't pass for a fault in the rules as coded (C8).
+
 C14 and the witness limits below were added on 2026-12-13 from the wiki's review of this page. The wiki's own theory-side map is `atu-nlp-wiki/admin/component-map.md`, linked from its Start-Here.
 
 **What each witness can show** (the wiki's reading):

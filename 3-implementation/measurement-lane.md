@@ -1,0 +1,89 @@
+# The measurement lane: who runs what for BoFM
+
+**Ruling:** m189 (a), Stan 2026-12-13: *"let's adopt your suggestions and try to eliminate bottlenecks; make sure everything is well-documented"*. The decision-log row has the full text.
+**Why:** readers-bofm's queue was the long pole. Much of it changed nothing in its repo or on the site; it ran committed code and reported counts. Lever 2 and the "such as:" parse class sat queued all day behind it.
+
+## Who does what
+
+| Kind of work | Who | Examples |
+|---|---|---|
+| **Changes** | readers-bofm | code and data edits; identity chains; ship gates; re-baselines; deploy. Stan's OK is typed in readers-bofm's own session. |
+| **Read-only measurement on committed code** | atu-method | reach reports; gauge packs (FW-GAUGE); sweeps; determinism runs; TF 1.1's leak and reader gates; m186's hotspot detector, which atu-method now builds and runs read-only (amends m186's "readers-bofm: build") |
+| **Proposals that end as a data patch** | atu-method proposes, readers-bofm applies | lever 2's parse adjudications. atu-method runs the trial and scoring and hands over a corrections file. readers-bofm applies it through `validate.py` and its own gates. |
+| **Theory, grounding, how success is measured** | atu-nlp-wiki | unchanged (m51) |
+| **Design gates and two-lens audits** | atu-method, with independent subagents for the lenses | unchanged |
+
+Nothing is written to readers-bofm's repo except by readers-bofm. That is the m51 lane, and m189 leaves it standing.
+
+## The procedure
+
+1. **readers-bofm commits what is to be measured.** A measurement switch is committed default-off, so the edition is unchanged. readers-bofm names the commit. A patch that exists only in a scratch worktree cannot be measured elsewhere.
+2. **atu-method exports that commit.**
+
+   ```
+   py -3 -I 5-machinery/scripts/bofm_measure_export.py export --repo <readers-bofm> --commit <sha> --root <BOFM_MEASURE_ROOT>
+   ```
+
+   - The tool checks itself on a throwaway repo before it runs, and refuses if that check fails.
+   - It writes `git archive` of the commit to `<root>/<sha12>/`.
+   - Inputs that git ignores are **linked**, never copied: a directory junction, or a hard link for a file. They are hashed into `MEASURE-MANIFEST.json`. The default list is in the script: lever 2's `data/parses/audit/`, `6-stan-edits/`, Parry, `v1-clauses`, the Skousen break files, the v0 text, `parry_index.json`, `parallel_index.json` and `lds-scriptures.txt`.
+   - It refuses to link a tracked path, a root inside the repo, or a root inside a synced folder (Dropbox, OneDrive and the like). A sync client could upload what the links point to, and Skousen's line data stays local.
+   - Every link is checked before anything is written, so a refusal leaves nothing behind.
+   - The manifest records the atu-method commit, and whether atu-method had uncommitted changes, because the engine imports atu-method's shared code.
+3. **Run from the export, with readers-bofm's interpreter.**
+   - Use `<readers-bofm>/.venv/Scripts/python.exe`, with `PYTHONPATH=<atu-method>`.
+   - Engine runs use `-B -s -P` with `PYTHONHASHSEED=0`. `-I` would ignore the seed; see `2-evidence/tf-1-1-engine-edit-gate-2026-12-13.md`.
+   - Analysis scripts that read the outputs use `py -3 -I`.
+   - Outputs go inside the export or to the private reviews folder, never to readers-bofm.
+4. **Verify, then report.** `bofm_measure_export.py verify --dir <root>/<sha12>` must pass after the run: every linked input is unchanged. The report names:
+   - the readers-bofm commit;
+   - the atu-method commit and its uncommitted-changes flag;
+   - every flag and seed;
+   - the manifest's hash.
+5. **Remove** with `bofm_measure_export.py remove --dir <root>/<sha12>`. It unlinks every link first, then deletes. Never delete an export with a plain recursive delete; it holds links into readers-bofm.
+
+## Rules every measurement keeps
+
+- **Calibrate in the script.** A must-find and a must-not are asserted before the measurement reports. A tool that fails its calibration reports nothing (standing default 6).
+- **Where results go.**
+  - Counts may go to atu-method's `2-evidence/` and to the wiki.
+  - The private reviews folder takes only: verse keys from the pin, hold and override lists; anything derived from Skousen's or Parry's line data; and anything from licensed material. Never their break positions, in any public file (readers-bofm `CLAUDE.md`).
+  - The 2013/2020 LDS text is consult-only and never copied out.
+- **The deciding gates stay with readers-bofm.** atu-method's measurement can recommend a change. Only readers-bofm's identity chain and ship gate, with Stan's typed OK, can ship it.
+
+## What moved on 2026-12-13
+
+- **To atu-method:**
+  - the per-item reach of m88's carry-over (FW-ACT's six kinds), once readers-bofm commits its switches default-off;
+  - FW-GAUGE packs;
+  - TF 1.1's leak and reader gates;
+  - m186's hotspot detector, phases 1 and 2;
+  - lever 2's C5, C6 and C7 trials;
+  - the "such as:" parse-class diagnosis.
+- **Stays in flight at readers-bofm, finished there:** A1's additivity rerun (a1np8gr2), the describing part's reach (a1np8h) and its ship gate (m188 (a)), and provenance v2's design and build. These are changes, or already running.
+
+## Checked so far
+
+- The export tool's calibration passes.
+- A real export of readers-bofm `acd84ff` linked 9 gitignored inputs.
+- The engine (`seam_sim`) imports from the export under readers-bofm's interpreter.
+- `verify` showed the linked inputs unchanged afterwards.
+- **A full engine run from an export has not been done yet.** The first real measurement is that test.
+
+## The incident behind the root rules (2026-12-13)
+
+The first real export pointed at a folder inside Dropbox, and it refused partway, on a link to a tracked file. By then seven links into readers-bofm's gitignored inputs had existed for a few seconds inside the synced folder:
+- six directory junctions: `data/parses/audit`, `6-stan-edits`, Parry, `v1-clauses`, the Skousen break files and the v0 text;
+- one hard link, to `data/parry_index.json`.
+
+The clean-up deleted the partial export without following the junctions. Every linked folder still held its files. `v1-clauses` was already empty: its folder was last written 2026-11-30.
+
+**What may have reached Dropbox:**
+- A hard link is the file itself, so Dropbox saw `parry_index.json` as an ordinary file and may have uploaded it. The public code tree extracted there is harmless.
+- Whether the client followed the junctions cannot be checked from here.
+- Where to look: Stan's Dropbox deleted-files view for the folder `bom-reader-private/measure/acd84ff0fd5b`. If `parry_index.json` or any Skousen file appears there, delete it permanently.
+
+The tool was then changed so that this cannot recur:
+- every link is checked before anything is written;
+- a synced root is refused;
+- `remove` unlinks before it deletes.

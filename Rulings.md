@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 443, amended 71, reversed 18, superseded 13, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 560.
+Counts: in force 445, amended 71, reversed 18, superseded 13, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 562.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -566,8 +566,10 @@ Counts: in force 443, amended 71, reversed 18, superseded 13, overtaken 7, retir
 | 553 | 2026-12-13 | **m186** (atu-method) | Ruled by Stan: "yes to m185/6" (typed in the atu-method session, 2026-12-13). Build the layout hotspot detector, a detector and never a criterion. Phase 1 (readers-bofm … | in force | - |  |
 | 554 | 2026-12-13 | **m187** (atu-method) | Ruled by Stan, option (a): "m287 a", then "I meant 187" (typed in the atu-method session, 2026-12-13). Three kinds of setting stay apart in canon and code. A fixed … | in force | applied |  |
 | 555 | 2026-12-13 | **m188** (atu-method) | Ruled by Stan, option (a): "m188 a" (typed in the atu-method session, 2026-12-13). A1 is split. The describing part (a describing relative typed S-c and carrying m88's … | in force | - |  |
-| 556 | 2026-12-13 | **w303** (atu-nlp-wiki) | Ruled, read as the recommendation: (1)(a) the gold-study loop in admin/gold-study/design.md is approved and its build routes to atu-method (readers-bofm builds); (2)(a) … | in force | pending |  |
-| 557 | 2026-12-13 | **w304** (atu-nlp-wiki) | Ruled (1)(a): a held-out (test) chapter is scored the moment it closes, against the engine as it stands then, and the score is recorded with the engine's version; it … | in force | applied |  |
-| 558 | 2026-12-13 | **w305** (atu-nlp-wiki) | Ruled (c), read by Claude: w254 stands; these breaks are kept in the gold and aggregated, and the engine is scored against w254's joins at such places, the difference … | in force | - |  |
-| 559 | 2026-12-13 | **w306** (atu-nlp-wiki) | Ruled (a): w242 is read on w296's terms: a trailing because of phrase takes its own line when the joined line would reach about 20 syllables; a printed mark adds nothing … | in force | - |  |
-| 560 | 2026-12-13 | **w307** (atu-nlp-wiki) | Origin: atu-method's question on 1 Ne 1:16, filed by Claude under w263; closed as overtaken on atu-method's pointer (atu-nlp-wiki session ae6672c8, 2026-12-13). Closed … | in force | - |  |
+| 556 | 2026-12-13 | **m189** (atu-method) | Ruled by Stan, option (a): "let's adopt your suggestions and try to eliminate bottlenecks; make sure everything is well-documented" (typed in the atu-method session … | in force | - |  |
+| 557 | 2026-12-13 | **w303** (atu-nlp-wiki) | Ruled, read as the recommendation: (1)(a) the gold-study loop in admin/gold-study/design.md is approved and its build routes to atu-method (readers-bofm builds); (2)(a) … | in force | pending |  |
+| 558 | 2026-12-13 | **w304** (atu-nlp-wiki) | Ruled (1)(a): a held-out (test) chapter is scored the moment it closes, against the engine as it stands then, and the score is recorded with the engine's version; it … | in force | applied |  |
+| 559 | 2026-12-13 | **w305** (atu-nlp-wiki) | Ruled (c), read by Claude: w254 stands; these breaks are kept in the gold and aggregated, and the engine is scored against w254's joins at such places, the difference … | in force | - |  |
+| 560 | 2026-12-13 | **w306** (atu-nlp-wiki) | Ruled (a): w242 is read on w296's terms: a trailing because of phrase takes its own line when the joined line would reach about 20 syllables; a printed mark adds nothing … | in force | - |  |
+| 561 | 2026-12-13 | **w307** (atu-nlp-wiki) | Origin: atu-method's question on 1 Ne 1:16, filed by Claude under w263; closed as overtaken on atu-method's pointer (atu-nlp-wiki session ae6672c8, 2026-12-13). Closed … | in force | - |  |
+| 562 | 2026-12-13 | **w309** (atu-nlp-wiki) | Ruled (a): the seven theory switches stand as sorted: TC1 openings, TC2 clause ends, TC3 complements that predicate, TC4 phrases, TC5 members of a period, TC6 relatives … | in force | - |  |

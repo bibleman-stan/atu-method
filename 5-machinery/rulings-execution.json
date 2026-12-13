@@ -231,11 +231,147 @@
     },
     "m187": {
       "status": "owed",
-      "tracker": "design v2 passed atu-method's 7.3 gate 2026-12-13 (readers-bofm 4229f01, after both lenses NOT APPROVED v1 acc201f); kind list pinned at atu-nlp-wiki c6b1fe4. TC1 tagging done (readers-bofm b3aaf72, comment-only: AST identical in all 5 files, checked by atu-method 2026-12-13); tc_current's universe is the kind list's T rows at the pinned hash, not framework tags (FW-W98-JOIN, FW-W176, FW-W215, FW-W293 are kind-list IDs with no framework tag). Owed, in order: site inventory + tagging for TC2-TC7, mechanism code (built-code gate), each claim's alternate branches through both lenses; TC5 (a)/(b) wait on w310/w305; Stan confirms the switch list under w309"
+      "tracker": "design v2 passed atu-method's 7.3 gate 2026-12-13 (readers-bofm 4229f01, after both lenses NOT APPROVED v1 acc201f); kind list pinned at atu-nlp-wiki c6b1fe4. TC1 tagging done (readers-bofm b3aaf72, comment-only: AST identical in all 5 files, checked by atu-method 2026-12-13); tc_current's universe is the kind list's T rows at the pinned hash, not framework tags (FW-W98-JOIN, FW-W176, FW-W215, FW-W293 are kind-list IDs with no framework tag). Owed, in order: site inventory + tagging for TC2-TC7, mechanism code (built-code gate), each claim's alternate branches through both lenses; TC5 (a)/(b) wait on w310/w305; switch list confirmed: Stan ruled w309 (a) (atu-nlp-wiki b312d07; typed 'w309 - a', verified in the wiki session JSONL)"
     },
     "m188": {
       "status": "owed",
       "tracker": "Ruled (a) 2026-12-13: A1 split. Owed, readers-bofm: the describing part's reach alone (S-c + M88, +1 gate on M88 seams, (c2)) against the edition flags, then its normal reach report and ship gate. The defining/open S-r retype is held until w305 returns (after about 3 more gold chapters)."
+    },
+    "m189": {
+      "status": "owed",
+      "tracker": "Ruled (a) 2026-12-13. Done: 3-implementation/measurement-lane.md; 5-machinery/scripts/bofm_measure_export.py (calibrated; real export of readers-bofm acd84ff linked 9 inputs, engine imports from it, verify passed). Owed: the first full engine run from an export; then the moved items in measurement-lane.md (m88 per-item reach once readers-bofm commits its switches default-off; FW-GAUGE packs; TF 1.1 leak and reader gates; m186 detector; lever-2 C5/C6/C7 trials; 'such as:' diagnosis); atu-method CLAUDE.md sentence after Stan checks it."
+    },
+    "m154": {
+      "status": "owed",
+      "tracker": "readers-bofm: full proofread of the 1830 base, after the flagged-place reads finish; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+    },
+    "m155": {
+      "status": "none",
+      "evidence": "overtaken in text: FW-BASIS now states w308 (may a ruling of Stan's ground a bar) as open with Stan; no bar changed"
+    },
+    "m156": {
+      "status": "done",
+      "evidence": "framework {FW-GUARD-BC} cites m156 (atu-method framework.md)"
+    },
+    "m157": {
+      "status": "done",
+      "evidence": "framework D4 cites m157 (atu-method framework.md)"
+    },
+    "m158": {
+      "status": "done",
+      "evidence": "framework FW-ACT: 'm87, as amended by w244 (m158)'; m41 kept as the reach-report rule"
+    },
+    "m159": {
+      "status": "owed",
+      "tracker": "framework text done (cites m159); readers-bofm: pins sorted by kind (audit A1) not found by commit grep; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+    },
+    "m160": {
+      "status": "owed",
+      "tracker": "waits on the stripped-text parse (1830 plan step 3) at readers-bofm; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+    },
+    "m161": {
+      "status": "owed",
+      "tracker": "readers-bofm: the 45 tracked 2020-wording v4/v5 files leave the tree in the 1830 swap commit; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+    },
+    "m162": {
+      "status": "owed",
+      "tracker": "atu-nlp-wiki: two-lens gate on w206 (w205 and w208 were withdrawn under m163: w285 (c), w284 (c)); wiki to report the record"
+    },
+    "m163": {
+      "status": "done",
+      "evidence": "readers-bofm undo release e2c16a7 (named in m164's row, which re-baselined its validator rises at 6afe659)"
+    },
+    "m164": {
+      "status": "done",
+      "evidence": "readers-bofm 6afe659 (baseline only)"
+    },
+    "m165": {
+      "status": "done",
+      "evidence": "readers-bofm f086180 (sw.js v523, live; atu-method fetched it)"
+    },
+    "m166": {
+      "status": "none",
+      "evidence": "readers-bofm keeps the named hold on the three 3 Ne 19 verses"
+    },
+    "m167": {
+      "status": "done",
+      "evidence": "readers-bofm 0f849d9 (fold data, holds, baseline) and 9cec395 (v5 published, 7 verses), both on origin/main (checked 2026-12-13)"
+    },
+    "m168": {
+      "status": "owed",
+      "tracker": "lever 2 C5/C6a BoFM pilot: moved to atu-method by m189 (3-implementation/measurement-lane.md); OT calibration-item check and pilot shard with the pre-registered stop rule first"
+    },
+    "m169": {
+      "status": "owed",
+      "tracker": "blind hand slice after the m168 run; atu-method writes the slice protocol (m170: Stan judges)"
+    },
+    "m170": {
+      "status": "owed",
+      "tracker": "the single offline HTML judging page for the m169 slice, C6a first; built after the m168 run"
+    },
+    "m171": {
+      "status": "owed",
+      "tracker": "complement-wh class brief (counts only) to the wiki and Stan; sub-classes per m173"
+    },
+    "m172": {
+      "status": "owed",
+      "tracker": "TF 1.1: design audited (2-evidence/tf-1-1-engine-edit-gate-2026-12-13.md); first-build gate step 1 and the double-baseline passed; provenance v2, reader and leak gates owed (leak and reader gates moved to atu-method by m189)"
+    },
+    "m173": {
+      "status": "owed",
+      "tracker": "readers-bofm ac002a1 built the C6a audit package; atu-method owes the two audit lenses on sub-classes A and B"
+    },
+    "m174": {
+      "status": "none",
+      "evidence": "overtaken by m176, which narrowed the public field to engine / other; the build is tracked under m176"
+    },
+    "m175": {
+      "status": "none",
+      "evidence": "readers-bofm keeps the set-expressions hold with w297 (a) as its reason"
+    },
+    "m176": {
+      "status": "owed",
+      "tracker": "the coarse public TF field is built with TF 1.1 itself (no TF write yet); audit with the build"
+    },
+    "m177": {
+      "status": "owed",
+      "tracker": "w172 (1)(b) class rule: counts under the outer bound, then both audit lenses; SEAM_W172 still a flag (TC2); classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+    },
+    "m178": {
+      "status": "none",
+      "evidence": "superseded by m184 (Moroni 10:32 stays held)"
+    },
+    "m179": {
+      "status": "done",
+      "evidence": "readers-bofm 449f6ad (read_v0 falls back to the tracked parse cache, so a clean archive recomputes every break), on origin/main"
+    },
+    "m180": {
+      "status": "owed",
+      "tracker": "scrub done: readers-bofm 1656310 on origin/main; the history-exposure report (counts only) not confirmed"
+    },
+    "m181": {
+      "status": "owed",
+      "tracker": "TF 1.1 gated numbers as exact identities: enforced when the TF 1.1 ledger is built"
+    },
+    "m182": {
+      "status": "owed",
+      "tracker": "scrub done: readers-bofm 116a0d5 on origin/main; evidence-document list and 1830 check for Stan not confirmed"
+    },
+    "m183": {
+      "status": "none",
+      "evidence": "withdrawn as moot"
+    },
+    "m184": {
+      "status": "owed",
+      "tracker": "Moroni 10:32 stays held (done); readers-bofm owes the class probe and count, atu-method the finding to Stan"
+    },
+    "m185": {
+      "status": "owed",
+      "tracker": "m185 (3) switch retirement done (readers-bofm dfa39e8); m185 (1) anchors gain an fw field; m185 (2) bar pass in 2-evidence/m185-bar-pass-2026-12-13.md (A1 split per m188)"
+    },
+    "m186": {
+      "status": "owed",
+      "tracker": "hotspot detector phases 1 and 2: moved to atu-method by m189 (built and run read-only, 3-implementation/measurement-lane.md); signal list to the wiki first"
     }
   }
 }
