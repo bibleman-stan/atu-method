@@ -318,8 +318,8 @@
       "tracker": "TF 1.1: design audited (2-evidence/tf-1-1-engine-edit-gate-2026-12-13.md); first-build gate step 1 and the double-baseline passed; provenance v2, reader and leak gates owed (leak and reader gates moved to atu-method by m189)"
     },
     "m173": {
-      "status": "owed",
-      "tracker": "both audit rounds done (round 2 calibrated; survivors A 65, B 18 after Stan's judgments): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md. Owed: survivors into the silver correction log at readers-bofm (nothing into the live parse); the audited-tokens layer holds A 49 / B 11 of the edits, so any live use is a separate ruling"
+      "status": "done",
+      "evidence": "both audit rounds done (round 2 calibrated; survivors A 65, B 18 after Stan's judgments): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md. The 83 survivors entered readers-bofm's silver correction log 2026-12-12 (private reviews folder, c5c6a-bom-design-2026-12-12; provenance silver, status provisional, label only, not applied; readers-bofm report 2026-12-13). Nothing entered the live parse; any live use is a separate ruling"
     },
     "m174": {
       "status": "none",

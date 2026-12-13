@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 445, amended 71, reversed 18, superseded 13, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 562.
+Counts: in force 447, amended 71, reversed 18, superseded 13, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 564.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -573,3 +573,5 @@ Counts: in force 445, amended 71, reversed 18, superseded 13, overtaken 7, retir
 | 560 | 2026-12-13 | **w306** (atu-nlp-wiki) | Ruled (a): w242 is read on w296's terms: a trailing because of phrase takes its own line when the joined line would reach about 20 syllables; a printed mark adds nothing … | in force | - |  |
 | 561 | 2026-12-13 | **w307** (atu-nlp-wiki) | Origin: atu-method's question on 1 Ne 1:16, filed by Claude under w263; closed as overtaken on atu-method's pointer (atu-nlp-wiki session ae6672c8, 2026-12-13). Closed … | in force | - |  |
 | 562 | 2026-12-13 | **w309** (atu-nlp-wiki) | Ruled (a): the seven theory switches stand as sorted: TC1 openings, TC2 clause ends, TC3 complements that predicate, TC4 phrases, TC5 members of a period, TC6 relatives … | in force | - |  |
+| 563 | 2026-12-13 | **w311** (atu-nlp-wiki) | Ruled: an ATU can hold several components of cognition (a time frame, a further frame, the completion), which the mind keeps together until the thought completes; a … | in force | - |  |
+| 564 | 2026-12-13 | **w312** (atu-nlp-wiki) | Ruled: "focus" is used in Chafe's narrow sense, what one intonation unit carries (Chafe-1994 p.63). w9's gloss "one focus, within its own proper limits" becomes "a span … | in force | - |  |
