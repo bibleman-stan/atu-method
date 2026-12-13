@@ -28,4 +28,16 @@ The queue sorts into three kinds:
 - Measurement switches that today live as uncommitted patches must be committed first, a small new cost to readers-bofm.
 - atu-method's CLAUDE.md identity line would need a sentence, and Stan checks that before it is written.
 
+**Feasibility, checked by readers-bofm against `.gitignore` and `git ls-files` (2026-12-13).**
+
+From a clean export, these run as they are: the live parse, the pins, overrides and holds, the edition flags, and `data/tf`. The v0 text rebuilds from the cache.
+
+Four kinds of input are gitignored and so missing from an export:
+- `data/parses/audit/`, which holds lever 2's candidate files;
+- `6-stan-edits/`;
+- the Parry and other `*_index.json` files, and `lds-scriptures.txt`;
+- rebuildable caches.
+
+Under (a), atu-method reads those by path from readers-bofm's working tree, read-only, and records their hashes in each report. Nothing is copied, and nothing goes to a public file. A1's measurement patches are uncommitted today and would need committing, default-off, first.
+
 **Already off readers-bofm's plate, with no ruling needed.** "What needs deciding" lives in the m/a/w logs. "What is ruled but not yet live" is meant to live in `5-machinery/rulings-execution.json`, but that tracker has gaps: m1–m99 are unclassified and m154–m186 have no rows. Those gaps are why the question gets asked of readers-bofm. Closing them is atu-method's own work.
