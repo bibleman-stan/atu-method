@@ -16,7 +16,7 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 
 **Cons:** 69 of the 130 were not judged by you; the audit samples those first. The parse was built on punctuated text.
 
-**Evidence:** readers-bofm private complement-wh class brief; result section of `2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md`.
+**Wiki read (not a ruling, 2026-12-12):** agrees with (a); FW-BAR-LINEEND bars by word class, so labelling A free relative moves no line end through it; w298 keeps silver in a correction log but a live relabel needs your ruling; a32 does not touch A or B directly (the 2 'that' items stay listed as untested); the break engine does read ccomp versus acl:relcl (branches keyed on it in bofm_generate.py, grep only), so B is not a harmless live relabel and the count of verses whose lines move under B is owed; complement-wh does not wait on w300, the relative-that class does. **Evidence:** readers-bofm private complement-wh class brief; result section of `2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md`.
 
 ### m166 — How to read the single-remnant exception in framework 2.1 (three 3 Ne 19 verses wait on it)
 
