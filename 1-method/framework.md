@@ -350,7 +350,7 @@ A line is a legitimate ATU when the breaks at its edges are **licensed, guarded 
 
 {FW-LONG-SUBJ} **WITHDRAWN by w254 the same day ({FW-COMPLETE}); not built.** w253 (BoFM) had let a line break after a long subject, a short subject staying with its verb.
 
-{FW-BASIS} **A rule's force may not exceed its basis** (w65 (a)). Every rule in every canon takes the force its evidence earns. `[ours: atu-method, 2026-12-11, open]` Whether a ruling of Stan's may ground a bar (w230, w259, m37 (c)) is open. There are four levels:
+{FW-BASIS} **A rule's force may not exceed its basis** (w65 (a)). Every rule in every canon takes the force its evidence earns. Whether a ruling of Stan's may ground a bar (w230, w259, m37 (c)) is open: **w308**, parked with Stan. The wiki recommends (c): a ruling holds a bar once Stan's blind test-chapter marks and Skousen honour it at its sites, and is a strong weight until then. There are four levels:
 1. **Established.** A source in the wiki's `raw/` states the deciding criterion, no `raw/` source contradicts it, and its detector is scored on gold. Only such a rule may be a bar.
 2. **Posited** (a source describes the construction or a tendency, and the step to a line rule is ours), **or ruled by Stan.** A weighted criterion on the matrix, its ruling cited.
 3. **Needs grounding** (the cited source is not held, or nothing is cited). A low weight, or suspended, until a source is in `raw/`.
