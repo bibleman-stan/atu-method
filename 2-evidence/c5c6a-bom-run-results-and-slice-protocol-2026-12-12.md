@@ -53,3 +53,20 @@ Single human judge (Stan), 140 items, 100 judged plus 40 control, scored under t
 Rule verdict: "evidence" (lower bound above 0.5 on at least 100 answered). Control stream: 40 items, decoy side taken 2, parse side 38 (decoy share 5.0%, Wilson 1.4% to 16.5%): not void. Cells with fewer than about 30 items are descriptive only.
 
 What this supports and what it does not. It supports: on the both-differ C6a items, one judge applying the written tests preferred the readers' reading over the parse in complement-wh and relative-that. It does not support: any claim about the C6a items where readers and parse agree (the large majority of firings); any claim for relative-wh, complement-that or the span lane (too few); any claim about C5 (not judged); a general claim that readers beat the parse. Limits: one judge; the cards' wording was written by the build session from the readers' option definitions, so the instrument is not independent of the readers; the judged pool is selected (both readers agree and differ from the parse). Status stays silver and provisional; nothing enters the live parse. What to do with the result is m171.
+
+## Audit of complement-wh candidates A and B (m173 (a); two lenses, line-blind, key opened only after both reported; counts only)
+
+202 items: 122 real (A 93, B 29) and 80 planted (20 must-find and 20 must-not per sub-class; the hand-built must-nots are flagged constructed in the private key). Lenses: over-merge and atomicity. Same-family caption applies; delegated audit, scoring by atu-method.
+
+| Group | Items | Over-merge accept | Over-merge reject | Atomicity accept | Atomicity reject | Atomicity unsure |
+|---|---|---|---|---|---|---|
+| A must-find | 20 | 16 | 4 | 4 | 1 | 15 |
+| A must-not | 20 | 0 | 8 | 0 | 0 | 20 |
+| B must-find | 20 | 20 | 0 | 18 | 0 | 2 |
+| B must-not | 20 | 0 | 20 | 0 | 20 | 0 |
+| A real | 93 | 91 | 0 | 10 | 27 | 56 |
+| B real | 29 | 22 | 7 | 2 | 7 | 20 |
+
+Calibration: no must-not was accepted by either lens (the lenses refuse what they must refuse). B's pair also finds what it must find (20 of 20 and 18 of 20). A's atomicity lens does NOT discriminate: it marked 15 of 20 planted A must-finds and all 20 must-nots unsure on span, because the candidate's clause span includes the matrix predicate for subject free relatives. Its A verdicts therefore carry no weight until the span convention is fixed.
+
+Strict rule (accepted by both lenses): A 10, B 2, both small and driven by the span convention. Over-merge alone: A 91 of 93, B 22 of 29 (B rejects are embedded questions and wrong antecedents). Nothing is applied anywhere. Before any item enters the silver correction log: fix the A span to the wh-clause's own subtree, re-run the atomicity lens on A, and handle B's embedded say/know clauses (two possible clause heads).
