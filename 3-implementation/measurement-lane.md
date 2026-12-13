@@ -85,6 +85,15 @@ Stan, 2026-12-13: readers-bofm should be *"largely/mostly doing things moving th
 - 4 switches have shipped but their flags are not retired (m147 (4)): SEAM_COP_OUTSIDE, SEAM_FJ_VETO_FRAME_ONLY, SEAM_W172, SEAM_W176_TWO_FRAMES.
 - The first export for the list is readers-bofm 241c830.
 
+**The reach run (readers-bofm's own commands, 2026-12-13):**
+- Engine: `seam_sim.py <out_dir>`. Shipped switches are the defaults in `edition-flags.json`, and environment variables override them (`edition_flags.apply()`).
+- Environment: `PYTHONPATH=<atu-method>`, `PYTHONIOENCODING=utf-8`, `PYTHONDONTWRITEBYTECODE=1`, `PYTHONHASHSEED=0`. Unset `BOFM_V0_CACHE_DIR` and every `SEAM_*` not under test. Run from the export root with readers-bofm's `.venv` python, `-B -s -P`, logging to `<out>.log`.
+- Reach is two runs, the switch off and then on, with nothing else changed.
+- `reach_counts.py <off> <on> "<label>" <private.tsv>` counts the moved lines. It counts line starts in words (`--` is its own word) and classes each change against `final-pins.json`, `held-lines.json` and `overrides.json`.
+- `cmp_runs.py <A> <B>` is the equality check: `.txt` byte for byte, `.json` as data with lists sorted.
+- Both scripts are read from the private reviews folder, by path.
+- A switch that exists only in a worktree cannot be measured; readers-bofm ports it onto HEAD default-off and names the commit.
+
 ## Checked so far
 
 - The export tool's calibration passes.
