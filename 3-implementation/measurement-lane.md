@@ -85,6 +85,16 @@ Stan, 2026-12-13: readers-bofm should be *"largely/mostly doing things moving th
 - 4 switches have shipped but their flags are not retired (m147 (4)): SEAM_COP_OUTSIDE, SEAM_FJ_VETO_FRAME_ONLY, SEAM_W172, SEAM_W176_TWO_FRAMES.
 - The first export for the list is readers-bofm 241c830.
 
+**Grounding status of the 17, from the wiki (2026-12-13; checked against its queue, its weak-ground register and the decision-log rows, not a full canon sweep):**
+- *Ready on the wiki side (no open entry), measured first:* SEAM_EVEN_SLOT (w53, w147 (a); the code's "stay excluded until the wiki rules" exclusion can be lifted, since w147 (a) is ruled); SEAM_W130 (w130, w122 (a)); SEAM_W144 (w144 (a)); SEAM_W157 (w157 (b), a join weight, not a bar); SEAM_W115C (w115 (c2)); SEAM_G1_NP (FW-ADDRESS, m105); SEAM_M122_WHOLE (m122, a21, w285); SEAM_M119_BECAUSE (m119); SEAM_BAR_CPREP and SEAM_BAR_SHNAME (FW-BAR-COMP, FW-BAR-NP; nothing changes below the bound); SEAM_EXCEPT_BUT and SEAM_LEAD_ON (parse repairs).
+- *Grounding open, ranked last:*
+  - SEAM_W121 (w121 (b)): its join weight rests on Croft 1995, which w133 (a) left out. Before it ships, check that it does not still release long clauses, which w282 (a) withdrew.
+  - SEAM_FRAME_ON_LINE: w282 (a)'s speech-frame bar, which rests on a ruling alone (w308, waiting).
+  - SEAM_W108: the extraposed-subject bar is contested in the register.
+  - SEAM_FROM_OBJ (w112 (e)): the class is grounded, its force as a bar is not (FW-BASIS, w65 (a); w308's territory).
+  - SEAM_W108B (w108 (b) (2)): contested, but as built it releases only at Alma 41:2.
+- The wiki re-grounds W121 (Croft under w133 (a)) and the force of the *from*-phrase bar as its next work.
+
 **The reach run (readers-bofm's own commands, 2026-12-13):**
 - Engine: `seam_sim.py <out_dir>`. Shipped switches are the defaults in `edition-flags.json`, and environment variables override them (`edition_flags.apply()`).
 - Environment: `PYTHONPATH=<atu-method>`, `PYTHONIOENCODING=utf-8`, `PYTHONDONTWRITEBYTECODE=1`, `PYTHONHASHSEED=0`. Unset `BOFM_V0_CACHE_DIR` and every `SEAM_*` not under test. Run from the export root with readers-bofm's `.venv` python, `-B -s -P`, logging to `<out>.log`.
