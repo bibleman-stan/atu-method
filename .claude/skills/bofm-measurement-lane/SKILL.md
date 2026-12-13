@@ -1,0 +1,20 @@
+---
+name: bofm-measurement-lane
+description: Who runs what for the Book of Mormon reader (m189). Use before asking readers-bofm to measure, count, sweep, size a reach, run a determinism check, run a gauge pack, or run a lever 2 trial; before exporting a readers-bofm commit with bofm_measure_export.py; or whenever deciding whether a BoFM task belongs to atu-method or readers-bofm.
+---
+
+# The BoFM measurement lane (m189 (a), Stan 2026-12-13)
+
+**The rule in one line:** readers-bofm makes every change to its repo and the site; atu-method runs the read-only measurements and lever 2's trials itself, from an export of a commit readers-bofm names.
+
+**Before you send readers-bofm a request, ask:** does this change anything in its repo or on the site?
+- **No** (a reach report, a count, a sweep, a gauge pack, a determinism run, TF 1.1's gates, a lever 2 trial): run it yourself. Ask readers-bofm only to *commit the switch default-off and name the commit*.
+- **Yes** (code or data edits, identity chains, ship gates, re-baselines, deploy, applying a corrections file): it is readers-bofm's. Stan's OK for a ship is typed in readers-bofm's own session.
+
+**The procedure, the rules on where results may go, and the export tool's refusals** are in `3-implementation/measurement-lane.md`. Read it before the first export of a session. Key lines it holds:
+- export, verify, remove: `py -3 -I 5-machinery/scripts/bofm_measure_export.py export|verify|remove`. Never delete an export with a plain recursive delete; it holds links into readers-bofm.
+- never put an export root in a synced folder (Dropbox and the like); the tool refuses, and the 2026-12-13 incident in that document is why.
+- run the engine with readers-bofm's `.venv` python, `-B -s -P`, `PYTHONHASHSEED=0`, `PYTHONPATH=<atu-method>`.
+- the report names both commits, every flag and seed, and the manifest hash.
+
+Nothing is written to readers-bofm's repo except by readers-bofm (m51).
