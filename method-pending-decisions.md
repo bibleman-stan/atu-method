@@ -16,5 +16,5 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 
 **Cons:** (a) keeps four verses in a hold whose stated reason no longer matches the ruling; (b) breaks the never-key-on-punctuation rule; (c) is a one-off carve-out.
 
-**Evidence:** readers-bofm w297 report (counts only); wiki w297 note.
+**Evidence:** readers-bofm w297 report (counts only); wiki w297 note. Wiki wording point (2026-12-12): keep Stan's classification in the framework (the comma-set appositive is not w231's expression) and describe the hold as an implementation limit (the engine cannot tell the 10 comma-set sites from the 7 no-comma ones without the comma, which FW-PUNCT bars), not as a set-expression finding; if a non-punctuation discriminator is found, bring it back.
 
