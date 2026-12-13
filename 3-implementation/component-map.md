@@ -22,7 +22,10 @@ Diagrams are Mermaid. They render in Obsidian and on GitHub.
 | C8 | **Rules as coded** | Carry out C6 on C2 | readers-bofm | `bofm_generate.py` → `seam_sim.py` → the ruled steps in `publish_edition.py` (w214, w218, w174, …) | canon faults, or parse faults |
 | C9 | **Publication layer** | Hold back unreviewed change; keep per-verse decisions | readers-bofm | `final-pins.json`, hold lists, `edition-flags.json` | an engine that seems to ignore a ruling, or seems right when it is not |
 | C10 | **Consistency harness** (m185, 2026-12-13) | Check the rules against each other and against the canon, from outside the rules | atu-method specifies; readers-bofm runs | `anchor-registry.json` + `anchor_replay.py` (before every build); the canon-versus-engine pass ([m185 bar pass](../2-evidence/m185-bar-pass-2026-12-13.md)); `health_ci.py`; `loop_health.py`; the engine's own calibrations | (when missing) collisions found by Stan's eye, one verse at a time |
-| C11 | **Witnesses** | Measure the output against things outside the system. Each can show only some things (below). | atu-nlp-wiki decides how success is measured | Skousen (private, counts only); the gold study (w303); Stan's read-aloud; the hotspot detector (m186: a detector, never a criterion) | (when misused as input) circular success |
+| C11 | **Witnesses** | Measure the output against things outside the system. Each can show only some things (below). | atu-nlp-wiki decides how success is measured | Skousen (private, counts only); the gold study (w303); Stan's read-aloud | (when misused as input) circular success |
+| C15 | **Hotspot detector** (m186, 2026-12-13) | Look at the *output* and rank lines worth a human read: long, choppy, changed since the last build, and (phase 2) the same construction laid out differently in different verses. A detector, never a criterion: it says where to look, not what is right. | readers-bofm builds; atu-method specifies and reports precision | Not built yet. Prototype and trial: [hotspot trial](../2-evidence/hotspot-trial-1ne-18-6-2026-12-13.md) | (when missing) problems found only where Stan happens to read; (when misused) a "fix" that only quiets the signal |
+
+**C10 and C15 are separate on purpose.** C10 checks the rules (rule against rule, canon against code) before a build, and it can refuse the build. C15 checks the output after a build, and it can only point at lines. They meet in one place: a C15 hit is traced to the rule that made the break (§5). If two verses laid out differently come from two rules that disagree, that becomes a C10 anchor. If they come from one rule applied inconsistently, it is a code fault (C8). If they come from a parse difference, it is a parse fault (C2). C15's phase 2 is the output-side mirror of C10.
 | C14 | **Evaluation design** | The metric, the floors, the dev/test split, and the walls (w292, w303, w304) | atu-nlp-wiki | the wiki's rulings and gold-study plan | a bad engine, when the metric is what is wrong |
 | C12 | **Delivery** | The published edition and the site | readers-bofm | `v5-published/`, bomreader.com | — |
 | C13 | **Operators** | The sessions that read, relay, build and audit | each repo's session | session JSONLs; peer messages | a "rule problem" that is really a relay error |
@@ -70,6 +73,10 @@ flowchart TB
   STAN --> C5
   STAN -.->|"also a witness: guarded by<br/>blind test chapters, retests"| C11
   C14 --> C11
+  C15[/"C15 Hotspot detector<br/>points, never decides"/]
+  C12 -.-> C15
+  C15 -.->|"lines worth a read"| STAN
+  C15 -.->|"traced hit: two rules disagree"| C10
   DEB -->|"where a side-by-side build earns its cost"| C7
 
   C3 -->|"fixed grounds"| C6
