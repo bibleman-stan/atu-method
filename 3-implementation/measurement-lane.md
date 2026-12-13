@@ -59,7 +59,14 @@ Nothing is written to readers-bofm's repo except by readers-bofm. That is the m5
   - FW-GAUGE packs;
   - TF 1.1's leak and reader gates;
   - m186's hotspot detector, phases 1 and 2;
-  - lever 2's C5, C6 and C7 trials, including their question builders. None exists yet (readers-bofm ledger LEVER2_C5_NOT_BUILT and LEVER2_C6_C7_TRIAL_NOT_STARTED). atu-method writes them against readers-bofm's committed `ppche/lever2_trial.py`;
+  - lever 2's open work.
+    - Already done: C5 and C6a ran on the Book of Mormon on 2026-12-12. Stan judged C6a's blind slice, and the complement-wh candidates passed two audit rounds (m168–m173; `2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md`).
+    - Open:
+      - the C7 trial (m129), whose question builder does not exist;
+      - the relative-that class brief (m171's second class);
+      - C5's optional judging sitting.
+    - readers-bofm's ledger lines LEVER2_C5_NOT_BUILT and LEVER2_C6_C7_TRIAL_NOT_STARTED predate that run. LEVER2_C5_NOT_BUILT is stale. The C6/C7 line holds only for C7.
+    - atu-method writes the C7 builder against readers-bofm's committed `ppche/lever2_trial.py`;
   - the "such as:" parse-class diagnosis.
 - **Stays in flight at readers-bofm, finished there:** A1's additivity rerun (a1np8gr2), the describing part's reach (a1np8h) and its ship gate (m188 (a)), and provenance v2's design and build. These are changes, or already running.
 

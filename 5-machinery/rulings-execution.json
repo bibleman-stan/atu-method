@@ -298,20 +298,20 @@
       "evidence": "readers-bofm 0f849d9 (fold data, holds, baseline) and 9cec395 (v5 published, 7 verses), both on origin/main (checked 2026-12-13)"
     },
     "m168": {
-      "status": "owed",
-      "tracker": "lever 2 C5/C6a BoFM pilot: moved to atu-method by m189 (3-implementation/measurement-lane.md); OT calibration-item check and pilot shard with the pre-registered stop rule first"
+      "status": "done",
+      "evidence": "C5/C6a BoFM pilot and full run at the caps done 2026-12-12 (C5 1,374 asked, C6a 972; audit pair on every both-differ item): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
     },
     "m169": {
-      "status": "owed",
-      "tracker": "blind hand slice after the m168 run; atu-method writes the slice protocol (m170: Stan judges)"
+      "status": "done",
+      "evidence": "C6a blind slice judged by Stan 2026-12-12: 100 judged + 40 control; reader side 92 of 100, Wilson lower 85.0%, control not void: 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
     },
     "m170": {
-      "status": "owed",
-      "tracker": "the single offline HTML judging page for the m169 slice, C6a first; built after the m168 run"
+      "status": "done",
+      "evidence": "the offline judging page was built and Stan judged the C6a sitting (C5's optional second sitting not taken): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
     },
     "m171": {
       "status": "owed",
-      "tracker": "complement-wh class brief (counts only) to the wiki and Stan; sub-classes per m173"
+      "tracker": "complement-wh class done through m173; the next class, relative-that (slice: 27 of 28 to the readers), owes its counts-only brief to the wiki and Stan; under m189 atu-method writes it from 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
     },
     "m172": {
       "status": "owed",
@@ -319,7 +319,7 @@
     },
     "m173": {
       "status": "owed",
-      "tracker": "readers-bofm ac002a1 built the C6a audit package; atu-method owes the two audit lenses on sub-classes A and B"
+      "tracker": "both audit rounds done (round 2 calibrated; survivors A 65, B 18 after Stan's judgments): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md. Owed: survivors into the silver correction log at readers-bofm (nothing into the live parse); the audited-tokens layer holds A 49 / B 11 of the edits, so any live use is a separate ruling"
     },
     "m174": {
       "status": "none",
