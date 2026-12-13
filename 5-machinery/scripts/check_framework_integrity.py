@@ -47,7 +47,8 @@ RECORDS = [decision_file(WIKI, "wiki", "pending"), decision_file(REPO, "method",
 WITHDRAWN = {"w205": "w285", "w208": "w284 (c)", "w117": "w122", "w229": "wiki Decision-Log"}
 STATUS = re.compile(r"withdr|suspend|struck|supersed|retire|overtaken|amend|narrow|revers|replac|no longer|lifted", re.I)
 ID_RE = re.compile(r"(?<![\w-])([wma]\d{1,3})(?![\w-])")
-ROW_RE = re.compile(r"^\|\s*\*\*([wma]\d{1,3})\*\*\s*\|", re.M)
+# a row may be one part of a ruling: "| **w171 (1)** |" (2026-12-13: w171's three part rows were read as no row at all)
+ROW_RE = re.compile(r"^\|\s*\*\*([wma]\d{1,3})(?:\s*\([^)*|]{1,12}\))?\*\*\s*\|", re.M)
 OPEN_RE = re.compile(r"^###\s+([wma]\d{1,3})\b", re.M)   # an open decision in Pending-Decisions resolves too
 QUOTE_RE = re.compile(r"Stan[^\"“”\n]{0,24}[\"“]([^\"“”\n]{12,}?)[\"”]")
 SPLIT = re.compile(r"(?<=[.;:?!])\s+|\n+")
@@ -105,6 +106,9 @@ def calibrate(ids: set, corpus_norm: str) -> bool:
     ok &= any(f.startswith("LIVE") for f in findings("w212 reverses w190 (a).", ids | {"w212"}, corpus_norm))
     ok &= findings("w212's reversal is suspended (w287).", ids | {"w212", "w287"}, corpus_norm) == []
     ok &= any(f.startswith("QUOTE") for f in findings('Stan: "a sentence nobody ever wrote in any row".', ids, corpus_norm))
+    # a part row resolves its ID (must-find); a cell that only mentions an ID in bold mid-row does not (must-not)
+    ok &= row_ids(["| **w9 (1)** | 2026 | x |\n| **w8** | 2026 | x |"]) == {"w9", "w8"}
+    ok &= row_ids(["| x | **w7 (1)** ruled |"]) == set()
     if real_q:
         ok &= findings(f'Stan: "{real_q}".', ids, corpus_norm) == []
     return bool(ok and real_q and ok_open)
