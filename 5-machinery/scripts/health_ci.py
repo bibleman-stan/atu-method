@@ -178,12 +178,34 @@ def compare(found: set, waived: dict):
     return sorted(found - set(waived)), sorted(set(waived) - found)
 
 
+_FI_LINE = re.compile(r"^(\w+ [^:\s]+\.md):\d+:")
+
+
+def fi_key(finding: str) -> str:
+    """A framework-integrity finding without its line number, so a waiver survives edits above it
+    (2026-12-13: the Mosiah 18:2 quote waiver broke three times in one day on line shifts alone)."""
+    return _FI_LINE.sub(r"\1:", finding)
+
+
+def compare_fi(found: set, waived: dict):
+    """compare() on line-free keys; reports the found / waived strings as they are."""
+    fk = {fi_key(f): f for f in found}
+    wk = {fi_key(w): w for w in waived}
+    return sorted(fk[k] for k in fk.keys() - wk.keys()), sorted(wk[k] for k in wk.keys() - fk.keys())
+
+
 def calibrate() -> bool:
     """This runner is itself a checker (m25): its new-vs-waived comparison must
     flag an unwaived finding and must not flag a waived one."""
     new, stale = compare({"a -> b.md", "c -> d.md"}, {"a -> b.md": {}, "e -> f.md": {}})
     ok = new == ["c -> d.md"] and stale == ["e -> f.md"]
     print(f"  [{'PASS' if ok else 'FAIL'}] unwaived finding is new; vanished waiver is stale (new={new}, stale={stale})")
+    q = 'QUOTE framework.md:{}: attributed to Stan, in no row or record: "{}"'
+    n1, s1 = compare_fi({q.format(532, "x y")}, {q.format(529, "x y"): {}})
+    n2, s2 = compare_fi({q.format(532, "x z")}, {q.format(529, "x y"): {}})
+    ok_fi = (n1, s1) == ([], []) and n2 == [q.format(532, "x z")] and s2 == [q.format(529, "x y")]
+    print(f"  [{'PASS' if ok_fi else 'FAIL'}] framework-integrity waiver survives a line shift; a changed quote is still new")
+    ok = ok and ok_fi
     m = REGRESSION_RE.findall("  validate_rule_12_compound_verb.py: baseline=1 -> current=3  (+2)\n")
     ok2 = m == [("validate_rule_12_compound_verb.py", "1", "3")]
     print(f"  [{'PASS' if ok2 else 'FAIL'}] validator regression line parses")
@@ -368,7 +390,7 @@ def framework_integrity(report: list, waivers: dict, write: bool) -> bool:
         today = _dt.date.today().isoformat()
         waivers["framework_integrity"] = {f: {"since": today, "why": "found when the check was built (2026-12-11); fixed by the tightened framework merge or ruled a false positive"}
                                           for f in sorted(found)}
-    new, stale = compare(found, waivers.get("framework_integrity", {}))
+    new, stale = compare_fi(found, waivers.get("framework_integrity", {}))
     report.append(f"{'ok  ' if not new else 'FAIL'} framework integrity: {len(found)} finding(s), {len(found) - len(new)} waived, {len(new)} NEW")
     report += [f"     NEW  {x}" for x in new]
     report += [f"     fixed - remove waiver: {x}" for x in stale]
