@@ -241,6 +241,10 @@
       "status": "owed",
       "tracker": "Ruled (a) 2026-12-13. Done: 3-implementation/measurement-lane.md; 5-machinery/scripts/bofm_measure_export.py (calibrated; real export of readers-bofm acd84ff linked 9 inputs, engine imports from it, verify passed). Owed: the first full engine run from an export; then the moved items in measurement-lane.md (m88 per-item reach once readers-bofm commits its switches default-off; FW-GAUGE packs; TF 1.1 leak and reader gates; m186 detector; lever-2 C5/C6/C7 trials; 'such as:' diagnosis); atu-method CLAUDE.md sentence after Stan checks it."
     },
+    "m190": {
+      "status": "owed",
+      "tracker": "atu-method: reach and grounding for the 17 off switches and the 4 unretired flags, from the export of readers-bofm 241c830, as one ranked ship list (3-implementation/measurement-lane.md, The ship list); readers-bofm: work down the list; done when the published edition's breaks change"
+    },
     "m154": {
       "status": "owed",
       "tracker": "readers-bofm: full proofread of the 1830 base, after the flagged-place reads finish; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"

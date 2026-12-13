@@ -71,10 +71,24 @@ Nothing is written to readers-bofm's repo except by readers-bofm. That is the m5
   - the "such as:" parse-class diagnosis.
 - **Stays in flight at readers-bofm, finished there:** the describing part's ship gate (m188 (a)), and provenance v2's design and build. These are changes, or already running. Done 2026-12-13 (readers-bofm's report): a1np8gr2 differs from a1np8f only at the probe's one verse; a1np8h moves 0 verse-bands and relabels 190 oral and 160 silent records from S-a to M88, so the ship gate is a label-only commit.
 
+## The ship list (m190)
+
+Stan, 2026-12-13: readers-bofm should be *"largely/mostly doing things moving the website forward toward cleaner/better breaks"*, and atu-method, with the wiki where theory is in question, does the heavy lifting on theory, scholarship and mechanisms.
+
+**How the work divides:**
+- **atu-method** prepares each ship: the switch's reach from an export, oral and silent; a check that the switch does what its ruling says and nothing more (ruling → framework text → source, with gaps sent to the wiki); and the gauge where one applies. It hands readers-bofm one ranked list.
+- **readers-bofm** works down the list: identity chain, ship gate with Stan's typed OK, deploy. It does not re-measure what the list already carries. Site-neutral script alignments (audit grades, ledger lines) ride along in its next commit instead of being tasks of their own.
+- **Success** is measured by whether the published edition's breaks change, not by commits.
+
+**The queue, from loop_health on 2026-12-13:**
+- 17 ruled switches are still off, so their rulings are not live: SEAM_BAR_CPREP, SEAM_BAR_SHNAME, SEAM_EVEN_SLOT, SEAM_EXCEPT_BUT, SEAM_FRAME_ON_LINE, SEAM_FROM_OBJ, SEAM_G1_NP, SEAM_LEAD_ON, SEAM_M119_BECAUSE, SEAM_M122_WHOLE, SEAM_W108, SEAM_W108B, SEAM_W115C, SEAM_W121, SEAM_W130, SEAM_W144, SEAM_W157.
+- 4 switches have shipped but their flags are not retired (m147 (4)): SEAM_COP_OUTSIDE, SEAM_FJ_VETO_FRAME_ONLY, SEAM_W172, SEAM_W176_TWO_FRAMES.
+- The first export for the list is readers-bofm 241c830.
+
 ## Checked so far
 
 - The export tool's calibration passes.
-- A real export of readers-bofm `acd84ff` linked 9 gitignored inputs.
+- A real export of readers-bofm `acd84ff` linked 9 gitignored inputs; it was removed with `remove` on 2026-12-13. The export of `241c830` linked 9 inputs with 0 missing.
 - The engine (`seam_sim`) imports from the export under readers-bofm's interpreter.
 - `verify` showed the linked inputs unchanged afterwards.
 - **A full engine run from an export has not been done yet.** The first real measurement is that test.
