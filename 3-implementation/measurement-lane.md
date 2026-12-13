@@ -65,10 +65,11 @@ Nothing is written to readers-bofm's repo except by readers-bofm. That is the m5
       - the C7 trial (m129), whose question builder does not exist;
       - the relative-that class brief (m171's second class);
       - C5's optional judging sitting.
-    - readers-bofm's ledger lines LEVER2_C5_NOT_BUILT and LEVER2_C6_C7_TRIAL_NOT_STARTED predate that run. LEVER2_C5_NOT_BUILT is stale. The C6/C7 line holds only for C7.
-    - atu-method writes the C7 builder against readers-bofm's committed `ppche/lever2_trial.py`;
+    - readers-bofm corrected its ledger (d3b3018, reported 2026-12-13): C5_NOT_BUILT is closed, and the trial line now names C7 only.
+    - **Where lever 2's BoFM code lives:** readers-bofm branch `c56-bom` (not on main; tip 3f5608a when reported), under `5-machinery/scripts/ppche/`: `lever2_bofm_c56_pilot.py` (C5/C6a question builder and run stages), `lever2_bofm_c56_slice.py` (slice cards) with its scorer and self-test, plus the audit-package, brief and relabel scripts. Export that branch's commit, not main. Run outputs and the silver correction log are in the private reviews folder, `c5c6a-bom-design-2026-12-12/`.
+    - atu-method writes the C7 builder against readers-bofm's committed `ppche/lever2_trial.py` and the c56 builders, through the §7.3 design gate before code;
   - the "such as:" parse-class diagnosis.
-- **Stays in flight at readers-bofm, finished there:** A1's additivity rerun (a1np8gr2), the describing part's reach (a1np8h) and its ship gate (m188 (a)), and provenance v2's design and build. These are changes, or already running.
+- **Stays in flight at readers-bofm, finished there:** the describing part's ship gate (m188 (a)), and provenance v2's design and build. These are changes, or already running. Done 2026-12-13 (readers-bofm's report): a1np8gr2 differs from a1np8f only at the probe's one verse; a1np8h moves 0 verse-bands and relabels 190 oral and 160 silent records from S-a to M88, so the ship gate is a label-only commit.
 
 ## Checked so far
 
