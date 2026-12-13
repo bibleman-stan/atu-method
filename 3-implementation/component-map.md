@@ -22,9 +22,19 @@ Diagrams are Mermaid. They render in Obsidian and on GitHub.
 | C8 | **Rules as coded** | Carry out C6 on C2 | readers-bofm | `bofm_generate.py` → `seam_sim.py` → the ruled steps in `publish_edition.py` (w214, w218, w174, …) | canon faults, or parse faults |
 | C9 | **Publication layer** | Hold back unreviewed change; keep per-verse decisions | readers-bofm | `final-pins.json`, hold lists, `edition-flags.json` | an engine that seems to ignore a ruling, or seems right when it is not |
 | C10 | **Consistency harness** (m185, 2026-12-13) | Check the rules against each other and against the canon, from outside the rules | atu-method specifies; readers-bofm runs | `anchor-registry.json` + `anchor_replay.py` (before every build); the canon-versus-engine pass ([m185 bar pass](../2-evidence/m185-bar-pass-2026-12-13.md)); `health_ci.py`; `loop_health.py`; the engine's own calibrations | (when missing) collisions found by Stan's eye, one verse at a time |
-| C11 | **Witnesses** | Measure the output against things outside the system | atu-nlp-wiki decides how success is measured | Skousen (private, counts only); the gold study (w303); Stan's read-aloud; the hotspot detector (m186: a detector, never a criterion) | (when misused as input) circular success |
+| C11 | **Witnesses** | Measure the output against things outside the system. Each can show only some things (below). | atu-nlp-wiki decides how success is measured | Skousen (private, counts only); the gold study (w303); Stan's read-aloud; the hotspot detector (m186: a detector, never a criterion) | (when misused as input) circular success |
+| C14 | **Evaluation design** | The metric, the floors, the dev/test split, and the walls (w292, w303, w304) | atu-nlp-wiki | the wiki's rulings and gold-study plan | a bad engine, when the metric is what is wrong |
 | C12 | **Delivery** | The published edition and the site | readers-bofm | `v5-published/`, bomreader.com | — |
 | C13 | **Operators** | The sessions that read, relay, build and audit | each repo's session | session JSONLs; peer messages | a "rule problem" that is really a relay error |
+
+C14 and the witness limits below were added on 2026-12-13 from the wiki's review of this page. The wiki's own theory-side map is `atu-nlp-wiki/admin/component-map.md`, linked from its Start-Here.
+
+**What each witness can show** (the wiki's reading):
+- **Skousen** is one editor. He is a gauge for sizing values and a diagnostic, not a test of the thesis's first tier.
+- **The gold study** is Stan measuring the engine and himself, not agreement between annotators. Under w113, the first tier's test as specified is not run.
+- **Only the reading-benefit test** (not built) witnesses the second tier.
+
+**Stan sits in both C5 and C11.** He rules, and he is also a witness. This is the live circularity on the thesis page. The guards are the blind test chapters, the retests, and Skousen as an independent second reading.
 
 ---
 
@@ -54,6 +64,13 @@ flowchart TB
   end
   C10{{"C10 Consistency harness"}}
   C11[/"C11 Witnesses"/]
+  C14["C14 Evaluation design<br/>metric · split · walls"]
+  DEB["Open debates<br/>(wiki)"]
+  STAN(("Stan"))
+  STAN --> C5
+  STAN -.->|"also a witness: guarded by<br/>blind test chapters, retests"| C11
+  C14 --> C11
+  DEB -->|"where a side-by-side build earns its cost"| C7
 
   C3 -->|"fixed grounds"| C6
   C4 -->|"claims a rule rests on"| C6
@@ -95,6 +112,10 @@ That gives three kinds of setting, and today the code does not tell them apart:
 | **Fixed ground** | what a clause is; Chafe's account of the attention span | A constant with a source. It changes only if the scholarship changes. | Mixed in with everything else in code and canon |
 | **Theory switch (dynamic)** | whether a finite adverbial clause takes its own line | A named setting tied to one hypothesis claim (C4). Its value comes from the theory. Alternative builds can be laid side by side and witnessed. | Hard-coded, or a `SEAM_` flag that m147 (4) and m185 (3) would retire as a rollout switch |
 | **Rollout switch** | a new rule on its way to shipping | Temporary. Becomes the default with its flag deleted. | 8 shipped flags not yet retired and 17 still off (loop_health, 2026-12-13) |
+
+**The wiki's kind list** (2026-12-13): `atu-nlp-wiki/admin/kind-sort/kinds-2026-12-13.md`, with a TSV row for each item. This is the one copy; it is not repeated here. It sorts all 155 rows of the 2026-12-12 sort into five kinds: F fixed ground, T theory switch, P preference, S sized, and X not a break rule. It is the wiki's analysis, not yet audited. Stan confirms the switches under w309 (parked). Two points shape the mechanism:
+- **A switch belongs to a thesis claim, not to a rule.** There are seven, TC1–TC7: openings, trailing clauses, complements that predicate, phrases past about 10 words, sub-clausal members and verb pairs, relatives, and cues. Each flips every rule listed under it. Stan's example, whether a finite adverbial clause takes its own line, is under TC1.
+- Chafe's bands are F. The 25-word bound is S, because it is a proxy. The subject bars are F, and w308 decides whether they may stay bars.
 
 **The collision to avoid:** m185 (3) retires switches. Applied to a theory switch, it would delete the one place where the theory stays open. **m187** (pending) asks Stan to separate the two before switch retirement runs.
 
@@ -180,13 +201,13 @@ flowchart TB
 
 ## 6. Components missing or under-built
 
-These came from drawing the diagrams. Each needs a check before it becomes work.
+These came from drawing the diagrams. The wiki confirmed items 1 and 3–7 on 2026-12-13; item 2 is m187, built on the wiki's kind list (§3). Each still needs a check before it becomes work.
 
 1. **A kind tag on every ruling and rule** (G / M / C / L / W …). Without one, §5's test stops at C6, and a theory question gets patched as a rule. The wiki's sort is a first draft, and most of its tags are Claude's analysis.
 2. **Theory switches as their own kind of setting** (§3, m187).
 3. **A parse measure on its own,** separate from the layout, so that C2 faults stop showing up as C8 faults. **Owed:** check which parse yardstick is live. FW-WITNESS says the BoFM gold is retired.
 4. **A record of what made each break:** for every line break in v5, whether it came from an input break, an engine rule (by ID), a ruled step, a pin or a hold. The first question in §5 needs it. **Owed:** check how much of this the engine's reason strings and the publish steps already record.
-5. **A spec of what a line is for.** The oral and silent editions, and Stan's w305 *"what i can read out (silently)"*, describe the product. That is not the same as the hypothesis, which is about thought. A rule can be right for the thesis and wrong for the reader, or the reverse.
+5. **A spec of what a line is for.** The oral and silent editions, and Stan's w305 *"what i can read out (silently)"*, describe the product. That is not the same as the hypothesis, which is about thought. A rule can be right for the thesis and wrong for the reader, or the reverse. The wiki notes that w199's *"a chunk a reader can take in as it stands"* is a claim about the product that now sits inside the thesis.
 6. **The operators as a source of fault (C13).** Relay errors and recalled claims are a real fault class, and so far the only checks on them are the verify-before-claim rules.
 7. **Versions.** Which rules and settings built which verse, so that a change of theory setting knows what it must rebuild and witness again.
 

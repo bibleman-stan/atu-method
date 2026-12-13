@@ -12,8 +12,8 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 - **(a) Three kinds, kept apart. (Recommended.)**
   - Every setting the rules read is labelled in the framework as one of: a *fixed ground* (a constant, with its source); a *theory switch* (a named setting tied to one claim on the wiki's thesis page, its value set by the wiki, kept permanently, and buildable both ways so the two layouts can be witnessed side by side); or a *rollout switch* (retired under m147 (4) / m185 (3)).
   - readers-bofm keeps theory switches in a separate list in `edition-flags.json`, which retirement never touches.
-  - Which rules are theory-conditional is the wiki's call. The wiki's rule/hypothesis sort (the G/M/C kinds) is the draft.
-  - m185 (3) waits for that list, so that it does not retire a theory switch.
+  - **One switch per thesis claim, not per rule.** The wiki's kind list (2026-12-13, `atu-nlp-wiki/admin/kind-sort/kinds-2026-12-13.md`) names seven, TC1–TC7, each flipping every rule under it. Your FAC example is TC1 (openings). Which rules count as theory-dependent is the wiki's call; you confirm the switches under w309 (parked).
+  - m185 (3) retires no flag whose rule the list marks T. readers-bofm has agreed.
 - **(b) Tag only, no mechanism.** Mark each rule's kind in the framework, but keep the code as it is. This is cheaper. A change of theory would still mean editing code, and retirement could still delete a theory switch unless someone remembers.
 - **(c) Leave as is.**
 
