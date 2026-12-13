@@ -1,6 +1,6 @@
 # Pending Decisions — atu-method
 
-Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-log.md`](method-decision-log.md). How this file works: [`4-process/decisions-convention.md`](4-process/decisions-convention.md). (next: **m183**)
+Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-log.md`](method-decision-log.md). How this file works: [`4-process/decisions-convention.md`](4-process/decisions-convention.md). (next: **m184**)
 
 ## Open
 
@@ -17,3 +17,17 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 **Cons:** (a) leaves the evidence documents' claims public until the list comes back; any history exposure remains until you decide on a rewrite.
 
 **Evidence:** readers-bofm report of 2026-12-12 (counts only); m180 in the decision log. **Follow-up counts (readers-bofm, 2026-12-12, nothing edited):** the three evidence documents carry the clause 34 times, but only 3 verse keys sit beside it (2 in one document, 1 in another; the third document's 31 are per-rule rate rows with no verse key), so the exposure there is small. `v0-skousen-restorations.json` holds 10 word-level restoration readings (fields: reference, operation, anchor, inserted words, source, clausal warrant), not break positions; whether its inserted words come from Skousen's text is not yet established, and your w280 rule forbids Skousen's wording in the public base, so readers-bofm is asked to say, counts only, how many entries cite which kind of source (manuscript or edition versus Skousen) before you decide on that file. **Answer (readers-bofm, same day):** the file has 4 entries (the "10" was a count of mentions of the word), all 4 cite Skousen as source, none a manuscript or edition; the file's documentation says they restore 1830 readings (which would be an edition reading), but as written the file does not meet w280 (cited to manuscript or edition). It feeds published words: `bofm_generate.py` applies the 4 restorations to the verse text before the parse, so 4 published verses carry them; any change must keep the words and change only the source text, or the words-identical parity gate trips. **Proposed follow-on, with this decision:** check each of the 4 against an 1830 printing (public domain); where the words are in the 1830 text, re-cite the source field to that printing (source text only, words unchanged, parity gate green); where they are not, bring the entry to you, because a restoration that rests only on Skousen's text is outside w280. **No 1830 text is on disk** (find_reference.py, calibration passing, 21 shelves: no 1830, Grandin, Palmyra or 1837 text; the only candidates by name are Skousen's volume, which is not to be opened, and an image PDF). The check therefore needs a fetch of a public-domain 1830 first-edition scan or transcription (Internet Archive scan or Wikisource; not the Joseph Smith Papers transcription, which is not public domain), into its own folder, treated as untrusted. That fetch is part of the m182 go: it reads a public-domain text and writes nothing to any repo.
+
+### m183 - The two comma-before verses the w172 rule cannot tell apart
+
+**Ask:** your w172 ruling (part 2) excludes an "as if / as though" clause with a comma before it. The standing rule (FW-PUNCT; commit bf84e1b, which keyed on a comma, was switched off) bars any engine rule from testing a comma, the same collision as w297 (m175 (a)). readers-bofm built no discriminator by structure. Counts of what the exclusion removes: part (2) 7 sites with a comma before the clause, all broken (joined words 11, 17, 18, 20, 25, 26, 28; 1 would join at 15 words or fewer); part (1) 1 site (broken, 18 words, 25 syllables, inside the bound). A structure-only rule therefore joins 2 verses your wording would leave broken (1 in part 2, 1 in part 1). What should happen to those 2?
+
+**Options:** (a) hold those 2 verses at their published (broken) lines under a named hold, exactly as with the four w297 verses, and record the comma exclusion as an implementation limit; (b) let the rule join them (your wording is read as a weight the comma only lightens, not a bar); (c) a documented narrow FW-PUNCT exception for this class (a comma test).
+
+**Recommendation:** (a). It keeps every published line your wording leaves broken and costs 2 held verses; w244 says where unsure, no break change, and it avoids the punctuation exception.
+
+**Why:** the rule cannot see the comma, your wording depends on it, and an unnamed join would move two lines against your stated exclusion.
+
+**Cons:** (a) adds two holds whose stated reason is a limit, not a finding; (b) overrides your exclusion for 2 verses; (c) breaks never-key-on-punctuation.
+
+**Evidence:** readers-bofm counts of 2026-12-12; m175 and m177 in the decision log; verse-level set private.
