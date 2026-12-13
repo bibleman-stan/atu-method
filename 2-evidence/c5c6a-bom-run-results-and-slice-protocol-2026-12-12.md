@@ -74,3 +74,18 @@ Strict rule (accepted by both lenses): A 10, B 2, both small and driven by the s
 ## Whole-chain relabel counts for complement-wh A and B (readers-bofm, scratch worktree, counts only; not re-run by atu-method)
 
 Harness calibrated first: no-edit chain equals the live published edition in 6,604 of 6,604 verses; the plant (every ccomp with a relative-word child, 21 of 40 edits surviving) moves 2 verses. B: 9 of 24 edits survive the load-time repairs and the audited-tokens layer; the chain moves 2 verses, each one line fewer. A: 44 of 93 edits survive; the chain (engine run in reach mode, because its own calibration refuses the relabel) moves 1 verse, one line more, and that verse is the engine's own FRAME_JOIN must-find, which is ruled to stay on one line. Generate layer alone: B 0, A 14, plant 0. The edits that do not survive are held by the audited-tokens file (A 49; B 11 plus 4 by a load-time repair), so any real application first needs that layer to change, which reverses an audit-wins ruling on those tokens. Consequence: a live relabel of A is not held by the chain (it splits a ruled must-find) and B is a two-verse change; both stay silver in the correction log under m173 (a). Nothing applied.
+
+## Audit round 2 for complement-wh A and B (span rule fixed; two lenses re-run, line-blind; key opened after both reported; counts only)
+
+Same 202 items, A clause span rebuilt to the wh-clause's own verb dependents, B items carry the embedded flag and the intended head. Delegated audit, scored by atu-method; same-family agreement only.
+
+| Group | Items | Over-merge accept | Over-merge reject | Atomicity accept | Atomicity reject |
+|---|---|---|---|---|---|
+| A must-find | 20 | 19 | 0 | 19 | 1 |
+| A must-not | 20 | 0 | 12 | 0 | 12 |
+| B must-find | 20 | 20 | 0 | 19 | 1 |
+| B must-not | 20 | 0 | 20 | 0 | 20 |
+| A real | 93 | 92 | 0 | 66 | 27 |
+| B real | 29 | 23 | 4 | 18 | 7 |
+
+Calibration passes: no must-not was accepted by either lens (the unsure ones are not accepts), and both lenses find what they must find (A 19 of 20 each, B 20 and 19 of 20); the atomicity lens now discriminates on A (round 1 did not). Accepted by both lenses: A 66 of 93, B 18 of 29. Of those survivors, Stan had judged 31 A items and 11 B items: A 30 sided with the readers and 1 with the parse; B 11 with the readers. The one A item Stan sided with the parse on is removed from the survivors (the human judge outranks the lenses), so survivors are A 65 and B 18; 35 A and 7 B survivors are lens-only (no human check). Rejects: embedded and direct questions called relatives, a noun before a candidate free relative, wrong antecedent nouns, span faults. Survivors go to the silver correction log only (m173 (a)); nothing enters the live parse; the live relabel results above stand.
