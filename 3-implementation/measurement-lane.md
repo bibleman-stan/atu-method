@@ -49,16 +49,17 @@ Nothing is written to readers-bofm's repo except by readers-bofm. That is the m5
   - Counts may go to atu-method's `2-evidence/` and to the wiki.
   - The private reviews folder takes only: verse keys from the pin, hold and override lists; anything derived from Skousen's or Parry's line data; and anything from licensed material. Never their break positions, in any public file (readers-bofm `CLAUDE.md`).
   - The 2013/2020 LDS text is consult-only and never copied out.
+- **Licensed material is read where it already lives.** Lever 2's trials read PPCHE-derived gold and batches from Stan's private substrate folder. The trial script names that folder itself; it is outside every repo and happens to sit in a synced folder. It is read by path, never linked into an export and never copied. Only counts leave it (the licensed-material rule). The synced-root refusal guards against *placing* links into a synced folder. It does not forbid reading a source that is already kept there.
 - **The deciding gates stay with readers-bofm.** atu-method's measurement can recommend a change. Only readers-bofm's identity chain and ship gate, with Stan's typed OK, can ship it.
 
 ## What moved on 2026-12-13
 
 - **To atu-method:**
-  - the per-item reach of m88's carry-over (FW-ACT's six kinds), once readers-bofm commits its switches default-off;
+  - the per-item reach of m88's carry-over (FW-ACT's six kinds), once readers-bofm builds and commits its switches default-off. No carry-over code exists in the committed engine yet. Items 1–4 and 6 are new code; item 5, describing relatives, is SEAM_A1_DESC under m188 (a);
   - FW-GAUGE packs;
   - TF 1.1's leak and reader gates;
   - m186's hotspot detector, phases 1 and 2;
-  - lever 2's C5, C6 and C7 trials;
+  - lever 2's C5, C6 and C7 trials, including their question builders. None exists yet (readers-bofm ledger LEVER2_C5_NOT_BUILT and LEVER2_C6_C7_TRIAL_NOT_STARTED). atu-method writes them against readers-bofm's committed `ppche/lever2_trial.py`;
   - the "such as:" parse-class diagnosis.
 - **Stays in flight at readers-bofm, finished there:** A1's additivity rerun (a1np8gr2), the describing part's reach (a1np8h) and its ship gate (m188 (a)), and provenance v2's design and build. These are changes, or already running.
 
