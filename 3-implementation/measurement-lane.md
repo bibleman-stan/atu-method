@@ -94,6 +94,9 @@ Stan, 2026-12-13: readers-bofm should be *"largely/mostly doing things moving th
   - SEAM_FROM_OBJ (w112 (e)): the class is grounded, its force as a bar is not (FW-BASIS, w65 (a); w308's territory).
   - SEAM_W108B (w108 (b) (2)): contested, but as built it releases only at Alma 41:2.
 - The wiki re-grounds W121 (Croft under w133 (a)) and the force of the *from*-phrase bar as its next work.
+- **Re-grounding results (wiki 28d5ae1, `admin/regrounding-2026-12-13/report.md`):**
+  - W121: a *required* content clause stays with its verb on w254 and w260 (CGEL p.221), with Croft as agreeing speech evidence only. Still open: whether every speech, thought and knowledge verb's clause is required (w260 not yet applied verb by verb). The wiki tests that next.
+  - FROM_OBJ: an obligatory *from*-phrase is awaited, so w254 bars the break. An optional one is a bar on w112 alone, and is now on w308's list (waiting on Stan). The wiki's suggested reading, a bar for obligatory and a strong join weight for optional, changes the rule's force, so it is a ruling. The framework stays as it is until w308 is ruled. atu-method supplies the switch's reach to w308, by side of the outer bound.
 
 **The reach run (readers-bofm's own commands, 2026-12-13):**
 - Engine: `seam_sim.py <out_dir>`. Shipped switches are the defaults in `edition-flags.json`, and environment variables override them (`edition_flags.apply()`).
