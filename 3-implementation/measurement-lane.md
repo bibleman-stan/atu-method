@@ -113,7 +113,19 @@ Stan, 2026-12-13: readers-bofm should be *"largely/mostly doing things moving th
 - A real export of readers-bofm `acd84ff` linked 9 gitignored inputs; it was removed with `remove` on 2026-12-13. The export of `241c830` linked 9 inputs with 0 missing.
 - The engine (`seam_sim`) imports from the export under readers-bofm's interpreter.
 - `verify` showed the linked inputs unchanged afterwards.
-- **A full engine run from an export has not been done yet.** The first real measurement is that test.
+- Full engine runs from the export of `241c830` have been done: a baseline plus one run per switch for the 12 grounded switches (m190 round 1, `2-evidence/m190-ship-list-2026-12-13.md`). 115 files each, calibrations passing, and `verify` ok afterwards.
+
+## The UD class queue (atu-nlp-wiki `admin/ud-program.md` item 5; atu-method orders it)
+
+Status on 2026-12-13, from readers-bofm's git log and `readers-bofm/Open-Work.md` l.323-348: **no class has been repaired in the parse data** (`v0-cache`). Two are worked around inside the engine: where-relatives by `SEAM_WHERE_REL`'s re-attachment (readers-bofm aec4f87, shipped for eight verses in 45aed16), and reason *for* read by its role, not its tag (a36, 3953a1a). The wiki's watch reads NEVER, which is correct.
+
+Order, with the reason for each place. A fix belongs in the parse, not the engine, because every rule and the TF data then see the same tree:
+1. **Where-relatives:** one rule decides (mode (a)). Move `SEAM_WHERE_REL`'s re-attachment into a deterministic repair at load (`parse_repair.py`, beside WO_CLAUSE), with the must-finds and must-nots already in Open-Work l.335-337, then retire the engine switch's own re-attachment. Cheapest, and it already has its gate.
+2. **The misattached appositive *that*** (w96's eight plus one; Open-Work l.338-342): judgment per case, so two line-blind lever-2 readers into `v0-cache` with the `validate.py` gate. Small, and its readers' list exists.
+3. **Correlatives** (CORRELATIVE_FAMILY_MISPARSE; Open-Work l.332-334): the largest class (inasmuch as 0/31 recalled, as much as 1/8, according as 2/20), but the candidate list is still owed and every case needs two readers. readers-bofm builds the candidate list first. atu-method then measures the published breaks it touches before the readers start.
+4. ***for* read as ADP** (two verses) and **a PP on the verb's noun** (one verse): too small to rank on reach, so they go into the lever-2 queue next to the C5-C7 trial.
+
+The order is by cost and readiness, because per-class reach on the published breaks has not been measured. atu-method measures it from an export once each class's candidate list exists, and re-orders if the reach says otherwise.
 
 ## The incident behind the root rules (2026-12-13)
 
