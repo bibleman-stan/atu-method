@@ -36,3 +36,20 @@ Purpose: the only route above silver is a blind human preference test.
 5. **Conflicts** with the wiki's a21/a32 rulings go to Stan, not scored.
 6. **Privacy.** The slice files stay in readers-bofm's private folder; no verse key or Book of Mormon wording enters a public repo; only counts.
 7. **Who judges is Stan's to name (open).**
+
+## Result of the C6a blind slice (Stan judged, 2026-12-12; scored by readers-bofm after in-script calibration; counts only)
+
+Single human judge (Stan), 140 items, 100 judged plus 40 control, scored under the rules fixed before any answer. Same-family readers and auditors show agreement only; plants only, no check on real parse rows.
+
+| Judged cell | Items | Readers' side | Parse's side | Tie / unsure | Reader-side share | Wilson 95% lower |
+|---|---|---|---|---|---|---|
+| complement-wh | 61 | 57 | 4 | 0 | 93.4% | 84.3% |
+| relative-that | 28 | 27 | 1 | 0 | 96.4% | 82.3% |
+| relative-wh | 6 | 3 | 3 | 0 | 50.0% | 18.8% |
+| complement-that | 2 | 2 | 0 | 0 | 100% | 34.2% |
+| span lane | 3 | 3 | 0 | 0 | 100% | 43.8% |
+| **All judged** | 100 | 92 | 8 | 0 | 92.0% | 85.0% |
+
+Rule verdict: "evidence" (lower bound above 0.5 on at least 100 answered). Control stream: 40 items, decoy side taken 2, parse side 38 (decoy share 5.0%, Wilson 1.4% to 16.5%): not void. Cells with fewer than about 30 items are descriptive only.
+
+What this supports and what it does not. It supports: on the both-differ C6a items, one judge applying the written tests preferred the readers' reading over the parse in complement-wh and relative-that. It does not support: any claim about the C6a items where readers and parse agree (the large majority of firings); any claim for relative-wh, complement-that or the span lane (too few); any claim about C5 (not judged); a general claim that readers beat the parse. Limits: one judge; the cards' wording was written by the build session from the readers' option definitions, so the instrument is not independent of the readers; the judged pool is selected (both readers agree and differ from the parse). Status stays silver and provisional; nothing enters the live parse. What to do with the result is m171.
