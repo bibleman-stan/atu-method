@@ -97,18 +97,36 @@ def calibrate_unclassified(ledger: dict) -> None:
     assert got == ["SEAM_ZZ_PROBE"], f"must-find only the unruled default-off probe, got {got}"
 
 
-def train_findings(ledger: dict, engine: dict, shipped: dict) -> list:
+M187_DESIGN = BOFM / "4-process/design-m187-theory-switches-2026-12-13.md"
+
+
+def t_rule_holds(text: str) -> set:
+    """m187's design keeps a shipped rollout flag that carries a T rule as a flag until its sites read tc_current
+    ("a shipped rollout flag that carries a T rule (W172, W176_TWO_FRAMES, ...) folds into its claim only after ...").
+    Read from the design itself so the two cannot drift; names gain the SEAM_ prefix the engine uses."""
+    m = re.search(r"carries a T rule \(([^)]*)\)", re.sub(r"\s+", " ", text))
+    return {"SEAM_" + n.strip() for n in m.group(1).split(",")} if m else set()
+
+
+def train_findings(ledger: dict, engine: dict, shipped: dict, holds: set = frozenset()) -> list:
     """m147 (4-process/bofm-release-train.md): the in-flight cap, and shipped switches whose flag is not yet retired
-    (shipped through the edition flags while the engine default is still off)."""
+    (shipped through the edition flags while the engine default is still off). A flag m187's design holds (a T rule,
+    not yet reading tc_current) is reported as held, not as owed (2026-12-13: readers-bofm caught SEAM_W172 and
+    SEAM_W176_TWO_FRAMES listed as owed)."""
     rows = []
     t = ledger.get("release_train", {})
     fl, cap = t.get("in_flight", []), t.get("cap", 3)
     if len(fl) > cap:
         rows.append(("WARN", f"release train over its cap ({len(fl)} in flight, cap {cap}): {', '.join(fl)}"))
-    retire = sorted(n for n, dflt in engine.items() if dflt == "0" and str(shipped.get(n, "0")) == "1")
+    shipped_off = sorted(n for n, dflt in engine.items() if dflt == "0" and str(shipped.get(n, "0")) == "1")
+    retire = [n for n in shipped_off if n not in holds]
+    held = [n for n in shipped_off if n in holds]
     if retire:
         rows.append(("WARN", f"BoFM switches shipped but flag not retired ({len(retire)}) - make each the default and "
                              f"delete its flag (m147 (4)): {', '.join(retire)}"))
+    if held:
+        rows.append(("ok", f"BoFM shipped flags held as flags by m187's design until their T rule reads tc_current "
+                           f"({len(held)}): {', '.join(held)}"))
     return rows
 
 
@@ -121,6 +139,12 @@ def calibrate_train() -> None:
         f"must-find only the shipped default-off flag, got {got}"
     assert train_findings({"release_train": {"cap": 3, "in_flight": ["a", "b", "c"]}}, {}, {}) == [], \
         "must-not: a queue at its cap"
+    holds = t_rule_holds("a shipped rollout flag that carries a T rule (W172, ZZ_T) folds into its claim only after")
+    assert holds == {"SEAM_W172", "SEAM_ZZ_T"}, f"must-find the design's named T-rule flags, got {holds}"
+    got = train_findings({}, {"SEAM_ZZ_T": "0", "SEAM_ZZ_SHIP": "0"}, {"SEAM_ZZ_T": "1", "SEAM_ZZ_SHIP": "1"}, holds)
+    assert "SEAM_ZZ_SHIP" in got[0][1] and "SEAM_ZZ_T" not in got[0][1] and got[1][0] == "ok" and "SEAM_ZZ_T" in got[1][1], \
+        f"must-not: a held T-rule flag is not owed retirement; must-find it reported as held, got {got}"
+    assert t_rule_holds("unless it carries a T rule, no list") == set(), "must-not: the l.38 phrase without a list"
 
 
 RETIRED = "retired"  # a retired switch is shipped: its flag became the engine's default constant (m147 (4))
@@ -192,7 +216,10 @@ def check() -> list:
         rows.append(("FAIL", f"BoFM switches off and never ruled on ({len(loose)}) - classify each in the ledger's "
                              f"unshipped_switch_status: {', '.join(loose)}"))
     calibrate_train()
-    rows += train_findings(ledger, engine_switches(), shipped_flags())
+    holds = t_rule_holds(M187_DESIGN.read_text(encoding="utf-8")) if M187_DESIGN.exists() else set()
+    if not holds:
+        rows.append(("WARN", f"m187 design's T-rule flag list not found ({M187_DESIGN.name}); every shipped flag reads as owed"))
+    rows += train_findings(ledger, engine_switches(), shipped_flags(), holds)
     calibrate_stranded()
     stuck = stranded(ledger, engine_switches(), shipped_flags())
     if stuck:
