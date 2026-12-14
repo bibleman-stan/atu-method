@@ -9,8 +9,8 @@ no turnOrigin, a non-meta user record that is not a tool result or a relayed wra
 compaction summaries are never his words. IDE-attached text is stripped. A pasted block is never his word: its verses
 are kept as a pointer (session + line) under the label "you pasted", without its text.
 
-Blinding (w304): verses of an unscored test chapter (split "test" in the state file and no backend/scores/<ch>.json)
-are left out entirely; they return when the chapter is scored.
+Blinding (w304): verses of an unscored test chapter (split "test" in the state file and no whole score file, per
+gold_snapshot.scored) are left out entirely; they return when the chapter is scored.
 
 Privacy: refuses an output folder inside any git repository (the file holds Stan's verbatim words).
 
@@ -23,6 +23,9 @@ Calibration (refuses to write unless all pass, on the sessions given):
 """
 import json, re, sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gold_snapshot import scored  # noqa: E402  (one definition of "scored" for every gold script)
 
 BOOKS = [
     (r"1\s*ne(?:phi)?", "1 Ne"), (r"2\s*ne(?:phi)?", "2 Ne"), (r"3\s*ne(?:phi)?", "3 Ne"), (r"4\s*ne(?:phi)?", "4 Ne"),
@@ -169,8 +172,7 @@ if __name__ == "__main__":
     if in_repo(gold):
         sys.exit(f"refusing: {gold} is inside a git repository; earlier word holds Stan's verbatim words")
     S = json.loads((gold / "gold-study-state.json").read_text(encoding="utf-8"))
-    sealed = {ch for ch, sp in (S.get("split") or {}).items()
-              if sp == "test" and not (gold / "backend" / "scores" / f"{ch}.json").exists()}
+    sealed = {ch for ch, sp in (S.get("split") or {}).items() if sp == "test" and not scored(gold, ch)}
     recs = []
     for p in paths:
         r = harvest(p)

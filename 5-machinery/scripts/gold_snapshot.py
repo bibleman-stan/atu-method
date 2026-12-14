@@ -8,7 +8,8 @@ What it does, in order:
      Warns about set-aside and conflicted copies in the gold folder.
   3. SEALS every unscored test chapter (w304: "no agent reads unscored test marks"): everything keyed to such a
      chapter - its verse records, log entries, retests, sections, passes - goes to sealed/, which is NOT tracked by
-     git. A test chapter is scored only when backend/scores/<chapter>.json exists (written by readers-bofm's scorer).
+     git. A test chapter is scored only when a whole score file exists under backend/scores/ (written by
+     readers-bofm's gold_study_score.py; see scored()).
   4. Writes the open part to open/state.json and copies backend/ files (not backend/witness/) into open/backend/.
   5. Commits to git only if something changed, with a summary computed from the parsed JSON: per chapter, verses
      committed / revised / frozen since the last snapshot; sealed chapters by count only.
@@ -61,10 +62,21 @@ def write_atomic(path, text):
     sys.exit(f"refusing: cannot replace {path}")
 
 
+def _complete_score(p, ch):
+    """A score file counts only when it is whole: a JSON object naming this chapter and its write time
+    (a crash mid-write leaves a partial file, which must not unseal the chapter)."""
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    return isinstance(d, dict) and d.get("chapter") == ch and bool(d.get("written"))
+
+
 def scored(gold, ch):
-    """A test chapter is scored once a score file exists: scores/<ch>.json, or any scores/<ch>/<commit>.json."""
+    """A test chapter is scored once a whole score file exists: scores/<ch>.json, or any
+    scores/<ch>/<commit>-holds-<on|off>.json (readers-bofm gold_study_score.py)."""
     d = Path(gold) / "backend" / "scores"
-    return (d / f"{ch}.json").exists() or any((d / ch).glob("*.json"))
+    return _complete_score(d / f"{ch}.json", ch) or any(_complete_score(p, ch) for p in (d / ch).glob("*.json"))
 
 
 def split_state(S, gold):
@@ -122,14 +134,22 @@ def calibrate():
         ok = ("TESTMARK" not in blob and '"4": "b"' not in blob and "DEVMARK" in blob and sc == {"Test 1"}
               and "TESTMARK" in json.dumps(X))
         (Path(td) / "backend" / "scores").mkdir(parents=True)
-        (Path(td) / "backend" / "scores" / "Test 1.json").write_text("{}", encoding="utf-8")
+        whole = json.dumps({"chapter": "Test 1", "written": "2026-12-14T00:00:00Z"})
+        (Path(td) / "backend" / "scores" / "Test 1.json").write_text(whole, encoding="utf-8")
         O2, X2, sc2 = split_state(S, td)
         ok &= ("TESTMARK" in json.dumps(O2)) and not sc2
     with tempfile.TemporaryDirectory() as td:                       # the per-commit layout unseals too
         (Path(td) / "backend" / "scores" / "Test 1").mkdir(parents=True)
         _, _, sc3 = split_state(S, td)
         ok &= sc3 == {"Test 1"}                                     # an empty folder is not a score
-        (Path(td) / "backend" / "scores" / "Test 1" / "15da9d2.json").write_text("{}", encoding="utf-8")
+        f = Path(td) / "backend" / "scores" / "Test 1" / "15da9d2-holds-on.json"
+        f.write_text(whole[:20], encoding="utf-8")                  # a partial write is not a score
+        _, _, sc5 = split_state(S, td)
+        ok &= sc5 == {"Test 1"}
+        f.write_text(json.dumps({"chapter": "Test 2", "written": "x"}), encoding="utf-8")
+        _, _, sc6 = split_state(S, td)                              # another chapter's score is not this one's
+        ok &= sc6 == {"Test 1"}
+        f.write_text(whole, encoding="utf-8")
         _, _, sc4 = split_state(S, td)
         ok &= not sc4
     print(f"calibration (planted test mark sealed until a score file exists; dev mark open): {'pass' if ok else 'FAIL'}")
