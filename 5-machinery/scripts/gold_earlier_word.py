@@ -157,9 +157,15 @@ def in_repo(path):
 if __name__ == "__main__":
     import time
     args = sys.argv[1:]
-    if len(args) < 3 or args[0] != "--gold":
+    cfg_p = Path.home() / ".gold-study.json"
+    cfg = json.loads(cfg_p.read_text(encoding="utf-8")) if cfg_p.exists() else {}
+    if len(args) >= 3 and args[0] == "--gold":
+        gold, paths = Path(args[1]), args[2:]
+    elif not args and cfg.get("gold") and cfg.get("projects"):   # no arguments: every session record in the
+        gold = Path(cfg["gold"])                                   # configured project folders
+        paths = [str(f) for d in cfg["projects"] for f in sorted(Path(d).glob("*.jsonl"))]
+    else:
         sys.exit(__doc__)
-    gold, paths = Path(args[1]), args[2:]
     if in_repo(gold):
         sys.exit(f"refusing: {gold} is inside a git repository; earlier word holds Stan's verbatim words")
     S = json.loads((gold / "gold-study-state.json").read_text(encoding="utf-8"))

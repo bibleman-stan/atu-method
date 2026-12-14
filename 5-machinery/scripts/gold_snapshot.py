@@ -25,6 +25,12 @@ from pathlib import Path
 STATE = "gold-study-state.json"
 
 
+def local_config():
+    """Folder locations from ~/.gold-study.json (machine-local, in no repository): {gold, history, data, projects}."""
+    p = Path.home() / ".gold-study.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
 def chapter_of(ref):
     return ref.rsplit(":", 1)[0]
 
@@ -141,8 +147,11 @@ def ensure_repo(hist):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--gold", required=True); ap.add_argument("--history", required=True)
+    cfg = local_config()
+    ap.add_argument("--gold", default=cfg.get("gold")); ap.add_argument("--history", default=cfg.get("history"))
     a = ap.parse_args()
+    if not (a.gold and a.history):
+        sys.exit("give --gold and --history, or put them in ~/.gold-study.json")
     gold, hist = Path(a.gold).resolve(), Path(a.history).resolve()
     if "dropbox" in str(hist).lower():
         sys.exit("refusing: the history folder must not be inside Dropbox")

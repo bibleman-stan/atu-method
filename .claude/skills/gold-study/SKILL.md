@@ -1,0 +1,47 @@
+---
+name: gold-study
+description: Read Stan's line readings from the gold-study record instead of searching chat transcripts. Use before saying what Stan thinks about how a Book of Mormon verse should be lined, before proposing or reviewing any verse-level layout change, before citing Stan on a verse, when a gold chapter is committed or frozen, or when asked about the gold study's state, ledger, scores or back end.
+---
+
+# Gold study: where Stan's verse readings live
+
+Stan (2026-12-14): his feedback should not live "scatter-shot thru various claude chat jsonl records". The gold-study record is the single place for it. Design and rulings: `2-evidence/gold-study-build-plan-2026-12-13.md`, "Back end".
+
+## Read it
+
+```
+py -3 -I 5-machinery/scripts/gold_ledger.py
+```
+
+No arguments are needed. The folder locations come from `~/.gold-study.json`, which is machine-local and in no repository. Never write those paths into a tracked file.
+
+The command takes a snapshot first, so every read is also recorded in the change history. It then writes `ledger.md` in the private gold folder (`"gold"` in the config). Read that file. It holds:
+- a chapter table with the split and whether the chapter binds;
+- for each committed verse: Stan's lines, reason, note, unsure (`?`) and "awaits more" marks, the difference from the published lines, and his earlier word.
+
+To refresh the earlier word from the latest session records, run `py -3 -I 5-machinery/scripts/gold_earlier_word.py` with no arguments.
+
+## What binds
+
+- **w314:** only line judgments from the gold apparatus bind. Chat remarks are earlier word, a witness, never a ruling.
+- **A dev chapter binds when frozen, a test chapter after its one score** (w304 (1)(a)). The frozen copy (`S.sections`, and the `frozen/` file) is the binding version. A revision after the freeze does not bind until Stan freezes again.
+- **w317 (a):** frozen gold stands on the reader until a line is reopened by one of four conditions:
+  1. his blind retest disagrees;
+  2. the line breaks a ruled rule (w314 (2));
+  3. a later class ruling fitted from aggregated gold covers it;
+  4. a misreading.
+
+  A reopened line goes back to him as a question in `backend/replies-atu-method.json`. It changes only when he freezes again.
+- Gold never rewrites a rule by itself and is never an engine input. Act on it as a class through the usual gate, never one verse at a time.
+
+## Never
+
+- **Never read a sealed test chapter.** The history's `sealed/` folder and any test chapter without `backend/scores/<chapter>.json` stay unread, by agents and by scripts that print (w304). The ledger shows them as counts only.
+- **Never show Stan's earlier word for a verse he hasn't committed** (the page blinds it the same way).
+- **Never label anything "your words" unless he typed it.** Pasted blocks are pointers. Rulings that only cite the verse are "ruled class". Delegated rulings are "delegated (Claude's)".
+- **Never write the state file.** The page is its only writer. Sessions write only their own `backend/` files, in the page's formats:
+  - `earlier-<repo>.json`: `{writer, version, data: {ref: [{kind, text, src}]}}`
+  - `replies-<repo>.json`: `{writer, version, data: [{id, ref, from, asked, text, question}]}`
+  - `review-skip-<repo>.json`: `{writer, version, data: {"<ref>#<gap>": reason}}`
+
+  Each is written to a temporary file and then replaced.

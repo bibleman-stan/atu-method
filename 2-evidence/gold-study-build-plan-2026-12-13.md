@@ -126,8 +126,24 @@ During the build:
 - `gold_earlier_word.py --gold <private gold folder> <session JSONLs>` writes `backend/earlier-atu-method.json` in the page's format (wiki 47029bf: {writer, version, data: {ref: [{kind, text, src}]}}; pasted pointers under a field the page does not read): 214 verses, 38 of them with Stan's typed words; pasted blocks are pointers. Unscored test chapters are left out. It refuses an output folder inside a repository.
 - `gold_ledger.py --gold … --history … --data <page data folder>` runs the snapshot first and writes the private ledger file (in the private gold folder): the chapter table, then per committed verse the lines, reason, note, unsure and awaits marks, the difference from the published lines, and the earlier word.
 
+**Session wiring is a skill, not a CLAUDE.md line.** Stan, in the wiki session on 2026-12-14: "putting stuff in claude.md is almost always the least effective optin … if you're just piling up stuff there, it prob does nothing and needs a hook, skill or guard or sthg". So atu-method's wiring is the repo skill `gold-study`. The scripts read their folder locations from a machine-local config file in no repository, so they run with no arguments and no private path enters a tracked file.
+
+**Rulings of 2026-12-14.** Stan typed "w317 - a; w316 - a" in the wiki session (03:19:50Z, verified in its record; rows at wiki 49431f7).
+- **w316 (a):** dev chapters are lined now, on the published lines. Fill is recorded per chapter and per verse, and fixes per verse are recomputed later against the raw engine.
+- **w317 (a):** frozen gold stands on the reader until a line is reopened by one of four conditions: his blind retest disagrees; the line breaks a ruled rule (w314 (2)), shown with the witnesses; a later class ruling fitted from aggregated gold covers it; or a misreading. A reopened line goes back to him as a question in a replies file, and changes only when he freezes again. Gold never rewrites a rule and is never an engine input.
+
+**Scorer (c), the wiki's evaluation design (49431f7).**
+- The one score runs at the freeze ("closes" in w304 (1)(a)).
+- Headline: the engine against Stan's blind marks. Beside it, labeled: the engine against the frozen marks.
+- Engine version: the last commit before the chapter's opening (15da9d2 for the first test chapter).
+- "Awaits more" gaps, until the "nothing between" filter exists, give three labeled κ:
+  - (i) excluded and counted: the provisional headline;
+  - (ii) scored as Stan's breaks;
+  - (iii) scored against w254's join (over-applied).
+- The run is the holds-on diagnostic, labeled "provisional: engine literals on". Recomputing the same commit with holds off, once the single off-switch exists, is not a second score.
+
 Not yet built:
-- the scheduled snapshot, and the session-wiring line (both wait on Stan's OK);
+- the scheduled snapshot (waits on Stan's OK);
 - corpus matching of quoted lines, ID-ruling mapping, and archive sessions in the harvest;
 - the three-label split of decision rows;
 - the freeze file;

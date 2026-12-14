@@ -21,7 +21,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from gold_snapshot import split_state  # noqa: E402
+from gold_snapshot import split_state, local_config  # noqa: E402
 
 BOOK_ORDER = ["1 Ne", "2 Ne", "Jacob", "Enos", "Jarom", "Omni", "W of M", "Mosiah", "Alma", "Hel", "3 Ne", "4 Ne",
               "Mormon", "Ether", "Moroni"]
@@ -135,9 +135,12 @@ def calibrate():
 def main():
     import argparse
     ap = argparse.ArgumentParser()
-    ap.add_argument("--gold", required=True); ap.add_argument("--history", required=True)
-    ap.add_argument("--data", required=True)
+    cfg = local_config()
+    ap.add_argument("--gold", default=cfg.get("gold")); ap.add_argument("--history", default=cfg.get("history"))
+    ap.add_argument("--data", default=cfg.get("data"))
     a = ap.parse_args()
+    if not (a.gold and a.history and a.data):
+        sys.exit("give --gold, --history and --data, or put them in ~/.gold-study.json")
     gold = Path(a.gold).resolve()
     p = gold
     while p != p.parent:
