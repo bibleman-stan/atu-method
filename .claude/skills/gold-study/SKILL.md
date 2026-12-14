@@ -21,6 +21,10 @@ The command takes a snapshot first, so every read is also recorded in the change
 
 To refresh the earlier word from the latest session records, run `py -3 -I 5-machinery/scripts/gold_earlier_word.py` with no arguments.
 
+Two more builders write private files in the gold folder. Neither takes arguments, and both run in the hourly `gold-study-snapshot` scheduled task after the snapshot.
+- `gold_challenges.py` writes `method-challenges.md`: where Stan's frozen gold breaks a canon anchor or a ruled case. Stan answers on the page. An answer he gives in a session goes in `backend/answers-relayed.json`, but only after his words are verified in that session's transcript.
+- `gold_patterns.py` writes `patterns-and-extrapolations.md` (Stan, 2026-12-14). It is the meta-analysis of what he tends to do: per construction, his break rate beside the engine, Skousen and Parry (counts only). A tendency is stated as a candidate rule with a length check: a pattern that appears only past 6 words is a candidate weight, not a rule. Fewer than 10 departures from the engine makes it provisional. Pattern IDs (p1 …) are permanent. Grounding in scholarship is the wiki's to judge, in `backend/grounding-atu-wiki.json`. A tendency is never a ruling.
+
 ## What binds
 
 - **w314:** only line judgments from the gold apparatus bind. Chat remarks are earlier word, a witness, never a ruling.
