@@ -376,6 +376,34 @@
     "m186": {
       "status": "owed",
       "tracker": "hotspot detector phases 1 and 2: moved to atu-method by m189 (built and run read-only, 3-implementation/measurement-lane.md); signal list to the wiki first"
+    },
+    "m191": {
+      "status": "none",
+      "evidence": "a principle (only gold-apparatus judgments bind); applied in the gold back end and m194"
+    },
+    "m192": {
+      "status": "none",
+      "evidence": "a hold (pins stay until the gate); nothing to build"
+    },
+    "m193": {
+      "status": "done",
+      "evidence": "readers-bofm gold_publish built (97efe93, 6b54375, e144d6a, ba355d8, 6f19378) and the 5-minute task registered (154dc2b); 1 Ne 1-6 published on freeze, checked live by atu-method (5c3dd20, 1f5ae6a, 146854e)"
+    },
+    "m194": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work, publication (b) entry: sync_v6's sync refuses a v6 change to a gold verse (carried in sync_v6 docstring, d53a023); done when the sync is built"
+    },
+    "m195": {
+      "status": "owed",
+      "tracker": "private tier done (atu-method 82185d5, gold_commentary.py); public tier owed, readers-bofm Open-Work (m195 later public tier), with m196 open on Stan's reasons"
+    },
+    "m197": {
+      "status": "done",
+      "evidence": "readers-bofm 26c596c, 20861e8, 2f7bfc3 (gold asterisk, hides with the verse numbers); checked live by atu-method at sw v531"
+    },
+    "m198": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work: step-provenance v5.1 build (C1-C10); atu-method wires the commentary's rule line to the record (gold-study build plan (a1))"
     }
   }
 }
