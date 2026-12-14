@@ -92,6 +92,13 @@ def _complete_score(p, ch, v1sha):
             and v1sha is not None and d.get("frozen_sha256") == v1sha)
 
 
+def retest_pending(S):
+    """Refs drawn for a blind retest and not yet retested (S.retest[].done false). Their frozen lines are never shown to
+    Stan by any builder until the retest is done: showing them would cue his memory and void the retest (w304 (2)(a);
+    the page blinds them the same way). Agents may still read them."""
+    return {x["ref"] for x in (S.get("retest") or []) if not x.get("done")}
+
+
 def scored(gold, ch):
     """A test chapter is scored once its whole w304 score file exists at scores/<ch>/<w304 commit>-holds-on.json
     (readers-bofm gold_study_score.py). The old flat scores/<ch>.json layout is not read: nothing writes it, and it

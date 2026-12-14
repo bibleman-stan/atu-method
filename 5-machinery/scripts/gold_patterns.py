@@ -27,7 +27,7 @@ import json, re, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gold_snapshot import scored, local_config  # noqa: E402
+from gold_snapshot import scored, local_config, retest_pending  # noqa: E402
 from gold_challenges import load_words, engine_gaps, engine_label, lines_of, in_repo  # noqa: E402
 
 PARSE_FILE = {"1 Ne": "1nephi", "2 Ne": "2nephi", "3 Ne": "3nephi", "4 Ne": "4nephi", "Jacob": "jacob", "Enos": "enos",
@@ -140,16 +140,15 @@ def calibrate():
     return ok
 
 
-def main():
-    if not calibrate():
-        sys.exit("refusing: calibration failed")
-    cfg = local_config()
+def collect(cfg):
+    """Every gap of every readable frozen verse (dev chapters; test chapters only after their one score, w304), with its
+    construction, Stan's mark, the engine's, the witnesses' (yes/no, never their lines) and the 1830 punctuation. Shared
+    by this tracker and gold_commentary.py. Returns rows, skipped refs, notes, chapter labels and per-verse context."""
     gold, data, rb = Path(cfg["gold"]), Path(cfg["data"]), Path(cfg["readers_bofm"])
-    if in_repo(gold):
-        sys.exit(f"refusing: {gold} is inside a git repository; patterns quote Stan's lines")
     S = json.loads((gold / "gold-study-state.json").read_text(encoding="utf-8"))
     split = S.get("split") or {}
-    rows, skipped, notes, chapters = [], [], [], []
+    rows, skipped, notes, chapters, verses = [], [], [], [], {}
+    pending, blinded = retest_pending(S), []
     for ch, sec in sorted((S.get("sections") or {}).items()):
         if split.get(ch) == "test" and not scored(gold, ch):
             continue                                                    # w304: sealed until its one score
@@ -162,6 +161,8 @@ def main():
         parse = json.loads((rb / "data/parses/v0-cache" / f"{PARSE_FILE[book]}.json").read_text(encoding="utf-8"))
         chapters.append(f"{ch} v{sec.get('version')} ({split.get(ch, '?')})")
         for ref, marks in fr["gold"].items():
+            if ref in pending:                                          # w304 (2)(a): never shown before its retest
+                blinded.append(ref); continue
             words = words_by.get(ref)
             sents = parse.get(ref.rsplit(" ", 1)[1])
             a = align(words, sents) if words and sents else None
@@ -175,6 +176,8 @@ def main():
             for fld in ("reason", "note"):
                 if (rec.get(fld) or "").strip():
                     notes.append((ref, fld, rec[fld].strip()))
+            verses[ref] = dict(ch=ch, file=sec["file"], version=sec.get("version"), split=split.get(ch, "?"), rec=rec,
+                               marks=marks, words=words, eng=eng, sk=sk, pa=pa, p1830=w.get("p1830") or {})
             since = 0
             for k in range(1, len(words)):
                 since += 1
@@ -188,9 +191,22 @@ def main():
                                  eng=None if eng is None else ("b" if k in eng else "j"),
                                  sk=None if sk is None else ("b" if k in sk else "j"),
                                  pa=None if pa is None else ("b" if k in pa else "j"), into=since,
+                                 p1830=(w.get("p1830") or {}).get(str(k)), rel=rel,
                                  lines=lines_of(words, firm), words=words))
                 if k in firm:
                     since = 0
+    return dict(S=S, rows=rows, skipped=skipped, notes=notes, chapters=chapters, verses=verses, blinded=blinded)
+
+
+def main():
+    if not calibrate():
+        sys.exit("refusing: calibration failed")
+    cfg = local_config()
+    gold = Path(cfg["gold"])
+    if in_repo(gold):
+        sys.exit(f"refusing: {gold} is inside a git repository; patterns quote Stan's lines")
+    got = collect(cfg)
+    rows, skipped, notes, chapters = got["rows"], got["skipped"], got["notes"], got["chapters"]
     by = {}
     for r in rows:
         by.setdefault(r["cls"], []).append(r)
@@ -252,7 +268,8 @@ def main():
           "low rates are not read as evidence against a break (the wiki, 2026-12-14).*", "",
           f"Gaps read: {len(rows)} in {len({r['ref'] for r in rows})} verses. Constructions with at least {MIN_N} "
           f"gaps: {len(pats)}; tendencies: {sum(p['tendency'] for p in pats)}. Verses not aligned with the parse "
-          f"(left out): {len(skipped)}" + (f" ({', '.join(skipped)})" if skipped else "") + ".", ""]
+          f"(left out): {len(skipped)}" + (f" ({', '.join(skipped)})" if skipped else "") + ". Verses awaiting your blind "
+          f"retest (left out until it is done, w304 (2)(a)): {len(got['blinded'])}.", ""]
     md += ["## Tendencies (candidate rules)", ""]
     for p in [p for p in pats if p["tendency"]]:
         g = p["grounding"] or {}

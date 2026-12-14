@@ -33,7 +33,7 @@ import hashlib, json, re, subprocess, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gold_snapshot import scored, local_config  # noqa: E402
+from gold_snapshot import scored, local_config, retest_pending  # noqa: E402
 
 BOOKS = {"1nephi": "1 Ne", "2nephi": "2 Ne", "3nephi": "3 Ne", "4nephi": "4 Ne", "jacob": "Jacob", "enos": "Enos",
          "jarom": "Jarom", "omni": "Omni", "mosiah": "Mosiah", "alma": "Alma", "helaman": "Hel", "mormon": "Morm",
@@ -264,7 +264,11 @@ def calibrate():
     ok &= ws[0]["skousen"] == "breaks" and ws[0]["parry"] == "no data" and ws[0]["engine"] == "breaks"
     ok &= lean("break", "ruled by Stan", ws)[0].endswith("change your gold.")
     ok &= "keep your gold" in lean("join", "ruled by Stan", ws)[0]
-    print(f"calibration (join/break/unsure must-find and must-not, dash token, witness lean): {'pass' if ok else 'FAIL'}")
+    # w304 (2)(a): a verse awaiting its retest is withheld (must-find); a done retest or an undrawn verse is not (must-not)
+    ok &= retest_pending({"retest": [{"ref": "A", "done": False}, {"ref": "B", "done": True}]}) == {"A"}
+    ok &= retest_pending({}) == set()
+    print(f"calibration (join/break/unsure must-find and must-not, dash token, witness lean, retest withheld): "
+          f"{'pass' if ok else 'FAIL'}")
     return ok
 
 
@@ -294,6 +298,7 @@ def main():
     rel_p = gold / "backend" / "answers-relayed.json"
     answers = (json.loads(rel_p.read_text(encoding="utf-8")) if rel_p.exists() else {}) | (S.get("answers") or {})
     open_, seen, words_by = [], set(), {}
+    pending, blinded = retest_pending(S), set()
     for ch, sec in sorted((S.get("sections") or {}).items()):
         if split.get(ch) == "test" and not scored(gold, ch):
             continue                                                    # w304: sealed until its one score
@@ -308,6 +313,9 @@ def main():
         wit_all = json.loads(wit_p.read_text(encoding="utf-8")) if wit_p.exists() else {}
         for c in checks:
             if c["ref"].rsplit(":", 1)[0] != ch:
+                continue
+            if c["ref"] in pending:                                     # w304 (2)(a): never shown before its retest
+                blinded.add(c["ref"])
                 continue
             words = words_by[c["ref"]]
             gaps = violation(words, fr["gold"].get(c["ref"], {}), c["kind"], c["words"])
@@ -363,7 +371,8 @@ def main():
           f"*Written {out['written']} by atu-method's gold_challenges.py. Recall is partial: until the per-gap rule "
           "trace exists, the checks are canon anchors, readers-bofm's ruled cases and its w314 (2) flags, so a rule "
           "your lines break elsewhere may not show here yet. Scope: frozen dev chapters, and test chapters after their "
-          "one score.*", "", f"Open: {len(open_)}. Closed so far: {len(reg['closed'])}.", ""]
+          "one score.*", "", f"Open: {len(open_)}. Closed so far: {len(reg['closed'])}." + (
+              f" Not shown until your blind retest of the verse: {len(blinded)} verse(s) with a check." if blinded else ""), ""]
     cur = None
     for o in open_:
         if o["rule"] != cur:
@@ -378,7 +387,8 @@ def main():
         if o["answer"]:
             md += [f"**Your answer so far:** ({o['answer'].get('choice')}) {o['answer'].get('text', '')}", ""]
     if reg["closed"]:
-        md += ["## Closed", ""] + [f"- {c['id']} · {c['ref']} · {c['rule']}: {c['outcome']}" for c in reg["closed"]]
+        md += ["## Closed", ""] + [f"- {c['id']} · {c['ref']} · " + ("awaiting your blind retest; shown after it"
+                                   if c["ref"] in pending else f"{c['rule']}: {c['outcome']}") for c in reg["closed"]]
     # Suspected departures that were checked and found licensed: method-challenge-cleared.tsv (private), rows
     # "ref <tab> where <tab> why it is not a departure <tab> who read it". Listed so they are not raised again.
     cp = gold / "method-challenge-cleared.tsv"
