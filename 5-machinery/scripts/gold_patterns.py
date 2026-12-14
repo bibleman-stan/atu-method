@@ -28,7 +28,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gold_snapshot import scored, local_config  # noqa: E402
-from gold_challenges import load_words, engine_gaps, lines_of, in_repo  # noqa: E402
+from gold_challenges import load_words, engine_gaps, engine_label, lines_of, in_repo  # noqa: E402
 
 PARSE_FILE = {"1 Ne": "1nephi", "2 Ne": "2nephi", "3 Ne": "3nephi", "4 Ne": "4nephi", "Jacob": "jacob", "Enos": "enos",
               "Jarom": "jarom", "Omni": "omni", "Mosiah": "mosiah", "Alma": "alma", "Hel": "helaman", "Morm": "mormon",
@@ -243,7 +243,8 @@ def main():
     md = ["# Patterns and extrapolations (private)", "",
           f"*Built {when} by atu-method `gold_patterns.py` from your frozen gold: {', '.join(chapters)}. Sealed test "
           "chapters are never read. Each pattern is a construction (the relation, clause or phrase, and the word it "
-          "opens with, from the live parse), with how often you break before it, beside the engine and the two "
+          f"opens with, from the live parse), with how often you break before it, beside the "
+          f"{engine_label(cfg.get('engine_run'))} and the two "
           "outside witnesses (counts only). A **tendency** is where you part from the engine in one direction at "
           f"least {MIN_DIFF} times and the other way at most a third as often; its candidate rule "
           "is an extrapolation, not a ruling. Grounding is the wiki's to judge and shows here when it writes it. "

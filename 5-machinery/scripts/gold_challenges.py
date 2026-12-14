@@ -29,7 +29,7 @@ so only Skousen and Parry count as outside witnesses in the recommendation.
 No arguments: locations come from ~/.gold-study.json (gold, data, engine_run, readers_bofm). Calibration runs first and
 the script refuses to write if it fails or if any check's words are not found in its verse.
 """
-import hashlib, json, re, sys, time
+import hashlib, json, re, subprocess, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -105,6 +105,20 @@ def would(words, marks, kind, gaps, text):
 def load_words(datadir, slug):
     txt = (Path(datadir) / f"data-{slug}.js").read_text(encoding="utf-8")
     return {v["ref"]: v["words"] for v in json.loads(re.search(r"(?:=|\(\.\.\.)\s*(\[.*\])", txt, re.S).group(1))}
+
+
+def engine_label(run):
+    """The engine column's name: the folder it reads, and the readers-bofm commit when it is that repo's v5-pregold (the
+    engine as published before the gold layer; a stale raw run once stood here, labelled by hand)."""
+    if not run:
+        return "engine (none)"
+    p = Path(run).resolve()
+    for up in p.parents:
+        if (up / ".git").exists():
+            sha = subprocess.run(["git", "rev-parse", "--short=7", "HEAD"], cwd=up, capture_output=True,
+                                 text=True).stdout.strip()
+            return f"engine ({p.name} @ {sha})"
+    return f"engine ({p.parent.parent.name[:7] if p.name in ('oral', 'silent') else p.name})"
 
 
 def engine_gaps(run, ref, words):
@@ -358,7 +372,7 @@ def main():
                f"**Rule:** {o['rule']} — {o['where']}; {o['force']}.", f"**Ruled scope:** {o['scope']}", "",
                "**Your frozen lines** (" + o["frozen"] + "):", "", *[f"> {l}" for l in o["gold_lines"]], "",
                "**What the rule would make them:**", "", *[f"> {l}" for l in o["would"]], "",
-               "| gap | Skousen | Parry | 1830 punctuation | engine (15da9d2) |", "|---|---|---|---|---|",
+               f"| gap | Skousen | Parry | 1830 punctuation | {engine_label(cfg.get('engine_run'))} |", "|---|---|---|---|---|",
                *[f"| {w['gap']} | {w['skousen']} | {w['parry']} | {w['p1830']} | {w['engine']} |" for w in o["wits"]],
                "", f"**Recommendation:** {o['rec']}", ""]
         if o["answer"]:
