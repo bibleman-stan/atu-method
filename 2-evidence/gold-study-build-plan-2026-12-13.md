@@ -142,6 +142,13 @@ During the build:
   - (iii) scored against w254's join (over-applied).
 - The run is the holds-on diagnostic, labeled "provisional: engine literals on". Recomputing the same commit with holds off, once the single off-switch exists, is not a second score.
 
+**Roadmap: Stan's consistency check** (the wiki's evaluation design, 2026-12-13, at his request: "the engine CAN also start to measure and prompt me when it comes to my own potential lack of consistency, right? this is one reason i want to hold on to the humility that my "gold" can be overturned"). This is design.md tier 3's "cause: you" branch.
+- Gaps that the parse and the rules treat as one configuration, which he lined two ways in frozen dev gold, go to him as ONE question about the class, in the replies file. They never go to him verse by verse.
+- Line length is held fixed, because size may rightly differ (w37).
+- The question is asked only after several instances on each side, and for test chapters only after their score.
+- His answer becomes a class ruling, which reopens the other side's lines under w317 (a) condition 3.
+- It waits on the parse cleanup and the rule trace, like the rest of (d).
+
 Not yet built:
 - the scheduled snapshot (waits on Stan's OK);
 - corpus matching of quoted lines, ID-ruling mapping, and archive sessions in the harvest;
