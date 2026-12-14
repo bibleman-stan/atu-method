@@ -107,6 +107,8 @@ Stan, 2026-12-13: readers-bofm should be *"largely/mostly doing things moving th
 - Both scripts are read from the private reviews folder, by path.
 - A switch that exists only in a worktree cannot be measured; readers-bofm ports it onto HEAD default-off and names the commit.
 
+**Owed by atu-method (2026-12-14):** a87 (Stan, readers-bofm: "newer ruling wins") needs a mechanism: where a `v4-editorial/overrides.json` line disagrees with a later numbered ruling that reaches its verse, the ruling's layout goes through (m191). Design it — each override's date or ruling basis checked against the later rulings — and take it through the §7.3 audit before code. Until it exists, readers-bofm releases conflicts one at a time as found (Alma 5:3 first).
+
 ## Checked so far
 
 - The export tool's calibration passes.
