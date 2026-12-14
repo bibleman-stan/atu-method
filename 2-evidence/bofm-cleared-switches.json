@@ -1680,6 +1680,11 @@
         "verses": "Mosiah 5:12: with the a32 structural helper the engine keeps the verse whole (joined first line past the outer bound, no seam the outer test opens), so engine review w102 (2) holds it; published layout unchanged. Added to the a32 lens read: atomicity lens fails the published layout (break before 'that ye are not found' parts a32 (a)'s first member), passes the joined; over-merge lens passes both, prefers the joined.",
         "status": "Open, held at published lines. The engine-review class decides it, not this verse; no carve-out.",
         "exit": "decided with the w102 (2) engine-review class (outer_open reach, see OUTER_OPEN_FRAME_THAT_TOP); a moved-line list and both lenses before anything moves."
+      },
+      "FREE_RELATIVE_TOPIC_RESUMED_JOINED": {
+        "found": "2026-12-14 readers-bofm's publish-diff reach for a90 (SEAM_SPEECHFRAME_TREE): the switch lifted a review hold and exposed the base engine's layout",
+        "verses": "Alma 7:16 'And whosoever doeth this, and keepeth the commandments of God from thenceforth, the same will remember ...' laid out on one line; published (held) as three lines",
+        "status": "Owed, class build (readers-bofm): a free-relative topic ('whosoever ..., and ...') resumed by 'the same' or a pronoun is w128 (i): the topic keeps its line and the break falls before the resumption. The engine joins it today; review (OUTER_REVIEW) masks it until a switch brings the verse under the bound. Must-find Alma 7:16 (run-time, held); reach report first."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
