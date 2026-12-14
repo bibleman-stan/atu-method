@@ -13,7 +13,7 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT, PRIV = Path(sys.argv[1]), Path(sys.argv[2])
 PARSE = ROOT / "data/parses/v0-cache"
-V5 = ROOT / "data/text-files/v5-published"
+V5 = ROOT / "data/text-files/v5-pregold"  # the engine's lines; v5-published carries Stan's gold (readers-bofm 97efe93)
 
 # wiki w313 (b1502d1, CGEL pp.301, 1529 n.45, 1536)
 OPTIONAL = {"know", "see", "remember", "understand", "perceive", "ask", "inquire"}

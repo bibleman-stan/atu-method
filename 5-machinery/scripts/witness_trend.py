@@ -23,6 +23,8 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 BOFM = Path(__file__).resolve().parents[3] / "readers-bofm"
 V5 = "data/text-files/v5-published"
+PREGOLD = "data/text-files/v5-pregold"  # the engine's own lines once Stan's gold is laid over v5-published (publication
+# (b), readers-bofm 97efe93); a gold commit would otherwise score his lines as engine movement (tactical lens H4)
 SKD = BOFM / "data/text-files/v1-skousen-breaks"
 words = lambda s: re.findall(r"[a-z0-9']+", s.lower().replace("--", " "))
 
@@ -75,7 +77,8 @@ def git(*a):
 
 def edition_at(rev):
     out = {}
-    for fp in git("ls-tree", "--name-only", rev, V5 + "/").split():
+    folder = PREGOLD if git("ls-tree", "--name-only", rev, PREGOLD + "/").strip() else V5
+    for fp in git("ls-tree", "--name-only", rev, folder + "/").split():
         if fp.endswith(".txt"):
             out[Path(fp).name[:2]] = parse(git("show", f"{rev}:{fp}"))
     return out
@@ -95,7 +98,7 @@ def main():
         print(f"FAIL calibration: self-score p={p} r={r} f={f} verses={v}; one-line recall={r0}. Refusing to report.")
         return 1
     revs = [ln.split(" ", 1) for ln in git("log", "--reverse", "--format=%h %ad", "--date=format:%Y-%m-%d %H:%M",
-                                            "--", V5).splitlines() if ln.strip()]
+                                            "--", V5, PREGOLD).splitlines() if ln.strip()]
     pick = revs[::every] + ([revs[-1]] if revs and revs[-1] not in revs[::every] else [])
     print("calibration ok (self 1.0, one-line recall 0)")
     print("date              commit   verses skipped  ours  skousen  precision recall  F1")

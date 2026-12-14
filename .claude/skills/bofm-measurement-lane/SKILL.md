@@ -16,5 +16,6 @@ description: Who runs what for the Book of Mormon reader (m189). Use before aski
 - never put an export root in a synced folder (Dropbox and the like); the tool refuses, and the 2026-12-13 incident in that document is why.
 - run the engine with readers-bofm's `.venv` python, `-B -s -P`, `PYTHONHASHSEED=0`, `PYTHONPATH=<atu-method>`.
 - the report names both commits, every flag and seed, and the manifest hash.
+- **compare the engine with `data/text-files/v5-pregold`, never `v5-published`** (from readers-bofm 97efe93, 2026-12-14). Stan's frozen gold is laid over v5-published, so a measure read from it scores his lines as engine output (publication (b) tactical lens, H4). v5-published is right only where the question is what the site shows. atu-method's readers: `bofm_hotspots.py`, `w313_sites.py`, `witness_trend.py` (which reads v5-pregold at every commit that has it), and the private `reach_counts.py`.
 
 Nothing is written to readers-bofm's repo except by readers-bofm (m51).

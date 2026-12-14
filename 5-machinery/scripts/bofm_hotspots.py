@@ -12,7 +12,7 @@ sys.path.insert(0, r"C:\Users\bibleman\repos\readers-bofm\5-machinery\scripts")
 import skousen_column as sc
 
 REPO = Path(r"C:\Users\bibleman\repos\readers-bofm")
-V5 = REPO / "data/text-files/v5-published"
+V5 = REPO / "data/text-files/v5-pregold"  # the engine's lines; v5-published carries Stan's gold (readers-bofm 97efe93)
 idx = json.load(open(sys.argv[1], encoding="utf-8"))
 T = json.load(open(sys.argv[2], encoding="utf-8"))
 RC = json.load(open(sys.argv[3], encoding="utf-8"))
