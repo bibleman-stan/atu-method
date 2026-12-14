@@ -2,7 +2,7 @@
 
     py -3 -I gold_earlier_word.py --gold <private gold-study folder> <session.jsonl> [<session.jsonl> ...]
 
-Writes <gold>/backend/earlier-word.json (build plan "Back end", atu-method 82a41d6). Read by the page (after the verse
+Writes <gold>/backend/earlier-atu-method.json in the page's format (build plan "Back end", atu-method 82a41d6). Read by the page (after the verse
 is committed) and by the ledger. Stan's words only: a user record with turnOrigin "human" (or, in older records with
 no turnOrigin, a non-meta user record that is not a tool result or a relayed wrapper), and queue-operation enqueues
 (mid-turn typing). Relayed peer messages, subagent reports (<agent-message), task notifications, tool results and
@@ -172,22 +172,26 @@ if __name__ == "__main__":
         recs += r
     if not calibrate(recs, paths):
         sys.exit("calibration failed; nothing written")
-    verses, held = {}, 0
+    # The page's format (wiki 47029bf): {writer, version, data: {ref: [{kind, text, src}]}}, kind one of
+    # "your-words" | "ruled-class" | "delegated". A pasted block is none of these, so its verses go under
+    # "pointers" (session + line only), which the page does not read and the ledger does.
+    data, pointers, held = {}, {}, 0
     for r in sorted(recs, key=lambda r: r["t"] or ""):
-        src = {"t": r["t"], "project": r["project"], "session": r["session"], "line": r["line"]}
+        src = re.sub(r"^[A-Za-z]--Users-[^-]+-(repos|work)-", "", r["project"]) +             f" session, {(r['t'] or '')[:10]}, line {r['line']}"
         for ref in r["refs"]:
             if ref.rsplit(":", 1)[0] in sealed:
                 held += 1; continue
-            verses.setdefault(ref, []).append({"label": "your words", **src, "text": r["text"]})
+            data.setdefault(ref, []).append({"kind": "your-words", "text": r["text"], "src": src})
         for ref in r["pasted_refs"]:
             if ref.rsplit(":", 1)[0] in sealed:
                 held += 1; continue
-            verses.setdefault(ref, []).append({"label": "you pasted", **src})
+            pointers.setdefault(ref, []).append({"kind": "you-pasted", "src": src})
     out = {"writer": "atu-method gold_earlier_word.py", "written": time.strftime("%Y-%m-%dT%H:%M:%S"),
-           "sources": [Path(p).name for p in paths], "verses": verses}
-    out["version"] = __import__("hashlib").sha256(json.dumps(verses, sort_keys=True).encode()).hexdigest()[:12]
-    dst = gold / "backend" / "earlier-word.json"; dst.parent.mkdir(parents=True, exist_ok=True)
-    tmp = dst.with_suffix(".tmp"); tmp.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+           "version": __import__("hashlib").sha256(json.dumps([data, pointers], sort_keys=True).encode()).hexdigest()[:12],
+           "data": data, "pointers": pointers}
+    dst = gold / "backend" / "earlier-atu-method.json"; dst.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dst.with_name(".tmp-earlier-atu-method"); tmp.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     __import__("os").replace(tmp, dst)
-    yw = sum(1 for v in verses.values() if any(e["label"] == "your words" for e in v))
+    verses = {**pointers, **data}
+    yw = len(data)
     print(f"wrote {dst}: {len(verses)} verses ({yw} with your words); {held} entries held for unscored test chapters")

@@ -123,8 +123,8 @@ During the build:
 
 **Built, 2026-12-14 (atu-method).** Three scripts in `5-machinery/scripts/`, each calibrated in the script, each refusing to run if its calibration fails:
 - `gold_snapshot.py --gold <private gold folder> --history <local history folder>` takes a lock and seals unscored test chapters into an untracked `sealed/`, with counts only in the commit message. It copies `backend/` except witnesses, commits only on a change, and refuses a history folder inside Dropbox, inside any repository, or with a remote. First snapshot: 1 dev chapter open (20 committed verses); the test chapter is sealed.
-- `gold_earlier_word.py --gold <private gold folder> <session JSONLs>` writes `backend/earlier-word.json`: 214 verses, 38 of them with Stan's typed words; pasted blocks are pointers. Unscored test chapters are left out. It refuses an output folder inside a repository.
-- `gold_ledger.py --gold … --history … --data <page data folder>` runs the snapshot first and writes the private `ledger.md`: the chapter table, then per committed verse the lines, reason, note, unsure and awaits marks, the difference from the published lines, and the earlier word.
+- `gold_earlier_word.py --gold <private gold folder> <session JSONLs>` writes `backend/earlier-atu-method.json` in the page's format (wiki 47029bf: {writer, version, data: {ref: [{kind, text, src}]}}; pasted pointers under a field the page does not read): 214 verses, 38 of them with Stan's typed words; pasted blocks are pointers. Unscored test chapters are left out. It refuses an output folder inside a repository.
+- `gold_ledger.py --gold … --history … --data <page data folder>` runs the snapshot first and writes the private ledger file (in the private gold folder): the chapter table, then per committed verse the lines, reason, note, unsure and awaits marks, the difference from the published lines, and the earlier word.
 
 Not yet built:
 - the scheduled snapshot, and the session-wiring line (both wait on Stan's OK);

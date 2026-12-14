@@ -4,7 +4,7 @@
 
 Runs gold_snapshot.py first and refuses to run if it fails, so every read is also a snapshot. Reads only the history's
 open state (sealed test chapters are never read), the page's data files (words and the published breaks), and
-backend/earlier-word.json. Writes <gold>/ledger.md (private; refuses a folder inside a git repository).
+backend/earlier-*.json. Writes <gold>/ledger.md (private; refuses a folder inside a git repository).
 
 Per chapter: split, verses committed, and whether it binds (w314: a dev chapter when frozen; a test chapter after its
 one score, w304 (1)(a)). Binding marks come only from the frozen copy (S.sections[ch].verses); a later revision is
@@ -109,13 +109,10 @@ def render(S, data, early, scored_chs):
             if r.get("note"):
                 detail.append(f"  - note: {r['note']}")
             for e in early.get(ref, []):
-                when = (e.get("t") or "")[:10]
-                where = re.sub(r"^[A-Za-z]--Users-[^-]+-(repos|work)-", "", e["project"]) + f" session, line {e['line']}"
-                if e["label"] == "your words":
-                    txt = re.sub(r"\s+", " ", e.get("text", ""))[:400]
-                    detail.append(f"  - earlier, your words ({when}, {where}): \"{txt}\"")
-                else:
-                    detail.append(f"  - earlier, {e['label']} ({when}, {where})")
+                label = {"your-words": "your words", "ruled-class": "ruled class", "delegated": "delegated (Claude's)",
+                         "you-pasted": "you pasted"}.get(e.get("kind"), e.get("kind"))
+                txt = re.sub(r"\s+", " ", e.get("text") or "")[:400]
+                detail.append(f"  - earlier, {label} ({e.get('src', '')})" + (f': "{txt}"' if txt else ""))
     return "\n".join(out + detail) + "\n"
 
 
@@ -127,10 +124,10 @@ def calibrate():
             "1 Ne 2:1": {"ref": "1 Ne 2:1", "words": ["a", "b", "c", "TESTWORD"], "reader": []}}
     with tempfile.TemporaryDirectory() as td:
         O, _, _ = split_state(S, td)
-    txt = render(O, data, {"1 Ne 2:1": [{"label": "your words", "t": "", "project": "x", "line": 1, "text": "TESTEARLY"}]},
-                 set())
-    ok = "DEVNOTE" in txt and "DEVWORD" in txt and "TESTNOTE" not in txt and "TESTWORD" not in txt \
-        and "TESTEARLY" not in txt
+    txt = render(O, data, {"1 Ne 2:1": [{"kind": "your-words", "src": "x", "text": "TESTEARLY"}],
+                           "1 Ne 1:1": [{"kind": "your-words", "src": "x", "text": "DEVEARLY"}]}, set())
+    ok = "DEVNOTE" in txt and "DEVWORD" in txt and "DEVEARLY" in txt and "TESTNOTE" not in txt \
+        and "TESTWORD" not in txt and "TESTEARLY" not in txt
     print(f"calibration (test mark absent without a score file; dev mark present): {'pass' if ok else 'FAIL'}")
     return ok
 
@@ -153,8 +150,12 @@ def main():
     if r.returncode:
         sys.exit("refusing: the snapshot failed, so the ledger would not match the history")
     S = json.loads((Path(a.history) / "open" / "state.json").read_text(encoding="utf-8"))
-    ef = gold / "backend" / "earlier-word.json"
-    early = json.loads(ef.read_text(encoding="utf-8"))["verses"] if ef.exists() else {}
+    early = {}
+    for ef in sorted((gold / "backend").glob("earlier-*.json")):    # page format: {writer, version, data, pointers?}
+        j = json.loads(ef.read_text(encoding="utf-8"))
+        for part in (j.get("data", j), j.get("pointers", {})):
+            for ref, es in part.items():
+                early.setdefault(ref, []).extend(es)
     scored_chs = {f.stem for f in (gold / "backend" / "scores").glob("*.json")} if (gold / "backend" / "scores").exists() else set()
     txt = render(S, load_data(a.data), early, scored_chs)
     (gold / "ledger.md").write_text(txt, encoding="utf-8")

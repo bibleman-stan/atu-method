@@ -180,6 +180,7 @@ def main():
             write_atomic(sp, sx)
             write_atomic(hist / "sealed" / time.strftime("sealed-%Y%m%d-%H%M%S.json"), sx)
         be = gold / "backend"
+        shutil.rmtree(hist / "open" / "backend", ignore_errors=True)      # mirror: a file removed from backend/ leaves
         if be.exists():
             for f in be.rglob("*.json"):
                 rel = f.relative_to(be)
