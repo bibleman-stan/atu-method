@@ -36,6 +36,14 @@ Stan approved w303 in the wiki session on 2026-12-13 ("w303 - approved"; verifie
 
 (a) and (c) now, after the TF 1.1 engine-edit commit. (b) before the first section closes. (d) after the parse cleanup and TF rebuild. Stan's marking runs meanwhile on the published lines.
 
+**2026-12-14: (b) is overdue.** Stan froze 1 Ne 1 (dev, v1) and 1 Ne 2 (test, v1), and nothing publishes gold yet. (b) is now at the head of readers-bofm's list, behind only a82's dry run. Its steps:
+1. readers-bofm re-submits the design with the conditions below built in;
+2. two lenses audit it;
+3. readers-bofm builds it, and atu-method measures its reach;
+4. it ships on Stan's typed OK.
+
+Under w303 (3)(a) and w317 (a), a dev chapter publishes as frozen once (b) exists. A test chapter publishes only after its one score (w304 (1)(a)). A retest verse shows the engine's line until its blind retest (w304 (2)(a)).
+
 ## Design audit, 2026-12-13: both lenses NOT APPROVED for (a); (b) and (c) need conditions
 
 readers-bofm's build design (private review folder) went to two parallel lenses. Probes and receipts are in the agents' reports; atu-method checked the load-bearing ones against readers-bofm 5c3222c: split_line returns before scoring when `p == 0` or `depth > 12` (seam_sim l.10231-10232); no script reads a `NO_PINS` / `--no-pins` switch (0 hits in `5-machinery/scripts`); publish_edition refuses when seam_sim's calibrations fail (l.432-434).
