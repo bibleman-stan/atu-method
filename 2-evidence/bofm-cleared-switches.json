@@ -370,11 +370,6 @@
         "verses": "m128 (C6 relative type and attachment) and m129 (C7 participle clause), PPCEME trial, ~200 runs",
         "status": "Ruled by Stan 2026-12-04; no design, no run, not in readers-bofm Open-Work. Owed: the trial design to atu-method, then the runs under m115's gate."
       },
-      "LEVER2_C5_NOT_BUILT": {
-        "found": "2026-12-04 atu-method's sweep of rulings m100-m130 against readers-bofm",
-        "verses": "m112 (Stan 2026-12-03 'm112 - a'): lever-2 question type C5 'purpose or complement?' for trailing to-infinitives and that ... may/might clauses, tested on the AV + Tyndale held-out",
-        "status": "Ruled, never built: lever2_trial.py has C1 and C2 only; purpose_eval.py (d643946) measures Stanza's own call, not C5. It is the clearance SEAM_W57D waits on (w77). Owed: add C5 to the C6+C7 trial design (same held-out format), then its gate."
-      },
       "W72_FORCED_SPLIT_NOT_BUILT": {
         "found": "2026-12-04 same sweep",
         "verses": "m116 / w72 (a): a forced split (a line past the outer bound with no named keep-reason) goes at the licensed, guarded seam with the highest boundary strength (node count, function words attached); balance breaks only a near-tie. Anchor: Ether 1:43 must reach '/ upon' (Skousen)",
@@ -2050,6 +2045,11 @@
         "notes": [
           "2026-12-10 gate sec. 59: Alma 58:20 is pinned whole (Stan's w195 lines + the w196 join, both lenses ACCEPT); supersedes any 'first break held' wording. The pin's break before the main clause is a verse reading, not a build target (w197 (a))."
         ]
+      },
+      "LEVER2_C5_NOT_BUILT": {
+        "found": "2026-12-04 atu-method's sweep of rulings m100-m130 against readers-bofm",
+        "verses": "m112 (Stan 2026-12-03 'm112 - a'): lever-2 question type C5 'purpose or complement?' for trailing to-infinitives and that ... may/might clauses, tested on the AV + Tyndale held-out",
+        "status": "Ruled, never built: lever2_trial.py has C1 and C2 only; purpose_eval.py (d643946) measures Stanza's own call, not C5. It is the clearance SEAM_W57D waits on (w77). Owed: add C5 to the C6+C7 trial design (same held-out format), then its gate. CLOSED 2026-12-14 (readers-bofm's UD/TF check-in, checked against 3-implementation/measurement-lane.md): C5 ran on the Book of Mormon 2026-12-12 (m168; 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md), nothing applied to the live parse; readers-bofm closed its own ledger line in d3b3018. C5's optional judging sitting is not taken; SEAM_W57D still waits on w77."
       }
     }
   },
