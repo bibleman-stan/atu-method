@@ -356,6 +356,14 @@ def main():
             md += [f"**Your answer so far:** ({o['answer'].get('choice')}) {o['answer'].get('text', '')}", ""]
     if reg["closed"]:
         md += ["## Closed", ""] + [f"- {c['id']} · {c['ref']} · {c['rule']}: {c['outcome']}" for c in reg["closed"]]
+    # Suspected departures that were checked and found licensed: method-challenge-cleared.tsv (private), rows
+    # "ref <tab> where <tab> why it is not a departure <tab> who read it". Listed so they are not raised again.
+    cp = gold / "method-challenge-cleared.tsv"
+    cleared = [ln.split("\t") for ln in (cp.read_text(encoding="utf-8").splitlines() if cp.exists() else [])
+               if ln.strip() and not ln.startswith("#")]
+    if cleared:
+        md += ["", "## Checked and cleared (your line stands; not a departure)", ""] + [
+            f"- {r[0]} · {r[1]}: {r[2]} ({r[3]})" for r in cleared if len(r) >= 4]
     (gold / "method-challenges.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     reg_p.write_text(json.dumps(reg, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"wrote {gold / 'method-challenges.md'} and backend/replies-atu-method.json: {len(open_)} open, "
