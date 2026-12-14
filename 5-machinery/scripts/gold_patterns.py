@@ -246,7 +246,9 @@ def main():
           "opens with, from the live parse), with how often you break before it, beside the engine and the two "
           "outside witnesses (counts only). A **tendency** is where you part from the engine in one direction at "
           f"least {MIN_DIFF} times and the other way at most a third as often; its candidate rule "
-          "is an extrapolation, not a ruling. Grounding is the wiki's to judge and shows here when it writes it.*", "",
+          "is an extrapolation, not a ruling. Grounding is the wiki's to judge and shows here when it writes it. "
+          "Parry breaks far less often than you or Skousen on most constructions; the reason is not established, so his "
+          "low rates are not read as evidence against a break (the wiki, 2026-12-14).*", "",
           f"Gaps read: {len(rows)} in {len({r['ref'] for r in rows})} verses. Constructions with at least {MIN_N} "
           f"gaps: {len(pats)}; tendencies: {sum(p['tendency'] for p in pats)}. Verses not aligned with the parse "
           f"(left out): {len(skipped)}" + (f" ({', '.join(skipped)})" if skipped else "") + ".", ""]

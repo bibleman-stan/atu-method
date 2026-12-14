@@ -252,6 +252,13 @@ def main():
     S = json.loads((gold / "gold-study-state.json").read_text(encoding="utf-8"))
     split = S.get("split") or {}
     checks = load_checks(gold, cfg.get("readers_bofm"))
+    # A class held for one question to Stan is never raised verse by verse: method-challenge-holds.tsv (private) holds
+    # rows "<rule token> <tab> <reason>"; a check whose rule names a held token is counted, not raised.
+    hp = gold / "method-challenge-holds.tsv"
+    holds = [ln.split("\t", 1) for ln in (hp.read_text(encoding="utf-8").splitlines() if hp.exists() else [])
+             if ln.strip() and not ln.startswith("#")]
+    held = [c for c in checks if any(tok in c["rule"] for tok, _ in holds)]
+    checks = [c for c in checks if c not in held]
     reg_p = gold / "method-challenges-ids.json"
     reg = json.loads(reg_p.read_text(encoding="utf-8")) if reg_p.exists() else {"next": 1, "ids": {}, "asked": {},
                                                                                   "closed": []}
@@ -349,7 +356,8 @@ def main():
     (gold / "method-challenges.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     reg_p.write_text(json.dumps(reg, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"wrote {gold / 'method-challenges.md'} and backend/replies-atu-method.json: {len(open_)} open, "
-          f"{len(reg['closed'])} closed; {len(checks)} checks read, {len(seen)} in closed chapters")
+          f"{len(reg['closed'])} closed; {len(checks)} checks read, {len(seen)} in closed chapters; "
+          f"{len(held)} held for a class question")
 
 
 if __name__ == "__main__":
