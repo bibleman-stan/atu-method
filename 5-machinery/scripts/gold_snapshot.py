@@ -99,6 +99,17 @@ def retest_pending(S):
     return {x["ref"] for x in (S.get("retest") or []) if not x.get("done")}
 
 
+def withhold(text, pending):
+    """text, or a withholding notice when it names a verse awaiting Stan's blind retest - in full ("1 Ne 1:18") or in the
+    short form other sessions write ("1:18", "(1:20)"). A note naming one can quote or describe his lines there."""
+    import re as _re
+    for ref in pending:
+        cv = ref.rsplit(" ", 1)[1]
+        if ref in text or _re.search(rf"(?<![\d:]){_re.escape(cv)}(?![\d])", text):
+            return "[withheld until your blind retest: this note names a verse that awaits it]"
+    return text
+
+
 def scored(gold, ch):
     """A test chapter is scored once its whole w304 score file exists at scores/<ch>/<w304 commit>-holds-on.json
     (readers-bofm gold_study_score.py). The old flat scores/<ch>.json layout is not read: nothing writes it, and it

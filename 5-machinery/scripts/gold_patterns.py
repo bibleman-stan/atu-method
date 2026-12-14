@@ -27,7 +27,7 @@ import json, re, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gold_snapshot import scored, local_config, retest_pending  # noqa: E402
+from gold_snapshot import scored, local_config, retest_pending, withhold  # noqa: E402
 from gold_challenges import load_words, engine_gaps, engine_label, lines_of, in_repo  # noqa: E402
 
 PARSE_FILE = {"1 Ne": "1nephi", "2 Ne": "2nephi", "3 Ne": "3nephi", "4 Ne": "4nephi", "Jacob": "jacob", "Enos": "enos",
@@ -287,7 +287,7 @@ def main():
                "- Departures by chapter: " + ", ".join(f"{k} {v}" for k, v in sorted(p["per_chapter"].items())) + ".",
                "- Where you part from the engine: " + "; ".join(f"{r} before *{b}* (after *{a}*)" for r, _, a, b in p["examples"]),
                f"- **Grounding:** {g.get('status', 'awaits the wiki')}"
-               + (f": {g.get('note', '')}" if g.get("note") else "")
+               + (f": {withhold(g.get('note', ''), retest_pending(got['S']))}" if g.get("note") else "")
                + (" Sources: " + "; ".join(
                    s if isinstance(s, str) else
                    f"{s.get('work', '?')} p.{s.get('printed_page', '?')} ({s.get('side', '?')}): \"{s.get('quote', '')}\""
