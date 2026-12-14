@@ -163,6 +163,9 @@ def lean(kind, force, wits):
         if not vals:
             continue
         brk = any(v == "breaks" for v in vals)
+        if name == "parry" and not brk:
+            continue          # Parry breaks far less often than Stan or Skousen, reason not established (the wiki,
+            # 2026-12-14): his join is not read as a vote; only his break counts
         if (kind == "break") == brk:
             rule_side += 1
         else:

@@ -270,7 +270,10 @@ def main():
                "- Where you part from the engine: " + "; ".join(f"{r} before *{b}* (after *{a}*)" for r, _, a, b in p["examples"]),
                f"- **Grounding:** {g.get('status', 'awaits the wiki')}"
                + (f": {g.get('note', '')}" if g.get("note") else "")
-               + (f" Sources: {', '.join(g.get('sources') or [])}." if g.get("sources") else ""), ""]
+               + (" Sources: " + "; ".join(
+                   s if isinstance(s, str) else
+                   f"{s.get('work', '?')} p.{s.get('printed_page', '?')} ({s.get('side', '?')}): \"{s.get('quote', '')}\""
+                   for s in g["sources"]) + "." if g.get("sources") else ""), ""]
     md += ["## Agreements and mixed (no tendency yet)", "",
            "| ID | Construction | n | You break | Engine | Skousen | Parry |", "|---|---|---|---|---|---|---|"]
     for p in [p for p in pats if not p["tendency"]]:
