@@ -70,6 +70,59 @@ readers-bofm's build design (private review folder) went to two parallel lenses.
 - Diagnosis only: 1:4 *repent, / or the great city* is an input break the engine keeps. Stan and v5 join it. Find out which generator rule put it there before anyone calls the class.
 - Not clean-ups: 1:19 inside a two-member subject series (FW-RBAR-SUBJ, l.153, bars it; aggregated as "inside a subject series of two", evidence on m40), and 1:5 (an m105 resumption on a short line; a weight to fit on dev gold).
 
+## Back end: one record, written by the page, read by every session (Stan, 2026-12-14)
+
+Stan's direction (atu-method session, 2026-12-14): "we need a way to wire up the gold-study data in a way you all can draw upon it, track changes, etc. on the back-end and have the changes reflect dynamically for me as the user via the html interface on the front-end". It follows his question to the wiki the same evening, which asked what the page lacks "to move it from prototype to legitimate input", and his complaint that his feedback lives "scatter-shot thru various claude chat jsonl records". Design (atu-method's; the §7.3 design audit runs before code):
+
+1. **Two kinds of file in the private gold-study folder, one writer each.**
+   - Stan's marks: the page is the only writer. It writes the state file it already writes, plus its dated daily copy.
+   - The back end: sessions are the only writers. They write `backend/` files, and the page only reads them. No session ever writes the state file, so the page and a session can never overwrite each other.
+2. **Back-end files.** Each is keyed by verse and carries the commit or session that produced it:
+   - *earlier word*, collected from three sources: Stan's typed chat messages that name the verse (harvested from the session records, his words only: 42 typed messages naming 38 verses in the current records, out of 2,416 typed messages. A pasted block is kept as a pointer, never as his word; 186 more verses are named only inside pasted blocks. The first count, "58 messages naming 279 verses", wrongly included 12 relayed subagent reports and the pasted text; the tactical lens caught it); decision-log rows that name the verse; and the pins, holds and overrides on it, with their reasons.
+   - *engine*: the engine's lines from the latest measured run, with the commit.
+   - *replies*: what a session did with Stan's verse note (the class it went to, the reach, the status).
+   - *manifest*: a version and hash per file. The page re-reads the back end when the manifest changes, checking when the tab gains focus and once a minute. Nothing reloads mid-mark.
+   - *Labels* (the wiki, 2026-12-14). Earlier word carries one of three labels, never merged:
+     - "your words": a chat message or row that quotes Stan naming the verse. The quoted string must appear in his typed messages; the harvest is the check.
+     - "ruled class (ID)": a Stan ruling whose row names the verse only as an example. It is the rule his gold checks, not his reading of the verse.
+     - "delegated (Claude's)": a delegated ruling (w75, w58). Never Stan's word.
+     A sibling's question about a verse (the w217 places, for example) goes with the replies.
+3. **Blinding.** The rules are w304's, applied to the back end. A verse's earlier word, replies and witnesses show only after that verse is committed, in dev and test alike. In a test chapter they show only after the whole chapter is committed. Earlier word is a witness under w314 (1), so it comes after the blind commit, as design.md's step 3 has it: "Your marks lock first. Then the witnesses appear". The engine pre-fill is not a precedent for showing it earlier. The pre-fill is what fixes per verse measure. Stan's earlier word is what the gold re-grounds (w262), and showing it first would inflate the you-vs-you retest agreement (w26). Engine lines pre-fill dev chapters only. No session reads a test chapter's marks before its one score.
+4. **Change tracking.** A snapshot step copies the state file and `backend/` into a local git repository that is not synced and is never pushed. It commits with a summary: verses committed, revised and frozen since the last snapshot. Every session runs it before reading the gold, so the history of Stan's readings is that repository's log. The daily copies stay as a second net. **Freeze:** freezing a chapter also writes a fixed per-chapter file (the wiki's proposal). That file is the binding artifact. The snapshot tags the freeze and records the file's checksum in the log, and the freeze is never rewritten; a later change is a new version.
+5. **One place to read.** A ledger generated at each snapshot, private: per chapter, the split, binding or not (w314: only frozen sections bind), and per committed dev verse his lines, reason, note, unsure and awaits marks, earlier word, and replies. Test chapters show counts until scored. The page gets the same view.
+6. **What makes it legitimate input.** A frozen dev section is Stan's ruling on its verses (w314), and sessions act on it as a class through the usual gate, never one verse at a time. An unfrozen section is evidence only. Chat feedback on a verse that has no gold yet stays in the earlier-word file until Stan lines the verse.
+
+**Design audit, strategic lens (2026-12-14): approved with conditions.** The folder with File System Access is the right store. A local server adds a daily start step for nothing that a scheduled snapshot can't give. A hosted store is rejected, because witness text must stay local (design.md, "Privacy"). Conditions:
+- **Sealed test marks.** The snapshot repository must not expose unscored test marks (w304: "no agent reads unscored test marks"). `git log -p` on a full state file would print them. Unscored test chapters go into a sealed file that agents skip and no summary or diff prints, and the commit summary gives counts only.
+- **Snapshot schedule.** The snapshot also runs on a schedule, because sessions alone leave gaps on quiet days. It runs under a lock, and the repository lives outside Dropbox.
+- **Engine fixed per chapter.** The page records the engine commit when a chapter is opened and pre-fills that whole chapter from it. That keeps fixes per verse to one engine version and makes w304's "the engine commit predates the chapter's opening" checkable.
+- **Binding wording.** "Stan's ruling on its verses" in point 6 means: the verse's published line changes through publication gate (b), and pins retire only through that gate (m192), never through the Freeze button. A rule changes only on several instances. Where gold breaks a ruled rule, the case is flagged to the wiki, and the gold does not override the rule (w314 (2)). A test chapter binds after its one score (w304 (1)(a)), a dev chapter when frozen.
+- **Ledger and engine comparison.** The ledger compares against the raw engine where its output exists, not the published text (l.26), and carries a w314 (2) flag column.
+- **Harvest gaps.** The harvest also matches quoted text against the corpus words, which catches rulings that quote a line with no reference, such as w221's. It maps ID-only rulings through their rows, takes references from the preceding assistant turn and tags them "context", and covers the archived sessions. It moves into atu-method's scripts folder, and its output goes to the private folder only.
+- **Session wiring.** One line per repo's orientation names the ledger as the first place to read Stan's verse judgments.
+- **Order.** First build: snapshot, ledger, harvest, session wiring. Later: the engine file (after readers-bofm's trace redesign and the single pin-and-hold off-switch), the gold.json export (after gate (b)'s re-audit), replies, and the page's back-end reading (a wiki page change).
+
+**Design audit, tactical lens (2026-12-14): approved with conditions.** The page can read `backend/` through the folder handle it already holds; `fetch()` of a file URL is blocked, so it must use the handle. Before code:
+1. **Harvest.** Reject relayed subagent reports (`<agent-message`), and read references only from typed text (done; must-not calibration added).
+2. **Auto-reconnect.** It writes the browser's copy to disk without the newer-work check (prototype l.281-282), and every save overwrites the daily copy, so that copy is no second net. Route auto-reconnect through the same compare, and write a dated copy only once per hour.
+3. **Two tabs.** A stale tab's save overwrites a newer commit. Hold a one-tab lock, and re-read the file on focus before writing.
+4. **Per-writer files.** No shared manifest. Each writing repo has its own file, each with its own version (`engine-<commit>.json` from readers-bofm; earlier-word and `replies-<repo>.json` from atu-method). Writes go through a temporary file and a replace. Engine files are kept per commit and never overwritten.
+5. **Partial reads.** Data is written before its version stamp. On a mismatch or a read error, the page keeps its old copy and tries again.
+6. **Engine commit per chapter.** The page records the engine commit when it draws a chapter's split, and pre-fill reads only that commit.
+7. **Score file.** "Scored" has a record behind it. readers-bofm's scorer writes `backend/scores/<chapter>.json` (commit and aggregate only), and every reader shows a test chapter's marks only when that file exists. The ledger carries a calibration: a planted test mark must not appear without one.
+
+During the build:
+- **Snapshot summaries** come from parsed JSON (counts only for test chapters), and hand-run git in that repository is banned by its header.
+- **Earlier word** holds back Stan's chat about a test chapter, dated after the chapter's first open, until its score.
+- **Binding marks** come only from the frozen copy in `S.sections`. A later revision shows as not binding, and records still mid-revision are skipped.
+- **Every reader** runs the snapshot first and refuses to run if it fails.
+- **The snapshot** picks up set-aside and conflicted copies and warns.
+- **Saves.** A failed save retries and warns on close. A lost folder permission shows as "back end not loaded", never as an empty back end.
+- **Prototype controls.** The clock-skip control and the `?split=` override come out before the page counts as input.
+- **Paths.** Scripts refuse output paths outside the private gold-study folder, and the snapshot repository has no remote.
+
+Lanes: the page and its blinding are the wiki's (w25); it installs page changes. atu-method builds the back-end scripts (harvest, snapshot, ledger) and keeps them. readers-bofm supplies the engine file from its measured runs. Engine items (a) to (c) above are unchanged.
+
 **w304 ruled (1)(a) and (2)(a)** by Stan in the wiki session, 2026-12-13 (17:20Z; verified as typed by Stan: "both of those are approved; it seems wise to see if i'm being consistent"):
 - (1)(a): a test chapter is scored once, when it closes, against the engine at that commit, with the commit recorded. Publication is gated on that record. After the score the chapter is ordinary data. "Test sections stay out of all calibration" above, and the same rule for m185 and m186, now read "never before its one score".
 - (2)(a): retest verses, about 1 in 10, stay off the reader until their blind retest is done, and the engine's line shows meanwhile. The publication layer needs a retest hold list. It skips per verse, like the gold-closed skip, and it is not an engine input.
