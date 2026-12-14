@@ -23,8 +23,8 @@ session, from backend/answers-relayed.json (written by atu-method after verifyin
   c  withdrawn           closed: the rule does not apply (a misparse or misreading on our side).
 
 Witnesses (the .md only, never the page entry): Skousen and Parry as yes/no at the gap, never their lines; 1830
-punctuation; the engine's own break. Punctuation is shown, never counted ({FW-PUNCT}); the engine follows the rules,
-so only Skousen and Parry count as outside witnesses in the recommendation.
+punctuation; the engine's own break. They are a brief check after the fact and never a reason for either answer: Stan
+does not decide by them (2026-12-14), so the recommendation rests on the rule, its ground and his own line (lean()).
 
 No arguments: locations come from ~/.gold-study.json (gold, data, engine_run, readers_bofm). Calibration runs first and
 the script refuses to write if it fails or if any check's words are not found in its verse.
@@ -168,35 +168,24 @@ def witnesses(wit, eng, gaps):
     return out
 
 
-def lean(kind, force, wits):
-    """Which way the outside witnesses lean: the rule's side or Stan's line. Rule wants a break (kind break): a witness
-    that breaks sides with the rule. Rule wants a join: a witness that breaks at any challenged gap sides with Stan."""
-    rule_side = stan_side = 0
-    for name in ("skousen", "parry"):
-        vals = [w[name] for w in wits if w[name] != "no data"]
-        if not vals:
-            continue
-        brk = any(v == "breaks" for v in vals)
-        if name == "parry" and not brk:
-            continue          # Parry breaks far less often than Stan or Skousen, reason not established (the wiki,
-            # 2026-12-14): his join is not read as a vote; only his break counts
-        if (kind == "break") == brk:
-            rule_side += 1
-        else:
-            stan_side += 1
+def lean(kind, force, wits=None):
+    """What decides the challenge: the rule, its ground and Stan's own line - never the outside witnesses. Stan does not
+    refer to Skousen or Parry to make his decisions and compares only lightly afterward (Stan, typed in the atu-nlp-wiki
+    session 2026-12-14, transcript line 196712: "the other choices don't decide how i'm trying to implement my method
+    consistently"). The witness table stays on the page as a brief check and is never a reason for either answer; wits is
+    accepted and ignored. strength orders the page: a rule Stan ruled himself first, a bar before a weight."""
     stan_ruled = "ruled by Stan" in force
-    if rule_side and not stan_side:
-        s = (f"The outside witnesses ({rule_side}) side with the rule"
-             + (", and you ruled it yourself" if stan_ruled else "") + ": it leans to (a), change your gold.")
-        strength = 2 * rule_side + (2 if stan_ruled else 0)
-    elif stan_side and not rule_side:
-        s = (f"The outside witnesses ({stan_side}) side with your line: it leans to (b), keep your gold, and the rule's "
-             "scope becomes a class question.")
-        strength = 1
+    bar = "bar" in force
+    want = "a break" if kind == "break" else "a join"
+    if stan_ruled:
+        s = (f"This rule is your own ruling, and it wants {want} here; your line departs from it. Either the line or the "
+             "ruling's scope gives way: (a) revise your gold to keep the ruling, or (b) keep your line, and the ruling's "
+             "scope becomes a class question for the wiki. It turns on which one states your method as you apply it.")
     else:
-        s = ("The outside witnesses are split or silent; this turns on your ear: (a) or (b)."
-             + (" You ruled the rule yourself." if stan_ruled else ""))
-        strength = 1 + (1 if stan_ruled else 0)
+        s = (f"This rule wants {want} here, but you did not rule it yourself ({force}); your line is first-hand evidence "
+             "on its scope. (a) revise your gold if the rule states your method here, or (b) keep your line, and the "
+             "rule's scope becomes a class question for the wiki.")
+    strength = (2 if stan_ruled else 0) + (1 if bar else 0) + 1
     return s, strength
 
 
@@ -262,12 +251,18 @@ def calibrate():
     wit = {"sk": [4], "parry": None, "p1830": {"4": ";"}}
     ws = witnesses(wit, {4}, [4])
     ok &= ws[0]["skousen"] == "breaks" and ws[0]["parry"] == "no data" and ws[0]["engine"] == "breaks"
-    ok &= lean("break", "ruled by Stan", ws)[0].endswith("change your gold.")
-    ok &= "keep your gold" in lean("join", "ruled by Stan", ws)[0]
+    # the recommendation rests on the rule and Stan's line, never on the witnesses (Stan, 2026-12-14): must-find his own
+    # ruling named; must-not any witness named, and the same text whatever the witnesses say
+    r1 = lean("break", "ruled by Stan (m105 (a)); a bar", ws)[0]
+    ok &= "your own ruling" in r1 and not any(w in r1.lower() for w in ("witness", "skousen", "parry", "1830"))
+    ok &= r1 == lean("break", "ruled by Stan (m105 (a)); a bar", witnesses({"sk": [], "parry": [4]}, None, [4]))[0]
+    r2 = lean("join", "decided by Claude under Stan's delegation (m106); a join condition", ws)[0]
+    ok &= "did not rule it yourself" in r2 and "witness" not in r2.lower()
+    ok &= lean("break", "ruled by Stan; a bar")[1] > lean("join", "decided by Claude; a join condition")[1]
     # w304 (2)(a): a verse awaiting its retest is withheld (must-find); a done retest or an undrawn verse is not (must-not)
     ok &= retest_pending({"retest": [{"ref": "A", "done": False}, {"ref": "B", "done": True}]}) == {"A"}
     ok &= retest_pending({}) == set()
-    print(f"calibration (join/break/unsure must-find and must-not, dash token, witness lean, retest withheld): "
+    print(f"calibration (join/break/unsure must-find and must-not, dash token, rule-led recommendation, retest withheld): "
           f"{'pass' if ok else 'FAIL'}")
     return ok
 
@@ -381,9 +376,10 @@ def main():
                f"**Rule:** {o['rule']} — {o['where']}; {o['force']}.", f"**Ruled scope:** {o['scope']}", "",
                "**Your frozen lines** (" + o["frozen"] + "):", "", *[f"> {l}" for l in o["gold_lines"]], "",
                "**What the rule would make them:**", "", *[f"> {l}" for l in o["would"]], "",
+               "*A brief check after the fact, never a reason for either answer:*", "",
                f"| gap | Skousen | Parry | 1830 punctuation | {engine_label(cfg.get('engine_run'))} |", "|---|---|---|---|---|",
                *[f"| {w['gap']} | {w['skousen']} | {w['parry']} | {w['p1830']} | {w['engine']} |" for w in o["wits"]],
-               "", f"**Recommendation:** {o['rec']}", ""]
+               "", f"**What decides it:** {o['rec']}", ""]
         if o["answer"]:
             md += [f"**Your answer so far:** ({o['answer'].get('choice')}) {o['answer'].get('text', '')}", ""]
     if reg["closed"]:

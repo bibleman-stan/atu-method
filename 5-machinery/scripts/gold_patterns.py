@@ -261,7 +261,7 @@ def main():
           "chapters are never read. Each pattern is a construction (the relation, clause or phrase, and the word it "
           f"opens with, from the live parse), with how often you break before it, beside the "
           f"{engine_label(cfg.get('engine_run'))} and the two "
-          "outside witnesses (counts only). A **tendency** is where you part from the engine in one direction at "
+          "outside witnesses (counts only; a light comparison after the fact, never a reason: you do not decide by them). A **tendency** is where you part from the engine in one direction at "
           f"least {MIN_DIFF} times and the other way at most a third as often; its candidate rule "
           "is an extrapolation, not a ruling. Grounding is the wiki's to judge and shows here when it writes it. "
           "Parry breaks far less often than you or Skousen on most constructions; the reason is not established, so his "

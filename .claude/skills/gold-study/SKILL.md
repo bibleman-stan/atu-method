@@ -29,6 +29,7 @@ Two more builders write private files in the gold folder. Neither takes argument
 
 ## What binds
 
+- **Witnesses are a check, never a reason** (Stan, typed in the wiki session 2026-12-14: "i don't refer to skousen/etc. to make my decisions, and only lightly compare afterward"). No page, recommendation or message to Stan presents Skousen, Parry or the 1830 text as the reason for an option. Lead with the rule, its ground and his own lines.
 - **w314:** only line judgments from the gold apparatus bind. Chat remarks are earlier word, a witness, never a ruling.
 - **A dev chapter binds when frozen, a test chapter after its one score** (w304 (1)(a)). The frozen copy (`S.sections`, and the `frozen/` file) is the binding version. A revision after the freeze does not bind until Stan freezes again.
 - **w317 (a):** frozen gold stands on the reader until a line is reopened by one of four conditions:

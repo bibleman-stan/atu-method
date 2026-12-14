@@ -101,8 +101,8 @@ def main():
               f"*Built {when} by atu-method `gold_commentary.py` (m195 (a)) from your frozen {v0['file']} "
               f"({v0['split']}). For each verse: your lines, how you got there from the site's lines, your own reasons, and "
               f"every contested gap (one where you, the {eng_name}, Skousen, Parry or the site's starting lines break), "
-              "with its construction from the live parse, the witnesses as yes/no, the 1830 punctuation, any challenge "
-              "and your answer, and the wiki's grounding for that construction. Which rule took or refused each break is "
+              "with its construction from the live parse, the witnesses as yes/no (a light check after the fact, never a "
+              "reason), the 1830 punctuation, any challenge and your answer, and the wiki's grounding for that construction. Which rule took or refused each break is "
               "not yet known: that needs the per-gap rule trace (gold-study build plan (a)). The grounding is the wiki's; "
               "this file only assembles it.*", ""]
         if held:
