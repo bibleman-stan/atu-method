@@ -12,7 +12,9 @@ sys.path.insert(0, r"C:\Users\bibleman\repos\readers-bofm\5-machinery\scripts")
 import skousen_column as sc
 
 REPO = Path(r"C:\Users\bibleman\repos\readers-bofm")
-V5 = REPO / "data/text-files/v5-pregold"  # the engine's lines; v5-published carries Stan's gold (readers-bofm 97efe93)
+V5 = REPO / "data/text-files/v5-pregold"  # pre-gold lines; v5-published carries Stan's gold (readers-bofm 97efe93)
+import sys as _sys
+_sys.stderr.write("note: v5-pregold carries readers-bofm's pins and holds, not only the engine's lines; counts include pinned and held verses (exclude them with gold_challenges.protected_refs for an engine-only claim)\n")
 idx = json.load(open(sys.argv[1], encoding="utf-8"))
 T = json.load(open(sys.argv[2], encoding="utf-8"))
 RC = json.load(open(sys.argv[3], encoding="utf-8"))

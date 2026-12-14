@@ -13,7 +13,9 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT, PRIV = Path(sys.argv[1]), Path(sys.argv[2])
 PARSE = ROOT / "data/parses/v0-cache"
-V5 = ROOT / "data/text-files/v5-pregold"  # the engine's lines; v5-published carries Stan's gold (readers-bofm 97efe93)
+V5 = ROOT / "data/text-files/v5-pregold"  # pre-gold lines; v5-published carries Stan's gold (readers-bofm 97efe93)
+import sys as _sys
+_sys.stderr.write("note: v5-pregold carries readers-bofm's pins and holds, not only the engine's lines; counts include pinned and held verses (exclude them with gold_challenges.protected_refs for an engine-only claim)\n")
 
 # wiki w313 (b1502d1, CGEL pp.301, 1529 n.45, 1536)
 OPTIONAL = {"know", "see", "remember", "understand", "perceive", "ask", "inquire"}
