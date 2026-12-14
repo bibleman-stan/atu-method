@@ -15,3 +15,5 @@ Open decisions waiting on Stan; close one by ID. Ruled ones: [`method-decision-l
 
 **Recommendation:** none yet. Decide when the private tier has a few chapters and you can see what the reasons look like beside the criteria.
 
+**Deferred by Stan** (typed in the atu-method session 2026-12-14: *"m196 - let's wait"*). It stays open until the public tier is built; nothing is public before then.
+
