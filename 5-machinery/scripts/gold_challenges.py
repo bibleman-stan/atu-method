@@ -209,7 +209,16 @@ def load_checks(gold, rbofm):
                                  source="ruled case"))
     f = Path(gold) / "backend" / "flags-w314-2.json"
     if f.exists():
-        for e in (json.loads(f.read_text(encoding="utf-8")).get("data") or []):
+        data = json.loads(f.read_text(encoding="utf-8")).get("data") or {}
+        # readers-bofm gold_publish.py writes {chapter: {flags: [...], frozen_sha256}} (publication design r4, S1); its
+        # rows are ruled-cases.tsv's enforce rows, read above already, so a flag adds a check only if it names a verse,
+        # a kind and the words; any other flag is counted and skipped, never guessed at.
+        flags = [e for ch in (data.values() if isinstance(data, dict) else [{"flags": data}])
+                 for e in ((ch or {}).get("flags") or [])]
+        good = [e for e in flags if isinstance(e, dict) and {"ref", "kind", "words"} <= set(e)]
+        if len(good) < len(flags):
+            print(f"note: {len(flags) - len(good)} w314 (2) flags without ref/kind/words skipped")
+        for e in good:
             rows.append(dict(ref=e["ref"], kind=e["kind"], words=e["words"], rule=e.get("rule", "ruled case"),
                              where="readers-bofm flags-w314-2.json", scope=e.get("scope", ""),
                              force=e.get("force", "a ruled case"), source="w314 (2) flag"))
