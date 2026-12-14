@@ -16,7 +16,8 @@ partial: until the per-gap rule trace (build plan (a)) exists, the checks are th
 method-challenge-checks.tsv, readers-bofm's ruled-cases.tsv rows and, once readers-bofm writes it,
 backend/flags-w314-2.json.
 
-His answer (S.answers[id] = {choice: a|b|c, text, t, ref}) is harvested from the state file:
+His answer (S.answers[id] = {choice: a|b|c, text, t, ref}) is harvested from the state file, or, when he answered in a
+session, from backend/answers-relayed.json (written by atu-method after verifying his words in that transcript):
   a  change my gold      the entry stays open until a later freeze no longer breaks the rule;
   b  keep my gold        closed here; it becomes a class question to the wiki (a rule changes on several instances);
   c  withdrawn           closed: the rule does not apply (a misparse or misreading on our side).
@@ -255,7 +256,10 @@ def main():
     reg = json.loads(reg_p.read_text(encoding="utf-8")) if reg_p.exists() else {"next": 1, "ids": {}, "asked": {},
                                                                                   "closed": []}
     closed_keys = {c["key"] for c in reg["closed"]}
-    answers = S.get("answers") or {}
+    # Stan may answer a challenge in a session instead of on the page; atu-method records that answer, verified in the
+    # session's transcript, in backend/answers-relayed.json ({id: {choice, text, t, source}}). The page's answer wins.
+    rel_p = gold / "backend" / "answers-relayed.json"
+    answers = (json.loads(rel_p.read_text(encoding="utf-8")) if rel_p.exists() else {}) | (S.get("answers") or {})
     open_, seen, words_by = [], set(), {}
     for ch, sec in sorted((S.get("sections") or {}).items()):
         if split.get(ch) == "test" and not scored(gold, ch):
