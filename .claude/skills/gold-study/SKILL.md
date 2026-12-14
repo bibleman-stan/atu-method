@@ -36,7 +36,8 @@ To refresh the earlier word from the latest session records, run `py -3 -I 5-mac
 
 ## Never
 
-- **Never read a sealed test chapter.** The history's `sealed/` folder and any test chapter without `backend/scores/<chapter>.json` stay unread, by agents and by scripts that print (w304). The ledger shows them as counts only.
+- **Never read a sealed test chapter.** The history's `sealed/` folder and any test chapter without a whole score file under `backend/scores/` (see `gold_snapshot.scored`) stay unread, by agents and by scripts that print (w304). The ledger shows them as counts only.
+- **Never score a test chapter more than once, or from a copy.** readers-bofm's `gold_study_score.py` writes one w304 score per test chapter, against its pass-1 v1 freeze. Running it on a copy of the gold folder prints a κ the record never sees, and that is a second look at held-out data. Later engines get comparison scores, labeled as such, never a second w304 score.
 - **Never show Stan's earlier word for a verse he hasn't committed** (the page blinds it the same way).
 - **Never label anything "your words" unless he typed it.** Pasted blocks are pointers. Rulings that only cite the verse are "ruled class". Delegated rulings are "delegated (Claude's)".
 - **Never write the state file.** The page is its only writer. Sessions write only their own `backend/` files, in the page's formats:
