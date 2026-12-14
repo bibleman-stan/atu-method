@@ -159,7 +159,8 @@ def main():
         for part in (j.get("data", j), j.get("pointers", {})):
             for ref, es in part.items():
                 early.setdefault(ref, []).extend(es)
-    scored_chs = {f.stem for f in (gold / "backend" / "scores").glob("*.json")} if (gold / "backend" / "scores").exists() else set()
+    from gold_snapshot import scored
+    scored_chs = {ch for ch in (S.get("split") or {}) if scored(gold, ch)}
     txt = render(S, load_data(a.data), early, scored_chs)
     (gold / "ledger.md").write_text(txt, encoding="utf-8")
     print(f"wrote {gold / 'ledger.md'} ({len(txt.splitlines())} lines)")

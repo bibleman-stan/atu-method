@@ -62,7 +62,9 @@ def write_atomic(path, text):
 
 
 def scored(gold, ch):
-    return (Path(gold) / "backend" / "scores" / f"{ch}.json").exists()
+    """A test chapter is scored once a score file exists: scores/<ch>.json, or any scores/<ch>/<commit>.json."""
+    d = Path(gold) / "backend" / "scores"
+    return (d / f"{ch}.json").exists() or any((d / ch).glob("*.json"))
 
 
 def split_state(S, gold):
@@ -123,6 +125,13 @@ def calibrate():
         (Path(td) / "backend" / "scores" / "Test 1.json").write_text("{}", encoding="utf-8")
         O2, X2, sc2 = split_state(S, td)
         ok &= ("TESTMARK" in json.dumps(O2)) and not sc2
+    with tempfile.TemporaryDirectory() as td:                       # the per-commit layout unseals too
+        (Path(td) / "backend" / "scores" / "Test 1").mkdir(parents=True)
+        _, _, sc3 = split_state(S, td)
+        ok &= sc3 == {"Test 1"}                                     # an empty folder is not a score
+        (Path(td) / "backend" / "scores" / "Test 1" / "15da9d2.json").write_text("{}", encoding="utf-8")
+        _, _, sc4 = split_state(S, td)
+        ok &= not sc4
     print(f"calibration (planted test mark sealed until a score file exists; dev mark open): {'pass' if ok else 'FAIL'}")
     return ok
 
