@@ -28,7 +28,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gold_snapshot import scored, local_config, retest_pending, withhold  # noqa: E402
-from gold_challenges import load_words, engine_gaps, engine_label, lines_of, in_repo  # noqa: E402
+from gold_challenges import load_words, engine_gaps, engine_label, lines_of, in_repo, protected_refs  # noqa: E402
 
 PARSE_FILE = {"1 Ne": "1nephi", "2 Ne": "2nephi", "3 Ne": "3nephi", "4 Ne": "4nephi", "Jacob": "jacob", "Enos": "enos",
               "Jarom": "jarom", "Omni": "omni", "Mosiah": "mosiah", "Alma": "alma", "Hel": "helaman", "Morm": "mormon",
@@ -149,6 +149,7 @@ def collect(cfg):
     split = S.get("split") or {}
     rows, skipped, notes, chapters, verses = [], [], [], [], {}
     pending, blinded = retest_pending(S), []
+    prot = protected_refs(cfg.get("readers_bofm"))
     for ch, sec in sorted((S.get("sections") or {}).items()):
         if split.get(ch) == "test" and not scored(gold, ch):
             continue                                                    # w304: sealed until its one score
@@ -168,7 +169,7 @@ def collect(cfg):
             a = align(words, sents) if words and sents else None
             if a is None:
                 skipped.append(ref); continue
-            eng = engine_gaps(cfg.get("engine_run"), ref, words)
+            eng = engine_gaps(cfg.get("engine_run"), ref, words, prot)
             w = wit.get(ref, {})
             sk, pa = w.get("sk"), w.get("parry")
             firm = {int(k) for k, v in marks.items() if v == "b"}

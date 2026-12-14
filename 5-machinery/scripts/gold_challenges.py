@@ -121,9 +121,28 @@ def engine_label(run):
     return f"engine ({p.parent.parent.name[:7] if p.name in ('oral', 'silent') else p.name})"
 
 
-def engine_gaps(run, ref, words):
-    """The engine's breaks on the page's gaps, or None when the run is missing or does not align."""
-    if not run:
+def protected_refs(rbofm):
+    """Verses whose v5-pregold lines are readers-bofm's pins or stored holds, not the engine's (final-pins.json,
+    held-lines.json). Their pre-gold lines say nothing about the engine, so the engine column reads none for them (the
+    wiki's correction, atu-nlp-wiki 737b993: 1 Ne 1:19 breaks in v5-pregold only because it is held)."""
+    out = set()
+    if not rbofm:
+        return out
+    r = Path(rbofm)
+    for f, key in ((r / "data/text-files/v4-editorial/final-pins.json", "pins"),
+                   (r / "5-machinery/scripts/held-lines.json", "verses")):
+        if f.exists():
+            for k in json.loads(f.read_text(encoding="utf-8"))[key]:
+                b, cv = k.rsplit(" ", 1)
+                if b in BOOKS:
+                    out.add(f"{BOOKS[b]} {cv}")
+    return out
+
+
+def engine_gaps(run, ref, words, protected=frozenset()):
+    """The engine's breaks on the page's gaps, or None when the run is missing, does not align, or the verse is pinned
+    or held (its pre-gold lines are then the protection's, not the engine's)."""
+    if not run or ref in protected:
         return None
     book, cv = ref.rsplit(" ", 1)
     f = next(iter(Path(run).glob(f"*-{ENGINE_FILE.get(book, '?')}-2020-sb-v5.txt")), None)
@@ -164,7 +183,7 @@ def witnesses(wit, eng, gaps):
                     "skousen": "no data" if sk is None else ("breaks" if g in sk else "joins"),
                     "parry": "no data" if pa is None else ("breaks" if g in pa else "joins"),
                     "p1830": repr(p30) if p30 else "none",
-                    "engine": "n/a" if eng is None else ("breaks" if g in eng else "joins")})
+                    "engine": "n/a (pinned, held or no run)" if eng is None else ("breaks" if g in eng else "joins")})
     return out
 
 
@@ -294,6 +313,15 @@ def main():
     answers = (json.loads(rel_p.read_text(encoding="utf-8")) if rel_p.exists() else {}) | (S.get("answers") or {})
     open_, seen, words_by = [], set(), {}
     pending, blinded = retest_pending(S), set()
+    prot = protected_refs(cfg.get("readers_bofm"))
+    # calibration on the live lists: each list's own first key must map in (must-find); a made-up verse must not
+    assert "1 Ne 99:99" not in prot, "calibration: protected_refs must-not"
+    if cfg.get("readers_bofm"):
+        r_ = Path(cfg["readers_bofm"])
+        for f_, k_ in ((r_ / "data/text-files/v4-editorial/final-pins.json", "pins"), (r_ / "5-machinery/scripts/held-lines.json", "verses")):
+            first = next(iter(json.loads(f_.read_text(encoding="utf-8"))[k_]))
+            b_, cv_ = first.rsplit(" ", 1)
+            assert f"{BOOKS[b_]} {cv_}" in prot, f"calibration: protected_refs must-find {f_.name}"
     for ch, sec in sorted((S.get("sections") or {}).items()):
         if split.get(ch) == "test" and not scored(gold, ch):
             continue                                                    # w304: sealed until its one score
@@ -331,7 +359,7 @@ def main():
                                                   "c": "c: withdrawn (the rule does not apply)"}[ans["choice"]],
                                       "text": ans.get("text", ""), "t": ans.get("t")})
                 continue
-            eng = engine_gaps(cfg.get("engine_run"), c["ref"], words)
+            eng = engine_gaps(cfg.get("engine_run"), c["ref"], words, prot)
             ws = witnesses(wit_all.get(c["ref"], {}), eng, gaps)
             rec, strength = lean(c["kind"], c["force"], ws)
             marks = fr["gold"].get(c["ref"], {})
