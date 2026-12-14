@@ -84,22 +84,21 @@ def _complete_score(p, ch, v1sha):
         d = json.loads(p.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return False
-    if not (isinstance(d, dict) and d.get("chapter") == ch and bool(d.get("written")) and d.get("w304") is True):
-        return False
-    if p.parent.name == ch:                                            # the per-commit layout carries the full terms
-        return (d.get("role") == "w304 (the chapter's one score)" and d.get("holds") == "on"
-                and bool(d.get("w304_engine_commit")) and p.name.startswith(f"{d['w304_engine_commit']}-holds-on")
-                and d.get("engine_commit") == d.get("w304_engine_commit")
-                and v1sha is not None and d.get("frozen_sha256") == v1sha)
-    return True
+    return (isinstance(d, dict) and d.get("chapter") == ch and bool(d.get("written")) and d.get("w304") is True
+            and p.parent.name == ch
+            and d.get("role") == "w304 (the chapter's one score)" and d.get("holds") == "on"
+            and bool(d.get("w304_engine_commit")) and p.name.startswith(f"{d['w304_engine_commit']}-holds-on")
+            and d.get("engine_commit") == d.get("w304_engine_commit")
+            and v1sha is not None and d.get("frozen_sha256") == v1sha)
 
 
 def scored(gold, ch):
-    """A test chapter is scored once its whole w304 score file exists: scores/<ch>.json, or
-    scores/<ch>/<w304 commit>-holds-on.json (readers-bofm gold_study_score.py)."""
+    """A test chapter is scored once its whole w304 score file exists at scores/<ch>/<w304 commit>-holds-on.json
+    (readers-bofm gold_study_score.py). The old flat scores/<ch>.json layout is not read: nothing writes it, and it
+    carried fewer terms than gold_source.scored checks (publication design r4, S4)."""
     d = Path(gold) / "backend" / "scores"
     v1 = _v1_sha(gold, ch)
-    return _complete_score(d / f"{ch}.json", ch, v1) or any(_complete_score(p, ch, v1) for p in (d / ch).glob("*.json"))
+    return any(_complete_score(p, ch, v1) for p in (d / ch).glob("*.json"))
 
 
 def split_state(S, gold):
@@ -160,7 +159,7 @@ def calibrate():
         whole = json.dumps({"chapter": "Test 1", "written": "2026-12-14T00:00:00Z", "w304": True})
         (Path(td) / "backend" / "scores" / "Test 1.json").write_text(whole, encoding="utf-8")
         O2, X2, sc2 = split_state(S, td)
-        ok &= ("TESTMARK" in json.dumps(O2)) and not sc2
+        ok &= ("TESTMARK" not in json.dumps(O2)) and sc2 == {"Test 1"}  # must-not: the flat layout never unseals
     with tempfile.TemporaryDirectory() as td:                       # the per-commit layout: the full w304 terms
         st = {"sections": {"Test 1": {"version": 2, "pass": 1, "sha256": "v2sha"}},
               "sectionsOld": {"Test 1": [{"version": 1, "pass": 1, "sha256": "v1sha"}]}}

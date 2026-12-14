@@ -117,7 +117,7 @@ Stan's direction (atu-method session, 2026-12-14): "we need a way to wire up the
 4. **Per-writer files.** No shared manifest. Each writing repo has its own file, each with its own version (`engine-<commit>.json` from readers-bofm; earlier-word and `replies-<repo>.json` from atu-method). Writes go through a temporary file and a replace. Engine files are kept per commit and never overwritten.
 5. **Partial reads.** Data is written before its version stamp. On a mismatch or a read error, the page keeps its old copy and tries again.
 6. **Engine commit per chapter.** The page records the engine commit when it draws a chapter's split, and pre-fill reads only that commit.
-7. **Score file.** "Scored" has a record behind it. readers-bofm's scorer writes `backend/scores/<chapter>.json` (commit and aggregate only), and every reader shows a test chapter's marks only when that file exists. The ledger carries a calibration: a planted test mark must not appear without one.
+7. **Score file.** "Scored" has a record behind it. readers-bofm's scorer writes `backend/scores/<chapter>/<w304 commit>-holds-on.json` (commit and aggregate only), and every reader shows a test chapter's marks only when that file exists and meets every w304 term. *(2026-12-14: the flat `scores/<chapter>.json` name this item first gave is no longer read. Nothing wrote it, and it checked fewer terms than readers-bofm's gold_source.scored, publication design r4, S4. One test for both is `gold_snapshot.scored`.)* The ledger carries a calibration: a planted test mark must not appear without one, and a flat file must not unseal.
 
 During the build:
 - **Snapshot summaries** come from parsed JSON (counts only for test chapters), and hand-run git in that repository is banned by its header.
