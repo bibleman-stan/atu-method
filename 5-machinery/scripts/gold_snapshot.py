@@ -62,22 +62,44 @@ def write_atomic(path, text):
     sys.exit(f"refusing: cannot replace {path}")
 
 
-def _complete_score(p, ch):
-    """A score file counts only when it is whole and is the chapter's w304 score: a JSON object naming this
-    chapter, its write time, and "w304": true (a crash mid-write leaves a partial file, and a comparison score
-    of another pre-open engine is not the chapter's one score; neither may unseal it)."""
+def _v1_sha(gold, ch):
+    """The SHA-256 the state records for the chapter's version-1, pass-1 freeze (S.sections, or S.sectionsOld after
+    a re-freeze); None if the state keeps no single such section."""
+    try:
+        S = json.loads((Path(gold) / "gold-study-state.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    secs = [(S.get("sections") or {}).get(ch)] + list((S.get("sectionsOld") or {}).get(ch) or [])
+    v1 = [s for s in secs if isinstance(s, dict) and s.get("version") == 1 and s.get("pass") == 1]
+    return v1[0].get("sha256") if len(v1) == 1 else None
+
+
+def _complete_score(p, ch, v1sha):
+    """A score file counts only when it is whole and is the chapter's w304 score, in the same terms as readers-bofm's
+    gold_source.scored (publication design r3; one test for both): a JSON object naming this chapter and its write
+    time, "w304": true, role "w304 (the chapter's one score)", holds "on", the file name's commit equal to the w304
+    engine commit, and frozen_sha256 equal to the state's v1 section. A crash mid-write leaves a partial file, and a
+    comparison or recompute is not the chapter's one score; none of these may unseal it."""
     try:
         d = json.loads(p.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return False
-    return isinstance(d, dict) and d.get("chapter") == ch and bool(d.get("written")) and d.get("w304") is True
+    if not (isinstance(d, dict) and d.get("chapter") == ch and bool(d.get("written")) and d.get("w304") is True):
+        return False
+    if p.parent.name == ch:                                            # the per-commit layout carries the full terms
+        return (d.get("role") == "w304 (the chapter's one score)" and d.get("holds") == "on"
+                and bool(d.get("w304_engine_commit")) and p.name.startswith(f"{d['w304_engine_commit']}-holds-on")
+                and d.get("engine_commit") == d.get("w304_engine_commit")
+                and v1sha is not None and d.get("frozen_sha256") == v1sha)
+    return True
 
 
 def scored(gold, ch):
-    """A test chapter is scored once its whole w304 score file exists: scores/<ch>.json, or any
-    scores/<ch>/<commit>-holds-<on|off>.json (readers-bofm gold_study_score.py)."""
+    """A test chapter is scored once its whole w304 score file exists: scores/<ch>.json, or
+    scores/<ch>/<w304 commit>-holds-on.json (readers-bofm gold_study_score.py)."""
     d = Path(gold) / "backend" / "scores"
-    return _complete_score(d / f"{ch}.json", ch) or any(_complete_score(p, ch) for p in (d / ch).glob("*.json"))
+    v1 = _v1_sha(gold, ch)
+    return _complete_score(d / f"{ch}.json", ch, v1) or any(_complete_score(p, ch, v1) for p in (d / ch).glob("*.json"))
 
 
 def split_state(S, gold):
@@ -139,23 +161,29 @@ def calibrate():
         (Path(td) / "backend" / "scores" / "Test 1.json").write_text(whole, encoding="utf-8")
         O2, X2, sc2 = split_state(S, td)
         ok &= ("TESTMARK" in json.dumps(O2)) and not sc2
-    with tempfile.TemporaryDirectory() as td:                       # the per-commit layout unseals too
+    with tempfile.TemporaryDirectory() as td:                       # the per-commit layout: the full w304 terms
+        st = {"sections": {"Test 1": {"version": 2, "pass": 1, "sha256": "v2sha"}},
+              "sectionsOld": {"Test 1": [{"version": 1, "pass": 1, "sha256": "v1sha"}]}}
+        (Path(td) / "gold-study-state.json").write_text(json.dumps(st), encoding="utf-8")
         (Path(td) / "backend" / "scores" / "Test 1").mkdir(parents=True)
         _, _, sc3 = split_state(S, td)
         ok &= sc3 == {"Test 1"}                                     # an empty folder is not a score
-        f = Path(td) / "backend" / "scores" / "Test 1" / "15da9d2-holds-on.json"
-        f.write_text(whole[:20], encoding="utf-8")                  # a partial write is not a score
-        _, _, sc5 = split_state(S, td)
-        ok &= sc5 == {"Test 1"}
-        f.write_text(json.dumps({"chapter": "Test 2", "written": "x", "w304": True}), encoding="utf-8")
-        _, _, sc6 = split_state(S, td)                              # another chapter's score is not this one's
-        ok &= sc6 == {"Test 1"}
-        f.write_text(json.dumps({"chapter": "Test 1", "written": "x", "w304": False}), encoding="utf-8")
-        _, _, sc7 = split_state(S, td)                              # a comparison score is not the w304 score
-        ok &= sc7 == {"Test 1"}
-        f.write_text(whole, encoding="utf-8")
-        _, _, sc4 = split_state(S, td)
-        ok &= not sc4
+        good = {"chapter": "Test 1", "written": "x", "w304": True, "role": "w304 (the chapter's one score)",
+                "holds": "on", "engine_commit": "15da9d2abc", "w304_engine_commit": "15da9d2abc",
+                "frozen_sha256": "v1sha"}
+        f = Path(td) / "backend" / "scores" / "Test 1" / "15da9d2abc-holds-on.json"
+        f.write_text(json.dumps(good)[:20], encoding="utf-8")       # a partial write is not a score
+        ok &= split_state(S, td)[2] == {"Test 1"}
+        for bad in ({"chapter": "Test 2"}, {"w304": False}, {"holds": "off"},          # must-nots: each one term off
+                    {"role": "comparison: another pre-open engine against the same v1"},
+                    {"frozen_sha256": "v2sha"}, {"w304_engine_commit": "3f5271b000"}):
+            f.write_text(json.dumps(good | bad), encoding="utf-8")
+            ok &= split_state(S, td)[2] == {"Test 1"}
+        f.write_text(json.dumps(good), encoding="utf-8")            # must-unseal: every term met
+        ok &= not split_state(S, td)[2]
+        g = Path(td) / "backend" / "scores" / "Test 1" / "2893c10abc-holds-on.json"
+        f.rename(g)                                                 # the file name's commit must be the w304 commit
+        ok &= split_state(S, td)[2] == {"Test 1"}
     print(f"calibration (planted test mark sealed until a score file exists; dev mark open): {'pass' if ok else 'FAIL'}")
     return ok
 
