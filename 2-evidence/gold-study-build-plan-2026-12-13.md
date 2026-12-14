@@ -121,6 +121,18 @@ During the build:
 - **Prototype controls.** The clock-skip control and the `?split=` override come out before the page counts as input.
 - **Paths.** Scripts refuse output paths outside the private gold-study folder, and the snapshot repository has no remote.
 
+**Built, 2026-12-14 (atu-method).** Three scripts in `5-machinery/scripts/`, each calibrated in the script, each refusing to run if its calibration fails:
+- `gold_snapshot.py --gold <private gold folder> --history <local history folder>` takes a lock and seals unscored test chapters into an untracked `sealed/`, with counts only in the commit message. It copies `backend/` except witnesses, commits only on a change, and refuses a history folder inside Dropbox, inside any repository, or with a remote. First snapshot: 1 dev chapter open (20 committed verses); the test chapter is sealed.
+- `gold_earlier_word.py --gold <private gold folder> <session JSONLs>` writes `backend/earlier-word.json`: 214 verses, 38 of them with Stan's typed words; pasted blocks are pointers. Unscored test chapters are left out. It refuses an output folder inside a repository.
+- `gold_ledger.py --gold … --history … --data <page data folder>` runs the snapshot first and writes the private `ledger.md`: the chapter table, then per committed verse the lines, reason, note, unsure and awaits marks, the difference from the published lines, and the earlier word.
+
+Not yet built:
+- the scheduled snapshot, and the session-wiring line (both wait on Stan's OK);
+- corpus matching of quoted lines, ID-ruling mapping, and archive sessions in the harvest;
+- the three-label split of decision rows;
+- the freeze file;
+- the page's back-end reading (the wiki's).
+
 Lanes: the page and its blinding are the wiki's (w25); it installs page changes. atu-method builds the back-end scripts (harvest, snapshot, ledger) and keeps them. readers-bofm supplies the engine file from its measured runs. Engine items (a) to (c) above are unchanged.
 
 **w304 ruled (1)(a) and (2)(a)** by Stan in the wiki session, 2026-12-13 (17:20Z; verified as typed by Stan: "both of those are approved; it seems wise to see if i'm being consistent"):

@@ -1,0 +1,203 @@
+"""Snapshot Stan's gold-study record into a local change history (gold-study back end, build plan "Back end", 82a41d6).
+
+    py -3 -I gold_snapshot.py --gold <private gold-study folder> --history <local history folder>
+
+What it does, in order:
+  1. Takes a lock in the history folder (one snapshot at a time across sessions and the scheduled task).
+  2. Reads the page's state file (retrying while the browser or Dropbox holds it); refuses state that does not parse.
+     Warns about set-aside and conflicted copies in the gold folder.
+  3. SEALS every unscored test chapter (w304: "no agent reads unscored test marks"): everything keyed to such a
+     chapter - its verse records, log entries, retests, sections, passes - goes to sealed/, which is NOT tracked by
+     git. A test chapter is scored only when backend/scores/<chapter>.json exists (written by readers-bofm's scorer).
+  4. Writes the open part to open/state.json and copies backend/ files (not backend/witness/) into open/backend/.
+  5. Commits to git only if something changed, with a summary computed from the parsed JSON: per chapter, verses
+     committed / revised / frozen since the last snapshot; sealed chapters by count only.
+
+The history folder must not be inside Dropbox or inside any repository, and it has no remote (a pre-push hook
+refuses). Never run `git log -p` / `git diff` by hand on sealed material: it is never in git, by design.
+
+Calibration (runs first, every time; the script refuses to snapshot if it fails): on a constructed state, a planted
+test-chapter mark must not appear in the open file or the summary, and a planted dev-chapter mark must.
+"""
+import argparse, hashlib, json, os, re, shutil, subprocess, sys, tempfile, time
+from pathlib import Path
+
+STATE = "gold-study-state.json"
+
+
+def chapter_of(ref):
+    return ref.rsplit(":", 1)[0]
+
+
+def read_json_retry(path, tries=10):
+    last = None
+    for _ in range(tries):
+        try:
+            return json.loads(Path(path).read_text(encoding="utf-8"))
+        except (PermissionError, OSError) as e:      # Windows sharing violation while the browser/Dropbox writes
+            last = e
+        except ValueError as e:
+            last = e
+        time.sleep(0.5)
+    sys.exit(f"refusing: cannot read a parseable {path} ({last})")
+
+
+def write_atomic(path, text):
+    path = Path(path); path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(dir=path.parent, prefix=".tmp-")
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
+        f.write(text)
+    for _ in range(10):
+        try:
+            os.replace(tmp, path); return
+        except PermissionError:
+            time.sleep(0.5)
+    sys.exit(f"refusing: cannot replace {path}")
+
+
+def scored(gold, ch):
+    return (Path(gold) / "backend" / "scores" / f"{ch}.json").exists()
+
+
+def split_state(S, gold):
+    """Return (open_state, sealed_state, sealed_chapters)."""
+    sealed_ch = {ch for ch, sp in (S.get("split") or {}).items() if sp == "test" and not scored(gold, ch)}
+    O = json.loads(json.dumps(S)); X = {"chapters": sorted(sealed_ch), "verses": {}, "log": [], "retest": [],
+                                         "sections": {}, "sectionsOld": {}, "passes": {}, "pass": {}}
+    for ref in list(O.get("verses", {})):
+        if chapter_of(ref) in sealed_ch:
+            X["verses"][ref] = O["verses"].pop(ref)
+    for key in ("log", "retest"):
+        keep = []
+        for e in O.get(key, []):
+            (X[key] if chapter_of(e.get("ref", "")) in sealed_ch else keep).append(e)
+        O[key] = keep
+    for key in ("sections", "sectionsOld", "passes", "pass"):
+        for ch in list((O.get(key) or {}).keys()):
+            if ch in sealed_ch:
+                X[key][ch] = O[key].pop(ch)
+    return O, X, sealed_ch
+
+
+def summarize(old, new, sealed_new):
+    """Counts per chapter of what changed in the open state; sealed chapters by count only."""
+    def by_ch(S):
+        d = {}
+        for ref, r in (S or {}).get("verses", {}).items():
+            d.setdefault(chapter_of(ref), {})[ref] = r
+        return d
+    o, n = by_ch(old), by_ch(new)
+    lines = []
+    for ch in sorted(set(o) | set(n)):
+        a, b = o.get(ch, {}), n.get(ch, {})
+        com = sum(1 for k, r in b.items() if r.get("committed") and not (a.get(k) or {}).get("committed"))
+        rev = sum(1 for k, r in b.items() if r.get("revised") and r.get("revised") != (a.get(k) or {}).get("revised"))
+        oth = sum(1 for k, r in b.items() if r != a.get(k)) - com - rev
+        fz_old = ((old or {}).get("sections") or {}).get(ch); fz_new = (new.get("sections") or {}).get(ch)
+        fz = f"; frozen v{fz_new.get('version')}" if fz_new and fz_new != fz_old else ""
+        if com or rev or oth > 0 or fz:
+            lines.append(f"{ch}: {com} committed, {rev} revised, {max(oth, 0)} other changes{fz}")
+    for ch in sorted(sealed_new["chapters"]):
+        c = sum(1 for ref, r in sealed_new["verses"].items() if chapter_of(ref) == ch and r.get("committed"))
+        lines.append(f"{ch}: test chapter, sealed until scored; {c} verses committed")
+    return lines
+
+
+def calibrate():
+    with tempfile.TemporaryDirectory() as td:
+        S = {"split": {"Dev 1": "dev", "Test 1": "test"}, "log": [{"ev": "commit", "ref": "Test 1:1", "t": 1}],
+             "verses": {"Dev 1:1": {"committed": True, "blind": {"3": "b"}, "note": "DEVMARK"},
+                        "Test 1:1": {"committed": True, "blind": {"4": "b"}, "note": "TESTMARK"}},
+             "sections": {"Test 1": {"version": 1, "verses": {"Test 1:1": {"4": "b"}}}}, "retest": []}
+        O, X, sc = split_state(S, td)
+        blob = json.dumps(O) + "\n".join(summarize(None, O, X))
+        ok = ("TESTMARK" not in blob and '"4": "b"' not in blob and "DEVMARK" in blob and sc == {"Test 1"}
+              and "TESTMARK" in json.dumps(X))
+        (Path(td) / "backend" / "scores").mkdir(parents=True)
+        (Path(td) / "backend" / "scores" / "Test 1.json").write_text("{}", encoding="utf-8")
+        O2, X2, sc2 = split_state(S, td)
+        ok &= ("TESTMARK" in json.dumps(O2)) and not sc2
+    print(f"calibration (planted test mark sealed until a score file exists; dev mark open): {'pass' if ok else 'FAIL'}")
+    return ok
+
+
+def git(hist, *args, check=True):
+    return subprocess.run(["git", "-C", str(hist), *args], capture_output=True, text=True, check=check)
+
+
+def ensure_repo(hist):
+    hist.mkdir(parents=True, exist_ok=True)
+    if not (hist / ".git").exists():
+        git(hist, "init", "-q")
+        (hist / ".gitignore").write_text("sealed/\n.snapshot.lock\n.tmp-*\n", encoding="utf-8")
+        (hist / "README.md").write_text(
+            "Local change history of Stan's gold-study record. No remote; never push.\n"
+            "sealed/ holds unscored test chapters and is never tracked (w304). Do not read it.\n", encoding="utf-8")
+        hook = hist / ".git" / "hooks" / "pre-push"
+        hook.write_text("#!/bin/sh\necho 'gold-study history is local only; push refused' >&2\nexit 1\n", encoding="utf-8")
+    if git(hist, "remote", check=False).stdout.strip():
+        sys.exit("refusing: the history repository has a remote")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--gold", required=True); ap.add_argument("--history", required=True)
+    a = ap.parse_args()
+    gold, hist = Path(a.gold).resolve(), Path(a.history).resolve()
+    if "dropbox" in str(hist).lower():
+        sys.exit("refusing: the history folder must not be inside Dropbox")
+    p = hist
+    while p != p.parent:
+        if (p / ".git").exists() and p != hist:
+            sys.exit(f"refusing: the history folder is inside a repository ({p})")
+        p = p.parent
+    if not calibrate():
+        sys.exit("calibration failed; nothing snapshotted")
+    ensure_repo(hist)
+    lock = hist / ".snapshot.lock"
+    for _ in range(60):
+        try:
+            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY); os.close(fd); break
+        except FileExistsError:
+            if time.time() - lock.stat().st_mtime > 600:
+                lock.unlink(missing_ok=True)
+            time.sleep(1)
+    else:
+        sys.exit("refusing: another snapshot holds the lock")
+    try:
+        odd = [f.name for f in gold.iterdir() if f.is_file() and (
+            "conflicted copy" in f.name.lower() or f.name.startswith("gold-study-state-set-aside"))]
+        for n in odd:
+            print(f"WARNING: {n} is in the gold folder - a set-aside or conflicted copy; tell Stan")
+        S = read_json_retry(gold / STATE)
+        O, X, sealed = split_state(S, gold)
+        old_path = hist / "open" / "state.json"
+        old = json.loads(old_path.read_text(encoding="utf-8")) if old_path.exists() else None
+        write_atomic(old_path, json.dumps(O, ensure_ascii=False, indent=1, sort_keys=True))
+        sx = json.dumps(X, ensure_ascii=False, indent=1, sort_keys=True)
+        sp = hist / "sealed" / "sealed-latest.json"
+        if not sp.exists() or sp.read_text(encoding="utf-8") != sx:
+            write_atomic(sp, sx)
+            write_atomic(hist / "sealed" / time.strftime("sealed-%Y%m%d-%H%M%S.json"), sx)
+        be = gold / "backend"
+        if be.exists():
+            for f in be.rglob("*.json"):
+                rel = f.relative_to(be)
+                if rel.parts[0] == "witness":
+                    continue
+                dst = hist / "open" / "backend" / rel; dst.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(f, dst)
+        git(hist, "add", "-A")
+        if not git(hist, "status", "--porcelain").stdout.strip():
+            print("no change since the last snapshot"); return
+        lines = summarize(old, O, X) or ["backend files changed"]
+        h = hashlib.sha256((gold / STATE).read_bytes()).hexdigest()[:12]
+        msg = "gold snapshot " + time.strftime("%Y-%m-%d %H:%M") + f" (state {h})\n\n" + "\n".join(lines) + "\n"
+        git(hist, "commit", "-q", "-m", msg)
+        print(msg)
+    finally:
+        lock.unlink(missing_ok=True)
+
+
+if __name__ == "__main__":
+    main()
