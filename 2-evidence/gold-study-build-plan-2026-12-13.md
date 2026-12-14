@@ -4,7 +4,7 @@ Stan approved w303 in the wiki session on 2026-12-13 ("w303 - approved"; verifie
 
 ## What readers-bofm builds, and the gate on each
 
-**(a) Per-gap rule trace, precomputed into the page's data.** For every verse: the engine's lines, run *unheld and unpinned* (the raw engine output, not the published text), and for every gap a trace: taken or not, the seam types, the score, and the rule IDs and parse relations `why` records.
+**(a) Per-gap rule trace, precomputed into the page's data.** *Staged by m198 (a), Stan 2026-12-14:* (a1) first on readers-bofm's step-provenance record, labelled "provisional: engine literals on", with every protected verse and seam marked and kept out of the headline numbers, and pre-fill from a protected verse flagged as not raw; (a2) the raw, unheld and unpinned trace below once a shared off-switch exists. For every verse: the engine's lines, run *unheld and unpinned* (the raw engine output, not the published text), and for every gap a trace: taken or not, the seam types, the score, and the rule IDs and parse relations `why` records.
 - **Shares the TF 1.1 hook.** The TF 1.1 engine edit already adds a key at the two take sites. The trace extends the same side record to gaps not taken; it does not add a second mechanism.
 - **Gate:** the identity gate as for the TF engine edit. Raw engine output byte-identical with the trace projected out, a fixed seed, a planted decision change that must show, and two lenses on the built code. A new integration shape, so the design gets the §7.3 audit before code.
 
