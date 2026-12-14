@@ -16,9 +16,10 @@ framework used a content word from the claim's own sentence. On that transcript:
 (the one pure recall error) among them; the two conditionals ("If no rule settles it") are now excluded.
 Quoted text and HTML comments are ignored. Bypass: <!-- canon-read: FW-ID or reason -->.
 
-Mode (m137): a WARNING for the first week from 2026-12-06 - PostToolUse on SendMessage and Stop return
-additionalContext, so the message goes and the session is told to verify and correct. Then blocking
-(PreToolUse exit 2) if it has not been noisy; the decision is logged in Decision-Log m137.
+Mode: BLOCKING since 2026-12-14 (m199 (a), Stan: "m199 - a", after m137's warning week, 2026-12-06 to 13, was
+reviewed as not noisy). PreToolUse on SendMessage exits 2, so the message is not sent until the claim is checked
+against the framework or carries the bypass; Stop returns decision "block", so the session must verify and correct
+before it ends. (The warning week used PostToolUse and additionalContext; that registration is retired.)
 
 Scope: sessions whose cwd is in atu-method (registered in atu-method/.claude/settings.json only).
 NEVER BLOCKS BY ACCIDENT: any internal error -> exit 0 silently. A calibration failure -> exit 0, no report.
@@ -150,9 +151,9 @@ def selftest():
 
 def warn(found, where):
     lines = "; ".join(f'"{c}" (subject: {", ".join(t[:6])})' for c, t in found)
-    return (f"canon_claim_check (m137, warning week): {where} makes a negative claim about the canon - {lines} - "
+    return (f"canon_claim_check (m137 / m199, blocking): {where} makes a negative claim about the canon - {lines} - "
             f"and no search of 1-method/framework.md in the recent transcript used a word from that sentence. "
-            f"Search the framework for the subject now; if the claim is wrong, correct it to the recipient. "
+            f"Search the framework for the subject now; if the claim is wrong, correct it (for a message not yet sent, fix it before sending). "
             f"Bypass when the claim was checked: {BYPASS} FW-ID -->.")
 
 
@@ -172,13 +173,17 @@ def main():
                 return 0
             found = unbacked(last_text(rows), rows)
             where = "your last message"
-        elif event == "PostToolUse" and payload.get("tool_name") == "SendMessage":
+        elif event == "PreToolUse" and payload.get("tool_name") == "SendMessage":
             found = unbacked(str((payload.get("tool_input") or {}).get("message", "")), rows)
-            where = "the SendMessage just sent"
+            where = "the SendMessage about to be sent"
         else:
             return 0
-        if found:
-            print(json.dumps({"hookSpecificOutput": {"hookEventName": event, "additionalContext": warn(found, where)}}))
+        if not found:
+            return 0
+        if event == "PreToolUse":
+            sys.stderr.write(warn(found, where) + "\n")
+            return 2
+        print(json.dumps({"decision": "block", "reason": warn(found, where)}))
         return 0
     except Exception:
         return 0

@@ -128,7 +128,7 @@
         ]
       }
     ],
-    "PostToolUse": [
+    "PreToolUse": [
       {
         "matcher": "SendMessage",
         "hooks": [

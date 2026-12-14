@@ -1,409 +1,413 @@
 {
-  "_readme": "Is each ruling CARRIED OUT? (Decision-Log says what was decided; rulings-status.json says whether it is still in force; this file says whether the work it ordered was done.) Built 2026-12-04 after Stan: 'So yet another thing I told you to do that slipped through the cracks' - m115's C2 apply, m128/m129 and, found by this sweep, m112 and m116 had all been ruled and then dropped, because nothing reconciled a ruling against its execution. status: done (evidence names the commit) | none (nothing to build) | owed (tracker must name where it is tracked: a ledger class, an Open-Work line, or a pending Stan action) | dropped (found untracked; must become owed with a tracker the same day). rulings_execution.py fails at session start on any ruling from FROM_ID up that has no row here, and on any dropped row. Rows m100-m130 classified 2026-12-04 from readers-bofm git log / Open-Work grep receipts.",
-  "from_id": 100,
-  "older_rows_unclassified": "m1-m99 not yet classified (mostly other corpora; several say 'on the board'). Owed: classify them against the board and their repos.",
-  "rulings": {
-    "m100": {
-      "status": "done",
-      "evidence": "framework §2 (rev 3); readers-bofm ffa5130"
-    },
-    "m101": {
-      "status": "owed",
-      "tracker": "framework done; engine entry runs through the pair rules (m106 held off, Open-Work l.76; m107 shipped)"
-    },
-    "m102": {
-      "status": "done",
-      "evidence": "readers-bofm 99e2917 (D4 register weight on pairs)"
-    },
-    "m103": {
-      "status": "owed",
-      "tracker": "ledger A73_RUNS_AS_BAR (the weighed default form)"
-    },
-    "m104": {
-      "status": "owed",
-      "tracker": "readers-bofm Open-Work l.172 (Alma 11:25 fronted object)"
-    },
-    "m105": {
-      "status": "owed",
-      "tracker": "readers-bofm Open-Work l.182, l.186, l.196, l.254 (inverted order, S-c disjunct gap, inherited cuts)"
-    },
-    "m106": {
-      "status": "owed",
-      "tracker": "readers-bofm Open-Work l.76 (passed the audit gate, held off)"
-    },
-    "m107": {
-      "status": "done",
-      "evidence": "SEAM_PAIR_A67 default on; increment 9 a14de60"
-    },
-    "m108": {
-      "status": "done",
-      "evidence": "V2 shipped as SEAM_PAIR_N / SEAM_PAIR_VARIANT (ledger switches)"
-    },
-    "m109": {
-      "status": "done",
-      "evidence": "PPCHE acquired and measured: readers-bofm 2-evidence/m109-ppche-stanza-measurement-2026-12-03.md"
-    },
-    "m110": {
-      "status": "none",
-      "evidence": "parser-training route stays closed"
-    },
-    "m111": {
-      "status": "done",
-      "evidence": "held-out trial run: readers-bofm 2-evidence/m111-lever2-held-out-trial-2026-12-03.md"
-    },
-    "m112": {
-      "status": "owed",
-      "tracker": "ledger LEVER2_C5_NOT_BUILT (found dropped 2026-12-04: no C5 question type in lever2_trial.py; purpose_eval.py measures Stanza's call, not C5)"
-    },
-    "m113": {
-      "status": "done",
-      "evidence": "readers-bofm 2b7a325"
-    },
-    "m114": {
-      "status": "done",
-      "evidence": "readers-bofm overrides.json / final pin; anchor_report 9a93e0d"
-    },
-    "m115": {
-      "status": "owed",
-      "tracker": "ledger LEVER2_C2_NOT_APPLIED; readers-bofm Open-Work (f1f861d)"
-    },
-    "m116": {
-      "status": "owed",
-      "tracker": "ledger W72_FORCED_SPLIT_NOT_BUILT (found dropped 2026-12-04: no boundary-strength build, commit or Open-Work entry)"
-    },
-    "m117": {
-      "status": "done",
-      "evidence": "readers-bofm 1a1e3de"
-    },
-    "m118": {
-      "status": "done",
-      "evidence": "readers-bofm 84e45c5"
-    },
-    "m119": {
-      "status": "done",
-      "evidence": "SEAM_M119 shipped (increment 4, a5da2fe); WO_CLAUSE extension 4b914ea rides in the SA batch"
-    },
-    "m120": {
-      "status": "done",
-      "evidence": "readers-bofm 84e45c5 (final-pins.json)"
-    },
-    "m121": {
-      "status": "owed",
-      "tracker": "Mosiah 26:17 DONE: pinned split before 'because' (readers-bofm 2da63f9, M119_SITE_HELD dropped), live MATCH sw v427, atu-method 2026-12-06. Still owed: Mosiah 2:26 split before 'for' when its UD-fold hold lifts (HOLD_LIFT_QUEUE). The silent band's 13-word size step joins 26:17; m121 governs the published read-aloud band only (as m122's scope note), so that is no defect. CORRECTED 2026-12-06 (was 'done', readers-bofm 20adc96): the engine code landed, but Mosiah 26:17 never split live. v5 has joined it since 387b213; readers-bofm fed9cef added M119_SITE_HELD = {'mosiah 26:17'} as 'Stan's a19 line (m92)', against m121's 'no per-verse exception'; live-checked joined on sw v426. Mosiah 2:26 is also joined live (UD-fold held). Owed: drop the hold, publish 26:17 split before 'because' (pin track, m147 (2)), and 2:26 split before 'for' when its UD-fold hold lifts; atu-method live-checks."
-    },
-    "m122": {
-      "status": "owed",
-      "tracker": "readers-bofm Open-Work l.179 (W57D_PURPOSE_CEIL default 17; inert while W57D is blocked)"
-    },
-    "m123": {
-      "status": "done",
-      "evidence": "SEAM_M123 shipped with M119"
-    },
-    "m124": {
-      "status": "done",
-      "evidence": "readers-bofm 20adc96 (a36 retired)"
-    },
-    "m125": {
-      "status": "owed",
-      "tracker": "ledger PAIR_SCORE_1NE_1_8"
-    },
-    "m126": {
-      "status": "none",
-      "evidence": "no engine change"
-    },
-    "m127": {
-      "status": "done",
-      "evidence": "SEAM_HEAVY_PAIR shipped, increment 4 a5da2fe"
-    },
-    "m128": {
-      "status": "owed",
-      "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
-    },
-    "m129": {
-      "status": "owed",
-      "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
-    },
-    "m130": {
-      "status": "done",
-      "evidence": "readers-bofm 1a1e866 (pages.yml: two retries, 30s / 60s); first run 47424409377 success, retry steps skipped"
-    },
-    "m136": {
-      "status": "done",
-      "evidence": "readers-bofm venv: pronouncing installed 2026-12-04 (reported with dictionary checks); used by the w102 reach"
-    },
-    "m135": {
-      "status": "owed",
-      "tracker": "ledger LEVER2_C2_NOT_APPLIED (C2 apply) and SHIFTED_OBJECT_READ_AS_APPOS (a61 fold); framework l.164-165 amended"
-    },
-    "m132": {
-      "status": "owed",
-      "tracker": "engine done (readers-bofm 361837c: shipped rules build Skousen's two lines at 1 Ne 4:17 on both parses); the verse ships when the Stage B held-verse gate (workflow 2026-12-05) clears it - a ruled Stan line governs if a lens objects (m92)"
-    },
-    "m134": {
-      "status": "owed",
-      "tracker": "ruled at atu-nlp-wiki as w135 (a)+(c) (cb837f4, Stan 2026-12-06) and carried into FW-KEEP-R7 / FW-SIZE-OUTER; build owed by readers-bofm: ledger PURPOSE_INFINITIVAL_VS_FINITE"
-    },
-    "m137": {
-      "status": "owed",
-      "tracker": "built: 5-machinery/hooks/canon_claim_check.py, registered in .claude/settings.json (Stop; PostToolUse SendMessage), warning mode from 2026-12-06; owed: the blocking decision on or after 2026-12-13 from its fire log, recorded in Decision-Log m137"
-    },
-    "m131": {
-      "status": "owed",
-      "tracker": "ruled via atu-nlp-wiki w141 (a) (Stan 2026-12-05, verified wiki transcript 05:38:36Z; row audited), carried into FW-WT-PAIR; engine owed: readers-bofm ledger W141_PURPOSE_PAIR_JOIN"
-    },
-    "m133": {
-      "status": "owed",
-      "tracker": "readers-bofm: pin 1 Ne 4:15 to Stan's lines (asked 2026-12-05); the S-h calibration that should produce the break stays owed, 1 Ne 4:15 its must-find (Decision-Log m133)"
-    },
-    "m138": {
-      "status": "owed",
-      "tracker": "class ruled at atu-nlp-wiki as w142 (b) (cb837f4, Stan 2026-12-06) and carried into FW-BAR-COMP; build owed by readers-bofm: ledger W142_WITH_OBJECT_BAR (1 Ne 6:6 its must-find; the pin asked 2026-12-05 stands until the class ships)"
-    },
-    "m140": {
-      "status": "owed",
-      "tracker": "FW-SIZE-OUTER amended (atu-method); readers-bofm packets the review-tier class (barred published break, no open seam past the bound: engine long line proposed) for the two-lens gate; ships verse by verse on ACCEPT from both lenses"
-    },
-    "m141": {
-      "status": "owed",
-      "tracker": "readers-bofm: private ET parse of the structural verses (design note first), asterisk display on bomreader.com, per-verse adoption packets; atu-method gates each, Stan approves each wording change; 2026-12-06 readers-bofm design note (2-evidence/et-parse-design-2026-12-06.md) audited by atu-method: passed with amendments A1 candidate scan, A2 leak guard (junction + check-ignore + health check), A3 uncorrected flag, A4 register-cue flag; Q1-Q7 answered; folder not written until atu-nlp-wiki amends its earliest-text README placement line",
-      "build_rulings_2026_12_06": "readers-bofm et-parse 7ed21fe (inert; C1-C10 pass). atu-method ruled: N1 fold delta as a third overlay RATIFIED on condition that it is extracted by form-equal character position, never (sentence, id), with a refusal calibration; (e) batch apply + cycle revert in fixed overlay order RATIFIED; N2 'barred' = barred by the canon at its force (the speech-frame [grammar] tag is w121 (b)'s weight, not a bar; FW-RBAR-FLOOR's one/two-word clause side is a bar), re-scan owed; N3 an opener exposed by a delete is capitalized (Q3's principle); N4 the health check meets A2; N5 the restoration file is right, the wiki's rows are missing Ether 1:43 (sent to atu-nlp-wiki). Merge cleared once the N1 condition and the N2 recount are in.",
-      "build_status_2026_12_06": "ET parse c0c8555 built on 646 structural rows (571 verses), all atu-method conditions applied (N1 same-form/offset with refusal plant, 0 mismatches; (e) fixed order, 571/571 stable; N2 weighed breaks leave the count; N3 in C8); merge into main after the current release; 20 adoption candidates go to atu-method's two-lens gate, then Stan verse by verse; the display design (asterisk) is still owed to atu-method before any publish."
-    },
-    "m139": {
-      "status": "owed",
-      "tracker": "readers-bofm pins Ether 2:8 in final-pins.json (Stan's two lines + the published rest), publishes; atu-method live-checks"
-    },
-    "m142": {
-      "status": "owed",
-      "tracker": "readers-bofm pins Jacob 5:3 (Stan's three lines) and publishes; atu-method live-checks; atu-nlp-wiki rules the interrupting-address class"
-    },
-    "m143": {
-      "status": "done",
-      "tracker": "readers-bofm pins 1 Ne 9:1 (Stan's two lines) and publishes; atu-method live-checks; the speech-frame misfire on 'as he dwelt' goes to the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06",
-      "evidence": "readers-bofm 57a32c3 (sw v417); Jacob/1 Ne live-checked MATCH by atu-method 2026-12-06"
-    },
-    "m144": {
-      "status": "done",
-      "tracker": "readers-bofm pins 1 Ne 10:4 (Stan's line) and publishes; atu-method live-checks; the engine's FW-MOT-REF a/an test is replaced by introduction-then-mention in the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06; AMENDED 2026-12-06 to Stan's three lines - republish and live-check again",
-      "evidence": "1 Ne 10:4 amended: live-check MATCH on bomreader.com sw v418 (readers-bofm aa9ec0c), atu-method 2026-12-06"
-    },
-    "m145": {
-      "status": "done",
-      "tracker": "readers-bofm pins 1 Ne 8:30 and 9:5 (Stan's lines) and publishes; atu-method live-checks; atu-nlp-wiki on FW-WT-PAIR (2)'s 6-word bound with 8:30 as anchor",
-      "evidence": "1 Ne 8:30, 9:5: live-check MATCH on bomreader.com sw v418 (readers-bofm aa9ec0c), atu-method 2026-12-06"
-    },
-    "m146": {
-      "status": "done",
-      "tracker": "readers-bofm pins 1 Ne 10:5 (Stan's lines) and publishes; atu-method live-checks; SEAM_GUARD_NP next batch",
-      "evidence": "1 Ne 10:5: live-check MATCH on bomreader.com sw v418 (readers-bofm aa9ec0c), atu-method 2026-12-06"
-    },
-    "m147": {
-      "status": "owed",
-      "tracker": "readers-bofm runs the train from 4-process/bofm-release-train.md: splits the in-flight batch into single releases, retires the 68 shipped flags, measures per-book rebuilds; atu-method writes Lane B specs; review 2026-12-13"
-    },
-    "m148": {
-      "status": "done",
-      "tracker": "4-process/bofm-release-train.md §2",
-      "evidence": "applied to Stan's 1 Ne 10:17, 11:7, Moroni 10:8 pins (readers-bofm dab5fa7; Moroni 10:8 live MATCH sw v446, atu-method 2026-12-06)"
-    },
-    "m149": {
-      "status": "owed",
-      "tracker": "readers-bofm builds the v6-stan sync after its §7.3 audit; atu-method verifies the first sync's pins and reports the edit rate; review 2026-12-13. §7.3 audit 2026-12-06 (readers-bofm, private review m149-audit-2026-12-06.md): REDESIGN on edit representation, comparison and storage. Implementation rulings (atu-method 2026-12-06; the path and format were atu-method's proposal wording, not Stan's - his words were 'a v6 folder with verses i could be changing'): (1) placement: readers-bofm/6-stan-edits/<v5 stem>.md, gitignored, so it opens in the vault with no config change; (2) storage: m149 edits live in their own tracked layer (v4-editorial/stan-v6-edits.json, break operations plus pre-edit lines) that publish applies after final-pins.json; final-pins.json is never rewritten by the sync; (3) the word guard becomes an exact whitespace-token comparison (one stated '--' exception) in apply_pins, the drift holds and the publish parity check, shipped first as its own change with all existing pins passing and v5 byte-identical. Re-audit (v2) before any code. Design v3 read by atu-method 2026-12-06: sound, with two corrections. (4) A (c) conflict SHIPS, it is not held: release train section 2 ('the conflict goes to atu-method's record and the class goes to atu-nlp-wiki. The pin ships anyway') and m149 ('goes back to Stan to confirm or reverse'). This includes an edit over an earlier Stan pin: his newer line ships and the report names the earlier ruling it supersedes; reversing is one edit back. (5) The section 2 walkthrough transfers to atu-method for m149 edits: atu-method walks each (c) and untagged edit from the packet; (a) engine-agrees needs none; (b) is checked at its class gate. The tracked edit log plus folder snapshots stand in for the JSONL check. Minor: refresh must not clobber an edit Stan saves during the rewrite (re-read the file just before the rename; retry if it changed)."
-    },
-    "m150": {
-      "status": "done",
-      "tracker": "readers-bofm pins Jacob 3:10 to Stan's three lines; the class question goes to atu-nlp-wiki (w189)",
-      "evidence": "readers-bofm 3cbc35d (sw v475); v5 diff exactly Jacob 3:10, Stan's lines; live MATCH (atu-method livecheck 2026-12-07). Class question closed: atu-nlp-wiki w189 (a), cad8eee (Stan 'w189 - a', 17:19Z, verified) - intonation units stay distinct from ATUs in quoted speech; the pin stands recording the bars it crosses; nothing to build."
-    },
-    "m151": {
-      "status": "done",
-      "tracker": "ledger class W174_AMEN_JOIN",
-      "evidence": "readers-bofm fb1c458 (sw v478): v5 diff exactly the 42 closing Amens joined, 0 other changes (13 held verses joined by publish after holds); live MATCH on 12 checked incl. Jacob 6:13, Moroni 5:2, Alma 7:27 (atu-method 2026-12-07). Retirement keeps the publish attach (publish_edition reads retired)."
-    },
-    "m152": {
-      "status": "owed",
-      "tracker": "readers-bofm: W135_BELOW_BOUND + A21_NEG_SCOPE build (ledger classes, Mosiah 2:9 must-find) and the pin sweep (each pin released or named with its exit); atu-method gates; release-train §2 amended"
-    },
-    "m153": {
-      "status": "done",
-      "tracker": "ledger class PIN_SWEEP_20261207",
-      "evidence": "readers-bofm 83864f6 (sw v481): v5 diff exactly 1 Ne 10:5 in Stan's three lines; live 1 Nephi matches the repo build (atu-method 2026-12-10)."
-    },
-    "m187": {
-      "status": "owed",
-      "tracker": "design v2 passed atu-method's 7.3 gate 2026-12-13 (readers-bofm 4229f01, after both lenses NOT APPROVED v1 acc201f); kind list pinned at atu-nlp-wiki c6b1fe4. TC1 tagging done (readers-bofm b3aaf72, comment-only: AST identical in all 5 files, checked by atu-method 2026-12-13); tc_current's universe is the kind list's T rows at the pinned hash, not framework tags (FW-W98-JOIN, FW-W176, FW-W215, FW-W293 are kind-list IDs with no framework tag). Owed, in order: site inventory + tagging for TC2-TC7, mechanism code (built-code gate), each claim's alternate branches through both lenses; TC5 (a)/(b) wait on w310/w305; switch list confirmed: Stan ruled w309 (a) (atu-nlp-wiki b312d07; typed 'w309 - a', verified in the wiki session JSONL)"
-    },
-    "m188": {
-      "status": "owed",
-      "tracker": "Ruled (a) 2026-12-13: A1 split. Owed, readers-bofm: the describing part's reach alone (S-c + M88, +1 gate on M88 seams, (c2)) against the edition flags, then its normal reach report and ship gate. The defining/open S-r retype is held until w305 returns (after about 3 more gold chapters)."
-    },
-    "m189": {
-      "status": "owed",
-      "tracker": "Ruled (a) 2026-12-13. Done: 3-implementation/measurement-lane.md; 5-machinery/scripts/bofm_measure_export.py (calibrated; real export of readers-bofm acd84ff linked 9 inputs, engine imports from it, verify passed). Owed: the first full engine run from an export; then the moved items in measurement-lane.md (m88 per-item reach once readers-bofm commits its switches default-off; FW-GAUGE packs; TF 1.1 leak and reader gates; m186 detector; lever-2 C5/C6/C7 trials; 'such as:' diagnosis); atu-method CLAUDE.md sentence after Stan checks it."
-    },
-    "m190": {
-      "status": "owed",
-      "tracker": "atu-method: reach and grounding for the 17 off switches and the 4 unretired flags, from the export of readers-bofm 241c830, as one ranked ship list (3-implementation/measurement-lane.md, The ship list); readers-bofm: work down the list; done when the published edition's breaks change"
-    },
-    "m154": {
-      "status": "owed",
-      "tracker": "readers-bofm: full proofread of the 1830 base, after the flagged-place reads finish; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
-    },
-    "m155": {
-      "status": "none",
-      "evidence": "overtaken in text: FW-BASIS now states w308 (may a ruling of Stan's ground a bar) as open with Stan; no bar changed"
-    },
-    "m156": {
-      "status": "done",
-      "evidence": "framework {FW-GUARD-BC} cites m156 (atu-method framework.md)"
-    },
-    "m157": {
-      "status": "done",
-      "evidence": "framework D4 cites m157 (atu-method framework.md)"
-    },
-    "m158": {
-      "status": "done",
-      "evidence": "framework FW-ACT: 'm87, as amended by w244 (m158)'; m41 kept as the reach-report rule"
-    },
-    "m159": {
-      "status": "owed",
-      "tracker": "framework text done (cites m159); readers-bofm: pins sorted by kind (audit A1) not found by commit grep; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
-    },
-    "m160": {
-      "status": "owed",
-      "tracker": "waits on the stripped-text parse (1830 plan step 3) at readers-bofm; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
-    },
-    "m161": {
-      "status": "owed",
-      "tracker": "readers-bofm: the 45 tracked 2020-wording v4/v5 files leave the tree in the 1830 swap commit; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
-    },
-    "m162": {
-      "status": "owed",
-      "tracker": "atu-nlp-wiki: two-lens gate on w206 (w205 and w208 were withdrawn under m163: w285 (c), w284 (c)); wiki to report the record"
-    },
-    "m163": {
-      "status": "done",
-      "evidence": "readers-bofm undo release e2c16a7 (named in m164's row, which re-baselined its validator rises at 6afe659)"
-    },
-    "m164": {
-      "status": "done",
-      "evidence": "readers-bofm 6afe659 (baseline only)"
-    },
-    "m165": {
-      "status": "done",
-      "evidence": "readers-bofm f086180 (sw.js v523, live; atu-method fetched it)"
-    },
-    "m166": {
-      "status": "none",
-      "evidence": "readers-bofm keeps the named hold on the three 3 Ne 19 verses"
-    },
-    "m167": {
-      "status": "done",
-      "evidence": "readers-bofm 0f849d9 (fold data, holds, baseline) and 9cec395 (v5 published, 7 verses), both on origin/main (checked 2026-12-13)"
-    },
-    "m168": {
-      "status": "done",
-      "evidence": "C5/C6a BoFM pilot and full run at the caps done 2026-12-12 (C5 1,374 asked, C6a 972; audit pair on every both-differ item): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
-    },
-    "m169": {
-      "status": "done",
-      "evidence": "C6a blind slice judged by Stan 2026-12-12: 100 judged + 40 control; reader side 92 of 100, Wilson lower 85.0%, control not void: 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
-    },
-    "m170": {
-      "status": "done",
-      "evidence": "the offline judging page was built and Stan judged the C6a sitting (C5's optional second sitting not taken): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
-    },
-    "m171": {
-      "status": "owed",
-      "tracker": "complement-wh class done through m173; the next class, relative-that (slice: 27 of 28 to the readers), owes its counts-only brief to the wiki and Stan; under m189 atu-method writes it from 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
-    },
-    "m172": {
-      "status": "owed",
-      "tracker": "TF 1.1: design audited (2-evidence/tf-1-1-engine-edit-gate-2026-12-13.md); first-build gate step 1 and the double-baseline passed; provenance v2, reader and leak gates owed (leak and reader gates moved to atu-method by m189)"
-    },
-    "m173": {
-      "status": "done",
-      "evidence": "both audit rounds done (round 2 calibrated; survivors A 65, B 18 after Stan's judgments): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md. The 83 survivors entered readers-bofm's silver correction log 2026-12-12 (private reviews folder, c5c6a-bom-design-2026-12-12; provenance silver, status provisional, label only, not applied; readers-bofm report 2026-12-13). Nothing entered the live parse; any live use is a separate ruling"
-    },
-    "m174": {
-      "status": "none",
-      "evidence": "overtaken by m176, which narrowed the public field to engine / other; the build is tracked under m176"
-    },
-    "m175": {
-      "status": "none",
-      "evidence": "readers-bofm keeps the set-expressions hold with w297 (a) as its reason"
-    },
-    "m176": {
-      "status": "owed",
-      "tracker": "the coarse public TF field is built with TF 1.1 itself (no TF write yet); audit with the build"
-    },
-    "m177": {
-      "status": "owed",
-      "tracker": "w172 (1)(b) class rule: counts under the outer bound, then both audit lenses; SEAM_W172 still a flag (TC2); classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
-    },
-    "m178": {
-      "status": "none",
-      "evidence": "superseded by m184 (Moroni 10:32 stays held)"
-    },
-    "m179": {
-      "status": "done",
-      "evidence": "readers-bofm 449f6ad (read_v0 falls back to the tracked parse cache, so a clean archive recomputes every break), on origin/main"
-    },
-    "m180": {
-      "status": "owed",
-      "tracker": "scrub done: readers-bofm 1656310 on origin/main; the history-exposure report (counts only) not confirmed"
-    },
-    "m181": {
-      "status": "owed",
-      "tracker": "TF 1.1 gated numbers as exact identities: enforced when the TF 1.1 ledger is built"
-    },
-    "m182": {
-      "status": "owed",
-      "tracker": "scrub done: readers-bofm 116a0d5 on origin/main; evidence-document list and 1830 check for Stan not confirmed"
-    },
-    "m183": {
-      "status": "none",
-      "evidence": "withdrawn as moot"
-    },
-    "m184": {
-      "status": "owed",
-      "tracker": "Moroni 10:32 stays held (done); readers-bofm owes the class probe and count, atu-method the finding to Stan"
-    },
-    "m185": {
-      "status": "owed",
-      "tracker": "m185 (3) switch retirement done (readers-bofm dfa39e8); m185 (1) anchors gain an fw field; m185 (2) bar pass in 2-evidence/m185-bar-pass-2026-12-13.md (A1 split per m188)"
-    },
-    "m186": {
-      "status": "owed",
-      "tracker": "hotspot detector phases 1 and 2: moved to atu-method by m189 (built and run read-only, 3-implementation/measurement-lane.md); signal list to the wiki first"
-    },
-    "m191": {
-      "status": "none",
-      "evidence": "a principle (only gold-apparatus judgments bind); applied in the gold back end and m194"
-    },
-    "m192": {
-      "status": "none",
-      "evidence": "a hold (pins stay until the gate); nothing to build"
-    },
-    "m193": {
-      "status": "done",
-      "evidence": "readers-bofm gold_publish built (97efe93, 6b54375, e144d6a, ba355d8, 6f19378) and the 5-minute task registered (154dc2b); 1 Ne 1-6 published on freeze, checked live by atu-method (5c3dd20, 1f5ae6a, 146854e)"
-    },
-    "m194": {
-      "status": "owed",
-      "tracker": "readers-bofm Open-Work, publication (b) entry: sync_v6's sync refuses a v6 change to a gold verse (carried in sync_v6 docstring, d53a023); done when the sync is built"
-    },
-    "m195": {
-      "status": "owed",
-      "tracker": "private tier done (atu-method 82185d5, gold_commentary.py); public tier owed, readers-bofm Open-Work (m195 later public tier), with m196 open on Stan's reasons"
-    },
-    "m197": {
-      "status": "done",
-      "evidence": "readers-bofm 26c596c, 20861e8, 2f7bfc3 (gold asterisk, hides with the verse numbers); checked live by atu-method at sw v531"
-    },
-    "m198": {
-      "status": "owed",
-      "tracker": "readers-bofm Open-Work: step-provenance v5.1 build (C1-C10); atu-method wires the commentary's rule line to the record (gold-study build plan (a1))"
-    }
+ "_readme": "Is each ruling CARRIED OUT? (Decision-Log says what was decided; rulings-status.json says whether it is still in force; this file says whether the work it ordered was done.) Built 2026-12-04 after Stan: 'So yet another thing I told you to do that slipped through the cracks' - m115's C2 apply, m128/m129 and, found by this sweep, m112 and m116 had all been ruled and then dropped, because nothing reconciled a ruling against its execution. status: done (evidence names the commit) | none (nothing to build) | owed (tracker must name where it is tracked: a ledger class, an Open-Work line, or a pending Stan action) | dropped (found untracked; must become owed with a tracker the same day). rulings_execution.py fails at session start on any ruling from FROM_ID up that has no row here, and on any dropped row. Rows m100-m130 classified 2026-12-04 from readers-bofm git log / Open-Work grep receipts.",
+ "from_id": 100,
+ "older_rows_unclassified": "m1-m99 not yet classified (mostly other corpora; several say 'on the board'). Owed: classify them against the board and their repos.",
+ "rulings": {
+  "m100": {
+   "status": "done",
+   "evidence": "framework §2 (rev 3); readers-bofm ffa5130"
+  },
+  "m101": {
+   "status": "owed",
+   "tracker": "framework done; engine entry runs through the pair rules (m106 held off, Open-Work l.76; m107 shipped)"
+  },
+  "m102": {
+   "status": "done",
+   "evidence": "readers-bofm 99e2917 (D4 register weight on pairs)"
+  },
+  "m103": {
+   "status": "owed",
+   "tracker": "ledger A73_RUNS_AS_BAR (the weighed default form)"
+  },
+  "m104": {
+   "status": "owed",
+   "tracker": "readers-bofm Open-Work l.172 (Alma 11:25 fronted object)"
+  },
+  "m105": {
+   "status": "owed",
+   "tracker": "readers-bofm Open-Work l.182, l.186, l.196, l.254 (inverted order, S-c disjunct gap, inherited cuts)"
+  },
+  "m106": {
+   "status": "owed",
+   "tracker": "readers-bofm Open-Work l.76 (passed the audit gate, held off)"
+  },
+  "m107": {
+   "status": "done",
+   "evidence": "SEAM_PAIR_A67 default on; increment 9 a14de60"
+  },
+  "m108": {
+   "status": "done",
+   "evidence": "V2 shipped as SEAM_PAIR_N / SEAM_PAIR_VARIANT (ledger switches)"
+  },
+  "m109": {
+   "status": "done",
+   "evidence": "PPCHE acquired and measured: readers-bofm 2-evidence/m109-ppche-stanza-measurement-2026-12-03.md"
+  },
+  "m110": {
+   "status": "none",
+   "evidence": "parser-training route stays closed"
+  },
+  "m111": {
+   "status": "done",
+   "evidence": "held-out trial run: readers-bofm 2-evidence/m111-lever2-held-out-trial-2026-12-03.md"
+  },
+  "m112": {
+   "status": "owed",
+   "tracker": "ledger LEVER2_C5_NOT_BUILT (found dropped 2026-12-04: no C5 question type in lever2_trial.py; purpose_eval.py measures Stanza's call, not C5)"
+  },
+  "m113": {
+   "status": "done",
+   "evidence": "readers-bofm 2b7a325"
+  },
+  "m114": {
+   "status": "done",
+   "evidence": "readers-bofm overrides.json / final pin; anchor_report 9a93e0d"
+  },
+  "m115": {
+   "status": "owed",
+   "tracker": "ledger LEVER2_C2_NOT_APPLIED; readers-bofm Open-Work (f1f861d)"
+  },
+  "m116": {
+   "status": "owed",
+   "tracker": "ledger W72_FORCED_SPLIT_NOT_BUILT (found dropped 2026-12-04: no boundary-strength build, commit or Open-Work entry)"
+  },
+  "m117": {
+   "status": "done",
+   "evidence": "readers-bofm 1a1e3de"
+  },
+  "m118": {
+   "status": "done",
+   "evidence": "readers-bofm 84e45c5"
+  },
+  "m119": {
+   "status": "done",
+   "evidence": "SEAM_M119 shipped (increment 4, a5da2fe); WO_CLAUSE extension 4b914ea rides in the SA batch"
+  },
+  "m120": {
+   "status": "done",
+   "evidence": "readers-bofm 84e45c5 (final-pins.json)"
+  },
+  "m121": {
+   "status": "owed",
+   "tracker": "Mosiah 26:17 DONE: pinned split before 'because' (readers-bofm 2da63f9, M119_SITE_HELD dropped), live MATCH sw v427, atu-method 2026-12-06. Still owed: Mosiah 2:26 split before 'for' when its UD-fold hold lifts (HOLD_LIFT_QUEUE). The silent band's 13-word size step joins 26:17; m121 governs the published read-aloud band only (as m122's scope note), so that is no defect. CORRECTED 2026-12-06 (was 'done', readers-bofm 20adc96): the engine code landed, but Mosiah 26:17 never split live. v5 has joined it since 387b213; readers-bofm fed9cef added M119_SITE_HELD = {'mosiah 26:17'} as 'Stan's a19 line (m92)', against m121's 'no per-verse exception'; live-checked joined on sw v426. Mosiah 2:26 is also joined live (UD-fold held). Owed: drop the hold, publish 26:17 split before 'because' (pin track, m147 (2)), and 2:26 split before 'for' when its UD-fold hold lifts; atu-method live-checks."
+  },
+  "m122": {
+   "status": "owed",
+   "tracker": "readers-bofm Open-Work l.179 (W57D_PURPOSE_CEIL default 17; inert while W57D is blocked)"
+  },
+  "m123": {
+   "status": "done",
+   "evidence": "SEAM_M123 shipped with M119"
+  },
+  "m124": {
+   "status": "done",
+   "evidence": "readers-bofm 20adc96 (a36 retired)"
+  },
+  "m125": {
+   "status": "owed",
+   "tracker": "ledger PAIR_SCORE_1NE_1_8"
+  },
+  "m126": {
+   "status": "none",
+   "evidence": "no engine change"
+  },
+  "m127": {
+   "status": "done",
+   "evidence": "SEAM_HEAVY_PAIR shipped, increment 4 a5da2fe"
+  },
+  "m128": {
+   "status": "owed",
+   "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
+  },
+  "m129": {
+   "status": "owed",
+   "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
+  },
+  "m130": {
+   "status": "done",
+   "evidence": "readers-bofm 1a1e866 (pages.yml: two retries, 30s / 60s); first run 47424409377 success, retry steps skipped"
+  },
+  "m136": {
+   "status": "done",
+   "evidence": "readers-bofm venv: pronouncing installed 2026-12-04 (reported with dictionary checks); used by the w102 reach"
+  },
+  "m135": {
+   "status": "owed",
+   "tracker": "ledger LEVER2_C2_NOT_APPLIED (C2 apply) and SHIFTED_OBJECT_READ_AS_APPOS (a61 fold); framework l.164-165 amended"
+  },
+  "m132": {
+   "status": "owed",
+   "tracker": "engine done (readers-bofm 361837c: shipped rules build Skousen's two lines at 1 Ne 4:17 on both parses); the verse ships when the Stage B held-verse gate (workflow 2026-12-05) clears it - a ruled Stan line governs if a lens objects (m92)"
+  },
+  "m134": {
+   "status": "owed",
+   "tracker": "ruled at atu-nlp-wiki as w135 (a)+(c) (cb837f4, Stan 2026-12-06) and carried into FW-KEEP-R7 / FW-SIZE-OUTER; build owed by readers-bofm: ledger PURPOSE_INFINITIVAL_VS_FINITE"
+  },
+  "m137": {
+   "status": "owed",
+   "tracker": "built: 5-machinery/hooks/canon_claim_check.py, registered in .claude/settings.json (Stop; PostToolUse SendMessage), warning mode from 2026-12-06; owed: the blocking decision on or after 2026-12-13 from its fire log, recorded in Decision-Log m137"
+  },
+  "m131": {
+   "status": "owed",
+   "tracker": "ruled via atu-nlp-wiki w141 (a) (Stan 2026-12-05, verified wiki transcript 05:38:36Z; row audited), carried into FW-WT-PAIR; engine owed: readers-bofm ledger W141_PURPOSE_PAIR_JOIN"
+  },
+  "m133": {
+   "status": "owed",
+   "tracker": "readers-bofm: pin 1 Ne 4:15 to Stan's lines (asked 2026-12-05); the S-h calibration that should produce the break stays owed, 1 Ne 4:15 its must-find (Decision-Log m133)"
+  },
+  "m138": {
+   "status": "owed",
+   "tracker": "class ruled at atu-nlp-wiki as w142 (b) (cb837f4, Stan 2026-12-06) and carried into FW-BAR-COMP; build owed by readers-bofm: ledger W142_WITH_OBJECT_BAR (1 Ne 6:6 its must-find; the pin asked 2026-12-05 stands until the class ships)"
+  },
+  "m140": {
+   "status": "owed",
+   "tracker": "FW-SIZE-OUTER amended (atu-method); readers-bofm packets the review-tier class (barred published break, no open seam past the bound: engine long line proposed) for the two-lens gate; ships verse by verse on ACCEPT from both lenses"
+  },
+  "m141": {
+   "status": "owed",
+   "tracker": "readers-bofm: private ET parse of the structural verses (design note first), asterisk display on bomreader.com, per-verse adoption packets; atu-method gates each, Stan approves each wording change; 2026-12-06 readers-bofm design note (2-evidence/et-parse-design-2026-12-06.md) audited by atu-method: passed with amendments A1 candidate scan, A2 leak guard (junction + check-ignore + health check), A3 uncorrected flag, A4 register-cue flag; Q1-Q7 answered; folder not written until atu-nlp-wiki amends its earliest-text README placement line",
+   "build_rulings_2026_12_06": "readers-bofm et-parse 7ed21fe (inert; C1-C10 pass). atu-method ruled: N1 fold delta as a third overlay RATIFIED on condition that it is extracted by form-equal character position, never (sentence, id), with a refusal calibration; (e) batch apply + cycle revert in fixed overlay order RATIFIED; N2 'barred' = barred by the canon at its force (the speech-frame [grammar] tag is w121 (b)'s weight, not a bar; FW-RBAR-FLOOR's one/two-word clause side is a bar), re-scan owed; N3 an opener exposed by a delete is capitalized (Q3's principle); N4 the health check meets A2; N5 the restoration file is right, the wiki's rows are missing Ether 1:43 (sent to atu-nlp-wiki). Merge cleared once the N1 condition and the N2 recount are in.",
+   "build_status_2026_12_06": "ET parse c0c8555 built on 646 structural rows (571 verses), all atu-method conditions applied (N1 same-form/offset with refusal plant, 0 mismatches; (e) fixed order, 571/571 stable; N2 weighed breaks leave the count; N3 in C8); merge into main after the current release; 20 adoption candidates go to atu-method's two-lens gate, then Stan verse by verse; the display design (asterisk) is still owed to atu-method before any publish."
+  },
+  "m139": {
+   "status": "owed",
+   "tracker": "readers-bofm pins Ether 2:8 in final-pins.json (Stan's two lines + the published rest), publishes; atu-method live-checks"
+  },
+  "m142": {
+   "status": "owed",
+   "tracker": "readers-bofm pins Jacob 5:3 (Stan's three lines) and publishes; atu-method live-checks; atu-nlp-wiki rules the interrupting-address class"
+  },
+  "m143": {
+   "status": "done",
+   "tracker": "readers-bofm pins 1 Ne 9:1 (Stan's two lines) and publishes; atu-method live-checks; the speech-frame misfire on 'as he dwelt' goes to the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06",
+   "evidence": "readers-bofm 57a32c3 (sw v417); Jacob/1 Ne live-checked MATCH by atu-method 2026-12-06"
+  },
+  "m144": {
+   "status": "done",
+   "tracker": "readers-bofm pins 1 Ne 10:4 (Stan's line) and publishes; atu-method live-checks; the engine's FW-MOT-REF a/an test is replaced by introduction-then-mention in the batch - DONE: pinned, readers-bofm 57a32c3 (sw v417), live-checked MATCH 2026-12-06; AMENDED 2026-12-06 to Stan's three lines - republish and live-check again",
+   "evidence": "1 Ne 10:4 amended: live-check MATCH on bomreader.com sw v418 (readers-bofm aa9ec0c), atu-method 2026-12-06"
+  },
+  "m145": {
+   "status": "done",
+   "tracker": "readers-bofm pins 1 Ne 8:30 and 9:5 (Stan's lines) and publishes; atu-method live-checks; atu-nlp-wiki on FW-WT-PAIR (2)'s 6-word bound with 8:30 as anchor",
+   "evidence": "1 Ne 8:30, 9:5: live-check MATCH on bomreader.com sw v418 (readers-bofm aa9ec0c), atu-method 2026-12-06"
+  },
+  "m146": {
+   "status": "done",
+   "tracker": "readers-bofm pins 1 Ne 10:5 (Stan's lines) and publishes; atu-method live-checks; SEAM_GUARD_NP next batch",
+   "evidence": "1 Ne 10:5: live-check MATCH on bomreader.com sw v418 (readers-bofm aa9ec0c), atu-method 2026-12-06"
+  },
+  "m147": {
+   "status": "owed",
+   "tracker": "readers-bofm runs the train from 4-process/bofm-release-train.md: splits the in-flight batch into single releases, retires the 68 shipped flags, measures per-book rebuilds; atu-method writes Lane B specs; review 2026-12-13"
+  },
+  "m148": {
+   "status": "done",
+   "tracker": "4-process/bofm-release-train.md §2",
+   "evidence": "applied to Stan's 1 Ne 10:17, 11:7, Moroni 10:8 pins (readers-bofm dab5fa7; Moroni 10:8 live MATCH sw v446, atu-method 2026-12-06)"
+  },
+  "m149": {
+   "status": "owed",
+   "tracker": "readers-bofm builds the v6-stan sync after its §7.3 audit; atu-method verifies the first sync's pins and reports the edit rate; review 2026-12-13. §7.3 audit 2026-12-06 (readers-bofm, private review m149-audit-2026-12-06.md): REDESIGN on edit representation, comparison and storage. Implementation rulings (atu-method 2026-12-06; the path and format were atu-method's proposal wording, not Stan's - his words were 'a v6 folder with verses i could be changing'): (1) placement: readers-bofm/6-stan-edits/<v5 stem>.md, gitignored, so it opens in the vault with no config change; (2) storage: m149 edits live in their own tracked layer (v4-editorial/stan-v6-edits.json, break operations plus pre-edit lines) that publish applies after final-pins.json; final-pins.json is never rewritten by the sync; (3) the word guard becomes an exact whitespace-token comparison (one stated '--' exception) in apply_pins, the drift holds and the publish parity check, shipped first as its own change with all existing pins passing and v5 byte-identical. Re-audit (v2) before any code. Design v3 read by atu-method 2026-12-06: sound, with two corrections. (4) A (c) conflict SHIPS, it is not held: release train section 2 ('the conflict goes to atu-method's record and the class goes to atu-nlp-wiki. The pin ships anyway') and m149 ('goes back to Stan to confirm or reverse'). This includes an edit over an earlier Stan pin: his newer line ships and the report names the earlier ruling it supersedes; reversing is one edit back. (5) The section 2 walkthrough transfers to atu-method for m149 edits: atu-method walks each (c) and untagged edit from the packet; (a) engine-agrees needs none; (b) is checked at its class gate. The tracked edit log plus folder snapshots stand in for the JSONL check. Minor: refresh must not clobber an edit Stan saves during the rewrite (re-read the file just before the rename; retry if it changed)."
+  },
+  "m150": {
+   "status": "done",
+   "tracker": "readers-bofm pins Jacob 3:10 to Stan's three lines; the class question goes to atu-nlp-wiki (w189)",
+   "evidence": "readers-bofm 3cbc35d (sw v475); v5 diff exactly Jacob 3:10, Stan's lines; live MATCH (atu-method livecheck 2026-12-07). Class question closed: atu-nlp-wiki w189 (a), cad8eee (Stan 'w189 - a', 17:19Z, verified) - intonation units stay distinct from ATUs in quoted speech; the pin stands recording the bars it crosses; nothing to build."
+  },
+  "m151": {
+   "status": "done",
+   "tracker": "ledger class W174_AMEN_JOIN",
+   "evidence": "readers-bofm fb1c458 (sw v478): v5 diff exactly the 42 closing Amens joined, 0 other changes (13 held verses joined by publish after holds); live MATCH on 12 checked incl. Jacob 6:13, Moroni 5:2, Alma 7:27 (atu-method 2026-12-07). Retirement keeps the publish attach (publish_edition reads retired)."
+  },
+  "m152": {
+   "status": "owed",
+   "tracker": "readers-bofm: W135_BELOW_BOUND + A21_NEG_SCOPE build (ledger classes, Mosiah 2:9 must-find) and the pin sweep (each pin released or named with its exit); atu-method gates; release-train §2 amended"
+  },
+  "m153": {
+   "status": "done",
+   "tracker": "ledger class PIN_SWEEP_20261207",
+   "evidence": "readers-bofm 83864f6 (sw v481): v5 diff exactly 1 Ne 10:5 in Stan's three lines; live 1 Nephi matches the repo build (atu-method 2026-12-10)."
+  },
+  "m187": {
+   "status": "owed",
+   "tracker": "design v2 passed atu-method's 7.3 gate 2026-12-13 (readers-bofm 4229f01, after both lenses NOT APPROVED v1 acc201f); kind list pinned at atu-nlp-wiki c6b1fe4. TC1 tagging done (readers-bofm b3aaf72, comment-only: AST identical in all 5 files, checked by atu-method 2026-12-13); tc_current's universe is the kind list's T rows at the pinned hash, not framework tags (FW-W98-JOIN, FW-W176, FW-W215, FW-W293 are kind-list IDs with no framework tag). Owed, in order: site inventory + tagging for TC2-TC7, mechanism code (built-code gate), each claim's alternate branches through both lenses; TC5 (a)/(b) wait on w310/w305; switch list confirmed: Stan ruled w309 (a) (atu-nlp-wiki b312d07; typed 'w309 - a', verified in the wiki session JSONL)"
+  },
+  "m188": {
+   "status": "owed",
+   "tracker": "Ruled (a) 2026-12-13: A1 split. Owed, readers-bofm: the describing part's reach alone (S-c + M88, +1 gate on M88 seams, (c2)) against the edition flags, then its normal reach report and ship gate. The defining/open S-r retype is held until w305 returns (after about 3 more gold chapters)."
+  },
+  "m189": {
+   "status": "owed",
+   "tracker": "Ruled (a) 2026-12-13. Done: 3-implementation/measurement-lane.md; 5-machinery/scripts/bofm_measure_export.py (calibrated; real export of readers-bofm acd84ff linked 9 inputs, engine imports from it, verify passed). Owed: the first full engine run from an export; then the moved items in measurement-lane.md (m88 per-item reach once readers-bofm commits its switches default-off; FW-GAUGE packs; TF 1.1 leak and reader gates; m186 detector; lever-2 C5/C6/C7 trials; 'such as:' diagnosis); atu-method CLAUDE.md sentence after Stan checks it."
+  },
+  "m190": {
+   "status": "owed",
+   "tracker": "atu-method: reach and grounding for the 17 off switches and the 4 unretired flags, from the export of readers-bofm 241c830, as one ranked ship list (3-implementation/measurement-lane.md, The ship list); readers-bofm: work down the list; done when the published edition's breaks change"
+  },
+  "m154": {
+   "status": "owed",
+   "tracker": "readers-bofm: full proofread of the 1830 base, after the flagged-place reads finish; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+  },
+  "m155": {
+   "status": "none",
+   "evidence": "overtaken in text: FW-BASIS now states w308 (may a ruling of Stan's ground a bar) as open with Stan; no bar changed"
+  },
+  "m156": {
+   "status": "done",
+   "evidence": "framework {FW-GUARD-BC} cites m156 (atu-method framework.md)"
+  },
+  "m157": {
+   "status": "done",
+   "evidence": "framework D4 cites m157 (atu-method framework.md)"
+  },
+  "m158": {
+   "status": "done",
+   "evidence": "framework FW-ACT: 'm87, as amended by w244 (m158)'; m41 kept as the reach-report rule"
+  },
+  "m159": {
+   "status": "owed",
+   "tracker": "framework text done (cites m159); readers-bofm: pins sorted by kind (audit A1) not found by commit grep; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+  },
+  "m160": {
+   "status": "owed",
+   "tracker": "waits on the stripped-text parse (1830 plan step 3) at readers-bofm; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+  },
+  "m161": {
+   "status": "owed",
+   "tracker": "readers-bofm: the 45 tracked 2020-wording v4/v5 files leave the tree in the 1830 swap commit; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+  },
+  "m162": {
+   "status": "owed",
+   "tracker": "atu-nlp-wiki: two-lens gate on w206 (w205 and w208 were withdrawn under m163: w285 (c), w284 (c)); wiki to report the record"
+  },
+  "m163": {
+   "status": "done",
+   "evidence": "readers-bofm undo release e2c16a7 (named in m164's row, which re-baselined its validator rises at 6afe659)"
+  },
+  "m164": {
+   "status": "done",
+   "evidence": "readers-bofm 6afe659 (baseline only)"
+  },
+  "m165": {
+   "status": "done",
+   "evidence": "readers-bofm f086180 (sw.js v523, live; atu-method fetched it)"
+  },
+  "m166": {
+   "status": "none",
+   "evidence": "readers-bofm keeps the named hold on the three 3 Ne 19 verses"
+  },
+  "m167": {
+   "status": "done",
+   "evidence": "readers-bofm 0f849d9 (fold data, holds, baseline) and 9cec395 (v5 published, 7 verses), both on origin/main (checked 2026-12-13)"
+  },
+  "m168": {
+   "status": "done",
+   "evidence": "C5/C6a BoFM pilot and full run at the caps done 2026-12-12 (C5 1,374 asked, C6a 972; audit pair on every both-differ item): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
+  },
+  "m169": {
+   "status": "done",
+   "evidence": "C6a blind slice judged by Stan 2026-12-12: 100 judged + 40 control; reader side 92 of 100, Wilson lower 85.0%, control not void: 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
+  },
+  "m170": {
+   "status": "done",
+   "evidence": "the offline judging page was built and Stan judged the C6a sitting (C5's optional second sitting not taken): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
+  },
+  "m171": {
+   "status": "owed",
+   "tracker": "complement-wh class done through m173; the next class, relative-that (slice: 27 of 28 to the readers), owes its counts-only brief to the wiki and Stan; under m189 atu-method writes it from 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
+  },
+  "m172": {
+   "status": "owed",
+   "tracker": "TF 1.1: design audited (2-evidence/tf-1-1-engine-edit-gate-2026-12-13.md); first-build gate step 1 and the double-baseline passed; provenance v2, reader and leak gates owed (leak and reader gates moved to atu-method by m189)"
+  },
+  "m173": {
+   "status": "done",
+   "evidence": "both audit rounds done (round 2 calibrated; survivors A 65, B 18 after Stan's judgments): 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md. The 83 survivors entered readers-bofm's silver correction log 2026-12-12 (private reviews folder, c5c6a-bom-design-2026-12-12; provenance silver, status provisional, label only, not applied; readers-bofm report 2026-12-13). Nothing entered the live parse; any live use is a separate ruling"
+  },
+  "m174": {
+   "status": "none",
+   "evidence": "overtaken by m176, which narrowed the public field to engine / other; the build is tracked under m176"
+  },
+  "m175": {
+   "status": "none",
+   "evidence": "readers-bofm keeps the set-expressions hold with w297 (a) as its reason"
+  },
+  "m176": {
+   "status": "owed",
+   "tracker": "the coarse public TF field is built with TF 1.1 itself (no TF write yet); audit with the build"
+  },
+  "m177": {
+   "status": "owed",
+   "tracker": "w172 (1)(b) class rule: counts under the outer bound, then both audit lenses; SEAM_W172 still a flag (TC2); classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+  },
+  "m178": {
+   "status": "none",
+   "evidence": "superseded by m184 (Moroni 10:32 stays held)"
+  },
+  "m179": {
+   "status": "done",
+   "evidence": "readers-bofm 449f6ad (read_v0 falls back to the tracked parse cache, so a clean archive recomputes every break), on origin/main"
+  },
+  "m180": {
+   "status": "owed",
+   "tracker": "scrub done: readers-bofm 1656310 on origin/main; the history-exposure report (counts only) not confirmed"
+  },
+  "m181": {
+   "status": "owed",
+   "tracker": "TF 1.1 gated numbers as exact identities: enforced when the TF 1.1 ledger is built"
+  },
+  "m182": {
+   "status": "owed",
+   "tracker": "scrub done: readers-bofm 116a0d5 on origin/main; evidence-document list and 1830 check for Stan not confirmed"
+  },
+  "m183": {
+   "status": "none",
+   "evidence": "withdrawn as moot"
+  },
+  "m184": {
+   "status": "owed",
+   "tracker": "Moroni 10:32 stays held (done); readers-bofm owes the class probe and count, atu-method the finding to Stan"
+  },
+  "m185": {
+   "status": "owed",
+   "tracker": "m185 (3) switch retirement done (readers-bofm dfa39e8); m185 (1) anchors gain an fw field; m185 (2) bar pass in 2-evidence/m185-bar-pass-2026-12-13.md (A1 split per m188)"
+  },
+  "m186": {
+   "status": "owed",
+   "tracker": "hotspot detector phases 1 and 2: moved to atu-method by m189 (built and run read-only, 3-implementation/measurement-lane.md); signal list to the wiki first"
+  },
+  "m191": {
+   "status": "none",
+   "evidence": "a principle (only gold-apparatus judgments bind); applied in the gold back end and m194"
+  },
+  "m192": {
+   "status": "none",
+   "evidence": "a hold (pins stay until the gate); nothing to build"
+  },
+  "m193": {
+   "status": "done",
+   "evidence": "readers-bofm gold_publish built (97efe93, 6b54375, e144d6a, ba355d8, 6f19378) and the 5-minute task registered (154dc2b); 1 Ne 1-6 published on freeze, checked live by atu-method (5c3dd20, 1f5ae6a, 146854e)"
+  },
+  "m194": {
+   "status": "owed",
+   "tracker": "readers-bofm Open-Work, publication (b) entry: sync_v6's sync refuses a v6 change to a gold verse (carried in sync_v6 docstring, d53a023); done when the sync is built"
+  },
+  "m195": {
+   "status": "owed",
+   "tracker": "private tier done (atu-method 82185d5, gold_commentary.py); public tier owed, readers-bofm Open-Work (m195 later public tier), with m196 open on Stan's reasons"
+  },
+  "m197": {
+   "status": "done",
+   "evidence": "readers-bofm 26c596c, 20861e8, 2f7bfc3 (gold asterisk, hides with the verse numbers); checked live by atu-method at sw v531"
+  },
+  "m198": {
+   "status": "owed",
+   "tracker": "readers-bofm Open-Work: step-provenance v5.1 build (C1-C10); atu-method wires the commentary's rule line to the record (gold-study build plan (a1))"
+  },
+  "m199": {
+   "status": "done",
+   "evidence": "canon_claim_check.py switched to blocking (PreToolUse exit 2 on SendMessage; Stop decision block) and re-registered in .claude/settings.json, 2026-12-14"
   }
+ }
 }
