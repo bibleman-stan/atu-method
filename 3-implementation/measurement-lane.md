@@ -124,6 +124,12 @@ Order, with the reason for each place. A fix belongs in the parse, not the engin
 2. **The misattached appositive *that*** (w96's eight plus one; Open-Work l.338-342): judgment per case, so two line-blind lever-2 readers into `v0-cache` with the `validate.py` gate. Small, and its readers' list exists.
 3. **Correlatives** (CORRELATIVE_FAMILY_MISPARSE; Open-Work l.332-334): the largest class (inasmuch as 0/31 recalled, as much as 1/8, according as 2/20), but the candidate list is still owed and every case needs two readers. readers-bofm builds the candidate list first. atu-method then measures the published breaks it touches before the readers start.
 4. ***for* read as ADP** (two verses) and **a PP on the verb's noun** (one verse): too small to rank on reach, so they go into the lever-2 queue next to the C5-C7 trial.
+5. **Added 2026-12-14, from the w320 switch's audits** (readers-bofm 02f55c6):
+   - **A one-word adverb set off by commas between a subject and a participle aside, attached to the participle instead of the main verb** (Alma 19:31 *immediately*, Alma 43:23 *also*; Alma 56:29's *thus* has the same attachment but reads with the participle). Judgment per case, since only the commas tell them apart and no rule may key on them: two line-blind lever-2 readers. Until repaired, both verses are held from w320.
+   - **A left-dislocated subject the parse does not hang on the main verb** (Mosiah 20:3 *the priests of king Noah*, resumed by *they*), so w320 cannot reach it.
+   - **A fold candidate, not a defect:** BOFM-R-CMP's runtime repair makes *that* the mark in Alma 36:30; it belongs in v0-cache with the next fold.
+
+Item 1 is done: the where-relative repair is in v0-cache's correction ledger (readers-bofm 696d575, 2026-12-14; identity 0 differ), and the engine-time re-attachment is retired.
 
 The order is by cost and readiness, because per-class reach on the published breaks has not been measured. atu-method measures it from an export once each class's candidate list exists, and re-orders if the reach says otherwise.
 
