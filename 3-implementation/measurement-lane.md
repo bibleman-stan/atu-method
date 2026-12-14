@@ -44,6 +44,8 @@ Nothing is written to readers-bofm's repo except by readers-bofm. That is the m5
 
 ## Rules every measurement keeps
 
+- **A switch's reach of record is a test-publish diff, flags on vs off** (2026-12-14). seam_sim alone misses post-hold steps that import its helpers: SEAM_W115C reached Alma 10:17 through w218's renaming class, which no engine run showed (readers-bofm, a83's test publish). The engine run stays for the lenses' line-by-line reading; the reach Stan is shown comes from `publish_edition --dry-run` with the flags on, against the same with them off.
+
 - **Calibrate in the script.** A must-find and a must-not are asserted before the measurement reports. A tool that fails its calibration reports nothing (standing default 6).
 - **Where results go.**
   - Counts may go to atu-method's `2-evidence/` and to the wiki.
