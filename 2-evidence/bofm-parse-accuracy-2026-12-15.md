@@ -65,7 +65,7 @@ These are closed in `bofm-cleared-switches.json`.
 
 | Class | Breaks it would move | Precision | Route |
 |---|---|---|---|
-| PARSE_IT_CLEFT | about 5 (undercounted) | 5/8 | relabel |
+| PARSE_IT_CLEFT | estimated about 5; **measured 0** (readers-bofm d44d253: 14 clefts relabelled, all already inside one line; folded as a UD-only fix) | 5/8 | relabel |
 | PARSE_SENTENCE_FUSION | about 5–7 | 7/8 | re-segmentation |
 | PARSE_QUOTE_SENTENCE_SPLIT | about 2–3 | 8/8 | lever 2 |
 | two subjects on one verb | about 2–3 | — | — |
