@@ -28,6 +28,8 @@ atu-method, at Stan's request ("are there any other measures you can be taking i
 - v0 seam LAS 72/76, bootstrap [88.2–98.9], across 28 sentences with seam arcs. On the clause-level arcs, v0's error rate could be as high as about 12%.
 - llm-direct LAS [82.8–90.4]; seam [73.1–93.5].
 
+**Update, 1 Ne 8 scored and added (same day).** 91 departures: 5 confirmed parse errors, 5/91 = 5.5% [Wilson 2.4–12.2]; 3 of them bear on the seam [1.1–9.2]. The unflagged miss sample (15 of 46) has 0 errors at the gap [0–20.4]. Two of the seam-bearing errors (1 Ne 1:6, 1 Ne 8:9) are one class: a clause after *it came to pass* without *that* parsed parataxis>came instead of ccomp>pass. It is the only parse class with gold-evidenced line effect so far.
+
 **How much of Stan's departures the parse explains.** Of 69 departures, the UD adjudication confirmed 4 parse errors, all among the 33 flagged suspects; the other 29 are parse fine. That is 4/69 = 5.8% [Wilson 2.3–14.0]. 2/69 bear on the seam's label [0.8–10.0]. A seeded sample of 15 of the 36 unflagged departures found 0 parse errors [0–20.4], so up to about 7 more could hide there. The upper bound on parse-caused departures is then about 11 of 69 (about 16%).
 
 **Secondary figures.** On calls revised after seeing v0, v0 scores 99.2 / 98.6 overall and 72/72 on seam arcs. The gap from the blind figures measures possible anchoring. The sample is 40 sentences and errors cluster (6 of v0's 26 blind misses are in 1 Ne 3:18), so the intervals understate the uncertainty.
