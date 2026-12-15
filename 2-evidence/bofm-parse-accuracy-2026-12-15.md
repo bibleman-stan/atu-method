@@ -23,6 +23,13 @@ atu-method, at Stan's request ("are there any other measures you can be taking i
 
 **What counts as a seam arc.** advcl, acl, acl:relcl, ccomp, xcomp, parataxis, conj between predicates, and the subject after a fronted clause. The selector is calibrated in-script (6 must-find, 4 must-not). Overall scores are carried by case and det (189 of v0's 864 arcs, all right), so the seam figure is the one that bears on lines.
 
+**Clustered intervals (the wiki's second review).** Errors cluster by sentence, so whole sentences are resampled (B = 10,000, seed 20261215; point estimates asserted equal to the table above).
+- v0 LAS 97.0%, sentence bootstrap [94.8–98.8].
+- v0 seam LAS 72/76, bootstrap [88.2–98.9], across 28 sentences with seam arcs. On the clause-level arcs, v0's error rate could be as high as about 12%.
+- llm-direct LAS [82.8–90.4]; seam [73.1–93.5].
+
+**How much of Stan's departures the parse explains.** Of 69 departures, the UD adjudication confirmed 4 parse errors, all among the 33 flagged suspects; the other 29 are parse fine. That is 4/69 = 5.8% [Wilson 2.3–14.0]. 2/69 bear on the seam's label [0.8–10.0]. A seeded sample of 15 of the 36 unflagged departures found 0 parse errors [0–20.4], so up to about 7 more could hide there. The upper bound on parse-caused departures is then about 11 of 69 (about 16%).
+
 **Secondary figures.** On calls revised after seeing v0, v0 scores 99.2 / 98.6 overall and 72/72 on seam arcs. The gap from the blind figures measures possible anchoring. The sample is 40 sentences and errors cluster (6 of v0's 26 blind misses are in 1 Ne 3:18), so the intervals understate the uncertainty.
 
 **llm-direct's main fault.** It makes the copula the head ("X was the son of Y": *was* root, *son* xcomp). That is 38 of its 103 attachment errors.
@@ -68,6 +75,6 @@ PARSE_VERSE_END_SPLITS (496 verse ends) needs a trial with a moved-line list bef
 
 ## 3. What this says
 
-- The parse is not the bottleneck. It is about 97% right overall (LAS, blind, audited arcs excluded) and about 95% on the clause-level arcs that decide lines, and most of the documented parse classes are already folded.
+- The point estimates favor the engine's rules and the held verses over parse repair (the wiki's wording, kept because the intervals allow the parse a minority share). The parse is not the main bottleneck. It is about 97% right overall (LAS, blind, audited arcs excluded) and about 95% on the clause-level arcs that decide lines, and most of the documented parse classes are already folded.
 - Stan's gold departures sort the same way. Of 69, the sorter's UD check found 4 parse errors and 2 that bear on a seam (`gold_departures.py`, private output). The rest are rules and judgment.
 - The remaining gains are in the engine's rules and in the held verses, not in UD.
