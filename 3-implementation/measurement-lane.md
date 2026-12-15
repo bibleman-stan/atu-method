@@ -64,7 +64,7 @@ Nothing is written to readers-bofm's repo except by readers-bofm. That is the m5
   - lever 2's open work.
     - Already done: C5 and C6a ran on the Book of Mormon on 2026-12-12. Stan judged C6a's blind slice, and the complement-wh candidates passed two audit rounds (m168–m173; `2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md`).
     - Open:
-      - the C7 trial (m129), whose question builder does not exist;
+      - none for lever 2 C7 (PPCEME): it was built (readers-bofm c56-bom bffc63e) and run on 2026-12-11, and FAILED m115's gate on NT (16 : 22, private score file of the 2026-12-11 run). w298 (a) keeps it provisional and query-only with no Book of Mormon run; whether a redesign is a new class or a re-tune m115 drops is pending m202 (corrected 2026-12-15);
       - the relative-that class brief (m171's second class);
       - C5's optional judging sitting.
     - readers-bofm corrected its ledger (d3b3018, reported 2026-12-13): C5_NOT_BUILT is closed, and the trial line now names C7 only.

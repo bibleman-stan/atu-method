@@ -368,7 +368,8 @@
       "LEVER2_C6_C7_TRIAL_NOT_STARTED": {
         "found": "2026-12-04 same",
         "verses": "m128 (C6 relative type and attachment) and m129 (C7 participle clause), PPCEME trial, ~200 runs",
-        "status": "Ruled by Stan 2026-12-04; no design, no run, not in readers-bofm Open-Work. Owed: the trial design to atu-method, then the runs under m115's gate."
+        "status": "Closed 2026-12-15 as stale: both trials ran. C6: C6a passed and ran on the Book of Mormon (m168-m173); C6b failed (43 NT items lacked the gold head among the options). C7: built (readers-bofm c56-bom bffc63e), run 2026-12-11, FAILED m115's gate on NT 16 : 22 (e2 31 : 9, agreement 94%); the run's private score file. w298 (a): C6b and C7 stay provisional and query-only, no Book of Mormon run until the question design is fixed. Redesign vs m115's drop: m202. atu-method's 2026-12-15 re-check (private working files): PPCEME release 4's manual is not on disk (only the PCEEC2 sibling, which assigns RRC/IP-PPL by position), so the crosswalk is unattested; BoFM subject-adjacent -ing clauses are acl in 20 of 60, 13 of which read advcl under UD (several, e.g. Alma 3:22, 14:29, 56:38, already break under w320 (b)). Was: Ruled by Stan 2026-12-04; no design, no run, not in readers-bofm Open-Work. Owed: the trial design to atu-method, then the runs under m115's gate.",
+        "state": "closed"
       },
       "W72_FORCED_SPLIT_NOT_BUILT": {
         "found": "2026-12-04 same sweep",
