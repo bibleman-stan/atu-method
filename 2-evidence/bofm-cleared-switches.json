@@ -1063,7 +1063,8 @@
           "2026-12-06 section 24: barred-cut release 4361f89 live MATCH v429 (10); Alma 11:25 lifted layout (dash split after 'unto thee--') to the next hold-lift packet; 2 Ne 10:24 lifts with SEAM_ASIDE_STRANDED.",
           "2026-12-06 section 25: m140 set gated - release Alma 3:11, 22:29, 46:35, 58:41, 3 Ne 28:6, Moroni 5:2, 9:25 (long lines) and Alma 20:26, Mormon 5:10 (open-seam splits); 93 kept. The first full pass over the held queue is complete.",
           "2026-12-06: section 25's m140 seven live on v431 (d7de8da); Alma 20:26, Mormon 5:10 held for OUTER_ATU_CONTENT_RELEASE.",
-          "2026-12-07: Mosiah 27:16 (ud-fold-held) - its override carries w186 (a)'s lines ('Now I say unto thee: Go, / and remember …'; readers-bofm 58a3729). When the ud-fold hold lifts, atu-method gates the whole verse before it publishes (class W186_FLOOR_OVER_PRECEDENCE closed 8f280c5)."
+          "2026-12-07: Mosiah 27:16 (ud-fold-held) - its override carries w186 (a)'s lines ('Now I say unto thee: Go, / and remember …'; readers-bofm 58a3729). When the ud-fold hold lifts, atu-method gates the whole verse before it publishes (class W186_FLOOR_OVER_PRECEDENCE closed 8f280c5).",
+          "2026-12-15 gold witness (readers-bofm, private reviews/mosiah2-gold-reach-2026-12-15/gold_hold.py): across all frozen gold chapters, at the 72 seams in 40 verses where today's engine (edition flags + SEAM_W319, engine only) and a hold differ, Stan's gold sides with the engine 29 times and with the hold 43; per file (engine/hold) review-held 8/24, ud-fold-held 14/21, switch-gate-held 17/20, regen-held 2/5, edition-flags 3/3, motref 2/0, chain3 2/1, w254 2/1. The holds still side with Stan more often than the engine, review-held most of all, so no hold file is lifted wholesale: lifts go verse by verse with a lens. (Mosiah 2 alone had suggested the opposite; the whole gold does not bear it out.)"
         ]
       },
       "ENGINE_BAR_MISFIRES": {
