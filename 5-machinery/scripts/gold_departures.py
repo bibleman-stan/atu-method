@@ -6,7 +6,15 @@ the verse is pinned or held, so those never count). Each departure is sorted, re
   parse-suspect  a calibrated parse signal fires at the gap (listed);
   rule-pattern   no signal, and its construction is a TENDENCY in <gold>/backend/patterns-atu-method.json in the same
                  direction (Stan breaks where the engine joins, or joins where it breaks);
-  judgment       neither.
+  residual       neither: not explained by parse or pattern (the wiki's review, 2026-12-15). It is what these two
+                 explanations leave over, nothing more; it says nothing about the marks themselves.
+
+The rule-pattern tendencies are mined from this same gold (gold_patterns.py), so a match describes Stan's habit; it is
+not evidence for a rule.
+
+MISS RATE. P1 is a detector, not a verdict: a parse error both parses share fires nothing and lands in rule-pattern or
+residual. So a seeded random sample of SAMPLE_N unflagged departures (rule-pattern and residual, seed SAMPLE_SEED) is
+adjudicated against UD the same way as the suspects, and the parse-error rate found there is printed beside the bins.
 
 Signals (each calibrated below on invented token lists: a known-good it must find, a known-bad it must not):
   P1  the live parse (readers-bofm data/parses/v0-cache) and the independent LLM parse (data/parses/llm-direct/*.conllu)
@@ -35,13 +43,14 @@ forward on later runs from the previous output while the departure is unchanged.
 Outputs (the gold folder only, never a repository: they quote Stan's marks and words):
   <gold>/departures-sorted.md, <gold>/backend/departures-atu-method.json.
 Calibration runs first; the script refuses to write if it fails. Verses awaiting Stan's blind retest are dropped by
-collect() and never printed or written here.
+collect() and never printed or written here. Unscored test chapters are skipped by collect() (w304); this script
+re-checks every chapter it reads (dev, or test with a complete score) and refuses otherwise.
 """
-import argparse, difflib, hashlib, json, sys, time
+import argparse, difflib, hashlib, json, random, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gold_snapshot import local_config, retest_pending, withhold  # noqa: E402
+from gold_snapshot import local_config, retest_pending, withhold, scored  # noqa: E402
 from gold_challenges import in_repo, engine_label  # noqa: E402
 from gold_patterns import collect, align, letters, seam, label, PARSE_FILE  # noqa: E402
 
@@ -51,6 +60,10 @@ FUNCTION = {"case", "mark", "cc", "aux", "cop", "det"}
 FUNC_OK_KIDS = {"fixed", "goeswith", "conj", "cc", "punct", "advmod"}
 SUBJ = ("nsubj", "csubj")
 FUZZY_MIN, WINDOW_PAD, FAR = 0.9, 300, 2000
+SAMPLE_N, SAMPLE_SEED = 15, 20261215
+RESIDUAL = "residual"
+RESIDUAL_LABEL = "residual (not explained by parse or pattern)"
+CATS = ("parse-suspect", "rule-pattern", RESIDUAL)
 DIRECTION = {("b", "j"): "break where the engine joins", ("j", "b"): "join where the engine breaks"}
 
 
@@ -260,6 +273,25 @@ def arc(sents, k):
     return f"{t[5]}#{t[0]} -{t[2]}-> {h}"
 
 
+def wilson(k, n, z=1.96):
+    """Wilson 95% score interval for k of n, as [low, high] rounded to 3 places; None when n is 0."""
+    if not n:
+        return None
+    p, d = k / n, 1 + z * z / n
+    c, h = (p + z * z / (2 * n)) / d, z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / d
+    return [round(max(0.0, c - h), 3), round(min(1.0, c + h), 3)]
+
+
+def rate_txt(k, n):
+    """k/n with its Wilson 95% interval. A zero is never 'none': it reads as under the interval's upper bound."""
+    if not n:
+        return "not yet read"
+    lo, hi = wilson(k, n)
+    if k == 0:
+        return f"0/{n}, i.e. under about {round(100 * hi)}% (Wilson 95% interval 0-{round(100 * hi)}%)"
+    return f"{k}/{n} ({round(100 * k / n)}%, Wilson 95% interval {round(100 * lo)}-{round(100 * hi)}%)"
+
+
 def calibrate():
     """Known-good each signal must find, known-bad it must not, on invented token lists."""
     T = lambda i, h, r, p, f: [i, h, r, p, f.lower(), f]          # noqa: E731
@@ -324,7 +356,9 @@ def calibrate():
     ok &= gap_signals(a, same, m, "unaligned", words, 3, "b")[0] == []
     glued = [[T(1, 0, "root", "VERB", "cannot")]]
     ok &= "P3" in gap_signals(glued, glued, {(0, 1): (0, 1)}, "exact", ["can", "not"], 1, "j")[0]  # gap inside a token
-    print(f"calibration (P1 relabel found, identical parses silent; P2 sentence split found both ways, one sentence "
+    ok &= wilson(0, 15) == [0.0, 0.204] and wilson(5, 10) == [0.237, 0.763]   # known values of the Wilson interval
+    ok &= "under about 20%" in rate_txt(0, 15) and "none" not in rate_txt(0, 15)
+    print(f"calibration (Wilson 0/15 upper 20.4%, 5/10 23.7-76.3%; P1 relabel found, identical parses silent; P2 sentence split found both ways, one sentence "
           f"silent; P3 dep, double subject, clausal nsubj, verbless relcl, rightward conj, function word with "
           f"dependents found, clean parse silent; llm-direct exact / fuzzy / unaligned): {'pass' if ok else 'FAIL'}")
     return ok
@@ -343,6 +377,15 @@ def main():
         sys.exit(f"refusing: {gold} is inside a git repository; departures quote Stan's marks")
     got = collect(cfg)
     pending = retest_pending(got["S"])
+    split = got["S"].get("split") or {}
+    read_ch = sorted({r["ref"].rsplit(":", 1)[0] for r in got["rows"]})
+    bad = [c for c in read_ch if split.get(c) == "test" and not scored(gold, c)]
+    if bad:
+        sys.exit(f"refusing: unscored test chapter(s) read: {bad} (w304)")
+    tests = {c: ("scored, read" if scored(gold, c) and c in read_ch else "scored" if scored(gold, c)
+                 else "unscored, not read") for c, v in sorted(split.items()) if v == "test"}
+    print("w304: test chapters " + "; ".join(f"{c} {v}" for c, v in tests.items())
+          + f"; chapters read: {', '.join(read_ch)}")
     pats = json.loads((gold / "backend" / "patterns-atu-method.json").read_text(encoding="utf-8"))
     tend = {p["cls"]: p for p in pats["data"] if p.get("tendency")}
     audited = json.loads((rb / "data/parses/audited-tokens.json").read_text(encoding="utf-8"))
@@ -365,7 +408,7 @@ def main():
             books[bk] = (read_conllu(rb / "data/parses/llm-direct" / f"{bk}.conllu"), None)
             books[bk] = (books[bk][0], map_book(parses[bk], books[bk][0]))
         align_n[books[bk][1][ref.rsplit(" ", 1)[1]][1]] += 1
-    res, counts = [], {"parse-suspect": 0, "rule-pattern": 0, "judgment": 0}
+    res, counts = [], {c: 0 for c in CATS}
     for r in sorted(deps, key=lambda r: (r["ref"].rsplit(":", 1)[0], int(r["ref"].rsplit(":", 1)[1]), r["gap"])):
         ref, k, words = r["ref"], r["gap"], r["words"]
         bk, cv = PARSE_FILE[ref.rsplit(" ", 1)[0]], ref.rsplit(" ", 1)[1]
@@ -376,7 +419,7 @@ def main():
         d = DIRECTION[(r["stan"], r["eng"])]
         tp = tend.get(r["cls"])
         pat = tp["id"] if tp and tp.get("direction") == d else None
-        cat = "parse-suspect" if sig else "rule-pattern" if pat else "judgment"
+        cat = "parse-suspect" if sig else "rule-pattern" if pat else RESIDUAL
         counts[cat] += 1
         aud = {(e[0], e[1]): e for e in audited.get(bk, {}).get(cv, [])}
         arcs = []
@@ -391,6 +434,7 @@ def main():
         if not v and old and old.get("stan") == r["stan"] and old.get("eng") == r["eng"] and old.get("cls") == r["cls"]:
             v = {f: old.get(f) for f in ("ud_verdict", "ud_source", "fix", "bears", "note")}
         res.append(dict(ref=ref, gap=k, stan=r["stan"], eng=r["eng"], direction=d, cls=r["cls"], category=cat,
+                        sampled=False,
                         rule_pattern=pat, signals=sig, detail=detail, llm_alignment=how,
                         before=" ".join(words[max(0, k - 4):k]), after=" ".join(words[k:k + 4]), arcs=arcs,
                         ud_verdict=v.get("ud_verdict"), ud_source=v.get("ud_source"), fix=v.get("fix"),
@@ -405,6 +449,21 @@ def main():
         reach["gaps"] += 1
         for s in gap_signals(parses[bk][cv], books[bk][0], m, how, r["words"], r["gap"], r["stan"])[0]:
             reach[s] += 1
+    unflagged = sorted((x for x in res if x["category"] != "parse-suspect"), key=lambda x: (x["ref"], x["gap"]))
+    for x in random.Random(SAMPLE_SEED).sample(unflagged, min(SAMPLE_N, len(unflagged))):
+        x["sampled"] = True
+    samp = [x for x in res if x["sampled"]]
+    s_read = [x for x in samp if x["ud_verdict"]]
+    s_err = [x for x in s_read if x["ud_verdict"] == "parse error"]
+    s_bear = [x for x in s_err if x["bears"]]
+    miss = dict(seed=SAMPLE_SEED, sampled=len(samp), of_unflagged=len(unflagged), adjudicated=len(s_read),
+                parse_error=len(s_err), bears_on_seam=len(s_bear),
+                rate=round(len(s_err) / len(s_read), 3) if s_read else None,
+                wilson95=wilson(len(s_err), len(s_read)),
+                rate_bearing=round(len(s_bear) / len(s_read), 3) if s_read else None,
+                wilson95_bearing=wilson(len(s_bear), len(s_read)))
+    miss_txt = (f"miss rate (seeded sample {len(samp)} of {len(unflagged)} unflagged, seed {SAMPLE_SEED}): parse error "
+                f"{rate_txt(len(s_err), len(s_read))}; bearing on the seam {rate_txt(len(s_bear), len(s_read))}")
     sus = [x for x in res if x["category"] == "parse-suspect"]
     errs =[x for x in sus if x["ud_verdict"] == "parse error"]
     fine = [x for x in sus if x["ud_verdict"] == "parse fine"]
@@ -415,22 +474,34 @@ def main():
           f"against the {engine_label(cfg.get('engine_run'))}. A departure is a gap where your firm mark (break or join) "
           "differs from the engine's; pinned or held verses, sealed test chapters and verses awaiting your blind retest "
           "are left out. Each is sorted: **parse-suspect** (a parse signal fires at the gap), **rule-pattern** (its "
-          "construction is a tendency in patterns-and-extrapolations, same direction), **judgment** (neither). Parse "
+          "construction is a tendency in patterns-and-extrapolations, same direction), **residual** (not explained by parse "
+          "or pattern: what these two leave over, and nothing more). Parse "
           "signals: P1 the live parse (v0-cache) and the independent LLM parse (llm-direct) disagree at the gap; P2 a "
           "sentence boundary disagrees with your mark; P3 a UD sanity failure at the gap. A parse-suspect's UD verdict "
-          "is a reader's, against the UD English guidelines; 'parse fine' sends it back to rule or judgment.*", "",
+          "is a reader's, against the UD English guidelines; 'parse fine' sends it back to rule-pattern or residual. P1 is a "
+          "detector, not a verdict: an error both parses share fires nothing, so a seeded random sample of the unflagged "
+          "departures is read against UD the same way, and its parse-error rate is the estimated miss rate.*", "",
           f"Departures: {len(res)} (you break where the engine joins: {sum(x['stan'] == 'b' for x in res)}; you join "
           f"where it breaks: {sum(x['stan'] == 'j' for x in res)}). Parse-suspect {counts['parse-suspect']}, "
-          f"rule-pattern {counts['rule-pattern']}, judgment {counts['judgment']}. Signals: P1 {sigc['P1']}, "
+          f"rule-pattern {counts['rule-pattern']}, residual {counts[RESIDUAL]}; {miss_txt}. Signals: P1 {sigc['P1']}, "
           f"P2 {sigc['P2']}, P3 {sigc['P3']}. UD verdicts: parse error {len(errs)}, parse fine {len(fine)}, "
           f"not yet read {len(sus) - len(errs) - len(fine)}. llm-direct alignment over the {sum(align_n.values())} "
           f"readable verses: exact {align_n['exact']}, fuzzy {align_n['fuzzy']}, unaligned {align_n['unaligned']}. "
           f"The same signals over all {reach['gaps']} firm gaps (departures or not): P1 {reach['P1']}, P2 {reach['P2']}, "
           f"P3 {reach['P3']}.", ""]
-    for cat in ("parse-suspect", "rule-pattern", "judgment"):
-        md += [f"## {cat} ({counts[cat]})", ""]
+    heads = {"parse-suspect": "parse-suspect", "rule-pattern": "rule-pattern", RESIDUAL: RESIDUAL_LABEL}
+    for cat in CATS:
+        md += [f"## {heads[cat]} ({counts[cat]})", ""]
+        if cat == "rule-pattern":
+            md += ["*The tendencies are mined from this same gold (gold_patterns.py), so a match describes your habit; "
+                   "it is not evidence for a rule.*", ""]
+        if cat != "parse-suspect":
+            ns = [x for x in samp if x["category"] == cat]
+            ne = [x for x in ns if x["ud_verdict"] == "parse error"]
+            md += [f"*Miss-rate sample in this bin: {len(ns)} read against UD, parse error {len(ne)}.*", ""]
         for x in [x for x in res if x["category"] == cat]:
-            md += [f"### {x['ref']} gap {x['gap']}: …{x['before']} / {x['after']}…", "",
+            md += [f"### {x['ref']} gap {x['gap']}: …{x['before']} / {x['after']}…"
+                   + (" (miss-rate sample)" if x["sampled"] else ""), "",
                    f"- You **{'break' if x['stan'] == 'b' else 'join'}**, the engine "
                    f"{'breaks' if x['eng'] == 'b' else 'joins'}. Construction: *{x['cls']}*"
                    + (f" (tendency {x['rule_pattern']}, same direction)" if x["rule_pattern"] else "") + "."]
@@ -448,16 +519,20 @@ def main():
     md += ["## Parse errors found (UD)", ""]
     md += [f"- {x['ref']} gap {x['gap']}: {x['fix']}" + (" (bears on the seam)" if x["bears"] else " (does not bear on the seam)")
            + f" ({x['ud_source']})" for x in errs] or ["- none yet"]
+    md += ["", "## Parse errors found in the miss-rate sample (UD)", "", f"*{miss_txt}.*", ""]
+    md += [f"- {x['ref']} gap {x['gap']} ({x['category']}): {x['fix']}"
+           + (" (bears on the seam)" if x["bears"] else " (does not bear on the seam)") + f" ({x['ud_source']})"
+           for x in s_err] or ["- none"]
     (gold / "departures-sorted.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     payload = {"summary": dict(departures=len(res), **counts, signals=sigc, parse_error=len(errs),
-                               parse_fine=len(fine), llm_alignment=align_n,
+                               parse_fine=len(fine), miss_rate=miss, llm_alignment=align_n,
                                all_gaps=reach), "departures": res}
     out = {"writer": "atu-method gold_departures.py", "written": when,
            "version": hashlib.sha256(json.dumps(payload, sort_keys=True).encode()).hexdigest()[:12],
            "chapters": got["chapters"], "summary": payload["summary"], "data": res}
     out_p.write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"wrote {gold / 'departures-sorted.md'}: {len(res)} departures: parse-suspect {counts['parse-suspect']}, "
-          f"rule-pattern {counts['rule-pattern']}, judgment {counts['judgment']}; signals P1 {sigc['P1']}, "
+          f"rule-pattern {counts['rule-pattern']}, residual {counts[RESIDUAL]}; {miss_txt}; signals P1 {sigc['P1']}, "
           f"P2 {sigc['P2']}, P3 {sigc['P3']}; UD parse error {len(errs)}, parse fine {len(fine)}; llm-direct "
           f"exact {align_n['exact']}, fuzzy {align_n['fuzzy']}, unaligned {align_n['unaligned']}; all "
           f"{reach['gaps']} firm gaps: P1 {reach['P1']}, P2 {reach['P2']}, P3 {reach['P3']}")
