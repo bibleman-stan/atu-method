@@ -18,7 +18,8 @@ backend/flags-w314-2.json.
 
 His answer (S.answers[id] = {choice: a|b|c, text, t, ref}) is harvested from the state file, or, when he answered in a
 session, from backend/answers-relayed.json (written by atu-method after verifying his words in that transcript):
-  a  change my gold      the entry stays open until a later freeze no longer breaks the rule;
+  a  change my gold      the entry stays open until a later freeze no longer breaks the rule; until he refreezes, the
+                         frozen line stays on the reader, with no hold (w333 (a), Stan 2026-12-15, atu-nlp-wiki cf40fe6);
   b  keep my gold        closed here; it becomes a class question to the wiki (a rule changes on several instances);
   c  withdrawn           closed: the rule does not apply (a misparse or misreading on our side).
 
