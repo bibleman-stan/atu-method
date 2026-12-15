@@ -334,8 +334,8 @@
       "evidence": "readers-bofm keeps the set-expressions hold with w297 (a) as its reason"
     },
     "m176": {
-      "status": "owed",
-      "tracker": "the coarse public TF field is built with TF 1.1 itself (no TF write yet); audit with the build"
+      "status": "done",
+      "evidence": "TF 1.1 landed in readers-bofm 9096ce4 (base TF 1.1, no label feature) and ed9fba6 (split builder; public break_source engine/other and s_type_engine only in the gold module, rebuilt at each gold publish; curated identity and reasons private). Gated by atu-method 2026-12-15 in six steps: ledger reconciliation, describing-relative test, label build, independent labeller B equal to A on every break, leak gate, natural must-nots and row mutations, MANIFEST whitelist, wall 0 red, byte identity without gold.json. Known under-label: 6 verses, a count in the MANIFEST; TF 1.2 follow-ups in readers-bofm Open-Work"
     },
     "m177": {
       "status": "owed",
