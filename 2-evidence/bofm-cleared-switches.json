@@ -1187,12 +1187,13 @@
           "Alma 40:3",
           "4 Ne 1:47"
         ],
-        "status": "owed (Lane B)",
+        "status": "Closed 2026-12-15, dropped (atu-method, gate owner). readers-bofm measured a punctuation-free structural signature: 1535 sites, of which only 7 hold a printed sentence end; a fused sentence is the same tree as an in-sentence asyndetic or coordinated clause, so no structural test separates them, and the cc/mark openers (But, For) that make most of the ledger cases fall outside it. Re-segmenting at the printed sentence ends would make the parse conditioned on punctuation, which {FW-PUNCT} (parse-substrate corollary) bars, and the canon moves the parse onto stripped text (PARSE_ON_PUNCTUATED_TEXT, open). Estimated reach was 5-7 breaks; the two folds of the same day measured 0. 2 Ne 6:4 is one printed sentence whose parataxis is right; its W115A issue is the engine seam reason, not the parse. 4 Ne 1:47 (a sentence split in two) is a different shape, not covered here. Was: owed (Lane B)",
         "notes": [
           "'But behold … is not yet' parsed as a conj of 'bringeth', so 'dead. / But' scores 1 and two sentences share a line.",
           "2026-12-07 readers-bofm w115a reach: 'I would speak unto you' + the next sentence parsed as parataxis (2 Ne 30:1, 2 Ne 6:4); W115A opens the right seam for the wrong reason. The seam must come from the sentence boundary, not a performative join-default.",
           "2026-12-15 readers-bofm BOFM-R-FTHAT sorting: the reverse direction, one sentence split in two. 4 Ne 1:47's parse ends sentence 1 after the parenthesis '(and the people did still remain in wickedness)' and starts 'Amos died' as sentence 2, so the formula's fronted clause has no main clause in its parse sentence and BOFM-R-FTHAT cannot reach it. The class covers both directions: two sentences fused into one parse (Alma 40:3, 2 Ne 30:1, 2 Ne 6:4) and one sentence split in two (4 Ne 1:47)."
-        ]
+        ],
+        "state": "closed"
       },
       "SPEECHFRAME_PARATAXIS_REACH": {
         "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
