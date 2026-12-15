@@ -50,6 +50,5 @@ Two more builders write private files in the gold folder. Neither takes argument
 - **Never write the state file.** The page is its only writer. Sessions write only their own `backend/` files, in the page's formats:
   - `earlier-<repo>.json`: `{writer, version, data: {ref: [{kind, text, src}]}}`
   - `replies-<repo>.json`: `{writer, version, data: [{id, ref, from, asked, text, question}]}`
-  - `review-skip-<repo>.json`: `{writer, version, data: {"<ref>#<gap>": reason}}`
 
   Each is written to a temporary file and then replaced.
