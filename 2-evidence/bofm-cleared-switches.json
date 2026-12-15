@@ -1714,9 +1714,11 @@
       "POST_STEP_OVERRIDES_M105": {
         "found": "2026-12-15 readers-bofm W60 pre-check (score() probe; engine label table a69fdb6 labels both starts other)",
         "verses": "Mosiah 17:4 pre-gold 'And he / being concealed for many days / did write': score() bars the break ('[ruling m105] a bare pronoun is left at the line's end before its verb'), yet the edition breaks, leaving 'And he' alone on a line. Alma 3:22 'Now Alma himself / being afflicted with a wound': score() bars it under m105 ('a subject never ends a line alone'). Neither verse is curated, and neither break is in v4-assembled.",
-        "status": "Open. Owed from readers-bofm, read-only: find which publish step makes these cuts, and the corpus-wide reach (every published break where score() holds an m105 bar but the edition breaks). Then a fix through reach and lens.",
-        "state": "owed",
-        "notes": []
+        "status": "Closed 2026-12-15, no line defect. The premise was wrong twice: readers-bofm's pre-check read an 'other' label as a post-engine step, and atu-method relayed it without reading canon. The reach (readers-bofm, calibrated, step-provenance replay at a69fdb6): 15 published breaks where score() reports an m105 bar. 9 are seam_sim's own w320 pass, laying what framework {FW-SEAM-SG-RETIRED} rules: w320 (b) (Stan 2026-12-14, amending m105: an offset between a subject and its verb takes its own line, Mosiah 17:4 'And he / being concealed for many days / did write' cited there as w320's layout) and w324 (b) (a describing relative on the subject breaks before and after, Mosiah 18:1). 4 are pins and 2 are hold restores, curated lines and m191 evidence. Residue, hygiene only: score() still reports '[ruling m105]' at seams w320 and w324 amend, so a tool that reads reasons misreads them; and the engine label table marks w320-pass breaks 'other' where they have no provenance row.",
+        "state": "closed",
+        "notes": [
+          "2026-12-15: owed hygiene, readers-bofm, low priority: score()'s m105 reason should name the w320 (b) / w324 (b) amendment at an offset or describing-relative seam; the label table's 'other' on unrowed w320-pass breaks is a known under-claim of the engine, like the m140 six."
+        ]
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
