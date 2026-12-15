@@ -1155,12 +1155,14 @@
       "PARSE_SENTENCE_FUSION": {
         "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
         "verses": [
-          "Alma 40:3"
+          "Alma 40:3",
+          "4 Ne 1:47"
         ],
         "status": "owed (Lane B)",
         "notes": [
           "'But behold … is not yet' parsed as a conj of 'bringeth', so 'dead. / But' scores 1 and two sentences share a line.",
-          "2026-12-07 readers-bofm w115a reach: 'I would speak unto you' + the next sentence parsed as parataxis (2 Ne 30:1, 2 Ne 6:4); W115A opens the right seam for the wrong reason. The seam must come from the sentence boundary, not a performative join-default."
+          "2026-12-07 readers-bofm w115a reach: 'I would speak unto you' + the next sentence parsed as parataxis (2 Ne 30:1, 2 Ne 6:4); W115A opens the right seam for the wrong reason. The seam must come from the sentence boundary, not a performative join-default.",
+          "2026-12-15 readers-bofm BOFM-R-FTHAT sorting: the reverse direction, one sentence split in two. 4 Ne 1:47's parse ends sentence 1 after the parenthesis '(and the people did still remain in wickedness)' and starts 'Amos died' as sentence 2, so the formula's fronted clause has no main clause in its parse sentence and BOFM-R-FTHAT cannot reach it. The class covers both directions: two sentences fused into one parse (Alma 40:3, 2 Ne 30:1, 2 Ne 6:4) and one sentence split in two (4 Ne 1:47)."
         ]
       },
       "SPEECHFRAME_PARATAXIS_REACH": {
