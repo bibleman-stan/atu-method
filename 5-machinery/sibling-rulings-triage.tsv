@@ -8,7 +8,6 @@ a24	no-bearing		Parry parallel layer removed from the build
 a25	no-bearing		annotations.js dropped from the publish list
 a28	no-bearing		audio hidden
 a44	no-bearing		Hardy punctuation check (evidence)
-a45	no-bearing		Alma 21:16 one-verse reading under the remnant floor
 a46	no-bearing		no hand overrides for 8 Isaiah verses; a61 parse check instead
 a47	no-bearing		validator reads relcl as acl:relcl
 a49	no-bearing		Firebase files deleted
@@ -39,7 +38,6 @@ w18	no-bearing		Logos/Accordance backup
 w19	no-bearing		author names
 w23	no-bearing		PYTHONUTF8 / hooks
 w24	no-bearing		LC naming
-w25	no-bearing		lanes in the wiki CLAUDE.md
 w27	no-bearing		overtaken by w26
 w28	no-bearing		author name (Barton)
 w30	no-bearing		gold pilot design
@@ -51,13 +49,34 @@ w39	no-bearing		merged into w37
 w41	no-bearing		source venue
 w43	no-bearing		wiki pages are living (wiki-internal)
 w44	no-bearing		wiki front door (wiki-internal)
-w58	no-bearing		delegated-batch audit trigger (wiki process)
 w64	no-bearing		LC lookup (wiki process)
-w68	no-bearing		GNT canon bars (readers-gnt colometry-canon.md), not BoFM framework
 w82	no-bearing		absence-claim rule (wiki process)
 w92	no-bearing		delegated-ruling audit tiers (wiki process)
 w116	no-bearing		went to Stan as w123
-w117	no-bearing		no new rule (Jarom 1:14 is an ordinary S-h seam)
 w125	no-bearing		superseded by w131
 w127	no-bearing		superseded by w132
 w129	no-bearing		figures not pinned as rules; framework already says they only activate
+w158	no-bearing		closed as overtaken by w218 / w219 (trailing to + verb phrase past about 10 words; 1 Ne 2:11)
+w228	no-bearing		closed as overtaken by w257 (Stan's breaks before openings and identifying relatives are verse readings, not rules)
+w42	no-bearing		sources into raw/ (Parry 2020, GKC 1910, Jouon-Muraoka 2006 complete)
+w94	no-bearing		sibling-state check as a wiki pre-commit hook (wiki process)
+w95	no-bearing		quote check as a wiki pre-commit hook (wiki process)
+w109	no-bearing		EDU redundancy falsifier on the thesis page; stated, not run (wiki thesis)
+w191	no-bearing		canon sweep as a wiki pre-commit hook (wiki process)
+w210	no-bearing		relative-clause hand labels dropped; parser identifying/describing tags stay query-only, no rule rests on them
+w217	no-bearing		count-and-look before any N1-of-N2 relative bar; no bar ruled; 4 open sites go to Stan (wiki)
+w234	no-bearing		reader-site description sentence (site copy, not a line rule); putting it on a site waits for Stan
+w300	no-bearing		parse convention for relative that (UD role test; substrate); 33 obl PRON corrections via the correction log; no verse moves
+w302	no-bearing		licensed Lexham/Keaton/Runge labels allowed as private few-shot data; public limit (names and counts only) unchanged
+w323	no-bearing		gold study: exposed retest draws stay retests and stay held, but leave the you-vs-you kappa (evaluation design)
+w330	no-bearing		'proximity principle' is the wiki's name for a heuristic (Givon); rules no break; H11 untested
+w336	no-bearing		read-only vault mirror of the decision logs (wiki-internal trial)
+a78	no-bearing		never issued (ID skipped by the Next-ID header)
+a80	no-bearing		ship of SEAM_EXCEPT_BUT (+ EVEN_SLOT, BAR_CPREP, BAR_SHNAME, LEAD_ON); rule is w50 at framework L134
+a81	no-bearing		ship of SEAM_W157; rule is w157 (b) at framework L57
+a83	no-bearing		ship of SEAM_W115C; rule is w115 (c2) at framework L103
+a86	no-bearing		ship of SEAM_W252_OATH; rule at framework L279 (oath one unit); L279's 'Unaudited (w58)' mark is the wiki's to clear
+a89	no-bearing		ship of SEAM_W320 and SEAM_W324; rules w320 (b), w324 (b)-w327 (b) at framework L42
+a91	no-bearing		ship of SEAM_W322; rules w322 (b), w328 (a) at framework L237
+a94	no-bearing		ship of BOFM-R-FTHAT (parse repair, substrate); formula's that to the main clause, a73's join already canon
+a96	no-bearing		gold wall rule 4p (gold_wall.py step-provenance check; tooling)
