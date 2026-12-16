@@ -44,6 +44,13 @@ Nothing is written to readers-bofm's repo except by readers-bofm. That is the m5
 
 ## Rules every measurement keeps
 
+- **A validator baseline rise from a ruled ship is re-set without asking Stan** (readers-bofm a99, decision log 2c72c25; Stan 2026-12-16: "is a99 really even a question? it seems like a clown question"). Three conditions:
+  - readers-bofm's set-diff (violation_diff.py over every validator) puts every new violation inside the ship's reviewed reach;
+  - atu-method has read the list and sampled the records against the reviewed layouts;
+  - the list is saved privately.
+
+  **atu-method's read is the gate.** It says either "all intended" or which verses to pull. A rise outside a ruled reach still goes to Stan. First use: a93 (3498150), where 104 new violations, all inside the w319 reach, were read as w332 (a) / w319 (b) layouts seen through validators that still encode the withdrawn joins.
+
 - **A switch's reach of record is a test-publish diff, flags on vs off** (2026-12-14). seam_sim alone misses post-hold steps that import its helpers: SEAM_W115C reached Alma 10:17 through w218's renaming class, which no engine run showed (readers-bofm, a83's test publish). The engine run stays for the lenses' line-by-line reading; the reach Stan is shown comes from `publish_edition --dry-run` with the flags on, against the same with them off.
 
 - **Calibrate in the script.** A must-find and a must-not are asserted before the measurement reports. A tool that fails its calibration reports nothing (standing default 6).

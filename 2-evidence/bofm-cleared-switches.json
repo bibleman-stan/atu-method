@@ -623,15 +623,6 @@
           "2026-12-15 reconciliation: still-open. SEAM_W108 and SEAM_W108B are built but off, and their grounding is contested (measurement-lane). The must-finds are unchanged in v5: Mosiah 9:10 'of king Laman, / to bring my people into bondage' and Alma 37:12 'And it may suffice / if I only say' (now a pin). Receipt: seam_sim.py:6250 'W108 = os.environ.get(\"SEAM_W108\", \"0\") == \"1\"'; atu-method 3-implementation/measurement-lane.md:95 'SEAM_W108: the extraposed-subject bar is contested in the register.' Remaining: Wiki grounding, then gate and ship W108 / W108B."
         ]
       },
-      "W139_FRONTED_PURPOSE_JOIN": {
-        "found": "atu-nlp-wiki w139 (a), Stan 2026-12-05 'w139-a' (verified, 04:51:59Z; audited 712e0c2); carried into {FW-KEEP-JD}",
-        "verses": "none named yet: a reach report first (fronted 'to'-infinitive / 'that ... may' purpose clauses before their main clause, BoFM)",
-        "status": "owed (readers-bofm): add the fronted purpose clause to the fronted-frame join-default (w101 (a) / w137 (b) machinery), switch default off, reach report + two-lens gate before shipping",
-        "notes": [
-          "2026-12-15 reconciliation: superseded/withdrawn. Built into SEAM_FRAME_JOIN v2 and shipped (120e969 names w139 (a)); then w329 (b) withdrew w139 (a): a fronted purpose clause takes its own line by default (under SEAM_W319, a93 ruled yes 2026-12-15). Receipt: wiki-decision-log.md:344 w329 '(b) yes: a fronted purpose clause takes its own line by default (w139 (a) withdrawn)'; seam_sim.py:6720 '(b) so does a fronted purpose clause (w139 (a) withdrawn)'; bofm-decision-log.md:105 a93 ruled yes Remaining: None for this class. SEAM_W319 (which carries w329 (b)) is in edition-flags.json only as an uncommitted working-tree edit at readers-bofm be7c6b3; close when that ship commit lands.",
-          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
-        ]
-      },
       "PARSE_ASIDE_CONJ_AND_GLOSSED_NAME": {
         "found": "2026-12-05 readers-bofm Ether 2 review (Stan: 'a lot feels off')",
         "verses": "Ether 2:1 'Nimrod' (token 46) is conj of 'went'; Ether 2:3 'deseret' (token 8) is NOUN obj",
@@ -911,26 +902,6 @@
           "2026-12-15 reconciliation: still-open. Parked by the ledger until the parse fix lands, and the parse fix has not landed: Mosiah 18:10 is still nested in v0-cache. SEAM_A21_STACK is not in seam_sim at HEAD. Receipt: probe v0-cache mosiah 18:10: [47, 40, 'acl', 'VERB', 'serve'] -> head covenant; [57, 47, 'advcl', 'VERB', 'pour'] -> head serve; grep -c A21_STACK seam_sim.py = 0 Remaining: Lever-2 coordinate that-stack at Mosiah 18:10, then re-cut a21 (i)'s release (a31's structural test). 2 Ne 32:9 stays as published (w182 (a) hold)."
         ]
       },
-      "FJ_AS_UNNAMED_FRAME": {
-        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
-        "verses": "2 Ne 15:24, 20:14, Mosiah 14:7, 17:15, 3 Ne 22:9, Ether 3:16, Alma 13:10, 22:34, 42:6, 44:11; consistency holds 2 Ne 9:6, 10:21, 20:26, 24:24, Mosiah 1:17, Alma 38:2, 42:10, 44:14, 46:24, 49:15, 54:8, Hel 8:14 (held at v5)",
-        "status": "owed: the engine joins non-temporal 'as' frames (simile/manner, similarity as...so, comment, causal) that FW-KEEP-JD does not name; question to atu-nlp-wiki 2026-12-06. Until it rules: keep these kinds out of frame_join_site (temporal 'as', 'as soon as', 'as often as', 'inasmuch/insomuch as', the oath and the proportional as...so stay in)",
-        "state": "owed",
-        "notes": [
-          "2026-12-15 reconciliation: superseded/withdrawn. w183 (1)(a) ruled the as-frames, and w329 (a) then gave fronted causal, analogy and manner 'as' their own line by default (under SEAM_W319, a93 ruled yes). Comment 'as' is a w137 (b) kind graded at about 15 words (w329 (c2)). Receipt: wiki-decision-log.md:177 w183; wiki-decision-log.md:344 w329 '(a) yes: ... fronted causal, analogy and manner *as* ... take their own line by default'; seam_sim.py:6719 Remaining: Confirm the held verses after the SEAM_W319 ship commit (the edition-flags change is uncommitted at be7c6b3).",
-          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
-        ]
-      },
-      "FJ_TAIL_ONLY_STACK": {
-        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
-        "verses": "Mosiah 15:6, Alma 30:29, 56:41, 1 Ne 4:32 (held at v5)",
-        "status": "owed: tail-only joins v2 still makes: stacked or restating frame, a past-bound frame with only its last piece joined (Alma 30:29, about 41 syllables, should go to review), formula plus adverb head, an oath inside a resumed protasis",
-        "state": "owed",
-        "notes": [
-          "2026-12-15 reconciliation: superseded/withdrawn. The defect was in the w101 / w106 (f) frame join-default, which w319 (b) withdraws: each fronted clause takes its own line by default. v5 Mosiah 15:6 and Alma 30:29 already show their frames on separate lines. Receipt: wiki-decision-log.md:340 w319 '(b): a fronted adverbial clause takes its own line by default ... w106 (f) and w101 (a) are withdrawn'; bofm-decision-log.md:105 a93 ruled yes (SEAM_W319 ships) Remaining: Re-check Mosiah 15:6, Alma 30:29, 56:41 and 1 Ne 4:32 (the oath is a w137 (b) kind, still graded) once the SEAM_W319 ship commit lands.",
-          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
-        ]
-      },
       "FJ_WRONG_MAIN_CLAUSE": {
         "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
         "verses": "Alma 14:27, 32:13, 37:43, 22:6, 2 Ne 31:20 (held at v5)",
@@ -940,16 +911,6 @@
           "2026-12-15 reconciliation: stale-unclear. w319 (b) withdraws the w101 / w106 (f) joins. But part of this class is the 'And it came to pass' formula's own join (w100), which w319 leaves in force ('a different seam'), and joins across '; for' or an absorbed quotation. FRAME_JOIN still runs, and W319 is a step after the layout (c120bf9). Receipt: wiki-decision-log.md:340 w319 '... the *And it came to pass* formula's own join (w100) is a different seam'; 120e969 held Alma 14:27, 32:13, 37:43, 22:6, 2 Ne 31:20 Remaining: To settle: build the five held verses with SEAM_W319 on and diff them against v5 and the class shapes."
         ]
       },
-      "FJ_EXCEPT_LEAK": {
-        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
-        "verses": "Moroni 7:6 (held at v5)",
-        "status": "owed: an 'if' frame reaches its clause by taking an 'except' frame along; fix (5) must also block a join whose span includes an except/unless/save frame",
-        "state": "owed",
-        "notes": [
-          "2026-12-15 reconciliation: superseded/withdrawn. w329 (a) gives fronted except/unless/save frames their own line, and w319 (b) does the same for the if-frame, so the join that carried an except frame along no longer exists. v5 Moroni 7:6 shows each frame on its own line. Receipt: wiki-decision-log.md:344 w329 '(a) yes: fronted *except / unless / save* (w181 (a)) ... take their own line by default'; v5 Moroni 7:6 = ['...', 'for if he offereth a gift,', 'or prayeth unto God,', 'except he shall do it with real intent', 'it profiteth him nothing.'] Remaining: Confirm Moroni 7:6 after the SEAM_W319 ship commit.",
-          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
-        ]
-      },
       "FJ_NONFRAME_RELAYOUT": {
         "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
         "verses": "Jacob 7:14, Alma 19:29, 1 Ne 13:37, 1 Ne 4:32 (oath line) (held at v5)",
@@ -957,16 +918,6 @@
         "state": "owed",
         "notes": [
           "2026-12-15 reconciliation: stale-unclear. This is a side effect of the frame-join step (it removes breaks outside the frame-clause seam). FRAME_JOIN is still a retired constant. W319 is a step after the layout and restores frame seams only, so whether the stray removals survive is unknown. Receipt: 120e969 (held Jacob 7:14, Alma 19:29, 1 Ne 13:37, 1 Ne 4:32); Open-Work.md:102 'SEAM_W319 ... Rebuilt as a step after the layout (c120bf9)' Remaining: To settle: build Jacob 7:14, Alma 19:29, 1 Ne 13:37 and 1 Ne 4:32 with SEAM_W319 on and check that no break outside a frame seam is removed."
-        ]
-      },
-      "FJ_ASIDE_IN_FRAME": {
-        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
-        "verses": "Mosiah 16:6, Alma 56:46 (held at v5)",
-        "status": "owed: an interposed aside folded into the 'whole frame'; whether w105 reaches a w101 frame is asked of atu-nlp-wiki; Alma 14:18's added break at an unclassified relative is held with it",
-        "state": "owed",
-        "notes": [
-          "2026-12-15 reconciliation: superseded/withdrawn. The wiki question was answered by w183 (3)(a): the frame keeps its join across the aside. The join itself was then withdrawn for w101 frames by w319 (b). v5 Mosiah 16:6 and Alma 56:46 show the frame and the aside on their own lines. Receipt: wiki-decision-log.md:177 w183 '(3) w105's aside lift does not reach a w101 frame'; wiki-decision-log.md:340 w319 'w101 (a) ... withdrawn' Remaining: Alma 14:18's added break at an unclassified relative was held with this class. Re-check it after the W319 ship.",
-          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
         ]
       },
       "NOUN_APPOS_REVIEW_SUBCLASSES": {
@@ -983,15 +934,6 @@
         "status": "owed: readers-bofm reach report on the widened speech class, then gate",
         "notes": [
           "2026-12-15 reconciliation: still-open. The speech class now lives in SEAM_W121 (rebuilt under w313, 3f5271b): W121_SAYING adds promise, threaten and inquire, but not show, teach or exhort, which framework (w179) names. SEAM_W121 is not shipped: a85 is pending, to be rebuilt on a95. Receipt: seam_sim.py:7617-7618 'W121_SAYING = (SPEECH_VERBS - {\"speak\", \"read\"}) | {\"promise\", \"warn\", \"inquire\", \"plead\", \"request\", \"order\", \"urge\", \"threaten\", \"beseech\", \"bid\"}'; framework.md '(*threaten, inquire, promise, show, teach, exhort*)'; bofm-pending-decisions.md a85 open Remaining: Decide whether show / teach / exhort belong in W121_SAYING under w313's Halliday class (framework still lists them). Then the a85 reach, the gate and Stan's yes."
-        ]
-      },
-      "W183_AS_SINCE_FRAMES": {
-        "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
-        "verses": "every fronted finite adverbial as (causal, analogy, simile / manner, comment) and fronted causal since; w105 lift kept off w101 frames (Alma 56:46). Overlaps FJ_AS_UNNAMED_FRAME",
-        "status": "owed: reach report by kind (m41), then gate; folds FJ_AS_UNNAMED_FRAME",
-        "notes": [
-          "2026-12-15 reconciliation: superseded/withdrawn. w183 (1)-(2) made fronted as and since join. w329 (a) reversed this: fronted causal, analogy and manner 'as' and causal 'since' take their own line by default (SEAM_W319, a93 ruled yes). Under the engine a causal since is no frame site. Receipt: wiki-decision-log.md:344 w329 '(a) yes: ... fronted causal, analogy and manner *as* and causal *since* (w183 (1)-(2)) take their own line by default'; seam_sim.py:6719-6723 Remaining: None (lands with the SEAM_W319 ship commit).",
-          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
         ]
       },
       "W182_D4_SISTER": {
@@ -2800,6 +2742,66 @@
         "state": "closed",
         "notes": [
           "2026-12-15: owed hygiene, readers-bofm, low priority: score()'s m105 reason should name the w320 (b) / w324 (b) amendment at an offset or describing-relative seam; the label table's 'other' on unrowed w320-pass breaks is a known under-claim of the engine, like the m140 six."
+        ]
+      },
+      "W139_FRONTED_PURPOSE_JOIN": {
+        "found": "atu-nlp-wiki w139 (a), Stan 2026-12-05 'w139-a' (verified, 04:51:59Z; audited 712e0c2); carried into {FW-KEEP-JD}",
+        "verses": "none named yet: a reach report first (fronted 'to'-infinitive / 'that ... may' purpose clauses before their main clause, BoFM)",
+        "status": "Closed 2026-12-16: superseded by w319 (b) / w329 / w332 (a), now shipped as SEAM_W319 + SEAM_W319_LEN 15 (readers-bofm 3498150, a93, live v548). Was: owed (readers-bofm): add the fronted purpose clause to the fronted-frame join-default (w101 (a) / w137 (b) machinery), switch default off, reach report + two-lens gate before shipping",
+        "notes": [
+          "2026-12-15 reconciliation: superseded/withdrawn. Built into SEAM_FRAME_JOIN v2 and shipped (120e969 names w139 (a)); then w329 (b) withdrew w139 (a): a fronted purpose clause takes its own line by default (under SEAM_W319, a93 ruled yes 2026-12-15). Receipt: wiki-decision-log.md:344 w329 '(b) yes: a fronted purpose clause takes its own line by default (w139 (a) withdrawn)'; seam_sim.py:6720 '(b) so does a fronted purpose clause (w139 (a) withdrawn)'; bofm-decision-log.md:105 a93 ruled yes Remaining: None for this class. SEAM_W319 (which carries w329 (b)) is in edition-flags.json only as an uncommitted working-tree edit at readers-bofm be7c6b3; close when that ship commit lands.",
+          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
+        ],
+        "state": "closed"
+      },
+      "W183_AS_SINCE_FRAMES": {
+        "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
+        "verses": "every fronted finite adverbial as (causal, analogy, simile / manner, comment) and fronted causal since; w105 lift kept off w101 frames (Alma 56:46). Overlaps FJ_AS_UNNAMED_FRAME",
+        "status": "Closed 2026-12-16: superseded by w319 (b) / w329 / w332 (a), now shipped as SEAM_W319 + SEAM_W319_LEN 15 (readers-bofm 3498150, a93, live v548). Was: owed: reach report by kind (m41), then gate; folds FJ_AS_UNNAMED_FRAME",
+        "notes": [
+          "2026-12-15 reconciliation: superseded/withdrawn. w183 (1)-(2) made fronted as and since join. w329 (a) reversed this: fronted causal, analogy and manner 'as' and causal 'since' take their own line by default (SEAM_W319, a93 ruled yes). Under the engine a causal since is no frame site. Receipt: wiki-decision-log.md:344 w329 '(a) yes: ... fronted causal, analogy and manner *as* and causal *since* (w183 (1)-(2)) take their own line by default'; seam_sim.py:6719-6723 Remaining: None (lands with the SEAM_W319 ship commit).",
+          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
+        ],
+        "state": "closed"
+      },
+      "FJ_AS_UNNAMED_FRAME": {
+        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
+        "verses": "2 Ne 15:24, 20:14, Mosiah 14:7, 17:15, 3 Ne 22:9, Ether 3:16, Alma 13:10, 22:34, 42:6, 44:11; consistency holds 2 Ne 9:6, 10:21, 20:26, 24:24, Mosiah 1:17, Alma 38:2, 42:10, 44:14, 46:24, 49:15, 54:8, Hel 8:14 (held at v5)",
+        "status": "Closed 2026-12-16: superseded by w319 (b) / w329 / w332 (a), now shipped as SEAM_W319 + SEAM_W319_LEN 15 (readers-bofm 3498150, a93, live v548). Was: owed: the engine joins non-temporal 'as' frames (simile/manner, similarity as...so, comment, causal) that FW-KEEP-JD does not name; question to atu-nlp-wiki 2026-12-06. Until it rules: keep these kinds out of frame_join_site (temporal 'as', 'as soon as', 'as often as', 'inasmuch/insomuch as', the oath and the proportional as...so stay in)",
+        "state": "closed",
+        "notes": [
+          "2026-12-15 reconciliation: superseded/withdrawn. w183 (1)(a) ruled the as-frames, and w329 (a) then gave fronted causal, analogy and manner 'as' their own line by default (under SEAM_W319, a93 ruled yes). Comment 'as' is a w137 (b) kind graded at about 15 words (w329 (c2)). Receipt: wiki-decision-log.md:177 w183; wiki-decision-log.md:344 w329 '(a) yes: ... fronted causal, analogy and manner *as* ... take their own line by default'; seam_sim.py:6719 Remaining: Confirm the held verses after the SEAM_W319 ship commit (the edition-flags change is uncommitted at be7c6b3).",
+          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
+        ]
+      },
+      "FJ_TAIL_ONLY_STACK": {
+        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
+        "verses": "Mosiah 15:6, Alma 30:29, 56:41, 1 Ne 4:32 (held at v5)",
+        "status": "Closed 2026-12-16: superseded by w319 (b) / w329 / w332 (a), now shipped as SEAM_W319 + SEAM_W319_LEN 15 (readers-bofm 3498150, a93, live v548). Was: owed: tail-only joins v2 still makes: stacked or restating frame, a past-bound frame with only its last piece joined (Alma 30:29, about 41 syllables, should go to review), formula plus adverb head, an oath inside a resumed protasis",
+        "state": "closed",
+        "notes": [
+          "2026-12-15 reconciliation: superseded/withdrawn. The defect was in the w101 / w106 (f) frame join-default, which w319 (b) withdraws: each fronted clause takes its own line by default. v5 Mosiah 15:6 and Alma 30:29 already show their frames on separate lines. Receipt: wiki-decision-log.md:340 w319 '(b): a fronted adverbial clause takes its own line by default ... w106 (f) and w101 (a) are withdrawn'; bofm-decision-log.md:105 a93 ruled yes (SEAM_W319 ships) Remaining: Re-check Mosiah 15:6, Alma 30:29, 56:41 and 1 Ne 4:32 (the oath is a w137 (b) kind, still graded) once the SEAM_W319 ship commit lands.",
+          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
+        ]
+      },
+      "FJ_EXCEPT_LEAK": {
+        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
+        "verses": "Moroni 7:6 (held at v5)",
+        "status": "Closed 2026-12-16: superseded by w319 (b) / w329 / w332 (a), now shipped as SEAM_W319 + SEAM_W319_LEN 15 (readers-bofm 3498150, a93, live v548). Was: owed: an 'if' frame reaches its clause by taking an 'except' frame along; fix (5) must also block a join whose span includes an except/unless/save frame",
+        "state": "closed",
+        "notes": [
+          "2026-12-15 reconciliation: superseded/withdrawn. w329 (a) gives fronted except/unless/save frames their own line, and w319 (b) does the same for the if-frame, so the join that carried an except frame along no longer exists. v5 Moroni 7:6 shows each frame on its own line. Receipt: wiki-decision-log.md:344 w329 '(a) yes: fronted *except / unless / save* (w181 (a)) ... take their own line by default'; v5 Moroni 7:6 = ['...', 'for if he offereth a gift,', 'or prayeth unto God,', 'except he shall do it with real intent', 'it profiteth him nothing.'] Remaining: Confirm Moroni 7:6 after the SEAM_W319 ship commit.",
+          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
+        ]
+      },
+      "FJ_ASIDE_IN_FRAME": {
+        "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
+        "verses": "Mosiah 16:6, Alma 56:46 (held at v5)",
+        "status": "Closed 2026-12-16: superseded by w319 (b) / w329 / w332 (a), now shipped as SEAM_W319 + SEAM_W319_LEN 15 (readers-bofm 3498150, a93, live v548). Was: owed: an interposed aside folded into the 'whole frame'; whether w105 reaches a w101 frame is asked of atu-nlp-wiki; Alma 14:18's added break at an unclassified relative is held with it",
+        "state": "closed",
+        "notes": [
+          "2026-12-15 reconciliation: superseded/withdrawn. The wiki question was answered by w183 (3)(a): the frame keeps its join across the aside. The join itself was then withdrawn for w101 frames by w319 (b). v5 Mosiah 16:6 and Alma 56:46 show the frame and the aside on their own lines. Receipt: wiki-decision-log.md:177 w183 '(3) w105's aside lift does not reach a w101 frame'; wiki-decision-log.md:340 w319 'w101 (a) ... withdrawn' Remaining: Alma 14:18's added break at an unclassified relative was held with this class. Re-check it after the W319 ship.",
+          "2026-12-15 reconciliation: closes when the a93 SEAM_W319 ship (a98 = 15) lands on readers-bofm main."
         ]
       }
     }
