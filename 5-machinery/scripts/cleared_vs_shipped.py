@@ -53,6 +53,15 @@ def calibrate(cleared: dict) -> None:
 
 
 ENGINE_FILES = ("5-machinery/scripts/seam_sim.py", "5-machinery/scripts/seam_probe.py")
+PUBLISH_FILE = "5-machinery/scripts/publish_edition.py"   # publish steps: default off unless shipped; retired by the "retired" list
+STEP_RE = re.compile(r'_step\(oral, shipped, _retired, "(SEAM_[A-Z0-9_]+)"|\("[a-z]+", "(SEAM_[A-Z0-9_]+)"\)')
+
+
+def live(v) -> bool:
+    """A shipped value that is on: anything but off or retired (2026-12-15: SEAM_W319_LEN ships "15", which a test
+    for "1" alone never saw)."""
+    return str(v) not in ("0", "", RETIRED_VALUE)
+
 ENV_RE = re.compile(r'os\.environ\.get\("(SEAM_[A-Z0-9_]+)",\s*"([^"]*)"')
 NAME_RE = re.compile(r"^[A-Z][A-Z0-9_]*$")
 
@@ -65,6 +74,10 @@ def engine_switches() -> dict:
                              capture_output=True, text=True, encoding="utf-8", check=True).stdout
         for name, default in ENV_RE.findall(txt):
             out.setdefault(name, default)
+    pub = subprocess.run(["git", "-C", str(BOFM), "show", f"HEAD:{PUBLISH_FILE}"],
+                         capture_output=True, text=True, encoding="utf-8", check=True).stdout
+    for a, b in STEP_RE.findall(pub):        # publish steps carry no code default: off unless shipped
+        out.setdefault(a or b, "0")
     return out
 
 
@@ -118,7 +131,7 @@ def train_findings(ledger: dict, engine: dict, shipped: dict, holds: set = froze
     fl, cap = t.get("in_flight", []), t.get("cap", 3)
     if len(fl) > cap:
         rows.append(("WARN", f"release train over its cap ({len(fl)} in flight, cap {cap}): {', '.join(fl)}"))
-    shipped_off = sorted(n for n, dflt in engine.items() if dflt == "0" and str(shipped.get(n, "0")) == "1")
+    shipped_off = sorted(n for n, dflt in engine.items() if dflt == "0" and live(shipped.get(n, "0")))
     retire = [n for n in shipped_off if n not in holds]
     held = [n for n in shipped_off if n in holds]
     if retire:
@@ -147,7 +160,7 @@ def calibrate_train() -> None:
     assert t_rule_holds("unless it carries a T rule, no list") == set(), "must-not: the l.38 phrase without a list"
 
 
-RETIRED = "retired"  # a retired switch is shipped: its flag became the engine's default constant (m147 (4))
+RETIRED = RETIRED_VALUE = "retired"  # a retired switch is shipped: its flag became the engine's default constant (m147 (4))
 
 
 def merge_retired(flags: dict, retired: list) -> dict:
@@ -164,6 +177,9 @@ def calibrate_retired() -> None:
     got = [r[0] for r in unshipped(cl, shipped)]
     assert got == ["SEAM_ZZ_GONE"], f"must-find only the switch neither flagged nor retired, got {got}"
     assert train_findings({}, {"SEAM_ZZ_RET": "0"}, shipped) == [], "must-not: a retired switch is not 'not retired'"
+    fig = train_findings({}, {"SEAM_ZZ_FIG": "0", "SEAM_ZZ_ZERO": "0"}, {"SEAM_ZZ_FIG": "15", "SEAM_ZZ_ZERO": "0"})
+    assert fig and "SEAM_ZZ_FIG" in fig[0][1] and "SEAM_ZZ_ZERO" not in fig[0][1], f"must-find a figure-valued shipped flag, got {fig}"
+    assert STEP_RE.findall('_step(oral, shipped, _retired, "SEAM_ZZ_STEP", "x.py", "x")')[0][0] == "SEAM_ZZ_STEP", "must-find a publish step"
 
 
 def shipped_flags() -> dict:
