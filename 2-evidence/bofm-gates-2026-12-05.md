@@ -1344,4 +1344,4 @@ Five wave-4 verses also carry an edition-flags hold with its own ruling. readers
   - Alma 38:3 (PAIR_UNDER_SHARED_MODIFIER): the release mends the "faithfulness / and thy diligence" split under "because of", pairing the four members 2+2.
 - **Stay:**
   - Alma 34:33 (SEAM_WHERE_REL): the a70 readers split, and it is on Stan's v4 list (m41). A lens pass does not supersede that.
-  - 2 Ne 25:6 (SEAM_GROUP_C): the earlier lenses split on this same released line (sec. 1066's w244 list), and round 2 cleared it. The two rounds disagree, so in doubt the published lines stand (w244).
+  - 2 Ne 25:6 (SEAM_GROUP_C): the earlier lenses split on this same released line (sec. 78's w244 list), and round 2 cleared it. The two rounds disagree, so in doubt the published lines stand (w244).
