@@ -965,6 +965,10 @@
       "status": "done",
       "evidence": "readers-bofm 62b4f9f (complement / shared-aux bars fixed in the simulation); straddle classification at seam_sim.py line 3032",
       "classified": "2026-12-15 sweep (done)"
+    },
+    "m204": {
+      "status": "owed",
+      "tracker": "held-verse release campaign: readers-bofm release lists, atu-method lens batches, readers-bofm releases"
     }
   }
 }
