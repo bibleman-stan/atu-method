@@ -1297,6 +1297,18 @@
         "verses": "Alma 26:20 'almost as it were / fleeth'",
         "status": "Owed, needs a probe: the line-end bar may misfire where a parenthetic 'as it were' sits inside the clause. FW-AS-IF says 'as it were' set inside another constituent (Alma 26:20, 29:16) is not reached by w173, so the bar must be checked on its own grounds. Probe what fires there before any fix.",
         "notes": []
+      },
+      "FRAGMENT_SENTENCE_NO_MAIN_CLAUSE": {
+        "found": "2026-12-16 atu-wiki on Mosiah 3:19 for the 1830 rebuild (w272; atu-nlp-wiki caf8513, 5c3732b)",
+        "verses": "1830 base: Mosiah 3:19 ('but if he yieldeth …', no main clause), 1 Ne 19:20 and Alma 30:39 (1837 supplied the main clause; the 1830 base drops it under w280); Enos 1:1 has it in both texts, so the current text has the class too. Reach not yet counted.",
+        "status": "Owed, a guard before the 1830 rebuild publishes (the wiki's proposal, moderate, Claude's analysis; ground for the construction Gesenius §167 p.505, suppressed main clauses 'especially frequent after conditional clauses'). Flag a parse sentence whose root sits inside a subordinate clause (a mark or advcl subordinator on the root) or is a bare participle with no finite auxiliary; on a flagged sentence the fronted-clause and main-clause rules (w282, w319 (b)) stay off and the sentence goes to review. The flag reads the tree, never punctuation (FW-PUNCT). Calibrate first: Mosiah 3:19 (1830) and Enos 1:1 must flag; a fronted if-clause followed by its main clause must not. Then count the reach on the current text and on the 1830 base.",
+        "notes": []
+      },
+      "GOLD_CARRYOVER_1830_ALIGNMENT": {
+        "found": "2026-12-16 atu-wiki, filed for Stan as w346",
+        "verses": "Stan's frozen gold chapters (1 Ne 1-6, 8; Ether 1; Mosiah 2, 3), marks keyed to 2020 word positions",
+        "status": "Owed before the 1830 rebuild publishes any frozen chapter: (1) a count of frozen verses whose wording changes from 2020 to the 1830 base (w346 says it is not known; a count, never the verses' frozen lines on Stan's pages while a retest is pending); (2) a step that moves the marks onto the 1830 wording. The method waits on Stan's ruling on w346; the wiki recommends (a), word alignment, with a verse going back to him where a changed word touches a break. Gold stays a publication layer, never an engine input.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
