@@ -1321,6 +1321,18 @@
         "verses": "165 of the 401 past-bound engine-review rows at 2350707 leave a licensed seam untaken: lists 93 rows (301 seams), 'because of' 39 (43), that-after-saying 37 (39), describing relatives 13 (14); 'according to' 24 rows as a side tally",
         "status": "Owed. Past the bound the forced split's 'both parts predicate' test (OUTER_ATU / outer_open) shuts breaks a ruling names. FW-SIZE-OUTER exempts those breaks: 'save a break a ruling names, which need not (w233 (a), w235 (a))'. Classes that are named: FW-LIST-DEFAULT (w265 (a), w223; absent from the engine, so build and report reach before publishing); 'because of' (w242 (a), w306 (a): the cut20 gate sits inside within_bound(), and extra_seams() offers no seam before a phrase whose dependent is only a possessive); 'according to' (w296 (a)); describing relatives (w324 (b), FW-ACT / m88), with the m105 bar still standing. That-after-saying (w313 (2)(b)) is weighed, not forced: it is SEAM_W121's own reach item. Next: readers-bofm's design note (one default-off switch), atu-method's §7.3 two-lens design audit, build, reach, then the verse lens.",
         "notes": []
+      },
+      "NOUN_APPOS_DOUBT_WEIGHED": {
+        "found": "2026-12-16 m204 round 2 lens rejects; readers-bofm probe 1 (m204-holds-2026-12-16/probes/noun-that/)",
+        "verses": "55 released review layouts at 2350707 break a noun from its that-clause below the bound, all through SEAM_NOUN_APPOS's review kind (noun_appos_open). They include Alma 44:11 and 47:6, and Mosiah 21:35, Alma 30:41 and 34:41, which FW-KEEP-SCOPE's w148 (a) bullet names as joined. 15 wave-4 verses were held back for this.",
+        "status": "Owed (readers-bofm, default-off switch, then reach and the two-lens verse gate). The review kind lifts the bars and weighs an unreviewed seam as S-a rank 3. FW-BAR-REL's w93 bullet says 'while in doubt the words stay together'. Fix: with no namely-review verdict, keep the bars so the words join. Open S-c only where an m95 review recorded nonrestrictive (the 2026-12-04 w93 review; NOUN_APPOS_REVIEW_SUBCLASSES). Must-find joined: Alma 44:11, 47:6, Mosiah 21:35, Alma 30:41, 34:41. Must-not: Alma 18:5, 19:33, 1 Ne 4:17 (m132).",
+        "notes": []
+      },
+      "STACK_LEADER_INPUT_UNBARRED": {
+        "found": "2026-12-16 readers-bofm probe 1",
+        "verses": "2 Ne 2:21 (its 'commandment' is on W93_BOUND), Ether 3:2, Hel 14:20, Jacob 7:3, Mosiah 28:3, Mosiah 8:2",
+        "status": "Owed, low priority: bofm_generate.py's section 2.2 stack-leader split (_detect_stack_leaders, _split_at_stack_leaders) makes input breaks inside lines, and no bar sees them, so a noun can be cut from its that-clause. Route the split through the bar check, or list these breaks for review. 2 Ne 2:21's break runs against an existing list.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
