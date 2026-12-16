@@ -21,7 +21,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from gold_snapshot import split_state, local_config  # noqa: E402
+from gold_snapshot import split_state, local_config, retest_pending, withhold  # noqa: E402
 
 BOOK_ORDER = ["1 Ne", "2 Ne", "Jacob", "Enos", "Jarom", "Omni", "W of M", "Mosiah", "Alma", "Hel", "3 Ne", "4 Ne",
               "Mormon", "Ether", "Moroni"]
@@ -69,6 +69,8 @@ def render(S, data, early, scored_chs):
     chs = sorted({chapter_of(r) for r in data} | set((S.get("split") or {}).keys()), key=ch_key)
     out += ["| Chapter | Split | Committed | Binds |", "|---|---|---|---|"]
     detail = []
+    pending = retest_pending(S)     # w304 (2)(a): a draw awaiting Stan's blind retest is never shown (added 2026-12-15:
+                                    # this builder alone did not withhold; the SUBJ_TITLE lens read 1 Ne 2:13 here)
     for ch in chs:
         split = (S.get("split") or {}).get(ch, "not opened")
         refs = sorted([r for r in data if chapter_of(r) == ch], key=v_key)
@@ -85,6 +87,9 @@ def render(S, data, early, scored_chs):
         for ref in refs:
             r = recs.get(ref)
             if not r or not r.get("committed"):
+                continue
+            if ref in pending:
+                detail.append(f"**{ref}** (withheld until your blind retest, w304 (2)(a))")
                 continue
             v = data[ref]
             frozen = (sec or {}).get("verses", {}).get(ref)
@@ -107,11 +112,11 @@ def render(S, data, early, scored_chs):
             if diff:
                 detail.append("  - vs published: " + "; ".join(diff))
             if r.get("note"):
-                detail.append(f"  - note: {r['note']}")
+                detail.append(f"  - note: {withhold(r['note'], pending)}")
             for e in early.get(ref, []):
                 label = {"your-words": "your words", "ruled-class": "ruled class", "delegated": "delegated (Claude's)",
                          "you-pasted": "you pasted"}.get(e.get("kind"), e.get("kind"))
-                txt = re.sub(r"\s+", " ", e.get("text") or "")[:400]
+                txt = withhold(re.sub(r"\s+", " ", e.get("text") or "")[:400], pending)
                 detail.append(f"  - earlier, {label} ({e.get('src', '')})" + (f': "{txt}"' if txt else ""))
     return "\n".join(out + detail) + "\n"
 
@@ -128,7 +133,13 @@ def calibrate():
                            "1 Ne 1:1": [{"kind": "your-words", "src": "x", "text": "DEVEARLY"}]}, set())
     ok = "DEVNOTE" in txt and "DEVWORD" in txt and "DEVEARLY" in txt and "TESTNOTE" not in txt \
         and "TESTWORD" not in txt and "TESTEARLY" not in txt
-    print(f"calibration (test mark absent without a score file; dev mark present): {'pass' if ok else 'FAIL'}")
+    S2 = {"split": {"1 Ne 1": "dev"}, "retest": [{"ref": "1 Ne 1:1", "done": False}],
+          "verses": {"1 Ne 1:1": {"committed": True, "blind": {"2": "b"}}, "1 Ne 1:2": {"committed": True, "blind": {"1": "b"}}}}
+    d2 = {"1 Ne 1:1": {"ref": "1 Ne 1:1", "words": ["a", "b", "PENDWORD", "d"], "reader": []},
+          "1 Ne 1:2": {"ref": "1 Ne 1:2", "words": ["a", "SHOWWORD", "c"], "reader": []}}
+    t2 = render(S2, d2, {}, set())
+    ok = ok and "PENDWORD" not in t2 and "withheld until your blind retest" in t2 and "SHOWWORD" in t2   # must-not / must-find
+    print(f"calibration (test mark absent without a score file; dev mark present; a pending retest draw withheld): {'pass' if ok else 'FAIL'}")
     return ok
 
 
