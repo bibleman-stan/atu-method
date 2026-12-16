@@ -1278,7 +1278,9 @@
         "found": "2026-12-16 atu-method's read of readers-bofm's SEAM_PURPOSE_TO_JOIN patch (bom-reader-private reviews/horde-2026-12-16/purpose-to-split/purpose-to-join.patch)",
         "verses": "Mosiah 2:9 ('to trifle with the words'): calibrate_w135_below's case, flipped under SEAM_PURPOSE_TO_JOIN; the patch also added it to calibrate_purpose_to_join's flipped_pt",
         "status": "Mosiah 2 is a frozen gold chapter, and calibration cases may not come from frozen gold chapters (gold-study build plan, 'Gold must not reach calibration'). The new flipped_pt row is to be dropped before the ship. calibrate_w135_below's case predates the freeze and keeps its flip so the switch passes; it is owed re-hosting on a non-gold verse with the same shape (a to-phrase of purpose with the verb's own phrase between).",
-        "notes": []
+        "notes": [
+          "2026-12-16 recurrence: atu-method named 1 Ne 4:17 (m132) as a must-not for SEAM_NOUN_APPOS_DOUBT_JOIN. readers-bofm caught it before build. Check: before naming any calibration verse, test it against the frozen list (1 Ne 1-8, Ether 1, Mosiah 2-5)."
+        ]
       },
       "HE_WHO_IDENTIFYING": {
         "found": "2026-12-16 atu-method's class-16 question to the wiki (Alma 46:18 'we, who …')",
@@ -1325,7 +1327,7 @@
       "NOUN_APPOS_DOUBT_WEIGHED": {
         "found": "2026-12-16 m204 round 2 lens rejects; readers-bofm probe 1 (m204-holds-2026-12-16/probes/noun-that/)",
         "verses": "55 released review layouts at 2350707 break a noun from its that-clause below the bound, all through SEAM_NOUN_APPOS's review kind (noun_appos_open). They include Alma 44:11 and 47:6, and Mosiah 21:35, Alma 30:41 and 34:41, which FW-KEEP-SCOPE's w148 (a) bullet names as joined. 15 wave-4 verses were held back for this.",
-        "status": "Owed (readers-bofm, default-off switch, then reach and the two-lens verse gate). The review kind lifts the bars and weighs an unreviewed seam as S-a rank 3. FW-BAR-REL's w93 bullet says 'while in doubt the words stay together'. Fix: with no namely-review verdict, keep the bars so the words join. Open S-c only where an m95 review recorded nonrestrictive (the 2026-12-04 w93 review; NOUN_APPOS_REVIEW_SUBCLASSES). Must-find joined: Alma 44:11, 47:6, Mosiah 21:35, Alma 30:41, 34:41. Must-not: Alma 18:5, 19:33, 1 Ne 4:17 (m132).",
+        "status": "Owed (readers-bofm, default-off switch, then reach and the two-lens verse gate). The review kind lifts the bars and weighs an unreviewed seam as S-a rank 3. FW-BAR-REL's w93 bullet says 'while in doubt the words stay together'. Fix: with no namely-review verdict, keep the bars so the words join. Open S-c only where an m95 review recorded nonrestrictive (the 2026-12-04 w93 review; NOUN_APPOS_REVIEW_SUBCLASSES). Must-find joined: Alma 44:11, 47:6, Mosiah 21:35, Alma 30:41, 34:41. Must-not: Alma 18:5, 19:33, plus a planted nonrestrictive verdict that must open S-c (1 Ne 4:17 withdrawn: frozen gold).",
         "notes": []
       },
       "STACK_LEADER_INPUT_UNBARRED": {
