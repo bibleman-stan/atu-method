@@ -146,3 +146,4 @@ The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on bib
 - [Inventory raw/ before naming sources](feedback_inventory_raw_before_naming_sources.md) — list what raw/ holds on a topic before commissioning a grammar read; do not reuse the last pair
 - [Public product over public TF](feedback_public_product_over_public_tf.md) — Stan 2026-12-12: public TF/UD access is low priority; the bomreader product getting better is the point
 - [Theory slow, mechanical fast](feedback_theory_slow_mechanical_fast.md) — Stan 2026-12-12: slow thinking belongs to theory; mechanical work must be quick; track hours per rule and report
+- [Rules are strong weights, not absolutes](feedback_rules_are_strong_weights_not_absolutes.md) — Stan 2026-12-16 (a95, w341 "like everything ... very strong, not absolute"): write rulings as very strong weights with a named exception route; existing bars change only via w308
