@@ -1227,3 +1227,27 @@ SEAM_PURPOSE_TO_JOIN shipped (readers-bofm, reach Alma 4:17 and Hel 1:28 only) w
 - **Stay in review:** 19 sites: low confidence in either rater (result or complement readings), the two disagreements (Alma 61:18, Moroni 9:25), and the non-purpose sites.
 - **Parse misattachments, lever 2 repairs:** Alma 31:10 (renaming of *performances*: advcl to acl), 2 Ne 5:21 (*cause … to come*: advcl to xcomp), Mosiah 1:4 (*remembered … to have taught*: advcl to xcomp). That is about 5% of the position (3 of 65), with 4 more unclear.
 Releasing the 46 opens a new reach: lensed before any published line moves.
+
+## 104. m204 held-verse release, static lists on d6d4cdd, gate (nothing published by this record), 2026-12-16
+
+readers-bofm rebuilt the m204 release lists on the shipped engine (d6d4cdd). atu-method merged the eight static hold lists and the engine review list into one list with no duplicates (1331 verses; 1 Ne 22:17 excluded for a ruled-case failure). It lensed the static-list rows in three waves, union batches 0-15, 40 verses each, both lenses, two planted faults per batch. Every batch caught both of its planted faults.
+- **Release:** wave 1, 85 of 240; wave 2, 65 of 240; wave 3, 77 of 160. Each release is a verse that both lenses passed. Lists go to readers-bofm in the private review folder; the dry-publish diff must equal exactly the listed verses at the listed lines.
+- **Held:** the rest, each with per-lens notes. The 8 verses whose released line is a long series line stay held for W265 (FW-LIST-DEFAULT, parked).
+- **Reject classes sent to readers-bofm for the build order:**
+  - finite purpose clauses split below m122's 17 words (w285);
+  - open or defining relatives cut below the bound (W256);
+  - trailing phrases split below the bound (W130);
+  - lists without the group break (W265);
+  - describing relatives and supplementive participles folded in (FW-ACT);
+  - direct speech joined to its frame, including after a conditional frame, where a95's content join reads an imperative quote as content;
+  - fronted frames past 15 words (FW-KEEP-JD);
+  - subjects cut from their verb (m105);
+  - pair-rule misses;
+  - purpose *to* phrases still cut;
+  - stranded speech tags (a34);
+  - doubled imperatives in two-word lines (FW-RBAR-FLOOR);
+  - a second *to* phrase on the verb line (w259 first only);
+  - clefts cut;
+  - the 2 Ne 9:51 anchor (w268) joined by the engine.
+- **Paused:** the 670 review-list-only rows (mostly lines past the bound) and batch 16's remaining static rows wait until the top classes have builds, so they are lensed once.
+- The wiki answered one canon question raised here: an *and also* member inside a run of three is a list member (FW-LIST-DEFAULT, not w328 (a); unaudited, ledger note on W265).
