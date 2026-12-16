@@ -20,6 +20,14 @@ atu-method, at Stan's request ("recomplementation might also be worth trying to 
 
 The pattern is spread across the narrative books, mostly after *if*, *when* and *after* clauses. So it is a recurrent construction of the text's syntax, not a one-off slip.
 
+**Against the King James Bible** (the wiki's suggestion, 2026-12-15).
+- **Method:** one surface pattern for both texts, "that" + adverbial subordinator ... ", that" in one verse. This is a measurement query only; it reads punctuation to find candidates, never as a rule. It is calibrated (must-find Mosiah 4:1; must-not a single "that", and a series).
+- **KJV** (MetaV verse text): 8 surface hits in 31,102 verses. Read by hand, about 3 are the construction: Num 5:27 and 2 Chr 22:8 ("it came to pass, that, when Jehu was executing judgment …, that he …"), and probably Gal 2:4. The other five begin a different clause.
+- **Book of Mormon:** 54 surface hits in 6,604 verses; the parse detector above confirms 44.
+- **Rate:** about 0.1 per 1,000 verses in the KJV against about 7 per 1,000 in the Book of Mormon, roughly 70 times as often.
+- **What it shows:** the KJV has the construction, in the same "it came to pass, that, when …, that" frame, but rarely. The Book of Mormon uses it as a habit, so it is not a direct borrowing at KJV frequency. Grounding in historical syntax is still owed (the wiki: not in raw/; nearest are Carmack-2022's archaic pleonastic "that", and repeated "that" in coordinated content clauses, CGEL p.974, Quirk p.964).
+- **Witnesses at Mosiah 4:1** (the wiki's witness tooling, yes/no only): the critical edition keeps the second "that". No witness on hand shows a correction; the manuscripts' apparatus is not in raw/.
+
 **Layout.** Under w332 (a) and readers-bofm a93, the fronted clause takes its own line and the resumed *that* opens the main clause's line ("…by the angel of the Lord, / that he cast his eyes"), unless the joined line is exceptionally short.
 
 - 1 Ne 13:28: *that after the book hath gone forth through the hands of the great and abominable church, that there are*
