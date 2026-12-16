@@ -1345,3 +1345,47 @@ Five wave-4 verses also carry an edition-flags hold with its own ruling. readers
 - **Stay:**
   - Alma 34:33 (SEAM_WHERE_REL): the a70 readers split, and it is on Stan's v4 list (m41). A lens pass does not supersede that.
   - 2 Ne 25:6 (SEAM_GROUP_C): the earlier lenses split on this same released line (sec. 78's w244 list), and round 2 cleared it. The two rounds disagree, so in doubt the published lines stand (w244).
+
+## 111. SEAM_OUTER_RULED_BREAKS, §7.3 design audit, 2026-12-16: NOT APPROVED on both lenses
+
+The design was readers-bofm's DESIGN.md with an in-memory prototype on the 401 past-bound review rows: 70 layouts changed. Both lenses read every changed layout and probed the prototype read-only. About 20 layouts cut a unit canon keeps whole.
+
+Blockers, both lenses agreeing:
+1. **The waiver is not limited to the ruled unit.** It skips test (1) and the "no predicate" test for every top in both parts, so material outside the ruled break goes through.
+   - Hel 16:23 parts a fronted *notwithstanding* phrase from its clause.
+   - Mormon 7:7 moves the matrix's "in a state of happiness" onto the relative's line.
+   - Alma 57:25 parts "nevertheless" from its clause.
+   - FW-SIZE-OUTER's exception covers the named break, not its neighbours ("Each ruling keeps its own conditions; grammar bars stand").
+2. **The w222 guard is inverted when every member carries its own preposition.** The head's case word is stripped, so the opener test fails. Examples: Omni 1:25 "/ and in revelations,", Jacob 2:12, 2 Ne 27:2, 3 Ne 10:14, Hel 6:9.
+3. **A list inside a noun phrase is cut inside the phrase** (FW-BAR-NP; "nothing is cut inside a constituent"): 2 Ne 10:15, 2 Ne 14:6, 3 Ne 16:10, 4 Ne 1:24, Alma 1:29, Jarom 1:13. A shared postmodifier is caught only on the last member (2 Ne 29:4, the FW-BAR-NP example shape).
+4. **"A list of three is flat by construction" is false.**
+   - Mixed links: Mosiah 1:10.
+   - An appended conjoin with no dependent: Alma 57:25.
+   - A nested list opened when its outer list went to review: Ether 2:1, "the friends of Jared / and his brother".
+5. **Review and refusal verdicts do not hold for the unit.**
+   - Half-releases: Ether 2:1, 3 Ne 27:19.
+   - Knock-on layouts take seams the class refused: Hel 16:23 cuts "signs / and wonders", Mormon 7:10 cuts "fire / and the Holy Ghost", Jacob 2:12 cuts "gold / and silver". These are set expressions.
+6. **Class 4 reaches the seam w326 (b) keeps, on Stan's 3 Ne 2:9.** This is moot after the wiki's narrowing to w324 (b) sites, but the guard is still owed.
+
+Conditions:
+- **Ranking.** The key is rank-first while canon is "best by weight" (FW-SIZE-OUTER, w102 (5)). FORCED_SPLIT_RANK_FIRST was closed only because OUTER_ATU takes complete seams; ruled breaks reopen it.
+- **The OUTER_CONTENT prefix.** It makes any ruled seam beat a released clause seam. 1 Ne 19:10 drops a published describing-relative break for an *according to* break.
+- **REL_END's re-order** sits ahead of rank past the bound.
+- **The phrase classes** need four refusals:
+  - a predicate conjunct after the phrase (1 Ne 16:3, ruled refuse);
+  - a negated host goes to review;
+  - an *only / save / except* phrase under a negative (Moroni 10:19);
+  - a phrase head that is a conjunct (Hel 6:24 *not … but*).
+- **w242's exception by position, not only by parse:** 1 Ne 22:5, 3 Ne 9:9, Hel 13:16.
+- **Vocative members** (Hel 9:21) and **a member that begins with a verb** (Mormon 7:10) are refused.
+- **The prototype is wider than the design.** It skips required_pp, hangs_on_noun, lone_complement and verbless_be, so the reach is overstated. It also predates the narrowing.
+- **The test (4) waiver is unused and can only widen.** Drop it.
+- **Calibrations that cannot fail:**
+  - Mormon 4:1 and the real 1 Ne 10:19, because no class is asked.
+  - Hel 14:11, which passes on a clause seam.
+  - 2 Ne 4:13's m40 point, which the frame join guarantees.
+  - 1 Ne 14:4's be-predicate check.
+
+  No ablation proves any guard.
+
+The *because of* and *according to* classes are close. The list class needs the fixes and a re-audit. Decision: split the switch so the phrase classes can go first.
