@@ -1309,6 +1309,12 @@
         "verses": "Stan's frozen gold chapters (1 Ne 1-6, 8; Ether 1; Mosiah 2, 3), marks keyed to 2020 word positions",
         "status": "Owed before the 1830 rebuild publishes any frozen chapter: (1) a count of frozen verses whose wording changes from 2020 to the 1830 base (w346 says it is not known; a count, never the verses' frozen lines on Stan's pages while a retest is pending); (2) a step that moves the marks onto the 1830 wording. The method waits on Stan's ruling on w346; the wiki recommends (a), word alignment, with a verse going back to him where a changed word touches a break. Gold stays a publication layer, never an engine input.",
         "notes": []
+      },
+      "W348_COORDINATOR_SUBJECT_HOLD": {
+        "found": "2026-12-16 m204 round 2 lens (Mosiah 9:3); filed to Stan by the wiki as w348 (atu-nlp-wiki 984286e)",
+        "verses": "1 Ne 15:3, Alma 9:22, Mormon 1:15, Mormon 6:11, Mosiah 9:2, 9:3, 17:4, 19:4, 21:26 (the wiki's regex reach, with a known-answer check)",
+        "status": "Hold, not a build: all nine stay at their published lines until Stan rules w348. The question is whether a coordinator or conjunct before a pronoun subject counts toward w327 (b)'s one-word subject. Under (a), the wiki's recommendation, it does not count: Mosiah 17:4 and Mormon 1:15 would change. Under (b) it counts, and the other seven would change. a89 released Mosiah 17:4 as 'And he / being concealed', so (a) touches a line Stan approved. No m204 wave releases any of the nine until w348 closes.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
