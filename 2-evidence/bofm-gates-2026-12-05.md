@@ -1294,3 +1294,14 @@ The silent band's right-edge join is a known limit (ledger SILENT_BAND_RELATIVE_
 Rebuilt to FW-PURPOSE-TO as narrowed (b5e635e): a to-phrase on a relative's own verb stands unless it competes with that verb's purpose or complement, and an appositive in the object is a plain phrase. The recount found 31 sites in 29 verses, not 33. No free verse goes under a new review hold. Reach: 3 published verses, lensed with two planted faults; both lenses caught both.
 - **Passed both:** Alma 24:7 ("these our brethren, the Nephites, unto us to preach unto us," with "and to convince …" on its own line, since w259 covers the first to-phrase only); Mormon 5:4.
 - **Held:** Mosiah 23:33 (over-merge). The relative in the object is describing, and w148 (a) gives it its own seam, while w259 keeps the to-phrase with "sent". The anchors of reading (ii) are a defining relative and an appositive. Which rule governs is with the wiki.
+- **Round 3 (w47 cues, after the wiki's 6a287c6 and canon 7ee5f7b).**
+  - Mosiah 23:33 reads describing, so it comes between: left to the weights, keeping its published three lines.
+  - Mormon 5:4 ("the country which lay before us") reads open by the cues and goes to review with its lines stored.
+  - Published reach: Alma 24:7 alone.
+  - A to-phrase on a describing relative's own verb is not between (Alma 5:27, as the canon bullet names it).
+- **Review readings from the wiki (atu-nlp-wiki 847497a, per verse, w25, unaudited; not a cue).**
+  - Mormon 5:4: defining, so "to destroy" joins "get into" (moderate). It passed both lenses above at those lines. It is released from review at the lensed lines through the m204 review-release route (both lenses clear, decoys caught).
+  - Alma 57:4 (a possessive head, "their other cities") and Alma 13:1 (weak): describing, so they come between and the published lines stand.
+  - Alma 17:8: either reading fits, so it stays in review.
+  - Alma 42:2: "to keep" on "placed" or "turned" is a parse question. It goes to lever 2 and stays held.
+  - The cues cannot see a possessive head or a locative restrictor; the wiki agrees review is the right engine route for these.
