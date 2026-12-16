@@ -969,6 +969,10 @@
     "m204": {
       "status": "owed",
       "tracker": "held-verse release campaign: readers-bofm release lists, atu-method lens batches, readers-bofm releases"
+    },
+    "m203": {
+      "status": "owed",
+      "tracker": "readers-bofm applies the five plurals in the modern-words per-verse table"
     }
   }
 }
