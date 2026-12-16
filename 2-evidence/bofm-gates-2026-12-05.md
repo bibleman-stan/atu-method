@@ -1288,3 +1288,9 @@ Reach: 52 published verses, in two packets with two planted faults each. Both le
 - 2 Ne 9:5 (atomicity): "from whence we came" is a where-type relative, which stays on the review route (FW-REL-W47, w342). Fix: when/where/whence/whither relatives are excluded.
 - 3 Ne 28:35 (over-merge): the purpose clause can be read with "trampled" or with "get rid of". FW-UNSURE keeps the published lines. Static hold, and a lever 2 attachment item.
 The silent band's right-edge join is a known limit (ledger SILENT_BAND_RELATIVE_RIGHT_EDGE). Ship when the re-run shows the 49 at their lensed lines.
+
+## 109. SEAM_PURPOSE_TO_BETWEEN (class 10), gate (nothing published), 2026-12-16
+
+Rebuilt to FW-PURPOSE-TO as narrowed (b5e635e): a to-phrase on a relative's own verb stands unless it competes with that verb's purpose or complement, and an appositive in the object is a plain phrase. The recount found 31 sites in 29 verses, not 33. No free verse goes under a new review hold. Reach: 3 published verses, lensed with two planted faults; both lenses caught both.
+- **Passed both:** Alma 24:7 ("these our brethren, the Nephites, unto us to preach unto us," with "and to convince …" on its own line, since w259 covers the first to-phrase only); Mormon 5:4.
+- **Held:** Mosiah 23:33 (over-merge). The relative in the object is describing, and w148 (a) gives it its own seam, while w259 keeps the to-phrase with "sent". The anchors of reading (ii) are a defining relative and an appositive. Which rule governs is with the wiki.
