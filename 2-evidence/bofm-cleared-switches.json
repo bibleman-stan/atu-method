@@ -1285,6 +1285,12 @@
         "verses": "3rd-person singular pronoun heads with who/whom (he who, him who, he whom, him whom, her who, she who); BoFM reach not yet counted",
         "status": "Owed: a hand-check of about 20 BoFM sites, then the wiki's audit, before any build. The wiki's reading (moderate, unaudited, atu-nlp-wiki wiki/log.md 2026-12-16): he/him/she/her + who/whom is identifying (Quirk §6.20 p.352; CGEL p.430), so it bars inside its clause (w206) and leans to join at a clause end (w87 (b)). Excluded: clefts (w345's arm); they/them who; 1st/2nd person, which stays in review per w47's row (a personal pronoun is not 'otherwise unique'; audit C, 2026-12-14). If more than a few referential non-cleft cases turn up, it stays in review. Alma 46:18 stays in review either way.",
         "notes": []
+      },
+      "SILENT_BAND_RELATIVE_RIGHT_EDGE": {
+        "found": "2026-12-16 readers-bofm SEAM_NAMED_IN_PP round 3 (builds/sc-sa-default/REPORT-3.md)",
+        "verses": "silent band only: Hel 9:26, Omni 1:26, 2 Ne 1:6, Ether 13:3",
+        "status": "Known limit, not published: the m107 split runs only in the oral band (M107_BANDS = {'oral'}), so in the silent band a describing relative's line still joins the next verb member. Neither published folder is affected. Revisit if the silent band is ever published or measured on its own.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
