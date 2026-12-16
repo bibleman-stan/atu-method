@@ -1219,3 +1219,11 @@ readers-bofm's rebuilt switch reached 6 verses (both bands, holds on). Lensed wi
 - Hel 5:10: both accepted it only as borderline. A first-mention *not … but* keeps its present typing (the corrective bullet, w157 (b)); the pair rule names *and*, *or*, *nor*.
 
 atu-method's coordinated-member bar ("a coordinated purpose phrase is never split") is narrowed: a later member joins only where {FW-WT-PAIR} itself joins it. A *but* corrective is outside it. Whether w259 keeps a second coordinated *to* phrase with its verb across m107 goes to the wiki. Also from this gate: the patch's new calibration row on Mosiah 2:9 (frozen gold) is to be dropped (ledger CALIBRATION_ON_FROZEN_GOLD).
+
+## 103. Purpose-to review routing: hand-check, 2026-12-16
+
+SEAM_PURPOSE_TO_JOIN shipped (readers-bofm, reach Alma 4:17 and Hel 1:28 only) with a structural review routing: a purpose site whose *to* infinitive comes directly after the verb's noun-phrase object goes to engine review, because the parse's acl/advcl attachment there was unmeasured ({FW-PURPOSE-TO}). The corpus has 65 such sites. Two independent raters classified all 65 with the wiki's tests (*in order to* and fronting for purpose, *namely* for renaming; CGEL p.1222, Quirk §17.92), plus two planted controls; both raters got both controls right. They agreed on class at 63 of 65.
+- **Release from the routing:** 46 sites both raters call purpose with high confidence.
+- **Stay in review:** 19 sites: low confidence in either rater (result or complement readings), the two disagreements (Alma 61:18, Moroni 9:25), and the non-purpose sites.
+- **Parse misattachments, lever 2 repairs:** Alma 31:10 (renaming of *performances*: advcl to acl), 2 Ne 5:21 (*cause … to come*: advcl to xcomp), Mosiah 1:4 (*remembered … to have taught*: advcl to xcomp). That is about 5% of the position (3 of 65), with 4 more unclear.
+Releasing the 46 opens a new reach: lensed before any published line moves.
