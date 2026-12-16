@@ -1269,6 +1269,12 @@
         "notes": [
           "2026-12-15 reconciliation: still-open. The precondition is met: Stan ruled w329 (c2) on 2026-12-14, giving the break before 'the same'. But SEAM_W319 is not shipped at readers-bofm HEAD; the working tree has it uncommitted. Alma 7:16 stays held: atu-method's read of the a93 ship test found the base engine still joins against w329 (c2). Receipt: wiki-decision-log.md:139 'Amended by w329 (c2) (Stan, 2026-12-14)'; edition-flags.json alma 7:16 hold text ('Kept when SEAM_W319 shipped ... the held lines plus the break before the same come as their own follow-up'); Open-Work.md:113-116 Remaining: After a93 ships: Alma 7:16's held lines plus the break before 'the same', as a hold-line update or pin with Stan's OK"
         ]
+      },
+      "CALIBRATION_ON_FROZEN_GOLD": {
+        "found": "2026-12-16 atu-method's read of readers-bofm's SEAM_PURPOSE_TO_JOIN patch (bom-reader-private reviews/horde-2026-12-16/purpose-to-split/purpose-to-join.patch)",
+        "verses": "Mosiah 2:9 ('to trifle with the words'): calibrate_w135_below's case, flipped under SEAM_PURPOSE_TO_JOIN; the patch also added it to calibrate_purpose_to_join's flipped_pt",
+        "status": "Mosiah 2 is a frozen gold chapter, and calibration cases may not come from frozen gold chapters (gold-study build plan, 'Gold must not reach calibration'). The new flipped_pt row is to be dropped before the ship. calibrate_w135_below's case predates the freeze and keeps its flip so the switch passes; it is owed re-hosting on a non-gold verse with the same shape (a to-phrase of purpose with the verb's own phrase between).",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
