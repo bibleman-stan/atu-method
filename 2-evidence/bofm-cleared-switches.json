@@ -1291,6 +1291,12 @@
         "verses": "silent band only: Hel 9:26, Omni 1:26, 2 Ne 1:6, Ether 13:3",
         "status": "Known limit, not published: the m107 split runs only in the oral band (M107_BANDS = {'oral'}), so in the silent band a describing relative's line still joins the next verb member. Neither published folder is affected. Revisit if the silent band is ever published or measured on its own.",
         "notes": []
+      },
+      "LINE_END_BAR_PARENTHETIC_AS_IT_WERE": {
+        "found": "2026-12-16 readers-bofm SEAM_AUX_BAR_TREE build (builds/aux-bar/), flagged out of scope",
+        "verses": "Alma 26:20 'almost as it were / fleeth'",
+        "status": "Owed, needs a probe: the line-end bar may misfire where a parenthetic 'as it were' sits inside the clause. FW-AS-IF says 'as it were' set inside another constituent (Alma 26:20, 29:16) is not reached by w173, so the bar must be checked on its own grounds. Probe what fires there before any fix.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
