@@ -147,3 +147,4 @@ The vault CLAUDE.md (~/.claude/CLAUDE.md, Phase 5) cross-references these on bib
 - [Public product over public TF](feedback_public_product_over_public_tf.md) — Stan 2026-12-12: public TF/UD access is low priority; the bomreader product getting better is the point
 - [Theory slow, mechanical fast](feedback_theory_slow_mechanical_fast.md) — Stan 2026-12-12: slow thinking belongs to theory; mechanical work must be quick; track hours per rule and report
 - [Rules are strong weights, not absolutes](feedback_rules_are_strong_weights_not_absolutes.md) — Stan 2026-12-15 (a95, w341 "like everything ... very strong, not absolute"): write rulings as very strong weights with a named exception route; existing bars change only via w308
+- [Agent greps exclude Skousen](feedback_agent_greps_exclude_skousen.md) — 2026-12-15: a broad grep over data/text-files/* printed Skousen break lines; agent specs must exclude the Skousen paths from every search, not only from "opening"
