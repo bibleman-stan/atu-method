@@ -1269,3 +1269,12 @@ readers-bofm built W130 (trailing adjunct phrases join below the bound; all five
   - Alma 18:43's settle (atomicity): "and he lay / as if he were dead" goes against FW-AS-IF on a 15-word line.
 - Fixes sent to readers-bofm: keep a describing relative's S-c break inside a joined phrase; W172's settle does not break before a trailing as-if clause at 15 words or fewer. The wiki's answers are folded in: "as much as …" joins (a comparative clause inside a degree phrase); "on condition (that)" without a determiner is a conditional subordinator with an S-a seam (Alma 27:24 must-not). In canon at 1d690c9.
 - One of my own m204 lens rejects (3 Ne 1:19) was wrong: w306 (a) gives "because of the sign" its own line at 24 syllables.
+
+## 107. SEAM_W285_FINITE (class 1) revision 3, gate (nothing published), 2026-12-16
+
+The input pass only. Part (A), the score join, stays held until a structural purpose-versus-result test exists. Rulings applied:
+- w285 overrides a38:s1 below the bound, because a56's bounded participant cue is canon's own for this class.
+- Purpose sisters on the same head (D4 (i), or a series of three or more) keep their input breaks; a chain joins, weighed by length.
+- The coordinated "that X, and that Y" branch is struck: a coordinated pair is not a D4 parallel (m37 (c)) or a series (w221). Each member falls under w285's weighed join, and the pair rule does not act at a clause seam.
+- Hel 7:13 is on a static hold (a question joined to its answer by the parse; lever 2).
+Reach: 9 published verses. Two lenses with two planted faults; both caught both, and all 9 passed both: 2 Ne 15:11, Jacob 5:61, Mosiah 12:19, Alma 30:27, Alma 38:12, Alma 55:9, Hel 9:16, Hel 11:14, Moroni 8:28. Jacob 5:61 and Mosiah 12:19 move a break to a licensed clause seam in a chain. Ship when the re-run with the conj branch struck shows these 9; any added mover is read by atu-method first.
