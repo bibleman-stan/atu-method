@@ -1337,6 +1337,12 @@
         "verses": "2 Ne 2:21 (its 'commandment' is on W93_BOUND), Ether 3:2, Hel 14:20, Jacob 7:3, Mosiah 28:3, Mosiah 8:2",
         "status": "Owed, low priority: bofm_generate.py's section 2.2 stack-leader split (_detect_stack_leaders, _split_at_stack_leaders) makes input breaks inside lines, and no bar sees them, so a noun can be cut from its that-clause. Route the split through the bar check, or list these breaks for review. 2 Ne 2:21's break runs against an existing list.",
         "notes": []
+      },
+      "W130_SPAN_NOT_LINE": {
+        "found": "2026-12-16 readers-bofm NOUN_APPOS_DOUBT_JOIN round 2 (Mosiah 18:13 trace, builds/noun-appos-doubt/trace-18-13-gaps.txt)",
+        "verses": "Mosiah 18:13 (engine only, pinned): 'God, / as a testimony that ye have entered…' with NOUN_APPOS_DOUBT_JOIN on",
+        "status": "Owed (readers-bofm, own default-off switch, e.g. SEAM_W130_LOOKAHEAD; reach alone and with NOUN_APPOS_DOUBT_JOIN on; two-lens verse gate). The forced split past the bound applies w130's below-the-bound test to the span being split, not to the line a cut would leave. A cut that w130 would bar on the line it leaves should give way to an equal-rank cut that keeps that line whole (FW-KEEP-SCOPE's w130 bullet, read as the line the phrase ends up on). It does not gate NOUN_APPOS_DOUBT_JOIN.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
