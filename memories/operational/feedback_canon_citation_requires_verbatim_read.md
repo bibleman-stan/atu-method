@@ -32,3 +32,5 @@ In one session atu-method classified fixes from data, without reading the rule t
 **Why:** the classification (calibration / new rule / one-off / unruled) decides whether Stan is asked at all, so a wrong one skips the ruling step silently.
 
 **How to apply:** before calling a fix a calibration, a one-off, or unruled, grep the framework for the rule that governs that kind of fix (FW-GAUGE for anything Skousen-sized; FW-ACT for clause defaults; the class's own FW line) and quote it in the message. A count that points one way is evidence for a ruling, not a ruling.
+
+**Recurrence 2026-12-16 (rulings to a peer session):** two rulings sent to readers-bofm cited canon from memory and needed corrections afterwards. One cited "gates sec. 64" for the a21 stack precedent; it is sec. 37. The other said w342 keeps pronoun-head relatives in review; w342 says that only of a *second* relative on the same noun. In both cases the grep came after the send. **How to apply:** a ruling that goes to another session is an artifact, the same as a commit. Every section number, ID or quoted clause in it is grepped *before* the SendMessage, not after.
