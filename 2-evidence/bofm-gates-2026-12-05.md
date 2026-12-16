@@ -1300,8 +1300,8 @@ Rebuilt to FW-PURPOSE-TO as narrowed (b5e635e): a to-phrase on a relative's own 
   - Published reach: Alma 24:7 alone.
   - A to-phrase on a describing relative's own verb is not between (Alma 5:27, as the canon bullet names it).
 - **Review readings from the wiki (atu-nlp-wiki 847497a, per verse, w25, unaudited; not a cue).**
-  - Mormon 5:4: defining, so "to destroy" joins "get into" (moderate). It passed both lenses above at those lines. It is released from review at the lensed lines through the m204 review-release route (both lenses clear, decoys caught).
-  - Alma 57:4 (a possessive head, "their other cities") and Alma 13:1 (weak): describing, so they come between and the published lines stand.
+  - Mormon 5:4: defining, so "to destroy" joins "get into" (moderate). It passed both lenses above at those lines. **Not released (corrected the same day):** the review-release route only releases lines the engine itself makes (`publish_steps.hold_drift` releases a row only while the folder's lines equal the stored ones), and the engine reads the relative as open, so it does not make the join. The wiki's reading is not a v3 call: a70's v3 is two line-blind readers with the which-one and removal tests, run as a calibrated pass, never a single verse. A pin would be a one-verse carve-out (m152). It stays in review at its published lines. Exit: a calibrated v3 pass that reaches Mormon 5, or a w47 cue that can see a locative restrictor ("which lay before us").
+  - Alma 57:4 (a possessive head, "their other cities") and Alma 13:1 (weak): describing, so they come between and the published lines stand. After the wiki's w58 audit (860eead), Alma 57:4 drops to weak and stays a review row.
   - Alma 17:8: either reading fits, so it stays in review.
   - Alma 42:2: "to keep" on "placed" or "turned" is a parse question. It goes to lever 2 and stays held.
   - The cues cannot see a possessive head or a locative restrictor; the wiki agrees review is the right engine route for these.
