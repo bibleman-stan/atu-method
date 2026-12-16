@@ -1258,3 +1258,14 @@ readers-bofm built a tree-only direct-speech rule (no punctuation test) for m204
 - **Passed both:** 2 Ne 16:7, Alma 14:15, Alma 14:19, Alma 19:12. In each, the frame "and said:" / "and asked:" joins its clause and the quote takes its own line (FW-QUOTE's quotative-frame carve-out; m33).
 - **Rejected (atomicity):** Alma 27:7, "if he say unto us, go down unto our brethren, will ye go?". The quote's "our" is the frame speaker's, so no deictic shift shows; a42 reads the in-doubt case as indirect. The frame with its main clause is 14 words (FW-KEEP-JD). The rule is tightened: an imperative or second-person sign does not count when the quote carries a first person pointing to the frame's speaker. Alma 27:7 becomes a must-not.
 - The ship is cleared if the re-run reach is exactly the 4 passed verses at their lensed lines.
+
+## 106. SEAM_W130 reach, gate (nothing published), 2026-12-16
+
+readers-bofm built W130 (trailing adjunct phrases join below the bound; all five m190 round-2 classes) on c7cd5c7: 10 published verses, plus Alma 18:43's settle step. Two lenses with two planted faults; both caught both.
+- **Passed both:** 2 Ne 3:19, 2 Ne 32:9 (an override verse; the override is an input layer and the verse moves toward it), Omni 1:22, Alma 12:37, Alma 19:5, Alma 37:18, Alma 41:9, 3 Ne 5:8.
+- **Rejected:**
+  - Alma 7:14 (over-merge): the joined line carries two describing relatives. w148 (a)'s clause keeps its own seam, and FW-ACT takes its break.
+  - Alma 42:16 (both lenses): the comparative "as the life of the soul should be" is cut from "eternal". Canon now puts it inside the degree phrase. The describing relative also needs its own seam.
+  - Alma 18:43's settle (atomicity): "and he lay / as if he were dead" goes against FW-AS-IF on a 15-word line.
+- Fixes sent to readers-bofm: keep a describing relative's S-c break inside a joined phrase; W172's settle does not break before a trailing as-if clause at 15 words or fewer. The wiki's answers are folded in: "as much as …" joins (a comparative clause inside a degree phrase); "on condition (that)" without a determiner is a conditional subordinator with an S-a seam (Alma 27:24 must-not). In canon at 1d690c9.
+- One of my own m204 lens rejects (3 Ne 1:19) was wrong: w306 (a) gives "because of the sign" its own line at 24 syllables.
