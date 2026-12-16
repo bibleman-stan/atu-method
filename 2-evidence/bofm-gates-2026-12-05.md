@@ -1305,3 +1305,34 @@ Rebuilt to FW-PURPOSE-TO as narrowed (b5e635e): a to-phrase on a relative's own 
   - Alma 17:8: either reading fits, so it stays in review.
   - Alma 42:2: "to keep" on "placed" or "turned" is a parse question. It goes to lever 2 and stays held.
   - The cues cannot see a possessive head or a locative restrictor; the wiki agrees review is the right engine route for these.
+
+## 110. m204 round 2: the 2350707 rebuild lensed, 2026-12-16
+
+readers-bofm rebuilt the m204 lists on 2350707, after the day's four switches shipped. The union has 1,075 verses that release with a line change. The lens set leaves out three groups:
+- 348 verses already lensed in round 1 at the same released lines. Their verdicts stand.
+- The rebuild notes' stay-held verses.
+- The W265_HOLD set and 1 Ne 22:17.
+
+That leaves 712 verses: 667 review-list rows, 25 movers since an earlier lens, and 3 new verses. They went out in 18 batches, each with two planted faults, and every batch caught both of its plants.
+
+Result:
+- **147 pass both lenses.** They release at their lensed lines (wave 4).
+- **565 stay at their published lines.**
+- Among the named verses, Mosiah 18:4 passes (Mosiah 18 is the sampling passage). The join "did go forth / to a place which was called Mormon" mends a cut between a motion verb and its goal.
+- Held: Alma 52:10, Hel 12:18, Alma 10:14, Alma 30:23, Alma 24:15 and Mosiah 7:9.
+- 2 Ne 1:17, Alma 47:12 and W of M 1:7 pass.
+
+Classes the rejects point to. These are engine work, not verse fixes:
+1. **A noun cut from its *that*-clause below the bound** (FW-BAR-REL with w93: in doubt the words stay together). Rejected in every book, among them Alma 44:11 and 47:6, which canon names as joined. Ledger W93_REVIEW_LISTER_NOT_BUILT and NOUN_APPOS_REVIEW_SUBCLASSES are the existing homes.
+2. **Engine-review lines past the bound with licensed seams untaken.** Most of the 401 past-bound review rows are affected. The untaken seams include:
+   - the *that* after a verb of saying past about 20 words (w313 (2)(b));
+   - list breaks (FW-LIST-DEFAULT);
+   - appended conjoins (w328 (a));
+   - a frame past 15 words (FW-KEEP-JD);
+   - describing relatives;
+   - the *because of* phrase.
+
+   The *because of* phrase rule (w306 (a)) is built (seam_sim's W130_CUT_SYL), so where a review row still joins it, the question is why it did not act there. readers-bofm should probe this before anyone calls it unbuilt.
+3. **Faults the published lines already carry, which a release would keep.** Examples: a subject left alone at a title, and a trailing phrase stranded below the bound. These are not release blockers in themselves, but the verses are wrong as published.
+
+Canon question for the wiki: w327 (b)'s one-word pronoun subject against its own Mosiah 17:4 example "And he / being concealed", counted as two words. Mosiah 9:3 "And yet, I / being over-zealous" turns on whether *and* counts.
