@@ -1389,3 +1389,24 @@ Conditions:
   No ablation proves any guard.
 
 The *because of* and *according to* classes are close. The list class needs the fixes and a re-audit. Decision: split the switch so the phrase classes can go first.
+
+## 112. SEAM_OUTER_RULED_PHRASE (switch A), design re-audit, 2026-12-16: APPROVE WITH CONDITIONS on both lenses
+
+This is the reworked phrase half: *because of* (w242 (a), w306 (a)) and *according to* (w296 (a)) past the bound, in the pair ranking (P). Neither lens found a blocker. Sec. 111's waiver-scope blocker is fixed: the waiver now covers only the ruled phrase's own tops. (P) ranks non-ruled seams exactly as shipped and compares the ruled seam lean-first, then by weight. The ablations reproduced, except no_end's proof, which rested on a false fire.
+
+Conditions before build:
+1. **Negation reader.** It must read not, never, no (including *no more*), nor, neither, and none / nothing as arguments, across the host's clause. Must-review: Hel 13:18 (planted). Must-not: Alma 42:28. Frozen Mosiah 3:22 shows the gap but is not a calibration.
+2. **Cleft refusal** (FW-BAR-CLEFT): a host with an *it* subject, *cop*, and a later *that* clause on the host. Calibrate on Moroni 7:2 with no_end off.
+3. **no_end** gated by part of speech; re-run its proof.
+4. **Span-based inside hold.** Any final break inside a taken ruled phrase's span, old or new, holds the verse. This replaces the relative-keyed hold and covers Alma 59:1, Alma 13:26 and the member-seam verses. atu-method's choice, over exempting member seams.
+5. **Two checks to their canon terms.** The appositive check on w143 (b)'s terms (Jacob 5:14 held with Alma 40:15). The frame check for phrase frames only (3 Ne 5:2 held; a fronted-clause knock-on must not be held).
+6. **Far-edge guard.** Where text outside the phrase follows it in the span, the ruled break is taken only with its far edge also a break (3 Ne 6:3 keeps "/ that they might have").
+7. **Nesting.**
+   - No inner ruled break inside an opened, untaken outer ruled phrase (3 Ne 1:26).
+   - The unit-verdict nesting test is reversed to `x["sub"] <= y["sub"]`, with a planted known-bad.
+8. **Visibility.** Named breaks left shut with the waiver are listed in the reach report and the review list (FW-UNSURE: it "closes none that a ruling has named").
+9. **Calibrations.** Every guard proof is asserted in calib_a.py with exit 1. The Alma 37:16 fixture asks no class, so it is replaced.
+
+Settled from canon: 3 Ne 2:13 and 3 Ne 3:11 drop fronted-clause breaks that join under a93 / a98 (15 words, frame-marker words not counted, FW-SIZE-FRAMECOUNT). These are drops canon allows.
+
+Found outside A: w306 (a) below the bound is released but never forced (seam_sim w130 block; w212b runs for *according to* only). Ledger W306_BELOW_BOUND_NOT_FORCED.

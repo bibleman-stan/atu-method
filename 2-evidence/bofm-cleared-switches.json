@@ -1349,6 +1349,12 @@
         "verses": "12 lines in 6 verses, e.g. Alma 11:1 'according to the time / which they labored'",
         "status": "Owed, separate from switch A. The engine's own relative break leaves a phrase head cut from its defining relative below the bound, against FW-BAR-REL ('separate a noun or pronoun from a relative … that defines it'). The cut is already in the layout without A. Any of these verses that lands in A's published reach is held. Next: readers-bofm traces which step takes the break and reports its reach.",
         "notes": []
+      },
+      "W306_BELOW_BOUND_NOT_FORCED": {
+        "found": "2026-12-16 over-merge re-audit of SEAM_OUTER_RULED_PHRASE (gates sec. 112)",
+        "verses": "e.g. 3 Ne 1:26 (20 syllables), Mosiah 29:39 (24); reach not measured",
+        "status": "Owed. w306 (a): a because-of phrase 'takes its own line when the joined line would reach about 20 syllables'. Below the bound seam_sim only releases the seam, and the weights can decline it; w212b's publish step owns according-to only and has no because-of match. FW-DEPLOY: a ruling is deployed in full. Next: readers-bofm measures how many below-bound because-of phrases at about 20 syllables or more stay joined, then builds the break as a ruled default, with w242's relative-closing exception to review.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
