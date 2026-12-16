@@ -364,6 +364,17 @@ The mechanical trigger for the next audit is a **move count**, not a calendar: `
 
 ## History
 
+- [2026-12-16] Audit (`atu-audit-tier`), overdue by move count (159 moves in a day), on Stan's question "confirm whether there's any other work YOU should be doing". **No loop status changed.**
+  **Mechanical:** 0 broken anchors, 55 broken doc paths, 4 broken wikilinks (the known archival "drift" links), 175 files scanned.
+  **The finding: the engine-defect ledger and the rulings-execution file rot silently.** Nothing reconciled an "owed" entry against what readers-bofm had since built. On 2026-12-15 atu-method told Stan that a lever 2 trial was unstarted (it had run and failed on 12-11) and that parse classes were owed (six were already fixed). A receipts-backed reconciliation the same day (four agents) found:
+  - of 228 owed ledger classes, 92 done or superseded, plus 11 already closed but never moved;
+  - of 48 rulings listed as not carried out, 20 done;
+  - 11 switches never classified;
+  - one Stan decision never filed (m203);
+  - two blind spots in cleared_vs_shipped.py (a figure-valued flag; publish-step flags).
+  **Converted to edits:** the reconciliation itself (8cd933e, 674eea2, 8043a37, 157cb70), and a standing step in the audit skill. Each full audit now samples 10 random owed ledger classes and 5 owed rulings against the repos, and a stale rate over 20% triggers a full reconciliation.
+  **Standing defaults:** #7 broken twice in one day (both stale-ledger claims relayed without checking the repo); the new sample step is the check.
+
 - [2026-12-14] Audit (`atu-audit-tier`), on Stan's question ("when was the last time you did any sort of lints or audits"), overdue by move count (708 moves in 4 days). **No loop status changed.**
   **Mechanical:** 0 broken anchors, 55 broken doc paths and 4 broken wikilinks (unchanged; the 4 are the known links to a missing "drift" page in archival records), 310 advisory (235 at the last audit), memory indexes complete, CLAUDE.md 20,164 bytes. health_ci ran before every commit of the day and passed.
   **Found and fixed:** seven rulings (m191-m195, m197, m198) had no execution row, so loop_health failed; rows added. This session's error classes, each now with a check rather than a note: (1) "the engine does X" read off v5-pregold on a held or pinned verse (the wiki's 1 Ne 1:19; my w319 count): `gold_challenges.protected_refs` drops protected verses from every engine comparison, calibrated; the measurement-lane skill says v5-pregold is not the raw engine. (2) A verse awaiting Stan's blind retest shown on his pages (1 Ne 1:1, 1:18): `retest_pending` and `withhold` in gold_snapshot, used by all four builders, calibrated. (3) A switch's reach measured on seam_sim alone, missing post-hold steps (Alma 10:17 through w218): the reach of record is now a dry-run publish diff (measurement-lane rule and skill). (4) "Past the bound" judged from words (2 Ne 4:10): the skill states the 35-syllable bound. (5) m137's one-week warning ended unreviewed: reviewed (not noisy) and put to Stan as m199.
