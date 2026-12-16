@@ -1336,3 +1336,12 @@ Classes the rejects point to. These are engine work, not verse fixes:
 3. **Faults the published lines already carry, which a release would keep.** Examples: a subject left alone at a title, and a trailing phrase stranded below the bound. These are not release blockers in themselves, but the verses are wrong as published.
 
 Canon question for the wiki: w327 (b)'s one-word pronoun subject against its own Mosiah 17:4 example "And he / being concealed", counted as two words. Mosiah 9:3 "And yet, I / being over-zealous" turns on whether *and* counts.
+
+Five wave-4 verses also carry an edition-flags hold with its own ruling. readers-bofm held them back from the dry run, and atu-method decided them the same day:
+- **Lifted, released at the lensed lines in the next wave, hold removed in the same commit:**
+  - 2 Ne 4:13 (SEAM_D3_INSIDE): the released layout is the one long line FW-SIZE-OUTER names for this verse ("2 Ne 4:13 and 3 Ne 8:5 stay long"), with no split inside the subject series, so the hold's concern does not arise.
+  - Alma 24:5 (SEAM_BAR_NAME): the release mends the name cut "his brother / Anti-Nephi-Lehi" that the hold was about.
+  - Alma 38:3 (PAIR_UNDER_SHARED_MODIFIER): the release mends the "faithfulness / and thy diligence" split under "because of", pairing the four members 2+2.
+- **Stay:**
+  - Alma 34:33 (SEAM_WHERE_REL): the a70 readers split, and it is on Stan's v4 list (m41). A lens pass does not supersede that.
+  - 2 Ne 25:6 (SEAM_GROUP_C): the earlier lenses split on this same released line (sec. 1066's w244 list), and round 2 cleared it. The two rounds disagree, so in doubt the published lines stand (w244).
