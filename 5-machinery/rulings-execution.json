@@ -1,35 +1,40 @@
 {
   "_readme": "Is each ruling CARRIED OUT? (Decision-Log says what was decided; rulings-status.json says whether it is still in force; this file says whether the work it ordered was done.) Built 2026-12-04 after Stan: 'So yet another thing I told you to do that slipped through the cracks' - m115's C2 apply, m128/m129 and, found by this sweep, m112 and m116 had all been ruled and then dropped, because nothing reconciled a ruling against its execution. status: done (evidence names the commit) | none (nothing to build) | owed (tracker must name where it is tracked: a ledger class, an Open-Work line, or a pending Stan action) | dropped (found untracked; must become owed with a tracker the same day). rulings_execution.py fails at session start on any ruling from FROM_ID up that has no row here, and on any dropped row. Rows m100-m130 classified 2026-12-04 from readers-bofm git log / Open-Work grep receipts.",
   "from_id": 100,
-  "older_rows_unclassified": "m1-m99 not yet classified (mostly other corpora; several say 'on the board'). Owed: classify them against the board and their repos.",
+  "older_rows_unclassified": null,
   "rulings": {
     "m100": {
       "status": "done",
       "evidence": "framework §2 (rev 3); readers-bofm ffa5130"
     },
     "m101": {
-      "status": "owed",
-      "tracker": "framework done; engine entry runs through the pair rules (m106 held off, Open-Work l.76; m107 shipped)"
+      "status": "done",
+      "evidence": "readers-bofm 2080418 (SEAM_PAIR_MODAL on by default behind its calibration gate, framework f0ac7f9); Mosiah 18:10 'that ye will serve him and keep his commandments' one line in live v5",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m102": {
       "status": "done",
       "evidence": "readers-bofm 99e2917 (D4 register weight on pairs)"
     },
     "m103": {
-      "status": "owed",
-      "tracker": "ledger A73_RUNS_AS_BAR (the weighed default form)"
+      "status": "done",
+      "evidence": "framework 2866d38 / a7d3931 (frame-marker not counted, FW-RBAR-AICTP line 168); engine excludes the frame from line size (seam_sim.py line 10753, line 13145). The old tracker A73_RUNS_AS_BAR is w66 (1)'s force question on a73, not m103's no-count rule",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m104": {
       "status": "owed",
-      "tracker": "readers-bofm Open-Work l.172 (Alma 11:25 fronted object)"
+      "tracker": "done: framework + engine done (35a8d00); Mosiah 18:3 whole live. Owed: Alma 11:25's fronted object still split from its verb in live v5 ('these six onties, which are of great worth, / I will give unto thee'): readers-bofm Open-Work line 428",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m105": {
       "status": "owed",
-      "tracker": "readers-bofm Open-Work l.182, l.186, l.196, l.254 (inverted order, S-c disjunct gap, inherited cuts)"
+      "tracker": "done: engine + framework done; Open-Work line 442 (1 Ne 21:25) and line 452 (Alma 30:53) now whole live. Owed: inherited m105 subject|verb cuts the engine never removes: readers-bofm Open-Work line 537 (Mosiah 10:9, Alma 11:1 still cut live in v5)",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m106": {
-      "status": "owed",
-      "tracker": "readers-bofm Open-Work l.76 (passed the audit gate, held off)"
+      "status": "done",
+      "evidence": "shipped as m108's V2 shape (readers-bofm d868fbc, increment 6: SEAM_PAIR_N=6, SEAM_PAIR_VARIANT=V2; both now retired to constants, seam_sim.py:3524 PAIR_N = 6). Anchor Mosiah 18:25 is now governed by Stan's later hand edit (final-pins 'mosiah 18:25', 6-stan-edits round 1, 2026-12-10), which supersedes it",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m107": {
       "status": "done",
@@ -52,8 +57,9 @@
       "evidence": "held-out trial run: readers-bofm 2-evidence/m111-lever2-held-out-trial-2026-12-03.md"
     },
     "m112": {
-      "status": "owed",
-      "tracker": "ledger LEVER2_C5_NOT_BUILT (found dropped 2026-12-04: no C5 question type in lever2_trial.py; purpose_eval.py measures Stanza's call, not C5)"
+      "status": "done",
+      "evidence": "C5 built and run on the Book of Mormon 2026-12-12 (m168; 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md line 9: 1,374 asked); ledger LEVER2_C5_NOT_BUILT closed 2026-12-14; readers-bofm d3b3018. Nothing applied to the parse; SEAM_W57D still waits on w77",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m113": {
       "status": "done",
@@ -65,11 +71,13 @@
     },
     "m115": {
       "status": "owed",
-      "tracker": "ledger LEVER2_C2_NOT_APPLIED; readers-bofm Open-Work (f1f861d)"
+      "tracker": "done: format fix, re-test, C2 BoFM run and v0-cache entry done (e2f686c). Owed: C2 remainder: the 11 C2-held verses, the five C2 fixes the load-time repairs undo, the conllu export (readers-bofm Open-Work line 270), FOLD_EXPOSED_ENGINE_MISREADS (a)-(e); ledger LEVER2_C2_NOT_APPLIED state 'live, remainder open'",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m116": {
       "status": "owed",
-      "tracker": "ledger W72_FORCED_SPLIT_NOT_BUILT (found dropped 2026-12-04: no boundary-strength build, commit or Open-Work entry)"
+      "tracker": "not carried out: never built: ledger W72_FORCED_SPLIT_NOT_BUILT (now via W103_COMPLETE_ATU_SPLIT, owed); readers-bofm Open-Work line 345 'ruled, never built'. Ether 1:43's '/ upon' is live but from Stan's m92 pin (PIN_SWEEP_20261207 (b)), not the rule",
+      "classified": "2026-12-15 sweep (none)"
     },
     "m117": {
       "status": "done",
@@ -89,11 +97,13 @@
     },
     "m121": {
       "status": "owed",
-      "tracker": "Mosiah 26:17 DONE: pinned split before 'because' (readers-bofm 2da63f9, M119_SITE_HELD dropped), live MATCH sw v427, atu-method 2026-12-06. Still owed: Mosiah 2:26 split before 'for' when its UD-fold hold lifts (HOLD_LIFT_QUEUE). The silent band's 13-word size step joins 26:17; m121 governs the published read-aloud band only (as m122's scope note), so that is no defect. CORRECTED 2026-12-06 (was 'done', readers-bofm 20adc96): the engine code landed, but Mosiah 26:17 never split live. v5 has joined it since 387b213; readers-bofm fed9cef added M119_SITE_HELD = {'mosiah 26:17'} as 'Stan's a19 line (m92)', against m121's 'no per-verse exception'; live-checked joined on sw v426. Mosiah 2:26 is also joined live (UD-fold held). Owed: drop the hold, publish 26:17 split before 'because' (pin track, m147 (2)), and 2:26 split before 'for' when its UD-fold hold lifts; atu-method live-checks."
+      "tracker": "done: Mosiah 26:17 done (2da63f9). Owed: Mosiah 2:26 still joined before 'for' in live v5 (UD-fold held; HOLD_LIFT_QUEUE, readers-bofm Open-Work line 595)",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m122": {
-      "status": "owed",
-      "tracker": "readers-bofm Open-Work l.179 (W57D_PURPOSE_CEIL default 17; inert while W57D is blocked)"
+      "status": "done",
+      "evidence": "readers-bofm 20adc96 (W57D_PURPOSE_CEIL default 17; seam_sim.py:9328); Mosiah 18:12 and 18:26 split before 'that' in live v5; SEAM_M122_WHOLE shipped fd46d2a",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m123": {
       "status": "done",
@@ -104,8 +114,9 @@
       "evidence": "readers-bofm 20adc96 (a36 retired)"
     },
     "m125": {
-      "status": "owed",
-      "tracker": "ledger PAIR_SCORE_1NE_1_8"
+      "status": "done",
+      "evidence": "readers-bofm 15ba9dd (1 Ne 1:8 released from the UD-fold hold): live v5 breaks before 'surrounded', 'singing and praising' joined",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m126": {
       "status": "none",
@@ -116,12 +127,14 @@
       "evidence": "SEAM_HEAVY_PAIR shipped, increment 4 a5da2fe"
     },
     "m128": {
-      "status": "owed",
-      "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
+      "status": "done",
+      "evidence": "C6 trial ran: C6a passed and ran on the Book of Mormon (m168-m173), C6b failed; ledger LEVER2_C6_C7_TRIAL_NOT_STARTED closed as stale (atu-method 9b7d640, 2026-12-15)",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m129": {
-      "status": "owed",
-      "tracker": "ledger LEVER2_C6_C7_TRIAL_NOT_STARTED; readers-bofm Open-Work (f1f861d)"
+      "status": "done",
+      "evidence": "C7 built (readers-bofm c56-bom bffc63e) and run 2026-12-11; failed m115's gate on NT 16 : 22; dropped by m202 (a) (atu-method 639c4d8)",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m130": {
       "status": "done",
@@ -132,50 +145,59 @@
       "evidence": "readers-bofm venv: pronouncing installed 2026-12-04 (reported with dictionary checks); used by the w102 reach"
     },
     "m135": {
-      "status": "owed",
-      "tracker": "ledger LEVER2_C2_NOT_APPLIED (C2 apply) and SHIFTED_OBJECT_READ_AS_APPOS (a61 fold); framework l.164-165 amended"
+      "status": "done",
+      "evidence": "readers-bofm e2f686c (C2 + a61 fold into v0-cache, 31 verses read by atu-method, both lenses; the 11 held verses excluded by the ruling itself); framework",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m132": {
-      "status": "owed",
-      "tracker": "engine done (readers-bofm 361837c: shipped rules build Skousen's two lines at 1 Ne 4:17 on both parses); the verse ships when the Stage B held-verse gate (workflow 2026-12-05) clears it - a ruled Stan line governs if a lens objects (m92)"
+      "status": "done",
+      "evidence": "readers-bofm 5ee61ab (1 Ne 4:17 takes Skousen's two lines, no pin; traced in 361837c); live v5 matches",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m134": {
       "status": "owed",
-      "tracker": "ruled at atu-nlp-wiki as w135 (a)+(c) (cb837f4, Stan 2026-12-06) and carried into FW-KEEP-R7 / FW-SIZE-OUTER; build owed by readers-bofm: ledger PURPOSE_INFINITIVAL_VS_FINITE"
+      "tracker": "done: wiki ruled, counts re-run, w135 (c) switch on. Owed: w135 (a)'s heavier infinitival purpose weight held (ledger PURPOSE_INFINITIVAL_VS_FINITE: 'the placeholder ratio cannot ship; size from the gold pilot'); Omni 1:2 (FW-SIZE-OUTER must-find) still joined live",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m137": {
-      "status": "owed",
-      "tracker": "built: 5-machinery/hooks/canon_claim_check.py, registered in .claude/settings.json (Stop; PostToolUse SendMessage), warning mode from 2026-12-06; owed: the blocking decision on or after 2026-12-13 from its fire log, recorded in Decision-Log m137"
+      "status": "done",
+      "evidence": "atu-method ad0980a (canon_claim_check.py built, registered .claude/settings.json line 122/line 137); lessons rule at 4-process/lessons.md line 11; blocking decided as m199 (33700a2, 2026-12-14)",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m131": {
-      "status": "owed",
-      "tracker": "ruled via atu-nlp-wiki w141 (a) (Stan 2026-12-05, verified wiki transcript 05:38:36Z; row audited), carried into FW-WT-PAIR; engine owed: readers-bofm ledger W141_PURPOSE_PAIR_JOIN"
+      "status": "done",
+      "evidence": "wiki ruled w141 (a), carried into FW-WT-PAIR (atu-method d1e0d9d); SEAM_W141 shipped with SEAM_M107_SPLIT (readers-bofm 014152d, 2026-12-06); 1 Ne 4:36 'lest they should pursue us and destroy us.' one line in v5 since 014152d. Ledger W141_PURPOSE_PAIR_JOIN still reads owed (stale)",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m133": {
       "status": "owed",
-      "tracker": "readers-bofm: pin 1 Ne 4:15 to Stan's lines (asked 2026-12-05); the S-h calibration that should produce the break stays owed, 1 Ne 4:15 its must-find (Decision-Log m133)"
+      "tracker": "done: pin done and live. Owed: the S-h calibration that should produce the break stays owed, 1 Ne 4:15 its must-find (final-pins '1nephi 4:15' ruling text: 'the pin stands until the weights produce it')",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m138": {
-      "status": "owed",
-      "tracker": "class ruled at atu-nlp-wiki as w142 (b) (cb837f4, Stan 2026-12-06) and carried into FW-BAR-COMP; build owed by readers-bofm: ledger W142_WITH_OBJECT_BAR (1 Ne 6:6 its must-find; the pin asked 2026-12-05 stands until the class ships)"
+      "status": "done",
+      "evidence": "pin live (readers-bofm 5ee61ab, 1 Ne 6:6 one line); w142 (b) carried into FW-BAR-COMP (atu-method fbf7f65); SEAM_W142 on (readers-bofm 8a38062). The pin is not yet released though the class switch is on (pin-sweep item)",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m140": {
       "status": "owed",
-      "tracker": "FW-SIZE-OUTER amended (atu-method); readers-bofm packets the review-tier class (barred published break, no open seam past the bound: engine long line proposed) for the two-lens gate; ships verse by verse on ACCEPT from both lenses"
+      "tracker": "done: FW-SIZE-OUTER amended (framework, ,  cite m140); first releases shipped. Owed: the review-tier class (~200 grammar-barred + 565 outer-bound-barred at ruling) ships verse by verse; releases so far d7de8da (7), be2f10a (16), 55b66e4, bf149fe; remainder not counted here; ledger OUTER_ATU_CONTENT_RELEASE owed",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m141": {
       "status": "owed",
-      "tracker": "readers-bofm: private ET parse of the structural verses (design note first), asterisk display on bomreader.com, per-verse adoption packets; atu-method gates each, Stan approves each wording change; 2026-12-06 readers-bofm design note (2-evidence/et-parse-design-2026-12-06.md) audited by atu-method: passed with amendments A1 candidate scan, A2 leak guard (junction + check-ignore + health check), A3 uncorrected flag, A4 register-cue flag; Q1-Q7 answered; folder not written until atu-nlp-wiki amends its earliest-text README placement line",
-      "build_rulings_2026_12_06": "readers-bofm et-parse 7ed21fe (inert; C1-C10 pass). atu-method ruled: N1 fold delta as a third overlay RATIFIED on condition that it is extracted by form-equal character position, never (sentence, id), with a refusal calibration; (e) batch apply + cycle revert in fixed overlay order RATIFIED; N2 'barred' = barred by the canon at its force (the speech-frame [grammar] tag is w121 (b)'s weight, not a bar; FW-RBAR-FLOOR's one/two-word clause side is a bar), re-scan owed; N3 an opener exposed by a delete is capitalized (Q3's principle); N4 the health check meets A2; N5 the restoration file is right, the wiki's rows are missing Ether 1:43 (sent to atu-nlp-wiki). Merge cleared once the N1 condition and the N2 recount are in.",
-      "build_status_2026_12_06": "ET parse c0c8555 built on 646 structural rows (571 verses), all atu-method conditions applied (N1 same-form/offset with refusal plant, 0 mismatches; (e) fixed order, 571/571 stable; N2 weighed breaks leave the count; N3 in C8); merge into main after the current release; 20 adoption candidates go to atu-method's two-lens gate, then Stan verse by verse; the display design (asterisk) is still owed to atu-method before any publish."
+      "tracker": "done: design note audited, private parse built on a branch. Owed: ET parse (readers-bofm 7ed21fe, c0c8555) is on branch et-parse, not merged to main; no adoption shipped; the ET asterisk display design still owed (the gold asterisk 26c596c is m197's, not this)",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m139": {
-      "status": "owed",
-      "tracker": "readers-bofm pins Ether 2:8 in final-pins.json (Stan's two lines + the published rest), publishes; atu-method live-checks"
+      "status": "done",
+      "evidence": "pinned readers-bofm a31a5e0; released as engine-reproduced in the m152 pin sweep c759064. Later moved by Stan-agreed w218 (b736e4d, 2026-12-10): live v5 breaks before 'the true and only God,'",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m142": {
-      "status": "owed",
-      "tracker": "readers-bofm pins Jacob 5:3 (Stan's three lines) and publishes; atu-method live-checks; atu-nlp-wiki rules the interrupting-address class"
+      "status": "done",
+      "evidence": "readers-bofm e49b207 pinned Jacob 5:3 (Stan's three lines); live v5 matches; class question sent to atu-nlp-wiki (w169)",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m143": {
       "status": "done",
@@ -199,7 +221,8 @@
     },
     "m147": {
       "status": "owed",
-      "tracker": "readers-bofm runs the train from 4-process/bofm-release-train.md: splits the in-flight batch into single releases, retires the 68 shipped flags, measures per-book rebuilds; atu-method writes Lane B specs; review 2026-12-13"
+      "tracker": "done: train running: in_flight empty, 145 switches retired. Owed: the 2026-12-13 week review (second machine) has no record (atu-method log grep 'second machine': only ebbb9de, 3c7259a); measurement-lane.md names SEAM_W172 and SEAM_W176_TWO_FRAMES shipped with flags unretired",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m148": {
       "status": "done",
@@ -208,7 +231,8 @@
     },
     "m149": {
       "status": "owed",
-      "tracker": "readers-bofm builds the v6-stan sync after its §7.3 audit; atu-method verifies the first sync's pins and reports the edit rate; review 2026-12-13. §7.3 audit 2026-12-06 (readers-bofm, private review m149-audit-2026-12-06.md): REDESIGN on edit representation, comparison and storage. Implementation rulings (atu-method 2026-12-06; the path and format were atu-method's proposal wording, not Stan's - his words were 'a v6 folder with verses i could be changing'): (1) placement: readers-bofm/6-stan-edits/<v5 stem>.md, gitignored, so it opens in the vault with no config change; (2) storage: m149 edits live in their own tracked layer (v4-editorial/stan-v6-edits.json, break operations plus pre-edit lines) that publish applies after final-pins.json; final-pins.json is never rewritten by the sync; (3) the word guard becomes an exact whitespace-token comparison (one stated '--' exception) in apply_pins, the drift holds and the publish parity check, shipped first as its own change with all existing pins passing and v5 byte-identical. Re-audit (v2) before any code. Design v3 read by atu-method 2026-12-06: sound, with two corrections. (4) A (c) conflict SHIPS, it is not held: release train section 2 ('the conflict goes to atu-method's record and the class goes to atu-nlp-wiki. The pin ships anyway') and m149 ('goes back to Stan to confirm or reverse'). This includes an edit over an earlier Stan pin: his newer line ships and the report names the earlier ruling it supersedes; reversing is one edit back. (5) The section 2 walkthrough transfers to atu-method for m149 edits: atu-method walks each (c) and untagged edit from the packet; (a) engine-agrees needs none; (b) is checked at its class gate. The tracked edit log plus folder snapshots stand in for the JSONL check. Minor: refresh must not clobber an edit Stan saves during the rewrite (re-read the file just before the rename; retry if it changed)."
+      "tracker": "done: folder + init + refresh built. Owed: the sync itself (v6 change -> pin, word-change refusal, conflict sort) is not built: sync_v6.py docstring 'the sync and its stored operations are not built'; Stan's edits were published as pins by hand (cf7edda, a41303f); edit-rate report not found",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m150": {
       "status": "done",
@@ -221,8 +245,9 @@
       "evidence": "readers-bofm fb1c458 (sw v478): v5 diff exactly the 42 closing Amens joined, 0 other changes (13 held verses joined by publish after holds); live MATCH on 12 checked incl. Jacob 6:13, Moroni 5:2, Alma 7:27 (atu-method 2026-12-07). Retirement keeps the publish attach (publish_edition reads retired)."
     },
     "m152": {
-      "status": "owed",
-      "tracker": "readers-bofm: W135_BELOW_BOUND + A21_NEG_SCOPE build (ledger classes, Mosiah 2:9 must-find) and the pin sweep (each pin released or named with its exit); atu-method gates; release-train §2 amended"
+      "status": "done",
+      "evidence": "W135_BELOW_BOUND + A21_NEG_SCOPE shipped (readers-bofm b578936); pin sweep (c759064, 8 released; bb9d0f5 stale exits corrected); Mosiah 2:9 pinned with exit SB_PRED_PAIR_IN_RELATIVE (final-pins 'mosiah 2:9'); release-train §2 amended (4-process/bofm-release-train.md line 13)",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m153": {
       "status": "done",
@@ -231,23 +256,28 @@
     },
     "m187": {
       "status": "owed",
-      "tracker": "design v2 passed atu-method's 7.3 gate 2026-12-13 (readers-bofm 4229f01, after both lenses NOT APPROVED v1 acc201f); kind list pinned at atu-nlp-wiki c6b1fe4. TC1 tagging done (readers-bofm b3aaf72, comment-only: AST identical in all 5 files, checked by atu-method 2026-12-13); tc_current's universe is the kind list's T rows at the pinned hash, not framework tags (FW-W98-JOIN, FW-W176, FW-W215, FW-W293 are kind-list IDs with no framework tag). Owed, in order: site inventory + tagging for TC2-TC7, mechanism code (built-code gate), each claim's alternate branches through both lenses; TC5 (a)/(b) wait on w310/w305; switch list confirmed: Stan ruled w309 (a) (atu-nlp-wiki b312d07; typed 'w309 - a', verified in the wiki session JSONL)"
+      "tracker": "done: design v2 + TC1 done. Owed: TC2-TC7 site inventory + tagging, mechanism code, alternate branches through both lenses (order as in the current row)",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m188": {
-      "status": "owed",
-      "tracker": "Ruled (a) 2026-12-13: A1 split. Owed, readers-bofm: the describing part's reach alone (S-c + M88, +1 gate on M88 seams, (c2)) against the edition flags, then its normal reach report and ship gate. The defining/open S-r retype is held until w305 returns (after about 3 more gold chapters)."
+      "status": "done",
+      "evidence": "describing part shipped: readers-bofm 15da9d2 (SEAM_A1_DESC in edition flags). The defining/open retype is held by the ruling itself until w305 (wiki); its re-entry belongs to w305's row",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m189": {
-      "status": "owed",
-      "tracker": "Ruled (a) 2026-12-13. Done: 3-implementation/measurement-lane.md; 5-machinery/scripts/bofm_measure_export.py (calibrated; real export of readers-bofm acd84ff linked 9 inputs, engine imports from it, verify passed). Owed: the first full engine run from an export; then the moved items in measurement-lane.md (m88 per-item reach once readers-bofm commits its switches default-off; FW-GAUGE packs; TF 1.1 leak and reader gates; m186 detector; lever-2 C5/C6/C7 trials; 'such as:' diagnosis); atu-method CLAUDE.md sentence after Stan checks it."
+      "status": "done",
+      "evidence": "lane built: 3-implementation/measurement-lane.md, bofm_measure_export.py (3c3bcad); first full engine runs from an export (241c830; measurement-lane.md 'Checked so far'; m190 round 1 9efba1a); CLAUDE.md sentence replaced by skill bofm-measurement-lane (c982507). Moved items carry their own rulings (m186, m172/m176, m171)",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m190": {
       "status": "owed",
-      "tracker": "atu-method: reach and grounding for the 17 off switches and the 4 unretired flags, from the export of readers-bofm 241c830, as one ranked ship list (3-implementation/measurement-lane.md, The ship list); readers-bofm: work down the list; done when the published edition's breaks change"
+      "tracker": "done: 10 of 17 shipped; published breaks have changed. Owed: 7 of the 17 ruled-off switches still off (SEAM_W121, SEAM_W108, SEAM_W108B, SEAM_W130, SEAM_W144, SEAM_FRAME_ON_LINE, SEAM_FROM_OBJ; edition-flags.json 'flags'); 4-process ship list in 3-implementation/measurement-lane.md",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m154": {
       "status": "owed",
-      "tracker": "readers-bofm: full proofread of the 1830 base, after the flagged-place reads finish; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+      "tracker": "not carried out: full 1830 proofread not started; waits on the flagged-place reads; no readers-bofm commit or Open-Work line names m154 (grep receipts: 0 readers-bofm commits)",
+      "classified": "2026-12-15 sweep (none)"
     },
     "m155": {
       "status": "none",
@@ -267,19 +297,23 @@
     },
     "m159": {
       "status": "owed",
-      "tracker": "framework text done (cites m159); readers-bofm: pins sorted by kind (audit A1) not found by commit grep; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+      "tracker": "done: framework text done. Owed: readers-bofm: pins sorted by kind (audit A1) not done: final-pins.json has no kind field (keys counted: ruling 408, lines 408, stan_lines 237)",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m160": {
       "status": "owed",
-      "tracker": "waits on the stripped-text parse (1830 plan step 3) at readers-bofm; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+      "tracker": "done: framework text done. Owed: waits on the stripped-text parse (1830 plan step 3) at readers-bofm; no readers-bofm commit names m160",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m161": {
       "status": "owed",
-      "tracker": "readers-bofm: the 45 tracked 2020-wording v4/v5 files leave the tree in the 1830 swap commit; classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+      "tracker": "not carried out: the 1830 swap has not happened: v5-published files are still *-2020-sb-v5.txt; no readers-bofm commit names m161",
+      "classified": "2026-12-15 sweep (none)"
     },
     "m162": {
       "status": "owed",
-      "tracker": "atu-nlp-wiki: two-lens gate on w206 (w205 and w208 were withdrawn under m163: w285 (c), w284 (c)); wiki to report the record"
+      "tracker": "done: gate run on w206; w205/w208 moot. Owed: w206: three audits run 2026-12-11, the third 'not passed'; 'A short fix-only audit is owed under w58. Unaudited.' (atu-nlp-wiki wiki-decision-log.md line 203, f1c6140). w205 / w208 withdrawn under m163",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m163": {
       "status": "done",
@@ -315,11 +349,13 @@
     },
     "m171": {
       "status": "owed",
-      "tracker": "complement-wh class done through m173; the next class, relative-that (slice: 27 of 28 to the readers), owes its counts-only brief to the wiki and Stan; under m189 atu-method writes it from 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md"
+      "tracker": "done: complement-wh class done through m173. Owed: relative-that class brief owed (measurement-lane.md 'Open: ... the relative-that class brief (m171's second class)')",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m172": {
-      "status": "owed",
-      "tracker": "TF 1.1: design audited (2-evidence/tf-1-1-engine-edit-gate-2026-12-13.md); first-build gate step 1 and the double-baseline passed; provenance v2, reader and leak gates owed (leak and reader gates moved to atu-method by m189)"
+      "status": "done",
+      "evidence": "TF 1.1 landed: readers-bofm 9096ce4 (base 1.1) and ed9fba6 (split builder, labels in the gold module); steps (1)-(6) closed and accepted by atu-method 2026-12-15 (readers-bofm Open-Work line 690-699; atu-method 1c2421b)",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m173": {
       "status": "done",
@@ -339,7 +375,8 @@
     },
     "m177": {
       "status": "owed",
-      "tracker": "w172 (1)(b) class rule: counts under the outer bound, then both audit lenses; SEAM_W172 still a flag (TC2); classified 2026-12-13 by atu-method; not in readers-bofm Open-Work by ID (searched, calibrated on 'M88')"
+      "tracker": "done: class rule built and shipped. Owed: w172 shipped (readers-bofm 82f2a78, both lenses) but the ruling's own example Alma 27:4 'stay[s] at [its] published lines' (82f2a78 message; live v5 splits 'for they were treated / as though they were angels')",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m178": {
       "status": "none",
@@ -351,15 +388,18 @@
     },
     "m180": {
       "status": "owed",
-      "tracker": "scrub done: readers-bofm 1656310 on origin/main; the history-exposure report (counts only) not confirmed"
+      "tracker": "done: scrub done. Owed: history-exposure report (counts only) not found: no readers-bofm commit or Open-Work line names it (grep 'exposure': 0)",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m181": {
-      "status": "owed",
-      "tracker": "TF 1.1 gated numbers as exact identities: enforced when the TF 1.1 ledger is built"
+      "status": "done",
+      "evidence": "TF 1.1 ledger gate closed with the engine-moved bucket read from the step-provenance record; known under-label held as an exact count the build refuses to let move (readers-bofm Open-Work line 692, line 697; ed9fba6)",
+      "classified": "2026-12-15 sweep (done)"
     },
     "m182": {
       "status": "owed",
-      "tracker": "scrub done: readers-bofm 116a0d5 on origin/main; evidence-document list and 1830 check for Stan not confirmed"
+      "tracker": "done: reason-text scrub done. Owed: evidence-document break-position list for Stan not found; restorations file 1830 re-cite not done (git log on data/text-files/v0-skousen-restorations.json: last change dcf5630, 2026-11-30; file contents not opened)",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m183": {
       "status": "none",
@@ -367,15 +407,18 @@
     },
     "m184": {
       "status": "owed",
-      "tracker": "Moroni 10:32 stays held (done); readers-bofm owes the class probe and count, atu-method the finding to Stan"
+      "tracker": "done: hold kept. Owed: class probe and count (FW-OPENING-END / w264 reach) not found; atu-method finding to Stan owed",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m185": {
       "status": "owed",
-      "tracker": "m185 (3) switch retirement done (readers-bofm dfa39e8); m185 (1) anchors gain an fw field; m185 (2) bar pass in 2-evidence/m185-bar-pass-2026-12-13.md (A1 split per m188)"
+      "tracker": "done: (1) registry, (2) bar pass, (3) retirement done. Owed: (1) anchor registry entries carry no fw field (5-machinery/anchors/anchor-registry.json: 8 entries, keys id/rulings/status/what/check/params/expect)",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m186": {
       "status": "owed",
-      "tracker": "hotspot detector phases 1 and 2: moved to atu-method by m189 (built and run read-only, 3-implementation/measurement-lane.md); signal list to the wiki first"
+      "tracker": "done: signal list to the wiki done. Owed: phases 1 and 2 not built: only the trial prototype 5-machinery/scripts/hotspot_probe.py (798b5eb) and bofm_hotspots.py; precision on Stan's read not reported",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m191": {
       "status": "none",
@@ -391,11 +434,13 @@
     },
     "m194": {
       "status": "owed",
-      "tracker": "readers-bofm Open-Work, publication (b) entry: sync_v6's sync refuses a v6 change to a gold verse (carried in sync_v6 docstring, d53a023); done when the sync is built"
+      "tracker": "not carried out: sync_v6's refusal is not built (the sync itself is not built); the rule is carried only as contract text in the sync_v6.py docstring (d53a023) and readers-bofm Open-Work line 183",
+      "classified": "2026-12-15 sweep (none)"
     },
     "m195": {
       "status": "owed",
-      "tracker": "private tier done (atu-method 82185d5, gold_commentary.py); public tier owed, readers-bofm Open-Work (m195 later public tier), with m196 open on Stan's reasons"
+      "tracker": "done: private tier done. Owed: public tier owed (readers-bofm Open-Work line 190); m196 since ruled (b) (atu-method 639c4d8): public tier paraphrases Stan's reasons",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m197": {
       "status": "done",
@@ -403,7 +448,8 @@
     },
     "m198": {
       "status": "owed",
-      "tracker": "readers-bofm Open-Work: step-provenance v5.1 build (C1-C10); atu-method wires the commentary's rule line to the record (gold-study build plan (a1))"
+      "tracker": "done: build plan amended; record partly built. Owed: readers-bofm step-provenance record in progress (f870c4c C1 part 1, 30947c9 protection writers group 2); commentary rule line still 'rule trace pending' (gold-study build plan line 11)",
+      "classified": "2026-12-15 sweep (partial)"
     },
     "m199": {
       "status": "done",
@@ -424,6 +470,501 @@
     "m202": {
       "status": "done",
       "evidence": "lever 2 C7 (PPCEME) dropped under m115; nothing to build; ledger LEVER2_C6_C7_TRIAL_NOT_STARTED closed (9b7d640)"
+    },
+    "m1": {
+      "status": "owed",
+      "tracker": "board Todo 'm1: non-finite predication — §7.3 audit + gold-yardstick measurement'. Possibly stale: framework carries 'Shared subject + modal (m1)', tagged [ours] and tested in the a59 simulation (line 407); the gold yardstick was retired by w26",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m2": {
+      "status": "done",
+      "evidence": "readers-bofm 7041a6d (violation_diff.py built, calibrated; a7 re-baseline)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m3": {
+      "status": "none",
+      "evidence": "denied; nothing to build",
+      "classified": "2026-12-15 sweep (none)"
+    },
+    "m4": {
+      "status": "done",
+      "evidence": "readers-bofm e667677, 7afd7a4 (2026-08-07/08 reorg into tiers); atu-method tiers 1-method..5-machinery",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m5": {
+      "status": "done",
+      "evidence": "board named @colometry-project (gh project view 1 --owner bibleman-stan)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m6": {
+      "status": "done",
+      "evidence": "board live (200 items read 2026-12-15)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m7": {
+      "status": "done",
+      "evidence": "5-machinery/scripts/decision_log.py; 2-evidence/finding-bofm-reproducibility-2026-11-30.md",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m8": {
+      "status": "done",
+      "evidence": "readers-bofm 6014b49 (Hardy layers removed)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m9": {
+      "status": "done",
+      "evidence": "framework §1 reworded with the m14 amendment (atu-method 2f92981): §1 now says rhetoric/prosody may activate, never license (framework)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m10": {
+      "status": "done",
+      "evidence": "4-process/retraction-log-protocol.md; 5-machinery/scripts/retraction_threshold.py",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m11": {
+      "status": "none",
+      "evidence": "closed: keep and repair; nothing to build",
+      "classified": "2026-12-15 sweep (none)"
+    },
+    "m12": {
+      "status": "done",
+      "evidence": "2-evidence/finding-F-001-marschall-1ne3.md; 4-process/maturation-loops.md; CLAUDE.md Identity 'Loop-closer (m12'",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m13": {
+      "status": "none",
+      "evidence": "moot, closed; no history rewrite",
+      "classified": "2026-12-15 sweep (none)"
+    },
+    "m14": {
+      "status": "done",
+      "evidence": "applied as m35: atu-method 2f92981 'framework §1-§2: the m14 amendment v2 applied'; board 'm14 amendment' items Done",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m15": {
+      "status": "done",
+      "evidence": "readers-bofm 7041a6d (all 15 books regenerated once)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m16": {
+      "status": "done",
+      "evidence": "sitting held as m23-m27, all ruled (rows m23-m27)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m17": {
+      "status": "done",
+      "evidence": "readers-gnt 3d73a245; tanakh 3a5bf2065, gnt 6dd3ea50, lxx c671536, vulgate 372b21e; atu-method f85377f; loop_health check_hooks",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m18": {
+      "status": "done",
+      "evidence": "~/.claude/settings.json line 207 SessionStart loop_health --brief; ~/.claude/hooks/inject_standing_defaults.py (machine-local)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m19": {
+      "status": "owed",
+      "tracker": "board Todo 'm19: plant known over-merges in every over-merge audit'. BoFM gate audits now plant decoys (e.g. atu-method 9625ab7 'both decoys caught'); Stan's approval of a seed set not found",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m20": {
+      "status": "done",
+      "evidence": "loop_health.py check_evidence_pins() (line 222)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m21": {
+      "status": "done",
+      "evidence": ".github/workflows/health.yml + 5-machinery/scripts/health_ci.py + 5-machinery/health-waivers.json",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m22": {
+      "status": "owed",
+      "tracker": "board Todo 'm22: every ruling becomes a replayable test case'. BoFM part started by m185 (1)'s anchor registry (readers-bofm b987628, 8 entries)",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m23": {
+      "status": "done",
+      "evidence": "CLAUDE.md standing default #6 ('a zero is a claim too', line 29)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m24": {
+      "status": "none",
+      "evidence": "retired, not promoted",
+      "classified": "2026-12-15 sweep (none)"
+    },
+    "m25": {
+      "status": "done",
+      "evidence": "health_ci.py fails an unregistered or uncalibrated checker (line 18-19)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m26": {
+      "status": "done",
+      "evidence": "~/.claude/hooks/_check_bash_discipline_biblical.py line 526-528: 1900-2099 treated as a year (decision m26)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m27": {
+      "status": "done",
+      "evidence": "memories/feedback_three_anti_default_factors.md Factor A; memories/feedback_rule_proposal_gates.md line 16 'License or activate?'; framework",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m28": {
+      "status": "done",
+      "evidence": "readers-bofm 39a8670, d0d452b",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m29": {
+      "status": "done",
+      "evidence": "5-machinery/scripts/board_sync_2026_11_30.py; board populated",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m30": {
+      "status": "done",
+      "evidence": "5-machinery/scripts/move_records_m30.py; 4-process/records/",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m31": {
+      "status": "done",
+      "evidence": "step 1 0a72bc6; commit 1 df42567 + 4923b20; commit 2 = the m14 amendment 2f92981; board m31 items Done",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m32": {
+      "status": "none",
+      "evidence": "overtaken: grammars on disk",
+      "classified": "2026-12-15 sweep (none)"
+    },
+    "m33": {
+      "status": "done",
+      "evidence": "framework (quote status counts only by a deictic shift); BoFM extension readers-bofm 2b56a2d",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m34": {
+      "status": "owed",
+      "tracker": "board Todo 'm34 (b): rename deployed folders by role across all repos'. BoFM done (v1-clauses, v4-editorial, v5-published); LXX / Vulgate still v1.5 (deployment-status.md line 16-17)",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m35": {
+      "status": "done",
+      "evidence": "atu-method 2f92981 (framework §1-§2 amendment applied), 4178705 (round 2 reconciliation)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m36": {
+      "status": "owed",
+      "tracker": "board Todo 'Collect m36 / m37 (g) evidence: reason/complement clauses under a question or negation (GNT, Tanakh)'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m37": {
+      "status": "owed",
+      "tracker": "framework applied (21 cites); board Todo 'Implement m37 (a)-(f) in the reader engines; measure on gold before shipping'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m38": {
+      "status": "owed",
+      "tracker": "framework carries it (3 cites); the GNT implementation is not on the board by name and no readers-gnt commit names it (readers-gnt log since 2026-11-30: 6 commits, none on gapped frames)",
+      "classified": "2026-12-15 sweep (other-corpus)"
+    },
+    "m39": {
+      "status": "done",
+      "evidence": "framework (new event in narrative sequence -> v3/v4)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m40": {
+      "status": "done",
+      "evidence": "framework §2.1 (19 cites; applied as the m37 (b) sentence); re-audits under m46 on the board separately",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m41": {
+      "status": "done",
+      "evidence": "framework §2.1 (, : listed for v3/v4 (m41))",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m42": {
+      "status": "owed",
+      "tracker": "BoFM migrated (v1-clauses, v4-editorial, v5-published); other readers ride board Todo 'm34 (b): rename deployed folders by role across all repos'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m43": {
+      "status": "done",
+      "evidence": "memories/feedback_camera_angle_diagnostic_demote.md line 8 annotated 'superseded in part (m43)'",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m44": {
+      "status": "done",
+      "evidence": "CLAUDE.md repaired; skill .claude/skills/atu-settled-routes/SKILL.md holds the moved text",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m45": {
+      "status": "done",
+      "evidence": "entered canon as {FW-CLASS-1} via m80 (framework). Board Todo 'm45: two-lens audit ...' looks stale (m80: 'ruled as m80 after a four-lens §7.3 audit')",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m46": {
+      "status": "done",
+      "evidence": "framework 'the smallest complete part of a thought (w9; m46)'; board 'm46: run its §7.3 audit' Done",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m47": {
+      "status": "done",
+      "evidence": "framework §2 step 3 carries w7 as amended by w37 (5 cites); gold-yardstick step retired by w26. Board Todo 'm46/m47: two-lens audit + BoFM gold measurement' looks stale",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m48": {
+      "status": "owed",
+      "tracker": "mirror done 2026-12-01; daily re-sync on board Todo 'm48: daily re-sync of atu-nlp-wiki/raw -> Dropbox'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m49": {
+      "status": "owed",
+      "tracker": "routed to wiki w20/w21; framework §2 implemented; cross-reader rollout on board Todo 'Implement atu-nlp-wiki w20 ... cross-reader rollout'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m50": {
+      "status": "owed",
+      "tracker": "routed to wiki w20; framework §2 step 3 implemented; per-reader matrix on board Todo 'w20 boundary-decision matrix, per reader'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m51": {
+      "status": "done",
+      "evidence": "CLAUDE.md Identity carries the lanes ('Lanes (m51, Stan)') via m52",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m52": {
+      "status": "done",
+      "evidence": "CLAUDE.md Default-decisions rows 'No decision hides' (line 109) and 'Writing to Stan' (line 110)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m53": {
+      "status": "done",
+      "evidence": "readers-tanakh 19437be5e (baseline), 34ee60e85 (guard + repairs); triage of four validators on board Todo",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m54": {
+      "status": "done",
+      "evidence": "2-evidence/decision-index-2026-12-01/ filed; mining on board Todo",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m55": {
+      "status": "owed",
+      "tracker": "format decision (UD core); the work it unblocks is board Todo 'Binding-engine extraction into atu_method/bindings/' (no bindings/ folder in atu_method/)",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m56": {
+      "status": "none",
+      "evidence": "standing wait: no new reader feature until the criterion rollout lands",
+      "classified": "2026-12-15 sweep (n/a-principle)"
+    },
+    "m57": {
+      "status": "owed",
+      "tracker": "board Todo 'm57: parenthetical clause takes its own line - draft the rule'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m58": {
+      "status": "owed",
+      "tracker": "board Todo 'm58: port-vs-derive experiment'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m59": {
+      "status": "done",
+      "evidence": "readers-lxx/CLAUDE.md line 7 and readers-vulgate/CLAUDE.md line 7 'STATUS: FROZEN as deployed'; deployment-status.md line 16-17",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m60": {
+      "status": "owed",
+      "tracker": "board Todo 'm60: shared template for GNT/LXX/Vulgate reader sites, then Tanakh'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m61": {
+      "status": "done",
+      "evidence": "5-machinery/scripts/rule_index.py -> 2-evidence/rule-index.md; board Done",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m62": {
+      "status": "done",
+      "evidence": "gh repo view bibleman-stan/bibleman-orchestration: isArchived true, PRIVATE",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m63": {
+      "status": "done",
+      "evidence": "CLAUDE.md standing default #7 '(m63)' (line 31)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m64": {
+      "status": "done",
+      "evidence": "CLAUDE.md standing default #2 '(m64)' (line 21)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m65": {
+      "status": "owed",
+      "tracker": "framework step 1 done (4 cites); Hebrew/LXX engines on board Todo 'm65: two-lens audit + measurement before HEB-B1/LXX-B1 split a whole-turn address'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m66": {
+      "status": "none",
+      "evidence": "retired by Stan",
+      "classified": "2026-12-15 sweep (none)"
+    },
+    "m67": {
+      "status": "owed",
+      "tracker": "GNT: board Todo 'm67: show the 17 TR/Byzantine-only verses in the GNT reader'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m68": {
+      "status": "owed",
+      "tracker": "Tanakh: board Todo 'm68: §7.3 audit for adding hoy to Tanakh LIST_FORMULA_PEERS'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m69": {
+      "status": "owed",
+      "tracker": "Tanakh: board Todo 'm69: verify and enter three Tanakh retraction drafts'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m70": {
+      "status": "done",
+      "evidence": "board Done 'm70: five LXX spot checks'; readers-lxx/2-evidence/projection-v1/",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m71": {
+      "status": "owed",
+      "tracker": "gnt-morph: board Todo 'm71: non-colour channel for case and gender'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m72": {
+      "status": "none",
+      "evidence": "standing policy; nothing to build",
+      "classified": "2026-12-15 sweep (n/a-principle)"
+    },
+    "m73": {
+      "status": "done",
+      "evidence": "readers-gnt-morph 695efee (build gate); the JSON drift it found is board Todo",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m74": {
+      "status": "done",
+      "evidence": "gh repo view bibleman-stan/rev-reader: PRIVATE",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m75": {
+      "status": "none",
+      "evidence": "already done; nothing owed",
+      "classified": "2026-12-15 sweep (none)"
+    },
+    "m76": {
+      "status": "done",
+      "evidence": "board Done 'm76/m77: prefix rule IDs — remaining slices'; readers-gnt cd93db13",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m77": {
+      "status": "done",
+      "evidence": "same as m76 (board Done; readers-gnt cd93db13)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m78": {
+      "status": "done",
+      "evidence": "readers-bofm b35c891 (BOFM-R-* labels)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m79": {
+      "status": "owed",
+      "tracker": "board Todo 'm79: revive the rule-equivalence map as families with cross-corpus IDs'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m80": {
+      "status": "done",
+      "evidence": "framework {FW-CLASS-1}  'ruled as m80'; line 154, line 519",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m81": {
+      "status": "done",
+      "evidence": "framework §2 carries m46's revised text (5 m81 cites)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m82": {
+      "status": "owed",
+      "tracker": "framework reworded (2 cites); page re-read on board Todo 'm82: re-read Waltke p.666 and Jouon §170o on the page'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m83": {
+      "status": "done",
+      "evidence": "readers-gnt private/01-method/colometry-canon.md line 1268 'Parallelism activates a break; it never licenses one' (gitignored, local)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m84": {
+      "status": "owed",
+      "tracker": "not admitted; board Todo 'Class 2 (m84): draft member of a rhetorical period'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m85": {
+      "status": "owed",
+      "tracker": "(1)(2) done in readers-lxx e089e63; (3) board Todo 'm85 (3): simulate LXX projection matching words by Greek form'",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m86": {
+      "status": "done",
+      "evidence": "framework §2 / §2.1 rewritten for the seam model (atu-method c80cf37); board 'm86-m88 + w46 (a′)' Done",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m87": {
+      "status": "done",
+      "evidence": "same rewrite (c80cf37)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m88": {
+      "status": "done",
+      "evidence": "same rewrite (c80cf37)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m89": {
+      "status": "owed",
+      "tracker": "list done (Rulings.md, rulings_list.py c717164); tests + checker on board Todo 'm89: test verses per line-deciding ruling + checker in health_ci' (BoFM part started by m185's registry)",
+      "classified": "2026-12-15 sweep (board)"
+    },
+    "m90": {
+      "status": "none",
+      "evidence": "overtaken by wiki w46 (a′) (atu-nlp-wiki fb8f5e8)",
+      "classified": "2026-12-15 sweep (none)"
+    },
+    "m91": {
+      "status": "done",
+      "evidence": "atu-method c80cf37 (framework rewrite, revision 5 after five audit rounds)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m92": {
+      "status": "done",
+      "evidence": "fit run by readers-bofm 4f9448c (Mosiah 18 made finer); the target is cited throughout pins and seam_sim (12 cites)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m93": {
+      "status": "done",
+      "evidence": "framework c80cf37; readers-bofm 4f9448c (seam_sim 7 cites)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m94": {
+      "status": "done",
+      "evidence": "atu-nlp-wiki 3abad57 (w47, w48); framework status note",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m95": {
+      "status": "done",
+      "evidence": "readers-bofm 00cfb4c (a70 rerun on punctuation-stripped text)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m96": {
+      "status": "done",
+      "evidence": "framework c80cf37; readers-bofm 4f9448c; part (1) reversed by m104",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m97": {
+      "status": "done",
+      "evidence": "readers-bofm 132b66f (m97 in the simulation); framework c80cf37",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m98": {
+      "status": "done",
+      "evidence": "readers-bofm 994636d (blanket refusal of a resumption break dropped)",
+      "classified": "2026-12-15 sweep (done)"
+    },
+    "m99": {
+      "status": "done",
+      "evidence": "readers-bofm 62b4f9f (complement / shared-aux bars fixed in the simulation); straddle classification at seam_sim.py line 3032",
+      "classified": "2026-12-15 sweep (done)"
     }
   }
 }
