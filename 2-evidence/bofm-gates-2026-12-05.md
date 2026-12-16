@@ -1251,3 +1251,10 @@ readers-bofm rebuilt the m204 release lists on the shipped engine (d6d4cdd). atu
   - the 2 Ne 9:51 anchor (w268) joined by the engine.
 - **Paused:** the 670 review-list-only rows (mostly lines past the bound) and batch 16's remaining static rows wait until the top classes have builds, so they are lensed once.
 - The wiki answered one canon question raised here: an *and also* member inside a run of three is a list member (FW-LIST-DEFAULT, not w328 (a); unaudited, ledger note on W265).
+
+## 105. SEAM_DIRECT_SPEECH reach, gate (nothing published), 2026-12-16
+
+readers-bofm built a tree-only direct-speech rule (no punctuation test) for m204 classes 12 and 6. On c7cd5c7 it reached 6 published verses. Hel 12:17 was rejected by atu-method directly: the switch moved the quote's closing dash to open the next line ("--behold it is done"), against the closing-dash ruling that holds 1 Ne 21:5. It stays held until the closing-dash build. The other 5 went to two lenses with two planted faults; both lenses caught both.
+- **Passed both:** 2 Ne 16:7, Alma 14:15, Alma 14:19, Alma 19:12. In each, the frame "and said:" / "and asked:" joins its clause and the quote takes its own line (FW-QUOTE's quotative-frame carve-out; m33).
+- **Rejected (atomicity):** Alma 27:7, "if he say unto us, go down unto our brethren, will ye go?". The quote's "our" is the frame speaker's, so no deictic shift shows; a42 reads the in-doubt case as indirect. The frame with its main clause is 14 words (FW-KEEP-JD). The rule is tightened: an imperative or second-person sign does not count when the quote carries a first person pointing to the frame's speaker. Alma 27:7 becomes a must-not.
+- The ship is cleared if the re-run reach is exactly the 4 passed verses at their lensed lines.
