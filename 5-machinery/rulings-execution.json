@@ -408,6 +408,22 @@
     "m199": {
       "status": "done",
       "evidence": "canon_claim_check.py switched to blocking (PreToolUse exit 2 on SendMessage; Stop decision block) and re-registered in .claude/settings.json, 2026-12-14"
+    },
+    "m196": {
+      "status": "none",
+      "evidence": "applies when the public commentary tier is built (gold_commentary.py has no public tier yet); nothing to carry out before then"
+    },
+    "m200": {
+      "status": "done",
+      "evidence": "w337 (3b) estimation run by readers-bofm 2026-12-15: FAIL (3b) on C7 after pair 2, about 202k tokens, nothing stored; fallen back to (c) (atu-method 96b9489)"
+    },
+    "m201": {
+      "status": "done",
+      "evidence": "readers-bofm a97 (ee5b619) disabled the 5-minute gold-publish task; atu-method gold-study-snapshot task disabled (fd17ee0); freezes publish on cue"
+    },
+    "m202": {
+      "status": "done",
+      "evidence": "lever 2 C7 (PPCEME) dropped under m115; nothing to build; ledger LEVER2_C6_C7_TRIAL_NOT_STARTED closed (9b7d640)"
     }
   }
 }
