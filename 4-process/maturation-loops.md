@@ -364,7 +364,7 @@ The mechanical trigger for the next audit is a **move count**, not a calendar: `
 
 ## History
 
-- [2026-12-16] Audit (`atu-audit-tier`), overdue by move count (159 moves in a day), on Stan's question "confirm whether there's any other work YOU should be doing". **No loop status changed.**
+- [2026-12-15] Audit (`atu-audit-tier`), overdue by move count (159 moves in a day), on Stan's question "confirm whether there's any other work YOU should be doing". **No loop status changed.**
   **Mechanical:** 0 broken anchors, 55 broken doc paths, 4 broken wikilinks (the known archival "drift" links), 175 files scanned.
   **The finding: the engine-defect ledger and the rulings-execution file rot silently.** Nothing reconciled an "owed" entry against what readers-bofm had since built. On 2026-12-15 atu-method told Stan that a lever 2 trial was unstarted (it had run and failed on 12-11) and that parse classes were owed (six were already fixed). A receipts-backed reconciliation the same day (four agents) found:
   - of 228 owed ledger classes, 92 done or superseded, plus 11 already closed but never moved;

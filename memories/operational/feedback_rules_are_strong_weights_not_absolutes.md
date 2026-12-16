@@ -7,7 +7,7 @@ metadata:
 
 When writing a ruling into canon, or proposing one, state it as a very strong default or weight with a named exception route, not as an absolute bar, unless Stan has ruled it absolute.
 
-**Why:** Stan said this twice on 2026-12-16.
+**Why:** Stan said this twice on 2026-12-15.
 - a95, in the readers-bofm session: "this seems like a good 'rule of thumb,' but as you are seeing, i am trying not to be too dogmatic abt any given rule, given that there are possibly addtional variables that will only become obvious with more data and also because sometimes it just doesn't work fully".
 - w341, in the wiki session: "i would caveat w341 that, like everything, we should speak in terms of very strong, not absolute; maybe some interjection or sthg might justify an exception".
 

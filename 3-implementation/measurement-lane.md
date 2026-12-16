@@ -44,7 +44,7 @@ Nothing is written to readers-bofm's repo except by readers-bofm. That is the m5
 
 ## Rules every measurement keeps
 
-- **A validator baseline rise from a ruled ship is re-set without asking Stan** (readers-bofm a99, decision log 2c72c25; Stan 2026-12-16: "is a99 really even a question? it seems like a clown question"). Three conditions:
+- **A validator baseline rise from a ruled ship is re-set without asking Stan** (readers-bofm a99, decision log 2c72c25; Stan 2026-12-15: "is a99 really even a question? it seems like a clown question"). Three conditions:
   - readers-bofm's set-diff (violation_diff.py over every validator) puts every new violation inside the ship's reviewed reach;
   - atu-method has read the list and sampled the records against the reviewed layouts;
   - the list is saved privately.
