@@ -1343,6 +1343,12 @@
         "verses": "Mosiah 18:13 (engine only, pinned): 'God, / as a testimony that ye have entered…' with NOUN_APPOS_DOUBT_JOIN on",
         "status": "Owed (readers-bofm, own default-off switch, e.g. SEAM_W130_LOOKAHEAD; reach alone and with NOUN_APPOS_DOUBT_JOIN on; two-lens verse gate). The forced split past the bound applies w130's below-the-bound test to the span being split, not to the line a cut would leave. A cut that w130 would bar on the line it leaves should give way to an equal-rank cut that keeps that line whole (FW-KEEP-SCOPE's w130 bullet, read as the line the phrase ends up on). It does not gate NOUN_APPOS_DOUBT_JOIN.",
         "notes": []
+      },
+      "ENGINE_REL_CUT_DEFINING_HEAD": {
+        "found": "2026-12-16 readers-bofm SEAM_OUTER_RULED_PHRASE re-prototype (DESIGN-A §12 Q7)",
+        "verses": "12 lines in 6 verses, e.g. Alma 11:1 'according to the time / which they labored'",
+        "status": "Owed, separate from switch A. The engine's own relative break leaves a phrase head cut from its defining relative below the bound, against FW-BAR-REL ('separate a noun or pronoun from a relative … that defines it'). The cut is already in the layout without A. Any of these verses that lands in A's published reach is held. Next: readers-bofm traces which step takes the break and reports its reach.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
