@@ -1373,12 +1373,6 @@
           "2026-12-17 readers-bofm build (iii-weigh2, 41e6fc3): the widening reaches 15 published verses (27 oral / 42 silent engine), but the JD fires on any modal advcl. 10 of the 15 are can/could-not RESULT clauses, 2 are \"who art thou, that ...\" interrogatives, 1 is ambiguous (Mosiah 24:15), and only 2 are purpose clauses (Alma 43:40, Ether 4:1). Canon keeps result clauses out (w196 (a): \"Complements and result clauses are outside it, as before\"). Not shippable until a purpose-vs-result discriminator exists; the interrogative and ambiguous sites go to review (FW-UNSURE). 3 Ne 18:38 gains an unexplained frame break; to be traced."
         ]
       },
-      "REVIEW_RELEASED_STALE_UNHELD": {
-        "found": "2026-12-16 readers-bofm, switch A (SEAM_OUTER_RULED_PHRASE) build report",
-        "verses": "Alma 4:14 and Alma 38:3 (released in m204 waves 4 and 5); under switch A both would publish new engine lines without a lens",
-        "status": "Owed, mechanism gap. readers-bofm reports that publish_steps.py logs 'review-released: ... held, back to atu-method' when a lensed verse's engine lines move, but restores the lensed lines only if another hold also names the verse. The log says 'held' when the verse is not held. Fix (readers-bofm, approved by atu-method): a stale review-released row holds its lensed lines. Calibrate it on Alma 4:14 (must hold) and on a verse whose engine lines do not move (must pass through).",
-        "notes": []
-      },
       "GO_WHITHER_CLAUSE_CUT": {
         "found": "2026-12-16 readers-bofm, (iii) rework probe (gates sec. 115)",
         "verses": "Ether 7:25 'go / whithersoever they would'; Hel 6:8 the other come/go first-direction site of four go/whither sites",
@@ -2987,6 +2981,12 @@
         "found": "2026-12-17 (iii) weight + GO_WHITHER verse gate (gates sec. 118), atomicity lens",
         "verses": "Hel 6:8 engine 'and thus they did have free intercourse one with another, / to buy and to sell, and to get gain, according to their desire.' (held at published lines)",
         "status": "Closed 2026-12-17, misfiled: not an engine defect. readers-bofm trace (96dcd54, trace_hel_6_8.out): the cut falls at a SEAM_PURPOSE_TO_JOIN review site (purpose-to-review.txt, row from gates sec. 103: \"not purpose: a renaming (both raters, low)\"). FW-PURPOSE-TO sends a to-infinitive directly after a noun-phrase object to review until its reading is settled. Under the renaming reading the break is one of Stan's chosen types; under the purpose reading w259 joins. Hel 6:8 stays at its published lines under its hold. The GO_WHITHER join there waits until the review row leaves by m152's exit: a lever-2 relabel if it is a noun's infinitive, or a settled reading.",
+        "notes": []
+      },
+      "REVIEW_RELEASED_STALE_UNHELD": {
+        "found": "2026-12-16 readers-bofm, switch A (SEAM_OUTER_RULED_PHRASE) build report",
+        "verses": "Alma 4:14 and Alma 38:3 (released in m204 waves 4 and 5); under switch A both would publish new engine lines without a lens",
+        "status": "Closed 2026-12-17: fixed in readers-bofm 9fda6fc (publish_steps.py). A stale review-released row now puts its verse back at its lensed lines; a pin or an m140 release still outranks it. Calibration is in code: must-hold Alma 4:14 (planted), must-pass Alma 25:5, and pin outranks. The dry publish is byte-identical with and without the fix, and the published edition is unchanged (the commit touches no v5 file). Verified by atu-method with git show --stat.",
         "notes": []
       }
     }
