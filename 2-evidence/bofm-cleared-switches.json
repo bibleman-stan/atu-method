@@ -1502,14 +1502,6 @@
           "2026-12-17 finding: 2 Ne 9:51's w268 break survives only through a held-lines entry reasoned 'regeneration 2026-12' (regen-held.txt), and the engine joins it with SEAM_REL_PAIR off or on. Ruled: re-reason the hold to cite w268, and add a ruled-cases.tsv row so the ruling is enforced at publish rather than by a regeneration hold."
         ]
       },
-      "W285_NOUN_PURPOSE_JOIN": {
-        "found": "2026-12-17 the wiki on w285's scope (atu-nlp-wiki 7c3e509), from readers-bofm's W285_CONTENT_BRANCH measure",
-        "verses": "the 11 acl purpose clauses on be-test-failing heads (private builds/parallel-2026-12-17/w285-content-branch/B-acl-on-noun.tsv)",
-        "status": "Owed. w285's join reaches a purpose clause the parse hangs on a noun (strong on scope); order at a noun: be test, step 4 gap check, can/could/would steps, else purpose. Build default-off with its own reach and lenses. Calibration from the wiki's per-site classes: must-finds (purpose) Alma 58:10, 2 Ne 25:20 x2, 1 Ne 10:22 (Mosiah 8:18 too if not held); must-nots: 3 Ne 28:14 and Mosiah 14:2 (result), Ether 3:22 and Alma 60:8 (FW-UNSURE: words together, so no break added either), and Ether 7:25 (Stan's a101 lines stand, FW-HANDSET). Weighed by length like every w285 join; the graded weight (SEAM_NP_PURPOSE_WEIGHT) already governs the noun-phrase case, so the builder reconciles with it first and reports which one decides each site.",
-        "notes": [
-          "2026-12-17 the wiki (9c24cd2): the join is the class default before length is weighed. Corrected calibration: Alma 58:10 and Ether 7:25 are class must-finds (purpose) AND line must-nots (FW-KEEP-CEIL's weighing keeps their breaks: about 24 and 23 words joined); the switch joins only under the FW-KEEP-CEIL / graded-weight weighing."
-        ]
-      },
       "UDTOOLS_GATE_VACUOUS_IN_WORKTREE": {
         "found": "2026-12-17 readers-bofm, staging a104's lever 2 records",
         "verses": "every lever 2 udtools check run from a worktree; today's de330e8 records (Alma 20:12, 8:10, 58:10) were gated from wt-lv2",
@@ -3109,6 +3101,14 @@
         "status": "Closed 2026-12-17, no switch needed: readers-bofm's measure found only two content-head clauses still inside the jd shape (Hel 6:21, Hel 6:22). a104's readers settle Hel 6:21 as the noun's (its record takes it out of the shape by parse, pending the lowercased rerun) and split on Hel 6:22, which therefore stays as built. The parse plus per-instance readers (m205) carry the class. The mirror (11 acl purpose clauses on heads that fail the be test, outside the jd shape) goes to the wiki as a scope question on w285, report-only.",
         "notes": [
           "2026-12-17 readers-bofm: _w285_shape admits only an advcl that-clause, so since lever 2 both prayer clauses (acl of 'prayer') are outside the jd shape by their parse; the discriminator misclass happens only when calibration calls it directly. Re-scoped (atu-method): the branch's real target is a content-head clause the parse STILL labels advcl (it reaches the discriminator); measure those first. Separately, purpose clauses on be-test-failing heads (Alma 58:10 'strength / that we might retain', acl) are likewise outside the jd shape; whether w285's join should reach them is part of this class's reach report, not assumed."
+        ]
+      },
+      "W285_NOUN_PURPOSE_JOIN": {
+        "found": "2026-12-17 the wiki on w285's scope (atu-nlp-wiki 7c3e509), from readers-bofm's W285_CONTENT_BRANCH measure",
+        "verses": "the 11 acl purpose clauses on be-test-failing heads (private builds/parallel-2026-12-17/w285-content-branch/B-acl-on-noun.tsv)",
+        "status": "Closed 2026-12-17 as already covered: readers-bofm built SEAM_W285_NOUN_PURPOSE (default off, private builds/parallel-2026-12-17/w285-noun-purpose/; 7 calibration checks incl. Alma 58:10 and Ether 7:25 class purpose with lines unchanged) and found the noun-attached purpose class already joined by (iii) plus SEAM_NP_PURPOSE_WEIGHT (since gates sec. 115/118): 140 noun six-modal that-clauses, the noun-appos kind changes at 0 sites, expected reach 0. 7c3e509's premise that these clauses break does not hold in this engine. A switch that moves no line is not shipped; the build is parked. Its open questions (88 heads undecided by the be test without a lexicon - intent, wisdom, covenant, way, oath, law, prayer, manner, order, authority...; Mosiah 14:2's negative matrix with should) change no line today, so they are not adjudicated; they reopen only if a later change makes a line depend on the class. Builder readings accepted for the record: an advcl after the verb fills the gap (Ether 7:25); a noun carried by a preposition makes 'in which' possible, so FW-UNSURE (Alma 60:8).",
+        "notes": [
+          "2026-12-17 the wiki (9c24cd2): the join is the class default before length is weighed. Corrected calibration: Alma 58:10 and Ether 7:25 are class must-finds (purpose) AND line must-nots (FW-KEEP-CEIL's weighing keeps their breaks: about 24 and 23 words joined); the switch joins only under the FW-KEEP-CEIL / graded-weight weighing."
         ]
       }
     }
