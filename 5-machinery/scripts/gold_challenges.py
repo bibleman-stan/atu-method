@@ -34,7 +34,7 @@ import hashlib, json, re, subprocess, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gold_snapshot import scored, local_config, retest_pending  # noqa: E402
+from gold_snapshot import scored, local_config, retest_pending, unwritten_freeze  # noqa: E402
 
 BOOKS = {"1nephi": "1 Ne", "2nephi": "2 Ne", "3nephi": "3 Ne", "4nephi": "4 Ne", "jacob": "Jacob", "enos": "Enos",
          "jarom": "Jarom", "omni": "Omni", "mosiah": "Mosiah", "alma": "Alma", "helaman": "Hel", "mormon": "Morm",
@@ -326,6 +326,8 @@ def main():
     for ch, sec in sorted((S.get("sections") or {}).items()):
         if split.get(ch) == "test" and not scored(gold, ch):
             continue                                                    # w304: sealed until its one score
+        if unwritten_freeze(gold, ch, sec):
+            continue                                                    # the page's frozen-file write failed: named, skipped
         fp = gold / "frozen" / sec["file"]
         raw = fp.read_bytes()
         if not sec.get("sha256") or hashlib.sha256(raw).hexdigest() != sec["sha256"]:

@@ -119,6 +119,19 @@ def scored(gold, ch):
     return any(_complete_score(p, ch, v1) for p in (d / ch).glob("*.json"))
 
 
+def unwritten_freeze(gold, ch, sec, say=print):
+    """True when the page recorded a freeze but did not finish writing its frozen file: the section has no 'file' (the
+    page keeps 'fileErr' and 'pendingBody' until it retries), or the file is missing or empty. Omni 1, 2026-12-17: a
+    browser write error left frozen/omni1-v1.json at 0 bytes. The builders name the chapter and skip it; the page is the
+    file's only writer, so nothing here repairs it."""
+    f = (Path(gold) / "frozen" / sec["file"]) if sec.get("file") else None
+    if f is not None and f.exists() and f.stat().st_size > 0 and not sec.get("fileErr"):
+        return False
+    say(f"SKIPPED {ch}: the page did not finish writing its frozen file "
+        f"({(sec.get('fileErr') or 'file missing or empty')[:90]}); re-save the chapter on the page")
+    return True
+
+
 def split_state(S, gold):
     """Return (open_state, sealed_state, sealed_chapters)."""
     sealed_ch = {ch for ch, sp in (S.get("split") or {}).items() if sp == "test" and not scored(gold, ch)}
@@ -201,7 +214,16 @@ def calibrate():
         g = Path(td) / "backend" / "scores" / "Test 1" / "2893c10abc-holds-on.json"
         f.rename(g)                                                 # the file name's commit must be the w304 commit
         ok &= split_state(S, td)[2] == {"Test 1"}
-    print(f"calibration (planted test mark sealed until a score file exists; dev mark open): {'pass' if ok else 'FAIL'}")
+    with tempfile.TemporaryDirectory() as td:                       # unwritten_freeze: must-find and must-not
+        (Path(td) / "frozen").mkdir()
+        (Path(td) / "frozen" / "ok1-v1.json").write_text("{}", encoding="utf-8")
+        (Path(td) / "frozen" / "empty1-v1.json").write_text("", encoding="utf-8")
+        q = lambda *a: None
+        ok &= not unwritten_freeze(td, "Ok 1", {"file": "ok1-v1.json"}, q)
+        ok &= unwritten_freeze(td, "Err 1", {"fileErr": "x", "pendingBody": "{}"}, q)
+        ok &= unwritten_freeze(td, "Empty 1", {"file": "empty1-v1.json"}, q)
+        ok &= unwritten_freeze(td, "Gone 1", {"file": "gone1-v1.json"}, q)
+    print(f"calibration (planted test mark sealed until a score file exists; dev mark open; unwritten freeze named): {'pass' if ok else 'FAIL'}")
     return ok
 
 
