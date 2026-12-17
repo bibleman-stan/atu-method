@@ -1436,7 +1436,8 @@
         "verses": "Alma 32:41 silent band 'with great diligence, / and with patience' (both members bare, 3 and 2 words; masked by overrides.json, ud-fold and held-lines)",
         "status": "Owed. FW-WT-PAIR (2): a pair whose members are each within 6 words 'stays on one line'. pair_join closes an input break only when the joined line is the pair itself, so a pair with other words on its line keeps the input break. Fix as its own default-off switch with its own reach. Must-find Alma 32:41 (silent); must-not a pair FW-WT-PAIR's limit splits (Alma 42:28).",
         "notes": [
-          "2026-12-17 gates sec. 126: Alma 55:15 (copular pair) ruled a bare pair; Mosiah 27:23 'two days / and two nights' masked; both go with this class if readers-bofm's trace shows the same pair_join gap."
+          "2026-12-17 gates sec. 126: Alma 55:15 (copular pair) ruled a bare pair; Mosiah 27:23 'two days / and two nights' masked; both go with this class if readers-bofm's trace shows the same pair_join gap.",
+          "2026-12-17 readers-bofm trace: Mosiah 27:23 'two days / and two nights' - _line_is_pair returns at the host line holding a whole clause before the first member; pair_site and _pair_guards pass. Candidate accepted (atu-method): pair_join closes the seam when the moved line is exactly the coordinator plus the second member and both members pass pair_site. Build default-off: must-finds Alma 32:41 (silent), Mosiah 27:23; must-not Alma 42:28 (m107 splits)."
         ]
       },
       "LEVER2_INPUT_BREAKS_STALE": {
@@ -1453,8 +1454,21 @@
         "verses": "Alma 29:10, Alma 55:15, 3 Ne 13:30 (bare pairs split); 3 Ne 12:40 (FW-SHARED-WORD); Mosiah 26:35, Alma 14:8 (pairs under whosoever); 2 Ne 17:16 (know / to-complement); Mosiah 29:7 (indefinite head / participle); 2 Ne 27:34 (appositive, w159 (a)); 2 Ne 32:8 (describing or identifying relative)",
         "status": "Owed. Once the freeze lifts, seams inside a frame line follow rules the engine applies only partly there. Ten published verses are static-held at published lines. Next: readers-bofm traces each sub-class (pair_join and FW-SHARED-WORD first, as three verses share them); the whosoever question is with the wiki; each fix default-off with its own must-finds from this list.",
         "notes": [
-          "2026-12-17 the wiki (94870c1): w261 does not reach whosoever; Mosiah 26:35 splits under m107 and passes (out of this class); Alma 14:8 stays held under FW-UNSURE. Nine verses held."
+          "2026-12-17 the wiki (94870c1): w261 does not reach whosoever; Mosiah 26:35 splits under m107 and passes (out of this class); Alma 14:8 stays held under FW-UNSURE. Nine verses held.",
+          "2026-12-17 traces: Mosiah 27:23 -> PAIR_JOIN_WHOLE_LINE_ONLY; Alma 55:15 and Alma 29:10 -> PAIR_PREDICATE_POS; 3 Ne 12:40 -> FW_SHARED_WORD_NOT_IN_ENGINE; 3 Ne 13:30 is m107's forced split on a bare temporal 'today' read as an oblique - whether a bare temporal noun counts under the any-oblique reading (7c062d5) is with the wiki; held meanwhile."
         ]
+      },
+      "PAIR_PREDICATE_POS": {
+        "found": "2026-12-17 readers-bofm trace of FJ_LIFT_INSIDE_FRAME_RULES",
+        "verses": "Alma 55:15 'that they were all drunken, / and were in a deep sleep' (ADJ ccomp vs NOUN conj); Alma 29:10 'truly penitent / and coming to the Lord their God' (ADJ xcomp vs VERB conj)",
+        "status": "Owed. pair_site's same-part-of-speech test refuses two predicates of different word class. Candidate accepted (atu-method): when both members are predicates (a cop child or xcomp on the first; its own cop, or a VERB with no aux and no subject, on the second), compare them as predicates, not by UPOS; FW-WT-PAIR (2) then applies. Build default-off: must-finds Alma 55:15, Alma 29:10; must-not a predicate pair whose second member passes 6 words, from the corpus (readers-bofm's fixture search), else planted.",
+        "notes": []
+      },
+      "FW_SHARED_WORD_NOT_IN_ENGINE": {
+        "found": "2026-12-17 readers-bofm trace of FJ_LIFT_INSIDE_FRAME_RULES",
+        "verses": "3 Ne 12:40 'sue thee at the law / and take away thy coat' (will written once)",
+        "status": "Owed. FW-SHARED-WORD (w263) exists only in the read-only reach tool w261_w263.py; its earlier joins reached the edition as data, and the engine decides such pairs by m107's split. Candidate accepted (atu-method): before m107 forces a split, keep the pair joined when the first verb has an aux (or mark 'to', or 'began to') written once and the second has none, the second has no subject of its own, and each verb phrase is 6 words or fewer; structural tests replace the tool's word lists. Build default-off: must-finds 3 Ne 12:40, Alma 1:5 (the rule's anchor); must-nots a pair with a phrase past 6 words, a repeated opener, and a pair sharing only a subject.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
