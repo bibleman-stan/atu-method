@@ -1406,7 +1406,8 @@
         "status": "Owed. FW-WT-PAIR's limit: 'Two verbs that each carry an object, oblique or clausal complement still split (m107, Stan's reading; Mosiah 18:16), whatever the coordinator'. The engine joins a pair at Alma 51:14 where each verb carries its own complement. Alma 42:28 turns on whether a time adjunct ('in his days' on intransitive 'repented') counts as m107's 'oblique'; that question is with the wiki. Next: readers-bofm traces which step joins 51:14, then a reach for the class.",
         "notes": [
           "2026-12-17 readers-bofm trace (HEAD 96dcd54): Alma 51:14 is joined by SEAM_FRAME_JOIN v2 (2), the whole-frame freeze (frame_input_join joins the input break inside the when-frame; FRAME_WHOLE refuses every inside seam), though FRAME_BOUND is False and the frame does not join its main clause on the line. Approved fix, default-off: the freeze holds only while the frame's join holds (within the bound); past the bound the frame's inside seams follow their own rules (the engine's own ruling (1): inside a frame each seam follows its own rule). Must-find Alma 51:14 splits before and also saw; must-not 1 Ne 15:24 (within-bound frame stays whole).",
-          "2026-12-17 the wiki (atu-nlp-wiki 7c062d5, strong): m107 counts any oblique, adjuncts included, so Alma 42:28 splits; its published lines are right and the engine join is wrong. Carried into FW-WT-PAIR. Alma 42:28 (if-frame on its own line, inside pair joined) is a second must-find for the whole-frame freeze fix."
+          "2026-12-17 the wiki (atu-nlp-wiki 7c062d5, strong): m107 counts any oblique, adjuncts included, so Alma 42:28 splits; its published lines are right and the engine join is wrong. Carried into FW-WT-PAIR. Alma 42:28 (if-frame on its own line, inside pair joined) is a second must-find for the whole-frame freeze fix.",
+          "2026-12-17 gates sec. 122: SEAM_FJ_FREEZE_ON_BOUND built (default off, off byte-identical). Ruled: drop the bound term; the freeze holds only while the frame joins its main clause on the laid-out line (the save bullet under FW-KEEP-JD: 'the fronted frames ... that still join'); a frame W319 cuts from its main clause lifts, within the bound too. 1 Ne 15:24 becomes a must-find (both members carry an oblique, m107; Stan's 2026-12-10 pin); the replacement must-not is a frame that still joins with a seam inside it. Four calibration-fixture rows in protections.json accepted. Hel 13:26 (published mover) is licensed by FW-WT-PAIR's limit; the lenses decide."
         ]
       },
       "PURPOSE_R5_CUTOFF_NOT_WEIGHT": {
@@ -1419,6 +1420,12 @@
         "found": "2026-12-17 SEAM_W121 (a95 rebuild) verse gate, gates sec. 120. The atomicity lens rejected it; the over-merge lens flagged it independently.",
         "verses": "Alma 20:12 'And he also told him all the cause of his tarrying in his own kingdom, / that he did not go unto his father to the feast' (held at published lines)",
         "status": "Owed (readers-bofm). W121 weighs a that-clause as told's content clause, but told's object slot is already filled ('all the cause of his tarrying'). The clause belongs to that abstract noun. w282 does not reach a content clause on a noun (FW-KEEP-SCOPE, w148 (a)), and FW-BAR-REL's w93 bullet says 'while in doubt the words stay together'. The joined line is 24 words and about 32 syllables by hand count, below the outer bound. Fix: no W121 site where the saying verb's object or theme is a noun phrase that could take the that-clause as its own complement. FW-BAR-REL / w93 then governs. Must-not: Alma 20:12 and Ether 12:17 (already asserted). Must-find: the six passed movers stay found (2 Ne 33:12, Mosiah 18:24, Alma 46:16, Hel 8:18, Hel 10:11, Mormon 8:23).",
+        "notes": []
+      },
+      "PAIR_JOIN_WHOLE_LINE_ONLY": {
+        "found": "2026-12-17 readers-bofm pair audit of SEAM_FJ_FREEZE_ON_BOUND (gates sec. 122)",
+        "verses": "Alma 32:41 silent band 'with great diligence, / and with patience' (both members bare, 3 and 2 words; masked by overrides.json, ud-fold and held-lines)",
+        "status": "Owed. FW-WT-PAIR (2): a pair whose members are each within 6 words 'stays on one line'. pair_join closes an input break only when the joined line is the pair itself, so a pair with other words on its line keeps the input break. Fix as its own default-off switch with its own reach. Must-find Alma 32:41 (silent); must-not a pair FW-WT-PAIR's limit splits (Alma 42:28).",
         "notes": []
       }
     },
