@@ -119,6 +119,35 @@ def scored(gold, ch):
     return any(_complete_score(p, ch, v1) for p in (d / ch).glob("*.json"))
 
 
+def frozen_payload(gold, ch, sec, say=print):
+    """(raw bytes, file name, source) of a chapter's frozen copy, or (None, None, None). source is "file" for the page's
+    written file, or "pendingBody" when the page recorded the freeze but its file write failed (fileErr set, file
+    missing or empty; Omni 1, 2026-12-17, a browser write error left frozen/omni1-v1.json at 0 bytes). The page keeps
+    the exact body it meant to write in the state's pendingBody; reading it is read-only, and nothing here writes the
+    state or frozen/. The file name comes from the state, else from the empty file the page created at the freeze."""
+    gold = Path(gold)
+    f = (gold / "frozen" / sec["file"]) if sec.get("file") else None
+    if f is not None and f.exists() and f.stat().st_size > 0 and not sec.get("fileErr"):
+        return f.read_bytes(), sec["file"], "file"
+    pb = sec.get("pendingBody")
+    try:
+        ok = isinstance(pb, str) and isinstance(json.loads(pb), dict) and "gold" in json.loads(pb)
+    except ValueError:
+        ok = False
+    if not ok:
+        return None, None, None
+    name = sec.get("file")
+    if not name:
+        t = (sec.get("t") or 0) / 1000
+        near = [p for p in (gold / "frozen").glob(f"*-v{sec.get('version')}.json")
+                if p.stat().st_size == 0 and abs(p.stat().st_mtime - t) < 10]
+        if len(near) != 1:
+            return None, None, None
+        name = near[0].name
+    say(f"NOTE {ch}: frozen file not written by the page; read from the state's pendingBody ({name}, v{sec.get('version')})")
+    return pb.encode("utf-8"), name, "pendingBody"
+
+
 def unwritten_freeze(gold, ch, sec, say=print):
     """True when the page recorded a freeze but did not finish writing its frozen file: the section has no 'file' (the
     page keeps 'fileErr' and 'pendingBody' until it retries), or the file is missing or empty. Omni 1, 2026-12-17: a
@@ -223,6 +252,18 @@ def calibrate():
         ok &= unwritten_freeze(td, "Err 1", {"fileErr": "x", "pendingBody": "{}"}, q)
         ok &= unwritten_freeze(td, "Empty 1", {"file": "empty1-v1.json"}, q)
         ok &= unwritten_freeze(td, "Gone 1", {"file": "gone1-v1.json"}, q)
+    with tempfile.TemporaryDirectory() as td:                       # frozen_payload: pendingBody read, refusals
+        (Path(td) / "frozen").mkdir()
+        (Path(td) / "frozen" / "ok1-v1.json").write_text("{}", encoding="utf-8")
+        q = lambda *a: None
+        body = json.dumps({"gold": {"Pend 1:1": {"2": "b"}}})
+        (Path(td) / "frozen" / "pend1-v1.json").write_text("", encoding="utf-8")
+        tt = (Path(td) / "frozen" / "pend1-v1.json").stat().st_mtime * 1000
+        r = frozen_payload(td, "Pend 1", {"fileErr": "x", "pendingBody": body, "version": 1, "t": tt}, q)
+        ok &= r[1] == "pend1-v1.json" and r[2] == "pendingBody" and r[0] == body.encode("utf-8")
+        ok &= frozen_payload(td, "Ok 1", {"file": "ok1-v1.json"}, q)[2] == "file"
+        ok &= frozen_payload(td, "Bad 1", {"fileErr": "x", "pendingBody": "not json", "version": 1, "t": tt}, q)[0] is None
+        ok &= frozen_payload(td, "Far 1", {"fileErr": "x", "pendingBody": body, "version": 1, "t": tt + 60000}, q)[0] is None
     print(f"calibration (planted test mark sealed until a score file exists; dev mark open; unwritten freeze named): {'pass' if ok else 'FAIL'}")
     return ok
 

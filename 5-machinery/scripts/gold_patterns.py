@@ -27,7 +27,7 @@ import json, re, sys, time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from gold_snapshot import scored, local_config, retest_pending, withhold, unwritten_freeze  # noqa: E402
+from gold_snapshot import scored, local_config, retest_pending, withhold, unwritten_freeze, frozen_payload  # noqa: E402
 from gold_challenges import load_words, engine_gaps, engine_label, lines_of, in_repo, protected_refs  # noqa: E402
 
 PARSE_FILE = {"1 Ne": "1nephi", "2 Ne": "2nephi", "3 Ne": "3nephi", "4 Ne": "4nephi", "Jacob": "jacob", "Enos": "enos",
@@ -153,11 +153,13 @@ def collect(cfg):
     for ch, sec in sorted((S.get("sections") or {}).items()):
         if split.get(ch) == "test" and not scored(gold, ch):
             continue                                                    # w304: sealed until its one score
-        if unwritten_freeze(gold, ch, sec):
+        raw, fname, src = frozen_payload(gold, ch, sec)
+        if raw is None:
+            unwritten_freeze(gold, ch, sec)
             notes.append((ch, "frozen file", "skipped: the page did not finish writing it; re-save the chapter on the page"))
             continue
-        fr = json.loads((gold / "frozen" / sec["file"]).read_text(encoding="utf-8"))
-        slug = sec["file"].split("-v")[0]
+        fr = json.loads(raw)
+        slug = fname.split("-v")[0]
         words_by = load_words(data, slug)
         wit_p = gold / "backend" / "witness" / f"{slug}.json"
         wit = json.loads(wit_p.read_text(encoding="utf-8")) if wit_p.exists() else {}
@@ -180,7 +182,7 @@ def collect(cfg):
             for fld in ("reason", "note"):
                 if (rec.get(fld) or "").strip():
                     notes.append((ref, fld, rec[fld].strip()))
-            verses[ref] = dict(ch=ch, file=sec["file"], version=sec.get("version"), split=split.get(ch, "?"), rec=rec,
+            verses[ref] = dict(ch=ch, file=fname, version=sec.get("version"), split=split.get(ch, "?"), rec=rec,
                                marks=marks, words=words, eng=eng, sk=sk, pa=pa, p1830=w.get("p1830") or {})
             since = 0
             for k in range(1, len(words)):
