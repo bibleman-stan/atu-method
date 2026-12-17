@@ -1393,7 +1393,9 @@
         "found": "2026-12-16 Mosiah 18 pin reach (gates sec. 116), atomicity lens (low severity, at the threshold)",
         "verses": "Mosiah 18:13 'And when he had said these words, / the Spirit of the Lord was upon him' (15 words joined, 14 without the frame-marker word)",
         "status": "Owed. FW-KEEP-JD: 'the frame keeps its own line only when the joined line would pass 15 words' (a93 / a98, frame-marker words not counted). The released layout, which Stan's pin shares, keeps the break. Next: readers-bofm traces which step takes it, then a reach for the class. The pin on 18:13 stays until then.",
-        "notes": []
+        "notes": [
+          "2026-12-17 readers-bofm trace: the break comes from the input; SEAM_FRAME_JOIN frame_join_site never fires because its walk over the predicate dependents (seam_sim frame_input_join) stops on the copular predicate's own case marker (\"upon\" in \"was upon him\"). Class: a fronted frame before a non-verbal predicate. Fix under build as SEAM_FJ_NONVERBAL_PRED (default off): the predicate head's own function words after its copula do not interrupt. Must-find Mosiah 18:13; must-nots 2 Ne 9:16 (interposed for-clause), a clausal dependent of the predicate, and a joined line past 15 words."
+        ]
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
