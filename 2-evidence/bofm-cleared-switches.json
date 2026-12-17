@@ -1361,6 +1361,24 @@
         "verses": "Moroni 2:2 'that to him upon whom ye shall lay your hands, / ye shall give…'; Alma 56:43 'whether they were overtaken by Antipus / we knew not' (both held at published lines)",
         "status": "Owed. A fronted object is cut from the verb it waits for, against FW-BAR-COMP's 'its object, a fronted object included (m104)' and FW-SEAM-SD's 'never a fronted object waiting for its verb' (the Mosiah 18:3 shape). Next: readers-bofm traces which step takes each break, and a reach for the class.",
         "notes": []
+      },
+      "W285_JD_MODALS_NOT_LIVE": {
+        "found": "2026-12-16 readers-bofm trace for the (iii) rework (gates sec. 115)",
+        "verses": "Ether 7:25 'power unto the prophets that they should go' (held at published lines)",
+        "status": "Owed. readers-bofm reports that score()'s purpose test reads only *that* + *may / might*, and that the join-default part of W285 is held. A *should / can / could / would* purpose clause therefore gets no join weight, so length pressure alone takes the break. Canon: FW-CALIB's join-default examples give the finite purpose clause as '*that* with a modal, widened by w196 (a) from *may / might* to *should*, *can*, *could*, *would*; *lest*', restored by w285. Next: give these modals w285's join-default, weighed under FW-KEEP-CEIL (m122's 17 is a calibration point), then run a reach and the lenses.",
+        "notes": []
+      },
+      "REVIEW_RELEASED_STALE_UNHELD": {
+        "found": "2026-12-16 readers-bofm, switch A (SEAM_OUTER_RULED_PHRASE) build report",
+        "verses": "Alma 4:14 and Alma 38:3 (released in m204 waves 4 and 5); under switch A both would publish new engine lines without a lens",
+        "status": "Owed, mechanism gap. readers-bofm reports that publish_steps.py logs 'review-released: ... held, back to atu-method' when a lensed verse's engine lines move, but restores the lensed lines only if another hold also names the verse. The log says 'held' when the verse is not held. Fix (readers-bofm, approved by atu-method): a stale review-released row holds its lensed lines. Calibrate it on Alma 4:14 (must hold) and on a verse whose engine lines do not move (must pass through).",
+        "notes": []
+      },
+      "GO_WHITHER_CLAUSE_CUT": {
+        "found": "2026-12-16 readers-bofm, (iii) rework probe (gates sec. 115)",
+        "verses": "Ether 7:25 'go / whithersoever they would'; Hel 6:8 the other come/go first-direction site of four go/whither sites",
+        "status": "Owed, waiting on the wiki. The cut is a CLAUSAL advcl seam (seam_probe S-a; seam_sim rank 3), taken at 3 + 3 >= 5. framework's come/go rule bars 'only their first direction phrase'. Whether a *whither(soever)* clause fills that slot, so that the bar covers it, is a theory question and has gone to the wiki. Ether 7:25 keeps its static hold until the ruling.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."

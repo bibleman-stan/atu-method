@@ -1439,3 +1439,15 @@ The follow-up moves three verses, lensed with two planted faults; both lenses ca
   - Jacob 3:9: w120, a postponed content clause on *commandment*.
   - Alma 30:40: a32's second-member break.
 - **Held: Ether 7:25** (atomicity reject). The (iii) break before *that they should go* on *power* is unmotivated: a w285 purpose clause joins by default, the joined line is about 23 words, and it sits below the bound. The release also keeps the published cut of *go* from its goal, leaving "whithersoever they would;" stranded (FW-COMPLETE). It stays at its published lines, so the move does not go to Stan.
+
+## 115. NOUN_APPOS (iii) rework and Alma 58:10, on 943ec3a, 2026-12-16
+
+**Correction to sec. 114, Ether 7:25.** The first ground of the atomicity reject was "a w285 purpose clause joins by default, the joined line is about 23 words, and it sits below the bound". That ground does not hold. A finite purpose clause is weighed under FW-KEEP-CEIL, not barred below the bound: "A former ceiling is a calibration point, the length at which an average alternative break wins, not a cut-off: m122's 17 for a finite purpose clause (restored with that join by w285, which withdrew w205)." At about 23 words, a break before *that they should go* is a weighed outcome that canon licenses. Ether 7:25 stays held on the second ground alone, the *go / whithersoever they would* cut. Whether that cut is barred waits on the wiki (come/go's first direction slot; ledger GO_WHITHER_CLAUSE_CUT).
+
+**The (iii) rework as built (NOUN_APPOS_PURPOSE_WEIGH) is not approved, and nothing ships.** It holds a (iii) site joined everywhere below the bound unless positive signs reach the threshold. That makes the join a cut-off at the bound, which FW-KEEP-CEIL rules out, just as it rules out the old force at 17. The fix is to give the clause w285's join weight and let the length cost (FW-SIZE's curve) beat it near 17 words at an average seam, so that the release point varies by verse. *should / can / could / would* get that weight too (ledger W285_JD_MODALS_NOT_LIVE).
+
+**Alma 58:10 is not lensed.** Its reach comes from the bar-shaped rework. Its 24-word joined line is past the calibration point with no positive sign, and sec. 113 held it on these grounds. It stays at its published lines. A correct weighing is expected to leave it unmoved; the next reach will show whether it does.
+
+Also from this build report:
+- Switch A's movers are re-measured after W130_LOOKAHEAD lands.
+- REVIEW_RELEASED_STALE_UNHELD is owed and approved for readers-bofm to fix.
