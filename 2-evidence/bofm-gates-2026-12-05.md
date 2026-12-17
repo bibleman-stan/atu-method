@@ -1661,3 +1661,5 @@ The freeze now lifts whenever W319 cuts a frame from its main clause. The rebuil
 **Why they fail:** these are the engine's own rules once the freeze lifts. Seams frozen until now meet pair and sharing rules the engine applies only partly (pair_join, FW-SHARED-WORD), and bars it does not check inside a frame line. Ledger FJ_LIFT_INSIDE_FRAME_RULES.
 
 **Next:** ship with the ten static-held, once C3 is lensed. The reach must show exactly the 32. Then verify on the live site.
+
+**Addendum, the wiki on *whosoever* (atu-nlp-wiki 94870c1, strong on scope).** FW-REL-PAIR (w261) does not reach *whosoever*. Stan's w283 (b) keeps the lean with *who* and *which*, and the wiki did not file an extension. So Mosiah 26:35 follows m107: both verbs carry a complement, and the release's split before *and did confess them* is right. The over-merge lens had already cleared it, so it **passes**, and the ship is 33 verses. Alma 14:8 stays **held**: *in the word of God* may be shared by both verbs, so FW-UNSURE keeps the published one line. Nine verses are held.
