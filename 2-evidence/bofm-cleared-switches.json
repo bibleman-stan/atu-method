@@ -1436,10 +1436,10 @@
         "status": "Owed. FW-WT-PAIR (2): a pair whose members are each within 6 words 'stays on one line'. pair_join closes an input break only when the joined line is the pair itself, so a pair with other words on its line keeps the input break. Fix as its own default-off switch with its own reach. Must-find Alma 32:41 (silent); must-not a pair FW-WT-PAIR's limit splits (Alma 42:28).",
         "notes": []
       },
-      "NOUN_CONTENT_CUT_WHERE_PARTICIPLE_JOINS": {
-        "found": "2026-12-17 lever 2 verse gate (gates sec. 124), both lenses",
-        "verses": "Alma 8:10 'Nevertheless Alma labored much in the spirit, wrestling with God in mighty prayer, / that he would pour out his Spirit ...' (after the lever 2 reattachment of the that-clause to 'prayer')",
-        "status": "Owed. Two faults in one layout. (i) The supplementive participle 'wrestling ...' is joined to 'labored ... spirit' though the noun-phrase condition makes it an open define-or-supplement question that FW-SEAM-SA's w60 bullet sends to the a70 readers. (ii) The break between 'prayer' and its appositive content clause is kept, though FW-BAR-REL's appositive bullet keeps the words together in doubt; SEAM_NOUN_APPOS_DOUBT_JOIN joins the same shape in Alma 58:10 but not here. A layout within the bound keeps the clause with 'prayer' and breaks before 'wrestling'. Alma 8:10 static-held at published lines. Next: readers-bofm traces why the noun-content join does not fire here, then the participle question goes to the a70 readers.",
+      "LEVER2_INPUT_BREAKS_STALE": {
+        "found": "2026-12-17 readers-bofm trace of Alma 8:10 after the lever 2 ruled records (gates sec. 124)",
+        "verses": "Alma 8:10 'mighty prayer, / that he would pour out his Spirit' (input break placed from the pre-correction parse); the class is every input break in a book a lever 2 correction touched",
+        "status": "Owed. v4-assembled is generated from the parse and committed; publish_edition reads it and never regenerates it, and no lever 2 commit has regenerated it (3cd3237, bbba1c9, 0286078, 3b122cf carry ledger + v0-cache + conllu only). So a lever 2 correction reaches seams inside an input line but never an input break the generator placed from the old parse. Ruled (atu-method): the fix is the general one, regenerate v4-assembled from the corrected parse for the books a lever 2 ship touches; a narrow input pass for one shape (the trace's candidate (a)) is refused as a fly-swat, and at Alma 8:10 it would move the cut to 'people / who', a relative from its noun. Next: measure first - regenerate v4-assembled for the touched books to a scratch path and report the input-break diff against the committed file, per book; no write to the committed file until that reach is lensed. Alma 8:10 stays static-held under this class.",
         "notes": []
       }
     },
@@ -3019,6 +3019,12 @@
         "found": "2026-12-16 readers-bofm, switch A (SEAM_OUTER_RULED_PHRASE) build report",
         "verses": "Alma 4:14 and Alma 38:3 (released in m204 waves 4 and 5); under switch A both would publish new engine lines without a lens",
         "status": "Closed 2026-12-17: fixed in readers-bofm 9fda6fc (publish_steps.py). A stale review-released row now puts its verse back at its lensed lines; a pin or an m140 release still outranks it. Calibration is in code: must-hold Alma 4:14 (planted), must-pass Alma 25:5, and pin outranks. The dry publish is byte-identical with and without the fix, and the published edition is unchanged (the commit touches no v5 file). Verified by atu-method with git show --stat.",
+        "notes": []
+      },
+      "NOUN_CONTENT_CUT_WHERE_PARTICIPLE_JOINS": {
+        "found": "2026-12-17 lever 2 verse gate (gates sec. 124), both lenses",
+        "verses": "Alma 8:10 'Nevertheless Alma labored much in the spirit, wrestling with God in mighty prayer, / that he would pour out his Spirit ...' (after the lever 2 reattachment of the that-clause to 'prayer')",
+        "status": "Closed 2026-12-17 as misfiled: readers-bofm's trace (private lever2/noun-content-trace) shows the 'prayer, / that' break is an INPUT break in v4-assembled, generated from the pre-correction parse; split_line never scores it. Refiled as LEVER2_INPUT_BREAKS_STALE. Part (i), the participle 'wrestling ...' after 'the spirit', is FW-SEAM-SA's w60 open define-or-supplement question: a102 item 11 for the readers.",
         "notes": []
       }
     }
