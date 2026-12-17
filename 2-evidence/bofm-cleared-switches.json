@@ -1502,6 +1502,12 @@
         "notes": [
           "2026-12-17 helper fixed (worktree; CLI resolved via git's common dir, asserted, calibrated on a planted bad head, knock-out refuses) and the past lever 2 ships re-checked on their committed CoNLL-U (private a70-reader-ask/lever2-udtools-recheck.txt): de330e8, 3cd3237, bbba1c9, 3b122cf - totals equal, 0 sentences worse. Two ships left one new level 3 error each: 0286078 (PASS fold) alma sent 1652 and helaman sent 106, punct-causes-nonproj; 696d575 (where-relative fold) alma sent 59, rel-upos-advmod on 'whereby' (SCONJ with advmod). Ruled (atu-method): rule-settled lever 2 records, no readers needed - 'whereby' UPOS SCONJ -> ADV keeping advmod (UD's relative adverb), and each comma re-attached per UD's punct guideline so the tree is projective; punctuation attachment bears no break (FW-PUNCT), so no reach is expected - the dry run confirms 0. Closes when the helper ships and the three records land clean."
         ]
+      },
+      "VALIDATOR_RULE27_AGAINST_W67": {
+        "found": "2026-12-17 FJ_FREEZE real publish, baseline set-diff (readers-bofm, private builds/fj-freeze-on-bound/rebuild/violation-diff-52f4d4a.md)",
+        "verses": "1 Ne 18:12 (split before 'insomuch that', the lensed FJ line)",
+        "status": "Owed (small). validate_rule_27_insomuch_that and validate_rule_27_ud flag a split before 'insomuch that' as a STRONG-MERGE-CANDIDATE, against canon: 'insomuch that is a split default under w67 (a)' (FW-KEEP-JD's ratified join-defaults bullet). The validator is stale; every correct insomuch split raises its count and forces a re-baseline. Fix: count a split at a w67 (a) site as conformant, or retire the merge-candidate class; calibrate with 1 Ne 18:12 as the must-pass.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
