@@ -1431,3 +1431,11 @@ Classes to build into the switch before these release:
 - (ii) Coordinated that-clauses on one noun join or break together.
 - (iii) A that … might / should clause after a verb's object noun is read as a purpose clause under w285 where the verb is not a speech or command verb (Claude's analysis; the lenses' reading).
 - **Correction, same day: Alma 30:40 passes.** The atomicity reject and atu-method's follow-up class (ii) both read the coordinated *that*-clauses on *evidence* as an FW-WT-PAIR pair, and canon says otherwise. FW-WT-PAIR: "Content-clause members of a *that*-series are not this pair's: a32 governs them at any count (w289 (a))". Under a32: "a two-member *that*-series whose members are each six words or fewer breaks at the second member". The released layout, "…what evidence have ye that there is no God, / or that Christ cometh not?", is a32's. The over-merge lens cleared it. The reject is overturned on canon, as with 3 Ne 1:19 and Alma 18:43. Class (ii) is withdrawn.
+
+## 114. NOUN_APPOS_DOUBT_JOIN follow-up (classes (i), (iii) and a32), verse gate on 1d69a5d, 2026-12-16
+
+The follow-up moves three verses, lensed with two planted faults; both lenses caught their plant.
+- **Passed both:**
+  - Jacob 3:9: w120, a postponed content clause on *commandment*.
+  - Alma 30:40: a32's second-member break.
+- **Held: Ether 7:25** (atomicity reject). The (iii) break before *that they should go* on *power* is unmotivated: a w285 purpose clause joins by default, the joined line is about 23 words, and it sits below the bound. The release also keeps the published cut of *go* from its goal, leaving "whithersoever they would;" stranded (FW-COMPLETE). It stays at its published lines, so the move does not go to Stan.
