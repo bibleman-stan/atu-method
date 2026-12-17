@@ -1665,3 +1665,20 @@ The freeze now lifts whenever W319 cuts a frame from its main clause. The rebuil
 **Addendum, the wiki on *whosoever* (atu-nlp-wiki 94870c1, strong on scope).** FW-REL-PAIR (w261) does not reach *whosoever*. Stan's w283 (b) keeps the lean with *who* and *which*, and the wiki did not file an extension. So Mosiah 26:35 follows m107: both verbs carry a complement, and the release's split before *and did confess them* is right. The over-merge lens had already cleared it, so it **passes**, and the ship is 33 verses. Alma 14:8 stays **held**: *in the word of God* may be shared by both verbs, so FW-UNSURE keeps the published one line. Nine verses are held.
 
 **Addendum, anchor C3 (Moroni 10:32, oral) lensed.** The only change splits the fronted *if*-clause's pair: *deny yourselves of all ungodliness, / and love God with all your might, mind and strength*. Each verb carries an object, so m107 splits the pair, and w141 (a) does not cover *if*. Both lenses pass it and both caught their decoys (packet: private rebuild/lens-c3). The anchor's new expectation ships with the switch (ship-on-extras). **Go:** SEAM_FJ_FREEZE_ON_BOUND ships with exactly the 33 published movers, the nine static holds and C3's new expectation. W319's must-nots stay as restated (Ether 12:31 and Hel 13:26 test W319's own step). After the push, atu-method verifies on the live site.
+
+## 127. SEAM_FJ_NONVERBAL_PRED rebuilt to sec. 121, verse gate on readers-bofm b2e4686, 2026-12-17
+
+The rebuild carries sec. 121's terms. The switch tests its own joined line against FW-KEEP-JD's 15, and it fuses no other interveners. The Alma 32:26 guard row is reverted to its original assertion. The rebuild also adds a knock-on guard, accepted: where the switch's settled layout differs from the off layout anywhere other than its own joins, the verse keeps its off layout and a knock-on row is logged. The guard was calibrated on Alma 14:23, Alma 5:38 and 1 Ne 10:17, with a knock-out. Its conditions: knock-on rows are listed by verse in the reach report; Mosiah 18:13's must-find passes with the guard on; and the guard acts only on the switch's own sites. With the switch off the output is byte-identical; parity is 25,192; all 13 calibrations pass. The published and pregold reach is the expected seven, with no hold lifted and none in a frozen chapter.
+
+The seven were lensed whole. Both lenses caught both planted faults, and **all seven pass both**. Each join is a fronted frame plus a non-verbal main clause of 15 words or fewer:
+- Alma 13:20 (12);
+- Alma 22:3 (15, or 14 by the over-merge lens's count);
+- Alma 30:9 (two joins: 12 and 14);
+- Alma 62:23 (14);
+- 3 Ne 27:8 (13 and 14; the middle conditional would be 19 joined and correctly stays split);
+- Mormon 8:17 (12);
+- Moroni 7:11 (12).
+
+Packet: private fj-nonverbal-pred/rebuild/lens/p.
+
+**Go:** ship after a85, rebased on that day's main. The reach must be exactly the seven, with the knock-on report. Mosiah 18:13's pin stays until the switch is live. Then the pin comes off only if the engine's line there matches the lensed join, which readers-bofm shows.
