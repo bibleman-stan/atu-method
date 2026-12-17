@@ -1608,3 +1608,29 @@ The three rule-settled parse corrections each passed udtools level 5 before and 
 The published lines carry the same *prayer, / that* break, so the page is no worse while held. The parse record still lands, and the verse is static-held, as Alma 20:12 was for W121. Ledger NOUN_CONTENT_CUT_WHERE_PARTICIPLE_JOINS. The participle question goes to the a70 readers.
 
 **Next:** ship the lever 2 records with Alma 8:10 static-held. The reach must show Alma 58:10 alone, at the lensed lines, and Alma 20:12 unmoved. Then verify on the live site.
+
+## 125. W285_DISC final rebuild, verse gate on readers-bofm b2e4686 (patch applies on c18a396), 2026-12-17
+
+The rebuild follows the FW-REASON sub-bullet as labelled at 915c138. Its gates pass: calibration OK, the switch-off run is byte-identical, anchors are 0 red, parity goes 25,201 to 25,192, and the ruled cases are 0 failing / 1 pending. The published reach is exactly the eight expected movers, and each joins its *that*-clause to the line before. Six sites change class from the sec. 123 build, all to result: 2 Ne 1:8 and Ether 12:25 under (1 c), and Alma 11:45, Alma 12:20, Alma 30:50 and 3 Ne 28:15 as end states. None of the six changes a line. The eight were lensed whole, and both lenses caught both planted faults. Packet: private modal-disc4/lens/p1.
+
+**Pass both lenses (six):** Mosiah 24:15, Alma 20:20, Alma 32:9, Alma 43:40, Hel 9:8, Ether 4:1.
+- Alma 32:9 is the over-merge lens's weakest clear. A state reading of *are cast out* would make it result, but with the readings in doubt FW-UNSURE keeps the words together either way.
+- Alma 43:40 is unsure by (4): *cross* leaves a gap after *the river Sidon*. That keeps the words together, the same layout as the purpose join.
+
+**Held at published lines (two):** 2 Ne 8:12 *who art thou, that thou shouldst be afraid of man* and Mosiah 11:27 *Who is Abinadi, that I and my people should be judged of him*. The over-merge lens rejects both. Each is an interrogative copular matrix, which reads as a result (Quirk p.1109 Note [c]'s type).
+- The canon licenses the join: these are the u1 sites that FW-UNSURE governs (gates sec. 119), and *may / might / should* keep their purpose reading as built.
+- But a merge ships only on both lenses' pass, so both are held.
+- To the wiki: does the sub-bullet's interrogative-matrix step reach *should* after a *who … that* question? The step's scope is *can / could / would*.
+
+**The builder's readings:**
+1. Step (4) is checked after (3) and before (2), since after "otherwise result" it could never act. Accepted and written into the sub-bullet.
+2. A state goal is read structurally: a *to / into* goal noun carrying a non-gradable adjective. Accepted as the implementation. The recorded gap: a bare abstract state noun (*sleep*, *death*) is not caught. None occurs at a site; any that appears comes to atu-method.
+3. Possessive *have* decides no site; Alma 7:1 is decided at (1 c). Accepted.
+4. The gap check only narrows (4). Accepted.
+5. The by-name exclusion is a protection row (_W285_EXCLUDED, writer _held). Accepted.
+6. The derived gradable class holds odd lemmas (*capital, lost, still, late, more, less*). None decides a site. Accepted; any site such a lemma decides is named in the reach report and comes to atu-method.
+7. Class-only asserts on held or listed verses. Accepted.
+
+**a102 trimmed:** Alma 50:5, Hel 11:25, 3 Ne 3:25, Hel 4:18 and Mormon 1:18 leave. Each now has a rule class, and no line depends on it. Alma 24:11 stays (unsure).
+
+**Next:** ship W285_DISC with 2 Ne 8:12 and Mosiah 11:27 static-held, after the lever 2 ship. The reach must show the six passing movers only.
