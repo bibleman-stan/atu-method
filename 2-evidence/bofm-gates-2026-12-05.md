@@ -1487,3 +1487,19 @@ The reach is 9 verses, published and pregold alike. They were lensed whole with 
 - Alma 42:28, over-merge reject on doubt. This is the engine's own join "If he has desired to do evil, and has not repented in his days". Both members are within 6 words; the join stands only if *in his days*, a time adjunct on an intransitive verb, is not an "oblique" in m107's sense. That reading has gone to the wiki. Until it rules, the words stay as published.
 
 Switch A ships with these two held statically.
+
+## 118. (iii) as a weight, SEAM_GO_WHITHER and the modal widening, on readers-bofm 41e6fc3, 2026-12-17
+
+Three movers were lensed whole against their published lines, with two planted faults; both lenses caught their plant.
+
+**Passed both:** Ether 7:25, "…which gave power unto the prophets / that they should go whithersoever they would; / and by this cause…". *go whithersoever they would* joins under the come/go bar (FW-SEAM-SH, the wiki 4689d21). The purpose clause on *power* is released at 23 words, past m122's calibration point.
+
+**Held at published lines:**
+- Mosiah 8:18 (atomicity reject). The weight releases "a means / that man, through faith, might work mighty miracles;" at 14 words. At NP_PURPOSE_W = 1, an average seam releases at 14 words in the oral band and at 20 in silent. FW-KEEP-CEIL puts the average release near 17 ("A former ceiling is a calibration point, the length at which an average alternative break wins"), so the oral band is under-calibrated. The weight does not ship; it goes back for a per-band calibration.
+- Hel 6:8 (atomicity reject). The *whithersoever* join is right. But lifting the hold also ships the engine's own break "have free intercourse one with another, / to buy and to sell …", which cuts a *to*-infinitive from its verb (FW-PURPOSE-TO) or, read as a noun's infinitive, belongs in review. Ledger ENGINE_TO_PHRASE_CUT_AFTER_NOUN_OBJ.
+
+**Rulings on the build report:**
+- The modal widening does not ship. 10 of its 15 published movers are result clauses, and canon keeps those out (w196 (a): "Complements and result clauses are outside it, as before"). It needs a discriminator between purpose and result first; the *who art thou, that …* sites and Mosiah 24:15 go to review. Ledger W285_JD_MODALS_NOT_LIVE.
+- The fixed 17-word release of purpose advcls (SEAM_M119 R5, oral only) is a cut-off that FW-KEEP-CEIL rules out. It moves onto the same weight later, as its own measured change. Ledger PURPOSE_R5_CUTOFF_NOT_WEIGHT.
+- A D3 seam releasing earlier than an average seam is how FW-KEEP-CEIL works ("the release point varies by verse"). The must-find "about 14 words stays joined" was meant for an average seam, so its fixture must be one.
+- SEAM_GO_WHITHER may ship on its own. It is a grammar bar and its published reach is 0. Ether 7:25 then goes to Stan's ship question at its lensed lines, provided the engine with GO_WHITHER alone gives exactly those lines.

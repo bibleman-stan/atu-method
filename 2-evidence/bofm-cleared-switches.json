@@ -1331,7 +1331,9 @@
         "found": "2026-12-16 m204 round 2 lens rejects; readers-bofm probe 1 (m204-holds-2026-12-16/probes/noun-that/)",
         "verses": "55 released review layouts at 2350707 break a noun from its that-clause below the bound, all through SEAM_NOUN_APPOS's review kind (noun_appos_open). They include Alma 44:11 and 47:6, and Mosiah 21:35, Alma 30:41 and 34:41, which FW-KEEP-SCOPE's w148 (a) bullet names as joined. 15 wave-4 verses were held back for this.",
         "status": "Owed (readers-bofm, default-off switch, then reach and the two-lens verse gate). The review kind lifts the bars and weighs an unreviewed seam as S-a rank 3. FW-BAR-REL's w93 bullet says 'while in doubt the words stay together'. Fix: with no namely-review verdict, keep the bars so the words join. Open S-c only where an m95 review recorded nonrestrictive (the 2026-12-04 w93 review; NOUN_APPOS_REVIEW_SUBCLASSES). Must-find joined: Alma 44:11, 47:6, Mosiah 21:35, Alma 30:41, 34:41. Must-not: Alma 18:5, 19:33, plus a planted nonrestrictive verdict that must open S-c (1 Ne 4:17 withdrawn: frozen gold).",
-        "notes": []
+        "notes": [
+          "2026-12-17 (gates sec. 118): NP_PURPOSE_W = 1 releases an average seam at 14 words in the oral band and 20 in silent (881 seams, median score 3, THRESHOLD 5). The oral band sits 3 words under m122's 17 calibration point, and Mosiah 8:18 (14 words) is rejected for it. Recalibrate per band so an average seam releases near 17 in both (FW-KEEP-CEIL), e.g. a fractional or per-band weight. Must-find: Mosiah 8:18 stays joined in oral; Alma 58:10 keeps its break. The weight is not shipped."
+        ]
       },
       "STACK_LEADER_INPUT_UNBARRED": {
         "found": "2026-12-16 readers-bofm probe 1",
@@ -1367,7 +1369,9 @@
         "found": "2026-12-16 readers-bofm trace for the (iii) rework (gates sec. 115)",
         "verses": "Ether 7:25 'power unto the prophets that they should go' (held at published lines)",
         "status": "Owed. readers-bofm reports that score()'s purpose test reads only *that* + *may / might*, and that the join-default part of W285 is held. A *should / can / could / would* purpose clause therefore gets no join weight, so length pressure alone takes the break. Canon: FW-CALIB's join-default examples give the finite purpose clause as '*that* with a modal, widened by w196 (a) from *may / might* to *should*, *can*, *could*, *would*; *lest*', restored by w285. Next: give these modals w285's join-default, weighed under FW-KEEP-CEIL (m122's 17 is a calibration point), then run a reach and the lenses.",
-        "notes": []
+        "notes": [
+          "2026-12-17 readers-bofm build (iii-weigh2, 41e6fc3): the widening reaches 15 published verses (27 oral / 42 silent engine), but the JD fires on any modal advcl. 10 of the 15 are can/could-not RESULT clauses, 2 are \"who art thou, that ...\" interrogatives, 1 is ambiguous (Mosiah 24:15), and only 2 are purpose clauses (Alma 43:40, Ether 4:1). Canon keeps result clauses out (w196 (a): \"Complements and result clauses are outside it, as before\"). Not shippable until a purpose-vs-result discriminator exists; the interrogative and ambiguous sites go to review (FW-UNSURE). 3 Ne 18:38 gains an unexplained frame break; to be traced."
+        ]
       },
       "REVIEW_RELEASED_STALE_UNHELD": {
         "found": "2026-12-16 readers-bofm, switch A (SEAM_OUTER_RULED_PHRASE) build report",
@@ -1405,6 +1409,18 @@
           "2026-12-17 readers-bofm trace (HEAD 96dcd54): Alma 51:14 is joined by SEAM_FRAME_JOIN v2 (2), the whole-frame freeze (frame_input_join joins the input break inside the when-frame; FRAME_WHOLE refuses every inside seam), though FRAME_BOUND is False and the frame does not join its main clause on the line. Approved fix, default-off: the freeze holds only while the frame's join holds (within the bound); past the bound the frame's inside seams follow their own rules (the engine's own ruling (1): inside a frame each seam follows its own rule). Must-find Alma 51:14 splits before and also saw; must-not 1 Ne 15:24 (within-bound frame stays whole).",
           "2026-12-17 the wiki (atu-nlp-wiki 7c062d5, strong): m107 counts any oblique, adjuncts included, so Alma 42:28 splits; its published lines are right and the engine join is wrong. Carried into FW-WT-PAIR. Alma 42:28 (if-frame on its own line, inside pair joined) is a second must-find for the whole-frame freeze fix."
         ]
+      },
+      "PURPOSE_R5_CUTOFF_NOT_WEIGHT": {
+        "found": "2026-12-17 readers-bofm build report (iii-weigh2)",
+        "verses": "all finite purpose advcls on the JD gate (oral band)",
+        "status": "Owed. A finite purpose advcl is released by SEAM_M119 R5 at a fixed 17 words (oral only), while the (iii) sites use the ordinary join weight. FW-KEEP-CEIL: a former ceiling is \"a calibration point ... not a cut-off: m122's 17 for a finite purpose clause\". Next: move the purpose advcl onto the same weight (oral and silent), default-off, then a reach and the lenses. Expect a wide reach, so it ships on its own.",
+        "notes": []
+      },
+      "ENGINE_TO_PHRASE_CUT_AFTER_NOUN_OBJ": {
+        "found": "2026-12-17 (iii) weight + GO_WHITHER verse gate (gates sec. 118), atomicity lens",
+        "verses": "Hel 6:8 engine 'and thus they did have free intercourse one with another, / to buy and to sell, and to get gain, according to their desire.' (held at published lines)",
+        "status": "Owed. The engine breaks before a to-infinitive that follows a noun-phrase object ('have free intercourse one with another / to buy'). Read as a purpose phrase, FW-PURPOSE-TO keeps it with its verb (a plain phrase is not something between). Read as an infinitive on the noun, FW-PURPOSE-TO's attachment caveat sends a site in that position to review, not to a break. Either way the engine may not take it. Next: readers-bofm traces which step takes it, then a reach.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
