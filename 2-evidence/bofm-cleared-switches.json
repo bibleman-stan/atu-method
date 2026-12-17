@@ -1455,7 +1455,8 @@
         "status": "Owed. Once the freeze lifts, seams inside a frame line follow rules the engine applies only partly there. Ten published verses are static-held at published lines. Next: readers-bofm traces each sub-class (pair_join and FW-SHARED-WORD first, as three verses share them); the whosoever question is with the wiki; each fix default-off with its own must-finds from this list.",
         "notes": [
           "2026-12-17 the wiki (94870c1): w261 does not reach whosoever; Mosiah 26:35 splits under m107 and passes (out of this class); Alma 14:8 stays held under FW-UNSURE. Nine verses held.",
-          "2026-12-17 traces: Mosiah 27:23 -> PAIR_JOIN_WHOLE_LINE_ONLY; Alma 55:15 and Alma 29:10 -> PAIR_PREDICATE_POS; 3 Ne 12:40 -> FW_SHARED_WORD_NOT_IN_ENGINE; 3 Ne 13:30 is m107's forced split on a bare temporal 'today' read as an oblique - whether a bare temporal noun counts under the any-oblique reading (7c062d5) is with the wiki; held meanwhile."
+          "2026-12-17 traces: Mosiah 27:23 -> PAIR_JOIN_WHOLE_LINE_ONLY; Alma 55:15 and Alma 29:10 -> PAIR_PREDICATE_POS; 3 Ne 12:40 -> FW_SHARED_WORD_NOT_IN_ENGINE; 3 Ne 13:30 is m107's forced split on a bare temporal 'today' read as an oblique - whether a bare temporal noun counts under the any-oblique reading (7c062d5) is with the wiki; held meanwhile.",
+          "2026-12-17 the wiki (0b0f39c): 3 Ne 13:30 is FW-REL-PAIR's, joined as published; moved to REL_PAIR_SENT_THROUGH_M107; the bare-temporal candidate is declined."
         ]
       },
       "PAIR_PREDICATE_POS": {
@@ -1468,6 +1469,12 @@
         "found": "2026-12-17 readers-bofm trace of FJ_LIFT_INSIDE_FRAME_RULES",
         "verses": "3 Ne 12:40 'sue thee at the law / and take away thy coat' (will written once)",
         "status": "Owed. FW-SHARED-WORD (w263) exists only in the read-only reach tool w261_w263.py; its earlier joins reached the edition as data, and the engine decides such pairs by m107's split. Candidate accepted (atu-method): before m107 forces a split, keep the pair joined when the first verb has an aux (or mark 'to', or 'began to') written once and the second has none, the second has no subject of its own, and each verb phrase is 6 words or fewer; structural tests replace the tool's word lists. Build default-off: must-finds 3 Ne 12:40, Alma 1:5 (the rule's anchor); must-nots a pair with a phrase past 6 words, a repeated opener, and a pair sharing only a subject.",
+        "notes": []
+      },
+      "REL_PAIR_SENT_THROUGH_M107": {
+        "found": "2026-12-17 the wiki on 3 Ne 13:30 (atu-nlp-wiki 0b0f39c, strong)",
+        "verses": "3 Ne 13:30 'which today is / and tomorrow is cast into the oven' (held at its published one line)",
+        "status": "Owed. FW-REL-PAIR (w261 (a), Stan's ruling; 'Amends m107') keeps two verbs sharing one which, the second with no subject of its own, on one line; the engine sent the pair through m107 instead. A bare 'today' is a time phrase (CGEL p.564 [5i], p.429: deictic temporal pronouns, a subclass of nouns), so readers-bofm's candidate (an obl with no case child is no complement) is declined and the engine's obl count stands. Next: readers-bofm traces why FW-REL-PAIR did not decide 3 Ne 13:30 (perhaps the parse does not give the second verb the shared which), and lists every who/which pair the engine sends through m107. Fix default-off, must-find 3 Ne 13:30.",
         "notes": []
       }
     },
