@@ -1520,3 +1520,27 @@ Three movers were lensed whole against their published lines, with two planted f
 - **(i) Is a negated *can / could* clause after an agent's act a purpose clause?** That is a theory question, sent to the wiki. Until it rules, *can / could / would* with a negator stays outside the widening. Ether 3:22, Alma 50:4, Alma 57:9, Ether 9:33, 2 Ne 25:20, 2 Ne 25:28 and Alma 5:43 stay at their published lines. The widening under-reaches there, and nothing regresses.
 - The 3 Ne 18:38 trace is accepted: SEAM_W319's post-layout step (w332 (a)) reacts to the longer line. Under the discriminator the verse does not move.
 - The ship order stands: GO_WHITHER, then the weight, then the discriminator once its rebuilt movers pass the lenses.
+
+## 120. SEAM_W121 rebuilt on a95's line test (a85), verse gate on readers-bofm 96dcd54, 2026-12-17
+
+Seven published movers were lensed whole against their published lines, each gaining one break before *that*. Two planted faults went in with them, and both lenses caught both.
+
+**Passed both:** six verses, each past a95's "about 20 words" for the joined line, and each verb in the class of verbs of saying in FW-BAR-COMP's verbs-of-saying bullet (w313 (2) (b)):
+- 2 Ne 33:12 *pray* (29 words);
+- Mosiah 18:24 *commanded* (21);
+- Alma 46:16 *prayed* (22);
+- Hel 8:18 *say unto you* (24);
+- Hel 10:11 *declare*, before the quoted oracle (25; the first *command you, that* stays joined at 15);
+- Mormon 8:23 *say unto you* (21).
+
+Mosiah 18:24 and Mormon 8:23 sit at the boundary. a95 makes the break "weighed, never forced" past about 20, so they stand as the weight gives them.
+
+**Held at published lines:** Alma 20:12 (atomicity reject, and flagged independently by the over-merge lens). *told him all the cause of his tarrying …, / that he did not go …*: *told*'s object is already filled, so the clause belongs to the noun. w282 does not reach a content clause on a noun (w148 (a)), and in doubt the words stay together (FW-BAR-REL's w93 bullet). The joined line is about 32 syllables, below the bound. Ledger W121_NOUN_CLAUSE_AFTER_FILLED_OBJECT.
+
+**Alma 9:24, W121 with W319:** not an interaction defect.
+- W121 takes *decreed, / that if …* (30 words joined). W319 then gives the content clause's fronted *if*-clause its own line, *… rebel against him / that ye shall …*. That is w319 (b)'s default for a clause frame before its main clause; the joined line is 20 words, past FW-KEEP-JD's 15.
+- w321 (b) (i) already describes a content clause whose own main clause comes on a later line.
+- The round-3 must-not guards W121's own seam: no W121 site at the resumptive *that* (FW-COMPLETE). That still holds. Its assertion should test W121's sites, not line openings with W319 off.
+- The verse stays held under its three holds. It is lensed whole before any release.
+
+**Next:** rebase onto 8034e28 and run a fresh off-identity check. The three review-released verses (Alma 38:3, Alma 5:56, Mosiah 15:28) must show at their lensed lines in the rebased reach. a85 goes to Stan with the six verses, and Alma 20:12 stays held.
