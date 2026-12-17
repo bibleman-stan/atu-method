@@ -1377,8 +1377,10 @@
       "GO_WHITHER_CLAUSE_CUT": {
         "found": "2026-12-16 readers-bofm, (iii) rework probe (gates sec. 115)",
         "verses": "Ether 7:25 'go / whithersoever they would'; Hel 6:8 the other come/go first-direction site of four go/whither sites",
-        "status": "Owed, waiting on the wiki. The cut is a CLAUSAL advcl seam (seam_probe S-a; seam_sim rank 3), taken at 3 + 3 >= 5. framework's come/go rule bars 'only their first direction phrase'. Whether a *whither(soever)* clause fills that slot, so that the bar covers it, is a theory question and has gone to the wiki. Ether 7:25 keeps its static hold until the ruling.",
-        "notes": []
+        "status": "Owed, ruled. The wiki (atu-nlp-wiki 4689d21, strong) rules that a *whither(soever)* clause after a bare *come* / *go* is the verb's goal complement, a fused-relative PP, so the S-h first-direction bar covers it as written (framework FW-SEAM-SH, come/go bullet). Build: the come/go bar reads this clause too, whatever the parse labels it (advcl with a *whither(soever)* mark), and only with no particle. It is a grammar bar and holds at any length. Must-find: Ether 7:25 and Hel 6:8 join before *whithersoever*. Must-not: *go forth whither ...* (the particle carries the direction). *wherever* is not ruled. Then: a reach against current main, both lenses on whole verses, and Stan's ship question in readers-bofm (both published lines break today).",
+        "notes": [
+          "2026-12-16: ruled by the wiki 4689d21; carried into framework the same day."
+        ]
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
