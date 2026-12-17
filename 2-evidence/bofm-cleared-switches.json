@@ -1382,7 +1382,8 @@
         "verses": "Ether 7:25 'go / whithersoever they would'; Hel 6:8 the other come/go first-direction site of four go/whither sites",
         "status": "Owed, ruled. The wiki (atu-nlp-wiki 4689d21, strong) rules that a *whither(soever)* clause after a bare *come* / *go* is the verb's goal complement, a fused-relative PP, so the S-h first-direction bar covers it as written (framework FW-SEAM-SH, come/go bullet). Build: the come/go bar reads this clause too, whatever the parse labels it (advcl with a *whither(soever)* mark), and only with no particle. It is a grammar bar and holds at any length. Must-find: Ether 7:25 and Hel 6:8 join before *whithersoever*. Must-not: *go forth whither ...* (the particle carries the direction). *wherever* is not ruled. Then: a reach against current main, both lenses on whole verses, and Stan's ship question in readers-bofm (both published lines break today).",
         "notes": [
-          "2026-12-16: ruled by the wiki 4689d21; carried into framework the same day."
+          "2026-12-16: ruled by the wiki 4689d21; carried into framework the same day.",
+          "2026-12-17 SEAM_GO_WHITHER shipped, readers-bofm 6f18f9d (verified by atu-method: origin/main 6f18f9d; the commit touches only edition-flags.json, seam_sim.py and the two provenance files; live sw.js v569, unchanged). Publish diff 0: both sites held. The class closes when Ether 7:25 is released at the GO_WHITHER lines (a101, with Stan); Hel 6:8 stays held as a sec. 103 purpose-to review site."
         ]
       },
       "W53_EVEN_AFTERTHOUGHT_NOT_TAKEN": {
