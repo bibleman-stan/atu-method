@@ -546,7 +546,8 @@
           "2026-12-06 rev (w148-trail 1d263d0): bound now <=35 syllables only (within_bound). The new-referent exemption is its own switch, SEAM_W130_SHELL, 14 line changes in 7 verses (Mosiah 18:10, 21:35, Alma 24:16, 30:41, 34:41, 44:11, 47:6): HELD out of every packet until Stan rules w163. Flagged for the gate: Jacob 1:2 (concerning-phrase joins the aside, not 'touch'), Alma 43:3 'I return / to an account' (SYLLABLE_BOUND's move).",
           "2026-12-06: Stan ruled atu-nlp-wiki w163 (a) (relayed; audit pending, cd47f26): FW-MOT-REF never fires at the S-h break before a trailing phrase below the bound; the any-a/an blocker and its patch retire. On clearance SEAM_W130_SHELL retires and Mosiah 18:10 and w152 (a)'s class join without it.",
           "2026-12-06 w163 (a) cleared (52be987; Stan 'w163 - a', verified) and carried in FW-MOT-REF: SEAM_W130_SHELL and the any-a/an blocker retire; the 7 held verses join with no patch. Owed: rebuild without SHELL, into the batch gate.",
-          "2026-12-15 reconciliation: still-open. SEAM_W130 is built (revisions through 58f8173 / 3f5271b) but default off, not shipped. Receipt: seam_sim.py:4818 'W130 = os.environ.get(\"SEAM_W130\", \"0\") == \"1\"'; not in the edition-flags flags or retired list; atu-method measurement-lane.md:86 lists SEAM_W130 among the ruled switches still off Remaining: Reach, gate and ship, rebuilt without SHELL per w163 (a); must-finds Moroni 1:3, Alma 50:39, 1 Ne 3:24 (now gold)."
+          "2026-12-15 reconciliation: still-open. SEAM_W130 is built (revisions through 58f8173 / 3f5271b) but default off, not shipped. Receipt: seam_sim.py:4818 'W130 = os.environ.get(\"SEAM_W130\", \"0\") == \"1\"'; not in the edition-flags flags or retired list; atu-method measurement-lane.md:86 lists SEAM_W130 among the ruled switches still off Remaining: Reach, gate and ship, rebuilt without SHELL per w163 (a); must-finds Moroni 1:3, Alma 50:39, 1 Ne 3:24 (now gold).",
+          "2026-12-16 (gates sec. 116): Mosiah 18:28 unpinned keeps 'impart of their substance / of their own free will and good desires towards God', an S-h break below the bound with no motivation. w59 (a)'s 18-word anchor is that whole line (the wiki's coherence table, admin/coherence-2026-12-10/A-rules.md, w59 row). The 18:28 pin stays."
         ]
       },
       "PARSE_FOLD_1NE_ENGINE_MISREADS": {
@@ -1381,6 +1382,18 @@
         "notes": [
           "2026-12-16: ruled by the wiki 4689d21; carried into framework the same day."
         ]
+      },
+      "W53_EVEN_AFTERTHOUGHT_NOT_TAKEN": {
+        "found": "2026-12-16 Mosiah 18 pin reach (gates sec. 116), both lenses",
+        "verses": "Mosiah 18:9 'and in all places that ye may be in, / even until death' (the pin holds the break; unpinned, the engine joins it)",
+        "status": "Owed. FW-SEAM-SC's even-phrase bullet types this seam with this verse as its example (w53), and the S-h calibration paragraph requires BoFM's calibration to 'reproduce the break at Mosiah 18:9'. The engine does not take it. The pin on 18:9 stays until the class is built. Must-find: Mosiah 18:9.",
+        "notes": []
+      },
+      "FRONTED_FRAME_JOIN_AT_15_NOT_TAKEN": {
+        "found": "2026-12-16 Mosiah 18 pin reach (gates sec. 116), atomicity lens (low severity, at the threshold)",
+        "verses": "Mosiah 18:13 'And when he had said these words, / the Spirit of the Lord was upon him' (15 words joined, 14 without the frame-marker word)",
+        "status": "Owed. FW-KEEP-JD: 'the frame keeps its own line only when the joined line would pass 15 words' (a93 / a98, frame-marker words not counted). The released layout, which Stan's pin shares, keeps the break. Next: readers-bofm traces which step takes it, then a reach for the class. The pin on 18:13 stays until then.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."

@@ -1451,3 +1451,24 @@ The follow-up moves three verses, lensed with two planted faults; both lenses ca
 Also from this build report:
 - Switch A's movers are re-measured after W130_LOOKAHEAD lands.
 - REVIEW_RELEASED_STALE_UNHELD is owed and approved for readers-bofm to fix.
+
+## 116. Mosiah 18 pins (a41303f), reach on readers-bofm 41e6fc3, 2026-12-16
+
+FW-HANDSET yields Stan's Mosiah 18 hand edits. Unpinning changes eight verses on the site, and these were lensed whole, with Stan's pinned lines as the "now" side, judged on canon alone, plus two planted faults. Both lenses caught their plant.
+
+**Passed both, 5 verses (unpinned lines may go to Stan's ship question):** Mosiah 18:3, 18:5, 18:8, 18:17, 18:27.
+- 18:3 and 18:8: a finite purpose clause joins by default (w285), at 16 and 13 words.
+- 18:5: w59 (a)'s 23-word anchor line stays whole.
+- 18:17: an *or* renaming joins (w143 (b)); the trailing phrase joins (w130).
+- 18:27: the fronted *if*-clause joins at about 10 words (FW-KEEP-JD); there is no break after *every one* (S-h calibration).
+
+**Pins kept, 3 verses:**
+- 18:9: rejected by both lenses. The release drops "may be in, / even until death", the w53 break canon names and BoFM's calibration must reproduce. The ruled-case row binds: it comes from canon, not from the pin. Ledger W53_EVEN_AFTERTHOUGHT_NOT_TAKEN.
+- 18:28: atomicity reject. The release keeps "impart of their substance / of their own free will …", an S-h break below the bound with no motivation. w59 (a)'s 18-word anchor is that whole line (the wiki's coherence table, w59 row). The over-merge lens cleared the joins it makes but flagged the same ambiguity about the anchor's span. Ledger: note on W130_TRAILING_ADJUNCT_JOIN.
+- 18:13: atomicity reject, low severity. Its two joins are right (w152 (a)'s class; a trailing phrase), but it keeps "And when he had said these words, / the Spirit of the Lord was upon him", a frame that joins at 15 words or fewer (FW-KEEP-JD). Ledger FRONTED_FRAME_JOIN_AT_15_NOT_TAKEN.
+
+**Pins with no effect, 7 (18:1, 11, 14, 18, 25, 29, 32):** the engine gives Stan's lines, so removing them moves nothing.
+
+**Pins masked by a hold, 3 (18:2, 10, 30):** these are kept until each hold's class ships.
+
+Packet, verdicts and key: private review folder, m18-pins/lens/p1.
