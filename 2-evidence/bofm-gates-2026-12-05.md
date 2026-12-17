@@ -1410,3 +1410,23 @@ Conditions before build:
 Settled from canon: 3 Ne 2:13 and 3 Ne 3:11 drop fronted-clause breaks that join under a93 / a98 (15 words, frame-marker words not counted, FW-SIZE-FRAMECOUNT). These are drops canon allows.
 
 Found outside A: w306 (a) below the bound is released but never forced (seam_sim w130 block; w212b runs for *according to* only). Ledger W306_BELOW_BOUND_NOT_FORCED.
+
+## 113. SEAM_NOUN_APPOS_DOUBT_JOIN, verse gate on da20a6a, 2026-12-16
+
+The reach is 17 published verses, lensed as one packet with two planted faults; both lenses caught their plant.
+
+**Passed both, 10 verses:** 2 Ne 33:7, Mosiah 19:25, 21:35, Alma 43:29, 46:20, 47:6, 49:13, 56:11, Hel 2:3, Mormon 5:1.
+- Alma 47:6 and Mosiah 21:35 are canon's named joins.
+- Hel 2:3's carried layout is w324 (b)'s.
+
+**Held at published lines, 7 verses:**
+- 3 Ne 23:1, "a commandment I give unto you that ye search": the clause is postponed past the predicate, so it is w120's S-a, taken by default, not w93's doubt.
+- Alma 29:9 and 3 Ne 27:13, "this is my glory, that …": the clause may rename "this" across the copula (w120 / w187 (a)) or sit on the noun. The lenses split, so it goes to review (w244).
+- Alma 58:10, "give us strength that we might retain": a finite purpose clause weighed by length (w285, m122's 17), not a noun complement. Its line is 24 words, with an unbroken list.
+- Alma 30:40, "evidence … that there is no God, / or that Christ cometh not": the coordinated pair of clauses is stranded (FW-WT-PAIR).
+- Moroni 2:2 and Alma 56:43: carried faults. A fronted object is cut from its verb (m104; FW-SEAM-SD).
+
+Classes to build into the switch before these release:
+- (i) A noun-appos site whose clause is postponed past the predicate is w120's S-a, not a doubt site.
+- (ii) Coordinated that-clauses on one noun join or break together.
+- (iii) A that … might / should clause after a verb's object noun is read as a purpose clause under w285 where the verb is not a speech or command verb (Claude's analysis; the lenses' reading).
