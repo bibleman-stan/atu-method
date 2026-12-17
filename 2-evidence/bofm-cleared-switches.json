@@ -1396,6 +1396,12 @@
         "notes": [
           "2026-12-17 readers-bofm trace: the break comes from the input; SEAM_FRAME_JOIN frame_join_site never fires because its walk over the predicate dependents (seam_sim frame_input_join) stops on the copular predicate's own case marker (\"upon\" in \"was upon him\"). Class: a fronted frame before a non-verbal predicate. Fix under build as SEAM_FJ_NONVERBAL_PRED (default off): the predicate head's own function words after its copula do not interrupt. Must-find Mosiah 18:13; must-nots 2 Ne 9:16 (interposed for-clause), a clausal dependent of the predicate, and a joined line past 15 words."
         ]
+      },
+      "ENGINE_M107_PAIR_JOINED": {
+        "found": "2026-12-17 switch A verse gate (gates sec. 117), over-merge lens",
+        "verses": "Alma 51:14 'when Moroni saw this, and also saw that the Lamanites were coming into the borders of the land' (the engine's own join, exposed when switch A takes the verse off review; held at published lines); Alma 42:28 'If he has desired to do evil, and has not repented in his days' (held, waiting on the wiki)",
+        "status": "Owed. FW-WT-PAIR's limit: 'Two verbs that each carry an object, oblique or clausal complement still split (m107, Stan's reading; Mosiah 18:16), whatever the coordinator'. The engine joins a pair at Alma 51:14 where each verb carries its own complement. Alma 42:28 turns on whether a time adjunct ('in his days' on intransitive 'repented') counts as m107's 'oblique'; that question is with the wiki. Next: readers-bofm traces which step joins 51:14, then a reach for the class.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."

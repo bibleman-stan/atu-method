@@ -1472,3 +1472,18 @@ FW-HANDSET yields Stan's Mosiah 18 hand edits. Unpinning changes eight verses on
 **Pins masked by a hold, 3 (18:2, 10, 30):** these are kept until each hold's class ships.
 
 Packet, verdicts and key: private review folder, m18-pins/lens/p1.
+
+## 117. SEAM_OUTER_RULED_PHRASE (switch A), verse gate on readers-bofm 41e6fc3 plus the review-released fix, 2026-12-17
+
+The reach is 9 verses, published and pregold alike. They were lensed whole with two planted faults, and both lenses caught their plant. Alma 4:14 and Alma 38:3 no longer move: the REVIEW_RELEASED_STALE_UNHELD fix holds their lensed lines.
+
+**Passed both, 7 verses:** 2 Ne 9:3, Alma 57:36, Alma 62:1, Hel 7:14, 3 Ne 2:13, 3 Ne 4:18, 3 Ne 8:12.
+- Each takes the *because of* break that w242 (a) / w306 (a) name, at a joined line of about 20 syllables or more. Each phrase closes a main or purpose clause, never a relative clause.
+- Alma 57:36 drops the break before *that we might not all perish*. The joined line is 15 words, and a finite purpose clause joins by default (w285; FW-KEEP-CEIL's calibration point is 17).
+- 3 Ne 2:13 and Alma 62:1 join a fronted clause after *And it came to pass that*, at 15 and 13 words with the frame-marker words not counted (FW-SIZE-FRAMECOUNT; FW-KEEP-JD). 3 Ne 2:13 sits at the threshold, as sec. 112 recorded.
+
+**Held at published lines, 2 verses:**
+- Alma 51:14, over-merge reject. Taking the verse off review exposes the engine's own join "when Moroni saw this, and also saw that the Lamanites were coming into the borders of the land". Each verb carries its own complement, so the pair splits (FW-WT-PAIR's m107 limit). Ledger ENGINE_M107_PAIR_JOINED.
+- Alma 42:28, over-merge reject on doubt. This is the engine's own join "If he has desired to do evil, and has not repented in his days". Both members are within 6 words; the join stands only if *in his days*, a time adjunct on an intransitive verb, is not an "oblique" in m107's sense. That reading has gone to the wiki. Until it rules, the words stay as published.
+
+Switch A ships with these two held statically.
