@@ -1415,12 +1415,6 @@
         "verses": "all finite purpose advcls on the JD gate (oral band)",
         "status": "Owed. A finite purpose advcl is released by SEAM_M119 R5 at a fixed 17 words (oral only), while the (iii) sites use the ordinary join weight. FW-KEEP-CEIL: a former ceiling is \"a calibration point ... not a cut-off: m122's 17 for a finite purpose clause\". Next: move the purpose advcl onto the same weight (oral and silent), default-off, then a reach and the lenses. Expect a wide reach, so it ships on its own.",
         "notes": []
-      },
-      "ENGINE_TO_PHRASE_CUT_AFTER_NOUN_OBJ": {
-        "found": "2026-12-17 (iii) weight + GO_WHITHER verse gate (gates sec. 118), atomicity lens",
-        "verses": "Hel 6:8 engine 'and thus they did have free intercourse one with another, / to buy and to sell, and to get gain, according to their desire.' (held at published lines)",
-        "status": "Owed. The engine breaks before a to-infinitive that follows a noun-phrase object ('have free intercourse one with another / to buy'). Read as a purpose phrase, FW-PURPOSE-TO keeps it with its verb (a plain phrase is not something between). Read as an infinitive on the noun, FW-PURPOSE-TO's attachment caveat sends a site in that position to review, not to a break. Either way the engine may not take it. Next: readers-bofm traces which step takes it, then a reach.",
-        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
@@ -2988,6 +2982,12 @@
           "Closed 2026-12-15 (atu-method's ruling): satisfied. The writing-verb part is w341; the three anchor breaks are pinned or held and the engine makes none (2026-12-15 probe), so no structural bar for motion/placing verbs is owed before a length release; reopen if an engine run makes such a break."
         ],
         "state": "closed"
+      },
+      "ENGINE_TO_PHRASE_CUT_AFTER_NOUN_OBJ": {
+        "found": "2026-12-17 (iii) weight + GO_WHITHER verse gate (gates sec. 118), atomicity lens",
+        "verses": "Hel 6:8 engine 'and thus they did have free intercourse one with another, / to buy and to sell, and to get gain, according to their desire.' (held at published lines)",
+        "status": "Closed 2026-12-17, misfiled: not an engine defect. readers-bofm trace (96dcd54, trace_hel_6_8.out): the cut falls at a SEAM_PURPOSE_TO_JOIN review site (purpose-to-review.txt, row from gates sec. 103: \"not purpose: a renaming (both raters, low)\"). FW-PURPOSE-TO sends a to-infinitive directly after a noun-phrase object to review until its reading is settled. Under the renaming reading the break is one of Stan's chosen types; under the purpose reading w259 joins. Hel 6:8 stays at its published lines under its hold. The GO_WHITHER join there waits until the review row leaves by m152's exit: a lever-2 relabel if it is a noun's infinitive, or a settled reading.",
+        "notes": []
       }
     }
   },
