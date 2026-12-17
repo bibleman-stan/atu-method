@@ -1395,15 +1395,6 @@
           "2026-12-17 SEAM_W285_INTERROG_RESULT built: 3 sites change class (2 Ne 8:12, Mosiah 11:27 -> result, whose engine lines then equal their held published lines, so their holds lift once it ships; Jacob 7:14 changes class, not lines). Ruled: Jacob 7:14's parse hangs the question on 'tempt' and offers no seam at 'that' - a lever 2 candidate for the standing sweep loop (m205), not a published-line call; the unbuilt perfect arm ('what have I done, that') is acceptable with no corpus site, noted in the switch."
         ]
       },
-      "GO_WHITHER_CLAUSE_CUT": {
-        "found": "2026-12-16 readers-bofm, (iii) rework probe (gates sec. 115)",
-        "verses": "Ether 7:25 'go / whithersoever they would'; Hel 6:8 the other come/go first-direction site of four go/whither sites",
-        "status": "Owed, ruled. The wiki (atu-nlp-wiki 4689d21, strong) rules that a *whither(soever)* clause after a bare *come* / *go* is the verb's goal complement, a fused-relative PP, so the S-h first-direction bar covers it as written (framework FW-SEAM-SH, come/go bullet). Build: the come/go bar reads this clause too, whatever the parse labels it (advcl with a *whither(soever)* mark), and only with no particle. It is a grammar bar and holds at any length. Must-find: Ether 7:25 and Hel 6:8 join before *whithersoever*. Must-not: *go forth whither ...* (the particle carries the direction). *wherever* is not ruled. Then: a reach against current main, both lenses on whole verses, and Stan's ship question in readers-bofm (both published lines break today).",
-        "notes": [
-          "2026-12-16: ruled by the wiki 4689d21; carried into framework the same day.",
-          "2026-12-17 SEAM_GO_WHITHER shipped, readers-bofm 6f18f9d (verified by atu-method: origin/main 6f18f9d; the commit touches only edition-flags.json, seam_sim.py and the two provenance files; live sw.js v569, unchanged). Publish diff 0: both sites held. The class closes when Ether 7:25 is released at the GO_WHITHER lines (a101, with Stan); Hel 6:8 stays held as a sec. 103 purpose-to review site."
-        ]
-      },
       "W53_EVEN_AFTERTHOUGHT_NOT_TAKEN": {
         "found": "2026-12-16 Mosiah 18 pin reach (gates sec. 116), both lenses",
         "verses": "Mosiah 18:9 'and in all places that ye may be in, / even until death' (the pin holds the break; unpinned, the engine joins it)",
@@ -1417,7 +1408,8 @@
         "notes": [
           "2026-12-17 readers-bofm trace: the break comes from the input; SEAM_FRAME_JOIN frame_join_site never fires because its walk over the predicate dependents (seam_sim frame_input_join) stops on the copular predicate's own case marker (\"upon\" in \"was upon him\"). Class: a fronted frame before a non-verbal predicate. Fix under build as SEAM_FJ_NONVERBAL_PRED (default off): the predicate head's own function words after its copula do not interrupt. Must-find Mosiah 18:13; must-nots 2 Ne 9:16 (interposed for-clause), a clausal dependent of the predicate, and a joined line past 15 words.",
           "2026-12-17 gates sec. 121: SEAM_FJ_NONVERBAL_PRED built; six joins pass 15 (Mosiah 29:27, Alma 39:6, Alma 60:12, Mosiah 2:17, Mosiah 23:25, 2 Ne 28:3) because W319's bars exempt them from its length grade. Ruled: the switch tests its own joined line against FW-KEEP-JD's 15 directly (SEAM_W319_LEN's measure); W319's bars license no join; the switch fuses no other interveners (conjoined frame parts, stacked frames). Corpus must-nots: Alma 39:6, Mosiah 23:25, Mosiah 29:27 identical on and off. Alma 30:9 restated fixture accepted; Alma 32:26 guard row reverts (about 19 words joined, past 15). Expected published reach: Alma 13:20, 22:3, 30:9, 62:23, 3 Ne 27:8, Mormon 8:17, Moroni 7:11.",
-          "2026-12-17 gates sec. 127: SEAM_FJ_NONVERBAL_PRED rebuilt; seven published movers pass both lenses; knock-on guard accepted on conditions; go after a85. Closes when live and Mosiah 18:13's pin question is settled."
+          "2026-12-17 gates sec. 127: SEAM_FJ_NONVERBAL_PRED rebuilt; seven published movers pass both lenses; knock-on guard accepted on conditions; go after a85. Closes when live and Mosiah 18:13's pin question is settled.",
+          "2026-12-17 a100 live (52f4d4a, sw v572), verified: Mosiah 18:3, 5, 8, 17, 27 at the sec. 116 lensed shapes; 18:18/25/32 kept by UD-fold stored lines equal to their old pins; 18:13's pin stays until SEAM_FJ_NONVERBAL_PRED ships."
         ]
       },
       "ENGINE_M107_PAIR_JOINED": {
@@ -3110,6 +3102,15 @@
         "status": "Closed 2026-12-17 as already covered: readers-bofm built SEAM_W285_NOUN_PURPOSE (default off, private builds/parallel-2026-12-17/w285-noun-purpose/; 7 calibration checks incl. Alma 58:10 and Ether 7:25 class purpose with lines unchanged) and found the noun-attached purpose class already joined by (iii) plus SEAM_NP_PURPOSE_WEIGHT (since gates sec. 115/118): 140 noun six-modal that-clauses, the noun-appos kind changes at 0 sites, expected reach 0. 7c3e509's premise that these clauses break does not hold in this engine. A switch that moves no line is not shipped; the build is parked. Its open questions (88 heads undecided by the be test without a lexicon - intent, wisdom, covenant, way, oath, law, prayer, manner, order, authority...; Mosiah 14:2's negative matrix with should) change no line today, so they are not adjudicated; they reopen only if a later change makes a line depend on the class. Builder readings accepted for the record: an advcl after the verb fills the gap (Ether 7:25); a noun carried by a preposition makes 'in which' possible, so FW-UNSURE (Alma 60:8).",
         "notes": [
           "2026-12-17 the wiki (9c24cd2): the join is the class default before length is weighed. Corrected calibration: Alma 58:10 and Ether 7:25 are class must-finds (purpose) AND line must-nots (FW-KEEP-CEIL's weighing keeps their breaks: about 24 and 23 words joined); the switch joins only under the FW-KEEP-CEIL / graded-weight weighing."
+        ]
+      },
+      "GO_WHITHER_CLAUSE_CUT": {
+        "found": "2026-12-16 readers-bofm, (iii) rework probe (gates sec. 115)",
+        "verses": "Ether 7:25 'go / whithersoever they would'; Hel 6:8 the other come/go first-direction site of four go/whither sites",
+        "status": "Closed 2026-12-17: SEAM_GO_WHITHER shipped (readers-bofm 6f18f9d) and Ether 7:25 released at its lines by a100+a101 (52f4d4a, sw v572). Verified live by atu-method: books/ether.html equals the repo after CR strip; Ether 7:25 reads '…which gave power unto the prophets / that they should go whithersoever they would; / and by this cause the people were brought unto repentance.' Hel 6:8 stays held as a sec. 103 purpose-to review site.",
+        "notes": [
+          "2026-12-16: ruled by the wiki 4689d21; carried into framework the same day.",
+          "2026-12-17 SEAM_GO_WHITHER shipped, readers-bofm 6f18f9d (verified by atu-method: origin/main 6f18f9d; the commit touches only edition-flags.json, seam_sim.py and the two provenance files; live sw.js v569, unchanged). Publish diff 0: both sites held. The class closes when Ether 7:25 is released at the GO_WHITHER lines (a101, with Stan); Hel 6:8 stays held as a sec. 103 purpose-to review site."
         ]
       }
     }
