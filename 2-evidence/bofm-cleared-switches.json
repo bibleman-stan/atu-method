@@ -1412,17 +1412,6 @@
           "2026-12-17 a100 live (52f4d4a, sw v572), verified: Mosiah 18:3, 5, 8, 17, 27 at the sec. 116 lensed shapes; 18:18/25/32 kept by UD-fold stored lines equal to their old pins; 18:13's pin stays until SEAM_FJ_NONVERBAL_PRED ships."
         ]
       },
-      "ENGINE_M107_PAIR_JOINED": {
-        "found": "2026-12-17 switch A verse gate (gates sec. 117), over-merge lens",
-        "verses": "Alma 51:14 'when Moroni saw this, and also saw that the Lamanites were coming into the borders of the land' (the engine's own join, exposed when switch A takes the verse off review; held at published lines); Alma 42:28 'If he has desired to do evil, and has not repented in his days' (held, waiting on the wiki)",
-        "status": "Owed. FW-WT-PAIR's limit: 'Two verbs that each carry an object, oblique or clausal complement still split (m107, Stan's reading; Mosiah 18:16), whatever the coordinator'. The engine joins a pair at Alma 51:14 where each verb carries its own complement. Alma 42:28 turns on whether a time adjunct ('in his days' on intransitive 'repented') counts as m107's 'oblique'; that question is with the wiki. Next: readers-bofm traces which step joins 51:14, then a reach for the class.",
-        "notes": [
-          "2026-12-17 readers-bofm trace (HEAD 96dcd54): Alma 51:14 is joined by SEAM_FRAME_JOIN v2 (2), the whole-frame freeze (frame_input_join joins the input break inside the when-frame; FRAME_WHOLE refuses every inside seam), though FRAME_BOUND is False and the frame does not join its main clause on the line. Approved fix, default-off: the freeze holds only while the frame's join holds (within the bound); past the bound the frame's inside seams follow their own rules (the engine's own ruling (1): inside a frame each seam follows its own rule). Must-find Alma 51:14 splits before and also saw; must-not 1 Ne 15:24 (within-bound frame stays whole).",
-          "2026-12-17 the wiki (atu-nlp-wiki 7c062d5, strong): m107 counts any oblique, adjuncts included, so Alma 42:28 splits; its published lines are right and the engine join is wrong. Carried into FW-WT-PAIR. Alma 42:28 (if-frame on its own line, inside pair joined) is a second must-find for the whole-frame freeze fix.",
-          "2026-12-17 gates sec. 122: SEAM_FJ_FREEZE_ON_BOUND built (default off, off byte-identical). Ruled: drop the bound term; the freeze holds only while the frame joins its main clause on the laid-out line (the save bullet under FW-KEEP-JD: 'the fronted frames ... that still join'); a frame W319 cuts from its main clause lifts, within the bound too. 1 Ne 15:24 becomes a must-find (both members carry an oblique, m107; Stan's 2026-12-10 pin); the replacement must-not is a frame that still joins with a seam inside it. Four calibration-fixture rows in protections.json accepted. Hel 13:26 (published mover) is licensed by FW-WT-PAIR's limit; the lenses decide.",
-          "2026-12-17 gates sec. 126: SEAM_FJ_FREEZE_ON_BOUND rebuilt; Alma 51:14 and Alma 42:28 must-finds pass in calibration; 32 of 42 published movers pass both lenses; the ten held are FJ_LIFT_INSIDE_FRAME_RULES. Closes when the switch ships and is verified live."
-        ]
-      },
       "PURPOSE_R5_CUTOFF_NOT_WEIGHT": {
         "found": "2026-12-17 readers-bofm build report (iii-weigh2)",
         "verses": "all finite purpose advcls on the JD gate (oral band)",
@@ -3117,6 +3106,17 @@
         "notes": [
           "2026-12-16: ruled by the wiki 4689d21; carried into framework the same day.",
           "2026-12-17 SEAM_GO_WHITHER shipped, readers-bofm 6f18f9d (verified by atu-method: origin/main 6f18f9d; the commit touches only edition-flags.json, seam_sim.py and the two provenance files; live sw.js v569, unchanged). Publish diff 0: both sites held. The class closes when Ether 7:25 is released at the GO_WHITHER lines (a101, with Stan); Hel 6:8 stays held as a sec. 103 purpose-to review site."
+        ]
+      },
+      "ENGINE_M107_PAIR_JOINED": {
+        "found": "2026-12-17 switch A verse gate (gates sec. 117), over-merge lens",
+        "verses": "Alma 51:14 'when Moroni saw this, and also saw that the Lamanites were coming into the borders of the land' (the engine's own join, exposed when switch A takes the verse off review; held at published lines); Alma 42:28 'If he has desired to do evil, and has not repented in his days' (held, waiting on the wiki)",
+        "status": "Closed 2026-12-17: SEAM_FJ_FREEZE_ON_BOUND shipped (readers-bofm 5655d3b, sw v573). Verified live by atu-method: the nine changed book pages equal the repo after CR strip; a calibrated extractor (plain and Isaiah-parallel line markup) reads the 33 published movers at their lensed lines (3 Ne 14:24 differs only in the site's em-dash rendering of '--') and the 9 FJ_LIFT_INSIDE_FRAME_RULES holds at their published lines. The engine's must-finds (Alma 51:14, Alma 42:28) pass in calibration; their page lines follow the m204 hold-release campaign.",
+        "notes": [
+          "2026-12-17 readers-bofm trace (HEAD 96dcd54): Alma 51:14 is joined by SEAM_FRAME_JOIN v2 (2), the whole-frame freeze (frame_input_join joins the input break inside the when-frame; FRAME_WHOLE refuses every inside seam), though FRAME_BOUND is False and the frame does not join its main clause on the line. Approved fix, default-off: the freeze holds only while the frame's join holds (within the bound); past the bound the frame's inside seams follow their own rules (the engine's own ruling (1): inside a frame each seam follows its own rule). Must-find Alma 51:14 splits before and also saw; must-not 1 Ne 15:24 (within-bound frame stays whole).",
+          "2026-12-17 the wiki (atu-nlp-wiki 7c062d5, strong): m107 counts any oblique, adjuncts included, so Alma 42:28 splits; its published lines are right and the engine join is wrong. Carried into FW-WT-PAIR. Alma 42:28 (if-frame on its own line, inside pair joined) is a second must-find for the whole-frame freeze fix.",
+          "2026-12-17 gates sec. 122: SEAM_FJ_FREEZE_ON_BOUND built (default off, off byte-identical). Ruled: drop the bound term; the freeze holds only while the frame joins its main clause on the laid-out line (the save bullet under FW-KEEP-JD: 'the fronted frames ... that still join'); a frame W319 cuts from its main clause lifts, within the bound too. 1 Ne 15:24 becomes a must-find (both members carry an oblique, m107; Stan's 2026-12-10 pin); the replacement must-not is a frame that still joins with a seam inside it. Four calibration-fixture rows in protections.json accepted. Hel 13:26 (published mover) is licensed by FW-WT-PAIR's limit; the lenses decide.",
+          "2026-12-17 gates sec. 126: SEAM_FJ_FREEZE_ON_BOUND rebuilt; Alma 51:14 and Alma 42:28 must-finds pass in calibration; 32 of 42 published movers pass both lenses; the ten held are FJ_LIFT_INSIDE_FRAME_RULES. Closes when the switch ships and is verified live."
         ]
       }
     }
