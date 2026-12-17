@@ -209,3 +209,19 @@ readers-bofm's input-guard calibration demotes a failed fixture to a printed not
 **The class:** an escape hatch whose trigger set grows monotonically (here, a list the release train appends to on every retirement) ends up always open. The litmus extends default #6's "a zero is a claim too": a gate that has not failed in a long time must show that it *can* fail. Any check with a "demote to note when X" branch must assert in its own calibration that, in a normal run, X is false and a planted failure raises.
 
 **What caught it:** readers-bofm's own fixture work, prompted by atu-method's "no-op notes are not allowed". Not a release check: the v5 diff and the live check see output, never whether a self-check still bites.
+
+### [2026-12-17] Three gates that reported clean without looking, in one day
+
+Three checks gave a clean answer they had not earned:
+- **readers-bofm's udtools helper** looked for its validator at a path that does not exist inside a worktree and reported "0 errors". Every lever 2 record gated from a worktree had a vacuous pass. The re-check on main found today's records clean, but two older folds had each left a new level 3 error.
+- **atu-method's own break comparator** split words on whitespace while the project's word identity counts a dash as its own token, so it reported four dash-junction verses as word changes. The supposed "anomaly" cost a trace.
+- **A switch built for a class the engine already handled** (SEAM_W285_NOUN_PURPOSE): a full build and calibration before anyone measured that 0 sites would change.
+
+**The class:** a check, or a build, whose premise is never tested before its result is trusted. This is default #6's "a zero is a claim too", widened to the PREMISE of a piece of work.
+
+**The rules taken:**
+- every gate asserts that its tool exists, and it must catch a planted failure before it reports (the udtools helper now refuses otherwise);
+- a comparator uses the project's own identity normalization (lens_packet W);
+- a builder's first step is the line-effect estimate, and it stops and reports before writing a switch that would move nothing (now in readers-bofm's builder briefs).
+
+**What caught them:** readers-bofm's planted-error rerun, its trace of the four verses, and its builder's own estimate. All three were caught before any line moved.
