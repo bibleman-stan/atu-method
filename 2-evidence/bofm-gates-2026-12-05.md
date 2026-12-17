@@ -1503,3 +1503,20 @@ Three movers were lensed whole against their published lines, with two planted f
 - The fixed 17-word release of purpose advcls (SEAM_M119 R5, oral only) is a cut-off that FW-KEEP-CEIL rules out. It moves onto the same weight later, as its own measured change. Ledger PURPOSE_R5_CUTOFF_NOT_WEIGHT.
 - A D3 seam releasing earlier than an average seam is how FW-KEEP-CEIL works ("the release point varies by verse"). The must-find "about 14 words stays joined" was meant for an average seam, so its fixture must be one.
 - SEAM_GO_WHITHER may ship on its own. It is a grammar bar and its published reach is 0. Ether 7:25 then goes to Stan's ship question at its lensed lines, provided the engine with GO_WHITHER alone gives exactly those lines.
+
+## 119. Switch A live; the graded purpose weight and the purpose/result discriminator, on readers-bofm 22663cb, 2026-12-17
+
+**Switch A is live** at readers-bofm 22663cb, sw v569. The live 2nephi and 3nephi pages equal the build (CR stripped). 2 Ne 9:3 and 3 Ne 8:12 show sec. 117's lensed lines word for word.
+
+**SEAM_NP_PURPOSE_WEIGHT, graded: accepted.**
+- A flat weight cannot land at 17 words in the oral band, because its length curve is flat from 14 to 25 words. The weight therefore grows below 17: w(n) = w17 + 0.5·max(0, 17−n).
+- An average seam releases from 17 words in both bands, and a D3 seam from 15. That is FW-KEEP-CEIL's calibration point, and its "the release point varies by verse".
+- Mosiah 8:18 is joined in both bands, and Alma 58:10 keeps its break.
+- Reach is 0 published and 0 pregold. The 0.5 slope is ours.
+- It ships after SEAM_GO_WHITHER, with no page change.
+
+**W285_DISC, the purpose/result discriminator:**
+- **(ii) FW-UNSURE governs, not sec. 118's "go to review".** "Where it is unsure whether a break would part a thought, no break is made; the line stays long." The 11 unsure sites keep their words together and are listed in the reach report. Every mover is lensed whole. Past the outer bound, FW-SIZE-OUTER's review route applies ("in doubt the words stay together"). No ruling names a break at any of these sites. The build is rerun and its reach re-measured.
+- **(i) Is a negated *can / could* clause after an agent's act a purpose clause?** That is a theory question, sent to the wiki. Until it rules, *can / could / would* with a negator stays outside the widening. Ether 3:22, Alma 50:4, Alma 57:9, Ether 9:33, 2 Ne 25:20, 2 Ne 25:28 and Alma 5:43 stay at their published lines. The widening under-reaches there, and nothing regresses.
+- The 3 Ne 18:38 trace is accepted: SEAM_W319's post-layout step (w332 (a)) reacts to the longer line. Under the discriminator the verse does not move.
+- The ship order stands: GO_WHITHER, then the weight, then the discriminator once its rebuilt movers pass the lenses.
