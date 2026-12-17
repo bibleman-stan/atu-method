@@ -1634,3 +1634,30 @@ The rebuild follows the FW-REASON sub-bullet as labelled at 915c138. Its gates p
 **a102 trimmed:** Alma 50:5, Hel 11:25, 3 Ne 3:25, Hel 4:18 and Mormon 1:18 leave. Each now has a rule class, and no line depends on it. Alma 24:11 stays (unsure).
 
 **Next:** ship W285_DISC with 2 Ne 8:12 and Mosiah 11:27 static-held, after the lever 2 ship. The reach must show the six passing movers only.
+
+## 126. SEAM_FJ_FREEZE_ON_BOUND rebuilt to sec. 122, verse gate on readers-bofm b2e4686, 2026-12-17
+
+The freeze now lifts whenever W319 cuts a frame from its main clause. The rebuild's gates pass: the switch-off run is byte-identical; with the switch on, anchors are 0 red (C3 aside), A7 is equal, parity goes 25,201 to 25,249, and the ruled cases are 0 failing / 1 pending. All eight review-released verses stay at their lensed lines. The published reach is 42 verses, with no review hold lifted. The 42 were lensed whole in four batches, each with two planted faults. All eight planted faults were caught. The over-merge lens rejected no real verse; the atomicity lens rejected ten. Packets: private fj-freeze-on-bound/rebuild/lens/p0-p3.
+
+**Rulings on the build:**
+- 1 Ne 15:24 splitting in the oral band only is accepted. m107 runs in oral only, and widening it is no part of sec. 122 (1).
+- W319's calibration must not run with this switch off; that blinds the check. Its Ether 12:31 and Hel 13:26 must-nots are restated to test W319's own step (W319 adds no break inside the frame), as sec. 120 asked at Alma 9:24. Both verses pass both lenses.
+- Anchor C3 (Moroni 10:32 oral) moves only after a lens. Its lines are owed, and ship-on-extras waits on them.
+
+**Pass both lenses (32):** 1 Ne 17:50, 18:12, 19:14, 19:20, 22:31; 2 Ne 2:18, 9:24, 26:10; Jacob 7:21; Mosiah 11:25; Alma 7:17, 12:35, 14:29, 26:27, 33:21, 57:34, 62:24; Hel 5:24, 13:26; 3 Ne 4:28, 9:11, 14:24, 18:13, 18:20, 19:13, 27:6; Mormon 9:29; Ether 2:15, 5:5, 12:27, 12:31, 15:30. Hel 13:26 and Ether 12:31 are the two first-build W319 misfires; 1 Ne 15:24 moves in the engine only (pinned).
+
+**Held at published lines (10), by the atomicity lens:**
+- Bare pairs split, against FW-WT-PAIR (2):
+  - Alma 29:10 *truly penitent / and coming to the Lord their God* (an adjective member carries nothing, so m107 does not apply);
+  - Alma 55:15 *that they were all drunken, / and were in a deep sleep* (a copular predicate is no oblique; atu-method's ruling, confirmed by the lens);
+  - 3 Ne 13:30 *which today is / and tomorrow is cast into the oven* (*is* bare).
+- FW-SHARED-WORD not applied: 3 Ne 12:40 *sue thee at the law / and take away thy coat*. The two share *will* written once, and each phrase is 6 words or fewer (w263).
+- A pair under a fused *whosoever*: Mosiah 26:35, and Alma 14:8 (which also leaves the 3-word line *and whosoever believed*). FW-REL-PAIR (w261) is written for *who* and *which*; whether it reaches *whosoever* goes to the wiki, and in doubt the words stay together.
+- A required complement cut: 2 Ne 17:16 *before the child shall know / to refuse the evil* (FW-BAR-COMP, a clausal object).
+- A participle cut from an indefinite head: Mosiah 29:7 *if there should be another / appointed in his stead* (FW-BAR-REL; the indefinite head goes to review).
+- An appositive cut below the bound: 2 Ne 27:34 *the work of my hands*. w159 (a) names the verse as one line.
+- A relative in doubt between describing and identifying: 2 Ne 32:8 *the Spirit / which teacheth a man to pray*, set against *the evil spirit*. The lens called this its softest reject; in doubt the words stay together.
+
+**Why they fail:** these are the engine's own rules once the freeze lifts. Seams frozen until now meet pair and sharing rules the engine applies only partly (pair_join, FW-SHARED-WORD), and bars it does not check inside a frame line. Ledger FJ_LIFT_INSIDE_FRAME_RULES.
+
+**Next:** ship with the ten static-held, once C3 is lensed. The reach must show exactly the 32. Then verify on the live site.

@@ -1413,7 +1413,8 @@
         "notes": [
           "2026-12-17 readers-bofm trace (HEAD 96dcd54): Alma 51:14 is joined by SEAM_FRAME_JOIN v2 (2), the whole-frame freeze (frame_input_join joins the input break inside the when-frame; FRAME_WHOLE refuses every inside seam), though FRAME_BOUND is False and the frame does not join its main clause on the line. Approved fix, default-off: the freeze holds only while the frame's join holds (within the bound); past the bound the frame's inside seams follow their own rules (the engine's own ruling (1): inside a frame each seam follows its own rule). Must-find Alma 51:14 splits before and also saw; must-not 1 Ne 15:24 (within-bound frame stays whole).",
           "2026-12-17 the wiki (atu-nlp-wiki 7c062d5, strong): m107 counts any oblique, adjuncts included, so Alma 42:28 splits; its published lines are right and the engine join is wrong. Carried into FW-WT-PAIR. Alma 42:28 (if-frame on its own line, inside pair joined) is a second must-find for the whole-frame freeze fix.",
-          "2026-12-17 gates sec. 122: SEAM_FJ_FREEZE_ON_BOUND built (default off, off byte-identical). Ruled: drop the bound term; the freeze holds only while the frame joins its main clause on the laid-out line (the save bullet under FW-KEEP-JD: 'the fronted frames ... that still join'); a frame W319 cuts from its main clause lifts, within the bound too. 1 Ne 15:24 becomes a must-find (both members carry an oblique, m107; Stan's 2026-12-10 pin); the replacement must-not is a frame that still joins with a seam inside it. Four calibration-fixture rows in protections.json accepted. Hel 13:26 (published mover) is licensed by FW-WT-PAIR's limit; the lenses decide."
+          "2026-12-17 gates sec. 122: SEAM_FJ_FREEZE_ON_BOUND built (default off, off byte-identical). Ruled: drop the bound term; the freeze holds only while the frame joins its main clause on the laid-out line (the save bullet under FW-KEEP-JD: 'the fronted frames ... that still join'); a frame W319 cuts from its main clause lifts, within the bound too. 1 Ne 15:24 becomes a must-find (both members carry an oblique, m107; Stan's 2026-12-10 pin); the replacement must-not is a frame that still joins with a seam inside it. Four calibration-fixture rows in protections.json accepted. Hel 13:26 (published mover) is licensed by FW-WT-PAIR's limit; the lenses decide.",
+          "2026-12-17 gates sec. 126: SEAM_FJ_FREEZE_ON_BOUND rebuilt; Alma 51:14 and Alma 42:28 must-finds pass in calibration; 32 of 42 published movers pass both lenses; the ten held are FJ_LIFT_INSIDE_FRAME_RULES. Closes when the switch ships and is verified live."
         ]
       },
       "PURPOSE_R5_CUTOFF_NOT_WEIGHT": {
@@ -1434,12 +1435,20 @@
         "found": "2026-12-17 readers-bofm pair audit of SEAM_FJ_FREEZE_ON_BOUND (gates sec. 122)",
         "verses": "Alma 32:41 silent band 'with great diligence, / and with patience' (both members bare, 3 and 2 words; masked by overrides.json, ud-fold and held-lines)",
         "status": "Owed. FW-WT-PAIR (2): a pair whose members are each within 6 words 'stays on one line'. pair_join closes an input break only when the joined line is the pair itself, so a pair with other words on its line keeps the input break. Fix as its own default-off switch with its own reach. Must-find Alma 32:41 (silent); must-not a pair FW-WT-PAIR's limit splits (Alma 42:28).",
-        "notes": []
+        "notes": [
+          "2026-12-17 gates sec. 126: Alma 55:15 (copular pair) ruled a bare pair; Mosiah 27:23 'two days / and two nights' masked; both go with this class if readers-bofm's trace shows the same pair_join gap."
+        ]
       },
       "LEVER2_INPUT_BREAKS_STALE": {
         "found": "2026-12-17 readers-bofm trace of Alma 8:10 after the lever 2 ruled records (gates sec. 124)",
         "verses": "Alma 8:10 'mighty prayer, / that he would pour out his Spirit' (input break placed from the pre-correction parse); the class is every input break in a book a lever 2 correction touched",
         "status": "Owed. v4-assembled is generated from the parse and committed; publish_edition reads it and never regenerates it, and no lever 2 commit has regenerated it (3cd3237, bbba1c9, 0286078, 3b122cf carry ledger + v0-cache + conllu only). So a lever 2 correction reaches seams inside an input line but never an input break the generator placed from the old parse. Ruled (atu-method): the fix is the general one, regenerate v4-assembled from the corrected parse for the books a lever 2 ship touches; a narrow input pass for one shape (the trace's candidate (a)) is refused as a fly-swat, and at Alma 8:10 it would move the cut to 'people / who', a relative from its noun. Next: measure first - regenerate v4-assembled for the touched books to a scratch path and report the input-break diff against the committed file, per book; no write to the committed file until that reach is lensed. Alma 8:10 stays static-held under this class.",
+        "notes": []
+      },
+      "FJ_LIFT_INSIDE_FRAME_RULES": {
+        "found": "2026-12-17 SEAM_FJ_FREEZE_ON_BOUND verse gate (gates sec. 126), atomicity lens",
+        "verses": "Alma 29:10, Alma 55:15, 3 Ne 13:30 (bare pairs split); 3 Ne 12:40 (FW-SHARED-WORD); Mosiah 26:35, Alma 14:8 (pairs under whosoever); 2 Ne 17:16 (know / to-complement); Mosiah 29:7 (indefinite head / participle); 2 Ne 27:34 (appositive, w159 (a)); 2 Ne 32:8 (describing or identifying relative)",
+        "status": "Owed. Once the freeze lifts, seams inside a frame line follow rules the engine applies only partly there. Ten published verses are static-held at published lines. Next: readers-bofm traces each sub-class (pair_join and FW-SHARED-WORD first, as three verses share them); the whosoever question is with the wiki; each fix default-off with its own must-finds from this list.",
         "notes": []
       }
     },
