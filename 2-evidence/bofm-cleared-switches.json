@@ -1497,6 +1497,12 @@
         "verses": "Alma 9:25 (probed: the fronted 'And now for this cause, that ye may not be destroyed,' loses its own line and the opening line grows to about 25 words); 2 Ne 10:15 and Hel 12:22 are the same fronted 'for this cause, that ...' shape (W96) and a104 verses, to be confirmed in the bundle dry run",
         "reach_verses": 3,
         "status": "Owed (engine rule). kind_at finds a frame's head only as advcl or dislocated, so a more correct parse (the that-clause as the content of its fronted noun) makes the layout worse. Rule to build: a fronted noun with its content or purpose clause, before the main clause, lays out as a frame (W96's fronted 'for this cause, that ...'). Until it ships, each verse that moves is held at its published lines by name, with this class as its exit (atu-method ruling 2026-12-18, bundle collision 2 (c)). The records stay: they are right as parses."
+      },
+      "W121_SITE_IDS_ID_REUSE": {
+        "found": "2026-12-18 the parallel-publishing builder (readers-bofm): seam_sim adds id(token) to W121_SITE_IDS without holding the token, never clears the set, and later matches it against the current verse's token ids",
+        "verses": "none observed (every real publish so far has equalled its dry-run keep); possible wherever W121 runs, because a freed token's id can be reused by a later token",
+        "reach_verses": 0,
+        "status": "Owed (determinism). Fix: key by id but hold the token (id -> token) and check identity at the match. Rides in the parallel-publishing ship (atu-method 2026-12-18) on condition that the serial run with the fix equals the published v5 byte for byte (the fix is line-neutral), in addition to the serial-vs-parallel gate."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
