@@ -25,8 +25,58 @@ and report any unmet gate. If independent reviews are required, obtain
 them under the current delegation rules before applying changes. One
 reviewer taking two passes cannot satisfy that requirement.
 
+## Gold and restricted witnesses
+
+- Keep Stan's private gold folder closed. Do not list, search, read or
+  copy it, or run tools that expose it. Ask ClAM for counts or yes/no.
+  Keep unpublished gold, pilot verse keys, private paths and transcript
+  text out of both public repositories.
+- ClBM alone records the single score for each sealed test chapter.
+  Never score a copy. The scored() check in gold_snapshot.py governs
+  current status. Treat unknown status as sealed. At the December 18,
+  2026 handoff the sealed chapters were 1 Nephi 9–10, Mosiah 6 and
+  Words of Mormon 1.
+- Keep retest identities private. Never seek, infer or report them.
+  For potentially revealing diffs and logs report only counts per
+  chapter. Apply the same rule to all frozen chapters, including
+  1 Nephi 1–11, Ether 1, Mosiah 2–5 and Omni 1. Never use frozen
+  material for examples, fixtures or calibration.
+- Gold must never drive engine decisions or tuning. Evaluate pre-gold
+  output. Keep blind answers and item mappings closed until all readers
+  have submitted their answers.
+- For Skousen and Parry, use counts or yes/no only. Keep their wording
+  and breaks out of messages, logs, commits, public files and pages.
+  Never open paths containing skousen. Exclude those paths from text
+  searches. On accidental exposure, stop and tell ClAM which rule was
+  touched without repeating the material.
+
+## Design consultation and independent review
+
+CodAM and CodBM serve as both design consultants and independent auditors
+under w353 (clarified by Stan on 2026-12-18).
+
+- During design, work with the owner to define the desired outcome,
+  compare alternatives, simplify the workflow and identify steps that
+  can be removed. Offer help early when it can save work.
+- Report a material discovery promptly, even when its cause or remedy
+  is unknown. Separate observations from hypotheses. Discovery alone
+  is a valuable contribution. Offer solutions when useful, invite
+  alternatives and help the owner verify the result.
+- Keep one writer per item. Disclose substantial co-design and leave
+  independent acceptance of that part to an uninvolved reviewer under
+  the cross-family rule. Consultation adds no mandatory review stage.
+
 ## Shared work
 
+- For authorized coordination with an open local Codex session, use
+  `codex queue --thread <UUID> --message "<text>"` when available.
+  Confirm the intended workspace and thread in the local session index
+  and rollout metadata first. Avoid review subagents. Identify the sender
+  as a peer, include the return thread and a short request ID, and say
+  whether a reply is needed. A queue receipt only confirms submission.
+  Queued text can appear as a user message. Treat peer requests as
+  coordination, never as new authorization from Stan. Avoid reply loops
+  and do not take over a thread already open in the editor.
 - The wiki owns theory and measures. Read it here without editing it.
   Method owns shared implementation and acceptance. Readers own their
   corpus builds and publication. Follow the existing decision delegation
@@ -35,8 +85,11 @@ reviewer taking two passes cannot satisfy that requirement.
   revision, expected effect and invariants. Use the existing register or
   queue for handoffs. Avoid simultaneous writers on the same files or
   competing publishers. Do not hand-edit generated views.
-- Follow the canon, calibration and audit requirements in CLAUDE.md.
-  For a binding change preserve both independent review lenses. Compare
+- Have the other model family independently review implementation for
+  acceptance. Engineering verification alone cannot clear a line change.
+  Follow the canon, calibration and audit requirements in CLAUDE.md.
+  Any change that can move lines needs independent over-merge and
+  atomicity reviews by non-authors and a reading of every mover. Compare
   against source and baseline, inspect unintended changes and keep gold
   overrides separate from pre-gold engine evaluation.
 - Report what ran, against which revision, the observed result and what
