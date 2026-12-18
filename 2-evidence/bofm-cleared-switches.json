@@ -1505,6 +1505,12 @@
         "verses": "38 tokens of relative 'that' tagged PRON obl inside acl:relcl on time/place/reason/manner nouns (time 23, day 9, year 2, way, manner, hour, place 1 each), none with a stranded preposition; 30 others already SCONJ mark",
         "reach_verses": 38,
         "status": "Owed (lever 2, a mechanical class: w300's own role test decides each - no argument gap, so SCONJ mark). readers-bofm generates the records from the ruling's test (not a noun list), files them in the correction log, gates with udtools and a dry run that must move no line (w300's own count), and ships; atu-method gates and checks the export. Rulings.md showed w300 'applied' from a keyword pass; rulings-status.json now overrides it to pending (rulings_list.py honours a hand-kept impl field from 2026-12-18)."
+      },
+      "ACL_CLAUSE_MISLABEL": {
+        "found": "2026-12-18 the per-tag accuracy remeasure (2-evidence/ud-tag-accuracy-2026-12-18.md): acl without a subtype is 51/59 = 86% agreed correct (Wilson 75-93%), the one weak label of seven",
+        "verses": "Sampled errors: relatives opened by whereby / whereof / as filed as acl (should be acl:relcl); until-clauses and 'diligent in keeping' (advcl); an extraposed infinitive subject (csubj); 'blessed is he' (parataxis); a saying-clause on the wrong noun",
+        "reach_verses": 130,
+        "status": "Owed (lever 2). Estimate: about 13.6% of the 970 acl tokens, so about 130 (95% range about 70-240); verses may hold several, so the count is tokens as an upper bound. Route: a calibrated detector for the deterministic sub-shapes first (whereby / whereof / as relatives -> acl:relcl), then two line-blind readers for the rest, udtools gate, a dry run for the layout reach, lens on the movers."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."

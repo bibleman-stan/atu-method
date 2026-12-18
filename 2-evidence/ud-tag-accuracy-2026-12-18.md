@@ -1,0 +1,30 @@
+# Per-tag accuracy of the live BoFM parse (2026-12-18)
+
+**Why.** atu-nlp-wiki's oversight of the UD/TF program (2026-12-18, item 2 (b)). The only per-construction accuracy figures on record were m109's (2026-12-03, before the parse folds): relatives 66%, complements 58%. About 30 seam classes have shipped since, reading these labels. Lensed reach checks the verses that moved, not the sites the parse mislabels. Which switches read which labels: [[2-evidence/seam-classes-parse-tags.md|seam-classes-parse-tags.md]] (close to saturated: nearly every shipped class rests on all seven).
+
+**Method.** `5-machinery/scripts/ud_tag_remeasure.py` (calibrated: the Wilson interval is checked against a hand derivation; sampling is seeded).
+- **Sample:** 60 tokens per label, seed 20261218, from readers-bofm `data/parses/v0-cache-conllu` at `3a40c11`.
+- **Readers:** two independent readers per label (Claude agents, under m205). Each sees the sentence with the dependent and head marked, and never a line break.
+- **Check on the readers:** each packet carries one planted mislabel. Both readers caught it in all seven packets.
+- **Location:** packets, keys and verdicts are in the private review folder `ud-remeasure-2026-12-18/`.
+- **Measures:** "agreed correct" is items both readers judge correct, divided by items where the two agree. Disagreements are reported separately.
+
+| Label | Pool | Agreed correct | 95% Wilson | Disagree | Errors both readers found |
+|---|---|---|---|---|---|
+| obj | 12,739 | 60/60 = 100% | 94–100% | 0 | none |
+| advcl | 6,867 | 59/59 = 100% | 94–100% | 1 | none |
+| xcomp | 4,041 | 58/59 = 98% | 91–100% | 1 | Mosiah "reasons which we have to mourn": acl on *reasons* |
+| obl | 17,648 | 58/59 = 98% | 91–100% | 1 | Mosiah "a king and a ruler over you": nmod |
+| acl:relcl | 4,653 | 58/60 = 97% | 89–99% | 0 | two wrong heads: *of whom I have spoken* on *sons*, not *people*; *which causeth* on *remission*, not *sins* |
+| ccomp | 4,185 | 58/60 = 97% | 89–99% | 0 | 2 Ne "must needs be that ...": head *be*, not *needs*; Hel "whosoever shall believe ..., the same": *believe* is acl:relcl of *whosoever* |
+| **acl** (no subtype) | 970 | **51/59 = 86%** | **75–93%** | 1 | 8 items: relatives opened by *whereby* / *whereof* / *as* (should be acl:relcl); *until* clauses and "diligent in keeping" (advcl); an extraposed infinitive subject (csubj); "blessed is he" (parataxis); a *saying* clause on the wrong noun |
+
+**Reading it.**
+- **Six of the seven labels are 97–100% correct.** That is far above m109's 66% and 58%, so the parse folds and lever 2 have worked where it counts.
+- **acl is the weak label.** The point estimate is 86%, and it may be as low as 75%. That is roughly 130 of 970 acl tokens misfiled (13.6%; 95% range about 7–25%).
+- Its errors are clauses the line rules treat differently: relatives, adverbial clauses, subject clauses. So acl is the next lever 2 class. It is filed in the ledger as ACL_CLAUSE_MISLABEL.
+
+**Cautions.**
+- **(1) Shared blind spots.** Both readers are the same model family, so a blind spot they share does not show as disagreement. The planted items, a plain object shown under another label, test attention, not hard judgment.
+- **(2) The *came to pass* convention.** About a third of the ccomp items, and every *came to pass* xcomp item, follow one reading of *it came to pass that ...*: the clause is ccomp of *pass*, and *pass* is xcomp of *came*. Both readers accepted it. If the UD English guidelines prefer the extraposed-subject reading (the clause as csubj of *came*), those items move together. That needs checking against the guidelines before the ccomp and xcomp figures are cited.
+- **(3) Labels and heads only.** These figures cover labels and heads at sampled tokens. Recall is not measured: a clause the parse never labels acl or advcl is not in any pool.
