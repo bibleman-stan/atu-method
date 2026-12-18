@@ -266,6 +266,67 @@ def participle_score():
     print("\n".join(rows))
 
 
+# ---- recall probe at size (atu-nlp-wiki 2026-12-18): 200 sentences by text, conj and copula heads allowed ----
+ROUT = OUT / "recall200"
+RECALL_N, RECALL_PACKETS = 200, 4
+
+
+def recall_sample():
+    allsent = [s for s in cache_sentences() if len(s[3]) >= 8]
+    rng = random.Random(SEED + 2)
+    picked = rng.sample(allsent, RECALL_N)
+    ROUT.mkdir(parents=True, exist_ok=True)
+    per = RECALL_N // RECALL_PACKETS
+    for p in range(RECALL_PACKETS):
+        lines, key = [], {}
+        for n, (book, verse, si, toks, ft) in enumerate(picked[p * per:(p + 1) * per], 1):
+            lines.append(f"### {n}\n{render(toks, numbered=True)}\n")
+            key[str(n)] = {"book": book, "verse": verse, "sent": si, "parse": {str(t[0]): [t[2], t[1]] for t in toks}}
+        (ROUT / f"recall-{p + 1}-packet.md").write_text(
+            f"# Participle clauses: mark every one ({per} sentences, packet {p + 1} of {RECALL_PACKETS})\n\n"
+            "Each word carries its number (word_7). In each sentence, find EVERY participle clause: a participle (-ing form, or a past "
+            "participle) heading a clause of its own - not part of a verb phrase with an auxiliary ('was going', 'had seen'), not a plain "
+            "adjective ('broken hearts'), not an -ing noun ('the cursing'). For each give, in UD English (EWT, UD v2) terms:\n"
+            "- tok: the clause's head word number. Usually the participle; but for 'being' + a noun or adjective, give the noun or "
+            "adjective (UD makes 'being' its copula).\n"
+            "- kind: acl (the clause describes a noun), advcl (it modifies a verb or clause), or conj (it is coordinated with an "
+            "earlier participle clause, as in 'astonished and struck').\n"
+            "- head: the number of the word it attaches to (for conj, the earlier participle clause's head).\n"
+            'Answer in JSON: {"<sentence n>": [{"tok": <n>, "kind": "acl"|"advcl"|"conj", "head": <n>}, ...]} - an empty list where '
+            "there is none. The text is the Book of Mormon (early-modern English).\n\n" + "\n".join(lines), encoding="utf-8")
+        (ROUT / f"recall-{p + 1}-key.json").write_text(json.dumps(key, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"recall200: {RECALL_N} sentences from {len(allsent)} in {RECALL_PACKETS} packets")
+
+
+def recall_score():
+    agreed, waiting = [], []
+    for p in range(1, RECALL_PACKETS + 1):
+        key = json.loads((ROUT / f"recall-{p}-key.json").read_text(encoding="utf-8"))
+        rd = {r: json.loads((ROUT / f"recall-{p}-reader-{r}.json").read_text(encoding="utf-8")) for r in "AB"
+              if (ROUT / f"recall-{p}-reader-{r}.json").exists()}
+        if len(rd) < 2:
+            waiting.append(p); continue
+        for n, k in key.items():
+            a = {(int(c["tok"]), c["kind"]): int(c["head"]) for c in rd["A"].get(n, [])}
+            b = {(int(c["tok"]), c["kind"]): int(c["head"]) for c in rd["B"].get(n, [])}
+            for tk in a.keys() & b.keys():
+                agreed.append((p, n, tk, a[tk], b[tk], k["parse"].get(str(tk[0]))))
+    if waiting:
+        print(f"recall200: waiting for packets {waiting}")
+        return
+    lab = [x for x in agreed if x[5] and x[5][0] == x[2][1]]
+    full = [x for x in lab if x[3] == x[4] == x[5][1]]
+    lo, hi = wilson(len(lab), len(agreed))
+    flo, fhi = wilson(len(full), len(agreed))
+    print(f"recall200: {len(agreed)} participle clauses both readers marked; parse gives the same label to {len(lab)} = "
+          f"{len(lab) / max(1, len(agreed)):.0%} (Wilson {lo:.0%}-{hi:.0%}); label and head {len(full)} = "
+          f"{len(full) / max(1, len(agreed)):.0%} (Wilson {flo:.0%}-{fhi:.0%})")
+    for p, n, (tok, kind), ha, hb, par in agreed:
+        if not (par and par[0] == kind):
+            print(f"  miss: packet {p} s{n} tok{tok} readers {kind}->{ha} | parse {par}")
+
+
 if __name__ == "__main__":
     calibrate()
-    {"sample": sample, "score": score, "participle": participle_sample, "participle-score": participle_score}[sys.argv[1]]()
+    {"sample": sample, "score": score, "participle": participle_sample, "participle-score": participle_score,
+     "recall": recall_sample, "recall-score": recall_score}[sys.argv[1]]()
