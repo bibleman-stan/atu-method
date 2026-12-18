@@ -60,7 +60,7 @@ Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short 
 
 ## Review
 
-At one week (2026-12-13), compare the backlog numbers below with `loop_health.py` and decide whether the second machine is needed. **Not held on that date;** found 2026-12-18 and ruled as **m208 (a)**: no second machine now; parallel books first. **Next review: 2026-12-25**, with publish wall time before and after parallel books and the owed backlog from `loop_health.py`.
+At one week (2026-12-13), compare the backlog numbers below with `loop_health.py` and decide whether the second machine is needed. **Not held on that date;** found 2026-12-18 and ruled as **m208 (a)**: no second machine now; parallel books first. **Next review: 2026-12-25**, with publish wall time before and after parallel books and the owed backlog from `loop_health.py`. **Every dated review goes in `2-evidence/reviews-due.json`;** loop_health fails one whose date has passed with no record of being held (a date in prose fires nothing).
 
 Baseline (loop_health, 2026-12-06): 99 owed ledger classes, 26 rulings ruled but not carried out, 23 switches never classified.
 

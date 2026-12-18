@@ -189,6 +189,30 @@ def check_stray_processes() -> list:
     return out or [("ok", "no orphaned watch or shell processes")]
 
 
+def reviews_overdue(reviews: list, today: str) -> list:
+    """Reviews whose due date has passed with no 'held' record."""
+    return [r for r in reviews if r.get("due") and r["due"] <= today and not r.get("held")]
+
+
+def check_reviews_due() -> list:
+    """Dated reviews promised in the record (2-evidence/reviews-due.json). m147 set a
+    one-week review for 2026-12-13; nothing fired on that date and it was missed
+    until 2026-12-18. A date in prose is not a trigger; this is."""
+    cal = [{"id": "a", "due": "2026-01-01", "held": None}, {"id": "b", "due": "2026-01-01", "held": "x"},
+           {"id": "c", "due": "2099-01-01", "held": None}]
+    assert [r["id"] for r in reviews_overdue(cal, "2026-06-01")] == ["a"], "calibration: only the unheld past review"
+    path = REPO / "2-evidence" / "reviews-due.json"
+    if not path.exists():
+        return [("WARN", "2-evidence/reviews-due.json missing - dated reviews are not tracked")]
+    reviews = json.loads(path.read_text(encoding="utf-8")).get("reviews", [])
+    today = _dt.date.today().isoformat()
+    late = reviews_overdue(reviews, today)
+    if late:
+        return [("FAIL", "review overdue: " + "; ".join(f"{r['id']} (due {r['due']}): {r['what']}" for r in late))]
+    nxt = sorted((r for r in reviews if not r.get("held")), key=lambda r: r["due"])
+    return [("ok", f"no review overdue" + (f"; next {nxt[0]['id']} on {nxt[0]['due']}" if nxt else ""))]
+
+
 _HOOK_PATH_RE = re.compile(
     r"(?<![\w./-])((?:data|5-machinery|validators|scripts|books|1-method)/[\w./()|\\-]*)")
 
@@ -985,6 +1009,7 @@ def main() -> int:
         # First, so --brief's 8-line cut never hides it (Stan 2026-12-04: a cleared
         # rule left out of the batches is "an unacceptable failure in your core duty").
         ("BoFM cleared vs shipped", check_cleared_vs_shipped),
+        ("dated reviews (a date in prose is not a trigger)", check_reviews_due),
         ("rulings ruled vs carried out", check_rulings_execution),
         ("wiki + reader rulings carried into canon (Stan: in sync)", check_sibling_carry),
         ("environment (can the checks below run at all?)", check_environment),
