@@ -1482,6 +1482,12 @@
         "verses": "1 Ne 17:20 'that they had died / before they came out of Jerusalem than to have suffered these afflictions' (published and released alike)",
         "status": "Owed (small). A 'better ... than' comparative complement split from its comparative below the bound (about 30 syllables joined). Next: readers-bofm traces why SEAM_COMPARATIVE_THAN does not reach it and measures the class's corpus reach before building.",
         "notes": []
+      },
+      "FRAME_LEAD_SETS_DIVERGE": {
+        "found": "2026-12-17 the wiki's audit of FW-SIZE-FRAMECOUNT (atu-nlp-wiki da704d7), an engine observation",
+        "verses": "'For it came to pass' (4 sites), 'Yea and it came to pass' (4), 'Behold,' leads (about 40)",
+        "status": "Owed (small). seam_sim has two frame-lead sets: frame_words (count) skips and/but/now/thus; frame_words_tok (w57 (d)'s frame list) skips and/but/now/for/yea/o and a comma-followed 'behold', with no 'thus'. A lead skipped by one and counted by the other makes the frame's length and the frame list disagree. Align them, but ground each lead on its own: 'now' and 'but' are cleared (da704d7, moderate); 'thus' is weak (one site); 'for' is a reason conjunction and 'behold' has w62's own ruling, so neither follows from the audit. Measure the line effect first.",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
