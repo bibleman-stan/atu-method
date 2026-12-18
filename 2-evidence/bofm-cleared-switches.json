@@ -1494,8 +1494,8 @@
       },
       "FRAME_KIND_NOUN_CONTENT_FRONTED": {
         "found": "2026-12-18 the bundle's calibration discovery run (readers-bofm): SEAM_FRAME_JOIN's frame_kind anchor at Alma 9:25 returns None after the a104 record makes 'destroyed' acl of 'cause'",
-        "verses": "Alma 9:25 (probed: the fronted 'And now for this cause, that ye may not be destroyed,' loses its own line and the opening line grows to about 25 words); 2 Ne 10:15 and Hel 12:22 are the same fronted 'for this cause, that ...' shape (W96) and a104 verses, to be confirmed in the bundle dry run",
-        "reach_verses": 3,
+        "verses": "Engine moves in the bundle (b79bbd2 + 15 lever 2 records), all held at their published lines: Alma 9:25 (pin and named hold), 2 Ne 10:15 and Hel 12:22 (existing held-lines entries) - the fronted 'for this cause, that ...' joins into the main clause's line (2 Ne 10:15's opening line about 32 words, past FW-SIZE-OUTER). Probable same root, not fronted: 3 Ne 3:25 (pinned), where the engine now joins 'that he would deliver them ...' onto 'they did put up their prayers unto the Lord their God,' (29 words, about 36 syllables by hand). Suspected root: once the that-clause is acl of its noun, no candidate seam is typed there, so even the outer bound cannot break it; readers-bofm to confirm by engine trace.",
+        "reach_verses": 4,
         "status": "Owed (engine rule). kind_at finds a frame's head only as advcl or dislocated, so a more correct parse (the that-clause as the content of its fronted noun) makes the layout worse. Rule to build: a fronted noun with its content or purpose clause, before the main clause, lays out as a frame (W96's fronted 'for this cause, that ...'). Until it ships, each verse that moves is held at its published lines by name, with this class as its exit (atu-method ruling 2026-12-18, bundle collision 2 (c)). The records stay: they are right as parses."
       },
       "W121_SITE_IDS_ID_REUSE": {
