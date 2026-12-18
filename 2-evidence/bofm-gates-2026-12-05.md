@@ -1715,3 +1715,25 @@ The lens covered 406 movers in 12 packets: packet 0 holds the regeneration's 12 
 3. Then sec. 128 and the lever 2 batch, each as its own ship.
 
 The verdicts, keys and tally are in the private review folder.
+
+## 130. The m207 bundle (release 87 + SEAM_FW_SHARED_WORD + 15 lever 2 records), dry run on readers-bofm b79bbd2, 2026-12-18
+
+The first bundle under m207 (1). Built in readers-bofm's wt-bundle, off the live regeneration (b79bbd2).
+
+**Steps passed (readers-bofm reports, logs in the private review folder):**
+- The zero-mover control: the gated regeneration of b79bbd2 equals the committed v4-assembled (0 of 6,604 verses differ).
+- FW_SHARED_WORD's calibrations pass, holds +2 exactly (Alma 50:32, Hel 13:13, sec. 128).
+- The release patch applies; 3 Ne 3:8's calibration is converted to the seam form, and its knock-out fails as it should.
+- All 15 lever 2 records are in, changing exactly their fields; udtools on the final cache: Alma 11,662 to 11,658, Helaman 2,887 to 2,886, no sentence worse.
+- The regeneration inside the bundle moves only Hel 6:21 and 3 Ne 4:6 in v4 (both lever 2 verses).
+- 0 of 67 calibrations fail.
+- Attribution: 100 movers in v5 = 86 of the 87 at their lensed lines + the 14 FW verses at theirs; frozen 0; unlisted 0; lever 2 movers in v5: 0, so there is nothing for the lens.
+
+**Rulings made on the way (atu-method):**
+- **Alma 27:27:** add the companion record moving the sentence-final period to the root (UD convention; the comma-projective class of Alma 43:23 and Hel 4:9; probed line-neutral). Alma sentence 1075 back at 7 udtools errors.
+- **3 Ne 3:25, 3 Ne 4:6, 3 Ne 4:23:** the a104 records stand. Each is a noun's that-clause content across an oblique (*prayers unto the Lord their God, / that he would deliver them*); that non-projectivity is legitimate.
+- **Hel 6:21:** restated by name in W285's noun-governor exclusion, as Alma 8:10 and 58:10 (FW-THAT-CONTENT); no line moves.
+- **Alma 9:25:** held at its published lines by name, exit FRAME_KIND_NOUN_CONTENT_FRONTED (owed, reach_verses 3). The corrected parse makes the fronted *that* clause the content of *cause*, and the engine's frame test reads only verb-attached frames, so the fronted *And now for this cause, that ye may not be destroyed,* would lose its line. The records stay. frame_kind's purpose anchor is re-anchored on Mosiah 17:9 with a knock-out. 2 Ne 10:15 and Hel 12:22 did not move and are not held.
+- **3 Ne 12:40:** FW-SHARED-WORD joins *will sue thee at the law and take away thy coat* (one helping verb written once; 5 and 4 words; an *if* clause is not one of w141's frames). The release's three-line version was lensed in an engine without FW. The verse keeps its live lines and counts as an FW verse; its hold lifts with no line change. The hold had masked FW's reach at ce4b624, and the bundle's attribution caught the interaction.
+
+**Go:** the real publish. Its reach must be exactly the 86 release verses at their lensed lines, 3 Ne 12:40 unchanged, and the 14 FW verses at their lensed lines.
