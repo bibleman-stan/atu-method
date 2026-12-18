@@ -1473,13 +1473,13 @@
     },
     {
       "id": "REBUILD_ON_1830_BASE",
-      "owner": "unassigned until set with atu-nlp-wiki and readers-bofm (2026-12-18); register FAILs unassigned rows from 2026-12-21",
+      "owner": "atu-method (owner by w272's own follow-up column: 'atu-method - a proofread 1830 text, then re-parse; nothing publishes until Stan has seen the changes'); readers-bofm builds the base files, the re-parse and the publish",
       "filed": "2026-12-11",
-      "moved": "2026-12-21",
+      "moved": "2026-12-18",
       "parked": "",
       "reach_verses": 6604,
       "age_days": 7,
-      "idle_days": -3
+      "idle_days": 0
     }
   ]
 }

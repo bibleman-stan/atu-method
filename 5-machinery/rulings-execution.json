@@ -1028,7 +1028,7 @@
     },
     "w272": {
       "status": "owed",
-      "tracker": "ledger REBUILD_ON_1830_BASE: no checked 1830 base text exists in readers-bofm (v0 is the 2020 text); owner and plan being set 2026-12-18"
+      "tracker": "ledger REBUILD_ON_1830_BASE (owner atu-method per w272's column; plan in the ledger entry, step 1 the word alignment)"
     }
   }
 }
