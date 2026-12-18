@@ -267,7 +267,8 @@
         "notes": [
           "2026-12-07 CORRECTION: 1 Ne 12:19 is not this class. atu-method filed it here from loop-health's stale 'cleared but not shipped' list (cleared_vs_shipped.py read only edition-flags 'flags', so every retired switch showed as unshipped; fixed and calibrated the same day). readers-bofm's probe: the current engine joins the pair; v5 keeps a pre-12-05 layout because 1 Ne 12:19 is on switch-gate-held.txt since 014152d. Moved to FRONTED_OBL_NO_SD.",
           "2026-12-15 reconciliation: still-open. SEAM_PAIR_BAR shipped (ab0e6e1 increment 10) and is retired. 1 Ne 3:20 'by the Spirit and power of God' is one line in v5 (gold). But the three held verses are still held at their published lines under this class's name. Receipt: readers-bofm 5-machinery/scripts/edition-flags.json (HEAD) holds 'alma 50:21' / 'alma 38:3' / '3nephi 17:9' :: 'increment 9 (line 45 possessive fix) hold, atu-method f3e1072: ... - PAIR_UNDER_SHARED_MODIFIER' Remaining: Re-build Alma 50:21, Alma 38:3 and 3 Ne 17:9 on current main; lift each hold or name its cause."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PASSIVE_AGENT_CUT": {
         "found": "2026-12-04 Stan via wiki",
@@ -275,7 +276,8 @@
         "status": "traced 2026-12-04: a forced split (v4 gives one 49-word line past OUTER); the natural seam, before the second relative, is [undecided] review, so forcing falls on the licensed S-h before the by-agent. Fix: the second relative to the a70 readers now (w84 part 3); PAIR_BAR for the pair. Forcing rules unchanged (l.148, m41)",
         "notes": [
           "2026-12-15 reconciliation: still-open. 1 Ne 3:20 is joined (v5 'which have been delivered unto them by the Spirit and power of God,'; 1 Ne 3 is Stan's gold). Ether 14:21 is joined in v5. Alma 7:5 is still published '...which I have had / for the brethren at Zarahemla,'. Receipt: v5 Alma 7:5 lines 2-3; switch-gate-held.txt:482 'alma 7:5' (held at published lines; the shipped switches change it) Remaining: Alma 7:5: lift from the switch-gate hold through a gate. Forced-split placement is now SEAM_OUTER_ATU's (w103 (d))."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "COMPLEMENTIZER_ON_QUOTE_LINE": {
         "found": "2026-12-04 read-ahead",
@@ -284,7 +286,8 @@
         "notes": [
           "2026-12-15 reconciliation: stale-unclear. A class 'to measure', with no measurement found (no commit hit in readers-bofm or atu-method). Its only anchor, 1 Ne 3:15, is now Stan's frozen gold line, and that line keeps 'that:' on the quote line: 'But behold I said unto them / that: As the Lord liveth, and as we live,'. Receipt: v5 1 Ne 3:15; data/gold/gold.json lists 1 Ne 3:15 GOLD (1ne3-v1 and 1ne3-v4); git log --grep=COMPLEMENTIZER_ON_QUOTE_LINE empty in both repos Remaining: Decide whether this is a defect at all, given Stan's gold line at its only anchor. If yes, run the measurement; if no, withdraw.",
           "2026-12-15 probe: needs-ruling. Measured. v5-pregold keeps the citing 'that:' at the end of the frame line 14 times and opens a quote line with it once (1 Ne 3:15, a w252 pin). v5-published opens the quote line with it twice, both Stan's frozen gold: 1 Ne 3:15 'that: As the Lord liveth, and as we live,' and 1 Ne 4:14 'that: Inasmuch as thy seed shall keep my commandments...' (pregold 4:14 has '...saying that:' on the frame line, so Stan moved it). Canon says the opposite: framework.md 'Where the citing complementizer sits follows each corpus's quote-line practice (GNT: ... opens the quote line; BoFM: \"that\" stays on the frame line)', and line 110 FW-BAR-LINEEND exempts it on that ground (a33). Receipt: grep v5-pregold: '^that:' 1, 'that:$' 14, mid-line 0; v5-published '^that:' 2 (1_nephi lines for 3:15 and 4:14, the latter at line 514); gold.json 1 Ne 3 (1ne3-v1, 1ne3-v4) and 1 Ne 4 (1ne4-v1, 1ne4-v2) held lists do not include 3:15 or 4:14; framework.md, :464. Remaining: Question for Stan (through the wiki, since framework / a33 is canon): do his two gold lines that open the quote line with 'that:' (1 Ne 3:15, 4:14) overturn the BoFM practice 'that stays on the frame line'? If yes, the 14 frame-line 'that:' lines are the class's reach and line 110/line 464 change; if no, the class is withdrawn and the two gold lines stand as his readings."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "TWO_RELATIVES_ON_ONE_NOUN": {
         "found": "2026-12-04 read-ahead",
@@ -293,7 +296,8 @@
         "notes": [
           "2026-12-06 overrides-bar audit (readers-bofm; private reviews/overrides-bar-audit-2026-12-06/, atu-method triage atu-method-triage.tsv): 3 more: 2 Ne 15:11 (second relative), 3 Ne 20:40 (two).",
           "2026-12-15 reconciliation: still-open. 1 Ne 2:13 is still published 'And they were like unto the Jews / who were at Jerusalem, / who sought ...' (held at pre-gold, retest draw). No commit names the class. Receipt: v5 and v5-pregold 1 Ne 2:13; gold.json 1 Ne 2:13 HELD@1ne2-v1 'retest draw, not done'; git log --grep=TWO_RELATIVES_ON_ONE_NOUN empty Remaining: 1 Ne 2:13, 2 Ne 15:11, 3 Ne 20:40: send the second relative to review (the w87 / w88 route)."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PART_CONJ_AND_ANACOLUTHON": {
         "found": "2026-12-04 Stan 1 Ne 2:16 + outlier scan",
@@ -301,7 +305,8 @@
         "status": "SEAM_PART_CONJ (w86) + G4 anacoluthon: next lens batch UPDATE 2026-12-04: the anacoluthon half (G4_ANAC) cleared for increment 12; PART_CONJ held for SA_DEFAULT. Anacoluthon half LIVE (increment 12, 5cf0989; Alma 18:16, 62:19 re-read on the site); PART_CONJ (1 Ne 2:16) still owed.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The anacoluthon half is live (G4_ANAC, increment 12). The PART_CONJ half is not: SEAM_PART_CONJ is neither retired nor flagged and exists only as a calibration block. 1 Ne 2:16 is now Stan's gold line ('/ nevertheless being large in stature, / and also having great desires'). Receipt: seam_sim.py:21596 'if os.environ.get(\"SEAM_PART_CONJ\", \"0\") == \"1\":'; the edition-flags retired list has SEAM_CONJ_PART, not SEAM_PART_CONJ Remaining: SEAM_PART_CONJ (w86): ship it through a gate or retire it. Its anchor, 1 Ne 2:16, is now gold."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "LINE_END_CONJUNCT": {
         "found": "2026-12-04 outlier scan",
@@ -309,7 +314,8 @@
         "status": "bar_gate + input pass",
         "notes": [
           "2026-12-15 reconciliation: still-open. Both line-end connectives are still live: 2 Ne 10:2 line 3 ends '... because of unbelief, nevertheless,', and Hel 8:24 line 3 ends 'except ye shall lie, therefore in this'. No commit names the class. Receipt: v5 2 Ne 10:2 and Hel 8:24; held: switch-gate-held.txt:80 / w212-held.txt:4 (2 Ne 10:2), ud-fold-held.txt:494 (Hel 8:24) Remaining: A bar_gate + input-pass fix for a line that ends on a connective; then lift the two holds."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "CLAUSE_SEAM_TYPED_AS_MEMBER": {
         "found": "2026-12-04 the (c) lens batch (readers-bofm, both lenses)",
@@ -322,7 +328,8 @@
           "2026-12-07 SEAM_CONJ_FRONTED_OBJ (readers-bofm 65485b6, branch clause-fronted-obj off 311bbd9; lane-b/conj-fronted-obj-reach.md): clause_conjunct_subject lets the head's own obj/iobj (before head and subject) and an aux/cop after it stand before the subject; must-find Mosiah 26:29 judge/forgive S-a, must-not Alma 11:39 frozen on its pre-fold tree (the live parse lost the shape). Reach: read-aloud 1 verse, Mosiah 26:29, equal to v5 (w186- and switch-gate-held); silent 4 (Mosiah 26:29, 1 Ne 17:38, Jacob 5:9, Jacob 5:77). Publish writes the read-aloud band only (batch-gate-2026-12-06.md, 'Would publish': 'Publish writes the read-aloud band only'), so it publishes nothing: cleared to ship by atu-method with no lens gate, v5 diff must be 0 files. Mormon 9:25 is not this mechanism (it is not a conjunct); it moves to FJ_RESUMPTIVE_OBJ.",
           "2026-12-07 fronted-object case LANDED: SEAM_CONJ_FRONTED_OBJ shipped c06d300 (v5 0 files), retired ba57314 (verified by atu-method). Mosiah 26:29 waits on w186; Mormon 9:25 moved to FJ_RESUMPTIVE_OBJ.",
           "2026-12-15 reconciliation: still-open. The main fix shipped: SEAM_CONJ_CLAUSE (014152d, retired) and the fronted-object case SEAM_CONJ_FRONTED_OBJ (c06d300, retired in ba57314). The must-finds are live: Mosiah 2:24 'therefore, of what have ye to boast?' and Mosiah 26:29 'and whosoever transgresseth against me, him shall ye judge' are on their own lines. Two holds under this class's name remain. Receipt: readers-bofm 5-machinery/scripts/edition-flags.json (HEAD) holds 'mosiah 25:21' and 'helaman 13:23' :: '... - CLAUSE_SEAM_TYPED_AS_MEMBER'; readers-bofm 014152d 'twelve switches shipped together ... SEAM_CONJ_CLAUSE ...' Remaining: Re-gate and lift Mosiah 25:21 and Hel 13:23."
-        ]
+        ],
+        "owner": "readers-bofm (engine fixes, ruled; atu-method gates)"
       },
       "HELD_BY_MISFIRE": {
         "found": "2026-12-04 readers-bofm's G7 rebuild (frame complement bar misread 'pass' as governor)",
@@ -330,7 +337,8 @@
         "status": "Live lines acceptable but held only by the complement bar's misfire inside 'it came to pass that'; no correct bar covers them. Each needs its own bar (resumptive 'then' joins its clause; 'one Samuel' restrictive apposition by form; save/after clauses: is a break licensed?) before any change to the frame bar reaches them. Narrow G7 (fronted adverbial -> subject/verb only) leaves them held.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Partly resolved. Mosiah 26:25 is held by G7's guard (Open-Work:554, fafe9b1), and Ether 15:29 is now Stan's pinned lines. Still open: Hel 13:2 'one Samuel' waits on TITLE_NAME (SEAM_TITLE_NAME default '0', seam_sim.py:15171), and Alma 59:1 is held (switch-gate-held.txt:453, w254-held.txt:42). Receipt: readers-bofm Open-Work.md:554; final-pins.json 'ether 15:29' (Stan's own lines, 2026-12-10) Remaining: Their own bars for Hel 13:2 (the TITLE_NAME family) and Alma 59:1 (is a break licensed there?)."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "BC_GUARD_RULED_WEIGHT": {
         "found": "2026-12-04 atu-method's trace of default-on switches",
@@ -338,7 +346,8 @@
         "status": "Ruled not live: atu-nlp-wiki w75 (audited 2026-12-03) demotes it to a weight; framework l.83 now says so (this commit). The weight form needs a §7.3 design (it acts after layout); the guard runs until it ships.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The backward-containment guard still runs as a guard (default on). No design or build of its weight form was found. Receipt: seam_sim.py:181 'BC = os.environ.get(\"SEAM_BC\", \"1\") == \"1\"' Remaining: A §7.3 design of the weight form, then the build."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "LEVER2_C2_NOT_APPLIED": {
         "found": "2026-12-04 atu-method, answering Stan's 'where are we at on ... enriching the UD'",
@@ -347,7 +356,8 @@
         "state": "live, remainder open",
         "notes": [
           "2026-12-15 reconciliation: still-open. The C2 + a61 fold is live (23 verses shipped), but ten C2-held verses are still edition-flag holds, with their C2 corrections unfolded. Receipt: atu-method c46ccd4 'ledger: lever-2 C2 + a61 fold into v0-cache cleared ... 23 verses ship ... 8 held'; readers-bofm 5-machinery/scripts/edition-flags.json (HEAD) holds 'C2-held verse (atu-method, m135): its C2 corrections were not folded' on mosiah 2:20, 18:12, alma 32:1, 3nephi 26:15, 1nephi 6:4, 2nephi 12:3, mormon 8:31, jacob 6:5, ether 8:16, moroni 7:45 Remaining: Resolve the ten C2-held verses (fold or drop their C2 entries), then lift the holds."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W89_MET_BEFORE_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w89 audited (2982be1, eleventh audit), decided under Stan's delegation",
@@ -355,7 +365,8 @@
         "status": "Owed: re-cut the inventory on the sign's definition; §7.3 design note to atu-method; build behind a flag; fit against Skousen inside the by-book split; two-lens audit; framework step 3 text at ship.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Not built: Open-Work still lists it as 'audited ..., not built', and there is no switch or commit. Receipt: readers-bofm Open-Work.md:309 '**w89 \"a group met before\" - audited (atu-nlp-wiki 2982be1), not built (ledger W89_MET_BEFORE_NOT_BUILT).**' Remaining: Re-cut the inventory, a §7.3 design, build behind a flag, fit, two-lens audit."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W88_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w88 audited (d300168)",
@@ -363,7 +374,8 @@
         "status": "Framework l.79 updated (this commit). Owed: readers-bofm folds it into the w85 / w87 design note (§7.3 to atu-method), builds behind a flag, fits the w87 lean against Skousen, two-lens audit. 2026-12-04: the a70 'identifies' verdict is run as a bar at any position (seam_sim l.2089 IDENTIFIED), so every clause-final defining relative the readers settle is joined outright; the build must apply w87 (b) there. Reach includes increment 23's seven clause-final joins and the held 2 Ne 31:21 (Skousen breaks).",
         "notes": [
           "2026-12-15 reconciliation: still-open. Partly built. The which + noun part shipped (SEAM_REL_WHICHNOUN in 90ab6d2, retired). The clause-final defining lean is SEAM_W87B (default off; class W87B_SHORT_DESCRIBING_REL). Open-Work still says 'not built'. Receipt: readers-bofm Open-Work.md:335 '... (atu-nlp-wiki d300168; framework), not built (ledger W88_NOT_BUILT).'; 90ab6d2 '164 verses published (... which+noun 13 ...)'; seam_sim.py:5460 SEAM_W87B default '0' Remaining: The pronoun-head bar inside the clause, the sentential-cue S-a, and the w87 (b) lean (W87B); then retire the Open-Work line."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "W91_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w91 audited (8b79ed8)",
@@ -371,7 +383,8 @@
         "status": "Framework l.27-28, l.107 updated (this commit). Owed: witness re-run under the audited membership + join, then build behind a flag, Skousen, two-lens audit; the six SA-batch holds (Mosiah 3:5, 26:37, Alma 1:1, 7:23, 12:31, 3 Ne 2:3) are released or kept by this build. w133 (a) (FW-IU-NOT-ATU, 2026-12-05): w84 and w91 are being re-grounded on the ATU test by atu-nlp-wiki; build nothing new on their prosodic grounds meanwhile.",
         "notes": [
           "2026-12-15 reconciliation: still-open. No build or commit. w133 (a) sent w91 back to be re-grounded on the ATU test ('nothing would be built until then'). Receipt: atu-nlp-wiki wiki-decision-log.md:134 (w133): '(a) would send w84 and w91 back to be re-grounded, and nothing would be built until then. | atu-method: no build; w84 and w91 are owed re-grounding'; git log --grep=W91_NOT_BUILT in readers-bofm empty Remaining: The wiki re-grounds w91; then build."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W90_NOT_BUILT": {
         "found": "2026-12-04 atu-nlp-wiki w90 audited (f1c5c2f, thirteenth audit)",
@@ -379,7 +392,8 @@
         "status": "Owed: seam typing + membership by function first (the live +1 narrows to this weight), inventory re-cut by both members with w89 overlap, build behind a flag, anchor_report, two-lens audit, framework step 3 text at ship. Replaces OWNDEP_WEIGHT_RULED_ZERO.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Not built: Open-Work still lists it as 'not built'. Receipt: readers-bofm Open-Work.md:320 '**w90 a member with a dependent of its own - audited (atu-nlp-wiki f1c5c2f), not built (ledger W90_NOT_BUILT ...' Remaining: Membership by function, re-cut the inventory, build behind a flag, anchor report, two-lens audit."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W93_REVIEW_LISTER_NOT_BUILT": {
         "found": "2026-12-04 w93 audited (atu-nlp-wiki 5e14c57); framework l.80, l.242, l.250 carried by atu-method",
@@ -387,7 +401,8 @@
         "status": "readers-bofm: detector as review lister (report only), every candidate to a two-reader review on stripped text (m95); published lines kept (m41) 2026-12-04: two-reader review done (readers-bofm w93-review-2026-12-04.md): 35 candidates, agreed 30 (nonrestrictive 21, complement 8, restrictive 1), split 5. 1 Ne 4:17 and 4:36 nonrestrictive confirmed -> Stan v4 choice put to him (his three lines vs Skousen two). Splits: Alma 12:32 needs nothing (break = aside resumption); 1 Ne 11:7, 2 Ne 3:5, Jacob 3:9, Alma 30:49 published joined, wait on the wiki l.95/l.100 activation answer. m132 ruled 2026-12-05 (Stan: \"m132 - skousen's two is better\"): 1 Ne 4:17 takes Skousen's two lines, 'into my hands for this cause-- / that I might obtain the records', no pin; the published lines (break before 'for this cause') change once the rules build it.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The two-reader review ran (w93-review-2026-12-04), and 1 Ne 4:17 is settled (gold). But the lister itself was never built, and Open-Work still waits on it. Receipt: readers-bofm Open-Work.md:583 '... Put them on the W93 review lister's queue when it exists.'; Open-Work.md:566 '- [ ] w93 build gap (atu-method 2026-12-13) ... Mosiah 18:10 ...' Remaining: Build the review lister (report only); close the Mosiah 18:10 w93 build gap."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "UNLICENSED_INPUT_BREAK": {
         "found": "2026-12-04 Stan, Alma 38:5 (\"that feels very over broken\", 23:32)",
@@ -396,7 +411,8 @@
         "notes": [
           "2026-12-15 reconciliation: still-open. Part shipped: the input-break guard (SUBJ, TRAIL_BARE, RANGE) in a31a5e0, with SEAM_INPUT_GUARD retired. The re-weigh of input breaks at ruled join-default sites (SEAM_REWEIGH_JD) was never built: its design failed the gate, and the revised note is owed. Receipt: grep: 'SEAM_REWEIGH_JD' has 0 mentions in seam_sim.py; readers-bofm a31a5e0 'ship the input-break guard (SUBJ, TRAIL_BARE, RANGE) ...'; atu-method be8052e 'SEAM_REWEIGH_JD design failed its two-lens gate' Remaining: The revised SEAM_REWEIGH_JD note, the §7.3 gate, the build; triage the residue of the 442.",
           "2026-12-16 Alma 43:47: v4-assembled has 'Ye shall defend your families' / 'even unto bloodshed.' with no seam candidate (readers-bofm probe at d6d4cdd). The tree is right ('bloodshed' is the only obl of 'defend'), so the even-phrase fills an empty slot: no w53 afterthought, and w149 (c) motivates only an interrupting one. Unlicensed; the published line is joined (older stored layout). This is one of the 'even unto X' cases in the triage route, and it is a join, not a candidate-list gap."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "CORRELATIVE_FAMILY_MISPARSE": {
         "found": "2026-12-04 Stan on Alma 38:5: \"aggregate the various types of if-then constructs, including inasmuch, insomuch, as much as\"; \"these probably ought to be annotated in the UD\"",
@@ -407,7 +423,8 @@
           "2026-12-15 probe: still-open. readers-bofm's correlative_inventory.py re-run on the live parse (export 6acbcab): 1193 fronted protasis + apodosis constructions (was 1140). By the parse: inasmuch as 22 (was 0), as much as 1 (was 1), according as 1 (was 2), even as 5 (was 9), insomuch as 1. Word occurrences in v5-pregold: inasmuch as 31, as much as 8, according as 21, even as 102 (all uses, fronted or not, so this is an upper bound on the gap). Alma 38:5 is still 'added by its words (the parse misreads it)'. No lever-2 correlative pass exists; measurement-lane.md:129 still says the candidate list is owed. Only 'inasmuch as' moved. Receipt: correl_live.md: '1193 constructions; 1 correlate splits; types: when 464, if 430, as 142, because 61, except 43, inasmuch as 22, since 6, save 6, even as 5, unless 4, though / although 3, whatsoever 2, whoso/whosoever 2, insomuch as 1, according as 1, as much as 1'; 'Alma 38:5 itself is added by its words (the parse misreads it)'; old report readers-bofm 2-evidence/correlative-inventory-2026-12-04.md (b0619b4): even as 9, according as 2, as much as 1, inasmuch as absent. Remaining: The lever-2 correction class for as much as (1 of 8), according as (1 of 21), even as (5 of 102) and Alma 38:5's 'as much as ... even so much' (protasis advcl of the apodosis verb, mark + fixed, correlate advmod), from a candidate list atu-method still owes. The family's line rule stays the wiki's (a27).",
           "2026-12-18: reach_verses 59 = the inventoried sites of three members (inasmuch as 31, as much as 8, according as 20; readers-bofm Open-Work); a lower bound - so ... that (77 sites) and the other members are not in it."
         ],
-        "reach_verses": 59
+        "reach_verses": 59,
+        "owner": "readers-bofm"
       },
       "OUTER_BOUND_WORD_PROXY": {
         "found": "2026-12-04 Alma 38:5: Stan chose two lines; the second is 27 words, which the engine reads as past the outer bound",
@@ -418,7 +435,8 @@
           "2026-12-06 gate section 8: main 934b404 joins 3 Ne 2:18 into one 24-word line of 43 syllables (pronouncing; Nephi, dissensions, Gadianton by fallback), past the bound; no seam leaves both parts closed, so review with v5 kept. The proxy now errs both ways: it force-splits Mosiah 18:10 (26 words, 35 syllables, a must-join) and lets 3 Ne 2:18 through. Measure the bound in syllables.",
           "2026-12-06 W124 v3 gate (gates section 30; wf_aa4fe414-6a6): word-proxy forced splits on lines within 35 syllables: 3 Ne 1:16 (32 syl), 3 Ne 11:14, Alma 36:4. SEAM_SYLLABLE_BOUND is off; readers-bofm's FRAME_JOIN re-cut finds the converse (14 lines over 35 syllables escape the split).",
           "2026-12-15 reconciliation: still-open. The syllable bound is built but off. Receipt: seam_sim.py:6569 'SYLLABLE_BOUND = os.environ.get(\"SEAM_SYLLABLE_BOUND\", \"0\") == \"1\"'; not in the edition-flags flags or retired list Remaining: A reach report and gate for SEAM_SYLLABLE_BOUND; Alma 19:11 and the other proxy holds follow."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "UD_MATURATION_PROGRAM": {
         "found": "2026-12-04 Stan: \"the more mature the UD, the better a tool it becomes\" (readers-bofm JSONL); four parse classes in one day",
@@ -427,7 +445,8 @@
         "notes": [
           "2026-12-15: two UD-only folds, each with reach 0 verses: PARSE_IT_CLEFT (bbba1c9, 14 tokens) and the it-came-to-pass no-that clause re-hung parataxis>came to ccomp>pass (BOFM-R-PASS b553222, folded 0286078, 59 tokens; 5 audited tokens overlay-protected). Sentence fusion held for a structural signature ({FW-PUNCT}, parse-substrate corollary: no punctuation-keyed re-segmentation).",
           "2026-12-15 reconciliation: still-open. A standing program, never 'done'. It is active: six parse classes closed 2026-12-15 (atu-method a6cf53e), and PARSE_IT_CLEFT and BOFM-R-PASS were folded at reach 0. Receipt: readers-bofm bbba1c9 'BOFM-R-CLEFT folded into the parse cache'; 0286078 'BOFM-R-PASS folded into the parse cache' Remaining: The ongoing class queue (atu-method measurement-lane.md, 'The UD class queue')."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PREEXISTING_FROM_D3_AUDIT": {
         "found": "2026-12-04 two-lens audit of SEAM_D3_INSIDE (live v5 lines, untouched by the switch)",
@@ -435,7 +454,8 @@
         "status": "traced by readers-bofm 2026-12-04, routed by atu-method: Alma 57:6 - FW-REVIEW 'past the outer bound with no seam' (the parse hangs every adjunct inside the object NP: 'addition' conj of 'supply', 'number' an orphan) -> a61 parse correction (source PP and 'besides' PP as obl of 'received'), on UD_MATURATION_PROGRAM; l.166 review queue meanwhile. Mormon 2:28 - input one line, 31 words, forced split; the relative 'in which ...' on indefinite 'a treaty' is w47-open, run as a bar (REVIEW_VERDICT_RUNS_AS_BAR), so the split falls at the l.75 S-b seam between coordinated complements (licensed, not barred) -> the relative to the a70 readers; published lines kept. 2 Ne 21:10 - engine split: 'for an ensign' typed S-h on a new referent; whether a role 'for' / 'as' phrase after stand / serve / be set is an open complement under l.75 is a bar extension (needs grounding, w65) -> asked of the wiki; the break is licensed meanwhile. 2 Ne 21:10: answered by w104 (bar), see W104_ROLE_PHRASE_NOT_BUILT.",
         "notes": [
           "2026-12-15 reconciliation: still-open. 2 Ne 21:10 is done (w104; SEAM_W104 shipped in f80f7da; v5 'which shall stand for an ensign of the people;'). Two verses are not. Alma 57:6 line 2 is still a long unsplit line (more than 40 words), and Mormon 2:28 still reads 'with the Lamanites / and the robbers of Gadianton'. Both are held. Receipt: v5 Alma 57:6 and Mormon 2:28; switch-gate-held.txt:446 + ud-fold-held.txt:453 + w102-review-held.txt:146 (alma 57:6); switch-gate-held.txt:609 + ud-fold-held.txt:612 (mormon 2:28) Remaining: Alma 57:6: the a61 parse correction. Mormon 2:28: the relative to the a70 readers (that queue is held under m200)."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "WHEN_CLAUSE_READ_AS_RELATIVE": {
         "found": "2026-12-04 readers-bofm probe of Mosiah 7:10 (SEAM_WHERE_REL hold)",
@@ -443,7 +463,8 @@
         "status": "owed: a when-clause after a noun can be adverbial (a temporal clause on the verb), not a relative; the engine cannot tell, so the forced split falls on 'come / near'. Route: the case goes to the next a70 batch with an 'adverbial' label beside identifies / describes (w105 already sends such when-clauses to review); settled adverbial opens S-a. Then Mosiah 7:10 is settled by w102's forced split.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Mosiah 7:10 is still held. Its route (an a70 'adverbial' label) is blocked: m200's fallback (c) holds the a70 queue. Receipt: readers-bofm 5-machinery/scripts/edition-flags.json (HEAD) hold 'mosiah 7:10' :: 'SEAM_WHERE_REL hold ... the \"when I, myself\" seam reads as an undecided when-relative on \"city\" ...'; ledger A70_QUEUE_UNREAD 'Held (m200 fallback (c), 2026-12-15)' Remaining: Classify the when-clause (a70 readers or Stan's gold), then lift the hold."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "ETHER_8_8_NO_SEAM": {
         "found": "2026-12-04 readers-bofm probe (SEAM_WHERE_REL hold): joined line 29 words, about 45 syllables, every seam barred or undecided",
@@ -451,7 +472,8 @@
         "status": "owed: l.166 review. The participles on the subject are w47-undecided (present participles, no cue). If readers judge them describing (a nonrestrictive aside, or supplementive under w60), the break before 'being' is S-c and the resumption before 'thought' is m105's exception; then the forced split has a licensed seam. Route: next a70 batch. Published lines held meanwhile.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Ether 8:8 is still held. The engine now does what w103 asks (no complete seam, so review with the layout kept), but the review itself (a70) is held under m200. Receipt: readers-bofm 5-machinery/scripts/edition-flags.json (HEAD) hold 'ether 8:8' :: 'SEAM_WHERE_REL hold ... the 29-word line has no licensed seam left ... line 166 review' Remaining: Make the participle's describe / identify call (a70 readers or gold), then release."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FRAME_LEAD_MISSES_FOR": {
         "found": "2026-12-04 w105 reach (1 Ne 1:4 'For it came to pass')",
@@ -459,7 +481,8 @@
         "status": "owed: seam_sim _FRAME_LEAD (l.3778: and, but, now, thus) lacks 'for', while frame_words_tok's docstring counts it as a lead. Consistency fix behind a switch, reach report first.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The frame-lead tuple still lacks 'for'. Receipt: seam_sim.py:9445 '_FRAME_LEAD = (\"and\", \"but\", \"now\", \"thus\")' Remaining: Add 'for' behind a switch, with a reach report first."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "LONE_ADDRESS_LINE": {
         "found": "2026-12-04 corrected Rule 15 (m65) on live v5",
@@ -467,7 +490,8 @@
         "status": "owed: engine bar (l.69 / l.90): no line is only a form of address unless it is the quoted speaker's whole turn; it joins forward onto the clause it opens; a multi-part address split across lines (Mosiah 4:4, Hel 9:21) joins whole. Default off, must-finds 2 Ne 10:20, Hel 15:4, Moroni 10:18; must-nots whole turn, 3 Ne 11:7; reach report. Known gap: bare-name addresses.",
         "notes": [
           "2026-12-15 reconciliation: still-open. SEAM_G1_NP shipped under a82 and changed 2 Ne 26:23 and Moroni 7:15. Hel 15:4, Hel 11:15, Hel 13:39, Mormon 5:22 and Moroni 10:18 have no lone address line. But the must-find, 2 Ne 10:20, still opens on a lone 'And now, my beloved brethren,'. So do 2 Ne 31:19, Alma 31:28, Alma 40:1 and Moroni 7:18; all of them are held. Receipt: readers-bofm fd46d2a (SEAM_G1_NP shipped; 2 Ne 26:23 and Moroni 7:15 changed); v5 2 Ne 10:20 line 1; ud-fold-held.txt:94 (2nephi 10:20); edition-flags holds alma 31:28 / alma 40:1 'SEAM_G1 hold' Remaining: Lift or re-gate the held lone-address verses, 2 Ne 10:20 first; close the bare-name gap."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "SHIFTED_OBJECT_READ_AS_APPOS": {
         "found": "Stan 2026-12-04, 1 Ne 5:14 'found upon the plates of brass / a genealogy of his fathers' ('dude come on'), via readers-bofm",
@@ -475,7 +499,8 @@
         "status": "owed (readers-bofm): Stanza hangs a heavy object shifted past an adjunct as appos on the adjunct's noun, so FW-BAR-COMP ('separate a verb from a complement it requires. That covers its object') never sees it. a61 round: two blind readers agreed OBJECT on all eight (36/38 agreement; 2 Ne 8:4 and Mosiah 14:3 split, left out). RULED by atu-method 2026-12-04: (a) all eight enter a61-parse-overlay.json (a61: both readers agree; tree-validity gate). (b) ship the joins at 1 Ne 5:14 (24 syllables), Alma 11:3 (24), Mormon 1:4 (25), and 3 Ne 9:20 at 'a broken heart / and a contrite spirit' (FW-BAR-COMP: 'A break between coordinated complements, with the first kept on its head's line, is an S-b seam'; the verse's next sentence breaks the same pair alike). 1 Ne 8:4 ships joined (36 syllables), and its S-a seam 'because of you; / for behold' is owed under the for-read-as-ADP item (must-find). HOLD Alma 51:27 (proposed line 1 is 39 syllables, past w102's bound; candidate 'by their numberless hosts, / all of which were strongly fortified', 30/25, parallel to the next line's 'all of which') and 3 Ne 5:24 (proposed 'abroad / upon all the face' cuts inside a relative w47 leaves open, barred by l.80 inside its clause; candidate before 'who are scattered abroad', a70 to class it) as W102 (A) must-finds. | LIVE increment 28 (437ed51, sw v400; verified on bomreader.com 2026-12-04: 1 Ne 5:14, 1 Ne 8:4, Alma 11:3, 3 Ne 9:20, Mormon 1:4 read as cleared). Open: Alma 51:27, 3 Ne 5:24 (held, W102 (A)); 1 Ne 8:4's S-a seam before 'for behold' (for read as ADP).",
         "notes": [
           "2026-12-15 reconciliation: still-open. Increment 28 is live (5 verses). Its two held verses are still held. Receipt: readers-bofm 437ed51 'increment 28 - a61 parse fixes for the shifted object read as an apposition ...'; readers-bofm 5-machinery/scripts/edition-flags.json (HEAD) holds 'alma 51:27' and '3nephi 5:24' :: 'a61 shifted-object fix (inc 28) hold ...' Remaining: Alma 51:27 and 3 Ne 5:24 (W102 (A) / OUTER_ATU must-finds; 3 Ne 5:24 needs an a70 call)."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "FOLD_EXPOSED_ENGINE_MISREADS": {
         "found": "atu-method 2026-12-04, the C2 + a61 fold's two-lens read",
@@ -485,7 +510,8 @@
           "2026-12-05 more m107 must-finds from the post-fold gates (pair of verbs each carrying a complement, joined): 2 Ne 15:14, 2 Ne 28:22, Mosiah 19:6, Alma 33:10, Jacob 3:6 (CONJ_CLAUSE gate), Alma 58:15 (fold re-gate). Blocks shipping SEAM_CONJ_CLAUSE.",
           "2026-12-07 gates sec. 56: 2 Ne 6:9 must-find for (a) - with w190 on, the 35-syllable line 'and after he should manifest himself they should scourge him and crucify him, according to the words of the angel who spake it unto me.' is cut at 'scourge him / and crucify him' against FW-WT-SHAREDAUX; held at v5 until this lands.",
           "2026-12-15 reconciliation: still-open. Every verse it names is still an edition-flag hold from the C2 + a61 fold. Receipt: readers-bofm 5-machinery/scripts/edition-flags.json (HEAD) holds 1nephi 13:34, mosiah 12:11 (m107), alma 2:23 (S-a), mosiah 6:3, alma 57:28 (w98 frame join), alma 50:39 (S-h) :: 'C2+a61 fold hold (atu-method two lenses 2026-12-04) ...' Remaining: Items (a)-(e), with these verses as must-finds; 2 Ne 6:9 for (a)."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "FROM_COMPLEMENT_FORCE_UNGROUNDED": {
         "found": "atu-method 2026-12-04, on Stan's 1 Ne 5:14 question (readers-bofm session, 05:23: 'that he might preserve his father, Jacob, and all his household / from perishing with famine. - should that not be one line')",
@@ -494,7 +520,8 @@
         "state": "ruled; build owed",
         "notes": [
           "2026-12-15 reconciliation: still-open. SEAM_FROM_OBJ is built but off. How strong the from-phrase bar is waits on w308, which is pending with Stan in the wiki. Receipt: seam_sim.py:5850 'FROM_OBJ = os.environ.get(\"SEAM_FROM_OBJ\", \"0\") == \"1\"'; atu-nlp-wiki wiki-pending-decisions.md:30 '### w308 - May a ruling of yours, with no source behind it, ground a bar?' Remaining: Stan rules w308; then ship or re-weight SEAM_FROM_OBJ."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "W114_GRADED_KEEP_COST": {
         "found": "atu-nlp-wiki w114 (a), Stan 2026-12-05 \"w112 - e; w114 - a; w115 - a+b+c1\" (atu-nlp-wiki session ae6672c8, queued 23:09; verified by atu-method); framework amended in the same atu-method commit",
@@ -506,7 +533,8 @@
         "notes": [
           "2026-12-15 reconciliation: still-open. No graded keep-cost mechanism was built. Revision 2 failed its re-gate (infeasible as constrained). Receipt: atu-method 3222266 'ledger: W114 revision 2 (readers-bofm c2c1ffd) failed its re-gate (strategic pass-with-changes, tactical FAIL: infeasible ...'; git log --grep=W114_GRADED_KEEP_COST in readers-bofm empty Remaining: A revised design note through the §7.3 gate; calibrate on gold.",
           "2026-12-15: park conditions met (parse fold 0f849d9; PURPOSE_INFINITIVAL_VS_FINITE closed); now buildable (R), payoff unmeasured."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "W115_PERFORMATIVE_JOIN_DEFAULT": {
         "found": "atu-nlp-wiki w115 (a)+(b), Stan 2026-12-05 \"w112 - e; w114 - a; w115 - a+b+c1\" (atu-nlp-wiki session ae6672c8, queued 23:09; verified by atu-method); framework amended in the same atu-method commit",
@@ -521,7 +549,8 @@
           "2026-12-07 gate section 46 (wf_cf97d4b3-93e) on the rebuilt, de-stacked SEAM_W115A (5159ad8): release oral Mosiah 4:23, 12:1, 12:26, 29:8, Alma 5:6, 5:9, 5:11, 5:16, 5:19, 5:20, 5:30, 5:57, 7:15, 26:33, 32:10, 39:17, Hel 9:26, 3 Ne 12:34, 12:44; hold Mosiah 26:29 (precedence vs floor, to atu-nlp-wiki), Alma 24:13, 26:36, 37:45, 3 Ne 13:25, 3 Ne 14:1 (re-lays outside the switch's seam; W115A's own break right in all six).",
           "2026-12-07 w186 (a) ruled (Stan): Mosiah 26:29 and 26:32 keep their published lines; the build is W186_FLOOR_OVER_PRECEDENCE.",
           "2026-12-15 reconciliation: still-open. SEAM_W115A shipped (19 verses released) and is retired. Mosiah 26:29 went to w186. Five of the six gate holds are still on the switch-gate hold. Receipt: readers-bofm 2df3e5a 'release train - SEAM_W115A on, de-stacked ...: 19 verses released, 6 held'; atu-method 59fb6fb 'W115_PERFORMATIVE_JOIN_DEFAULT stays owed for its 6 holds'; switch-gate-held.txt:833/834/344/164/835 (alma 24:13, 26:36, 37:45, 3nephi 13:25, 14:1) Remaining: Explain why the build re-lays lines outside W115A's own seam; then release the five holds."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "W130_TRAILING_ADJUNCT_JOIN": {
         "found": "atu-method question to the wiki: does w123 (a) cover every trailing adjunct phrase after a clause's far edge? Alma 50:39 published joined, engine breaks on the S-a far edge of the infinitival clause plus S-h (score 3).",
@@ -539,7 +568,8 @@
           "2026-12-06 w163 (a) cleared (52be987; Stan 'w163 - a', verified) and carried in FW-MOT-REF: SEAM_W130_SHELL and the any-a/an blocker retire; the 7 held verses join with no patch. Owed: rebuild without SHELL, into the batch gate.",
           "2026-12-15 reconciliation: still-open. SEAM_W130 is built (revisions through 58f8173 / 3f5271b) but default off, not shipped. Receipt: seam_sim.py:4818 'W130 = os.environ.get(\"SEAM_W130\", \"0\") == \"1\"'; not in the edition-flags flags or retired list; atu-method measurement-lane.md:86 lists SEAM_W130 among the ruled switches still off Remaining: Reach, gate and ship, rebuilt without SHELL per w163 (a); must-finds Moroni 1:3, Alma 50:39, 1 Ne 3:24 (now gold).",
           "2026-12-16 (gates sec. 116): Mosiah 18:28 unpinned keeps 'impart of their substance / of their own free will and good desires towards God', an S-h break below the bound with no motivation. w59 (a)'s 18-word anchor is that whole line (the wiki's coherence table, admin/coherence-2026-12-10/A-rules.md, w59 row). The 18:28 pin stays."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "PARSE_FOLD_1NE_ENGINE_MISREADS": {
         "found": "atu-method two-lens gate 2026-12-05 on readers-bofm 526e5f8 (1 Nephi parse-overlay line diff): over-merge lens 136 removed breaks - 92 right, 24 wrong, 20 in doubt; atomicity lens 181 added breaks - 128 right, 24 wrong, 29 in doubt. Nearly every wrong line is a correct UD correction read by an engine rule keyed to the old labels. Mechanisms are the lenses' inference: MAPPED, NOT TRACED - readers-bofm traces each before building.",
@@ -558,7 +588,8 @@
           "2026-12-15 reconciliation: stale-unclear. The three parse items are fixed live (ledger note). The 13 engine items were never closed one by one, though several of their mechanisms have since shipped: item (1), orphan gapping, as SEAM_ORPHAN_GAP (5c0a47a); item (2), a clause conjunct with its own subject, as SEAM_CONJ_CLAUSE (014152d); item (12), the past-bound split, as SEAM_OUTER_ATU (014152d). 1 Ne 1-8 is now largely Stan's gold. Receipt: readers-bofm 8a296f1 'SEAM_ORPHAN_GAP (default off) - the 1 Nephi fold's engine class 1'; ad1d301 'fold class 2 ... the fix is the built, owed SEAM_CONJ_CLAUSE'; 5c0a47a 'ship SEAM_ORPHAN_GAP + SEAM_PSEUDO_COORD together' Remaining: Re-run the 1 Nephi fold line diff on current main, item by item, and close the items whose switch shipped. For verses now gold, check the engine against Stan's lines.",
           "2026-12-15 probe: still-open. Item by item, engine (oral) against v5-published, which for 1 Ne 1-8 is Stan's gold. CLOSED: (1) orphan gapping, 16:23, 21:12, 21:23 SAME; (2) clause conjunct with its own subject: no wrong join at 4:2, 15:20, 20:20 or 13:29's far edge (4:2 now over-splits 'let us go up; / let us be strong' against Stan's gold); (3) 15:11's apodosis seam is kept; (8) 15:27 SAME; (10) 22:14 SAME; (13) 9:5 SAME, and 13:39, 19:3 and 22:9 show no trailing-purpose break. Parse items 21:21, 12:7 and 18:18 are fixed live (ledger). STILL SHOWING: (4) series duo + 1 at 2:10, 'this valley, firm and steadfast, / and immovable' against gold 'this valley, / firm and steadfast, and immovable' (18:9, 17:3, 21:7 SAME); (6) appositive taken as an S-c / S-f aside at 7:6 'their father, / Ishmael,', 7:21 'unto the Lord / their God', and 17:55 'the land which the Lord thy God / shall give thee' (S-f, which strands the verb); 2:5 is fixed; (9) 22:4 'and whither they are / none of us knoweth'; 19:7 is SAME; (11) 11:36 'I saw / and bear record, that' and 14:27 'I, Nephi, heard / and bear record, / that'; (12) is now routed, not forced. The past-bound engine lines at 14:17 (44 syllables), 10:17 (42) and 13:29 (83, 45) each raise OUTER_REVIEW, which is canon's W103 / FW-SIZE-OUTER review path with the published layout kept. 7:11 is now 33 syllables, within the bound. So (12) is CLOSED as a shipping defect. CONTRADICTED BY GOLD: (7) Stan's gold 2:16 itself breaks 'I, Nephi, / being exceedi",
           "2026-12-15: item 7 withdrawn by atu-method; Stan's frozen gold 1 Ne 2:16 ('I, Nephi, / being') contradicts it. Open: items 4, 6, 9, 11 (all held or pinned)."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "W131_PAIR_OR_NOR_COUNT": {
         "found": "atu-nlp-wiki w131 (a), Stan 2026-12-05 'w131 - a' (verified in the wiki transcript ae6672c8; Decision-Log row at 7f913af) - the three FW-WT-PAIR gaps atu-method's W48_CLAUSE atomicity lens found; carried into FW-WT-PAIR",
@@ -568,7 +599,8 @@
         "notes": [
           "2026-12-06 w144 (a) ruled (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method)); carried into FW-WT-PAIR. Owed (readers-bofm): mixed and/or chains nest by cue (a weight): (1) correlative left edge; (2) repeated subordinator / preposition / to / where / own subject opens a major conjoin; (3) restatement 'or' nests with what it restates (measure detection first); (4) no cue: no pair join across the chain, review. Drop the frequency-and-tie heuristic. A member m107 splits counts whole at the higher pair: 1 Ne 4:28 does NOT join (the earlier must-not keeping 'supposed it was Laban, and that he had slain me' on one line is reversed). Cases Alma 32:19, Alma 12:1.",
           "2026-12-15 reconciliation: still-open. w131 (a) shipped as SEAM_W131 (retired). The w144 (a) amendment (mixed and / or chains nest by cue) is built but off. Receipt: readers-bofm 014152d (W131 shipped); seam_sim.py:15643 'W144 = os.environ.get(\"SEAM_W144\", \"0\") == \"1\"' Remaining: Gate and ship SEAM_W144 (1 Ne 4:28 now does not join)."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "W132_FALL_INTO_HANDS": {
         "found": "atu-nlp-wiki w132 (a), Stan 2026-12-05 'w132-a' after asking 'your rec is the reading that doesn't split falling / into, yes?' (both verified in the wiki transcript ae6672c8; row at ec82147); carried into FW-KEEP-SCOPE and FW-SIZE-OUTER",
@@ -577,7 +609,8 @@
         "state": "owed",
         "notes": [
           "2026-12-15 reconciliation: still-open. No build names it. Omni 1:2 keeps 'from falling into the hands of their enemies' joined in v5, but the past-bound join weight (2) is not built, and (1) rides on SEAM_W130, which is off. Receipt: v5 Omni 1:2; git log --grep=W132_FALL_INTO_HANDS in readers-bofm empty; seam_sim.py:4818 SEAM_W130 default '0' Remaining: Ship W130; build the heavy join weight past the bound; Omni 1:2's forced split under w135 / OUTER_ATU."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "W108_EXTRAPOSED_SUBJECT": {
         "found": "atu-nlp-wiki w108 (b), audited b13d4bc; Stan 2026-12-05 \"on w108, i don't agree w/skousen on this ...\" and \"i'd allow it here, but only because i'm reading 'according to...' as an interjection\" (both verified in the wiki transcript ae6672c8, his own words); carried into FW-BAR-COMP and FW-SEAM-SC",
@@ -587,7 +620,8 @@
         "notes": [
           "2026-12-05: part 2 built as SEAM_W108B (readers-bofm 8064239, default off; 13 review verses; no built line changes beyond part 1). 3 Ne 19:2 parse fixed in the second pass (it expl, that-clauses csubj:pass + conj) so it becomes a candidate on re-fold. Alma 7:20's obl:agent label is kept (UD does not decide agent vs means for an inanimate by-phrase), and the verse goes to review by name, per FW-SEAM-SC, never joined under part 1.",
           "2026-12-15 reconciliation: still-open. SEAM_W108 and SEAM_W108B are built but off, and their grounding is contested (measurement-lane). The must-finds are unchanged in v5: Mosiah 9:10 'of king Laman, / to bring my people into bondage' and Alma 37:12 'And it may suffice / if I only say' (now a pin). Receipt: seam_sim.py:6250 'W108 = os.environ.get(\"SEAM_W108\", \"0\") == \"1\"'; atu-method 3-implementation/measurement-lane.md:95 'SEAM_W108: the extraposed-subject bar is contested in the register.' Remaining: Wiki grounding, then gate and ship W108 / W108B."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "PARSE_ASIDE_CONJ_AND_GLOSSED_NAME": {
         "found": "2026-12-05 readers-bofm Ether 2 review (Stan: 'a lot feels off')",
@@ -595,7 +629,8 @@
         "status": "owed (parse audit): 2:1's parenthetical aside should be parataxis, so the S-f resumption before 'with their flocks' is seen; 2:3's 'deseret' is a name glossed 'by interpretation' and should be PROPN. Sweep each as a class (an aside read as conj; a name glossed 'which is, by interpretation'), two auditors + adjudicator, not one-verse fixes.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Neither parse item is fixed in the live v0-cache. Ether 2:1 is held (switch-gate, ud-fold, w102-review). Ether 2:3 is held (ud-fold). Receipt: probe v0-cache ether 2:1: [46, 29, 'conj', 'PROPN', 'Nimrod'] -> head went; ether 2:3: [8, 5, 'obj', 'NOUN', 'deseret'] -> head carry Remaining: Lever-2 class sweep: an aside read as conj (Ether 2:1 -> parataxis) and a name glossed 'by interpretation' (Ether 2:3 deseret -> PROPN). Two auditors + adjudicator, then fold."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "INPUT_BREAK_BARS_UNCALIBRATED": {
         "found": "2026-12-06 input-break guard audit (4-process/records/audit-input-break-guard-2026-12-06.md)",
@@ -603,7 +638,8 @@
         "status": "owed (readers-bofm): no bar is a guard trigger until calibrated at input breaks; one tag per canon bar (FW-BAR-NP, FW-BAR-CORREL, FW-BAR-COMP, FW-TEST-FWD), each with must-find and must-not; published lines kept meanwhile (m41).",
         "notes": [
           "2026-12-15 reconciliation: still-open. The guard has only the SUBJ, TRAIL_BARE and RANGE tags. No per-bar calibrated tag (FW-BAR-NP, FW-BAR-CORREL, FW-BAR-COMP, FW-TEST-FWD) exists. No commit names the class. Published lines are kept meanwhile (m41). Receipt: seam_sim.py:12573 'INPUT_GUARD = {t for t in \"SUBJ,TRAIL_BARE,RANGE\".split(\",\") if t}'; seam_sim.py:12575 refuses any other tag; git log --all --grep=INPUT_BREAK_BARS_UNCALIBRATED: 0 commits Remaining: One guard tag per canon bar, each with an in-script must-find and must-not, before any bar triggers the input guard."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "PARSE_HEL_3_31_OBL": {
         "found": "2026-12-06 readers-bofm even-slot work (6c99cd9)",
@@ -612,7 +648,8 @@
         "state": "owed",
         "notes": [
           "2026-12-15 reconciliation: still-open. The live parse is unchanged. The verse is on no hold list. Receipt: probe v0-cache helaman 3:31: [11, 8, 'nmod', 'NOUN', 'land'] -> head rejoicing; [27, 19, 'nmod', 'NOUN', 'land'] -> head regions Remaining: Lever-2: 'in the land of Zarahemla' and 'even in all the land' become obl of 'was'. Then w53's same-role (place) test can fire."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W143_APPOSITIVE_JOIN_REACH": {
         "found": "2026-12-06 w143 (b) ruled, GATED on a reach report (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method))",
@@ -627,7 +664,8 @@
           "2026-12-06 w159 (a) cleared (52be987; Stan 'w159 - a', verified) and carried in FW-SEAM-SC: the w159 hold lifts; 2 Ne 2:30, Moroni 10:4, Mormon 9:22, 2 Ne 27:34 join (with W143 as a weight).",
           "2026-12-06 w160 (a) and w161 (a) cleared (Stan 'w160 - a', 'w161 - refers to the work', verified): W143_HELD lifts; 2 Ne 8:19 joins as a trailing phrase (not w143), 2 Ne 3:7 'his brethren' joins under w143 with the relative keeping its seam. One-verse readings, not rules.",
           "2026-12-15 reconciliation: still-open. SEAM_W143 and W143_SUBJ were built and merged as default-off weights (d18042a, 0ac3470, 3d2bc98) but never shipped: SEAM_W143 is not in edition-flags (flags or retired). atu-method's unshipped_switch_status marks it OWED. Receipt: seam_sim.py:4512 'W143 = os.environ.get(\"SEAM_W143\", \"0\") == \"1\" or ...'; git log -S'\"SEAM_W143' -- edition-flags.json: no commits Remaining: Reach against the current edition, the two-lens gate (the 10 Skousen-away rows first), then ship. Mormon 3:18 vocative parse (lever 2) and the Alma 29:11 moved-break subject check go with it."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "STAN_FLAGS_20261206_1NE_8_10": {
         "found": "2026-12-06 Stan's reading flags, 1 Ne 8-10 (readers-bofm f9a8d221 17:32-17:45, verified; and to atu-method directly)",
@@ -650,7 +688,8 @@
           "2026-12-06 Stan flags 1 Ne 11:7 (22:44Z, 22:45Z, verified); walked (default #8): 'sign, / that' is a nonrestrictive appositive that-clause opening S-c (FW-BAR-REL w93; FW-ACT w96), 'tasted, + thou shalt' the w106 (f) frame join. Ledger note, not a crossing. Pinned with stan_lines [0,1] under m148; its later 'and after ye have witnessed him / ye shall bear record' stays as published (non-Stan) and is a FRAME_JOIN family B must-find.",
           "2026-12-06 Stan flags 1 Ne 11:11 (readers-bofm f9a8d221 22:49Z, verified): 'for I spake unto him + as a man speaketh' and 'and he spake unto me + as a man speaketh with another', 'Still looks like we need some review of splitting at the \"as\"'. Walked (default #8): the break before a finite manner as-clause is S-a; FW-ACT takes it 'unless a ratified join-default or the read-aloud test affirmatively joins it'; no ratified join-default reaches a manner as-clause (w172 covers as if / as though only, pending Stan). Stan's join is the read-aloud route, case by case (FW-CALIB: 'the second as more than a tail of the first'); a subordinate clause, so no two-sentence join. Ledger note, not a crossing. Pinned stan_lines [2,3,4,5] under m148. The class goes to atu-nlp-wiki: widen w172 to the plain manner as-clause, or open a sibling (wiki's call); readers-bofm runs a read-only census of trailing as + finite-clause breaks (manner / comparison / as if) for it.",
           "2026-12-15 reconciliation: still-open. Most items are resolved. 8:18 and 8:25/8:26 are joined (w171/w172 published 82f2a78). 9:6 Amen is joined (SEAM_W174_AMEN_JOIN, fb1c458). 9:5, 10:4, 10:5, 10:9, 10:11, 10:13 and 10:17 are pinned (final-pins.json). 1 Ne 8:35 is not resolved: v5 still has 'partook not of the fruit, / said my father.', it is not pinned, and SEAM_A34_TAG (which joins it) is built but off. Receipt: v5 1 Ne 8:35 = ['And Laman and Lemuel partook not of the fruit,', 'said my father.']; seam_sim.py:12607 'A34_TAG = os.environ.get(\"SEAM_A34_TAG\", \"0\") == \"1\"'; seam_sim.py:18904 must-find 1 Ne 8:35 Remaining: Ship SEAM_A34_TAG (reach + two-lens gate) for 1 Ne 8:35. Optional: SEAM_W130 (still off) would let the 1 Ne 9:5 and 10:13 pins drop."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "ENGINE_BAR_ON_RULED_BREAK": {
         "found": "2026-12-06 readers-bofm et-parse c0c8555 --scan (atu-method N2 ruling: a break a ruled decision makes is licensed; an engine bar firing on it is an engine conflict, not an A1 candidate)",
@@ -658,7 +697,8 @@
         "status": "owed (readers-bofm): per verse, name the ruled decision that makes the break and the bar that fires on it; each pair is either a bar that must stand aside for the ruling or a ruling the canon has since narrowed; report to atu-method before any fix",
         "notes": [
           "2026-12-15 reconciliation: still-open. No report found. The class name appears in no readers-bofm commit and in no readers-bofm or atu-method doc except the ledger itself. Receipt: git log --all --grep=ENGINE_BAR_ON_RULED_BREAK: 0 commits; grep -rl over readers-bofm 2-evidence/4-process/Open-Work.md and atu-method 2-evidence/4-process: only 2-evidence/bofm-cleared-switches.json Remaining: Per-verse report (ruled decision vs firing bar) for 1 Ne 16:22, 19:3, 22:23; Jacob 5:75; Mosiah 4:27, 10:5; Alma 44:5; Ether 2:13, 14:1."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "W87B_SHORT_DESCRIBING_REL": {
         "found": "2026-12-06 Stan's 1 Ne 10:11 join ('the Messiah, who should come'); atu-nlp-wiki calibration count (message 2026-12-06, after f620167)",
@@ -667,7 +707,8 @@
         "notes": [
           "2026-12-06 CORRECTION: atu-method opened this as 'a calibration under w87 (b), not a new rule' (41a4e7d) without reading FW-GAUGE / FW-ACT; the W87B gate's atomicity lens caught it (section 14). readers-bofm's data for the ruling: engine population 15 (which/who/whom/whose on a singular name, clause-final, <=4 words), Skousen joins all 15; published breaks 10; Skousen's first breaks at 5 words (2 of 6), 6+ words 27 of 35.",
           "2026-12-15 reconciliation: still-open. Narrowed to w178 (a)'s wording and approved by atu-method ('Ship it ...', 27a8ef1), but never shipped: SEAM_W87B is in neither flags nor retired. The 1 Ne 10:11 and 10:17 pins are still in final-pins.json. w206 (2026-12-10) leaves w178 (a) unchanged. Receipt: seam_sim.py:5460 'W87B = os.environ.get(\"SEAM_W87B\", \"0\") == \"1\"'; 27a8ef1 'w87b_site narrowed to w178 (a)'s wording (... \"approved as measured ... Ship it ...\")'; final-pins.json has '1nephi 10:11', '1nephi 10:17' Remaining: Ship: reach + two-lens gate, then edition-flags. Release the two pins by rule (m152)."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "PARSE_20261206_LEVER2_GAPS": {
         "found": "2026-12-06 readers-bofm batch gate (main 3258772, 2-evidence/batch-gate-2026-12-06.md)",
@@ -685,7 +726,8 @@
           "2026-12-17 a104 (sweep shape 1, 19 items, m205, 168,468 tokens): both readers 'noun' on 7 (2 Ne 10:15, 3 Ne 3:25, 3 Ne 4:6, 3 Ne 4:23, Alma 9:25, Hel 6:21, Hel 12:22: that-clause head -> acl on the noun); 'verb' on 9 (no change); split on 3 (Alma 31:10, Hel 6:22, Jarom 1:1: no change). The packets still carried sentence-initial capitals, which m206 (same day) counts as a punctuation cue; so, as m95 does for marks, the 7 changing answers stand only where a rerun on lowercased packets agrees (automatic under m205). Records follow the rerun, after the regeneration; Hel 6:21's W285 must-not needs the option (b) restatement in that dry run.",
           "2026-12-17 a104's m206 rerun (two new readers on lowercased packets, 123,819 tokens; a104 total 292,287): all 7 noun answers stand on the same arcs. Records proceed per plan after the regeneration.",
           "2026-12-17 a104's 7 records staged (I8 steps 1-2, not shipped; after the regeneration). Two touch audited tokens (2 Ne 10:15 t12, Hel 12:22 t40), so they go through audit-exceptions.json 'corrections' rows (gates sec. 85's mechanism) as well as the ledger; accepted for reader-backed (m205) fixes, each row tagged with its lever2-readers-a104 step id. The ledger's token field is a 0-based position, now asserted against the form. udtools (main's helper, planted error counted): before/after totals identical in 2nephi, 3nephi, alma, helaman; no sentence worse."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "LONE_REFORMULATION_MARKER": {
         "found": "2026-12-06 atu-nlp-wiki (w175 work): Alma 46:21 publishes 'or, in other words,' as a line by itself",
@@ -693,7 +735,8 @@
         "status": "owed, waits on holds: one-verse residual (readers-bofm v5 sweep: exactly Alma 46:21). The engine's own layout already joins 'or, in other words, if they should transgress ...' (FW-RBAR-LONE's principle), but the verse is switch-gate held, ud-fold held and in engine review, and publish restores held verses from v5, so an override cannot reach the page. No new route through holds for one verse (a gated-lines file would be a new integration shape: section 7.3 audit first, default #6). It publishes when its holds lift, gated then. Revisit a gated-lines route only if such residuals pile up.",
         "notes": [
           "2026-12-15 reconciliation: still-open. v5 Alma 46:21 still has 'or, in other words,' as a line by itself. The verse is switch-gate-held and ud-fold-held. Open-Work keeps it as a held-verse residual. Receipt: v5 Alma 46:21 line 5 = 'or, in other words,'; holds probe: files=['switch-gate-held.txt', 'ud-fold-held.txt']; Open-Work.md:594 Remaining: It publishes when its holds lift and the verse is gated (no override route)."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W156_BREAK_BELOW_BOUND": {
         "found": "2026-12-06 train gate section 15 (wf_df458185-191)",
@@ -701,7 +744,8 @@
         "status": "owed: Lane B (m147): SEAM_W156 adds a break before the result clause's 'that' inside lines of 21-27 syllables, against w156 (b)'s below-bound join default (FW-BAR-CORREL); at 3 Ne 10:2 it breaks before a trailing reason phrase (w123 (a), w130). Must-find: those four unchanged; must-not: Alma 51:13 and Hel 6:17's released joins.",
         "notes": [
           "2026-12-15 reconciliation: still-open. All four verses are still switch-gate-held. No engine fix names the class: seam_sim mentions it only as the cause in comments and must-not notes. Receipt: holds probe: Hel 1:10, 3 Ne 7:18, Ether 14:27, 3 Ne 10:2 all on switch-gate-held.txt; Open-Work.md:600 '3 Ne 7:18 stays switch-gate held for W156_BREAK_BELOW_BOUND'; seam_sim.py:12264 Remaining: Lane B fix: SEAM_W156 must not add a break before the result 'that' inside 21-27-syllable lines (or before 3 Ne 10:2's trailing reason phrase). Then lift the holds."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PAIR_WALK_POSTPOSED_SUBJ": {
         "found": "2026-12-06 train gate section 15",
@@ -709,7 +753,8 @@
         "status": "owed: Lane B (m147): FW-WT-PAIR (1)'s bareness walk treats 'come ye' as bare; a postposed subject is neither particle nor adverb (m108 V2), and a hortative 'let us' between 'and' and V2 is not 'nothing between'. Must-find 2 Ne 12:5 unchanged; must-not the 7 released.",
         "notes": [
           "2026-12-15 reconciliation: still-open. 2 Ne 12:5 is still switch-gate-held, and v5 keeps 'come ye / and let us walk'. No postposed-subject or hortative test was found in the pair walk. Receipt: holds probe 2 Ne 12:5: switch-gate-held.txt; grep 'postposed subj|hortative|(12, 5)' in seam_sim.py: no pair-walk hit; git log --grep=PAIR_WALK_POSTPOSED_SUBJ: only 2b7ee2f (the release that held it) Remaining: Bareness walk: a postposed subject and a hortative 'let us' block bareness. Must-find 2 Ne 12:5 unchanged."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W135_NOT_PURPOSE": {
         "found": "2026-12-06 train gate section 17 (wf_fd865091-720)",
@@ -717,7 +762,8 @@
         "status": "owed: Lane B (m147): the purpose detector reads to + NP, a postponed-subject infinitive and a noun-defining infinitive as purpose. Note: Jacob 4:12's published lines carry the break w164 (a) bars at its own anchor (asked of readers-bofm).",
         "notes": [
           "2026-12-15 reconciliation: still-open. The detector fix was not found. Jacob 4:5 and Alma 51:5 are still switch-gate-held. Jacob 4:12 left this class through hold-lift (released 9d67736). Receipt: d173138 'Held at v5 ... Jacob 4:5 ... Alma 51:5 ... - Lane B classes W135_BELOW_BOUND / W135_NOT_PURPOSE'; holds probe: Jacob 4:5 and Alma 51:5 switch-gate-held; no later commit names W135_NOT_PURPOSE Remaining: The purpose detector must not read to + NP, a postponed-subject infinitive or a noun-defining infinitive as purpose."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "DEFAULT_SERIES_MEMBER_JOIN": {
         "found": "2026-12-06 readers-bofm correction (section 18); section 13 REJECT",
@@ -726,7 +772,8 @@
         "notes": [
           "2026-12-06 section 27: silent 2 Ne 26:5 (fall upon them / crush them to pieces and grind them to powder: two-plus-one) and silent 3 Ne 21:29 (not go out in haste, nor go by flight: m107 pair with obliques) - default-build joins both lenses rejected; must-finds.",
           "2026-12-15 reconciliation: still-open. The default build still joins the series member. A current calibration comment says so, and Alma 36:26 is still switch-gate-held. v5 keeps 'and have tasted' on its own line. Receipt: seam_sim.py:18962-18963 'the join of the series member \"and have tasted\" is the default build's (held at v5 by switch-gate-held since c25a3c8)'; git log --grep=DEFAULT_SERIES_MEMBER_JOIN: 0 commits Remaining: Fix the default-build series-member join (FW-SERIES-W48). Must-finds: Alma 36:26, silent 2 Ne 26:5, silent 3 Ne 21:29."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "HOLD_LIFT_QUEUE": {
         "found": "2026-12-06 atu-method backlog review (880 entries on switch-gate-held; the train releases switches but drains no holds)",
@@ -746,7 +793,8 @@
           "2026-12-15 gold witness (readers-bofm, private reviews/mosiah2-gold-reach-2026-12-15/gold_hold.py): across all frozen gold chapters, at the 72 seams in 40 verses where today's engine (edition flags + SEAM_W319, engine only) and a hold differ, Stan's gold sides with the engine 29 times and with the hold 43; per file (engine/hold) review-held 8/24, ud-fold-held 14/21, switch-gate-held 17/20, regen-held 2/5, edition-flags 3/3, motref 2/0, chain3 2/1, w254 2/1. The holds still side with Stan more often than the engine, review-held most of all, so no hold file is lifted wholesale: lifts go verse by verse with a lens. (Mosiah 2 alone had suggested the opposite; the whole gold does not bear it out.)",
           "2026-12-15: the line effects of the folded parse classes above sit in held-lines.json's 375 'UD fold: lines held until gated (atu-method staged fold)' verses (719 more on the switch gate). Per the same day's gold witness the holds side with Stan more often than the engine, so they still lift verse by verse under the two lenses, never wholesale.",
           "2026-12-15 reconciliation: still-open. This is a standing process, not a one-shot fix. Batches have lifted holds (ce4b30d, fe44669) and gates have released verses. The hold files are still large. Receipt: grep -vc '^#': switch-gate-held.txt 846, ud-fold-held.txt 706; ce4b30d 'HOLD_LIFT_QUEUE first batch'; fe44669 'HOLD_LIFT_QUEUE batch 2 - lift 140' Remaining: Ongoing: verse-by-verse two-lens lifts (per the 2026-12-15 gold witness, no wholesale lift)."
-        ]
+        ],
+        "owner": "readers-bofm (builds the train step; atu-method re-gates each release)"
       },
       "ENGINE_BAR_MISFIRES": {
         "found": "2026-12-06 re-gate barred-cut set (gate section 23, wf_75743ef0-b33)",
@@ -764,7 +812,8 @@
           "2026-12-07 gate section 44 (wf_8fd79963-f28): SEAM_BAR_BOUNDARY (Lane B be248a7, the sentence-end part) ACCEPTed by both lenses for oral 1 Ne 22:25, Mosiah 27:17, 3 Ne 7:23, Moroni 7:21, Moroni 8:22; silent Moroni 8:22's re-join not gated. Still owed from this class: SPEECHFRAME_COORD_CONTENT (3 Ne 17:17, Moroni 9:19), the medial-tag and other single families.",
           "2026-12-07 BAR_BOUNDARY release (readers-bofm merge 7e17f56): 4 of the 5 ship (1 Ne 22:25, Mosiah 27:17, 3 Ne 7:23, Moroni 7:21). Moroni 8:22 stays at v5 on ud-fold-held.txt: with the fold lifted the read-aloud build also splits 'wherefore, he that is not condemned, / or he that is under no condemnation, cannot repent;', a break inside a two-member subject before its verb (FW-RBAR-SUBJ's bar; FW-SEAM-SG-RETIRED), below the bound - an engine misfire under the parse fold, not gated. Owed (Lane B): probe the rule taking that seam, name why the subject bar misses it, file under SUBJECT_BAR_ASIDE_MISS / INNER_SEAM_SUBJECT_BAR or a new class. Moroni 8:22's gated break ships under sec. 44 once the whole verse equals the packet candidate.",
           "2026-12-15 reconciliation: still-open. Four families shipped: address (96a1ce3, be64688), speech-frame (3e4ead7), complement-cut (3bee941) and sentence-end (2a00b28). Some families and items are still owed. Receipt: 2a00b28 'SEAM_BAR_BOUNDARY on (class ENGINE_BAR_MISFIRES, sentence / clause-seam part)'; Open-Work.md:601 SPEECHFRAME_COORD_CONTENT 'detection owed'; Open-Work.md:603 Moroni 8:22 'Owed: probe which rule takes that seam' Remaining: SPEECHFRAME_COORD_CONTENT (3 Ne 17:17, Moroni 9:19). The medial-tag family. The defining-relative bar on clause-final relatives (5). Moroni 8:22 under the fold (ud-fold + w222 held)."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "ASIDE_STRANDED_OPTIONAL_INF": {
         "found": "2026-12-06 ASIDE_STRANDED gate (section 24)",
@@ -772,7 +821,8 @@
         "status": "owed: Lane B: SEAM_ASIDE_STRANDED treats an optional infinitive after a verb that closes on its own as a required complement; FW-SEAM-SF covers only a 'required complement'. Must-not Alma 49:20.",
         "notes": [
           "2026-12-15 reconciliation: still-open. No fix was found. Alma 49:20 is still switch-gate-held, and v5 keeps its published lines. Receipt: holds probe Alma 49:20: switch-gate-held.txt; git log --grep=ASIDE_STRANDED_OPTIONAL_INF: only bbf7549 (the release that held it); no seam_sim hit for '(49, 20)' Remaining: SEAM_ASIDE_STRANDED (constant) must not treat an optional infinitive after a self-closing verb as a required complement. Must-not Alma 49:20."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "ASIDE_RESUMED_OBJ": {
         "found": "2026-12-06 ASIDE_STRANDED gate (section 24)",
@@ -780,7 +830,8 @@
         "status": "owed: Lane B: a break after an aside that parts the resumed verb from its object (FW-SEAM-SF: the resumed piece is tested with the piece before as one clause; FW-BAR-COMP covers its object).",
         "notes": [
           "2026-12-15 reconciliation: still-open. v5 Alma 36:22 still has 'even as our father Lehi saw, / God sitting upon his throne' and is on no hold. Mosiah 17:18 is ud-fold-held. No engine fix names the class. Receipt: v5 Alma 36:22 = ['Yea, methought I saw, even as our father Lehi saw,', 'God sitting upon his throne,', ...]; git log --grep=ASIDE_RESUMED_OBJ: only bbf7549; seam_sim.py mentions: 0 Remaining: Engine: no break after an aside that parts the resumed verb from its object. Gate the live Alma 36:22 cut."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "OPEN_SEAM_ASIDE_CLOSE": {
         "found": "2026-12-06 (readers-bofm outer-content reach)",
@@ -791,7 +842,8 @@
         "notes": [
           "split_line's aside-close rule refuses the gated '/ who have care' seam because '/ that realize' is barred; even then the engine re-breaks 'that realize / and know', which both section-25 lenses called barred (a shared clausal object). Must-find: Mormon 5:10's section-25 ACCEPTed layout.",
           "2026-12-15 reconciliation: still-open. Mormon 5:10 is switch-gate-held. v5 still has 'that realize / and know' (the cut both section-25 lenses called barred). No commit names the class. Receipt: v5 Mormon 5:10 = ['... who have care for the house of Israel, that realize', 'and know from whence their blessings come.']; git log --grep=OPEN_SEAM_ASIDE_CLOSE: 0 Remaining: split_line's aside-close rule. Must-find: Mormon 5:10's section-25 ACCEPTed layout."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "BAR_GOVERNS_SCOPE": {
         "found": "2026-12-06 (readers-bofm bar-comp 525563b family table)",
@@ -803,7 +855,8 @@
         "notes": [
           "FW-BAR-COMP fires outside its scope; both-lens refutations in gate-barred-cut / gate-m140 verdicts.",
           "2026-12-15 reconciliation: still-open. Mapped out of SEAM_BAR_COMP_FIX as a residual. No later fix was found. Mosiah 20:12 is ud-fold-held. Hel 14:15 is ud-fold + w254 held. Receipt: 525563b (SEAM_BAR_COMP_FIX) maps 'governs scope (Mosiah 20:12, Hel 14:15) -> Lane B as ... BAR_GOVERNS_SCOPE'; git log --grep=BAR_GOVERNS_SCOPE: only 525563b Remaining: FW-BAR-COMP's 'verb it governs' bar fires outside its scope. Fix, with Mosiah 20:12 and Hel 14:15 as must-nots."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "BAR_COMP_XCOMP_OBJ": {
         "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
@@ -814,7 +867,8 @@
         "notes": [
           "'bringeth to pass / the resurrection of the dead' cuts a verb chain from its object (FW-BAR-COMP).",
           "2026-12-15 reconciliation: still-open. The engine still has it on record only as a non-asserted calibration note. v5 Alma 40:3 is correct ('bringeth to pass the resurrection of the dead.' one line) because the verse is held (ud-fold + w205). Receipt: seam_sim.py:21411 '(\"alma\", (40, 3), \"bringeth to pass / the resurrection\", \"BAR_COMP_XCOMP_OBJ: ...\")' in 'the gate's other must-nots belong to other classes: reported each run, not asserted' Remaining: FW-BAR-COMP: no cut between a verb chain (bring to pass) and its object. Assert Alma 40:3 as a must-not."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "SPEECHFRAME_PARATAXIS_REACH": {
         "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
@@ -825,7 +879,8 @@
         "notes": [
           "the parse hangs 'wo be' as parataxis of 'say', so the speech-frame bar holds 'men; / wherefore'.",
           "2026-12-15 reconciliation: still-open. The parse still hangs 'wo be unto the children' on 'say' (children = parataxis of say). SEAM_SPEECHFRAME_TREE reads the frame's content from this same tree, so the bar can still fire. Moroni 7:37 is ud-fold-held, and v5 keeps 'men; / wherefore'. Receipt: probe v0-cache moroni 7:37: [43, 3, 'parataxis', 'NOUN', 'child', 'children'] -> head say; seam_sim.py:21412 note-only fixture for SPEECHFRAME_PARATAXIS_REACH Remaining: Lever-2 reattachment of 'wo be ...' (the speech-frame reach), or a speech-frame bar limit. Must-not Moroni 7:37 'men; / wherefore'."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "OUTER_SPLIT_PURPOSE_INF": {
         "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
@@ -836,7 +891,8 @@
         "notes": [
           "the forced split of a 36-syllable line takes 'flesh, / to behold' (an infinitive of purpose) because 'O Lord / wilt' fails outer_open.",
           "2026-12-15 reconciliation: still-open. Alma 31:26 is switch-gate-held. The class exists only as a note-only fixture. v5 has no \"flesh, / to behold\" cut. Receipt: seam_sim.py:21413 '(\"alma\", (31, 26), \"in the flesh, / to behold\", \"OUTER_SPLIT_PURPOSE_INF: ...\")' (reported, not asserted); holds probe Alma 31:26: switch-gate-held.txt Remaining: The forced outer split must not take a purpose-infinitive seam when 'O Lord / wilt' fails outer_open."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "D4_REPEATED_OPENER_MISFIRE": {
         "found": "2026-12-06 W124 v3 gate (gates section 30; wf_aa4fe414-6a6)",
@@ -852,7 +908,8 @@
           "2026-12-06 W124 v4 (readers-bofm ebe746f) built the structural conjoin test. atu-method call: it is canon at every D4 site (FW-MOT-D4 (i) 'in the same function'; w84 'conjoins of the same function under the same head'), but ships as its own switch SEAM_D4_CONJOIN (m147 one switch per release): W124 v4 applies it only at W124 seams; SEAM_D4_CONJOIN gated separately on its 8 (1 Ne 6:3, 2 Ne 32:9, Alma 17:8 published-changing; Alma 20:1, 20:13 silent; 2 Ne 25:18, Mosiah 2:36, Mormon 9:31 held). Alma 17:8 is a W135 release; the gate judges whether it stands without D4.",
           "2026-12-06 D4_CONJOIN gate (gates section 33; wf_5ef6f06a-ed7): D4_CONJOIN releases nothing (1 Ne 6:3, 2 Ne 32:9 REJECT both; Alma 17:8 split). CORRECTION to ac19c5c: FW-MOT-D4 (i) also counts a pair that 'matches its structure'; applying w84's series membership clause to pairs is not ruled -> atu-nlp-wiki. Switch stays off pending the wiki and A21_STACK_RELEASE / REASON_JD_AFTER_M119.",
           "2026-12-15 reconciliation: still-open. W124_V4 applied the conjoin test only at W124 seams, and W124 is now retired. SEAM_D4_CONJOIN (the general test) is default off and released nothing at its gate. w182 (a) is ruled, but the sister test is not built (0 seam_sim hits for w182). Receipt: seam_sim.py:5161 'D4_CONJOIN = os.environ.get(\"SEAM_D4_CONJOIN\", \"0\") == \"1\"'; grep -c 'w182|W182' seam_sim.py = 0 Remaining: Build w182 (a)'s sister test at every D4 site (see W182_D4_SISTER). Must-nots Alma 55:1, Hel 16:4, 3 Ne 11:14, Hel 9:15."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "A21_STACK_RELEASE": {
         "found": "2026-12-06 D4_CONJOIN gate (gates section 33; wf_5ef6f06a-ed7)",
@@ -865,7 +922,8 @@
           "a21 (i) releases a finite purpose clause that is part of a stack of that-clauses (a32: 'Purpose stacks (that ... may/might) are a21 and unchanged'); the engine had D4 standing in for it. Build a21 (i)'s release structurally; must-find 2 Ne 32:9 '/ that thy performance may be', Mosiah 18:10 '/ that he may pour out his Spirit'.",
           "2026-12-06 gate section 37 (a21-stack b70c248): 0 of 12 released; the purpose-chain test is wider than the anchor. Re-cut: release only a purpose on a coordinate indicative that-stack that belongs to the whole stack (a31's structural test); Alma 32:12 (a21 (ii) purpose series) reported separately.",
           "2026-12-15 reconciliation: still-open. Parked by the ledger until the parse fix lands, and the parse fix has not landed: Mosiah 18:10 is still nested in v0-cache. SEAM_A21_STACK is not in seam_sim at HEAD. Receipt: probe v0-cache mosiah 18:10: [47, 40, 'acl', 'VERB', 'serve'] -> head covenant; [57, 47, 'advcl', 'VERB', 'pour'] -> head serve; grep -c A21_STACK seam_sim.py = 0 Remaining: Lever-2 coordinate that-stack at Mosiah 18:10, then re-cut a21 (i)'s release (a31's structural test). 2 Ne 32:9 stays as published (w182 (a) hold)."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FJ_WRONG_MAIN_CLAUSE": {
         "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
@@ -875,7 +933,8 @@
         "notes": [
           "2026-12-15 reconciliation: stale-unclear. w319 (b) withdraws the w101 / w106 (f) joins. But part of this class is the 'And it came to pass' formula's own join (w100), which w319 leaves in force ('a different seam'), and joins across '; for' or an absorbed quotation. FRAME_JOIN still runs, and W319 is a step after the layout (c120bf9). Receipt: wiki-decision-log.md:340 w319 '... the *And it came to pass* formula's own join (w100) is a different seam'; 120e969 held Alma 14:27, 32:13, 37:43, 22:6, 2 Ne 31:20 Remaining: To settle: build the five held verses with SEAM_W319 on and diff them against v5 and the class shapes.",
           "2026-12-15 probe: still-open. Five held verses built with SEAM_W319 on (oral) and diffed against v5-published. 2 Ne 31:20 is fixed: the w319 step puts back '/ behold, thus saith the Father' (inner breaks absent from the engine's input). Three still show the class's shapes. Alma 14:27: the formula's own content is joined as a frame ('w98 (2) that' frame 'that so great was their fear that they fell to the earth, a[nd ...]' joined to 'and the earth shook mightily'), which w319 leaves to w100. Alma 37:43: frame-input-join removed both breaks around '(now these things were temporal)' and w319 put back only the seam after it, so the parenthetical is absorbed. Alma 32:13 is worse than before: the frame span runs through 'blessed are', so the w319 seam break lands at 'humble blessed are / ye; for a man sometimes, ...', which parts the verb from its postposed subject and joins across '; for'. Alma 22:6's quotation on the tag's line ('said--If ye will repent...') comes from the engine's input (no frame step acts), under Stan's pin. Receipt: probe_fj.txt + cmp_probe.py (oral): 'alma 14:27 DIFF engine REMOVES fell to the earth, / and did not obtain; REMOVES door of the prison; / and the earth shook'; FRAME_JOIN_LOG ('alma 14:27','oral','w98 (2) that','that so great was their fear ...','and the earth shook mightily'). 'alma 37:43 ... REMOVES heed to this compass / (now these things were'; steps [['frame-input-join',[],[124,150]],['layout',[74],[]],['w319',[150],[]]]. 'alma 32:13 ... ADDS "
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FJ_NONFRAME_RELAYOUT": {
         "found": "2026-12-06 FRAME_JOIN v2 full waves, 2-evidence/bofm-gates-2026-12-05.md section 34",
@@ -885,7 +944,8 @@
         "notes": [
           "2026-12-15 reconciliation: stale-unclear. This is a side effect of the frame-join step (it removes breaks outside the frame-clause seam). FRAME_JOIN is still a retired constant. W319 is a step after the layout and restores frame seams only, so whether the stray removals survive is unknown. Receipt: 120e969 (held Jacob 7:14, Alma 19:29, 1 Ne 13:37, 1 Ne 4:32); Open-Work.md:102 'SEAM_W319 ... Rebuilt as a step after the layout (c120bf9)' Remaining: To settle: build Jacob 7:14, Alma 19:29, 1 Ne 13:37 and 1 Ne 4:32 with SEAM_W319 on and check that no break outside a frame seam is removed.",
           "2026-12-15 probe: still-open. With SEAM_W319 on (oral): Alma 19:29 equals v5-published. In Jacob 7:14 no frame step removes a break any more; its steps are only layout + w319, and its diff from the pin comes from the input. At 1 Ne 4:32 frame-input-join's one removal (78, the break before 'and as I live') now matches the shipped W176 oath-as-one-unit and Stan's gold line 'as the Lord liveth, and as I live,'. At 1 Ne 13:37 frame-input-join still removes a break that is not a frame seam: it removed 129, 232 and 252, w319 put back 129 and 252, and 232 'whoso shall publish peace, / yea, tidings of great joy' stays removed, against Stan's hand-edit pin. Receipt: probe_fj.txt: '1nephi 13:37' steps [['frame-input-join',[],[129,232,252]],['layout',[160],[]],['w319',[129,252],[]]]; cmp 'engine REMOVES whoso shall publish peace, / yea, tidings of great'. '1nephi 4:32' steps [['frame-input-join',[],[78]],['aictp',[],[15]],['layout',[63],[]]], W176_LOG 'oath: one unit (w252 reversed)'. 'jacob 7:14' steps [['layout',[111,206],[]],['w319',[184],[]]]. 'alma 19:29 [oral] SAME'. Remaining: One verse: 1 Ne 13:37. frame-input-join removes the in-frame break before 'yea, tidings of great joy', and the w319 step restores only frame seams. Fix: the frame-input join (or the W319 step) must restore every input break it removed that is not the frame-clause seam."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "NOUN_APPOS_REVIEW_SUBCLASSES": {
         "found": "2026-12-06 readers-bofm diagnosis of the 11 FRAME_JOIN verses held by NOUN_APPOS_REVIEW (review-held-11.md)",
@@ -893,7 +953,8 @@
         "status": "ruled 2026-12-09 by the w93 / m95 review (two readers, text without punctuation, 11 of 11 agree; gates sec. 57). Build, then release the pins. Restrictive noun clause, barred, join stands: 3 Ne 15:2 (saying), 18:5 and Ether 1:4 (power). Complement of a verb phrase, not a noun appositive: 1 Ne 10:10, 3 Ne 18:39 (bear record), 2 Ne 26:30 (commandment), Alma 57:24 (orders); the site leaves the appositive review, and indirect-speech weighing (w121 (b), class W121_INDIRECT_SPEECH_WEIGHED) is the only rule that may later take the seam. Purpose or result with might / can, short enough that the purpose join-default holds (w196, w114 (a)): 1 Ne 17:41 (way), Ether 3:22 (language). Nonrestrictive appositive after the main verb, break licensed and taken by default (w93, w96): Alma 18:5 (tradition), 19:33 (selfsame thing); these two pins release to the break after a two-lens gate.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The nonrestrictive pair (Alma 18:5, 19:33) was released (6387806). The purpose group's W196 is withdrawn (Open-Work.md:632). The restrictive and VP-complement groups were never built. All 9 noun pins are still in final-pins.json, and branch noun-w196 stops at 64561ee (2026-12-10). Receipt: 6387806 '... release the Alma 18:5 / 19:33 pins'; final-pins.json keys present: 3nephi 15:2, 3nephi 18:5, ether 1:4, 1nephi 10:10, 3nephi 18:39, 2nephi 26:30, alma 57:24, 1nephi 17:41, ether 3:22; Open-Work.md:632 'W196_PURPOSE_MODALS is WITHDRAWN' Remaining: Build so the engine reproduces the restrictive joins (3 Ne 15:2, 18:5, Ether 1:4) and moves the VP-complement sites out of the appositive review (1 Ne 10:10, 3 Ne 18:39, 2 Ne 26:30, Alma 57:24), then release those pins. Re-route the purpose pair (1 Ne 17:41, Ether 3:22) now that W196 is withdrawn."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W179_VERB_CLASSES": {
         "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
@@ -901,7 +962,8 @@
         "status": "owed: readers-bofm reach report on the widened speech class, then gate",
         "notes": [
           "2026-12-15 reconciliation: still-open. The speech class now lives in SEAM_W121 (rebuilt under w313, 3f5271b): W121_SAYING adds promise, threaten and inquire, but not show, teach or exhort, which framework (w179) names. SEAM_W121 is not shipped: a85 is pending, to be rebuilt on a95. Receipt: seam_sim.py:7617-7618 'W121_SAYING = (SPEECH_VERBS - {\"speak\", \"read\"}) | {\"promise\", \"warn\", \"inquire\", \"plead\", \"request\", \"order\", \"urge\", \"threaten\", \"beseech\", \"bid\"}'; framework.md '(*threaten, inquire, promise, show, teach, exhort*)'; bofm-pending-decisions.md a85 open Remaining: Decide whether show / teach / exhort belong in W121_SAYING under w313's Halliday class (framework still lists them). Then the a85 reach, the gate and Stan's yes."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "W182_D4_SISTER": {
         "found": "2026-12-06 Stan ruled w179-w183 as recommended (atu-nlp-wiki 6e7c657; verified ae6672c8 01:37Z); canon carried in framework.md",
@@ -909,7 +971,8 @@
         "status": "owed: the D4 (i) sister test; the narrowing waits at 2 Ne 32:9 while A21_STACK_RELEASE is parked (published lines kept)",
         "notes": [
           "2026-12-15 reconciliation: still-open. Not built. There are no w182 references in seam_sim. SEAM_D4_CONJOIN is still default off. A21_STACK_RELEASE is still parked. Receipt: grep -c 'w182|W182' seam_sim.py = 0; seam_sim.py:5161 'D4_CONJOIN = ... \"0\"' Remaining: The D4 (i) sister test. Its narrowing waits at 2 Ne 32:9 (published lines kept)."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W184_DO_AS_JOIN": {
         "found": "2026-12-06 Stan ruled w184 (a) (atu-nlp-wiki 2ade34b; verified ae6672c8 02:10Z); canon carried in framework.md",
@@ -917,7 +980,8 @@
         "status": "owed: SEAM_DO_AS (now a retired constant) from bar to join-default weighed by length, 'according as' accepted; a38 S3 exclusion aligned; reach report for the whole class (m41), then gate",
         "notes": [
           "2026-12-15 reconciliation: still-open. SEAM_DO_AS is still a bar: _do_as_bar returns True with no length weighing, and it accepts only 'as' or 'according to', not 'according as'. v5 still splits all three must-joins. Receipt: seam_sim.py:1891-1941 _do_as_bar ('according = ws[j] == \"according\" and ... ws[j + 1] == \"to\"'); v5 Mosiah 12:16 'thou mayest do with him / as seemeth thee good.', Omni 1:13 'he did / according as', Hel 9:37 'went and did, / even according as' Remaining: Convert DO_AS from a bar to a join-default weighed by length, and accept 'according as'. Align a38 S3. Reach, then gate."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "SUBJECT_BAR_ASIDE_MISS": {
         "found": "2026-12-06 gate section 38",
@@ -925,7 +989,8 @@
         "status": "owed: widen SEAM_SUBJECT_BAR_ALL's aside test to these kinds; reach report then gate; the six section-38 holds lift when it lands",
         "notes": [
           "2026-12-15 reconciliation: still-open. Partly overtaken: w320 (b) (a supplementive participle between subject and verb) and w324 (b) (a describing relative) now give two of the six kinds their own line, and they shipped as a89. The yea-restatement (3 Ne 5:5), the parenthetical comment (Alma 41:11) and the both...and apposition (Hel 11:21) are not covered. Five of the six are still switch-gate-held (Alma 14:29 is not held). Receipt: 48b1831 'Stan's a89 published ... SEAM_W320 and SEAM_W324 ship'; wiki-decision-log.md:331 w320, :334 w324; holds probe: 3 Ne 5:5, Alma 41:11, Alma 46:18, Hel 11:21, Jacob 3:13 switch-gate-held Remaining: Widen the aside test for the yea-restatement, parenthetical-comment and both...and kinds. Re-gate Alma 46:18 and Jacob 3:13 under w324 (b) and lift."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "SA_FAR_EDGE_SPAN": {
         "found": "2026-12-07 readers-bofm sa-default-drop census (443acfe; lane-b/sa-default-drop-reach.md 'Unresolved')",
@@ -935,7 +1000,8 @@
         "notes": [
           "2026-12-15 reconciliation: still-open. Not built. It is sequenced after FJ classes 1-3. FJ_WALK_SPAN and FJ_KIND_WERE_IT_NOT have since shipped (both retired in edition-flags), but FJ_CLOSED_VETO_RELAY is still listed. 2 Ne 15:3 and Moroni 5:1 are unchanged in v5. Receipt: Open-Work.md:621 '4. **SA_FAR_EDGE_SPAN** - the general own-words far edge (every clause), built only after 1-3'; edition-flags retired list contains SEAM_FJ_WALK_SPAN, SEAM_FJ_KIND_WERE_IT_NOT; no SA_FAR switch in seam_sim Remaining: Build after FJ_CLOSED_VETO_RELAY is settled, then re-measure. It carries 2 Ne 15:3, Moroni 5:1, the Alma 32:26 guard row and the 3 Ne 3:8 fixture moves.",
           "2026-12-15: its blocker FJ_CLOSED_VETO_RELAY closed (88823b4); now buildable (R), payoff unmeasured."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "FRONTED_OBL_NO_SD": {
         "found": "2026-12-07 readers-bofm probe of 1 Ne 12:19 (beside Stan's flag, f9a8d221 15:33:52Z; bom-reader-private pair_1219_probe.py)",
@@ -945,7 +1011,8 @@
         "notes": [
           "2026-12-07 correction: the first text of this entry said m140 does not reach 12:19 (FW-WT-PAIR a weight). Wrong: m140's ruled question counted the published breaks 'barred only by the outer-bound closure' (the 565), and 12:19's cut is one. readers-bofm's pushback; gate sec. 52 (wf_6a2d0977-787) ACCEPT by both lenses, decoys caught; 1 Ne 12:19 released.",
           "2026-12-15 reconciliation: still-open. Still listed as owed (item 6), and no fix was found. The current v5 lines of 1 Ne 12:19 come from Stan's hand-edit pins (cf7edda), not from an engine S-d seam. Receipt: Open-Work.md:629 '6. **FRONTED_OBL_NO_SD** ... Find why seam_probe drops it, then measure'; git log --grep=FRONTED_OBL_NO_SD: only c39ee1e (doc); cf7edda 'Stan's hand edits, 6-stan-edits round 1 (1 Nephi 11:34 - 16:21 ...) published as pins' Remaining: Probe why seam_probe drops the S-d seam after a fronted obl in a cc-first conjunct, then measure the class. Must-find: S-d typed at 1 Ne 12:19. Must-nots: Mosiah 18:3, and a fronted relative or interrogative word."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "A70_SUPPLEMENTIVE_NOT_TAKEN": {
         "found": "2026-12-07 gates sec. 54 (wf_e2f2e02f-aad), both lenses",
@@ -954,7 +1021,8 @@
         "state": "owed",
         "notes": [
           "2026-12-15 reconciliation: still-open. Still listed as owed (item 5), and no fix commit was found. 3 Ne 28:18's break ships only by override (bda5d35). Receipt: Open-Work.md:628 '5. **A70_SUPPLEMENTIVE_NOT_TAKEN** ... Find whether the verdict isn't consumed or an input join outranks it'; git log --grep=A70_SUPPLEMENTIVE_NOT_TAKEN: only c39ee1e (doc) Remaining: Trace why the a70 supplementive verdict (participle-supplement.json) is not taken at 3 Ne 28:18. Measure over every supplementive verdict. Must-not: an 'identifies' verdict."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "PARSE_QUOTE_SENTENCE_SPLIT": {
         "found": "2026-12-07 readers-bofm SHORT_QUOTE_FRAME_JOIN build (669e462; private review short-quote-reach.md, Step 1)",
@@ -962,7 +1030,8 @@
         "status": "owed: lever-2 UD corrections to v0-cache / a61 parse repair - the parse cuts a sentence between a speech frame and its quotation (1 Ne 21:9: three sentences, no tree link from either quote to 'say'), or inside a quotation; each repair with a must-find, then re-run SHORT_QUOTE_FRAME_JOIN's reach. 1 Ne 21:9 is in w188 (a)'s class by its reading (whole quotes of one or two words) but the frame is second person ('thou mayest say'), so its join also needs atu-method's read of whether w188 (a)'s third-person wording reaches it.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The live parse still cuts 1 Ne 21:9 into 4 sentences: 'Go forth' and 'Show yourselves' are each their own root, with no link to 'say'. Alma 18:18 still ends a sentence inside the quotation (the watch item). Receipt: probe v0-cache 1nephi 21:9: sents=4; s1 [1, 0, 'root', 'VERB', 'go', 'Go']; s2 [1, 0, 'root', 'VERB', 'show', 'Show']; alma 18:18 sents=2 Remaining: Lever-2 repair (each quote linked to 'say'), with must-find 1 Ne 21:9. Then re-run SHORT_QUOTE_FRAME_JOIN's reach and atu-method's w188 (a) second-person reading."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "SUBJECT_BAR_FREE_RELATIVE": {
         "found": "2026-12-07 gates sec. 55 (SHORT_QUOTE_FRAME_JOIN, atomicity lens)",
@@ -970,7 +1039,8 @@
         "status": "owed (Lane B): the subject bar (m105, FW-GUARD-STATUS; SEAM_SUBJECT_BAR_ALL) misses a whosoever free-relative subject cut from its predicate below the bound; probe why it does not fire here, census the class, reach report, then two-lens gate. 3 Ne 12:22 stays switch-gate-held until then.",
         "notes": [
           "2026-12-15 reconciliation: still-open. v5 3 Ne 12:22 still splits 'and whosoever shall say, / Thou fool, / shall be in danger of hell fire.'. The verse is switch-gate-held. No fix commit was found. Receipt: v5 3 Ne 12:22 last three lines = ['and whosoever shall say,', 'Thou fool,', 'shall be in danger of hell fire.']; holds probe: switch-gate-held.txt; git log --grep=SUBJECT_BAR_FREE_RELATIVE: only a380a70 (doc) and 4b11c06 (the release that held it) Remaining: Probe why the subject bar misses a whosoever free-relative subject, census the class, reach, then the two-lens gate."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PIN_SWEEP_20261207": {
         "found": "2026-12-07 readers-bofm pin sweep under m152 (private pin-sweep-2026-12-07/exits.md)",
@@ -984,7 +1054,8 @@
           "2026-12-15 reconciliation: stale-unclear. (a) was done: 8 pins released (c759064). (b) was done: stale exits corrected (bb9d0f5). The INV_COP exit released Alma 19:10, Ether 13:10 and Jacob 6:3 (b578936). The other exits (NOUN_APPOS_REVIEW_SUBCLASSES, the m148 gate of non-Stan class-pin lines, SEAM_SYLLABLE_BOUND, SEAM_W130, W88, SEAM_W143, w175, singles) were not re-checked here. Pin standing has also changed since: w262 and w314 make Stan's pre-w254 hand breaks test cases only, and final-pins.json now holds 408 pins, against the 45 after the sweep. Receipt: readers-bofm c759064 2026-12-07 'pin sweep (a) ... release the 8 pins ... (pins 53 -> 45)'; bb9d0f5 2026-12-07 'pin sweep (b) follow-up'; b578936 2026-12-10 '... pins Alma 19:10, Ether 13:10, Jacob 6:3 released'; probe: final-pins.json n pins 408 Remaining: Settle by having readers-bofm list the 12-07 sweep's remaining pins, each with its exit's status, under w262/w314",
           "2026-12-15 probe: still-open. Of the sweep's 45 pins (exits.md per-pin table), 42 are still in final-pins.json; 3 were released (Alma 19:10, Ether 13:10, Jacob 6:3, INV_COP, b578936). The current engine (oral) now reproduces 3 of the 42 exactly: Alma 18:5, Alma 19:33 (NOUN_APPOS_REVIEW_SUBCLASSES exits) and 1 Ne 9:5 (W130 / W88 exit), so they can be released. 12 of the 42 sit in gold chapters (Ether 1:4, 1 Ne 2:1, 6:6, 7:1, 5:6, 2:10, 8:30, 1:5, 4:15, Ether 1:43, Mosiah 4:24, 1 Ne 1:4); gold carries the site there, and under w262 / w314 their pre-w254 hand breaks are test cases only. The other 27 still differ from the engine. Receipt: pin45.py over probe_pins.txt: '45 sweep pins: 42 still in final-pins.json; 12 of them in gold chapters; 3 reproduced by the engine now; released since: ['alma 19:10', 'ether 13:10', 'jacob 6:3']'; rows '#10 alma 18:5 pinned=Y gold=n engine==pin=True', '#11 alma 19:33 ... True', '#25 1nephi 9:5 ... True'; calibration: Alma 38:5 (true m92) engine==pin False. Remaining: readers-bofm: release Alma 18:5, Alma 19:33, 1 Ne 9:5 (engine == pin). Decide for the 12 gold-chapter pins whether the pin is redundant under gold. 27 non-gold pins remain. 8 NOUN_APPOS (1 Ne 10:10, 3 Ne 18:39, 2 Ne 26:30, Alma 57:24, 1 Ne 17:41, Ether 3:22, 3 Ne 15:2, 3 Ne 18:5: their sub-class decision is still owed). m148 carried lines (1 Ne 9:1, 3 Ne 12:2, Hel 13:11, Moroni 10:8). rev / past-bound (Alma 32:19, 1 Ne 10:3, Alma 38:5, Alma 9:26, 1 Ne 10:11, 10:17). 1 Ne 10:13 (SYLL",
           "2026-12-15 (atu-method's ruling on the gold-chapter pins): the 12 sweep pins in gold chapters are redundant on the site while gold covers the verse, but not while the verse is a pending retest draw (it then shows the site's line, the pin's). Release each such pin only after its verse's retest is done and gold covers it; the 27 non-gold pins follow the sweep's own exits."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "SB_PRED_PAIR_IN_RELATIVE": {
         "found": "2026-12-09 gate sec. 58 (Mosiah 2:9)",
@@ -992,7 +1063,8 @@
         "status": "owed: the engine takes an S-b break between two predicates sharing one relative word and subject; both lenses reject it at Mosiah 2:9. Exit for the Mosiah 2:9 pin.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Mosiah 2:9 is held only by a pin (64561ee; final-pins.json 'Exit: SB_PRED_PAIR_IN_RELATIVE'). The class fix is now w261's object case (wiki w307, 2026-12-13: two verbs sharing an object which fall under w261; Mosiah 2:9 is one of its sites). That case is not built: the w307 must-find Mormon 3:16 is still split in v5-published ('the things which I saw / and heard'). Receipt: 64561ee 2026-12-10 'Mosiah 2:9 - Stan's joined line pinned (atu-method gate 58; exit SB_PRED_PAIR_IN_RELATIVE)'; wiki-decision-log.md:315 (w307); v5 Mormon 3:16 lines 3-4 Remaining: Build w261's object-relative case (FW-REL-PAIR) and run its moved-line list. Then release the Mosiah 2:9 pin"
-        ]
+        ],
+        "owner": "readers-bofm (engine fix; atu-method gates)"
       },
       "PAIR_JOIN_AT_CLAUSE_SEAM": {
         "found": "2026-12-10 readers-bofm trace (Ether 13:10 with SEAM_INV_COP on)",
@@ -1001,86 +1073,100 @@
         "notes": [
           "2026-12-15 reconciliation: stale-unclear. pair_join has a guard that skips S-a seams (at_sa, seam_sim.py:4140; comment line 4137 'never acts at a clause seam'). It fires only where the seam is typed S-a. The Ether 13:10 must-find holds in v5-pregold and v5-published ('New Jerusalem; / and blessed are they'), with no hold on the verse, after the 334 fold corrected its tree (0f849d9 moved Ether 13:10). But the code comment says the canon anchor 3 Ne 9:15 (a gapped conjoin) 'is held, not detected', and 3 Ne 9:15 sits in ud-fold-held.txt:552 and held-lines.json. Receipt: seam_sim.py:4137-4141; 0f849d9 'Published output moves in 7 verses ... Ether 13:6, 13:9, 13:10'; ud-fold-held.txt:552 '3nephi 9:15' Remaining: Settle with a probe (PAIR_LOG) on Ether 13:10 and 3 Ne 9:15 with holds off. If the gapped conjoin still joins, the class stays open for it",
           "2026-12-15 probe: still-open. pair_join no longer acts at either anchor. With holds off it logs nothing at Ether 13:10 or 3 Ne 9:15. Ether 13:10's must-find holds in the engine output ('New Jerusalem; / and blessed are they who dwell therein,', made by the inv-cop step). 3 Ne 9:15's gapped conjoin still stays joined in the engine ('I am in the Father, and the Father in me;'), but the cause is now seam typing, not pair_join. The live parse gives the conjunct its own subject ('Father' nsubj of 'me', 'me' conj of root 'Father'), yet seam_probe types the seam S-b, so it scores below threshold and is not taken (gap 132 'retry:threshold'). By the ledger's own settle rule ('if the gapped conjoin still joins, the class stays open for it') it stays open, re-scoped to typing. Receipt: probe1.txt: TRACE ('pair_join','ether 13:10','oral','lines 4 -> 4', []) x4, TRACE ('pair_join','3nephi 9:15','oral','lines 5 -> 5', []) x4; ether 13:10 steps [['inv-cop',[28],[38]],['layout',[],[]]], cmp 'SAME'; 3nephi 9:15 cmp 'engine REMOVES am in the Father, / and the Father in'. seamtypes.py: '1:I/nsubj>5 ... 5:Father/root>0 ... 7:and/cc>11 8:the/det>9 9:Father/nsubj>11 10:in/case>11 11:me/conj>5' and 'seam before and 7 ['S-b']'. Hold: held-lines.json + ud-fold-held.txt:552 '3nephi 9:15'. Remaining: Type a conjunct that has its own nsubj as S-a even when its head is a non-verbal predicate (gapped copula): 3 Ne 9:15 'and the Father in me'. Measure the reach, then lift the ud-fold hold. Rename the class"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W226_COMMA_WEAK_WEIGHT": {
         "status": "atu-nlp-wiki w207/w226 (Stan): a printed mark is a weak weight, below any other cue, tips even choices only. Reach report before any published line moves.",
         "notes": [
           "2026-12-15 reconciliation: still-open. No reach report found. Open-Work still lists it as 'LAST in the queue ... report what would move; nothing published'. m160 ties the comma weight to a parse run on stripped text, which does not exist yet (see PARSE_ON_PUNCTUATED_TEXT). Receipt: readers-bofm Open-Work.md:640; method-decision-log.md:173 (m160); log grep for w226 / comma weight: no build or reach commit Remaining: A reach report of what the weak comma weight would move. It waits on the stripped-text parse (m160)"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W225_ADVERBIAL_IN_SUBJECT": {
         "status": "atu-nlp-wiki w225: adverbial clause between subject (or resumed subject) and verb takes its own line. Reach report, then two-lens gate. Not Hel 1:7, not Alma 47:2.",
         "notes": [
           "2026-12-15 reconciliation: superseded. Built and published (9bd16bc, 9 verses). Then Stan's w288 (c) (2026-12-12) replaced w225 with a one-edge layout: no break before the clause, and a break after it at about 7 words or more. The w225 step still ships the two-edge layout: SEAM_W225_ADVERBIAL = 1, and w225.py has no w288 (grep finds nothing). No w288 build commit exists; w288 appears in the log only as a held reason. Receipt: wiki-decision-log.md:292 (w288 (c)) 'w225 is replaced by a one-edge layout ... atu-method: build the one-edge layout ... retire the w225 step (9 verses live)'; edition-flags.json:8 SEAM_W225_ADVERBIAL = 1; readers-bofm 9bd16bc Remaining: Build w288 (c)'s one-edge layout with a before/after report, then retire the w225 step. Its 9 live verses currently carry the superseded layout"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "OBJECT_SEAM_TYPED_SA": {
         "status": "readers-bofm probe 2026-12-10: \"bringeth to pass / the condition\" (Hel 14:18) passes as S-a although the second part is the verb's object; frame_tail covers only \"it came / shall come to pass\". MUST-NOT anchor (Stan, to the wiki, 2026-12-10: \"those both strike me as immediately wrong, to underscore arbitrary length is a real danger\"). Hel 14:18 \"bringeth to pass / the condition\". A w71 case.",
         "notes": [
           "2026-12-15 reconciliation: stale-unclear. The Hel 14:18 anchor is barred by 7d605a2's w71 'bring ... to pass' + noun-phrase pattern, and v5 keeps it joined. The underlying typing defect looks unchanged: frame_tail still recognises only 'it came / shall come to pass' (seam_sim.py:9493-9497). So other verb-object seams could still be typed S-a. Receipt: readers-bofm 7d605a2; seam_sim.py:9493-9497 frame_tail; v5 Hel 14:18 line 1 '... it bringeth to pass the condition of repentance ...' Remaining: Settle with a probe counting S-a-typed seams between a verb and its obj corpus-wide. Zero beyond the anchor closes it",
           "2026-12-15 probe: still-open. Corpus-wide on the live parse, seam_probe types 28 verb-to-object seams S-a (in 27 verses), out of 11,444 verb + following-obj seams. 16 are 'bring / brought ... to pass / the X' (covered by 7d605a2's w71 pattern), 6 are 'made / make known unto X / the Y' (not covered), and 6 are others ('hid as it were / our faces', 'caused to be written / the records', plus four after an interposition). In v5-pregold 24 of the 28 are joined. The 4 broken ones are all after an interruption (Alma 18:37 and 3 Ne 3:19 after a parenthetical, Alma 36:22 after 'even as our father Lehi saw,', Mormon 6:11 after a long adverbial), and 3 of those 4 are held. In the engine's own output (full run, oral), 2 of the 28 are broken. Alma 36:22 breaks after the interposed as-clause. Mosiah 28:11 'after having translated and caused to be written / the records which were on the plates of gold' is a real verb-to-object split the engine makes on this S-a typing. It does not reach the site only because the verse is held (switch-gate-held.txt:702, ud-fold-held.txt:259). Receipt: object_sa.txt (calibrated must-find: ('helaman 14:18','bringeth','and it bringeth to pass / the condition of repentance ,',['S-a'])): 'verb-obj seams (obj after verb, any type): 11444', 'types at verb-obj seams: [((), 11402), (('S-a',), 28), (('S-d',), 13), (('S-f',), 1)]', 'S-a-typed verb-obj seams: 28 in 27 verses'; object_sa_v5.py: '4 of 28 S-a-typed verb-obj seams are broken in v5-pregold' (alma 18:37, alma"
-        ]
+        ],
+        "owner": "readers-bofm (engine fix; atu-method gates)"
       },
       "PARSE_ON_PUNCTUATED_TEXT": {
         "status": "wiki parser audit 2026-12-10, confirmed in code: the engine parses punctuated text, against FW-PUNCT. Report what moves on a stripped parse before changing.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The parse still runs on punctuated text: _build_parses tokenizes the verse text as printed and passes the punctuation tokens to the parser, and the live cache carries PUNCT tokens. No stripped-parse comparison commit was found. The wiki's like-for-like trial used a punctuated sample. Receipt: bofm_generate.py:140-146 (tok(verses[key]) then parse(flat_norm)); probe of v0-cache 1nephi 1:1 shows [2,3,'punct','PUNCT',',',','...]; ledger PARSER_ACCURATE_MODEL_TRIAL '420-verse punctuated sample' Remaining: Report what moves on a punctuation-stripped parse before changing anything (also unblocks W226)"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W255_WITNESSES_NOT_BUILT": {
         "status": "Stan 2026-12-10 (w255, \"make sure this is on the docket\"): Text-Fabric records several witnesses separately on the same words (parsers, verb lists, period dictionaries, King James usage, model judgment, a person, Hebrew/Greek where the text follows the Bible); a witness counts only after its accuracy is tested on this text; disagreements form the list a person judges. Step 7 of atu-nlp-wiki admin/parse-priority-2026-12-10.md. Not before steps 1-5; the step 5 TF design leaves one feature per witness, never blended.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Not built. TF 1.1 keeps two lemma sources apart (lemma_parser, lemma_fold_src) but has no witness-by-witness features (verb lists, period dictionaries, KJV, model, person). This is step 7, after the parse steps 1-5. Receipt: data/tf/1.1 file list (no witness features); wiki-decision-log.md:249 (w255) Remaining: The witness layer in TF, each witness accuracy-tested on this text, with disagreements listed for a person"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PARSE_WORDS_BEHIND_TEXT": {
         "status": "atu-nlp-wiki 2026-12-10, causes checked here: v0-cache words differ from the published words in 8 verses, all intended edits the parse never took up. Cross-verse merges (data/text-files/v4-editorial/cross-verse-merges.json): Alma 34:3-4, 37:3-4. Restorations (data/text-files/v0-skousen-restorations.json): Mosiah 26:36, Alma 37:41, 39:11, Ether 1:43; the cache never took them up, but the loader re-parses these verses live on every load (bofm_generate.py parse_book; corrected 2026-12-10, an earlier wording here said the parser never saw them). Owed: the build gate compares parse words with the published words after both lists and fails on any other difference; freeze the four restored parses in the cache, so a model change cannot alter them silently; TF maps the merged verses. NARROWED 2026-12-11 (readers-bofm report): restored parses frozen (7d13254), TF G03 passes; left: a build gate comparing parse words with published words.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The narrowed remainder, a build gate comparing parse words with published words, was not found. A grep of 5-machinery/ (calibrated: it finds SA_NEAR_EDGE_FLOOR) finds no such check, and publish_edition.py's parity compares assembled with published words, not parse words. TF 1.1 marks the four lagging verses 'untested-offset' instead. Receipt: readers-bofm 7d13254 2026-12-11 (restored parses frozen); Open-Work.md:695 'four verses whose parse words lag the text ... carry untested-offset'; Grep 'untested.offset|words_behind' in 5-machinery: no matches Remaining: A build gate: parse words vs published words after both lists, failing on any other difference"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PARSE_REPAIRS_OVERWRITE_AUDIT": {
         "status": "atu-nlp-wiki integrity sweep 2026-12-10 (agent finding, not re-checked here): engine repairs inside seam_sim.Verse overwrite 65 audited head/deprel/UPOS values (repair_wo_clause 55, repair_where_rel 7, repair_frame_time 3), against the 12-05 ruling that the audit wins on a token it sets. Theory position (wiki), accepted: adjudicate the 65 once, write the result into the correction ledger, no later layer changes an audited value without a listed exception, the build gate fails otherwise. Reader proposes, atu-method gates; moved lines are listed before any publish. NARROWED 2026-12-11 (readers-bofm report): done fe3c018; left: audit_guard_check runs by hand, not in a hook or the publisher.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The narrowed remainder is unchanged: audit_guard_check.py is referenced nowhere outside itself. It is not in publish_edition.py, publish_steps.py or .git/hooks/pre-commit. Receipt: readers-bofm fe3c018 2026-12-11 'engine repairs no longer overwrite audited parse values'; grep -rln audit_guard_check --include=*.py/json/sh/yml: only 5-machinery/scripts/audit_guard_check.py; pre-commit has no audit/guard match Remaining: Wire audit_guard_check into the publisher or the pre-commit hook"
-        ]
+        ],
+        "owner": "readers-bofm (wiring audit_guard_check into the publisher, 2026-12-18; atu-method gates)"
       },
       "PARSE_SWEEP_INTEGRITY_REST": {
         "status": "Same sweep (atu-nlp-wiki admin/parse-sweep-2026-12-10/integrity/report.md and instances.tsv): rules read lemmas of modernized words; PREP_VERBS test misses tarry and sojourn; about 300 bad lemmas in the engine view, 650 in loader/export (prophesy is a false positive in the reader scan); about 101-106 UD validator errors outside punctuation; XPOS and FEATS empty on every token. Trees, offsets and words otherwise sound. The report lists the build-gate checks.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Partly done. PREP_VERBS now lists tarry and sojourn (seam_sim.py:279), and the bad / modernized lemmas are folded (1e09f6d). Still left: XPOS and FEATS are empty on every token (probe), and the 101-106 UD validator errors outside punctuation were not re-checked here. Receipt: seam_sim.py:279 '\"dwell\", \"abide\", \"remain\", \"tarry\", \"sojourn\", ...'; 1e09f6d; probe token widths {8: ...} Remaining: XPOS/FEATS (see PARSE_CACHE_DROPS_FEATURES). Re-count the UD validator errors, and run the report's build-gate checks"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PARSE_VERSE_END_SPLITS": {
         "status": "atu-nlp-wiki doubt sweep 2026-12-10 (admin/parse-sweep-2026-12-10/doubt/; one model reader, estimates): every verse end is a forced parser sentence boundary; about 180 dependencies and about 250 quotations cut from their verbs (see PARSE_QUOTE_SENTENCE_SPLIT). Proposed: join across semicolon, colon and dash before parsing; needs a trial with a moved-line list. Same report: apply the judged vocative list (27 relabel, 4 un-label), not word-form rules, also with a moved-line list. Theory call: parser disagreement alone is not \"unsure\" under w244 and vetoes no break; it only orders review.",
         "notes": [
           "2026-12-15 reconciliation: still-open. No trial was found that joins across semicolon, colon and dash, and the judged vocative list was not applied (log grep after 2026-12-10). The neighbouring PARSE_SENTENCE_FUSION was dropped (6eeec97), but that is a different shape. Receipt: log grep 'vocative list|QUOTE_SENTENCE|semicolon|sentence boundar' after 2026-12-10: no matching build; 6eeec97 'PARSE_SENTENCE_FUSION dropped' Remaining: A trial with a moved-line list for joining across ; : -- before parsing, and the vocative list (27 relabel, 4 un-label) with a moved-line list"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W256_OPEN_RELATIVE_LEAN_NOT_BUILT": {
         "status": "Stan 2026-12-10 (w256, FW-REL-OPEN): an unclassed who/which clause leans to join its noun, weaker as the line grows. Not built; waits behind the parse work; moved lines are listed before any publish.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Built but not shipped: SEAM_W256 defaults off (seam_sim.py:9568) and is not in edition-flags.json. Its reach is exactly Alma 12:9. Receipt: readers-bofm c3c708f 2026-12-13 'SEAM_W256 (default off), w256 option (a) ... Reach ... exactly Alma 12:9'; seam_sim.py:9568 W256 = os.environ.get(\"SEAM_W256\", \"0\") Remaining: Lens read, then a ship ask (moved-line list: Alma 12:9)"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PARSE_CACHE_PROVENANCE": {
         "status": "atu-nlp-wiki replay 2026-12-10 (admin/parse-sweep-2026-12-10/replay/): the parse cache rebuilds byte for byte from 22 ordered correction steps (8 books freshly reparsed, 7 from the committed base). Owed (readers-bofm): (1) 354 confirmed corrections in pilot-2026-12-05-confirmed.json (2 Ne 24, 33; Ether 13; 3 Ne 5, 19) never folded; (2) June lda-wave3 overwritten (21 of 24 verses); (3) a cache miss silently reparses and destroys corrections, make it an error; (4) freeze the normalizer table; (5) data/parses/audit and v0-bofm-original are outside git (confirmed here) and the audits are not regenerable though .gitignore says so; backed up privately to Dropbox. Folding (1) or (2) moves lines: list first. NARROWED 2026-12-11 (readers-bofm report): items 3-5 done (2ba4118, 7d13254, backed up); left: 354 unfolded corrections, lda-wave3.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Narrowed further. The '354 unfolded corrections' became the 334-token fold, which landed (0f849d9). The few tokens held out are ledgered as FOLD354_FOUR_TOKENS_REPAIRED_SINCE. June lda-wave3 is still not restored: the correction ledger carries only 5 records under its commit 10ce1eb, and no restoring commit was found. Receipt: readers-bofm 0f849d9 2026-12-12 'the 334-token parse fold lands (94 verses ...)'; ledger.jsonl step counts '5 10ce1eb' (LDA + BDD wave-3, 29 corrections per 10ce1eb's subject) Remaining: Restore the overwritten lda-wave3 corrections (21 of 24 verses) through the ledger, with a moved-line list"
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "NOT_ONE_BUILD_FROM_CURRENT_RULES": {
         "status": "atu-nlp-wiki consumers report 2026-12-10 (admin/parse-sweep-2026-12-10/consumers/, 7672561; not re-measured here): at readers-bofm 350fb57, of 18,804 published breaks 39.9% are inherited from the frozen 12-03 v4-assembled, 33.6% sit in held verses, 18.8% come from the seam simulation, so current rules reach only part of the text. Owed: a costed plan (readers-bofm) to one build from current rules, retiring holds with no reason, with the moved-line list for Stan. Bears on the open wiki question w251.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The plan was written and steps 2-3 ran: 409 idle holds dropped, v4-assembled regenerated with 183 verses held. Open-Work still lists what the no-holds build gets wrong: two ruled cases, 5 w264 openings, 14 one-line openings (now W319's), and 8 other verses. Receipt: readers-bofm a57ea08 'sized plan for one build from the current rules'; 50bdbcc 'one-build step 2'; ffb1988 'one-build step 3'; Open-Work.md:660-671 Remaining: Clear the no-holds failures class by class (RAW_ENGINE_BREAKS_TWO_RULED_CASES, W264, W319), then retire holds"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "ENGINE_NEEDS_1203_BREAKS": {
         "status": "readers-bofm self-test table 2026-12-11 (private review folder, one-build-2026-12-11): on a regenerated v4-assembled the engine fails to rejoin new breaks (7 test verses) and, the larger problem, never supplies breaks only the 12-03 file had (10, plus 3 of both), e.g. the address series Hel 9:21 and the series Mosiah 18:30. Ruled by atu-method: expected layouts unchanged, asserted on frozen old-input fixtures and listed as engine gaps; the other moved verses to be sorted the same way. The engine must learn these before step 4 releases them.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The ruling was carried out as interim fixtures (self-tests read a frozen 12-03 copy that lists each engine gap). No commit teaches the engine these breaks (Hel 9:21, Mosiah 18:30), per a log grep after 2026-12-11. Receipt: readers-bofm ffb1988 2026-12-11 'self-tests that need the 12-03 lines read a frozen copy that lists each engine gap' Remaining: The engine must produce the 10 (+3) 12-03-only breaks before step 4 releases them"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W264_OPENING_END_NOT_REPRODUCED": {
         "found": "2026-12-11 no-holds build (readers-bofm)",
@@ -1088,7 +1174,8 @@
         "status": "Owed: the build loses a published break in a long opening that already breaks inside (w264). The one-line openings that rejoin are the unbuilt w211/w214 classes, not this one. Also failing in the same build: Alma 50:39, 1 Ne 22:17 (one-build).",
         "notes": [
           "2026-12-15 reconciliation: still-open. No build was found (the only w264 commit is the doc listing). Open-Work still lists Alma 1:1, 51:1, 57:28, 59:1 and Mosiah 25:17 as w264 failures. method-decision-log.md:198 says readers-bofm is probing. Receipt: readers-bofm ced200e 2026-12-11 doc only; Open-Work.md:669; method-decision-log.md:198 Remaining: Build w264 (an opening that breaks inside breaks again where it ends) and reproduce the five"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W110_KIN_NOT_EXTENDED": {
         "found": "2026-12-11 code read (readers-bofm)",
@@ -1096,7 +1183,8 @@
         "status": "Owed: BAR_NAME's kin test exempts only father/mother; w110's extension (possessor + capital Son/Child + name) is not built. The four lines are joined today and would only be allowed, not forced, to break.",
         "notes": [
           "2026-12-15 reconciliation: still-open. BAR_NAME's kin exemption still tests only father/mother. All four verses are joined in v5 (Moroni 4:3, 5:2, 7:48, 8:3). Receipt: seam_sim.py:4656 'if (hd.lemma or \"\").lower() in (\"father\", \"mother\") and any(... nmod:poss ...)'; v5 Moroni 4:3 line 1 '... in the name of thy Son, Jesus Christ,' Remaining: Extend the kin test to possessor + capital Son/Child + name (allows a break, forces none)"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "SA_NEAR_EDGE_FLOOR_PROXY": {
         "found": "2026-12-11 readers-bofm candidate 3 (SEAM_SA_NEAR_EDGE, an interim switch; atu-method audit of candidate 2)",
@@ -1104,7 +1192,8 @@
         "status": "Interim proxy. SEAM_SA_NEAR_EDGE moves a clause's near seam to the governor's edge only for an advcl whose own first word is its own mark, and only when the stretch between the governor and the clause is 5 syllables or more (seam_probe.SA_NEAR_EDGE_FLOOR). The 5-syllable floor stands in for a valency test: it is what excludes Jacob 3:5 (governor 'have', no object), Moroni 10:21, Mosiah 1:11 and 3 Ne 26:5 while keeping 1 Ne 10:6 (governor 'be', exactly 5). Exit: replace the floor with a valency test once one exists that keeps 1 Ne 10:6 (governor 'be') and excludes Jacob 3:5 ('have'); then delete SA_NEAR_EDGE_FLOOR and make the switch the default.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Shipped as the labelled interim, with the flag retired. The 5-syllable floor is still the proxy, and there is no valency test. Receipt: readers-bofm 49f1dc5 2026-12-12 'SEAM_SA_NEAR_EDGE shipped as a labelled interim'; seam_probe.py:273 SA_NEAR_EDGE = True; seam_probe.py:275 SA_NEAR_EDGE_FLOOR = 5 Remaining: A valency test that keeps 1 Ne 10:6 and excludes Jacob 3:5; then delete SA_NEAR_EDGE_FLOOR"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W282_ASIDE_CONTENT_JOIN_GAP": {
         "found": "2026-12-11 readers-bofm candidate 2 audit (2 Ne 9:44 'know')",
@@ -1112,7 +1201,8 @@
         "status": "Owed, no fix yet: the w282 (a) content-clause join is not enforced where an aside stands between the verb and its clause, so the clause can be cut from 'know' (validate_rule_17_complement_integrity went 18 to 19 under the broad near-edge move). Reach not measured.",
         "notes": [
           "2026-12-15 reconciliation: still-open. No fix commit was found (only the undo release mentions w282). 2 Ne 9:44 is joined in v5 ('ye shall know at the last day, when ..., that the God of Israel ...'), but the engine gap is open. w313 keeps knowledge verbs' content joined, so the requirement stands. Receipt: log grep w282: only e2c16a7; v5 2 Ne 9:44 line 5; wiki-decision-log.md:323 (w313 (1)(a)) Remaining: Enforce the w282 (a) content join across an intervening aside; measure the reach"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W212B_ALMA_62_28_HOLD": {
         "found": "2026-12-12 readers-bofm w212b round 5 (atu-method over-merge lens: Alma 62:28 keeps its own line)",
@@ -1120,7 +1210,8 @@
         "status": "Named per-verse hold, a fallback pin. Guard B (a placeholder-'it' passive with a recipient before the phrase has no theme) cannot tell Alma 62:28 (its 'it' resumes a clause in verse 27) from Alma 29:5 ('it' has no referent); the step reads one verse, and the nouns before 'it' do not separate them (Alma 29:5 has more candidates than 62:28). Exit: a wiki reading that says how to tell a referring 'it' from a placeholder 'it' from the parse; build it into guard B, then delete the hold line.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The named hold is still in place. Receipt: 5-machinery/scripts/w212b-held.txt:2 'own-line: alma 62:28 # Named hold ... EXIT: a wiki reading that states how to tell a referring it from a placeholder it structurally' Remaining: A wiki reading on referring vs placeholder 'it'; build it into guard B; delete the hold line"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W212B_GUARD_B_ENOS_1_18": {
         "found": "2026-12-12 readers-bofm w212b round 5",
@@ -1128,7 +1219,8 @@
         "status": "Note: Enos 1:18 reads 14 syllables joined, so it joins by length and guard B is never consulted. The pure guard-B test would fire on it (same structure as Alma 29:5 and 62:28); that matters only for a passive of this shape at 20 syllables or more. Revisit with the antecedent reading above.",
         "notes": [
           "2026-12-15 reconciliation: still-open. A latent note. It has no effect today (Enos 1:18 joins by length), and nothing has changed. Receipt: w212b-held.txt has only the Alma 62:28 line (wc -l 2); no Enos 1:18 commit Remaining: Revisit with the antecedent reading (same exit as W212B_ALMA_62_28_HOLD)"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "SEAM_LEST_FEAR_LIST_MISSES": {
         "found": "2026-12-12 readers-bofm undo release e2c16a7 (atu-method two-lens audit)",
@@ -1137,7 +1229,8 @@
         "exit": "structural rule: lest clause is content when its governor is an apprehension/guard predicate or a light frame whose obl/nsubj is the noun fear/dread, and the complement slot is not filled by a to-infinitive. Needs reach run and both lenses.",
         "notes": [
           "2026-12-15 reconciliation: still-open. w299 (a) (a fear-lest clause is a required content clause; five verses join) is not built. All five named verses still break before 'lest' in v5. LEST_FEAR is still lexical (LEST_FEAR_LEMMAS). Receipt: seam_sim.py:4358-4359 LEST_FEAR = True; LEST_FEAR_LEMMAS = frozenset({...}); v5 1 Ne 18:10 'began to fear exceedingly / lest the Lord', 1 Ne 20:5 'for fear / lest thou', Alma 36:11 'amazement / lest', Alma 50:28 'fearful / lest', Hel 4:20 'great fear, / lest'; log grep w299: none Remaining: The structural lest-content rule, reach run and both lenses; the five verses join"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "SEAM_LEST_FEAR_CALIBRATION_VACUOUS": {
         "found": "2026-12-12 readers-bofm undo release e2c16a7 (atu-method two-lens audit)",
@@ -1146,7 +1239,8 @@
         "exit": "add the 'r_ and' guard and assert that the gate-80 six were actually tested.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The must-not loop still skips on ValueError, with no count assertion. Receipt: seam_sim.py:18584-18588 'try: r_ = seam_why(bk_, cv_, \"\", at_) / except ValueError: / continue' Remaining: Add the guard and assert that all six gate-80 verses were tested"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "UNDO_PURPOSE_JOIN_OVER_17_NOT_REACHED": {
         "found": "2026-12-12 readers-bofm undo release e2c16a7 (atu-method two-lens audit)",
@@ -1155,7 +1249,8 @@
         "exit": "each bar/exemption fix is a new mechanism: reach run plus lens audit.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The held verses are still in undo-held.txt (20 lines). No bar or exemption fix commit was found after e2c16a7. Receipt: 5-machinery/scripts/undo-held.txt (20 lines); log grep 'Alma 17:11|Alma 17:16|undo-held': only e2c16a7 Remaining: Per-bar fixes (Alma 17:11, 17:16, 1 Ne 20:7, ...) each with reach and lens audit"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "ENGINE_REVIEW_HOLDS_NEW_IN_UNDO": {
         "found": "2026-12-12 readers-bofm undo release e2c16a7 (atu-method two-lens audit)",
@@ -1164,7 +1259,8 @@
         "exit": "w103 ruling on the review list.",
         "notes": [
           "2026-12-15 reconciliation: still-open. All six verses are still stored in held-lines.json. Receipt: probe: held-lines.json has \"1nephi 17:33\", \"3nephi 11:23\", \"3nephi 12:20\", \"alma 10:22\", \"ether 2:8\", \"mosiah 15:28\" (1 each) Remaining: Decide them with the w102 (2) engine-review class"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FORMULA_FRAMES_COUNTED_IN_CEILING": {
         "found": "2026-12-12 atu-method over-merge lens (undo release)",
@@ -1173,7 +1269,8 @@
         "exit": "readers-bofm: closed speech/performative verb list with corpus evidence, no-count implementation with in-script calibrations, reach run vs live v5, two lenses. Not bundled with w212b.",
         "notes": [
           "2026-12-15 reconciliation: still-open. With W57D at '0', _line_words subtracts only the a73 'it came to pass' frame. The speech / performative / lone-behold no-count (frame_words_tok) runs only when W57D != '0'. Receipt: seam_sim.py:9323 W57D = os.environ.get(\"SEAM_W57D\", \"0\"); seam_sim.py:10853-10861 _line_words: 'if W57D != \"0\": n -= frame_words_tok(...) elif AICTP_JOIN: n -= frame_words(w)' Remaining: The no-count for speech/performative frames and a lone behold in m122's ceiling under W57D=0, with calibrations, reach and two lenses"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FOLD354_FOUR_TOKENS_REPAIRED_SINCE": {
         "found": "2026-12-12 readers-bofm gate check of the 338 fold (private folds354-2026-12-12/odd3-and-stan15.txt)",
@@ -1182,7 +1279,8 @@
         "exit": "per-item adjudication: read the verse, both trees (fold value vs repaired value), and the repair that moved it; keep the one that is right; if the entry is right, fix the repair rule, not the token alone. Report to atu-method before any of the four changes. For 'dwell': the repair side decides, so the exit is a class fix to BOFM-R-REL (or a ruling that 68 is right), not a token edit.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Narrowed to one token. Ether 13:2 id 70 was set in the fold (0f849d9), and 3 Ne 19:25 id 41 / 19:30 id 40 were adjudicated (c0f3222). 2 Ne 24:28 id 4 'that' is still at the two-objects step's value, with no later adjudication record. Receipt: readers-bofm 0f849d9 'Ether 13:2 token 70 dwell is set to head 65, acl:relcl'; c0f3222 2026-12-12 '3 Ne 19:25 id 41 and 19:30 id 40 white take the first conjunct ... Ruled by atu-method'; ledger.jsonl:8725 {\"step\":\"two-objects-2026-12-11\",\"ref\":\"2nephi 24:28\",...} (no later record) Remaining: Adjudicate 2 Ne 24:28 id 4 (fold value vs the two-objects value) and fix the rule if the fold entry is right"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "JD_PURPOSE_FIRES_ON_SISTER_CLAUSE_LINE": {
         "found": "2026-12-12 atu-method two-lens audit of the as-much-as fold (over-merge and atomicity lenses, both REJECT Mormon 2:21)",
@@ -1191,7 +1289,8 @@
         "exit": "class fix: JD_PURPOSE joins only where the line to its left holds the purpose clause's governor; probe it firing first, reach run on live v5, both lenses; then a three-line proposal for Mormon 2:21 ('...gather in our people' / 'as much as it were possible,' / 'that perhaps...'). Also decide Jacob 1:4 (same wording 'as much as it were possible', left unfolded as the known-bad calibration): fold it or say why it differs.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Mormon 2:21 stays held at its published lines. No JD_PURPOSE class-fix commit was found after 2026-12-12. Receipt: readers-bofm 1bacb17 'Mormon 2:21 held at its published lines'; v5 Mormon 2:21 (3 lines, 'as much as it were possible,' on the gather line); log grep JD_PURPOSE after 12-12: none Remaining: Class fix (JD_PURPOSE only where the left line holds the purpose clause's governor), reach, lenses; then the Jacob 1:4 decision"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "LEMMA_FOLD_MASKED_ENGINE_MOVES": {
         "found": "2026-12-12 readers-bofm lemma-release audit (AST scan of 120 modules; private lemma-rules-2026-12-12/audit)",
@@ -1200,7 +1299,8 @@
         "exit": "lens read (over-merge and atomicity) on each of the three before any pin or hold on it lifts; Alma 55:19 must be re-read if w240 changes; replace form==lemma tests with an explicit plural/tense test where the intent is plural or tense (row 13, lemma-dependency registry).",
         "notes": [
           "2026-12-15 reconciliation: still-open. Only the calibration naming Alma 55:19's dependence on w240 was added. The lens reads on the three verses and the form==lemma replacement were not done. Receipt: readers-bofm c60dd35 2026-12-12 'seam_sim calibration names Alma 55:19 and its dependence on w240 (LEMMA_FOLD_MASKED_ENGINE_MOVES)' Remaining: Lens reads of Jacob 2:9, Alma 55:19, Ether 15:33 before their pin/hold lifts; replace form==lemma tests with explicit plural/tense tests"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "RAW_ENGINE_BREAKS_TWO_RULED_CASES": {
         "found": "2026-12-12 readers-bofm raw --no-holds measure on the clean parse (2-evidence/engine-without-masks-2026-12-12.md)",
@@ -1209,7 +1309,8 @@
         "exit": "per case: read the verse and the engine trace; fix the rule as a class (no per-verse carve-out) so the ruled case passes with the hold lifted, then lift the hold after a two-lens read. Do not lift holds in bulk.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Open-Work still lists both cases as no-holds failures. No fix commit was found. Receipt: readers-bofm Open-Work.md:662-665 '--no-holds fails two ruled cases: Alma 50:39 ... 1 Ne 22:17' Remaining: A class fix per case so each passes with its hold lifted, then a two-lens read"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W265_LIST_DEFAULT_REACH_ONLY": {
         "found": "2026-12-12 readers-bofm probe on 1 Ne 18:6 (run, not inferred)",
@@ -1221,7 +1322,8 @@
           "2026-12-16 Alma 43:47 (readers-bofm probe at d6d4cdd, bom-reader-private reviews/m204-holds-2026-12-16/probe_alma_43_47.out): with SEAM_PURPOSE_TO_JOIN on, the cut before 'to defend themselves' is gone, and the six-member series runs about 41 syllables on one line. The group seam before 'their country' scores -2 (m84 line-taker, w48 all-or-none) and is declined at any length. FW-LIST-DEFAULT (w223, w265) takes that break, between the groups; the published line already has it. The w48 all-or-none weight standing against a group break is part of this class's build (w223 replaces the all-members layout). Alma 43:47 stays on w254 meanwhile.",
           "2026-12-16 the wiki's reading on the w322 row (atu-nlp-wiki 90eb248, unaudited): an 'and also' member inside an unbroken run of three or more is a list member, so FW-LIST-DEFAULT decides it, not w328 (a). w322 definition (ii) covers a second conjoin after one first conjoin, not the last member of a run; definition (i), with clause material between the conjoins, is unchanged. Sites: Alma 16:13 is a list (w265); Alma 16:9 is not a list (definition (i), w328 (a) breaks; published agrees); Alma 22:13 is appended, not a list (w328 (a)'s dependent test is split between heads, so w244 keeps it joined; reach report). The W265 build must not count an appended conjoin with clause material between as a list member. Carried into canon once audited.",
           "2026-12-17 gates sec. 124: over-merge lens on Alma 58:10's last line 'that we might retain our cities, and our lands, and our possessions, for the support of our people' (18 words, a list of three past about 10 words; FW-LIST-DEFAULT takes a break). Already live; not added by the lever 2 release."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "OUTER_OPEN_FRAME_THAT_TOP": {
         "found": "2026-12-12 readers-bofm probe on 1 Ne 18:6 (seam_sim.py:9219-9220, observed)",
@@ -1230,7 +1332,8 @@
         "exit": "class fix in outer_open: a part whose only unattached top is the frame's 'that' mark counts as predicating through the frame (read by structure, not word); planted must-find/must-not; two-lens gate and moved-line list before anything moves.",
         "notes": [
           "2026-12-15 reconciliation: still-open. No class fix in outer_open was found. A second shape was added 2026-12-15 (w335 follow-up). Receipt: ledger note 2026-12-15; readers-bofm c3d7cf4 2026-12-15 doc only; log grep outer_open after 12-12: no fix Remaining: Class fix in outer_open (a frame's 'that' mark predicates through the frame), planted tests, two lenses, moved-line list"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "A32_V1_MODAL_COMPLEMENT_RELABEL": {
         "found": "2026-12-12 readers-bofm a32 structural-first-member fix (branch a32-structural-first-member, report unaudited)",
@@ -1239,7 +1342,8 @@
         "exit": "if a later parse relabels modal complements advcl, the parse layer decides (feature-level: complement versus purpose by the parse's own labels), not a layout rule; revisit with the next parse change that could relabel first members.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Latent by its own terms: only a future parse that relabels modal complements advcl reaches it. Nothing has changed. Receipt: ledger entry 2026-12-12; no later commit Remaining: Revisit with the next parse change that could relabel first members (parse layer decides)"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "A32_CONJ_SERIES_FLAG_ONLY": {
         "found": "2026-12-12 readers-bofm a32 landing (origin/main 0530a1f; default-off commit 6887a3c)",
@@ -1248,7 +1352,8 @@
         "exit": "turn on only when a verse needs the V3 resilience it gives; then a line-blind two-lens read of the verses it moves (over-merge + atomicity) and a moved-line list first.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The flag is still off. This is latent by design and owes no action until a verse needs it. Receipt: bofm_generate.py:866 A32_CONJ_SERIES = False; readers-bofm 6887a3c 2026-12-12 'A32_CONJ_SERIES defaults to off ... 0 of 6,604 verses differ' Remaining: Only if a verse needs V3 resilience: lens read and moved-line list, then turn on"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "MOSIAH_5_12_ENGINE_REVIEW_HOLD": {
         "found": "2026-12-12 readers-bofm a32 dry run (stored lines 9db14e6)",
@@ -1257,7 +1362,8 @@
         "exit": "decided with the w102 (2) engine-review class (outer_open reach, see OUTER_OPEN_FRAME_THAT_TOP); a moved-line list and both lenses before anything moves.",
         "notes": [
           "2026-12-15 reconciliation: still-open. Still held at published lines; it waits on the w102 (2) / outer_open class. Receipt: readers-bofm 9db14e6 2026-12-12 'held-lines.json gains Mosiah 5:12 at its published lines (engine review, w102 (2))' Remaining: Decided with OUTER_OPEN_FRAME_THAT_TOP / the engine-review class"
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FREE_RELATIVE_TOPIC_RESUMED_JOINED": {
         "found": "2026-12-14 readers-bofm's publish-diff reach for a90 (SEAM_SPEECHFRAME_TREE): the switch lifted a review hold and exposed the base engine's layout",
@@ -1265,7 +1371,8 @@
         "status": "Not a misread: the engine applies w137 (b) (a free-choice frame joins its main clause), extended past a resumptive pronoun by FJ_RESUMPTIVE_OBJ; 'the same' resumes the same way (readers-bofm probe, 2026-12-14). A break before the resumption would reverse w137 (b) on this class, so it waits on Stan's w329 (does w319 (b) reach the free-choice frames?). If w329 extends w319, W319 already carries the switch point and Alma 7:16 comes out as published. Alma 7:16 stays held under a90 meanwhile.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The precondition is met: Stan ruled w329 (c2) on 2026-12-14, giving the break before 'the same'. But SEAM_W319 is not shipped at readers-bofm HEAD; the working tree has it uncommitted. Alma 7:16 stays held: atu-method's read of the a93 ship test found the base engine still joins against w329 (c2). Receipt: wiki-decision-log.md:139 'Amended by w329 (c2) (Stan, 2026-12-14)'; edition-flags.json alma 7:16 hold text ('Kept when SEAM_W319 shipped ... the held lines plus the break before the same come as their own follow-up'); Open-Work.md:113-116 Remaining: After a93 ships: Alma 7:16's held lines plus the break before 'the same', as a hold-line update or pin with Stan's OK"
-        ]
+        ],
+        "owner": "Stan (waits on w349/w350; ship hold in force)"
       },
       "CALIBRATION_ON_FROZEN_GOLD": {
         "found": "2026-12-16 atu-method's read of readers-bofm's SEAM_PURPOSE_TO_JOIN patch (bom-reader-private reviews/horde-2026-12-16/purpose-to-split/purpose-to-join.patch)",
@@ -1276,43 +1383,50 @@
           "2026-12-17 Stan: 'omni is frozen as gold'. gold_ledger: Omni 1, dev, 30/30 committed, frozen v1, binds (Omni 1:3 withheld pending its blind retest). The frozen list is now 1 Ne 1-8, Ether 1, Mosiah 2-5, Omni 1. seam_sim names Omni verses in calibration or anchor comments at 1:2 (SEAM_W135 (c) recalibration; FROM_OBJ), 1:4 (SEAM_W341 must-not), 1:6, 1:7, 1:9, 1:10, 1:12 and 1:18 (grep of readers-bofm seam_sim.py, comments and calibration docstrings). Owed: readers-bofm lists every calibration fixture or anchor that reads an Omni 1 verse and re-hosts each on a non-gold verse of the same shape (or a plant); any reach that touches Omni counts its verses only, lines not relayed.",
           "2026-12-17 readers-bofm's Omni 1 inventory (private omni-freeze/inventory.md): 29 reads, 1 ruled-case row, 26 comments. atu-method's rulings: (i) the freeze bars engine LINE behaviour fitted on a frozen verse; a lemma-table lookup (lemma_table.py) and tf_calibration's lemma-fold read of Omni 1:22 involve no line judgment and stay. (ii) a read may be dropped only where the calibration it sits in keeps a live must-find and a live must-not of the same class afterwards (knock-out still refuses); otherwise re-host or plant. (iii) D1, ruled-cases.tsv w132 on Omni 1:2, stays: a ruled case names its own verse and enforces Stan's ruling against v5-pregold, not his gold; a same-shape non-gold row may be added beside it. Whether Stan's frozen Omni 1:2 agrees with w132 is gold_challenges' check (w317 (2)) once the page writes the frozen file. (iv) every swap confirms the tree reading and the switch-off behaviour on the new verse before it replaces the old; R13/R15 must not land on Alma 43:47, already a W135_BELOW must-not. (v) the wider sweep of the other frozen chapters (about 23 reads: 1 Ne 1-8, Mosiah 2:21/24/40, 3:5, 4:30, Ether 1:34) runs as a second inventory after the ship stack, same pattern.",
           "2026-12-17 second inventory (private frozen-gold-sweep/inventory.md): 251 rows read a frozen verse (213 in seam_sim), 12 anchor-data rows, a new ENGINE-LIST class. Ruled (atu-method): (1) an engine verse-list or anchor that implements a ruling NAMING the verse stays, citing the ruling (as D1 / w132); one that tunes engine behaviour on a frozen verse with no naming ruling is a breach (and a one-off list), re-hosted or turned into a rule; (2) Stan's own anchors on frozen verses (ANCHORS_SPLIT Mosiah 2:26; MUST_JOIN 1 Ne 2:10, 3:22) stay as ruled anchors - gold_challenges flags any disagreement with his gold; (3) code asserting the ENGINE's expected lines on a frozen verse is the breach; code holding Stan's ruled lines is not; (4) knock-outs first: a block without a switch-off knock-out gets one before any drop under ruling (ii); (5) the six checks with no non-gold must-find get plants. Re-host batches run as small commits, list to atu-method first."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "HE_WHO_IDENTIFYING": {
         "found": "2026-12-16 atu-method's class-16 question to the wiki (Alma 46:18 'we, who …')",
         "verses": "3rd-person singular pronoun heads with who/whom (he who, him who, he whom, him whom, her who, she who); BoFM reach not yet counted",
         "status": "Owed: a hand-check of about 20 BoFM sites, then a build. The wiki's w58 audit (atu-nlp-wiki 860eead, moderate) narrowed the cue: he/him/she/her + who/whom defines only where the pronoun is the relative's antecedent. Quirk §6.20 p.352 and CGEL p.430 ground the generic 'he who' only; the referential use (Mosiah 2:25 'him who created you') is Claude's analysis, with Quirk p.352's 'mostly accompany a 1st or 2nd person pronoun' held against it. The build must check the antecedent: the relative's head in the parse, with number agreement. Misfires of the bare pattern go to review (Alma 32:4 'unto him, who were …', antecedent the multitude; Mosiah 21:30 'with him, who had formed a church', antecedent Alma and the people). The hand-check tests 'the pronoun is the antecedent and the relative says who is meant', not 'referential uses are rare' (they are common). Identifying sites bar inside their clause (w206) and lean to join at a clause end (w87 (b)). Excluded: clefts (w345's arm); they/them who; 1st/2nd person, which stays in review per w47's row. Alma 46:18 stays in review either way.",
-        "notes": []
+        "notes": [],
+        "owner": "atu-method (the 20-site hand check first; then readers-bofm builds)"
       },
       "SILENT_BAND_RELATIVE_RIGHT_EDGE": {
         "found": "2026-12-16 readers-bofm SEAM_NAMED_IN_PP round 3 (builds/sc-sa-default/REPORT-3.md)",
         "verses": "silent band only: Hel 9:26, Omni 1:26, 2 Ne 1:6, Ether 13:3",
         "status": "Known limit, not published: the m107 split runs only in the oral band (M107_BANDS = {'oral'}), so in the silent band a describing relative's line still joins the next verb member. Neither published folder is affected. Revisit if the silent band is ever published or measured on its own.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "LINE_END_BAR_PARENTHETIC_AS_IT_WERE": {
         "found": "2026-12-16 readers-bofm SEAM_AUX_BAR_TREE build (builds/aux-bar/), flagged out of scope",
         "verses": "Alma 26:20 'almost as it were / fleeth'",
         "status": "Owed, needs a probe: the line-end bar may misfire where a parenthetic 'as it were' sits inside the clause. FW-AS-IF says 'as it were' set inside another constituent (Alma 26:20, 29:16) is not reached by w173, so the bar must be checked on its own grounds. Probe what fires there before any fix.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FRAGMENT_SENTENCE_NO_MAIN_CLAUSE": {
         "found": "2026-12-16 atu-wiki on Mosiah 3:19 for the 1830 rebuild (w272; atu-nlp-wiki caf8513, 5c3732b)",
         "verses": "1830 base: Mosiah 3:19 ('but if he yieldeth …', no main clause), 1 Ne 19:20 and Alma 30:39 (1837 supplied the main clause; the 1830 base drops it under w280); Enos 1:1 has it in both texts, so the current text has the class too. Reach not yet counted.",
         "status": "Owed, a guard before the 1830 rebuild publishes (the wiki's proposal, moderate, Claude's analysis; ground for the construction Gesenius §167 p.505, suppressed main clauses 'especially frequent after conditional clauses'). Flag a parse sentence whose root sits inside a subordinate clause (a mark or advcl subordinator on the root) or is a bare participle with no finite auxiliary; on a flagged sentence the fronted-clause and main-clause rules (w282, w319 (b)) stay off and the sentence goes to review. The flag reads the tree, never punctuation (FW-PUNCT). Calibrate first: Mosiah 3:19 (1830) and Enos 1:1 must flag; a fronted if-clause followed by its main clause must not. Then count the reach on the current text and on the 1830 base.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "GOLD_CARRYOVER_1830_ALIGNMENT": {
         "found": "2026-12-16 atu-wiki, filed for Stan as w346",
         "verses": "Stan's frozen gold chapters (1 Ne 1-6, 8; Ether 1; Mosiah 2, 3), marks keyed to 2020 word positions",
         "status": "Owed before the 1830 rebuild publishes any frozen chapter: (1) a count of frozen verses whose wording changes from 2020 to the 1830 base (w346 says it is not known; a count, never the verses' frozen lines on Stan's pages while a retest is pending); (2) a step that moves the marks onto the 1830 wording. The method waits on Stan's ruling on w346; the wiki recommends (a), word alignment, with a verse going back to him where a changed word touches a break. Gold stays a publication layer, never an engine input.",
-        "notes": []
+        "notes": [],
+        "owner": "Stan (waits on m210)"
       },
       "W348_COORDINATOR_SUBJECT_HOLD": {
         "found": "2026-12-16 m204 round 2 lens (Mosiah 9:3); filed to Stan by the wiki as w348 (atu-nlp-wiki 984286e)",
         "verses": "1 Ne 15:3, Alma 9:22, Mormon 1:15, Mormon 6:11, Mosiah 9:2, 9:3, 17:4, 19:4, 21:26 (the wiki's regex reach, with a known-answer check)",
         "status": "Hold, not a build: all nine stay at their published lines until Stan rules w348. The question is whether a coordinator or conjunct before a pronoun subject counts toward w327 (b)'s one-word subject. Under (a), the wiki's recommendation, it does not count: Mosiah 17:4 and Mormon 1:15 would change. Under (b) it counts, and the other seven would change. a89 released Mosiah 17:4 as 'And he / being concealed', so (a) touches a line Stan approved. No m204 wave releases any of the nine until w348 closes.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "OUTER_RULED_BREAKS_SHUT": {
         "found": "2026-12-16 m204 round 2 lens rejects; readers-bofm probe 2 (m204-holds-2026-12-16/probes/past-bound/)",
@@ -1320,7 +1434,8 @@
         "status": "Owed. Past the bound the forced split's 'both parts predicate' test (OUTER_ATU / outer_open) shuts breaks a ruling names. FW-SIZE-OUTER exempts those breaks: 'save a break a ruling names, which need not (w233 (a), w235 (a))'. Classes that are named: FW-LIST-DEFAULT (w265 (a), w223; absent from the engine, so build and report reach before publishing); 'because of' (w242 (a), w306 (a): the cut20 gate sits inside within_bound(), and extra_seams() offers no seam before a phrase whose dependent is only a possessive); 'according to' (w296 (a)); describing relatives (w324 (b), FW-ACT / m88), with the m105 bar still standing. That-after-saying (w313 (2)(b)) is weighed, not forced: it is SEAM_W121's own reach item. Next: readers-bofm's design note (one default-off switch), atu-method's §7.3 two-lens design audit, build, reach, then the verse lens.",
         "notes": [
           "2026-12-16: the wiki (ad29665, 62a990f) upheld 2 Ne 4:13 (w134 (a) -> w235 (a) -> w242 (a)/w306 (a)) and the frame-line exception (w235 (a)), and took the w223 flat-list guard as a build guard, with a reach report first and list moves to Stan before publishing. The describing class narrows to w324 (b) / w326 (b) sites: a relative on the subject's own head. m88 names no class, so Alma 52:15 goes to review. Owed in the reach report: describing relatives inside a medial adjunct past the bound."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "NOUN_APPOS_DOUBT_WEIGHED": {
         "found": "2026-12-16 m204 round 2 lens rejects; readers-bofm probe 1 (m204-holds-2026-12-16/probes/noun-that/)",
@@ -1330,43 +1445,50 @@
           "2026-12-17 (gates sec. 118): NP_PURPOSE_W = 1 releases an average seam at 14 words in the oral band and 20 in silent (881 seams, median score 3, THRESHOLD 5). The oral band sits 3 words under m122's 17 calibration point, and Mosiah 8:18 (14 words) is rejected for it. Recalibrate per band so an average seam releases near 17 in both (FW-KEEP-CEIL), e.g. a fractional or per-band weight. Must-find: Mosiah 8:18 stays joined in oral; Alma 58:10 keeps its break. The weight is not shipped.",
           "2026-12-17 (gates sec. 119): SEAM_NP_PURPOSE_WEIGHT graded is accepted. w(n) = w17 + 0.5*max(0, 17-n), w17 = 3 + p(band,17) - 5 (oral +1, silent -1). No flat weight can work, because the oral length curve is flat from 14 to 25 words. An average seam (score 3) now releases from 17 words in both bands and a D3 seam from 15. Both are asserted in calibration. Mosiah 8:18 is joined in both bands and Alma 58:10 keeps its break. Reach is 0 published and 0 pregold while Ether 7:25 is held; Ether 7:25 releases at its lensed 'prophets / that'. The 0.5 slope is ours (FW-KEEP-CEIL: weights are calibrated, with a reach report before shipping). It ships after SEAM_GO_WHITHER, with no page change.",
           "2026-12-17 SEAM_NP_PURPOSE_WEIGHT shipped, readers-bofm 629ab6d (b2e4686 doc on top). Verified by atu-method: origin/main b2e4686; 629ab6d touches only seam_sim.py, edition-flags.json and the two provenance files; live sw.js v569, unchanged, as a reach of 0 requires. Publish diff 0 published and pregold (readers-bofm report). Mosiah 8:18 and Alma 51:14 holds unchanged."
-        ]
+        ],
+        "owner": "readers-bofm"
       },
       "STACK_LEADER_INPUT_UNBARRED": {
         "found": "2026-12-16 readers-bofm probe 1",
         "verses": "2 Ne 2:21 (its 'commandment' is on W93_BOUND), Ether 3:2, Hel 14:20, Jacob 7:3, Mosiah 28:3, Mosiah 8:2",
         "status": "Owed, low priority: bofm_generate.py's section 2.2 stack-leader split (_detect_stack_leaders, _split_at_stack_leaders) makes input breaks inside lines, and no bar sees them, so a noun can be cut from its that-clause. Route the split through the bar check, or list these breaks for review. 2 Ne 2:21's break runs against an existing list.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W130_SPAN_NOT_LINE": {
         "found": "2026-12-16 readers-bofm NOUN_APPOS_DOUBT_JOIN round 2 (Mosiah 18:13 trace, builds/noun-appos-doubt/trace-18-13-gaps.txt)",
         "verses": "Mosiah 18:13 (engine only, pinned): 'God, / as a testimony that ye have entered…' with NOUN_APPOS_DOUBT_JOIN on",
         "status": "Owed (readers-bofm, own default-off switch, e.g. SEAM_W130_LOOKAHEAD; reach alone and with NOUN_APPOS_DOUBT_JOIN on; two-lens verse gate). The forced split past the bound applies w130's below-the-bound test to the span being split, not to the line a cut would leave. A cut that w130 would bar on the line it leaves should give way to an equal-rank cut that keeps that line whole (FW-KEEP-SCOPE's w130 bullet, read as the line the phrase ends up on). It does not gate NOUN_APPOS_DOUBT_JOIN.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm"
       },
       "ENGINE_REL_CUT_DEFINING_HEAD": {
         "found": "2026-12-16 readers-bofm SEAM_OUTER_RULED_PHRASE re-prototype (DESIGN-A §12 Q7)",
         "verses": "12 lines in 6 verses, e.g. Alma 11:1 'according to the time / which they labored'",
         "status": "Owed, separate from switch A. The engine's own relative break leaves a phrase head cut from its defining relative below the bound, against FW-BAR-REL ('separate a noun or pronoun from a relative … that defines it'). The cut is already in the layout without A. Any of these verses that lands in A's published reach is held. Next: readers-bofm traces which step takes the break and reports its reach.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W306_BELOW_BOUND_NOT_FORCED": {
         "found": "2026-12-16 over-merge re-audit of SEAM_OUTER_RULED_PHRASE (gates sec. 112)",
         "verses": "e.g. 3 Ne 1:26 (20 syllables), Mosiah 29:39 (24); reach not measured",
         "status": "Owed. w306 (a): a because-of phrase 'takes its own line when the joined line would reach about 20 syllables'. Below the bound seam_sim only releases the seam, and the weights can decline it; w212b's publish step owns according-to only and has no because-of match. FW-DEPLOY: a ruling is deployed in full. Next: readers-bofm measures how many below-bound because-of phrases at about 20 syllables or more stay joined, then builds the break as a ruled default, with w242's relative-closing exception to review.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FRONTED_OBJ_CUT_FROM_VERB": {
         "found": "2026-12-16 NOUN_APPOS_DOUBT_JOIN verse gate (gates sec. 113), atomicity lens",
         "verses": "Moroni 2:2 'that to him upon whom ye shall lay your hands, / ye shall give…'; Alma 56:43 'whether they were overtaken by Antipus / we knew not' (both held at published lines)",
         "status": "Owed. A fronted object is cut from the verb it waits for, against FW-BAR-COMP's 'its object, a fronted object included (m104)' and FW-SEAM-SD's 'never a fronted object waiting for its verb' (the Mosiah 18:3 shape). Next: readers-bofm traces which step takes each break, and a reach for the class.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W53_EVEN_AFTERTHOUGHT_NOT_TAKEN": {
         "found": "2026-12-16 Mosiah 18 pin reach (gates sec. 116), both lenses",
         "verses": "Mosiah 18:9 'and in all places that ye may be in, / even until death' (the pin holds the break; unpinned, the engine joins it)",
         "status": "Owed. FW-SEAM-SC's even-phrase bullet types this seam with this verse as its example (w53), and the S-h calibration paragraph requires BoFM's calibration to 'reproduce the break at Mosiah 18:9'. The engine does not take it. The pin on 18:9 stays until the class is built. Must-find: Mosiah 18:9.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FRONTED_FRAME_JOIN_AT_15_NOT_TAKEN": {
         "found": "2026-12-16 Mosiah 18 pin reach (gates sec. 116), atomicity lens (low severity, at the threshold)",
@@ -1378,13 +1500,15 @@
           "2026-12-17 gates sec. 127: SEAM_FJ_NONVERBAL_PRED rebuilt; seven published movers pass both lenses; knock-on guard accepted on conditions; go after a85. Closes when live and Mosiah 18:13's pin question is settled.",
           "2026-12-17 a100 live (52f4d4a, sw v572), verified: Mosiah 18:3, 5, 8, 17, 27 at the sec. 116 lensed shapes; 18:18/25/32 kept by UD-fold stored lines equal to their old pins; 18:13's pin stays until SEAM_FJ_NONVERBAL_PRED ships.",
           "2026-12-17 SEAM_FJ_NONVERBAL_PRED shipped (readers-bofm ba1fce9, sw v576). Verified live by atu-method: alma, 3nephi, mormon and moroni pages equal the repo after CR strip; Alma 13:20, Alma 22:3, Alma 30:9, Alma 62:23, 3 Ne 27:8, Mormon 8:17 and Moroni 7:11 at their sec. 127 lensed lines. Closes with the Mosiah 18:13 unpin (its own small change: engine line equal to the lensed 15-word join first)."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PURPOSE_R5_CUTOFF_NOT_WEIGHT": {
         "found": "2026-12-17 readers-bofm build report (iii-weigh2)",
         "verses": "all finite purpose advcls on the JD gate (oral band)",
         "status": "Owed. A finite purpose advcl is released by SEAM_M119 R5 at a fixed 17 words (oral only), while the (iii) sites use the ordinary join weight. FW-KEEP-CEIL: a former ceiling is \"a calibration point ... not a cut-off: m122's 17 for a finite purpose clause\". Next: move the purpose advcl onto the same weight (oral and silent), default-off, then a reach and the lenses. Expect a wide reach, so it ships on its own.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PAIR_JOIN_WHOLE_LINE_ONLY": {
         "found": "2026-12-17 readers-bofm pair audit of SEAM_FJ_FREEZE_ON_BOUND (gates sec. 122)",
@@ -1394,7 +1518,8 @@
           "2026-12-17 gates sec. 126: Alma 55:15 (copular pair) ruled a bare pair; Mosiah 27:23 'two days / and two nights' masked; both go with this class if readers-bofm's trace shows the same pair_join gap.",
           "2026-12-17 readers-bofm trace: Mosiah 27:23 'two days / and two nights' - _line_is_pair returns at the host line holding a whole clause before the first member; pair_site and _pair_guards pass. Candidate accepted (atu-method): pair_join closes the seam when the moved line is exactly the coordinator plus the second member and both members pass pair_site. Build default-off: must-finds Alma 32:41 (silent), Mosiah 27:23; must-not Alma 42:28 (m107 splits).",
           "2026-12-17 built (16 checks). Ruled: (a) the kept 'one sentence on both lines' test is accepted as a conservative guard for now; the reach reports how many sites it excludes; (b) the host's words before the first member are not read - 'on one line' holds, and the outer bound governs size."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FJ_LIFT_INSIDE_FRAME_RULES": {
         "found": "2026-12-17 SEAM_FJ_FREEZE_ON_BOUND verse gate (gates sec. 126), atomicity lens",
@@ -1404,7 +1529,8 @@
           "2026-12-17 the wiki (94870c1): w261 does not reach whosoever; Mosiah 26:35 splits under m107 and passes (out of this class); Alma 14:8 stays held under FW-UNSURE. Nine verses held.",
           "2026-12-17 traces: Mosiah 27:23 -> PAIR_JOIN_WHOLE_LINE_ONLY; Alma 55:15 and Alma 29:10 -> PAIR_PREDICATE_POS; 3 Ne 12:40 -> FW_SHARED_WORD_NOT_IN_ENGINE; 3 Ne 13:30 is m107's forced split on a bare temporal 'today' read as an oblique - whether a bare temporal noun counts under the any-oblique reading (7c062d5) is with the wiki; held meanwhile.",
           "2026-12-17 the wiki (0b0f39c): 3 Ne 13:30 is FW-REL-PAIR's, joined as published; moved to REL_PAIR_SENT_THROUGH_M107; the bare-temporal candidate is declined."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "PAIR_PREDICATE_POS": {
         "found": "2026-12-17 readers-bofm trace of FJ_LIFT_INSIDE_FRAME_RULES",
@@ -1412,7 +1538,8 @@
         "status": "Owed. pair_site's same-part-of-speech test refuses two predicates of different word class. Candidate accepted (atu-method): when both members are predicates (a cop child or xcomp on the first; its own cop, or a VERB with no aux and no subject, on the second), compare them as predicates, not by UPOS; FW-WT-PAIR (2) then applies. Build default-off: must-finds Alma 55:15, Alma 29:10; must-not a predicate pair whose second member passes 6 words, from the corpus (readers-bofm's fixture search), else planted.",
         "notes": [
           "2026-12-17 built; ruled (atu-method): where closing the pair moves the break onto the frame seam (Mosiah 11:26, Alma 21:10, Hel 9:24), the pair rule settles the main clause's layout first and FW-KEEP-JD then measures 'the laid-out joined line' (its own words); past 15 the frame keeps its own line. So the switch-on layout ('...unto them / they were wroth with him, and sought to take away his life;') is the canon's. All movers lensed whole, including the 11 that move without FJ_FREEZE."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "REL_PAIR_SENT_THROUGH_M107": {
         "found": "2026-12-17 the wiki on 3 Ne 13:30 (atu-nlp-wiki 0b0f39c, strong)",
@@ -1421,7 +1548,8 @@
         "notes": [
           "2026-12-17 CORRECTION from readers-bofm's trace (private builds/parallel-2026-12-17/rel-pair-m107/): the guessed cause was wrong; 3 Ne 13:30's parse is right ('which' nsubj of 'is'; 'cast' conj with a shared subject). FW-REL-PAIR has NO engine code (it lives only in the read-only reach tool w261_w263.py; its earlier joins reached the edition as pins), so m107 decides these pairs (pair_site's forced split, a67's +1, _m107_site). Corpus: 136 who/which two-verb sites (11 frozen, counted only); 44 broken at the seam in pregold, 32 sent by m107. SEAM_REL_PAIR built default-off. atu-method's rulings: all coordinators read alike; Alma 24:1 and Alma 30:28 are reached (FW-SHARED-WORD's 'not reached' sentence concerns the 2 Ne 9:51 anchor, which keeps its break as a must-not); preposition + which only for 'in which' and 'during which' (w279, w283 (b) closed list) - Jacob 4:15 'upon which' a must-not; a67 and m107's split drop at any length, the join weight acts within the bound only; -2 is atu-method's S value, open to refitting; w283's four published lines (2 Ne 4:34, 9:16, 28:31, 1 Ne 21:1) are must-nots.",
           "2026-12-17 finding: 2 Ne 9:51's w268 break survives only through a held-lines entry reasoned 'regeneration 2026-12' (regen-held.txt), and the engine joins it with SEAM_REL_PAIR off or on. Ruled: re-reason the hold to cite w268, and add a ruled-cases.tsv row so the ruling is enforced at publish rather than by a regeneration hold."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "UDTOOLS_GATE_VACUOUS_IN_WORKTREE": {
         "found": "2026-12-17 readers-bofm, staging a104's lever 2 records",
@@ -1429,19 +1557,22 @@
         "status": "Owed. ud_validate_helper.py resolves its CLI as REPO.parent/ud-tools; from a worktree that path does not exist and the helper silently reports 0 errors (a zero that lied: FW standing default 6, 'a zero is a claim too'). Fix: the helper asserts the CLI exists and calibrates on a planted error before reporting (refuses otherwise). Then re-run udtools level 5 on main (de330e8 or later) over the books every past worktree-gated lever 2 record touched - today's three (alma) and the earlier ships whose gate ran from a worktree - and report before/after totals per book; any sentence made worse by a record comes back to atu-method.",
         "notes": [
           "2026-12-17 helper fixed (worktree; CLI resolved via git's common dir, asserted, calibrated on a planted bad head, knock-out refuses) and the past lever 2 ships re-checked on their committed CoNLL-U (private a70-reader-ask/lever2-udtools-recheck.txt): de330e8, 3cd3237, bbba1c9, 3b122cf - totals equal, 0 sentences worse. Two ships left one new level 3 error each: 0286078 (PASS fold) alma sent 1652 and helaman sent 106, punct-causes-nonproj; 696d575 (where-relative fold) alma sent 59, rel-upos-advmod on 'whereby' (SCONJ with advmod). Ruled (atu-method): rule-settled lever 2 records, no readers needed - 'whereby' UPOS SCONJ -> ADV keeping advmod (UD's relative adverb), and each comma re-attached per UD's punct guideline so the tree is projective; punctuation attachment bears no break (FW-PUNCT), so no reach is expected - the dry run confirms 0. Closes when the helper ships and the three records land clean."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "CALIBRATION_V5_STALE_IN_DRY_RUN": {
         "found": "2026-12-17 W285's real publish refused at calibrate_a21_neg_scope after FJ_FREEZE shipped (readers-bofm)",
         "verses": "Alma 33:21 (FJ_FREEZE's lensed split 'eyes / that ye might be healed'; the a21 must-not asserted the whole published verse)",
         "status": "Owed. A dry run's calibrations read the pre-ship v5, so a ship that moves a verse a v5-reading calibration names passes its own dry run and breaks the next publish (here it blocked every publish from main, gold publishes included). Two faults: (1) calibrate_a21_neg_scope's must-not asserted the WHOLE verse instead of its site; fixed by testing the one line holding the joined site verbatim in v5 (as calibrate_fj_nonclausal_piece does), with an m23 self-test (found when v5 moved another seam; refused when v5 splits the site; refused when the layout lost it) - approved, its own small commit on 5655d3b, shown failing before and passing after on a clean worktree. (2) The class: ruled - publish_edition re-runs every v5-reading calibration comparison against its OWN output before it writes (the structural fix); until that ships, each ship's checklist intersects its reach with the verses those calibrations name. Audit the other v5-reading calibrations for whole-verse assertions where a site assertion is meant.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W115C_NEEDS_INPUT_BREAK": {
         "found": "2026-12-17 the regeneration dry run refused at SEAM_W115C's must-find (readers-bofm)",
         "verses": "2 Ne 33:13 'And now my beloved brethren, / all those who are of the house of Israel' (canon's named example)",
         "status": "Owed. The canon names the split (the address bullet: an address with several members may split between its members, w115 (c2), 2 Ne 33:13, 'applied once the parse reads the members as address'); 0f849d9 now reads 'brethren' as vocative, so the condition is met, but the engine reached the split only inside a stale input line; on the regenerated whole-verse input it takes only 'Farewell / until'. Ruled: the must-find is kept, never restated; 2 Ne 33:13 static-held at its published lines (which carry the ruled split) while the regeneration ships; then W115C is fixed, default-off, to offer the member seam when the parse reads the members as address, whatever the input lines (must-find: the engine reaches it from the whole-verse input). Policy for the other stale-input-dependent calibrations the builder lists: (a) a ruled split or join -> keep, hold, log an engine-gap row; (b) unruled engine behaviour -> may be restated with a docstring reason, listed to atu-method first.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "GENERATOR_INPUT_BREAK_BARRED": {
         "found": "2026-12-17 the regeneration's calibration loop (readers-bofm, private builds/regen-2026-12-17/refusals.txt)",
@@ -1451,68 +1582,79 @@
           "2026-12-17 RE-RULED after readers-bofm's probe of all 49 added input breaks (private builds/regen-2026-12-17/probe-added-breaks.log): score() is one stage of the engine's verdict, not all of it (Alma 45:16: DIRECT_SPEECH takes what score() bars), so the gate is the engine's WHOLE layout - an added break passes only where the engine, run on that verse with the break joined back (both bands), breaks there anyway; else the verse keeps its committed v4 lines. One gate, no per-bar exceptions. Calibration: must-find fallback Alma 8:29; must-pass Alma 45:16; knock-out a planted NP-internal added break. Ether 4:10 is a REMOVED-break case (the generator drops 'judge ye; / for', and the engine's m119 floor will not restore it): static-held at its published lines, its floor-vs-published question left open under FW-RBAR-FLOOR ('held open ... until Stan's gold lines test it').",
           "2026-12-17 RE-RULED AGAIN (atu-method's error): the whole-layout agreement gate refused its own must-pass and would have fallen back 25 of 42 verses, because the engine relies on input breaks for clause seams - it blocked the corrected parse's ordinary clause breaks. Final gate (readers-bofm's lean): an added input break fails only where score()'s bar check bars it and no shipped ruled pass takes the seam (DIRECT_SPEECH, speech-frame passes), or where the engine's full layout of the regenerated input un-takes or contradicts it; bars are band-independent, oral governs where a verdict differs by band; a failing break is joined back into the regenerated lines (partial join-back), never a whole-verse fallback to stale lines; line_cut_check on the result; every changed verse lensed. Calibration: must-find join-back Alma 8:29; must-pass Alma 45:16; knock-out a planted NP-internal break.",
           "2026-12-17 gate settled on readers-bofm's probe (private probe-bar-rule.log): 8 added breaks barred in 7 verses (Alma 8:17, Alma 8:29, Alma 45:16 x2, 3 Ne 19:3, Ether 13:5, Ether 13:7, Ether 13:23), none band-dependent or frozen, all joined back; 'no candidate seam at the offset' counts as a failing bar; must-finds Alma 8:29 and Alma 45:16 (join-back); Alma 45:16's join-back line is lensed whole and static-held at published lines if rejected, until DS_MESSENGER_FORMULA ships."
-        ]
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "DS_MESSENGER_FORMULA": {
         "found": "2026-12-17 readers-bofm's probe of the regeneration gate (private builds/regen-2026-12-17/probe-ds-4516.log)",
         "verses": "Alma 45:16 ('And he said: / Thus saith the Lord God / --Cursed ...'); Ether 13:5 ('come / --after')",
         "status": "Owed. SEAM_DIRECT_SPEECH does not recognise a messenger formula ('thus saith X', parataxis, postposed subject) as speech: _ds_quote(said, 'Thus') and _ds_at('Cursed') return None, since the formula shows none of the own-speaker signs. So score()'s speech-frame bar stands at those seams, and the regeneration gate joins them back. Fix default-off with its own reach and lenses; must-finds Alma 45:16 and Ether 13:5.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "THAN_COMPLEMENT_CUT_BELOW_BOUND": {
         "found": "2026-12-17 atomicity lens on SEAM_FW_SHARED_WORD (gates sec. 128)",
         "verses": "1 Ne 17:20 'that they had died / before they came out of Jerusalem than to have suffered these afflictions' (published and released alike)",
         "status": "Owed (small). A 'better ... than' comparative complement split from its comparative below the bound (about 30 syllables joined). Next: readers-bofm traces why SEAM_COMPARATIVE_THAN does not reach it and measures the class's corpus reach before building.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FRAME_LEAD_SETS_DIVERGE": {
         "found": "2026-12-17 the wiki's audit of FW-SIZE-FRAMECOUNT (atu-nlp-wiki da704d7), an engine observation",
         "verses": "'For it came to pass' (4 sites), 'Yea and it came to pass' (4), 'Behold,' leads (about 40)",
         "status": "Owed (small). seam_sim has two frame-lead sets: frame_words (count) skips and/but/now/thus; frame_words_tok (w57 (d)'s frame list) skips and/but/now/for/yea/o and a comma-followed 'behold', with no 'thus'. A lead skipped by one and counted by the other makes the frame's length and the frame list disagree. Align them, but ground each lead on its own: 'now' and 'but' are cleared (da704d7, moderate); 'thus' is weak (one site); 'for' is a reason conjunction and 'behold' has w62's own ruling, so neither follows from the audit. Measure the line effect first.",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "READER_VERDICT_NOT_READ_BY_ENGINE": {
         "found": "2026-12-17 the regeneration dry run (readers-bofm): Alma 8:10 fails its lens check (i)",
         "verses": "Alma 8:10 'Nevertheless Alma labored much in the spirit, / wrestling with God in mighty prayer' (a102 and a103: supplementive, all four readers); Alma 24:11 (a103 purpose verdict for W285_DISC)",
         "status": "Owed. FW-SEAM-SA's w60 bullet sends a participle held only by the noun-phrase condition to the a70 readers, and 'the break is taken when both find the clause adds a circumstance'. The readers found it, but the engine has no way to read a per-site reader verdict, so it still joins 'wrestling'. Fix: a verdict file of reader-settled per-site classes (readers-a102/a103 ids), read by the participle step (and by W285_DISC for Alma 24:11), default-off, calibrated with Alma 8:10 as the must-find and a planted unsettled participle as the must-not. Alma 8:10 stays held until it ships and its lines pass the lens (break before 'wrestling'; 'prayer, that he would pour' kept together).",
-        "notes": []
+        "notes": [],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "M204_RELEASE_LENS_REJECTS": {
         "found": "2026-12-17 the regeneration and m204 release lens pass (gates sec. 129): 316 of 406 movers rejected by one lens or both",
         "verses": "Rough groups, from keywords in the reviewers' cited rules; a verse can be in several groups, and 64 rejects matched none: shared-word or pair split (75), relative cut from its head or describing relative folded in (50), past the outer bound (49), frame joined past 15 words (48), series folded (44), to-purpose cut from its verb (36), short finite purpose split off (17), fronted phrase left alone (16), so…that correlative cut (15), auxiliary cut before an interposed piece, w294 (b) (13), 'saith the Lord' tag left alone (10), two independent clauses joined (9), two-word floor line (9), verbs cut from their required that-clause, w282 (7: 1 Ne 12:7, 1 Ne 14:27, 2 Ne 9:16, Alma 21:8, Alma 29:9, Alma 43:30), cut inside a noun phrase or name (4: 2 Ne 1:19, Alma 46:17, Hel 6:29, Hel 7:9). The per-group verse lists and verdict notes are in the private review folder.",
         "status": "Owed. These are what the engine does once a review hold is lifted. The holds stay, and none lifts until a switch for its class has been lensed on those verses. Several groups overlap classes already owed: CORRELATIVE_FAMILY_MISPARSE, OUTER_SPLIT_PURPOSE_INF, PURPOSE_R5_CUTOFF_NOT_WEIGHT, FRONTED_FRAME_JOIN_AT_15_NOT_TAKEN, FRONTED_OBJ_CUT_FROM_VERB, PAIR_JOIN_WHOLE_LINE_ONLY, FW_SHARED_WORD_NOT_IN_ENGINE, SA_NEAR_EDGE_FLOOR_PROXY. Next step: triage each group against those classes by reading the verdict notes, then route each to a switch or to an existing class. The groups are not rulings.",
         "notes": "The grouping is a keyword match, calibrated on one must-find and one must-not. The counts are where to start looking, not the size of each class.",
-        "reach_verses": 316
+        "reach_verses": 316,
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FRAME_KIND_NOUN_CONTENT_FRONTED": {
         "found": "2026-12-18 the bundle's calibration discovery run (readers-bofm): SEAM_FRAME_JOIN's frame_kind anchor at Alma 9:25 returns None after the a104 record makes 'destroyed' acl of 'cause'",
         "verses": "Alma 9:25 (traced) and Hel 12:22 (same fronted 'for this cause, that ...' shape, trace pending); both held at their published lines. 2 Ne 10:15 is NOT this class (trace 2026-12-18: its fronted 'for this cause, that ...' stays on one line in both parses; its engine move is the 'unto them / while they are in the flesh' break, leaving an opening line of about 32 words) - a candidate for OUTER_OPEN_FRAME_THAT_TOP, unproven. 3 Ne 3:25 moved to NOUN_CONTENT_THAT_UNDECIDED_BAR.",
         "reach_verses": 2,
-        "status": "Owed (seam typing). Trace (readers-bofm, 2026-12-18): with the a104 record the seam at 'that' exists, typed S-c 'describes a named noun', scored 2 at rank 1, not barred, and simply not taken; with the record undone it was S-d, the fronted-frame seam, and was taken. So a more correct parse removes the frame weight. Rule to build: a that-clause on the noun of a fronted PP frame ('for this cause, that ...') keeps the fronted-frame type S-d. Until it ships the verses stay held by name, exit this class; Alma 9:25's pin and named hold both lift when it ships. atu-method's first guess (no candidate seam) was wrong; the trace settled it."
+        "status": "Owed (seam typing). Trace (readers-bofm, 2026-12-18): with the a104 record the seam at 'that' exists, typed S-c 'describes a named noun', scored 2 at rank 1, not barred, and simply not taken; with the record undone it was S-d, the fronted-frame seam, and was taken. So a more correct parse removes the frame weight. Rule to build: a that-clause on the noun of a fronted PP frame ('for this cause, that ...') keeps the fronted-frame type S-d. Until it ships the verses stay held by name, exit this class; Alma 9:25's pin and named hold both lift when it ships. atu-method's first guess (no candidate seam) was wrong; the trace settled it.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W121_SITE_IDS_ID_REUSE": {
         "found": "2026-12-18 the parallel-publishing builder (readers-bofm): seam_sim adds id(token) to W121_SITE_IDS without holding the token, never clears the set, and later matches it against the current verse's token ids",
         "verses": "none observed (every real publish so far has equalled its dry-run keep); possible wherever W121 runs, because a freed token's id can be reused by a later token",
         "reach_verses": 0,
-        "status": "Owed (determinism). Fix: key by id but hold the token (id -> token) and check identity at the match. Rides in the parallel-publishing ship (atu-method 2026-12-18) on condition that the serial run with the fix equals the published v5 byte for byte (the fix is line-neutral), in addition to the serial-vs-parallel gate."
+        "status": "Owed (determinism). Fix: key by id but hold the token (id -> token) and check identity at the match. Rides in the parallel-publishing ship (atu-method 2026-12-18) on condition that the serial run with the fix equals the published v5 byte for byte (the fix is line-neutral), in addition to the serial-vs-parallel gate.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "NOUN_CONTENT_THAT_UNDECIDED_BAR": {
         "found": "2026-12-18 readers-bofm trace of the bundle's held lever 2 movers (trace-noun-content-fronted.log)",
         "verses": "3 Ne 3:25 'they did put up their prayers unto the Lord their God, / that he would deliver them ...' (pinned at its published lines): with the a104 record making the clause acl of 'prayers', score() bars the seam as '[undecided] a finite clause on a noun ... may restrict it or not' (v4), and the engine joins a 29-word line (about 36 syllables by hand); with the record undone it was advcl of 'put' and taken through JD_PURPOSE",
         "reach_verses": 1,
-        "status": "Owed (bar scope). The v4 undecided bar treats a noun's that-clause as a possible restricting relative. When the noun is a speech or prayer noun and the clause is its content (FW-THAT-CONTENT), the bar should not fire. Kin to the closed W285_CONTENT_BRANCH (prayer nouns, Alma 8:10, 58:10), but a different rule: that class was W285's purpose/result test; this is score()'s v4 bar. Reach observed 1; readers-bofm to scan the final cache for noun-acl that-clauses that hit the [undecided] bar, and the count replaces this one."
+        "status": "Owed (bar scope). The v4 undecided bar treats a noun's that-clause as a possible restricting relative. When the noun is a speech or prayer noun and the clause is its content (FW-THAT-CONTENT), the bar should not fire. Kin to the closed W285_CONTENT_BRANCH (prayer nouns, Alma 8:10, 58:10), but a different rule: that class was W285's purpose/result test; this is score()'s v4 bar. Reach observed 1; readers-bofm to scan the final cache for noun-acl that-clauses that hit the [undecided] bar, and the count replaces this one.",
+        "owner": "readers-bofm"
       },
       "W300_RELATIVE_THAT_NOT_APPLIED": {
         "found": "2026-12-18 atu-nlp-wiki oversight of the UD/TF program, reproduced by atu-method on the live export",
         "verses": "38 tokens of relative 'that' tagged PRON obl inside acl:relcl on time/place/reason/manner nouns (time 23, day 9, year 2, way, manner, hour, place 1 each), none with a stranded preposition; 30 others already SCONJ mark",
         "reach_verses": 38,
-        "status": "Owed (lever 2, a mechanical class: w300's own role test decides each - no argument gap, so SCONJ mark). readers-bofm generates the records from the ruling's test (not a noun list), files them in the correction log, gates with udtools and a dry run that must move no line (w300's own count), and ships; atu-method gates and checks the export. Rulings.md showed w300 'applied' from a keyword pass; rulings-status.json now overrides it to pending (rulings_list.py honours a hand-kept impl field from 2026-12-18)."
+        "status": "Owed (lever 2, a mechanical class: w300's own role test decides each - no argument gap, so SCONJ mark). readers-bofm generates the records from the ruling's test (not a noun list), files them in the correction log, gates with udtools and a dry run that must move no line (w300's own count), and ships; atu-method gates and checks the export. Rulings.md showed w300 'applied' from a keyword pass; rulings-status.json now overrides it to pending (rulings_list.py honours a hand-kept impl field from 2026-12-18).",
+        "owner": "readers-bofm"
       },
       "ACL_CLAUSE_MISLABEL": {
         "found": "2026-12-18 the per-tag accuracy remeasure (2-evidence/ud-tag-accuracy-2026-12-18.md): acl without a subtype is 51/59 = 86% agreed correct (Wilson 75-93%), the one weak label of seven",
         "verses": "Sampled errors: relatives opened by whereby / whereof / as filed as acl (should be acl:relcl); until-clauses and 'diligent in keeping' (advcl); an extraposed infinitive subject (csubj); 'blessed is he' (parataxis); a saying-clause on the wrong noun",
         "reach_verses": 130,
-        "status": "Owed (lever 2). Estimate: about 13.6% of the 970 acl tokens, so about 130 (95% range about 70-240); verses may hold several, so the count is tokens as an upper bound. Route: a calibrated detector for the deterministic sub-shapes first (whereby / whereof / as relatives -> acl:relcl), then two line-blind readers for the rest, udtools gate, a dry run for the layout reach, lens on the movers."
+        "status": "Owed (lever 2). Estimate: about 13.6% of the 970 acl tokens, so about 130 (95% range about 70-240); verses may hold several, so the count is tokens as an upper bound. Route: a calibrated detector for the deterministic sub-shapes first (whereby / whereof / as relatives -> acl:relcl), then two line-blind readers for the rest, udtools gate, a dry run for the layout reach, lens on the movers.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."

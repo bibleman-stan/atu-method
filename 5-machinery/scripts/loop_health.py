@@ -224,9 +224,11 @@ def check_owed_register() -> list:
     rows = m.build(_d.date.today().isoformat())
     out = [("WARN", f"owed, probe NOT done: {r['id']} ({r['owner']}) - {r['probe']['evidence']}")
            for r in rows if "probe" in r and not r["probe"]["done"]]
-    bare = [r["id"] for r in rows if r["owner"] == "unassigned"]
+    bare = [r["id"] for r in rows if r["owner"] == "unassigned" and not r["parked"]]
     if bare:
-        out.append(("WARN", f"{len(bare)} of {len(rows)} owed rows name no owner (2-evidence/owed-register.md)"))
+        late = _d.date.today().isoformat() > m.OWNER_GRACE_UNTIL
+        out.append(("FAIL" if late else "WARN", f"{len(bare)} of {len(rows)} owed rows name no owner and no dated park reason"
+                    f"{'' if late else ' (FAIL from ' + m.OWNER_GRACE_UNTIL + ')'}: {', '.join(bare[:8])}"))
     return out or [("ok", "every probed owed row is done and every row has an owner")]
 
 

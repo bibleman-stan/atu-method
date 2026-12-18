@@ -26,6 +26,7 @@ LEDGER = HUB / "2-evidence" / "bofm-cleared-switches.json"
 OUT_MD = HUB / "2-evidence" / "owed-register.md"
 OUT_JSON = HUB / "2-evidence" / "owed-register.json"
 DATE = re.compile(r"20\d\d-\d\d-\d\d")
+OWNER_GRACE_UNTIL = "2026-12-21"   # after this, an owed row with no owner or dated park reason FAILs (wiki, 2026-12-18)
 
 
 def dates(text: str) -> list:
@@ -135,7 +136,7 @@ def build(today: str) -> list:
         m = re.search(r"PARKED[^.]{0,160}", text)
         if m:
             park = m.group(0)
-        row = {"id": cid, "owner": owner_of(text), "filed": filed, "moved": moved, "parked": park,
+        row = {"id": cid, "owner": (e.get("owner") or owner_of(text)), "filed": filed, "moved": moved, "parked": park,
                "reach_verses": e.get("reach_verses")}
         if cid in PROBES:
             try:
