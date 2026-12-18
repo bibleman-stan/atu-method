@@ -18,6 +18,7 @@ import datetime as dt
 import json
 import re
 import subprocess
+import tempfile
 from pathlib import Path
 
 HUB = Path(__file__).resolve().parents[2]
@@ -184,7 +185,8 @@ def oldest(rows: list, k: int = 10) -> list:
 
 def main():
     today = dt.date.today().isoformat()
-    calibrate(Path(__file__).resolve().parents[2] / ".owed-register-calibration")
+    with tempfile.TemporaryDirectory() as tmp:
+        calibrate(Path(tmp))
     rows = build(today)
     OUT_JSON.write_text(json.dumps({"generated": today, "rows": rows}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     probed = [r for r in rows if "probe" in r]
