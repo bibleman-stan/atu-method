@@ -973,6 +973,14 @@
     "m203": {
       "status": "owed",
       "tracker": "readers-bofm applies the five plurals in the modern-words per-verse table"
+    },
+    "m205": {
+      "status": "none",
+      "evidence": "a standing practice (reader passes run without a per-run ask; gates stay, cost reported after); applied from a105 on"
+    },
+    "m206": {
+      "status": "done",
+      "evidence": "readers-bofm b0b0b80 (capitals lowercased where punctuation is stripped), live at sw v571; framework FW-PUNCT 'Stripped means the capitals too' (3829d80)"
     }
   }
 }
