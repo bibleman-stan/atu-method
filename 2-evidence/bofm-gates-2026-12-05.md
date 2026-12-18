@@ -1682,3 +1682,17 @@ The seven were lensed whole. Both lenses caught both planted faults, and **all s
 Packet: private fj-nonverbal-pred/rebuild/lens/p.
 
 **Go:** ship after a85, rebased on that day's main. The reach must be exactly the seven, with the knock-on report. Mosiah 18:13's pin stays until the switch is live. Then the pin comes off only if the engine's line there matches the lensed join, which readers-bofm shows.
+
+## 128. SEAM_FW_SHARED_WORD, verse gate on readers-bofm ce4b624, 2026-12-17
+
+The switch implements FW-SHARED-WORD (w263) in the engine. Its guard reads the v0-feats side cache only where the tagger agrees with the live parse; a second verb must share VerbForm and Tense with the first. The scope is every shared-word pair, per ef3560d. Inside a w141 frame, w141's size rule still decides. The calibration has three static both-on rows: 2 Ne 15:14 (w263), Mormon 9:32 and Alma 55:19 (w240). Published and pregold reach: 14 verses, none frozen, no review hold lifted. Lensed whole, with two planted faults; both lenses caught both.
+
+**Pass both (14):** 1 Ne 17:20, Jarom 1:11, Mosiah 19:11, Mosiah 27:18, Alma 9:33, Alma 13:13, Alma 55:21, Alma 62:27, Hel 13:27, 3 Ne 9:11, 3 Ne 16:14, 3 Ne 24:3, Ether 4:6, Ether 9:34. Each joined pair shares a word written once, and each phrase is six words or fewer.
+- Alma 13:13 is the closest call. The purpose clause keeps its own line because the joined line would sit at the bound; the w285 join is weighed by length, and that is the weighing.
+- Alma 62:27's joined line is 26 words, 32 syllables with its frame-marker not counted. The engine counts "Now it came to pass" as a frame-marker (_FRAME_LEAD, live since the a73 ship). That is carried into FW-SIZE-FRAMECOUNT as atu-method's clearance (the same construction with only the connective changed) and sent to the wiki for audit. Even counting "Now", it is 33 syllables, within the bound.
+
+**Engine only:** Mosiah 18:10 (pinned, a100), 3 Ne 12:40 (held), Alma 1:5 and 2 Ne 15:14 (pinned), Alma 55:19 (w240 already joins it). **Newly in engine review (w102 (2)):** Alma 50:32 and Hel 13:13, stored at their published lines and entering the m204 release campaign.
+
+**Outside this release:** the atomicity lens notes that 1 Ne 17:20 splits a *better … than* complement below the bound (*that they had died / before they came out of Jerusalem than to have suffered*), in both the old and released layouts. This release doesn't cause it. Ledger THAN_COMPLEMENT_CUT_BELOW_BOUND.
+
+**Go:** after the regeneration ships, rebased with the composition or reach-match check, reach exactly these 14.
