@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 524, amended 84, reversed 17, superseded 15, overtaken 7, retired 3, withdrawn 3, merged 2, obsolete 1; total 656.
+Counts: in force 525, amended 84, reversed 17, superseded 15, overtaken 7, retired 3, withdrawn 3, merged 2, obsolete 1; total 657.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -252,7 +252,7 @@ Counts: in force 524, amended 84, reversed 17, superseded 15, overtaken 7, retir
 | 239 | 2026-12-03 | **m113** (atu-method) | Ruled (a) . Re-baseline readers-bofm's validators from the per-violation set-diff, so the approved w37 ship ("ship the preview version; it's an improvement") can commit. … | in force | applied |  |
 | 240 | 2026-12-03 | **m114** (atu-method) | Ruled (a) . Mosiah 18:25 ("to teach the people, and to worship the Lord their God", as Stan approved it) and 18:23 ("that they should observe the sabbath day, and keep … | in force | applied |  |
 | 241 | 2026-12-03 | **m115** (atu-method) | Ruled (a) . Lever-2 Book of Mormon run, after a format fix. (1) Add "none of these: name the word" and always offer Stanza's own call. (2) Re-test on the m111 held-out … | amended | pending | amended by m135 |
-| 242 | 2026-12-03 | **m116** (atu-method) | Ruled (a) through w72 (a) . A forced split (a line past the outer bound with no named keep-reason, w57 (d)) goes at the licensed, guarded seam with the highest computed … | in force | pending |  |
+| 242 | 2026-12-03 | **m116** (atu-method) | Ruled (a) through w72 (a) . A forced split (a line past the outer bound with no named keep-reason, w57 (d)) goes at the licensed, guarded seam with the highest computed … | in force | applied |  |
 | 243 | 2026-12-03 | **m117** (atu-method) | Ruled (a) . A bare name in apposition to a subject is not an aside under m105. A subject with a bare name (I, Nephi,) never ends a line, at any length, and the name … | amended | applied | amended by w320 |
 | 244 | 2026-12-03 | **m118** (atu-method) | Ruled (c) was evidence or agreement: "my off the cuff answer is impressionistic, not grounded in data/evidence"). No rule. A noun subject with a bare name right before … | in force | applied |  |
 | 245 | 2026-12-03 | **m119** (atu-method) | Ruled (a) . Finite trailing reason clauses (for, because): a21's join is lifted. The seam is an ordinary clause seam, taken by default (framework step 3), as a72 did for … | reversed | applied | reversed by w205 |
@@ -320,7 +320,7 @@ Counts: in force 524, amended 84, reversed 17, superseded 15, overtaken 7, retir
 | 307 | 2026-12-05 | **m131** (atu-method) | Ruled: route to atu-nlp-wiki , on atu-method's recommendation. The question sent: inside a purpose / lest / except clause, does a short verb pair under one modal stay … | in force | applied |  |
 | 308 | 2026-12-05 | **m132** (atu-method) | Ruled: Skousen's two , on atu-method's recommendation. 1 Ne 4:17 reads "And again, I knew that the Lord had delivered Laban into my hands for this cause-- / that I might … | in force | applied |  |
 | 309 | 2026-12-05 | **m133** (atu-method) | Ruled: pin it for now , against atu-method's recommendation (an S-h calibration anchor, not a pin). 1 Ne 4:15 takes Stan's reading (his message 2026-12-04 20:49Z, this … | in force | pending |  |
-| 310 | 2026-12-05 | **m134** (atu-method) | Ruled: route to atu-nlp-wiki . Reframed under w114 (a), which replaced word caps with keep weights: does an infinitive of purpose carry a heavier keep weight than a … | in force | pending |  |
+| 310 | 2026-12-05 | **m134** (atu-method) | Ruled: route to atu-nlp-wiki . Reframed under w114 (a), which replaced word caps with keep weights: does an infinitive of purpose carry a heavier keep weight than a … | in force | applied |  |
 | 311 | 2026-12-05 | **m137** (atu-method) | Ruled: approved , on atu-method's recommendation. A check on outgoing messages (to Stan and to sibling sessions): a message that names a framework ID or says what the … | in force | applied |  |
 | 312 | 2026-12-05 | **m138** (atu-method) | Ruled: join, pinned now , on atu-method's recommendation to pin. 1 Ne 6:6 becomes one line: "Wherefore, I shall give commandment unto my seed, that they shall not occupy … | in force | applied |  |
 | 313 | 2026-12-05 | **a77** (readers-bofm) | Ruled: keep the break . 1 Ne 5:11 "and also of Adam and Eve, / who were our first parents;" stays two lines. His question answered: the clause is not restrictive - it … | in force | untracked |  |
@@ -667,3 +667,4 @@ Counts: in force 524, amended 84, reversed 17, superseded 15, overtaken 7, retir
 | 654 | 2026-12-18 | **a106** (readers-bofm) | Ruled: yes . .claude/worktrees is added to search.exclude and files.watcherExclude, and to a python.analysis.exclude that keeps Pylance's own defaults written out. | in force | applied |  |
 | 655 | 2026-12-18 | **w308** (atu-nlp-wiki) | Ruled (a): every bar is a very strong join, never absolute. It gives way only to a named exception, such as an interrupting piece or an aside (w108 (b) (2) at Alma 41:2 … | in force | pending |  |
 | 656 | 2026-12-18 | **w351** (atu-nlp-wiki) | Origin: atu-method's per-tag remeasure (2-evidence/ud-tag-accuracy-2026-12-18.md, caution (2)); filed for Stan, then taken back under Stan's delegation (w25: the wiki is … | in force | applied |  |
+| 657 | 2026-12-18 | **w353** (atu-nlp-wiki) | Ruled (a), amended: independent engineering oversight with selective implementation. (1) Claude goes on building what it builds now; Codex's default role is to challenge … | in force | untracked |  |

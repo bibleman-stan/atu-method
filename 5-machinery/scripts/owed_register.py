@@ -74,15 +74,22 @@ def _relative_that_obl(conllu_dir: Path) -> int:
     return n
 
 
-BOOKS = 15
 BUILD_FILE = "5-machinery/scripts/publish_edition.py"
 
 
+BOOK_KEYS = {"1nephi", "2nephi", "jacob", "enos", "jarom", "omni", "words-of-mormon", "mosiah", "alma", "helaman", "3nephi", "4nephi",
+             "mormon", "ether", "moroni"}
+
+
 def _missing_books(folder: Path, pattern: str) -> str:
-    """'' when the folder holds all 15 non-empty book files; else what is missing. A probe never reads an absent or
-    partial corpus as "nothing left to do" (CodAM, 2026-12-18)."""
-    full = [f for f in folder.glob(pattern) if f.stat().st_size > 0] if folder.exists() else []
-    return "" if len(full) == BOOKS else f"INPUT INCOMPLETE: {len(full)} of {BOOKS} {pattern} files in {folder.name}"
+    """'' when the folder holds the fifteen books by name, each with at least one parsed token row; else what is missing.
+    A probe never reads an absent, partial or comment-only corpus as "nothing left to do" (CodAM, 2026-12-18)."""
+    def tokens(f):
+        with f.open(encoding="utf-8") as h:
+            return any(len(c := line.rstrip("\n").split("\t")) == 10 and c[0].isdigit() for line in h)
+    have = {f.stem for f in folder.glob(pattern) if tokens(f)} if folder.exists() else set()
+    gone = sorted(BOOK_KEYS - have)
+    return f"INPUT INCOMPLETE: no parsed {pattern} for {', '.join(gone)}" if gone else ""
 
 
 def _w300_done(folder: Path):
@@ -98,29 +105,47 @@ def probe_w300():
 
 
 def _runs_check(source: str, script: str) -> bool:
-    """True only when the code runs `script` as a subprocess, unconditionally reachable by name, and stops the build on
-    its return code: a call holding the script's name, its result assigned, and an `if <result>.returncode` whose body
-    exits or raises. A comment, a docstring or an ignored result is not a check."""
-    tree = ast.parse(source)
-    dead = {id(x) for n in ast.walk(tree) if isinstance(n, ast.If) and isinstance(n.test, ast.Constant) and not n.test.value
-            for b in n.body for x in ast.walk(b)}
-    names = set()
-    for n in ast.walk(tree):
-        if id(n) in dead or not (isinstance(n, ast.Assign) and isinstance(n.value, ast.Call)):
-            continue
-        f = n.value.func
-        if isinstance(f, ast.Attribute) and f.attr == "run" and any(
-                isinstance(c, ast.Constant) and isinstance(c.value, str) and c.value.endswith(script) for c in ast.walk(n.value)):
-            names |= {t.id for t in n.targets if isinstance(t, ast.Name)}
-    for n in ast.walk(tree):
-        if id(n) in dead or not isinstance(n, ast.If):
-            continue
-        reads = {a.value.id for a in ast.walk(n.test) if isinstance(a, ast.Attribute) and a.attr == "returncode" and isinstance(a.value, ast.Name)}
-        stops = any(isinstance(x, ast.Raise) or (isinstance(x, ast.Call) and isinstance(x.func, ast.Attribute) and x.func.attr == "exit")
-                    for b in n.body for x in ast.walk(b))
-        if reads & names and stops:
-            return True
-    return False
+    """Static evidence that the publisher runs `script` and stops on its failure. In ONE statement list: `r = <x>.run(...script...)`,
+    then, before r is assigned again, `if r.returncode != 0:` (or `if r.returncode:`, alone or in an `or`) whose body ends in an
+    exit or a raise. The wrong polarity, an overwritten result, a check in another function, dead code, a comment or a string is
+    not a check (CodAM's counterexamples, 2026-12-18)."""
+    def assigns(st, name):
+        return any(isinstance(x, ast.Name) and isinstance(x.ctx, ast.Store) and x.id == name for x in ast.walk(st))
+
+    def failed(test, name):
+        if isinstance(test, ast.BoolOp) and isinstance(test.op, ast.Or):
+            return any(failed(v, name) for v in test.values)
+        if isinstance(test, ast.Compare) and len(test.ops) == 1 and isinstance(test.ops[0], ast.NotEq):
+            c = test.comparators[0]
+            return isinstance(c, ast.Constant) and c.value == 0 and failed(test.left, name)
+        return isinstance(test, ast.Attribute) and test.attr == "returncode" and isinstance(test.value, ast.Name) and test.value.id == name
+
+    def stops(body):
+        x = body[-1]
+        c = x.value if isinstance(x, ast.Expr) else None
+        return isinstance(x, ast.Raise) or (isinstance(c, ast.Call) and isinstance(c.func, ast.Attribute) and c.func.attr == "exit"
+                                            and isinstance(c.func.value, ast.Name) and c.func.value.id == "sys"
+                                            and bool(c.args) and not (isinstance(c.args[0], ast.Constant) and c.args[0].value in (0, None)))
+
+    def block(body):
+        for i, st in enumerate(body):
+            if isinstance(st, ast.Assign) and isinstance(st.value, ast.Call) and len(st.targets) == 1 and isinstance(st.targets[0], ast.Name):
+                f, name = st.value.func, st.targets[0].id
+                if isinstance(f, ast.Attribute) and f.attr == "run" and any(
+                        isinstance(c, ast.Constant) and isinstance(c.value, str) and c.value.endswith(script) for c in ast.walk(st.value)):
+                    for nx in body[i + 1:]:
+                        if isinstance(nx, ast.If) and failed(nx.test, name) and stops(nx.body):
+                            return True
+                        if assigns(nx, name) or isinstance(nx, (ast.Return, ast.Raise)):
+                            break
+            dead = isinstance(st, ast.If) and isinstance(st.test, ast.Constant) and not st.test.value
+            for field in ("body", "orelse", "finalbody"):
+                if not (dead and field == "body") and block(getattr(st, field, []) or []):
+                    return True
+            if isinstance(st, (ast.Return, ast.Raise)):
+                break
+        return False
+    return block(ast.parse(source).body)
 
 
 def _committed(rel: str) -> str:
@@ -137,7 +162,7 @@ def _probe_wired(script: str):
     if not _committed("5-machinery/scripts/" + script):
         return False, f"{script} is not committed in readers-bofm"
     ok = _runs_check(src, script)
-    return ok, f"{script} {'runs in the publisher and stops it on failure' if ok else 'is not run by the publisher with its result checked'}"
+    return ok, f"{script} {'is wired into the publisher (static reading; closing the row also needs its planted-failure run)' if ok else 'is not run by the publisher with its failure stopping the build'}"
 
 
 def probe_audit_guard():
@@ -210,7 +235,7 @@ def _lest_done(verses: dict):
     lost = [r for r, ls in verses.items() if not any(re.search(r"\blest\b", l, re.I) for l in ls)]
     if lost:
         return False, f"INPUT INCOMPLETE: no 'lest' found in {', '.join(lost)}"
-    broken = [r for r, ls in verses.items() if any(l.lower().startswith("lest") for l in ls)]
+    broken = [r for r, ls in verses.items() if any(re.sub(r"^[^a-z]+", "", l.lower()).startswith("lest") for l in ls)]
     return not broken, f"verses still breaking before 'lest' in v5-published: {', '.join(broken) or 'none'}"
 
 
@@ -241,23 +266,40 @@ def calibrate(tmp: Path) -> None:
     assert _w300_done(tmp / "absent")[0] is False and _w300_done(tmp)[0] is False, "must-not: an absent or one-book corpus is done"
     full = tmp / "full"
     full.mkdir(exist_ok=True)
-    for i in range(BOOKS):
+    for i in sorted(BOOK_KEYS):
         (full / f"{i}.conllu").write_text(bad.replace("PRON\t_\t_\t5\tobl", "SCONJ\t_\t_\t5\tmark"), encoding="utf-8")
     assert _w300_done(full)[0] is True, "must-find: fifteen converted books"
+    (full / "alma.conllu").write_text("# only a comment\n", encoding="utf-8")
+    assert _w300_done(full)[0] is False, "must-not: a comment-only book is parsed input"
     run = 'r = subprocess.run([sys.executable, str(R / "x/zz_check.py")])\n'
     stop = "if r.returncode != 0:\n    sys.exit('no')\n"
     assert _runs_check(run + stop, "zz_check.py"), "must-find: a run whose failure stops the build"
     for why, src in (("a comment alone", "# zz_check.py runs here\n"), ("a string alone", 'NOTE = "zz_check.py"\n'),
-                     ("an ignored result", run), ("dead code", "if False:\n" + "".join("    " + l + "\n" for l in (run + stop).splitlines()))):
+                     ("an ignored result", run),
+                     ("the wrong polarity", run + "if not r.returncode:\n    sys.exit('no')\n"), ("the == 0 polarity", run + "if r.returncode == 0:\n    sys.exit('no')\n"),
+                     ("a result overwritten before the check", run + "r = subprocess.run(['other'])\n" + stop),
+                     ("a check in another function", "def f():\n    " + run + "def g():\n    " + stop.replace("\n    ", "\n        ")),
+                     ("a clean exit", run + "if r.returncode != 0:\n    sys.exit(0)\n"), ("dead code", "if False:\n" + "".join("    " + l + "\n" for l in (run + stop).splitlines()))):
         assert not _runs_check(src, "zz_check.py"), f"must-not: {why}"
     sv = [{"ref": f"zz 1:{i}", "edit_groups": [{"edits": [{"sent_id": f"zz_1_{i}_s0", "token": 1, "column": "HEAD", "new": "5"}]}]} for i in (1, 2)]
     cache = {"zz": {"1:1": [[[1, 5, "obl", "NOUN", "x", "x"]]], "1:2": [[[1, 3, "obl", "NOUN", "x", "x"]]]}}
     assert _wave3_present(sv + [sv[0]] * 20, cache) == {"zz 1:1"}, "must count distinct corrected verses, not records"
+    assert _lest_done({"a": ["fear came", "\u201cLest he go"]})[0] is False, "must-find: a quoted lest"
     assert _lest_done({"a": []})[0] is False, "must-not: a verse not found is done"
     assert _lest_done({"a": ["fear came", "lest he go"]})[0] is False and _lest_done({"a": ["fear came lest he go"]})[0] is True, "lest"
 
 
+def probe_specs() -> dict:
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import owed_probes
+    owed_probes.calibrate()
+    return {k: (lambda s=v: owed_probes.run(s)) for k, v in owed_probes.load().items()}, {k for k, v in owed_probes.load().items() if v["kind"] == "none"}
+
+
 def build(today: str) -> list:
+    specs, by_hand = probe_specs()
+    probes = {**specs, **PROBES}
     owed = json.loads(LEDGER.read_text(encoding="utf-8"))["defect_classes_owed"]["classes"]
     rows = []
     for cid, e in owed.items():
@@ -271,17 +313,26 @@ def build(today: str) -> list:
             park = m.group(0)
         row = {"id": cid, "owner": (e.get("owner") or owner_of(text)), "filed": filed, "moved": moved, "parked": park,
                "reach_verses": e.get("reach_verses")}
-        if cid in PROBES:
+        if cid in probes:
             try:
-                done, ev = PROBES[cid]()
+                done, ev = probes[cid]()
             except Exception as ex:   # a probe that cannot run says so
                 done, ev = False, f"probe failed: {ex.__class__.__name__}: {ex}"
-            row["probe"] = {"done": done, "evidence": ev}
+            row["probe"] = {"done": done, "evidence": ev, "by_hand": cid in by_hand}
+        else:
+            row["no_spec"] = True
         def days(d):
             return (dt.date.fromisoformat(today) - dt.date.fromisoformat(d)).days if d else None
         row["age_days"], row["idle_days"] = days(filed), days(moved)
         rows.append(row)
     return rows
+
+
+def split(rows: list) -> dict:
+    """Row ids by probe state. 'by_hand' rows have no artifact to probe; their spec says who closes them, and on what."""
+    p = {r["id"]: r.get("probe") for r in rows}
+    return {"done": [i for i, x in p.items() if x and x["done"]], "by_hand": [i for i, x in p.items() if x and x.get("by_hand")],
+            "not_done": [i for i, x in p.items() if x and not x["done"] and not x.get("by_hand")], "no_spec": [i for i, x in p.items() if not x]}
 
 
 def oldest(rows: list, k: int = 10) -> list:
@@ -294,6 +345,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         calibrate(Path(tmp))
     rows = build(today)
+    summary = split(rows)
     OUT_JSON.write_text(json.dumps({"generated": today, "rows": rows}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     probed = [r for r in rows if "probe" in r]
     md = [f"# Owed register (generated {today})", "",
@@ -301,7 +353,7 @@ def main():
           "`moved` is the latest date in the entry, a proxy for its last movement. A row with a probe closes when its probe "
           "shows the artifact done. Machine-readable copy: `owed-register.json`.", "",
           "## Probed rows", "", "| id | owner | filed | probe | evidence |", "|---|---|---|---|---|"]
-    md += [f"| {r['id']} | {r['owner']} | {r['filed']} | {'done' if r['probe']['done'] else 'NOT done'} | {r['probe']['evidence']} |" for r in probed]
+    md += [f"| {r['id']} | {r['owner']} | {r['filed']} | {'done' if r['probe']['done'] else 'by hand' if r['probe'].get('by_hand') else 'NOT done'} | {r['probe']['evidence'].replace('|', '/')} |" for r in probed]
     md += ["", "## Idle longest (unparked, not probe-done)", "", "| id | owner | filed | last moved | idle days | reach |", "|---|---|---|---|---|---|"]
     md += [f"| {r['id']} | {r['owner']} | {r['filed']} | {r['moved']} | {r['idle_days']} | {r['reach_verses'] if r['reach_verses'] is not None else '-'} |" for r in oldest(rows, 25)]
     owners = {}
@@ -311,7 +363,9 @@ def main():
     OUT_MD.write_text("\n".join(md), encoding="utf-8", newline="\n")
     print(f"owed register: {len(rows)} rows, {len(probed)} probed; owners {owners}")
     for r in probed:
-        print(f"  probe {r['id']}: {'done' if r['probe']['done'] else 'NOT done'} - {r['probe']['evidence']}")
+        if r["probe"]["done"] or "INPUT INCOMPLETE" in r["probe"]["evidence"] or r["probe"]["evidence"].startswith("probe failed"):
+            print(f"  probe {r['id']}: {'done - read it, then close the class' if r['probe']['done'] else 'NOT done'} - {r['probe']['evidence']}")
+    print(f"probe states: {len(summary['done'])} done, {len(summary['not_done'])} not done, {len(summary['by_hand'])} closed by hand, {len(summary['no_spec'])} with no spec")
     print("idle longest:")
     for r in oldest(rows):
         print(f"  {r['id']} ({r['owner']}): filed {r['filed']}, last moved {r['moved']}, idle {r['idle_days']} days")

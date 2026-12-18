@@ -74,8 +74,33 @@ def opener(p: Path):
     return io.open(p, encoding="utf-8", errors="replace")
 
 
+# Who wrote a user-role record. Claude Code stores peer messages, task notices and hook text under role "user" too, so
+# the role alone never means Stan (CodAM's audit, 2026-12-18). origin.kind decides; older records without it fall back
+# on the text; anything else is UNKNOWN, which never counts as Stan's word.
+_PEER = re.compile(r"\s*(Another Claude session sent|<cross-session-message|<agent-message|Peer (message|report|request|relay|reply|context)\b|\[Cross-session)", re.I)
+_SYSTEM = re.compile(r"\s*(<task-notification|\[SYSTEM NOTIFICATION|\[Subagent hand-back|Stop hook feedback|<local-command|<command-name|\[Request interrupted|\[Image: source|Caveat: The messages below)", re.I)
+
+
+def speaker(o: dict, text: str) -> str:
+    if (o.get("message") or {}).get("role") == "assistant":
+        return "CLAUDE"
+    if o.get("isCompactSummary"):
+        return "SUMMARY"
+    if _PEER.match(text):
+        return "PEER"
+    if _SYSTEM.match(text):
+        return "SYSTEM"
+    origin = o.get("origin")
+    kind = origin.get("kind") if isinstance(origin, dict) else None
+    if kind:
+        return {"human": "STAN", "peer": "PEER", "task-notification": "SYSTEM"}.get(kind, "UNKNOWN")
+    if o.get("isMeta"):
+        return "SYSTEM"
+    return "UNKNOWN" if "promptSource" in o else "STAN?"
+
+
 def turns(path: Path) -> list:
-    """(timestamp, role, text) for real conversation turns only."""
+    """(timestamp, speaker, text) for real conversation turns only."""
     out = []
     with opener(path) as fh:
         for line in fh:
@@ -105,7 +130,7 @@ def turns(path: Path) -> list:
             if text.startswith("<") and "system-reminder" in text[:200]:
                 continue
             out.append((o.get("timestamp", "")[:19].replace("T", " "),
-                        m["role"], text))
+                        speaker(o, text), text))
     return out
 
 
@@ -123,6 +148,7 @@ def main() -> int:
     ap.add_argument("--session")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--grep")
+    ap.add_argument("--user", action="store_true", help="Stan's own turns only (STAN, or STAN? on old records with no origin)")
     ap.add_argument("--max-chars", type=int, default=3000)
     args = ap.parse_args()
 
@@ -148,6 +174,8 @@ def main() -> int:
         path = hit[0]
 
     rows = turns(path)
+    if args.user:
+        rows = [r for r in rows if r[1] in ("STAN", "STAN?")]
     if args.grep:
         rx = re.compile(args.grep, re.I)
         rows = [r for r in rows if rx.search(r[2])]
@@ -160,8 +188,8 @@ def main() -> int:
     print(f"{len(rows)} turns total; showing last {len(shown)}"
           + (f" matching /{args.grep}/" if args.grep else ""))
     print("=" * 78)
-    for ts, role, text in shown:
-        print(f"\n[{ts}] {'STAN' if role == 'user' else 'CLAUDE'}")
+    for ts, who, text in shown:
+        print(f"\n[{ts}] {who}")
         if len(text) > args.max_chars:
             # Truncation is lossy in a direction: the END of a long assistant
             # message is where the recommendation and open questions live.

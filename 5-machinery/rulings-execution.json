@@ -75,8 +75,8 @@
       "classified": "2026-12-15 sweep (partial)"
     },
     "m116": {
-      "status": "owed",
-      "tracker": "not carried out: never built: ledger W72_FORCED_SPLIT_NOT_BUILT (now via W103_COMPLETE_ATU_SPLIT, owed); readers-bofm Open-Work line 345 'ruled, never built'. Ether 1:43's '/ upon' is live but from Stan's m92 pin (PIN_SWEEP_20261207 (b)), not the rule",
+      "status": "done",
+      "evidence": "Overtaken: w72's forced split was replaced by w103's, shipped as SEAM_OUTER_ATU (readers-bofm 6af03b9, 014152d; retired list). Ether 1:43 is Stan's own gold.",
       "classified": "2026-12-15 sweep (none)"
     },
     "m117": {
@@ -155,8 +155,8 @@
       "classified": "2026-12-15 sweep (done)"
     },
     "m134": {
-      "status": "owed",
-      "tracker": "done: wiki ruled, counts re-run, w135 (c) switch on. Owed: w135 (a)'s heavier infinitival purpose weight held (ledger PURPOSE_INFINITIVAL_VS_FINITE: 'the placeholder ratio cannot ship; size from the gold pilot'); Omni 1:2 (FW-SIZE-OUTER must-find) still joined live",
+      "status": "done",
+      "evidence": "Wiki ruled; counts re-run; w135 (c) on (SEAM_W135, readers-bofm d173138). The sizing of w135 (a)'s weight from the gold pilot was dropped by w290 (a).",
       "classified": "2026-12-15 sweep (partial)"
     },
     "m137": {
@@ -181,7 +181,7 @@
     },
     "m140": {
       "status": "owed",
-      "tracker": "done: FW-SIZE-OUTER amended (framework, ,  cite m140); first releases shipped. Owed: the review-tier class (~200 grammar-barred + 565 outer-bound-barred at ruling) ships verse by verse; releases so far d7de8da (7), be2f10a (16), 55b66e4, bf149fe; remainder not counted here; ledger OUTER_ATU_CONTENT_RELEASE owed",
+      "tracker": "ledger HOLD_LIFT_QUEUE (the verses of m140's review class still held, Alma 20:26 among them, leave hold by re-gate). Done: {FW-SIZE-OUTER} amended; releases d7de8da, be2f10a, 55b66e4, bf149fe; m204 waves 1-4.",
       "classified": "2026-12-15 sweep (partial)"
     },
     "m141": {
@@ -1196,7 +1196,7 @@
     },
     "w75": {
       "status": "owed",
-      "tracker": "ledger BC_GUARD_RULED_WEIGHT (backward containment still a guard, seam_sim.py:181; {FW-GUARD-BC} parks w75's weight form under m156 / w286 (a)); board 'BoFM: build w75 ... in groups A-G behind flags' (In Progress). Done part: CANDS = True (seam_sim.py:1275), GROUP_C = True (:20027), HEAD_WEIGHT = True (:20052), SEAM_QUOTE shipped (QUOTE = True :5279), group G comments (readers-bofm 404841b). SEAM_PART_WEIGHT (w60 bar lift) stays default off. Later parts amended by w76-w81"
+      "tracker": "ledger READER_VERDICT_NOT_READ_BY_ENGINE (w60's participle bar, the one part of w75 not live: SEAM_PART_WEIGHT is off, 'BLOCKED by measurement' in unshipped_switch_status). Done: groups A, C and B's head weight (CANDS, GROUP_C, HEAD_WEIGHT True), SEAM_QUOTE, group G (readers-bofm 404841b). The guard-as-weight clause is overtaken by m156 and w286 (a)."
     },
     "w76": {
       "status": "done",
@@ -1232,7 +1232,7 @@
     },
     "w85": {
       "status": "owed",
-      "tracker": "readers-bofm Open-Work.md l.854 ('w87 (b) fit ... run the w85 fit'). Partial: framework FW-GAUGE carried (atu-method 2c14269); no fit against Skousen on the frozen half-split has run (ledger W87B_BELOW_BOUND_FLOOR closed 2026-12-15 noting 'No w85 fit run was found'). The by-construction, by-length Skousen report in every simulation was not verified."
+      "tracker": "ledger W87B_SHORT_DESCRIBING_REL and W256_OPEN_RELATIVE_LEAN_NOT_BUILT (they carry what the below-bound relative fit still covers). Done: framework {FW-GAUGE} (atu-method 2c14269). Not verified: the by-construction, by-length Skousen report in every simulation."
     },
     "w86": {
       "status": "owed",

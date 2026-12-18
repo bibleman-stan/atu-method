@@ -25,6 +25,7 @@ EXEC = REPO / "5-machinery" / "rulings-execution.json"
 ROW_RE = re.compile(r"^\| \*\*m(\d+)\*\* \|", re.M)
 STATUSES = {"done", "none", "owed", "dropped"}
 RULINGS_MD = REPO / "Rulings.md"
+LEDGER = REPO / "2-evidence" / "bofm-cleared-switches.json"
 SIBLING_FROM = "2026-12-18"   # atu-nlp-wiki dropped-work audit fix 1: w- and a-rulings ruled from this date need a row
 SIB_RE = re.compile(r"^\| \d+ \| (20\d\d-\d\d-\d\d) \| \*\*([wa]\d+)\*\*", re.M)
 
@@ -67,7 +68,21 @@ def untracked_rows(rows: dict) -> list:
     return sorted(k for k, r in rows.items() if r.get("status") == "owed" and str(r.get("tracker", "")).lstrip().upper().startswith("UNTRACKED"))
 
 
+def closed_class_rows(rows: dict, closed: set) -> list:
+    """(row, classes) for owed rows whose tracker names a closed ledger class: the work is either done or tracked nowhere
+    (atu-nlp-wiki, 2026-12-18: w75 still pointed at BC_GUARD_RULED_WEIGHT after it closed)."""
+    out = []
+    for k, r in rows.items():
+        hit = sorted(set(re.findall(r"\b[A-Z][A-Z0-9]*(?:_[A-Z0-9]+)+\b", str(r.get("tracker", "")))) & closed) if r.get("status") == "owed" else []
+        if hit:
+            out.append((k, hit))
+    return sorted(out)
+
+
 def calibrate() -> None:
+    cc = {"w1": {"status": "owed", "tracker": "ledger AB_CD, then x"}, "w2": {"status": "owed", "tracker": "ledger AB_CD_EF"},
+          "w3": {"status": "done", "tracker": "ledger AB_CD"}}
+    assert closed_class_rows(cc, {"AB_CD"}) == [("w1", ["AB_CD"])], "must-find an owed row on a closed class, never a longer name or a done row"
     assert untracked_rows({"w1": {"status": "owed", "tracker": "UNTRACKED: x"}, "w2": {"status": "owed", "tracker": "ledger X"},
                            "w3": {"status": "done", "tracker": "UNTRACKED"}}) == ["w1"], "must-find an owed UNTRACKED row only"
     log = "| **m5** | x |\n| **m7** | x |\n| **m8** | x |\n| **m9** | x |\n| **m10** | x |\n"
@@ -115,12 +130,15 @@ def check() -> list:
         new, old = sibling_problems(sib, rows, SIBLING_FROM)
         if new:
             out.append(("FAIL", f"w-/a-rulings ruled since {SIBLING_FROM} with no execution row: {', '.join(new)}"))
-    untracked = untracked_rows(rows)
-    if untracked:
-        out.append(("FAIL", f"owed rows whose tracker says UNTRACKED (name the ledger class): {', '.join(untracked)}"))
         if old:
             out.append(("WARN", f"{len(old)} of {len(sib)} older w-/a-rulings have no execution row yet (backfill owed; "
                                 f"until then Rulings.md shows them 'untracked', never a keyword guess)"))
+    untracked = untracked_rows(rows)
+    if untracked:
+        out.append(("FAIL", f"owed rows whose tracker says UNTRACKED (name the ledger class): {', '.join(untracked)}"))
+    closed = set(json.loads(LEDGER.read_text(encoding="utf-8"))["defect_classes_closed"]["classes"])
+    for k, hit in closed_class_rows(rows, closed):
+        out.append(("FAIL", f"owed row {k} is tracked on a closed ledger class ({', '.join(hit)}): name an open class, or mark it done with evidence"))
     return out
 
 

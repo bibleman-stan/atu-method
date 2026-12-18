@@ -56,6 +56,7 @@ def queue_lines(q: dict) -> list[str]:
              "Verify the run log and outputs before restarting or handing off.", "",
              "| reported job | pid | started | eta |", "|---|---|---|---|"]
     for r in q.get("running", []):
+        r = r if isinstance(r, dict) else {"what": str(r).replace("|", "/")}   # readers-bofm also writes a job as plain text
         lines.append(f"| {r.get('what', '?')} | {r.get('pid') or '-'} | {r.get('started') or '-'} | {r.get('eta') or '-'} |")
     if not q.get("running"):
         lines.append("| No jobs reported | - | - | - |")
@@ -69,6 +70,7 @@ def calibrate() -> None:
     assert got[0][2].startswith("his-gold") and got[1][2] == "no Stan-only line", f"category parse, got {got}"
     jobs = queue_lines({"updated": "T1", "running": [{"what": "trial", "pid": 123}]})
     assert "| trial | 123 | - | - |" in jobs and "T1" in jobs[2]
+    assert "| scoring run | - | - | - |" in queue_lines({"running": ["scoring run"]}), "must-find a job written as plain text"
     assert "No jobs reported" in queue_lines({})[-1]
 
 

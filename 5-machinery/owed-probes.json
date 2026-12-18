@@ -1,0 +1,1100 @@
+{
+ "about": "Artifact probe per owed BoFM class, read by 5-machinery/scripts/owed_probes.py (kinds documented there). Five classes keep hand-written probes in owed_register.py. A class filed after 2026-12-21 without a spec FAILs owed_register. A spec may not name a verse in a frozen or test gold chapter. 'none' says why no artifact can show the work and who closes the row.",
+ "PAIR_UNDER_SHARED_MODIFIER": {
+  "kind": "released",
+  "verses": [
+   "alma 50:21",
+   "alma 38:3",
+   "3nephi 17:9"
+  ]
+ },
+ "COMPLEMENTIZER_ON_QUOTE_LINE": {
+  "kind": "none",
+  "reason": "a question to settle, not a build: whether Stan's two gold lines opening with 'that:' overturn the frame-line practice; atu-method closes it when the wiki or Stan answers"
+ },
+ "TWO_RELATIVES_ON_ONE_NOUN": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "live_re",
+    "pattern": "SEAM_W88.*"
+   },
+   {
+    "kind": "released",
+    "verses": [
+     "2nephi 15:11",
+     "3nephi 20:40"
+    ]
+   }
+  ]
+ },
+ "PART_CONJ_AND_ANACOLUTHON": {
+  "kind": "live",
+  "switch": "SEAM_PART_CONJ"
+ },
+ "LINE_END_CONJUNCT": {
+  "kind": "released",
+  "verses": [
+   "2nephi 10:2",
+   "helaman 8:24"
+  ]
+ },
+ "CLAUSE_SEAM_TYPED_AS_MEMBER": {
+  "kind": "released",
+  "verses": [
+   "mosiah 25:21",
+   "helaman 13:23"
+  ]
+ },
+ "HELD_BY_MISFIRE": {
+  "kind": "released",
+  "verses": [
+   "helaman 13:2",
+   "alma 59:1"
+  ]
+ },
+ "LEVER2_C2_NOT_APPLIED": {
+  "kind": "released",
+  "verses": [
+   "mosiah 18:12",
+   "alma 32:1",
+   "3nephi 26:15",
+   "2nephi 12:3",
+   "mormon 8:31",
+   "jacob 6:5",
+   "ether 8:16",
+   "moroni 7:45"
+  ]
+ },
+ "W89_MET_BEFORE_NOT_BUILT": {
+  "kind": "live_re",
+  "pattern": "SEAM_W89.*"
+ },
+ "W88_NOT_BUILT": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "live_re",
+    "pattern": "SEAM_W88.*"
+   },
+   {
+    "kind": "live",
+    "switch": "SEAM_W87B"
+   }
+  ]
+ },
+ "W91_NOT_BUILT": {
+  "kind": "live_re",
+  "pattern": "SEAM_W91.*"
+ },
+ "W90_NOT_BUILT": {
+  "kind": "live_re",
+  "pattern": "SEAM_W90.*"
+ },
+ "W93_REVIEW_LISTER_NOT_BUILT": {
+  "kind": "file",
+  "repo": "bofm",
+  "pattern": "^5-machinery/scripts/w93_(review_)?lister\\.py$"
+ },
+ "UNLICENSED_INPUT_BREAK": {
+  "kind": "live_re",
+  "pattern": "SEAM_W292.*"
+ },
+ "CORRELATIVE_FAMILY_MISPARSE": {
+  "kind": "none",
+  "reason": "needs a calibrated detector over the whole correlative family; no candidate list exists, so nothing on disk can be counted yet. readers-bofm closes it with the sweep's before and after counts"
+ },
+ "OUTER_BOUND_WORD_PROXY": {
+  "kind": "live",
+  "switch": "SEAM_SYLLABLE_BOUND"
+ },
+ "UD_MATURATION_PROGRAM": {
+  "kind": "none",
+  "reason": "a standing program, not one deliverable; each of its classes has its own row. atu-method closes it when the class queue in measurement-lane.md is empty"
+ },
+ "PREEXISTING_FROM_D3_AUDIT": {
+  "kind": "released",
+  "verses": [
+   "alma 57:6",
+   "mormon 2:28"
+  ]
+ },
+ "WHEN_CLAUSE_READ_AS_RELATIVE": {
+  "kind": "released",
+  "verses": [
+   "mosiah 7:10"
+  ]
+ },
+ "ETHER_8_8_NO_SEAM": {
+  "kind": "released",
+  "verses": [
+   "ether 8:8"
+  ]
+ },
+ "FRAME_LEAD_MISSES_FOR": {
+  "kind": "code",
+  "file": "5-machinery/scripts/seam_sim.py",
+  "pattern": "_FRAME_LEAD = \\([^)]*\"for\""
+ },
+ "LONE_ADDRESS_LINE": {
+  "kind": "released",
+  "verses": [
+   "2nephi 10:20",
+   "alma 31:28",
+   "alma 40:1"
+  ]
+ },
+ "SHIFTED_OBJECT_READ_AS_APPOS": {
+  "kind": "released",
+  "verses": [
+   "alma 51:27",
+   "3nephi 5:24"
+  ]
+ },
+ "FOLD_EXPOSED_ENGINE_MISREADS": {
+  "kind": "released",
+  "verses": [
+   "1nephi 13:34",
+   "mosiah 12:11",
+   "alma 2:23",
+   "alma 57:28",
+   "alma 50:39",
+   "2nephi 6:9"
+  ]
+ },
+ "FROM_COMPLEMENT_FORCE_UNGROUNDED": {
+  "kind": "live",
+  "switch": "SEAM_FROM_OBJ"
+ },
+ "W114_GRADED_KEEP_COST": {
+  "kind": "live_re",
+  "pattern": "SEAM_W114.*"
+ },
+ "W115_PERFORMATIVE_JOIN_DEFAULT": {
+  "kind": "released",
+  "verses": [
+   "alma 24:13",
+   "alma 26:36",
+   "alma 37:45",
+   "3nephi 13:25",
+   "3nephi 14:1"
+  ]
+ },
+ "W130_TRAILING_ADJUNCT_JOIN": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "live",
+    "switch": "SEAM_W130"
+   },
+   {
+    "kind": "released",
+    "verses": [
+     "alma 50:39",
+     "mosiah 18:28"
+    ]
+   }
+  ]
+ },
+ "PARSE_FOLD_1NE_ENGINE_MISREADS": {
+  "kind": "none",
+  "reason": "its open items sit in frozen gold chapters, which a public register may not track verse by verse; readers-bofm reports the items closed and atu-method checks them privately"
+ },
+ "W132_FALL_INTO_HANDS": {
+  "kind": "live_re",
+  "pattern": "SEAM_W132.*"
+ },
+ "W108_EXTRAPOSED_SUBJECT": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "live",
+    "switch": "SEAM_W108"
+   },
+   {
+    "kind": "live",
+    "switch": "SEAM_W108B"
+   }
+  ]
+ },
+ "PARSE_ASIDE_CONJ_AND_GLOSSED_NAME": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "edge",
+    "verse": "ether 2:1",
+    "form": "Nimrod",
+    "deprel": "parataxis"
+   },
+   {
+    "kind": "edge",
+    "verse": "ether 2:3",
+    "form": "deseret",
+    "upos": "PROPN"
+   }
+  ]
+ },
+ "INPUT_BREAK_BARS_UNCALIBRATED": {
+  "kind": "code",
+  "file": "5-machinery/scripts/seam_sim.py",
+  "pattern": "INPUT_GUARD = [^\\n]*(CORREL|COMP|FWD)"
+ },
+ "PARSE_HEL_3_31_OBL": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "edge",
+    "verse": "helaman 3:31",
+    "form": "land",
+    "head": "rejoicing",
+    "deprel": "nmod",
+    "not": true
+   },
+   {
+    "kind": "edge",
+    "verse": "helaman 3:31",
+    "form": "land",
+    "head": "regions",
+    "deprel": "nmod",
+    "not": true
+   }
+  ]
+ },
+ "W143_APPOSITIVE_JOIN_REACH": {
+  "kind": "live",
+  "switch": "SEAM_W143"
+ },
+ "STAN_FLAGS_20261206_1NE_8_10": {
+  "kind": "live",
+  "switch": "SEAM_A34_TAG"
+ },
+ "ENGINE_BAR_ON_RULED_BREAK": {
+  "kind": "file",
+  "repo": "bofm",
+  "pattern": "^2-evidence/.*engine-bar-on-ruled-break.*\\.md$"
+ },
+ "W87B_SHORT_DESCRIBING_REL": {
+  "kind": "live",
+  "switch": "SEAM_W87B"
+ },
+ "PARSE_20261206_LEVER2_GAPS": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "no_token",
+    "field": "lemma",
+    "value": "begg"
+   },
+   {
+    "kind": "edge",
+    "verse": "ether 14:21",
+    "form": "covered",
+    "head": "great",
+    "not": true
+   },
+   {
+    "kind": "edge",
+    "verse": "alma 23:6",
+    "form": "say",
+    "head": "fall",
+    "not": true
+   },
+   {
+    "kind": "edge",
+    "verse": "2nephi 28:3",
+    "form": "churches",
+    "deprel": "dislocated"
+   },
+   {
+    "kind": "edge",
+    "verse": "mosiah 18:10",
+    "form": "pour",
+    "head": "serve",
+    "not": true
+   }
+  ]
+ },
+ "LONE_REFORMULATION_MARKER": {
+  "kind": "released",
+  "verses": [
+   "alma 46:21"
+  ]
+ },
+ "W156_BREAK_BELOW_BOUND": {
+  "kind": "released",
+  "verses": [
+   "helaman 1:10",
+   "3nephi 7:18",
+   "ether 14:27",
+   "3nephi 10:2"
+  ]
+ },
+ "PAIR_WALK_POSTPOSED_SUBJ": {
+  "kind": "broken",
+  "verse": "2nephi 12:5",
+  "a": "come ye",
+  "b": "and let us walk"
+ },
+ "W135_NOT_PURPOSE": {
+  "kind": "released",
+  "verses": [
+   "jacob 4:5",
+   "alma 51:5"
+  ]
+ },
+ "DEFAULT_SERIES_MEMBER_JOIN": {
+  "kind": "released",
+  "verses": [
+   "alma 36:26"
+  ]
+ },
+ "HOLD_LIFT_QUEUE": {
+  "kind": "holds_max",
+  "n": 0
+ },
+ "ENGINE_BAR_MISFIRES": {
+  "kind": "released",
+  "verses": [
+   "3nephi 17:17",
+   "moroni 9:19",
+   "moroni 8:22"
+  ]
+ },
+ "ASIDE_STRANDED_OPTIONAL_INF": {
+  "kind": "released",
+  "verses": [
+   "alma 49:20"
+  ]
+ },
+ "ASIDE_RESUMED_OBJ": {
+  "kind": "joined",
+  "verse": "alma 36:22",
+  "a": "our father Lehi saw",
+  "b": "God sitting"
+ },
+ "OPEN_SEAM_ASIDE_CLOSE": {
+  "kind": "joined",
+  "verse": "mormon 5:10",
+  "a": "that realize",
+  "b": "and know"
+ },
+ "BAR_GOVERNS_SCOPE": {
+  "kind": "released",
+  "verses": [
+   "mosiah 20:12",
+   "helaman 14:15"
+  ]
+ },
+ "BAR_COMP_XCOMP_OBJ": {
+  "kind": "released",
+  "verses": [
+   "alma 40:3"
+  ]
+ },
+ "SPEECHFRAME_PARATAXIS_REACH": {
+  "kind": "edge",
+  "verse": "moroni 7:37",
+  "form": "children",
+  "deprel": "parataxis",
+  "not": true
+ },
+ "D4_REPEATED_OPENER_MISFIRE": {
+  "kind": "live_re",
+  "pattern": "SEAM_W182.*"
+ },
+ "A21_STACK_RELEASE": {
+  "kind": "none",
+  "reason": "parked 2026-12-06: the re-cut reached nothing on the live parse. It reopens when a lever 2 record gives Mosiah 18:10 a coordinate that-stack, and readers-bofm then re-cuts it"
+ },
+ "FJ_WRONG_MAIN_CLAUSE": {
+  "kind": "released",
+  "verses": [
+   "alma 14:27",
+   "alma 32:13",
+   "alma 37:43",
+   "alma 22:6",
+   "2nephi 31:20"
+  ]
+ },
+ "FJ_NONFRAME_RELAYOUT": {
+  "kind": "released",
+  "verses": [
+   "1nephi 13:37"
+  ]
+ },
+ "NOUN_APPOS_REVIEW_SUBCLASSES": {
+  "kind": "released",
+  "verses": [
+   "1nephi 17:41",
+   "2nephi 26:30",
+   "3nephi 15:2",
+   "3nephi 18:5",
+   "3nephi 18:39",
+   "alma 57:24",
+   "ether 3:22"
+  ]
+ },
+ "W179_VERB_CLASSES": {
+  "kind": "code",
+  "file": "5-machinery/scripts/seam_sim.py",
+  "pattern": "W121_SAYING = [^\\n]*\"(show|teach|exhort)\""
+ },
+ "W182_D4_SISTER": {
+  "kind": "live_re",
+  "pattern": "SEAM_W182.*"
+ },
+ "W184_DO_AS_JOIN": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "joined",
+    "verse": "mosiah 12:16",
+    "a": "do with him",
+    "b": "as seemeth"
+   },
+   {
+    "kind": "joined",
+    "verse": "helaman 9:37",
+    "a": "went and did",
+    "b": "even according as"
+   }
+  ]
+ },
+ "SUBJECT_BAR_ASIDE_MISS": {
+  "kind": "released",
+  "verses": [
+   "3nephi 5:5",
+   "alma 14:29",
+   "alma 41:11",
+   "alma 46:18",
+   "helaman 11:21",
+   "jacob 3:13"
+  ]
+ },
+ "SA_FAR_EDGE_SPAN": {
+  "kind": "live_re",
+  "pattern": "SEAM_SA_FAR_EDGE.*"
+ },
+ "FRONTED_OBL_NO_SD": {
+  "kind": "released",
+  "verses": [
+   "1nephi 12:19"
+  ]
+ },
+ "A70_SUPPLEMENTIVE_NOT_TAKEN": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "broken",
+    "verse": "3nephi 28:18",
+    "a": "unto all the people",
+    "b": "uniting as many"
+   },
+   {
+    "kind": "released",
+    "verses": [
+     "3nephi 28:18"
+    ]
+   }
+  ]
+ },
+ "PARSE_QUOTE_SENTENCE_SPLIT": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "edge",
+    "verse": "1nephi 21:9",
+    "form": "Go",
+    "head": "say"
+   },
+   {
+    "kind": "edge",
+    "verse": "1nephi 21:9",
+    "form": "Show",
+    "head": "say"
+   }
+  ]
+ },
+ "PIN_SWEEP_20261207": {
+  "kind": "released",
+  "verses": [
+   "mosiah 26:17",
+   "alma 49:1",
+   "3nephi 12:37",
+   "ether 2:8"
+  ]
+ },
+ "SB_PRED_PAIR_IN_RELATIVE": {
+  "kind": "joined",
+  "verse": "mormon 3:16",
+  "a": "which I saw",
+  "b": "and heard"
+ },
+ "PAIR_JOIN_AT_CLAUSE_SEAM": {
+  "kind": "released",
+  "verses": [
+   "3nephi 9:15"
+  ]
+ },
+ "W226_COMMA_WEAK_WEIGHT": {
+  "kind": "live_re",
+  "pattern": "SEAM_W226.*"
+ },
+ "W225_ADVERBIAL_IN_SUBJECT": {
+  "kind": "code",
+  "file": "5-machinery/scripts/publish_edition.py",
+  "pattern": "SEAM_W225_ADVERBIAL",
+  "absent": true
+ },
+ "OBJECT_SEAM_TYPED_SA": {
+  "kind": "none",
+  "reason": "the defect is a seam's type inside the engine, not a line or a stored value; readers-bofm closes it with a probe run showing no verb-object seam typed S-a"
+ },
+ "PARSE_ON_PUNCTUATED_TEXT": {
+  "kind": "no_token",
+  "field": "upos",
+  "value": "PUNCT"
+ },
+ "W255_WITNESSES_NOT_BUILT": {
+  "kind": "file",
+  "repo": "bofm",
+  "pattern": "^data/tf/.*witness"
+ },
+ "PARSE_SWEEP_INTEGRITY_REST": {
+  "kind": "none",
+  "reason": "needs a UD validator run and the sweep's own build-gate checks, not a file; readers-bofm closes it with the re-count in the correction ledger"
+ },
+ "PARSE_VERSE_END_SPLITS": {
+  "kind": "file",
+  "repo": "bofm",
+  "pattern": "^2-evidence/.*verse-end.*\\.md$"
+ },
+ "W256_OPEN_RELATIVE_LEAN_NOT_BUILT": {
+  "kind": "live",
+  "switch": "SEAM_W256"
+ },
+ "NOT_ONE_BUILD_FROM_CURRENT_RULES": {
+  "kind": "holds_max",
+  "n": 0
+ },
+ "ENGINE_NEEDS_1203_BREAKS": {
+  "kind": "released",
+  "verses": [
+   "helaman 9:21",
+   "mosiah 18:30"
+  ]
+ },
+ "W264_OPENING_END_NOT_REPRODUCED": {
+  "kind": "released",
+  "verses": [
+   "alma 1:1",
+   "alma 51:1",
+   "alma 57:28",
+   "alma 59:1",
+   "mosiah 25:17"
+  ]
+ },
+ "W110_KIN_NOT_EXTENDED": {
+  "kind": "live_re",
+  "pattern": "SEAM_W110.*"
+ },
+ "SA_NEAR_EDGE_FLOOR_PROXY": {
+  "kind": "code",
+  "file": "5-machinery/scripts/seam_probe.py",
+  "pattern": "SA_NEAR_EDGE_FLOOR =",
+  "absent": true
+ },
+ "W282_ASIDE_CONTENT_JOIN_GAP": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "joined",
+    "verse": "2nephi 9:44",
+    "a": "judged of their works",
+    "b": "that the God of Israel"
+   },
+   {
+    "kind": "released",
+    "verses": [
+     "2nephi 9:44"
+    ]
+   }
+  ]
+ },
+ "W212B_ALMA_62_28_HOLD": {
+  "kind": "released",
+  "verses": [
+   "alma 62:28"
+  ]
+ },
+ "W212B_GUARD_B_ENOS_1_18": {
+  "kind": "released",
+  "verses": [
+   "alma 62:28"
+  ]
+ },
+ "SEAM_LEST_FEAR_CALIBRATION_VACUOUS": {
+  "kind": "code",
+  "file": "5-machinery/scripts/seam_sim.py",
+  "pattern": "seam_why \\( bk_ , cv_ , \"\" , at_ \\) \\n\\s*except ValueError : \\n\\s*continue",
+  "absent": true
+ },
+ "UNDO_PURPOSE_JOIN_OVER_17_NOT_REACHED": {
+  "kind": "released",
+  "verses": [
+   "alma 17:11",
+   "alma 17:16",
+   "1nephi 20:7"
+  ]
+ },
+ "ENGINE_REVIEW_HOLDS_NEW_IN_UNDO": {
+  "kind": "released",
+  "verses": [
+   "alma 10:22",
+   "ether 2:8",
+   "mosiah 15:28"
+  ]
+ },
+ "FORMULA_FRAMES_COUNTED_IN_CEILING": {
+  "kind": "live",
+  "switch": "SEAM_W57D"
+ },
+ "FOLD354_FOUR_TOKENS_REPAIRED_SINCE": {
+  "kind": "none",
+  "reason": "an adjudication of one token (2 Ne 24:28 'that'), whose stored value is right or wrong only by that verdict; readers-bofm closes it with the verdict in the correction ledger"
+ },
+ "JD_PURPOSE_FIRES_ON_SISTER_CLAUSE_LINE": {
+  "kind": "released",
+  "verses": [
+   "mormon 2:21"
+  ]
+ },
+ "LEMMA_FOLD_MASKED_ENGINE_MOVES": {
+  "kind": "released",
+  "verses": [
+   "jacob 2:9",
+   "alma 55:19",
+   "ether 15:33"
+  ]
+ },
+ "RAW_ENGINE_BREAKS_TWO_RULED_CASES": {
+  "kind": "released",
+  "verses": [
+   "alma 50:39",
+   "1nephi 22:17"
+  ]
+ },
+ "W265_LIST_DEFAULT_REACH_ONLY": {
+  "kind": "live_re",
+  "pattern": "SEAM_(W265|W218_SERIES).*"
+ },
+ "OUTER_OPEN_FRAME_THAT_TOP": {
+  "kind": "released",
+  "verses": [
+   "1nephi 18:6"
+  ]
+ },
+ "A32_V1_MODAL_COMPLEMENT_RELABEL": {
+  "kind": "none",
+  "reason": "latent: only a later parse that labels these clauses advcl reaches it, so nothing is owed today; atu-method reopens or closes it at the next parse change"
+ },
+ "A32_CONJ_SERIES_FLAG_ONLY": {
+  "kind": "none",
+  "reason": "latent by design: the flag moves no verse and waits for one that needs it; atu-method closes it if the 1830 re-parse also moves none"
+ },
+ "MOSIAH_5_12_ENGINE_REVIEW_HOLD": {
+  "kind": "none",
+  "reason": "the verse is in a frozen gold chapter, which a public register may not track; it closes with OUTER_OPEN_FRAME_THAT_TOP"
+ },
+ "FREE_RELATIVE_TOPIC_RESUMED_JOINED": {
+  "kind": "released",
+  "verses": [
+   "alma 7:16"
+  ]
+ },
+ "CALIBRATION_ON_FROZEN_GOLD": {
+  "kind": "file",
+  "repo": "bofm",
+  "pattern": "^5-machinery/scripts/frozen_calibration_scan\\.py$"
+ },
+ "HE_WHO_IDENTIFYING": {
+  "kind": "live_re",
+  "pattern": "SEAM_HE_WHO.*"
+ },
+ "SILENT_BAND_RELATIVE_RIGHT_EDGE": {
+  "kind": "code",
+  "file": "5-machinery/scripts/seam_sim.py",
+  "pattern": "M107_BANDS = (?![^\\n]*if False)[^\\n]*\"silent\""
+ },
+ "FRAGMENT_SENTENCE_NO_MAIN_CLAUSE": {
+  "kind": "live_re",
+  "pattern": "SEAM_FRAGMENT.*"
+ },
+ "GOLD_CARRYOVER_1830_ALIGNMENT": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "ruled",
+    "id": "w346"
+   },
+   {
+    "kind": "file",
+    "repo": "hub",
+    "pattern": "^2-evidence/align-1830/.*carry.*"
+   }
+  ]
+ },
+ "W348_COORDINATOR_SUBJECT_HOLD": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "ruled",
+    "id": "w348"
+   },
+   {
+    "kind": "released",
+    "verses": [
+     "1nephi 15:3",
+     "alma 9:22",
+     "mormon 1:15",
+     "mormon 6:11",
+     "mosiah 9:2",
+     "mosiah 9:3",
+     "mosiah 17:4",
+     "mosiah 19:4",
+     "mosiah 21:26"
+    ]
+   }
+  ]
+ },
+ "OUTER_RULED_BREAKS_SHUT": {
+  "kind": "live_re",
+  "pattern": "SEAM_OUTER_RULED_(LIST|REL|SAY).*"
+ },
+ "NOUN_APPOS_DOUBT_WEIGHED": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "live",
+    "switch": "SEAM_NOUN_APPOS_DOUBT_JOIN"
+   },
+   {
+    "kind": "released",
+    "verses": [
+     "mosiah 8:18",
+     "alma 51:14"
+    ]
+   }
+  ]
+ },
+ "STACK_LEADER_INPUT_UNBARRED": {
+  "kind": "code",
+  "file": "5-machinery/scripts/bofm_generate.py",
+  "pattern": "_split_at_stack_leaders",
+  "absent": true
+ },
+ "W130_SPAN_NOT_LINE": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "live",
+    "switch": "SEAM_W130_LOOKAHEAD"
+   },
+   {
+    "kind": "released",
+    "verses": [
+     "mosiah 18:13"
+    ]
+   },
+   {
+    "kind": "joined",
+    "verse": "mosiah 18:13",
+    "a": "the Almighty God",
+    "b": "as a testimony"
+   }
+  ]
+ },
+ "ENGINE_REL_CUT_DEFINING_HEAD": {
+  "kind": "released",
+  "verses": [
+   "alma 11:1"
+  ]
+ },
+ "W306_BELOW_BOUND_NOT_FORCED": {
+  "kind": "live_re",
+  "pattern": "SEAM_W306.*"
+ },
+ "FRONTED_OBJ_CUT_FROM_VERB": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "joined",
+    "verse": "moroni 2:2",
+    "a": "lay your hands",
+    "b": "ye shall give"
+   },
+   {
+    "kind": "joined",
+    "verse": "alma 56:43",
+    "a": "by Antipus",
+    "b": "we knew not"
+   }
+  ]
+ },
+ "W53_EVEN_AFTERTHOUGHT_NOT_TAKEN": {
+  "kind": "released",
+  "verses": [
+   "mosiah 18:9"
+  ]
+ },
+ "FRONTED_FRAME_JOIN_AT_15_NOT_TAKEN": {
+  "kind": "joined",
+  "verse": "mosiah 18:13",
+  "a": "said these words",
+  "b": "the Spirit of the Lord"
+ },
+ "PURPOSE_R5_CUTOFF_NOT_WEIGHT": {
+  "kind": "live_re",
+  "pattern": "SEAM_(PURPOSE_R5|R5_WEIGHT).*"
+ },
+ "PAIR_JOIN_WHOLE_LINE_ONLY": {
+  "kind": "released",
+  "verses": [
+   "alma 32:41"
+  ]
+ },
+ "FJ_LIFT_INSIDE_FRAME_RULES": {
+  "kind": "released",
+  "verses": [
+   "alma 29:10",
+   "alma 55:15",
+   "3nephi 12:40",
+   "mosiah 26:35",
+   "alma 14:8",
+   "2nephi 17:16"
+  ]
+ },
+ "PAIR_PREDICATE_POS": {
+  "kind": "live_re",
+  "pattern": "SEAM_PAIR_PREDICATE.*|PAIR_PRED.*"
+ },
+ "REL_PAIR_SENT_THROUGH_M107": {
+  "kind": "live_re",
+  "pattern": "SEAM_REL_PAIR.*"
+ },
+ "UDTOOLS_GATE_VACUOUS_IN_WORKTREE": {
+  "kind": "code",
+  "file": "5-machinery/scripts/ud_validate_helper.py",
+  "pattern": "CLI \\. (exists|is_file) \\("
+ },
+ "CALIBRATION_V5_STALE_IN_DRY_RUN": {
+  "kind": "code",
+  "file": "5-machinery/scripts/publish_edition.py",
+  "pattern": "expect_v5"
+ },
+ "W115C_NEEDS_INPUT_BREAK": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "broken",
+    "verse": "2nephi 33:13",
+    "a": "my beloved brethren",
+    "b": "all those who"
+   },
+   {
+    "kind": "released",
+    "verses": [
+     "2nephi 33:13"
+    ]
+   }
+  ]
+ },
+ "GENERATOR_INPUT_BREAK_BARRED": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "joined",
+    "verse": "alma 8:29",
+    "a": "Repent ye",
+    "b": "for thus saith"
+   },
+   {
+    "kind": "joined",
+    "verse": "ether 4:10",
+    "a": "do not speak",
+    "b": "judge ye"
+   },
+   {
+    "kind": "released",
+    "verses": [
+     "alma 8:29",
+     "ether 4:10"
+    ]
+   }
+  ]
+ },
+ "DS_MESSENGER_FORMULA": {
+  "kind": "released",
+  "verses": [
+   "alma 45:16",
+   "ether 13:5"
+  ]
+ },
+ "THAN_COMPLEMENT_CUT_BELOW_BOUND": {
+  "kind": "joined",
+  "verse": "1nephi 17:20",
+  "a": "they had died",
+  "b": "before they came"
+ },
+ "FRAME_LEAD_SETS_DIVERGE": {
+  "kind": "code",
+  "file": "5-machinery/scripts/seam_sim.py",
+  "pattern": "_FRAME_LEAD =",
+  "absent": true
+ },
+ "READER_VERDICT_NOT_READ_BY_ENGINE": {
+  "kind": "live_re",
+  "pattern": "SEAM_(READER|A70)_VERDICT.*"
+ },
+ "M204_RELEASE_LENS_REJECTS": {
+  "kind": "holds_max",
+  "n": 0
+ },
+ "FRAME_KIND_NOUN_CONTENT_FRONTED": {
+  "kind": "released",
+  "verses": [
+   "alma 9:25",
+   "helaman 12:22"
+  ]
+ },
+ "W121_SITE_IDS_ID_REUSE": {
+  "kind": "none",
+  "reason": "a possible identity clash inside one run, never observed; readers-bofm closes it with the planted id-reuse test its fix must ship with"
+ },
+ "NOUN_CONTENT_THAT_UNDECIDED_BAR": {
+  "kind": "released",
+  "verses": [
+   "3nephi 3:25"
+  ]
+ },
+ "ACL_CLAUSE_MISLABEL": {
+  "kind": "file",
+  "repo": "bofm",
+  "pattern": "^5-machinery/(scripts|parse)/.*acl_(clause_)?mislabel.*\\.py$"
+ },
+ "AS_IT_WERE_JOIN_NOT_LIVE": {
+  "kind": "joined",
+  "verse": "mosiah 27:11",
+  "a": "he descended",
+  "b": "as it were"
+ },
+ "W171_STAND_IS_LOCATION": {
+  "kind": "code",
+  "file": "5-machinery/scripts/seam_sim.py",
+  "pattern": "_W171_GOAL = \\{[^}]*\"(before|upon)\"",
+  "absent": true
+ },
+ "RETEST_GUARD_ON_COMMITS": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "file",
+    "repo": "hub",
+    "pattern": "^5-machinery/scripts/retest_guard\\.py$"
+   },
+   {
+    "kind": "text",
+    "repo": "hub",
+    "pattern": "retest_guard",
+    "path": ".githooks/pre-commit"
+   }
+  ]
+ },
+ "W83_STANDING_OUTPUT_CHECK": {
+  "kind": "file",
+  "repo": "hub",
+  "pattern": "^5-machinery/scripts/w83_.*\\.py$"
+ },
+ "W147_ETHER_12_3_OVERRIDE": {
+  "kind": "joined",
+  "verse": "ether 12:3",
+  "a": "from the morning",
+  "b": "even until"
+ },
+ "W192_JOIN_DEFAULT_LIST": {
+  "kind": "file",
+  "repo": "hub",
+  "pattern": "^2-evidence/join-default.*\\.(md|tsv|json)$"
+ },
+ "W234_SITE_SENSE_LINE_SENTENCE": {
+  "kind": "text",
+  "repo": "bofm",
+  "pattern": "meant to represent a single thought unit",
+  "path": "*.html"
+ },
+ "W243_PAST14_UNNEEDED_PHRASE_BREAK": {
+  "kind": "none",
+  "reason": "parked 2026-12-18 until Stan rules w220 (the required-phrase tag); the wiki reports the ruling and readers-bofm then builds it"
+ },
+ "W276_MODERN_SAITH_WHICH": {
+  "kind": "text",
+  "repo": "bofm",
+  "pattern": "data-orig=\"saith\"",
+  "path": "books"
+ },
+ "W289_3NE_12_2_CHECK": {
+  "kind": "broken",
+  "verse": "3nephi 12:2",
+  "a": "ye have seen me",
+  "b": "and that ye know"
+ },
+ "W292_DROP_UNLICENSED_PAST_BOUND": {
+  "kind": "live_re",
+  "pattern": "SEAM_W292.*"
+ },
+ "W293_BARE_ABSOLUTE_MOVES": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "broken",
+    "verse": "alma 15:18",
+    "a": "having seen all these things",
+    "b": "therefore he took"
+   },
+   {
+    "kind": "released",
+    "verses": [
+     "alma 19:14"
+    ]
+   }
+  ]
+ },
+ "W295_ALMA_13_13_PAIR": {
+  "kind": "joined",
+  "verse": "alma 13:13",
+  "a": "meet for repentance",
+  "b": "that ye may also"
+ },
+ "W314_MUST_HOLD_REGROUNDING": {
+  "kind": "none",
+  "reason": "needs each must-hold's ground read, not a file check; readers-bofm closes it with the list of must-holds and the ground given to each"
+ },
+ "REBUILD_ON_1830_BASE": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "proofread",
+    "file": "2-evidence/align-1830/proofread.tsv"
+   },
+   {
+    "kind": "file",
+    "repo": "bofm",
+    "pattern": "^data/text-files/v0-[^/]*1830[^/]*/"
+   },
+   {
+    "kind": "ruled",
+    "id": "w346"
+   }
+  ]
+ }
+}

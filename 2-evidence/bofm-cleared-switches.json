@@ -270,15 +270,6 @@
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
-      "PASSIVE_AGENT_CUT": {
-        "found": "2026-12-04 Stan via wiki",
-        "verses": "1 Ne 3:20 'delivered unto them / by the Spirit'; forced-split placement after PAIR_BAR: Alma 7:5 ('which I have had / for the brethren at Zarahemla'), Ether 14:21 ('was covered / with the bodies of the dead')",
-        "status": "traced 2026-12-04: a forced split (v4 gives one 49-word line past OUTER); the natural seam, before the second relative, is [undecided] review, so forcing falls on the licensed S-h before the by-agent. Fix: the second relative to the a70 readers now (w84 part 3); PAIR_BAR for the pair. Forcing rules unchanged (l.148, m41)",
-        "notes": [
-          "2026-12-15 reconciliation: still-open. 1 Ne 3:20 is joined (v5 'which have been delivered unto them by the Spirit and power of God,'; 1 Ne 3 is Stan's gold). Ether 14:21 is joined in v5. Alma 7:5 is still published '...which I have had / for the brethren at Zarahemla,'. Receipt: v5 Alma 7:5 lines 2-3; switch-gate-held.txt:482 'alma 7:5' (held at published lines; the shipped switches change it) Remaining: Alma 7:5: lift from the switch-gate hold through a gate. Forced-split placement is now SEAM_OUTER_ATU's (w103 (d))."
-        ],
-        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
-      },
       "COMPLEMENTIZER_ON_QUOTE_LINE": {
         "found": "2026-12-04 read-ahead",
         "verses": "1 Ne 3:15 'said unto them / that: As the Lord liveth'",
@@ -295,7 +286,8 @@
         "status": "W84 part 3; second relative to review; w87 with Stan w133 (a) (FW-IU-NOT-ATU, 2026-12-05): w84 and w91 are being re-grounded on the ATU test by atu-nlp-wiki; build nothing new on their prosodic grounds meanwhile.",
         "notes": [
           "2026-12-06 overrides-bar audit (readers-bofm; private reviews/overrides-bar-audit-2026-12-06/, atu-method triage atu-method-triage.tsv): 3 more: 2 Ne 15:11 (second relative), 3 Ne 20:40 (two).",
-          "2026-12-15 reconciliation: still-open. 1 Ne 2:13 is still published 'And they were like unto the Jews / who were at Jerusalem, / who sought ...' (held at pre-gold, retest draw). No commit names the class. Receipt: v5 and v5-pregold 1 Ne 2:13; gold.json 1 Ne 2:13 HELD@1ne2-v1 'retest draw, not done'; git log --grep=TWO_RELATIVES_ON_ONE_NOUN empty Remaining: 1 Ne 2:13, 2 Ne 15:11, 3 Ne 20:40: send the second relative to review (the w87 / w88 route)."
+          "2026-12-15 reconciliation: still-open. 1 Ne 2:13 is still published 'And they were like unto the Jews / who were at Jerusalem, / who sought ...' (held at pre-gold, retest draw). No commit names the class. Receipt: v5 and v5-pregold 1 Ne 2:13; gold.json 1 Ne 2:13 HELD@1ne2-v1 'retest draw, not done'; git log --grep=TWO_RELATIVES_ON_ONE_NOUN empty Remaining: 1 Ne 2:13, 2 Ne 15:11, 3 Ne 20:40: send the second relative to review (the w87 / w88 route).",
+          "2026-12-18: 2 Ne 15:11 and 3 Ne 20:40 stand on entries in overrides.json, not on the engine. They close with SEAM_W88 and the release of those entries."
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
@@ -582,17 +574,6 @@
         ],
         "owner": "readers-bofm"
       },
-      "W131_PAIR_OR_NOR_COUNT": {
-        "found": "atu-nlp-wiki w131 (a), Stan 2026-12-05 'w131 - a' (verified in the wiki transcript ae6672c8; Decision-Log row at 7f913af) - the three FW-WT-PAIR gaps atu-method's W48_CLAUSE atomicity lens found; carried into FW-WT-PAIR",
-        "verses": "must split: Mosiah 19:29 'did not molest them / nor seek to destroy them' (m107), Alma 12:31 'whether to do evil / or to do good' (m107; an or-clause conjoin is S-a), Alma 22:17 (first member 8 words); must join within the bound: Mosiah 23:17 'to preach or to teach', Alma 32:19 'only believeth, or only hath cause to believe'; count calibration: Alma 31:26 'and cried, saying:' = 2 words",
-        "status": "owed (readers-bofm): (1) the pair rule takes or / nor as it takes and; (2) whether ... or is a pair, not a FW-BAR-CORREL correlative; (3) the 6-word count runs on each member's own words, whole, a shared subject in the first member, the coordinator out, a direct quote after the second verb out, never the UD subtree (a misattached dependent is a parse repair). Reach report through the two-lens gate. Held open, build nothing: a corrective or opening an afterthought seam (Quirk §13.29).",
-        "state": "owed",
-        "notes": [
-          "2026-12-06 w144 (a) ruled (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method)); carried into FW-WT-PAIR. Owed (readers-bofm): mixed and/or chains nest by cue (a weight): (1) correlative left edge; (2) repeated subordinator / preposition / to / where / own subject opens a major conjoin; (3) restatement 'or' nests with what it restates (measure detection first); (4) no cue: no pair join across the chain, review. Drop the frequency-and-tie heuristic. A member m107 splits counts whole at the higher pair: 1 Ne 4:28 does NOT join (the earlier must-not keeping 'supposed it was Laban, and that he had slain me' on one line is reversed). Cases Alma 32:19, Alma 12:1.",
-          "2026-12-15 reconciliation: still-open. w131 (a) shipped as SEAM_W131 (retired). The w144 (a) amendment (mixed and / or chains nest by cue) is built but off. Receipt: readers-bofm 014152d (W131 shipped); seam_sim.py:15643 'W144 = os.environ.get(\"SEAM_W144\", \"0\") == \"1\"' Remaining: Gate and ship SEAM_W144 (1 Ne 4:28 now does not join)."
-        ],
-        "owner": "readers-bofm"
-      },
       "W132_FALL_INTO_HANDS": {
         "found": "atu-nlp-wiki w132 (a), Stan 2026-12-05 'w132-a' after asking 'your rec is the reading that doesn't split falling / into, yes?' (both verified in the wiki transcript ae6672c8; row at ec82147); carried into FW-KEEP-SCOPE and FW-SIZE-OUTER",
         "verses": "Omni 1:2 'from falling / into the hands of' (w112 (e) reach run) must not break; the fall-into-the-hands family (Skousen 0 of 19 breaks: fall 6, falling 7, fallen 5, fell 1)",
@@ -743,7 +724,8 @@
         "verses": "2 Ne 12:5 (held at v5)",
         "status": "owed: Lane B (m147): FW-WT-PAIR (1)'s bareness walk treats 'come ye' as bare; a postposed subject is neither particle nor adverb (m108 V2), and a hortative 'let us' between 'and' and V2 is not 'nothing between'. Must-find 2 Ne 12:5 unchanged; must-not the 7 released.",
         "notes": [
-          "2026-12-15 reconciliation: still-open. 2 Ne 12:5 is still switch-gate-held, and v5 keeps 'come ye / and let us walk'. No postposed-subject or hortative test was found in the pair walk. Receipt: holds probe 2 Ne 12:5: switch-gate-held.txt; grep 'postposed subj|hortative|(12, 5)' in seam_sim.py: no pair-walk hit; git log --grep=PAIR_WALK_POSTPOSED_SUBJ: only 2b7ee2f (the release that held it) Remaining: Bareness walk: a postposed subject and a hortative 'let us' block bareness. Must-find 2 Ne 12:5 unchanged."
+          "2026-12-15 reconciliation: still-open. 2 Ne 12:5 is still switch-gate-held, and v5 keeps 'come ye / and let us walk'. No postposed-subject or hortative test was found in the pair walk. Receipt: holds probe 2 Ne 12:5: switch-gate-held.txt; grep 'postposed subj|hortative|(12, 5)' in seam_sim.py: no pair-walk hit; git log --grep=PAIR_WALK_POSTPOSED_SUBJ: only 2b7ee2f (the release that held it) Remaining: Bareness walk: a postposed subject and a hortative 'let us' block bareness. Must-find 2 Ne 12:5 unchanged.",
+          "2026-12-18 found by the owed-register probe: m204 wave 1 (readers-bofm c7cd5c7) released 2 Ne 12:5 with the join 'come ye and let us walk', which gates sec. 15 had rejected with both lenses on {FW-WT-PAIR}'s bareness test (m108 V2). The later lens packet did not show the earlier rejection. The must-find is now broken on the site: the verse goes back to its break with the fix, or sooner as a hold in the next bundle."
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
@@ -870,18 +852,6 @@
         "notes": [
           "the parse hangs 'wo be' as parataxis of 'say', so the speech-frame bar holds 'men; / wherefore'.",
           "2026-12-15 reconciliation: still-open. The parse still hangs 'wo be unto the children' on 'say' (children = parataxis of say). SEAM_SPEECHFRAME_TREE reads the frame's content from this same tree, so the bar can still fire. Moroni 7:37 is ud-fold-held, and v5 keeps 'men; / wherefore'. Receipt: probe v0-cache moroni 7:37: [43, 3, 'parataxis', 'NOUN', 'child', 'children'] -> head say; seam_sim.py:21412 note-only fixture for SPEECHFRAME_PARATAXIS_REACH Remaining: Lever-2 reattachment of 'wo be ...' (the speech-frame reach), or a speech-frame bar limit. Must-not Moroni 7:37 'men; / wherefore'."
-        ],
-        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
-      },
-      "OUTER_SPLIT_PURPOSE_INF": {
-        "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
-        "verses": [
-          "Alma 31:26"
-        ],
-        "status": "owed (Lane B)",
-        "notes": [
-          "the forced split of a 36-syllable line takes 'flesh, / to behold' (an infinitive of purpose) because 'O Lord / wilt' fails outer_open.",
-          "2026-12-15 reconciliation: still-open. Alma 31:26 is switch-gate-held. The class exists only as a note-only fixture. v5 has no \"flesh, / to behold\" cut. Receipt: seam_sim.py:21413 '(\"alma\", (31, 26), \"in the flesh, / to behold\", \"OUTER_SPLIT_PURPOSE_INF: ...\")' (reported, not asserted); holds probe Alma 31:26: switch-gate-held.txt Remaining: The forced outer split must not take a purpose-infinitive seam when 'O Lord / wilt' fails outer_open."
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
@@ -1021,15 +991,6 @@
         "status": "owed: lever-2 UD corrections to v0-cache / a61 parse repair - the parse cuts a sentence between a speech frame and its quotation (1 Ne 21:9: three sentences, no tree link from either quote to 'say'), or inside a quotation; each repair with a must-find, then re-run SHORT_QUOTE_FRAME_JOIN's reach. 1 Ne 21:9 is in w188 (a)'s class by its reading (whole quotes of one or two words) but the frame is second person ('thou mayest say'), so its join also needs atu-method's read of whether w188 (a)'s third-person wording reaches it.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The live parse still cuts 1 Ne 21:9 into 4 sentences: 'Go forth' and 'Show yourselves' are each their own root, with no link to 'say'. Alma 18:18 still ends a sentence inside the quotation (the watch item). Receipt: probe v0-cache 1nephi 21:9: sents=4; s1 [1, 0, 'root', 'VERB', 'go', 'Go']; s2 [1, 0, 'root', 'VERB', 'show', 'Show']; alma 18:18 sents=2 Remaining: Lever-2 repair (each quote linked to 'say'), with must-find 1 Ne 21:9. Then re-run SHORT_QUOTE_FRAME_JOIN's reach and atu-method's w188 (a) second-person reading."
-        ],
-        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
-      },
-      "SUBJECT_BAR_FREE_RELATIVE": {
-        "found": "2026-12-07 gates sec. 55 (SHORT_QUOTE_FRAME_JOIN, atomicity lens)",
-        "verses": "3 Ne 12:22 (must-find: 'and whosoever shall say, Thou fool, shall be in danger of hell fire.' one line; must-not: the verse's line 2 'And whosoever shall say to his brother, Raca, shall be in danger of the council;' unchanged)",
-        "status": "owed (Lane B): the subject bar (m105, FW-GUARD-STATUS; SEAM_SUBJECT_BAR_ALL) misses a whosoever free-relative subject cut from its predicate below the bound; probe why it does not fire here, census the class, reach report, then two-lens gate. 3 Ne 12:22 stays switch-gate-held until then.",
-        "notes": [
-          "2026-12-15 reconciliation: still-open. v5 3 Ne 12:22 still splits 'and whosoever shall say, / Thou fool, / shall be in danger of hell fire.'. The verse is switch-gate-held. No fix commit was found. Receipt: v5 3 Ne 12:22 last three lines = ['and whosoever shall say,', 'Thou fool,', 'shall be in danger of hell fire.']; holds probe: switch-gate-held.txt; git log --grep=SUBJECT_BAR_FREE_RELATIVE: only a380a70 (doc) and 4b11c06 (the release that held it) Remaining: Probe why the subject bar misses a whosoever free-relative subject, census the class, reach, then the two-lens gate."
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
@@ -1392,13 +1353,6 @@
         "found": "2026-12-16 readers-bofm SEAM_NAMED_IN_PP round 3 (builds/sc-sa-default/REPORT-3.md)",
         "verses": "silent band only: Hel 9:26, Omni 1:26, 2 Ne 1:6, Ether 13:3",
         "status": "Known limit, not published: the m107 split runs only in the oral band (M107_BANDS = {'oral'}), so in the silent band a describing relative's line still joins the next verb member. Neither published folder is affected. Revisit if the silent band is ever published or measured on its own.",
-        "notes": [],
-        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
-      },
-      "LINE_END_BAR_PARENTHETIC_AS_IT_WERE": {
-        "found": "2026-12-16 readers-bofm SEAM_AUX_BAR_TREE build (builds/aux-bar/), flagged out of scope",
-        "verses": "Alma 26:20 'almost as it were / fleeth'",
-        "status": "Owed, needs a probe: the line-end bar may misfire where a parenthetic 'as it were' sits inside the clause. FW-AS-IF says 'as it were' set inside another constituent (Alma 26:20, 29:16) is not reached by w173, so the bar must be checked on its own grounds. Probe what fires there before any fix.",
         "notes": [],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
@@ -3494,6 +3448,64 @@
           "2026-12-18: closed, no work owed. m156 (2026-12-11) decided that backward containment stays a guard, on w37 (3) and w46 (Stan), and w286 (a) bars a delegated ruling (w75) from amending them; {FW-GUARD-BC} says so. The weight form this class asked for is parked, and the engine already runs the guard. The 2026-12-15 reconciliation missed m156."
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
+      },
+      "PASSIVE_AGENT_CUT": {
+        "found": "2026-12-04 Stan via wiki",
+        "verses": "1 Ne 3:20 'delivered unto them / by the Spirit'; forced-split placement after PAIR_BAR: Alma 7:5 ('which I have had / for the brethren at Zarahemla'), Ether 14:21 ('was covered / with the bodies of the dead')",
+        "status": "Closed 2026-12-18 (owed-register probe, then read by atu-method): Alma 7:5 left every hold in readers-bofm c7cd5c7 at the line both m204 lenses cleared, and v5-pregold now reads 'which I have had for the brethren at Zarahemla' on one line. Ether 14:21 was already joined.",
+        "notes": [
+          "2026-12-15 reconciliation: still-open. 1 Ne 3:20 is joined (v5 'which have been delivered unto them by the Spirit and power of God,'; 1 Ne 3 is Stan's gold). Ether 14:21 is joined in v5. Alma 7:5 is still published '...which I have had / for the brethren at Zarahemla,'. Receipt: v5 Alma 7:5 lines 2-3; switch-gate-held.txt:482 'alma 7:5' (held at published lines; the shipped switches change it) Remaining: Alma 7:5: lift from the switch-gate hold through a gate. Forced-split placement is now SEAM_OUTER_ATU's (w103 (d)).",
+          "Status before closing: traced 2026-12-04: a forced split (v4 gives one 49-word line past OUTER); the natural seam, before the second relative, is [undecided] review, so forcing falls on the licensed S-h before the by-agent. Fix: the second relative to the a70 readers now (w84 part 3); PAIR_BAR for the pair. Forcing rules unchanged (l.148, m41)"
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "state": "closed"
+      },
+      "W131_PAIR_OR_NOR_COUNT": {
+        "found": "atu-nlp-wiki w131 (a), Stan 2026-12-05 'w131 - a' (verified in the wiki transcript ae6672c8; Decision-Log row at 7f913af) - the three FW-WT-PAIR gaps atu-method's W48_CLAUSE atomicity lens found; carried into FW-WT-PAIR",
+        "verses": "must split: Mosiah 19:29 'did not molest them / nor seek to destroy them' (m107), Alma 12:31 'whether to do evil / or to do good' (m107; an or-clause conjoin is S-a), Alma 22:17 (first member 8 words); must join within the bound: Mosiah 23:17 'to preach or to teach', Alma 32:19 'only believeth, or only hath cause to believe'; count calibration: Alma 31:26 'and cried, saying:' = 2 words",
+        "status": "Closed 2026-12-18 (owed-register probe, then read by atu-method): w131 (a) shipped in readers-bofm 014152d. The one part left, w144 (a)'s nesting by cue, is live: SEAM_W144 is on in edition-flags.json.",
+        "state": "closed",
+        "notes": [
+          "2026-12-06 w144 (a) ruled (atu-nlp-wiki cb837f4 (audited); Stan 2026-12-06 \"All are approved\" (wiki session ae6672c8, 14:07, verified by atu-method)); carried into FW-WT-PAIR. Owed (readers-bofm): mixed and/or chains nest by cue (a weight): (1) correlative left edge; (2) repeated subordinator / preposition / to / where / own subject opens a major conjoin; (3) restatement 'or' nests with what it restates (measure detection first); (4) no cue: no pair join across the chain, review. Drop the frequency-and-tie heuristic. A member m107 splits counts whole at the higher pair: 1 Ne 4:28 does NOT join (the earlier must-not keeping 'supposed it was Laban, and that he had slain me' on one line is reversed). Cases Alma 32:19, Alma 12:1.",
+          "2026-12-15 reconciliation: still-open. w131 (a) shipped as SEAM_W131 (retired). The w144 (a) amendment (mixed and / or chains nest by cue) is built but off. Receipt: readers-bofm 014152d (W131 shipped); seam_sim.py:15643 'W144 = os.environ.get(\"SEAM_W144\", \"0\") == \"1\"' Remaining: Gate and ship SEAM_W144 (1 Ne 4:28 now does not join).",
+          "Status before closing: owed (readers-bofm): (1) the pair rule takes or / nor as it takes and; (2) whether ... or is a pair, not a FW-BAR-CORREL correlative; (3) the 6-word count runs on each member's own words, whole, a shared subject in the first member, the coordinator out, a direct quote after the second verb out, never the UD subtree (a misattached dependent is a parse repair). Reach report through the two-lens gate. Held open, build nothing: a corrective or opening an afterthought seam (Quirk §13.29)."
+        ],
+        "owner": "readers-bofm"
+      },
+      "OUTER_SPLIT_PURPOSE_INF": {
+        "found": "2026-12-06 (gate section 28 must-not; readers-bofm ADDRESS_FIX2 notes)",
+        "verses": [
+          "Alma 31:26"
+        ],
+        "status": "Closed 2026-12-18 (owed-register probe, then read by atu-method): Alma 31:26 left its holds in readers-bofm da20a6a; the engine's line there is 'in the flesh, to behold such gross wickedness' (gates sec. 110, both lenses). The release guard restores the hold if the engine moves it.",
+        "notes": [
+          "the forced split of a 36-syllable line takes 'flesh, / to behold' (an infinitive of purpose) because 'O Lord / wilt' fails outer_open.",
+          "2026-12-15 reconciliation: still-open. Alma 31:26 is switch-gate-held. The class exists only as a note-only fixture. v5 has no \"flesh, / to behold\" cut. Receipt: seam_sim.py:21413 '(\"alma\", (31, 26), \"in the flesh, / to behold\", \"OUTER_SPLIT_PURPOSE_INF: ...\")' (reported, not asserted); holds probe Alma 31:26: switch-gate-held.txt Remaining: The forced outer split must not take a purpose-infinitive seam when 'O Lord / wilt' fails outer_open.",
+          "Status before closing: owed (Lane B)"
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "state": "closed"
+      },
+      "SUBJECT_BAR_FREE_RELATIVE": {
+        "found": "2026-12-07 gates sec. 55 (SHORT_QUOTE_FRAME_JOIN, atomicity lens)",
+        "verses": "3 Ne 12:22 (must-find: 'and whosoever shall say, Thou fool, shall be in danger of hell fire.' one line; must-not: the verse's line 2 'And whosoever shall say to his brother, Raca, shall be in danger of the council;' unchanged)",
+        "status": "Closed 2026-12-18 (owed-register probe, then read by atu-method): 3 Ne 12:22 left its hold in readers-bofm c7cd5c7. Its last line is now 'and whosoever shall say, Thou fool, shall be in danger of hell fire.' (the must-find), and the council line is unchanged (the must-not).",
+        "notes": [
+          "2026-12-15 reconciliation: still-open. v5 3 Ne 12:22 still splits 'and whosoever shall say, / Thou fool, / shall be in danger of hell fire.'. The verse is switch-gate-held. No fix commit was found. Receipt: v5 3 Ne 12:22 last three lines = ['and whosoever shall say,', 'Thou fool,', 'shall be in danger of hell fire.']; holds probe: switch-gate-held.txt; git log --grep=SUBJECT_BAR_FREE_RELATIVE: only a380a70 (doc) and 4b11c06 (the release that held it) Remaining: Probe why the subject bar misses a whosoever free-relative subject, census the class, reach, then the two-lens gate.",
+          "Status before closing: owed (Lane B): the subject bar (m105, FW-GUARD-STATUS; SEAM_SUBJECT_BAR_ALL) misses a whosoever free-relative subject cut from its predicate below the bound; probe why it does not fire here, census the class, reach report, then two-lens gate. 3 Ne 12:22 stays switch-gate-held until then."
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "state": "closed"
+      },
+      "LINE_END_BAR_PARENTHETIC_AS_IT_WERE": {
+        "found": "2026-12-16 readers-bofm SEAM_AUX_BAR_TREE build (builds/aux-bar/), flagged out of scope",
+        "verses": "Alma 26:20 'almost as it were / fleeth'",
+        "status": "Closed 2026-12-18 (owed-register probe, then read by atu-method): The aux-bar build joins 'almost as it were fleeth' at Alma 26:20; both lenses accepted it, and v5-pregold carries it with no hold, pin or override.",
+        "notes": [
+          "Status before closing: Owed, needs a probe: the line-end bar may misfire where a parenthetic 'as it were' sits inside the clause. FW-AS-IF says 'as it were' set inside another constituent (Alma 26:20, 29:16) is not reached by w173, so the bar must be checked on its own grounds. Probe what fires there before any fix."
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "state": "closed"
       }
     }
   },

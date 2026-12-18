@@ -222,11 +222,17 @@ def check_owed_register() -> list:
     m.main.__globals__["print"] = lambda *a, **k: None   # quiet: loop_health prints its own rows
     m.main()
     rows = m.build(_d.date.today().isoformat())
-    out = [("WARN", f"owed, probe NOT done: {r['id']} ({r['owner']}) - {r['probe']['evidence']}")
-           for r in rows if "probe" in r and not r["probe"]["done"]]
+    s, late = m.split(rows), _d.date.today().isoformat() > m.OWNER_GRACE_UNTIL
+    out = [("WARN", f"owed register probes: {len(s['not_done'])} not done, {len(s['by_hand'])} closed by hand (2-evidence/owed-register.md)")]
+    if s["done"]:
+        out.append(("WARN", f"probe reads done but the class is still open - read it, then close it: {', '.join(s['done'])}"))
+    if s["no_spec"]:
+        out.append(("FAIL" if late else "WARN", f"owed classes with no probe spec in 5-machinery/owed-probes.json: {', '.join(s['no_spec'])}"))
+    broken = [r["id"] for r in rows if "probe" in r and ("INPUT INCOMPLETE" in r["probe"]["evidence"] or r["probe"]["evidence"].startswith("probe failed"))]
+    if broken:
+        out.append(("WARN", f"probes that cannot read their input: {', '.join(broken)}"))
     bare = [r["id"] for r in rows if r["owner"] == "unassigned" and not r["parked"]]
     if bare:
-        late = _d.date.today().isoformat() > m.OWNER_GRACE_UNTIL
         out.append(("FAIL" if late else "WARN", f"{len(bare)} of {len(rows)} owed rows name no owner and no dated park reason"
                     f"{'' if late else ' (FAIL from ' + m.OWNER_GRACE_UNTIL + ')'}: {', '.join(bare[:8])}"))
     return out or [("ok", "every probed owed row is done and every row has an owner")]

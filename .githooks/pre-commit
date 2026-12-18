@@ -11,14 +11,18 @@ if git diff --cached --name-only | grep -qx "method-pending-decisions.md"; then
 fi
 
 # 2. health_ci must pass (it used to be run by hand before each commit).
+# Both its exit code and its PASS line must say so: it can print PASS and then fail (CodAM, 2026-12-18).
 out=$(timeout 300 py -3 5-machinery/scripts/health_ci.py < /dev/null 2>&1)
-if ! printf '%s\n' "$out" | grep "Health run" | grep -q "PASS"; then
+code=$?
+if [ "$code" -ne 0 ] || ! printf '%s\n' "$out" | grep "Health run" | grep -q "PASS"; then
   printf '%s\n' "$out" | tail -25
-  echo "pre-commit: health_ci did not PASS"; exit 1
+  echo "pre-commit: health_ci did not PASS (exit $code)"; exit 1
 fi
 
 # 3. The workboard (wf-workboard): regenerated and staged when its builder exists.
 if [ -f 5-machinery/scripts/workboard.py ]; then
-  py -3 -I 5-machinery/scripts/workboard.py < /dev/null > /dev/null 2>&1 && git add WORKBOARD.md 2>/dev/null
+  wb=$(py -3 -I 5-machinery/scripts/workboard.py < /dev/null 2>&1) && git add WORKBOARD.md || {
+    printf '%s\n' "$wb" | tail -15
+    echo "pre-commit: the workboard step failed"; exit 1; }
 fi
 exit 0
