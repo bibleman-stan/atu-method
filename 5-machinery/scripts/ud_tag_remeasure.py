@@ -16,6 +16,7 @@ Usage: py -3 -I 5-machinery/scripts/ud_tag_remeasure.py sample | score
 import json
 import math
 import random
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -137,6 +138,134 @@ def calibrate():
     assert random.Random(SEED).sample(range(100), 3) == random.Random(SEED).sample(range(100), 3)
 
 
+# ---- participle slice and recall probe (atu-nlp-wiki 2026-12-18, oversight item 4 follow-up) ----
+CACHE = BOFM / "data" / "parses" / "v0-cache"
+FEATS = BOFM / "data" / "parses" / "v0-feats"
+POUT = OUT / "participles"
+
+
+def cache_sentences():
+    """(book, verse, sentence index, tokens, feats) from the live parse and the feats side cache, aligned by
+    verse, sentence and token id. tokens: [id, head, deprel, upos, lemma, form, start, end];
+    feats: [id, xpos, feats, upos, disagree]."""
+    for f in sorted(CACHE.glob("*.json")):
+        cache = json.loads(f.read_text(encoding="utf-8"))
+        fpath = FEATS / f.name
+        feats = json.loads(fpath.read_text(encoding="utf-8")) if fpath.exists() else {}
+        for verse, sents in cache.items():
+            fs = feats.get(verse, [])
+            for si, toks in enumerate(sents):
+                ft = {r[0]: r for r in (fs[si] if si < len(fs) else [])}
+                yield f.stem, verse, si, toks, ft
+
+
+def is_participle(ft_row) -> bool:
+    return bool(ft_row) and not ft_row[4] and ft_row[2] is not None and re.search(r"VerbForm=(Part|Ger)", ft_row[2]) is not None
+
+
+def render(toks, dep_id=None, head_id=None, numbered=False):
+    out = []
+    for t in toks:
+        w = t[5]
+        if numbered:
+            w = f"{w}_{t[0]}"
+        if t[0] == dep_id:
+            w = f"[{w}]"
+        elif t[0] == head_id:
+            w = f"<{w}>"
+        out.append(w)
+    return " ".join(out)
+
+
+def participle_sample():
+    pools = {"acl": [], "advcl": []}
+    allsent = []
+    for book, verse, si, toks, ft in cache_sentences():
+        allsent.append((book, verse, si, toks, ft))
+        for t in toks:
+            if t[2] in pools and is_participle(ft.get(t[0])):
+                pools[t[2]].append((book, verse, si, toks, t[0]))
+    rng = random.Random(SEED + 1)
+    POUT.mkdir(parents=True, exist_ok=True)
+    obj_pool = [(b, v, s, toks, t[0]) for b, v, s, toks, ft in allsent for t in toks if t[2] == "obj"]
+    for tag, pool in pools.items():
+        items = rng.sample(pool, min(N, len(pool)))
+        decoy_at = rng.randrange(len(items) + 1)
+        seq = items[:decoy_at] + [None] + items[decoy_at:]
+        lines, key = [], {}
+        for n, entry in enumerate(seq, 1):
+            planted = entry is None
+            book, verse, si, toks, tid = rng.choice(obj_pool) if planted else entry
+            by = {t[0]: t for t in toks}
+            dep = by[tid]
+            hid = dep[1]
+            lines.append(f"### {n}\n{render(toks, tid, hid)}\n\nDependent [{dep[5]}] attaches to head <{by[hid][5] if hid else 'ROOT'}> as **{tag}**.\n")
+            key[str(n)] = {"book": book, "verse": verse, "sent": si, "token": tid, "deprel": dep[2], "head": hid, "planted": planted}
+        (POUT / f"part-{tag}-packet.md").write_text(
+            f"# UD label check: {tag} on participle heads ({len(seq)} items; live parse)\n\n"
+            "Each dependent is a participle (-ing or past participle form). Is it correctly attached to the head in <angle brackets> with the relation shown, "
+            "under UD English (EWT, UD v2)? acl = the participle clause modifies a noun; advcl = it modifies a verb or clause; it might also be amod, xcomp, conj, "
+            'a main verb, etc. Answer in JSON: {"<n>": {"ok": true|false, "label": "<correct relation>", "head": "<correct head word>", "note": "<short reason>"}}. '
+            "The text is the Book of Mormon (early-modern English).\n\n" + "\n".join(lines), encoding="utf-8")
+        (POUT / f"part-{tag}-key.json").write_text(json.dumps(key, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"participle {tag}: pool {len(pool)}, sampled {len(items)}, planted at {decoy_at + 1}")
+    # recall probe: sentences sampled by text, readers mark every participle clause
+    cand = [s for s in allsent if len(s[3]) >= 8]
+    picked = rng.sample(cand, N)
+    lines, key = [], {}
+    for n, (book, verse, si, toks, ft) in enumerate(picked, 1):
+        lines.append(f"### {n}\n{render(toks, numbered=True)}\n")
+        key[str(n)] = {"book": book, "verse": verse, "sent": si,
+                       "parse": {str(t[0]): [t[2], t[1]] for t in toks},
+                       "participles": [t[0] for t in toks if is_participle(ft.get(t[0]))]}
+    (POUT / "recall-packet.md").write_text(
+        f"# Participle clauses: mark every one ({N} sentences)\n\n"
+        "Each word carries its number (word_7). In each sentence, find EVERY participle clause: a participle (-ing form, or a past participle) "
+        "that heads a clause of its own (not part of a verb phrase with an auxiliary such as 'was going' or 'had seen', and not a plain adjective). "
+        "For each, give the participle's number, whether the clause describes a noun (acl) or the verb/clause (advcl), and the number of the word it attaches to. "
+        'Answer in JSON: {"<sentence n>": [{"tok": <number>, "kind": "acl"|"advcl", "head": <number>}, ...]} - an empty list where there is none. '
+        "The text is the Book of Mormon (early-modern English).\n\n" + "\n".join(lines), encoding="utf-8")
+    (POUT / "recall-key.json").write_text(json.dumps(key, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"recall: {N} sentences from {len(cand)}")
+
+
+def participle_score():
+    rows = []
+    for tag in ("acl", "advcl"):
+        key = json.loads((POUT / f"part-{tag}-key.json").read_text(encoding="utf-8"))
+        rd = {r: json.loads((POUT / f"part-{tag}-reader-{r}.json").read_text(encoding="utf-8")) for r in "AB"
+              if (POUT / f"part-{tag}-reader-{r}.json").exists()}
+        if len(rd) < 2:
+            rows.append(f"participle {tag}: waiting ({sorted(rd)})"); continue
+        real = [n for n, k in key.items() if not k["planted"]]
+        planted = [n for n, k in key.items() if k["planted"]]
+        both = sum(1 for n in real if rd["A"][n]["ok"] and rd["B"][n]["ok"])
+        neither = sum(1 for n in real if not rd["A"][n]["ok"] and not rd["B"][n]["ok"])
+        caught = all(not rd[r][n]["ok"] for r in "AB" for n in planted)
+        lo, hi = wilson(both, both + neither)
+        rows.append(f"participle {tag}: agreed correct {both}/{both + neither} = {both / max(1, both + neither):.0%} (Wilson {lo:.0%}-{hi:.0%}); "
+                    f"disagree {len(real) - both - neither}; planted caught: {'yes' if caught else 'NO'}")
+    key = json.loads((POUT / "recall-key.json").read_text(encoding="utf-8"))
+    rd = {r: json.loads((POUT / f"recall-reader-{r}.json").read_text(encoding="utf-8")) for r in "AB"
+          if (POUT / f"recall-reader-{r}.json").exists()}
+    if len(rd) < 2:
+        rows.append(f"recall: waiting ({sorted(rd)})")
+    else:
+        agreed = []
+        for n, k in key.items():
+            a = {(int(c["tok"]), c["kind"]): c for c in rd["A"].get(n, [])}
+            b = {(int(c["tok"]), c["kind"]): c for c in rd["B"].get(n, [])}
+            for tk in a.keys() & b.keys():
+                agreed.append((n, tk, a[tk]["head"], b[tk]["head"], k["parse"].get(str(tk[0]))))
+        lab = sum(1 for n, (tok, kind), ha, hb, p in agreed if p and p[0] == kind)
+        full = sum(1 for n, (tok, kind), ha, hb, p in agreed if p and p[0] == kind and int(ha) == int(hb) == int(p[1]))
+        lo, hi = wilson(lab, len(agreed))
+        flo, fhi = wilson(full, len(agreed))
+        rows.append(f"recall: {len(agreed)} participle clauses marked by both readers; the parse gives the same label to {lab} = "
+                    f"{lab / max(1, len(agreed)):.0%} (Wilson {lo:.0%}-{hi:.0%}), label and head {full} = {full / max(1, len(agreed)):.0%} (Wilson {flo:.0%}-{fhi:.0%})")
+    print("\n".join(rows))
+
+
 if __name__ == "__main__":
     calibrate()
-    {"sample": sample, "score": score}[sys.argv[1]]()
+    {"sample": sample, "score": score, "participle": participle_sample, "participle-score": participle_score}[sys.argv[1]]()

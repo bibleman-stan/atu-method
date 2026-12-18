@@ -213,6 +213,23 @@ def check_reviews_due() -> list:
     return [("ok", f"no review overdue" + (f"; next {nxt[0]['id']} on {nxt[0]['due']}" if nxt else ""))]
 
 
+def check_owed_register() -> list:
+    """The owed register (atu-nlp-wiki dropped-work audit fix 2, 2026-12-18): probe-backed rows that are not done,
+    and how many owed rows name no owner. Regenerates 2-evidence/owed-register.{md,json}."""
+    import importlib.util, datetime as _d
+    spec = importlib.util.spec_from_file_location("owed_register", REPO / "5-machinery" / "scripts" / "owed_register.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    m.main.__globals__["print"] = lambda *a, **k: None   # quiet: loop_health prints its own rows
+    m.main()
+    rows = m.build(_d.date.today().isoformat())
+    out = [("WARN", f"owed, probe NOT done: {r['id']} ({r['owner']}) - {r['probe']['evidence']}")
+           for r in rows if "probe" in r and not r["probe"]["done"]]
+    bare = [r["id"] for r in rows if r["owner"] == "unassigned"]
+    if bare:
+        out.append(("WARN", f"{len(bare)} of {len(rows)} owed rows name no owner (2-evidence/owed-register.md)"))
+    return out or [("ok", "every probed owed row is done and every row has an owner")]
+
+
 _HOOK_PATH_RE = re.compile(
     r"(?<![\w./-])((?:data|5-machinery|validators|scripts|books|1-method)/[\w./()|\\-]*)")
 
@@ -1010,6 +1027,7 @@ def main() -> int:
         # rule left out of the batches is "an unacceptable failure in your core duty").
         ("BoFM cleared vs shipped", check_cleared_vs_shipped),
         ("dated reviews (a date in prose is not a trigger)", check_reviews_due),
+        ("owed register (probe-backed; the wiki reads owed-register.json)", check_owed_register),
         ("rulings ruled vs carried out", check_rulings_execution),
         ("wiki + reader rulings carried into canon (Stan: in sync)", check_sibling_carry),
         ("environment (can the checks below run at all?)", check_environment),

@@ -1,0 +1,1441 @@
+{
+  "generated": "2026-12-18",
+  "rows": [
+    {
+      "id": "PAIR_UNDER_SHARED_MODIFIER",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "PASSIVE_AGENT_CUT",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "COMPLEMENTIZER_ON_QUOTE_LINE",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "TWO_RELATIVES_ON_ONE_NOUN",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "PART_CONJ_AND_ANACOLUTHON",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "LINE_END_CONJUNCT",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "CLAUSE_SEAM_TYPED_AS_MEMBER",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "HELD_BY_MISFIRE",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "BC_GUARD_RULED_WEIGHT",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "LEVER2_C2_NOT_APPLIED",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "W89_MET_BEFORE_NOT_BUILT",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "W88_NOT_BUILT",
+      "owner": "readers-bofm",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "W91_NOT_BUILT",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "W90_NOT_BUILT",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "W93_REVIEW_LISTER_NOT_BUILT",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "UNLICENSED_INPUT_BREAK",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 2
+    },
+    {
+      "id": "CORRELATIVE_FAMILY_MISPARSE",
+      "owner": "readers-bofm",
+      "filed": "2026-12-04",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 59,
+      "age_days": 14,
+      "idle_days": 0
+    },
+    {
+      "id": "OUTER_BOUND_WORD_PROXY",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "UD_MATURATION_PROGRAM",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "PREEXISTING_FROM_D3_AUDIT",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "WHEN_CLAUSE_READ_AS_RELATIVE",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "ETHER_8_8_NO_SEAM",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "FRAME_LEAD_MISSES_FOR",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "LONE_ADDRESS_LINE",
+      "owner": "unassigned",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "SHIFTED_OBJECT_READ_AS_APPOS",
+      "owner": "readers-bofm",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "FOLD_EXPOSED_ENGINE_MISREADS",
+      "owner": "readers-bofm",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "FROM_COMPLEMENT_FORCE_UNGROUNDED",
+      "owner": "readers-bofm",
+      "filed": "2026-12-04",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 14,
+      "idle_days": 3
+    },
+    {
+      "id": "W114_GRADED_KEEP_COST",
+      "owner": "readers-bofm",
+      "filed": "2026-12-05",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 13,
+      "idle_days": 3
+    },
+    {
+      "id": "W115_PERFORMATIVE_JOIN_DEFAULT",
+      "owner": "readers-bofm",
+      "filed": "2026-12-05",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 13,
+      "idle_days": 3
+    },
+    {
+      "id": "W130_TRAILING_ADJUNCT_JOIN",
+      "owner": "readers-bofm",
+      "filed": "2026-12-02",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 16,
+      "idle_days": 2
+    },
+    {
+      "id": "PARSE_FOLD_1NE_ENGINE_MISREADS",
+      "owner": "readers-bofm",
+      "filed": "2026-12-05",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 13,
+      "idle_days": 3
+    },
+    {
+      "id": "W131_PAIR_OR_NOR_COUNT",
+      "owner": "readers-bofm",
+      "filed": "2026-12-05",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 13,
+      "idle_days": 3
+    },
+    {
+      "id": "W132_FALL_INTO_HANDS",
+      "owner": "readers-bofm",
+      "filed": "2026-12-05",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 13,
+      "idle_days": 3
+    },
+    {
+      "id": "W108_EXTRAPOSED_SUBJECT",
+      "owner": "readers-bofm",
+      "filed": "2026-12-05",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 13,
+      "idle_days": 3
+    },
+    {
+      "id": "PARSE_ASIDE_CONJ_AND_GLOSSED_NAME",
+      "owner": "unassigned",
+      "filed": "2026-12-05",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 13,
+      "idle_days": 3
+    },
+    {
+      "id": "INPUT_BREAK_BARS_UNCALIBRATED",
+      "owner": "readers-bofm",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "PARSE_HEL_3_31_OBL",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "W143_APPOSITIVE_JOIN_REACH",
+      "owner": "readers-bofm",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "STAN_FLAGS_20261206_1NE_8_10",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "ENGINE_BAR_ON_RULED_BREAK",
+      "owner": "readers-bofm",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "W87B_SHORT_DESCRIBING_REL",
+      "owner": "readers-bofm",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "PARSE_20261206_LEVER2_GAPS",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 1
+    },
+    {
+      "id": "LONE_REFORMULATION_MARKER",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "W156_BREAK_BELOW_BOUND",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "PAIR_WALK_POSTPOSED_SUBJ",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "W135_NOT_PURPOSE",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "DEFAULT_SERIES_MEMBER_JOIN",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "HOLD_LIFT_QUEUE",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "ENGINE_BAR_MISFIRES",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "ASIDE_STRANDED_OPTIONAL_INF",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "ASIDE_RESUMED_OBJ",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "OPEN_SEAM_ASIDE_CLOSE",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "BAR_GOVERNS_SCOPE",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "BAR_COMP_XCOMP_OBJ",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "SPEECHFRAME_PARATAXIS_REACH",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "OUTER_SPLIT_PURPOSE_INF",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "D4_REPEATED_OPENER_MISFIRE",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "A21_STACK_RELEASE",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "FJ_WRONG_MAIN_CLAUSE",
+      "owner": "unassigned",
+      "filed": "2026-12-05",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 13,
+      "idle_days": 3
+    },
+    {
+      "id": "FJ_NONFRAME_RELAYOUT",
+      "owner": "unassigned",
+      "filed": "2026-12-05",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 13,
+      "idle_days": 3
+    },
+    {
+      "id": "NOUN_APPOS_REVIEW_SUBCLASSES",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "W179_VERB_CLASSES",
+      "owner": "readers-bofm",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "W182_D4_SISTER",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "W184_DO_AS_JOIN",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "SUBJECT_BAR_ASIDE_MISS",
+      "owner": "unassigned",
+      "filed": "2026-12-06",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 12,
+      "idle_days": 3
+    },
+    {
+      "id": "SA_FAR_EDGE_SPAN",
+      "owner": "readers-bofm",
+      "filed": "2026-12-07",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 11,
+      "idle_days": 3
+    },
+    {
+      "id": "FRONTED_OBL_NO_SD",
+      "owner": "readers-bofm",
+      "filed": "2026-12-07",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 11,
+      "idle_days": 3
+    },
+    {
+      "id": "A70_SUPPLEMENTIVE_NOT_TAKEN",
+      "owner": "readers-bofm",
+      "filed": "2026-12-07",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 11,
+      "idle_days": 3
+    },
+    {
+      "id": "PARSE_QUOTE_SENTENCE_SPLIT",
+      "owner": "unassigned",
+      "filed": "2026-12-07",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 11,
+      "idle_days": 3
+    },
+    {
+      "id": "SUBJECT_BAR_FREE_RELATIVE",
+      "owner": "unassigned",
+      "filed": "2026-12-07",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 11,
+      "idle_days": 3
+    },
+    {
+      "id": "PIN_SWEEP_20261207",
+      "owner": "unassigned",
+      "filed": "2026-12-07",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 11,
+      "idle_days": 3
+    },
+    {
+      "id": "SB_PRED_PAIR_IN_RELATIVE",
+      "owner": "unassigned",
+      "filed": "2026-12-09",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 9,
+      "idle_days": 3
+    },
+    {
+      "id": "PAIR_JOIN_AT_CLAUSE_SEAM",
+      "owner": "unassigned",
+      "filed": "2026-12-10",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 8,
+      "idle_days": 3
+    },
+    {
+      "id": "W226_COMMA_WEAK_WEIGHT",
+      "owner": "unassigned",
+      "filed": "2026-12-15",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 3,
+      "idle_days": 3
+    },
+    {
+      "id": "W225_ADVERBIAL_IN_SUBJECT",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "OBJECT_SEAM_TYPED_SA",
+      "owner": "atu-nlp-wiki",
+      "filed": "2026-12-10",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 8,
+      "idle_days": 3
+    },
+    {
+      "id": "PARSE_ON_PUNCTUATED_TEXT",
+      "owner": "unassigned",
+      "filed": "2026-12-10",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 8,
+      "idle_days": 3
+    },
+    {
+      "id": "W255_WITNESSES_NOT_BUILT",
+      "owner": "unassigned",
+      "filed": "2026-12-10",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 8,
+      "idle_days": 3
+    },
+    {
+      "id": "PARSE_WORDS_BEHIND_TEXT",
+      "owner": "unassigned",
+      "filed": "2026-12-10",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "probe": {
+        "done": false,
+        "evidence": "a build check naming PARSE_WORDS_BEHIND_TEXT in: none"
+      },
+      "age_days": 8,
+      "idle_days": 3
+    },
+    {
+      "id": "PARSE_REPAIRS_OVERWRITE_AUDIT",
+      "owner": "unassigned",
+      "filed": "2026-12-10",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "probe": {
+        "done": false,
+        "evidence": "audit_guard_check called from: nowhere outside itself"
+      },
+      "age_days": 8,
+      "idle_days": 3
+    },
+    {
+      "id": "PARSE_SWEEP_INTEGRITY_REST",
+      "owner": "unassigned",
+      "filed": "2026-12-10",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 8,
+      "idle_days": 3
+    },
+    {
+      "id": "PARSE_VERSE_END_SPLITS",
+      "owner": "unassigned",
+      "filed": "2026-12-10",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 8,
+      "idle_days": 3
+    },
+    {
+      "id": "W256_OPEN_RELATIVE_LEAN_NOT_BUILT",
+      "owner": "unassigned",
+      "filed": "2026-12-10",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 8,
+      "idle_days": 3
+    },
+    {
+      "id": "PARSE_CACHE_PROVENANCE",
+      "owner": "readers-bofm",
+      "filed": "2026-12-05",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "probe": {
+        "done": false,
+        "evidence": "ledger.jsonl records tagged lda-wave3: 0 (21 of 24 verses to restore)"
+      },
+      "age_days": 13,
+      "idle_days": 3
+    },
+    {
+      "id": "NOT_ONE_BUILD_FROM_CURRENT_RULES",
+      "owner": "unassigned",
+      "filed": "2026-12-10",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 8,
+      "idle_days": 3
+    },
+    {
+      "id": "ENGINE_NEEDS_1203_BREAKS",
+      "owner": "unassigned",
+      "filed": "2026-12-11",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 7,
+      "idle_days": 3
+    },
+    {
+      "id": "W264_OPENING_END_NOT_REPRODUCED",
+      "owner": "unassigned",
+      "filed": "2026-12-11",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 7,
+      "idle_days": 3
+    },
+    {
+      "id": "W110_KIN_NOT_EXTENDED",
+      "owner": "unassigned",
+      "filed": "2026-12-11",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 7,
+      "idle_days": 3
+    },
+    {
+      "id": "SA_NEAR_EDGE_FLOOR_PROXY",
+      "owner": "unassigned",
+      "filed": "2026-12-11",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 7,
+      "idle_days": 3
+    },
+    {
+      "id": "W282_ASIDE_CONTENT_JOIN_GAP",
+      "owner": "unassigned",
+      "filed": "2026-12-11",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 7,
+      "idle_days": 3
+    },
+    {
+      "id": "W212B_ALMA_62_28_HOLD",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "W212B_GUARD_B_ENOS_1_18",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "SEAM_LEST_FEAR_LIST_MISSES",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "SEAM_LEST_FEAR_CALIBRATION_VACUOUS",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "UNDO_PURPOSE_JOIN_OVER_17_NOT_REACHED",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "ENGINE_REVIEW_HOLDS_NEW_IN_UNDO",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "FORMULA_FRAMES_COUNTED_IN_CEILING",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "FOLD354_FOUR_TOKENS_REPAIRED_SINCE",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "JD_PURPOSE_FIRES_ON_SISTER_CLAUSE_LINE",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "LEMMA_FOLD_MASKED_ENGINE_MOVES",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "RAW_ENGINE_BREAKS_TWO_RULED_CASES",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "W265_LIST_DEFAULT_REACH_ONLY",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 1
+    },
+    {
+      "id": "OUTER_OPEN_FRAME_THAT_TOP",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "A32_V1_MODAL_COMPLEMENT_RELABEL",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "A32_CONJ_SERIES_FLAG_ONLY",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "MOSIAH_5_12_ENGINE_REVIEW_HOLD",
+      "owner": "unassigned",
+      "filed": "2026-12-12",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 6,
+      "idle_days": 3
+    },
+    {
+      "id": "FREE_RELATIVE_TOPIC_RESUMED_JOINED",
+      "owner": "Stan",
+      "filed": "2026-12-14",
+      "moved": "2026-12-15",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 4,
+      "idle_days": 3
+    },
+    {
+      "id": "CALIBRATION_ON_FROZEN_GOLD",
+      "owner": "readers-bofm",
+      "filed": "2026-12-16",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 1
+    },
+    {
+      "id": "HE_WHO_IDENTIFYING",
+      "owner": "atu-nlp-wiki",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "SILENT_BAND_RELATIVE_RIGHT_EDGE",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "LINE_END_BAR_PARENTHETIC_AS_IT_WERE",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "FRAGMENT_SENTENCE_NO_MAIN_CLAUSE",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "GOLD_CARRYOVER_1830_ALIGNMENT",
+      "owner": "Stan",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "W348_COORDINATOR_SUBJECT_HOLD",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "OUTER_RULED_BREAKS_SHUT",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "NOUN_APPOS_DOUBT_WEIGHED",
+      "owner": "readers-bofm",
+      "filed": "2026-12-16",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 1
+    },
+    {
+      "id": "STACK_LEADER_INPUT_UNBARRED",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "W130_SPAN_NOT_LINE",
+      "owner": "readers-bofm",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "ENGINE_REL_CUT_DEFINING_HEAD",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "W306_BELOW_BOUND_NOT_FORCED",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "FRONTED_OBJ_CUT_FROM_VERB",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "W53_EVEN_AFTERTHOUGHT_NOT_TAKEN",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-16",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 2
+    },
+    {
+      "id": "FRONTED_FRAME_JOIN_AT_15_NOT_TAKEN",
+      "owner": "unassigned",
+      "filed": "2026-12-16",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 2,
+      "idle_days": 1
+    },
+    {
+      "id": "PURPOSE_R5_CUTOFF_NOT_WEIGHT",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "PAIR_JOIN_WHOLE_LINE_ONLY",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "FJ_LIFT_INSIDE_FRAME_RULES",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "PAIR_PREDICATE_POS",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "REL_PAIR_SENT_THROUGH_M107",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "UDTOOLS_GATE_VACUOUS_IN_WORKTREE",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "CALIBRATION_V5_STALE_IN_DRY_RUN",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "W115C_NEEDS_INPUT_BREAK",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "GENERATOR_INPUT_BREAK_BARRED",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "DS_MESSENGER_FORMULA",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "THAN_COMPLEMENT_CUT_BELOW_BOUND",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "FRAME_LEAD_SETS_DIVERGE",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "READER_VERDICT_NOT_READ_BY_ENGINE",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "M204_RELEASE_LENS_REJECTS",
+      "owner": "unassigned",
+      "filed": "2026-12-17",
+      "moved": "2026-12-17",
+      "parked": "",
+      "reach_verses": 316,
+      "age_days": 1,
+      "idle_days": 1
+    },
+    {
+      "id": "FRAME_KIND_NOUN_CONTENT_FRONTED",
+      "owner": "unassigned",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 2,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W121_SITE_IDS_ID_REUSE",
+      "owner": "unassigned",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 0,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "NOUN_CONTENT_THAT_UNDECIDED_BAR",
+      "owner": "readers-bofm",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 1,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W300_RELATIVE_THAT_NOT_APPLIED",
+      "owner": "readers-bofm",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 38,
+      "probe": {
+        "done": false,
+        "evidence": "relative 'that' as PRON obl on time/place/reason/manner nouns in v0-cache-conllu: 38"
+      },
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "ACL_CLAUSE_MISLABEL",
+      "owner": "unassigned",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 130,
+      "age_days": 0,
+      "idle_days": 0
+    }
+  ]
+}

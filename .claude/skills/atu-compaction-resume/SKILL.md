@@ -26,6 +26,8 @@ Do this even when the summary looks complete — the failure mode is a summary t
 - **Parked work** → `memories/operational/_deferred_queue.md`.
 - **Never recall a pre-compaction comparative number** (an F1, a pass rate, a diff count) without re-running the gate that produced it. If re-running is impractical, say the number is unverified rather than repeating it.
 
+**Read the owed register before resuming** (atu-nlp-wiki dropped-work audit fix 2, 2026-12-18): run `py -3 -I 5-machinery/scripts/owed_register.py` and read `2-evidence/owed-register.md`. Its probed rows that are NOT done, and its rows with no owner, are work the summary will not mention. Recent work is what a resume restores; old owed work is what it drops.
+
 ## 3. Do not re-litigate settled decisions
 
 `memories/operational/_north_star.md` and the "Closed routes / banked-gold / settled tactical" section of `CLAUDE.md` are the settled layer. Post-compaction Claude has historically re-opened exactly these — run-vs-close, SUD-fork, data placement, genre holds. Treat everything there as closed unless Stan reopens it.

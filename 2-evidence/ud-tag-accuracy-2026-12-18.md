@@ -28,3 +28,20 @@
 - **(1) Shared blind spots.** Both readers are the same model family, so a blind spot they share does not show as disagreement. The planted items, a plain object shown under another label, test attention, not hard judgment.
 - **(2) The *came to pass* convention.** About a third of the ccomp items, and every *came to pass* xcomp item, follow one reading of *it came to pass that ...*: the clause is ccomp of *pass*, and *pass* is xcomp of *came*. Both readers accepted it. If the UD English guidelines prefer the extraposed-subject reading (the clause as csubj of *came*), those items move together. That needs checking against the guidelines before the ccomp and xcomp figures are cited.
 - **(3) Labels and heads only.** These figures cover labels and heads at sampled tokens. Recall is not measured: a clause the parse never labels acl or advcl is not in any pool.
+
+## Participle slice and recall probe (same day, atu-nlp-wiki follow-up)
+
+Asked because SEAM_W320/W324, FW_ACT_NAMED, PURPOSE_TO_* and SUBJ_TITLE read acl vs advcl on participles. The slice draws only tokens whose head is a participle by the feats side cache (VerbForm=Part/Ger, tagger agreeing). Same readers and planted item. `ud_tag_remeasure.py participle` / `participle-score`.
+
+| Measure | Result | 95% Wilson |
+|---|---|---|
+| acl on a participle head (pool 439) | 49/59 = **83%** | 72–91% |
+| advcl on a participle head (pool 2,511) | 56/59 = **95%** | 86–98% |
+| recall: participle clauses both readers marked in 60 sentences sampled by text | 9/12 given the same label | 47–91% |
+
+- **acl's errors:** four relatives filed as plain acl rather than acl:relcl (*the day cometh that ...*, *the thing wherewith ...*), three wrong heads, and three that should be xcomp or advcl. It is the same weakness as the main acl figure, and ACL_CLAUSE_MISLABEL covers it.
+- **The recall figure understates the parse.** All three "misses" are artifacts of the probe's instruction, which asked readers to mark every participle clause as acl or advcl:
+  - two are coordinated participles (*astonished and struck*, *raised ... raised*), which UD correctly labels conj;
+  - one is *being a very wicked man*, where the parse correctly makes *man* the head and *being* its copula.
+
+  So no participle clause was found missed. But 12 clauses are too few to bound recall tightly. A recall probe sized for a real floor needs about 200 sentences, and its instruction should allow conj and copula heads.
