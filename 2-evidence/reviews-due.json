@@ -4,7 +4,7 @@
     {
       "id": "m208-review",
       "due": "2026-12-25",
-      "what": "m208 (a): publish wall time before and after parallel books, and the owed backlog from loop_health; decide again whether the second machine is needed",
+      "what": "m208 (a): publish wall time before and after parallel books, and the owed backlog from loop_health; decide again whether the second machine is needed; and (m209) turnaround from Stan's flag to the fix being live, before and after",
       "source": "method-decision-log.md m208; 4-process/bofm-release-train.md Review",
       "held": null,
       "baseline": "before parallel books: the 2026-12-18 regeneration real publish ran about 01:12 to 03:16, about 2 h 4 min, single core (readers-bofm report); its dry run took about 2 h (Open-Work PUBLISH_RUNTIME, f1abbe6)"

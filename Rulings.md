@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 516, amended 82, reversed 18, superseded 14, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 645.
+Counts: in force 517, amended 82, reversed 18, superseded 14, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 646.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -656,3 +656,4 @@ Counts: in force 516, amended 82, reversed 18, superseded 14, overtaken 7, retir
 | 643 | 2026-12-17 | **a103** (readers-bofm) | Ruled: yes . The two a70 readers rerun a102's 5 live questions on bare words (FW-PUNCT m95): 2 Ne 28:3, Ether 15:5, Alma 22:19, Alma 24:11, Alma 8:10. Packets and … | in force | applied |  |
 | 644 | 2026-12-18 | **m207** (atu-method) | Decided by atu-method under the m147 delegation: the order of operations for BoFM ships . Measured: a publish takes about 2 hours, about 90 minutes of it single-core … | in force | pending |  |
 | 645 | 2026-12-18 | **m208** (atu-method) | Ruled (a) . m147's one-week review (due 2026-12-13, never held) is answered: no second machine now. The measured bottleneck is publishing, about 2 hours a publish with … | in force | pending |  |
+| 646 | 2026-12-18 | **m209** (atu-method) | Ruled . The efficiency that counts is the time from Stan's flag to the fix being live, because a fast fix keeps his line of insight going within the day. Machine time is … | in force | applied |  |

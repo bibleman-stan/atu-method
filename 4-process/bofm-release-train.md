@@ -55,6 +55,9 @@ Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short 
 
 ## 6. Build speed
 
+- **What speed is for (m209, Stan 2026-12-18):** the measure is the time from Stan's flag to the fix being live, because a fast fix keeps his line of insight going within the day. When ordering work, a change that shortens that time goes first.
+- **Fast path for known reach (m209 (b)):** a change whose verses are known in advance (Stan's own lines, a pin) rebuilds only the books it touches, and changed_vs_head must equal exactly those verses. Switches still take the full run, because their reach is found by it.
+
 - readers-bofm measures whether a release can rebuild only the books its change touches (`regen_to_dir.py` per book), in place of a full corpus build. The full build stays the gate's final step.
 - **Publish runtime (2026-12-18):** about 2 hours, about 90 minutes of it seam_sim's simulation on one core of eight. Owed by readers-bofm, first after the current bundle: books simulated in parallel, gated byte-identical against the serial run (Open-Work PUBLISH_RUNTIME).
 - **Machine load is counted in engine worker processes, not jobs (m207 (5)).** The old working cap, "at most 3 heavy dry publishes or engine runs at once", was only ever stated in chat, and it assumed one core per run. Across all sessions: **at most 4 engine worker processes at once**, so 4 of the 8 cores stay free for Stan and the sessions. A parallel publish with 4 workers uses the whole allowance by itself. **Each worker needs about 1.2 GB free** (a seam_sim process measured 1,164 MB on 2026-12-18, when 2.7 GB of 31.5 GB was free), so check free memory before starting and run fewer workers rather than swap. Splitting into even verse chunks rather than by book matters: Alma is roughly 30% of the verses and would set the floor of a by-book split.

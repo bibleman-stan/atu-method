@@ -989,6 +989,10 @@
     "m208": {
       "status": "owed",
       "tracker": "readers-bofm parallel books (Open-Work PUBLISH_RUNTIME), first after the bundle; atu-method review 2026-12-25"
+    },
+    "m209": {
+      "status": "owed",
+      "tracker": "readers-bofm: parallel books (now, in a worktree), per-book fast path; atu-method: turnaround in the 2026-12-25 review"
     }
   }
 }
