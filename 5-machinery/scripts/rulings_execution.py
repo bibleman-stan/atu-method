@@ -62,7 +62,14 @@ def problems(ids: list, rows: dict) -> list:
     return out
 
 
+def untracked_rows(rows: dict) -> list:
+    """Owed rows still marked UNTRACKED: the record must name where the work is tracked (atu-nlp-wiki, 2026-12-18)."""
+    return sorted(k for k, r in rows.items() if r.get("status") == "owed" and str(r.get("tracker", "")).lstrip().upper().startswith("UNTRACKED"))
+
+
 def calibrate() -> None:
+    assert untracked_rows({"w1": {"status": "owed", "tracker": "UNTRACKED: x"}, "w2": {"status": "owed", "tracker": "ledger X"},
+                           "w3": {"status": "done", "tracker": "UNTRACKED"}}) == ["w1"], "must-find an owed UNTRACKED row only"
     log = "| **m5** | x |\n| **m7** | x |\n| **m8** | x |\n| **m9** | x |\n| **m10** | x |\n"
     ids = ruled_ids(log, 7)
     assert ids == [7, 8, 9, 10], f"must-find: row parsing gave {ids}"
@@ -108,6 +115,9 @@ def check() -> list:
         new, old = sibling_problems(sib, rows, SIBLING_FROM)
         if new:
             out.append(("FAIL", f"w-/a-rulings ruled since {SIBLING_FROM} with no execution row: {', '.join(new)}"))
+    untracked = untracked_rows(rows)
+    if untracked:
+        out.append(("FAIL", f"owed rows whose tracker says UNTRACKED (name the ledger class): {', '.join(untracked)}"))
         if old:
             out.append(("WARN", f"{len(old)} of {len(sib)} older w-/a-rulings have no execution row yet (backfill owed; "
                                 f"until then Rulings.md shows them 'untracked', never a keyword guess)"))

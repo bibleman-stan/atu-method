@@ -1224,7 +1224,7 @@
     },
     "w83": {
       "status": "owed",
-      "tracker": "UNTRACKED: w83 (3)'s standing-output check (lines holding two own-subject clauses with no edge, plus Skousen-breaks-we-don't) was prototyped once (atu-method a0bb3c3, miss-audit-bofm-2026-12-04.md) and ruled to run every increment, but no committed detector or recurring run was found. Done part: CONJ_CLAUSE = True (seam_sim.py:19561; readers-bofm a3bf2f8); {FW-SIZE-OUTER} (atu-method 35119d9); 1 Ne 1:6 checked live (frozen chapter)"
+      "tracker": "ledger W83_STANDING_OUTPUT_CHECK (w83 (3)'s standing-output check (lines holding two own-subject clauses with no edge, plus Skousen-breaks-we-don't) was prototyped once (atu-method a0bb3c3, miss-audit-bofm-2026-12-04.md) and ruled to run every increment, but no committed detector or recurring run was found. Done part: CONJ_CLAUSE = )"
     },
     "w84": {
       "status": "owed",
@@ -1444,7 +1444,7 @@
     },
     "w147": {
       "status": "owed",
-      "tracker": "UNTRACKED: Ether 12:3's verb-hung range 'For he did cry from the morning, / even until the going down of the sun,' (about 14 words, below the bound) is still split live by its data/text-files/v4-editorial/overrides.json entry, though w147 (a) joins verb-hung ranges below the bound; engine and framework parts done ({FW-PUNCT}; SEAM_W147 + INPUT_GUARD RANGE retired at '1', eed649a; ledger INPUT_BREAK_GUARD closed with only Alma 19:11 named as switch-gate-held)"
+      "tracker": "ledger W147_ETHER_12_3_OVERRIDE (Ether 12:3's verb-hung range 'For he did cry from the morning, / even until the going down of the sun,' (about 14 words, below the bound) is still split live by its data/text-files/v4-editorial/overrides.json entry, though w147 (a) joins verb-hung ranges below the bound; engine and framework parts d)"
     },
     "w148": {
       "status": "done",
@@ -1612,7 +1612,7 @@
     },
     "w192": {
       "status": "owed",
-      "tracker": "UNTRACKED: atu-method's ordered list of every join-default with the lines it holds (measurement only) does not exist; only the framework line is carried (atu-method e107431, {FW-CLAUSE-END} FW-CLAUSE-END). No ledger class or Open-Work line; rulings-uncited-in-engine-2026-12-11.md files it as 'not code (a test to design)'"
+      "tracker": "ledger W192_JOIN_DEFAULT_LIST (atu-method's ordered list of every join-default with the lines it holds (measurement only) does not exist; only the framework line is carried (atu-method e107431, {FW-CLAUSE-END} FW-CLAUSE-END). No ledger class or Open-Work line; rulings-uncited-in-engine-2026-12-11.md files it as 'not code (a test )"
     },
     "w193": {
       "status": "done",
@@ -1744,7 +1744,7 @@
     },
     "w234": {
       "status": "owed",
-      "tracker": "UNTRACKED: atu-method holds the approved site sentence ('The text is set in sense lines: meant to represent a single thought unit.') only in its generated Rulings.md mirror; the sentence is on no site and no Open-Work, ledger or pending-decision line tracks placing it once Stan says"
+      "tracker": "ledger W234_SITE_SENSE_LINE_SENTENCE (atu-method holds the approved site sentence ('The text is set in sense lines: meant to represent a single thought unit.') only in its generated Rulings.md mirror; the sentence is on no site and no Open-Work, ledger or pending-decision line tracks placing it once Stan says)"
     },
     "w235": {
       "status": "owed",
@@ -1780,7 +1780,7 @@
     },
     "w243": {
       "status": "owed",
-      "tracker": "UNTRACKED: the engine step (past about 14 words, break only before a phrase shown not needed) is not built. Framework carries it (atu-method 0ed5862; {FW-UNSURE} says 'Not built: the engine step waits on the required-phrase tag (w220, Waiting)'), and readers-bofm has read-only previews only (bc1608d, db1d583). No ledger class, owed-register row or Open-Work line; the weak-break class is not yet defined or counted"
+      "tracker": "ledger W243_PAST14_UNNEEDED_PHRASE_BREAK (parked on w220) (the engine step (past about 14 words, break only before a phrase shown not needed) is not built. Framework carries it (atu-method 0ed5862; {FW-UNSURE} says 'Not built: the engine step waits on the required-phrase tag (w220, Waiting)'), and readers-bofm has read-only previews only (bc1608d, db1d583).)"
     },
     "w244": {
       "status": "done",
@@ -1904,7 +1904,7 @@
     },
     "w276": {
       "status": "owed",
-      "tracker": "UNTRACKED: the Modern setting does not swap saith -> says or which (of people) -> who (0 data-orig=\"saith\" and 0 data-orig=\"which\" swaps in readers-bofm books/*.html); no ledger, Open-Work or task line names w276"
+      "tracker": "ledger W276_MODERN_SAITH_WHICH (the Modern setting does not swap saith -> says or which (of people) -> who (0 data-orig=\"saith\" and 0 data-orig=\"which\" swaps in readers-bofm books/*.html); no ledger, Open-Work or task line names w276)"
     },
     "w277": {
       "status": "done",
@@ -1956,7 +1956,7 @@
     },
     "w289": {
       "status": "owed",
-      "tracker": "UNTRACKED: the readers-bofm check of 3 Ne 12:2 is not done; live still joins the two-member that-series that a32 splits under w289 (verse is ud-fold-held). Framework part done (7ce488d; {FW-SIZE-OUTER}, {FW-WT-SHAREDAUX}); the other five short-pair sites split live"
+      "tracker": "ledger W289_3NE_12_2_CHECK (the readers-bofm check of 3 Ne 12:2 is not done; live still joins the two-member that-series that a32 splits under w289 (verse is ud-fold-held). Framework part done (7ce488d; {FW-SIZE-OUTER}, {FW-WT-SHAREDAUX}); the other five short-pair sites split live)"
     },
     "w290": {
       "status": "done",
@@ -1968,11 +1968,11 @@
     },
     "w292": {
       "status": "owed",
-      "tracker": "UNTRACKED: the readers-bofm build that drops published breaks at seams the rules neither open nor bar on lines past the bound, with its reach report. Framework part done ({FW-SIZE-OUTER}); no build commit; nearest ledger class UNLICENSED_INPUT_BREAK does not cite w292"
+      "tracker": "ledger W292_DROP_UNLICENSED_PAST_BOUND (the readers-bofm build that drops published breaks at seams the rules neither open nor bar on lines past the bound, with its reach report. Framework part done ({FW-SIZE-OUTER}); no build commit; nearest ledger class UNLICENSED_INPUT_BREAK does not cite w292)"
     },
     "w293": {
       "status": "owed",
-      "tracker": "UNTRACKED: the reach's moves are not published: live Alma 15:18 and Alma 19:14 still run the bare absolute into its main clause (19:14 is switch-gate-held; 15:18 unchanged since 387b213). Framework part done (535afd1, c8292ea; {FW-COMPLETE})"
+      "tracker": "ledger W293_BARE_ABSOLUTE_MOVES (the reach's moves are not published: live Alma 15:18 and Alma 19:14 still run the bare absolute into its main clause (19:14 is switch-gate-held; 15:18 unchanged since 387b213). Framework part done (535afd1, c8292ea; {FW-COMPLETE}))"
     },
     "w294": {
       "status": "owed",
@@ -1980,7 +1980,7 @@
     },
     "w295": {
       "status": "owed",
-      "tracker": "UNTRACKED: live Alma 13:13 still splits 'that ye may also enter into that rest.' from its pair; no hold or ledger line names it. 2 Ne 8:16 and Alma 19:22 join live; undo-held.txt keeps the whole-list cases"
+      "tracker": "ledger W295_ALMA_13_13_PAIR (live Alma 13:13 still splits 'that ye may also enter into that rest.' from its pair; no hold or ledger line names it. 2 Ne 8:16 and Alma 19:22 join live; undo-held.txt keeps the whole-list cases)"
     },
     "w296": {
       "status": "done",
@@ -2044,7 +2044,7 @@
     },
     "w314": {
       "status": "owed",
-      "tracker": "UNTRACKED: readers-bofm's corpus-wide re-grounding or dropping of must-holds that rest only on Stan lines or pins (m191 (3)); only the m190 ship-list switches' fixtures were re-grounded (readers-bofm 3f5271b, e.g. Moroni 8:30 dropped from BA_KEEP). The only note is the follow column of atu-method method-decision-log.md m191 ('Owed: readers-bofm re-grounds or drops Stan-line-only must-holds'); rulings-execution.json marks m191 'none', and no ledger class or Open-Work line names it. m191 logged and m192 ruled (done)."
+      "tracker": "ledger W314_MUST_HOLD_REGROUNDING (readers-bofm's corpus-wide re-grounding or dropping of must-holds that rest only on Stan lines or pins (m191 (3)); only the m190 ship-list switches' fixtures were re-grounded (readers-bofm 3f5271b, e.g. Moroni 8:30 dropped from BA_KEEP). The only note is the follow column of atu-method method-decisi)"
     },
     "w315": {
       "status": "done",
