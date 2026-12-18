@@ -26,7 +26,7 @@
 
 **Cautions.**
 - **(1) Shared blind spots.** Both readers are the same model family, so a blind spot they share does not show as disagreement. The planted items, a plain object shown under another label, test attention, not hard judgment.
-- **(2) The *came to pass* convention.** About a third of the ccomp items, and every *came to pass* xcomp item, follow one reading of *it came to pass that ...*: the clause is ccomp of *pass*, and *pass* is xcomp of *came*. Both readers accepted it. If the UD English guidelines prefer the extraposed-subject reading (the clause as csubj of *came*), those items move together. That needs checking against the guidelines before the ccomp and xcomp figures are cited.
+- **(2) The *came to pass* convention.** About a third of the ccomp items, and every *came to pass* xcomp item, follow one reading of *it came to pass that ...*: the clause is ccomp of *pass*, and *pass* is xcomp of *came*. Both readers accepted it. If the UD English guidelines prefer the extraposed-subject reading (the clause as csubj of *came*), those items move together. Filed for Stan as **w351** (atu-nlp-wiki 937ad2c), recommending (a): keep expl + ccomp, the current convention (Quirk p.1183; CGEL pp.960-961, which names the extraposed-subject reading and argues against it). Under (a) these figures stand. GUM leans to csubj for some verbs of this kind, so a comparison with GUM carries that convention gap.
 - **(3) Labels and heads only.** These figures cover labels and heads at sampled tokens. Recall is not measured: a clause the parse never labels acl or advcl is not in any pool.
 
 ## Participle slice and recall probe (same day, atu-nlp-wiki follow-up)
