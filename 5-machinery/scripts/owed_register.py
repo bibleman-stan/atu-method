@@ -139,8 +139,11 @@ def _runs_check(source: str, script: str) -> bool:
         prog = argv[0] if argv else None
         python = (isinstance(prog, ast.Attribute) and prog.attr == "executable") or (
             isinstance(prog, ast.Constant) and re.fullmatch(r"py|python3?", str(prog.value))) or (isinstance(prog, ast.Name) and prog.id.lower().startswith("py"))
-        return bool(python) and any(isinstance(c, ast.Constant) and isinstance(c.value, str) and re.split(r"[/\\]", c.value)[-1] == script
-                                    for el in argv[1:] for c in ast.walk(el))
+        rest = argv[1:]
+        while rest and isinstance(rest[0], ast.Constant) and str(rest[0].value).startswith("-"):   # Python's own options; -X and -W take a value
+            rest = rest[2 if rest[0].value in ("-X", "-W") else 1:]
+        return bool(python and rest) and any(isinstance(c, ast.Constant) and isinstance(c.value, str) and re.split(r"[/\\]", c.value)[-1] == script
+                                             for c in ast.walk(rest[0]))
 
     def block(body):
         for i, st in enumerate(body):
@@ -288,8 +291,9 @@ def calibrate(tmp: Path) -> None:
     run = 'r = subprocess.run([sys.executable, str(R / "x/zz_check.py")])\n'
     stop = "if r.returncode != 0:\n    sys.exit('no')\n"
     assert _runs_check(run + stop, "zz_check.py"), "must-find: a run whose failure stops the build"
+    assert _runs_check(run.replace("[sys.executable, ", '[sys.executable, "-I", "-X", "utf8", ') + stop, "zz_check.py"), "must-find: the same run with Python options"
     for why, src in (("a comment alone", "# zz_check.py runs here\n"), ("a string alone", 'NOTE = "zz_check.py"\n'),
-                     ("an ignored result", run), ("a script only named", 'r = subprocess.run(["echo", "zz_check.py"])\n' + stop),
+                     ("an ignored result", run), ("another program given the script", 'r = subprocess.run([sys.executable, "other.py", "zz_check.py"])\n' + stop), ("a script only named", 'r = subprocess.run(["echo", "zz_check.py"])\n' + stop),
                      ("the wrong polarity", run + "if not r.returncode:\n    sys.exit('no')\n"), ("the == 0 polarity", run + "if r.returncode == 0:\n    sys.exit('no')\n"),
                      ("a result overwritten before the check", run + "r = subprocess.run(['other'])\n" + stop),
                      ("a check in another function", "def f():\n    " + run + "def g():\n    " + stop.replace("\n    ", "\n        ")),
