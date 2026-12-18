@@ -281,7 +281,8 @@ def _found_date(entry: dict) -> str:
 
 def unranked_new(owed: dict) -> list:
     return sorted(k for k, v in owed.items()
-                  if _found_date(v) >= REACH_FROM and not isinstance(v.get("reach_verses"), int))
+                  if _found_date(v) >= REACH_FROM and not isinstance(v.get("reach_verses"), int)
+                  and not str(v.get("reach_note", "")).startswith("unmeasured:"))
 
 
 def ranked(owed: dict) -> list:
@@ -292,7 +293,9 @@ def ranked(owed: dict) -> list:
 def calibrate_reach() -> None:
     owed = {"ZZ_OLD": {"found": "2026-12-04 x"}, "ZZ_NEW": {"found": "2026-12-18 x"},
             "ZZ_NEW_OK": {"found": "2026-12-19", "reach_verses": 5}, "ZZ_BIG": {"found": "", "reach_verses": 40}}
-    assert unranked_new(owed) == ["ZZ_NEW"], f"must-find only the new class without a count, got {unranked_new(owed)}"
+    owed["ZZ_NOTE_OK"] = {"found": "2026-12-19", "reach_note": "unmeasured: the build's reach report sets it"}
+    owed["ZZ_NOTE_VAGUE"] = {"found": "2026-12-19", "reach_note": "some verses"}
+    assert unranked_new(owed) == ["ZZ_NEW", "ZZ_NOTE_VAGUE"], f"must-find the new class without a count and the vague note, got {unranked_new(owed)}"
     assert ranked(owed) == [("ZZ_BIG", 40), ("ZZ_NEW_OK", 5)], f"must rank by count, got {ranked(owed)}"
 
 

@@ -1033,6 +1033,1138 @@
     "m215": {
       "status": "owed",
       "tracker": "readers-bofm builds option A (expect_v5 records checked post-engine) after reuse lands; atu-method gates with the conditions in the m215 row"
+    },
+    "w2": {
+      "status": "none",
+      "evidence": "overtaken: atu-method builds its own framework (the m-series) and the lanes are m51's (wiki = theory, atu-method = implementation, readers = builds); B3's export page and C2's parallel readers-gnt rebuild were never the route taken"
+    },
+    "w4": {
+      "status": "none",
+      "reason": "Follow column names wiki pages only. The parallelism half is superseded by w7; the own-line half is reversed by readers-bofm a73 ({FW-SEAM-SE} carries a73)"
+    },
+    "w7": {
+      "status": "done",
+      "evidence": "framework §1 (Purpose) (a cue never joins; w7) and {FW-HANDSET} (parallelism weighted by register, m47); readers-bofm 99e2917 (D4 register weight on pairs), live as seam_sim.py:127 SEAM_D4_REGISTER default 1; gold revisit sheet readers-bofm 59b0142"
+    },
+    "w9": {
+      "status": "done",
+      "evidence": "{FW-COMPLETE} ('the smallest complete part of a thought (w9; m46)'); glossary §1 (Purpose)-15 (Arc, ATU from w9); atu-method 81801c5 (m46 enters framework)"
+    },
+    "w20": {
+      "status": "done",
+      "evidence": "{FW-HANDSET} (w20 matrix in §2 step 3; atu-method a3d6802); readers-bofm c8656b6 (boundary_matrix.py measurement). Later amended by w37. Cross-reader rollout sits on board Todo cards (BoFM first)"
+    },
+    "w21": {
+      "status": "done",
+      "evidence": "framework length rule (atu-method d023574), since amended by w36/w37 (now FW-SIZE {FW-SIZE}); readers-bofm fb76b97 (length scrutiny built)"
+    },
+    "w22": {
+      "status": "done",
+      "evidence": "framework §1 (Purpose) and glossary {FW-SEAM-SG-RETIRED} ('Line (ATU line)'; colon always carries its owner); atu-method a3d6802"
+    },
+    "w26": {
+      "status": "done",
+      "evidence": "{FW-WITNESS} (2026 BoFM gold retired as yardstick; atu-method 47bf483); readers-bofm d481d45 (a43: gold-scoring scripts print a retired-gold notice)"
+    },
+    "w29": {
+      "status": "done",
+      "evidence": "readers-bofm 1a60133 (gold_sample.py: stratified sample, seed 20261201). The outside annotators and the full ~100-verse round were dropped by w113"
+    },
+    "w30": {
+      "status": "done",
+      "evidence": "readers-bofm 1a60133 (20-verse pilot draw, seed 20261202). The pilot ran with Stan and one outside respondent; w113 stopped further recruiting"
+    },
+    "w34": {
+      "status": "done",
+      "evidence": "atu-method dfc9262 (§2.1 EME copula reworded as a working default) and 6b232bb (fn 5, Abbott §403); {FW-TEST-FWD}, {FW-BASIS}"
+    },
+    "w35": {
+      "status": "done",
+      "evidence": "{FW-BASIS} footnote (Halliday & Hasan p.230: 'therefore' is a conjunction; w35 (a)); atu-method d034cce"
+    },
+    "w36": {
+      "status": "none",
+      "reason": "Replaced by w37 ({FW-SIZE}/l.273 record the move from w36's 14-word ceiling)"
+    },
+    "w37": {
+      "status": "done",
+      "evidence": "atu-method c80cf37 (framework §2/§2.1 seam model, m86-m88); readers-bofm 2b7a325 (the w37 seam-simulation edition goes live). Live Mosiah 18:4 has '/ having been infested ...' on its own line (seam model)"
+    },
+    "w40": {
+      "status": "done",
+      "evidence": "{FW-SIZE-BAND} FW-SIZE-BAND (oral band governs BoFM, w40); seam_sim.py:21432 (read-aloud band governs); readers-bofm 1a358a8"
+    },
+    "w46": {
+      "status": "done",
+      "evidence": "{FW-GUARD-STATUS} FW-GUARD-STATUS (w46 (a′)) via atu-method c80cf37; readers-bofm 5968e84 (only GRAMMAR verdicts bar; m84, m37 (c)/m39 become weights; a67 +1), shipped in 2b7a325. Live Mosiah 18:21 lines match"
+    },
+    "w47": {
+      "status": "owed",
+      "tracker": "ledger HE_WHO_IDENTIFYING (atu-method bofm-cleared-switches.json; 20-site hand check, then build). Done part: framework FW-REL-W47 {FW-REL-W47}; seam_sim.py:3997-4058 (w47 cues); live Mosiah 18:4 has the perfective participle on its own line"
+    },
+    "w48": {
+      "status": "done",
+      "evidence": "framework FW-SERIES-W48 {FW-SERIES-W48}; seam_sim.py:188 W48 = 2 ([ours] weight). Live Mosiah 18:9 series broken alike ('at all times' / 'and in all things,' / 'and in all places ...')"
+    },
+    "w49": {
+      "status": "none",
+      "reason": "Reversed by Stan through atu-method m104 (row says so); live Mosiah 18:3 and 18:18 keep the fronted object with its verb"
+    },
+    "w50": {
+      "status": "done",
+      "evidence": "seam_sim.py:3408-3434 (but-phrase bar; except/save phrase [undecided]; finite exception clause a seam); SEAM_EXCEPT_BUT=1 in edition-flags.json; {FW-BAR-CORREL} (atu-method f0e91e1). Live Mosiah 18:19 splits before 'save it were'. Note: Moroni 7:44 still splits '/ save the meek' (held at published lines in held-lines.json)"
+    },
+    "w51": {
+      "status": "done",
+      "evidence": "seam_sim.py:3400-3407 (no seam inside a distributive absolute; readers-bofm 4b5eb0e); {FW-UNSURE}. Live Mosiah 18:27: break before 'every one', none after"
+    },
+    "w52": {
+      "status": "done",
+      "evidence": "framework FW-SEAM-SH {FW-SEAM-SH} (atu-method 85969a3); seam_sim.py:55 RANK S-h lowest, :12116 (BOFM-EP-1 as weight on S-h), readers-bofm 62b4f9f. Live Mosiah 18:10 '/ as a witness before him'"
+    },
+    "w53": {
+      "status": "owed",
+      "tracker": "ledger W53_EVEN_AFTERTHOUGHT_NOT_TAKEN (engine does not take Mosiah 18:9 '/ even until death'; the published break is held by a pin). Done part: framework S-c even-phrase (85969a3); SEAM_EVEN_SLOT=1 shipped"
+    },
+    "w54": {
+      "status": "done",
+      "evidence": "{FW-COMPLETE} and {FW-COMPLETE} (D3 only before a fronted frame; atu-method 8e5c3f7, ca366ba); readers-bofm a75ab27 and a6267c7 (increment 20). Live Mosiah 18:7 keeps 'after many days there were ...' on one line"
+    },
+    "w55": {
+      "status": "done",
+      "evidence": "{FW-SEAM-SH}, {FW-SEAM-SH} (atu-method 08cfaef); seam_sim.py:685 (partitive of-verbs), :1254 (a member's own dependent counts)"
+    },
+    "w56": {
+      "status": "done",
+      "evidence": "{FW-SEAM-SH} (S-h on a copular predicate head; atu-method fb622df); seam_sim.py:1017. Live Mosiah 18:30 keeps the line whole (seam licensed, no motivation, w59 (a))"
+    },
+    "w57": {
+      "status": "owed",
+      "tracker": "ledger FORMULA_FRAMES_COUNTED_IN_CEILING; SEAM_W57D blocked by w77's ship condition (seam_sim.py:12647 default '0', R7_PASSED_W74 = False); board Todo 'Mosiah 18: list every long line kept whole, each with its named keep-reason'. Done part: canon l.2905-2907 (readers-bofm 26d404a), {FW-HANDSET} (atu-method 08b55dd, 1564290)"
+    },
+    "w59": {
+      "status": "done",
+      "evidence": "{FW-HANDSET} and canon l.2907 (clause seams only); seam_sim.py:14181-14188. Live Mosiah 18:5 keeps its 23-word line. Note: Mosiah 18:28's anchor line is split live, by Stan's own hand edit (readers-bofm a41303f, 2026-12-10); the engine's w59 calibration at seam_sim.py:26170-26177 still expects it whole (runs only with W57D on)"
+    },
+    "w60": {
+      "status": "owed",
+      "tracker": "ledger READER_VERDICT_NOT_READ_BY_ENGINE (the engine cannot read the a70 readers' per-site verdicts, so the 'break taken when both find a circumstance' clause is not built; Alma 8:10 held). Done part: {FW-SEAM-SA}, {FW-MOT-D4} (atu-method 1401c75); readers-bofm 8839848, 99e2917; live Mosiah 18:21 three lines match"
+    },
+    "w61": {
+      "status": "none",
+      "reason": "Answers atu-method's m108 question; 'Rulings this changes: none'; nothing ordered downstream beyond input to m108 (since done)"
+    },
+    "w62": {
+      "status": "done",
+      "evidence": "{FW-SEAM-SD}-66 (atu-method 284ae10, 185619c); seam_probe.py:35 SEAM_W62 default '1' (readers-bofm f207757); canon l.1109. Live Alma 36:17: '/ behold, I remembered ...' opens its line"
+    },
+    "w63": {
+      "status": "done",
+      "evidence": "Literature read and recorded (atu-method 3621144, 13c6e53); {FW-WT-PAIR} closed pseudo-coordination list cites w63; m108 since ruled and shipped (rulings-execution m106/m108 done). Live Mosiah 18:12 keeps 'and went and stood forth in the water' whole"
+    },
+    "w65": {
+      "status": "done",
+      "evidence": "{FW-BASIS} FW-BASIS (atu-method 08b55dd); readers-bofm canon 'Force of each rule' l.116 (26d404a); readers-bofm 3ea72f9 (w65 basis list)"
+    },
+    "w66": {
+      "status": "owed",
+      "tracker": "board Todo 'readers-gnt: GNT-R19 MUST bind gives way to the participial-absolute seam (w66 2)' and board Todo 'readers-tanakh: TNK-JM156 becomes a strong split weight; HEB-B6 bind and HEB-B5 bind retire (w66 3, 4)' (readers-tanakh catalog still lists TNK-JM156 HARD). Done part: atu-method 5165b1f ({FW-W66}-385, Hebrew catalog, north star), 5649b9c (cross-corpus-principles); readers-bofm canon l.118 (BOFM-R21 split-leaning, 26d404a)"
+    },
+    "w67": {
+      "status": "done",
+      "evidence": "readers-bofm 26d404a (canon carries w67 (a): canon l.79 BOFM-R1 retired, l.93 BOFM-R19, {FW-BAR-COMP} force list, {FW-BAR-CORREL} punctuation filter); ledger VALIDATOR_RULE27_AGAINST_W67 closed (readers-bofm 374eb64)"
+    },
+    "w68": {
+      "status": "owed",
+      "tracker": "board Todo 'readers-gnt: apply canon batch w68 (a) - retirements and force levels under w65' (readers-gnt private canon unchanged since 2026-12-01; deferred under BoFM-first)"
+    },
+    "w71": {
+      "status": "done",
+      "evidence": "readers-bofm canon l.739, l.1162 (BOFM-R10 and BOFM-R17 as pointers to the guard; 26d404a); framework FW-W71 {FW-W71} (atu-method 7794610); readers-bofm 7d605a2 (engine never breaks Alma 43:3, Hel 14:18, 1 Ne 21:16). Live Hel 14:18 keeps 'bringeth to pass the condition' together"
+    },
+    "w72": {
+      "status": "none",
+      "reason": "Superseded by w103 (d) / w134 (a): the forced split takes only complete-ATU seams, best by weight (ledger W72_FORCED_SPLIT_NOT_BUILT closed 2026-12-15 as superseded; SEAM_OUTER_ATU shipped, readers-bofm 014152d). Ether 1:43 checked live (frozen chapter)"
+    },
+    "w73": {
+      "status": "done",
+      "evidence": "{FW-BARS} (Skousen consulted every time; atu-method e7c9a7d); readers-bofm 4c77a42 (skousen_column.py beside every simulation change); Ether 1:43 pinned as Stan's w73 line (readers-bofm b12b42e; seam_sim.py:25603), checked live (frozen chapter). The board card for the Skousen column is still Todo, apparently stale"
+    },
+    "w74": {
+      "status": "owed",
+      "tracker": "board Todo 'w74 (b): score each purpose/reason opener at precision >= 0.90 per m109 gold slice + two-reader BoFM sample'; seam_sim.py:20055 R7_PASSED_W74 = False. Done part: {FW-KEEP-GOLD} (atu-method bb4b747)"
+    },
+    "w75": {
+      "status": "owed",
+      "tracker": "ledger BC_GUARD_RULED_WEIGHT (backward containment still a guard, seam_sim.py:181; {FW-GUARD-BC} parks w75's weight form under m156 / w286 (a)); board 'BoFM: build w75 ... in groups A-G behind flags' (In Progress). Done part: CANDS = True (seam_sim.py:1275), GROUP_C = True (:20027), HEAD_WEIGHT = True (:20052), SEAM_QUOTE shipped (QUOTE = True :5279), group G comments (readers-bofm 404841b). SEAM_PART_WEIGHT (w60 bar lift) stays default off. Later parts amended by w76-w81"
+    },
+    "w76": {
+      "status": "done",
+      "evidence": "seam_sim.py:14944 SEAM_GEN_MOVE default '0' (ledger: 'REJECTED - w76'); no-seam generator breaks listed for the wiki (readers-bofm de308ec, 2-evidence/no-seam-opened-2026-12-03.md)"
+    },
+    "w77": {
+      "status": "done",
+      "evidence": "seam_sim.py:120 SEAM_W48_PHRASE default '1', :168 SEAM_R7INF default '1'; group D receipt readers-bofm 37fe219; both follow-ups measured in c098bd9"
+    },
+    "w78": {
+      "status": "done",
+      "evidence": "seam_sim.py:20056-20057 SEAM_W48_NP and SEAM_W48_MEMBER default '0'; [ours] calibration labels at seam_sim.py:12196, :12225 (readers-bofm 6e74979)"
+    },
+    "w79": {
+      "status": "done",
+      "evidence": "{FW-SEAM-SC}, {FW-RBAR-LONE}-172 (atu-method 5081573); readers-bofm 7ebfcd9 (four parts built; SEAM_MIN_WEIGHT re-run: the floor stays a bar); restrictive apposition by form live in BAR_NAME = True (seam_sim.py:7414, :7502). Live: no non-frozen line is a lone conjunct; Mosiah 9:16 keeps 'to battle' joined. SEAM_W79 itself stays default off (seam_probe.py:66)"
+    },
+    "w80": {
+      "status": "done",
+      "evidence": "seam_sim.py:19005-19010 (m37 narrowing behind SEAM_GROUP_F default off; a63 part SEAM_F_A63 default on); -3 relabeled (w80) at seam_sim.py:205-207; framework FW-WT-SAMEEVENT l.213 and {FW-GUARD-STATUS} relabeled"
+    },
+    "w81": {
+      "status": "done",
+      "evidence": "{FW-SEAM-SC} (atu-method 1f22319); BAR_NAME's kin exception (possessor + father/mother + name keeps S-c) at seam_sim.py:7493-7502; calibrations seam_sim.py:27346-27349 (readers-bofm 43b1277). Live Alma 4:4 keeps 'by the hand of his father Alma' on one line"
+    },
+    "w83": {
+      "status": "owed",
+      "tracker": "UNTRACKED: w83 (3)'s standing-output check (lines holding two own-subject clauses with no edge, plus Skousen-breaks-we-don't) was prototyped once (atu-method a0bb3c3, miss-audit-bofm-2026-12-04.md) and ruled to run every increment, but no committed detector or recurring run was found. Done part: CONJ_CLAUSE = True (seam_sim.py:19561; readers-bofm a3bf2f8); {FW-SIZE-OUTER} (atu-method 35119d9); 1 Ne 1:6 checked live (frozen chapter)"
+    },
+    "w84": {
+      "status": "owed",
+      "tracker": "TWO_RELATIVES_ON_ONE_NOUN (atu-method ledger owed class; the stacked-relative part, re-ordered under w342). Partial: framework D4 carried (atu-method 2f00e34); 1 Ne 2:10 pinned (readers-bofm 4e780cc; frozen chapter, not described); one-line arm and coordinator weight removed by m157; list layout replaced by w342 (w219/w221/w265). Second-relative review route not built (ledger 2026-12-15: no commit names the class)."
+    },
+    "w85": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work.md l.854 ('w87 (b) fit ... run the w85 fit'). Partial: framework FW-GAUGE carried (atu-method 2c14269); no fit against Skousen on the frozen half-split has run (ledger W87B_BELOW_BOUND_FLOOR closed 2026-12-15 noting 'No w85 fit run was found'). The by-construction, by-length Skousen report in every simulation was not verified."
+    },
+    "w86": {
+      "status": "owed",
+      "tracker": "PART_CONJ_AND_ANACOLUTHON (atu-method ledger owed class). Partial: {FW-COMPLETE} carried (atu-method 2a666e5); SEAM_PART_CONJ built default-off (readers-bofm 929bf7d), absent from edition-flags flags and retired list."
+    },
+    "w87": {
+      "status": "owed",
+      "tracker": "W87B_SHORT_DESCRIBING_REL (ledger owed; SEAM_W87B default off, not in edition-flags) and Open-Work.md l.854 (the Skousen-sized fit). Partial: framework carried (atu-method fb05b98; FW-BAR-REL {FW-BAR-REL}); [a pending retest verse] moved from must-not to watch (readers-bofm c2356ac)."
+    },
+    "w88": {
+      "status": "owed",
+      "tracker": "W88_NOT_BUILT (ledger owed). Partial: {FW-SEAM-SH} carried (atu-method b83f1db); which + noun part shipped as SEAM_REL_WHICHNOUN (readers-bofm 90ab6d2, retired). Owed: pronoun-head bar inside the clause, sentential which thing / for which cause S-a cue, the w87 (b) defining lean."
+    },
+    "w89": {
+      "status": "owed",
+      "tracker": "W89_MET_BEFORE_NOT_BUILT (ledger owed; Open-Work l.309 'not built'). No switch or build commit."
+    },
+    "w90": {
+      "status": "owed",
+      "tracker": "W90_NOT_BUILT (ledger owed; Open-Work l.320 'not built'). Partial: MUST_NOT entries Mosiah 18:28 and Ether 6:11 added (readers-bofm fc829de); weight itself not built."
+    },
+    "w91": {
+      "status": "owed",
+      "tracker": "W91_NOT_BUILT (ledger owed). Framework {FW-SEAM-SA}-28/l.107 carried (atu-method c52cc94); re-grounded and cleared to build by w343 (atu-method 8331600); no build commit."
+    },
+    "w93": {
+      "status": "owed",
+      "tracker": "W93_REVIEW_LISTER_NOT_BUILT (ledger owed; Open-Work l.566 'w93 build gap', Mosiah 18:10). Partial: {FW-SEAM-SH} carried (atu-method 64ee850); two-reader review ran (readers-bofm acdcc90); SEAM_NOUN_APPOS shipped (readers-bofm e2450be). The report-only lister was never built."
+    },
+    "w96": {
+      "status": "done",
+      "evidence": "Framework {FW-SEAM-NOPUNCT} list gains the nonrestrictive appositive clause (atu-method d82b771); SEAM_W96 shipped in increment 20 (readers-bofm a6267c7; in edition-flags retired list), later with SEAM_NOUN_APPOS (e2450be, 'FW-ACT w96'). Live 2 Ne 10:15 keeps 'Wherefore, for this cause, / that my covenants ...' (fronted case, default withheld)."
+    },
+    "w97": {
+      "status": "done",
+      "evidence": "Framework {FW-ADDRESS} widened to every D3 point (atu-method f583d27); SEAM_D3_INSIDE shipped in increment 20 (readers-bofm a6267c7; retired list). Live Alma 57:6 line 1: 'And it came to pass that in the commencement of the twenty and ninth year, we received a supply of provisions,' (frame and clause joined)."
+    },
+    "w98": {
+      "status": "done",
+      "evidence": "Framework {FW-ADDRESS}/l.182 carried (atu-method 50a2d6c); SEAM_FRAME_JOIN v2 shipped (readers-bofm 120e969, 610 verses released; retired list); ledger W98_FRAME_JOIN_NOT_BUILT closed done. Clause part since withdrawn by w332 (a) (now SEAM_W319); phrase circumstance join live, e.g. Alma 57:6 line 1 joined."
+    },
+    "w99": {
+      "status": "done",
+      "evidence": "Framework {FW-SEAM-SH}/l.80 carried (atu-method 911e65e); SEAM_W99 shipped in increment 21 (readers-bofm 1e02b0e; retired list). Live: Jacob 4:4 'and we had a hope of his glory many hundred years before his coming;', Hel 14:3 'insomuch that in the night before he cometh there shall be no darkness,', Hel 14:4 'and it shall be the night before he is born.' all joined."
+    },
+    "w100": {
+      "status": "done",
+      "evidence": "Framework FW-KEEP-JD (2) names the future form (atu-method feb5a1e, af1204a); SEAM_FRAME_FUTURE in edition-flags retired list (shipped constant); SEAM_FRAME_JOIN v2 lists w100 (a) (readers-bofm 120e969). Live 2 Ne 17:18 'And it shall come to pass in that day that the Lord shall hiss for the fly ...' and 2 Ne 17:21 'And it shall come to pass in that day, a man shall nourish ...' joined."
+    },
+    "w101": {
+      "status": "none",
+      "reason": "Withdrawn by w319 (b) (Stan, 2026-12-14), as its own row records; the join it ordered was built (SEAM_FRAME_JOIN, 120e969) and then reversed by SEAM_W319."
+    },
+    "w102": {
+      "status": "owed",
+      "tracker": "OUTER_BOUND_WORD_PROXY (ledger owed; SEAM_SYLLABLE_BOUND built but off, not in edition-flags): w102 (4)'s 35-syllable count is not live. Done parts: {FW-GUARD-BC} etc. (atu-method 148168e); reach report (readers-bofm b12b42e); forced split by weight shipped as SEAM_OUTER_ATU (014152d), which superseded SEAM_W102."
+    },
+    "w103": {
+      "status": "done",
+      "evidence": "Framework FW-SIZE-OUTER carried (atu-method 373b513); SEAM_OUTER_ATU shipped (readers-bofm 6af03b9, 014152d; retired list); ledger W103_COMPLETE_ATU_SPLIT closed done. Live: Alma 63:1 one long line; Hel 11:24 held at published layout in w102-review-held.txt (layout kept, as ruled)."
+    },
+    "w104": {
+      "status": "done",
+      "evidence": "Framework {FW-SEAM-SH} closed list (atu-method bed03ac); SEAM_W104 shipped in increment 22 (readers-bofm f80f7da; retired list). Live 2 Ne 21:10 'And in that day there shall be a root of Jesse, which shall stand for an ensign of the people;' joined."
+    },
+    "w105": {
+      "status": "done",
+      "evidence": "Framework {FW-BAR-REL}/l.183 carried (atu-method 148168e); SEAM_W105 shipped in increment 27 (readers-bofm c2d60c3; retired list). Live Mosiah 13:18 keeps the break after 'the sabbath of the Lord thy God,' (published break stays, as ruled)."
+    },
+    "w106": {
+      "status": "none",
+      "reason": "Withdrawn by w319 (b) (Stan, 2026-12-14) for fronted clauses, as its own row records; the phrase-level effect (no w98 (3) content release) needs no build."
+    },
+    "w107": {
+      "status": "done",
+      "evidence": "D3(c): {FW-COMPLETE} 'D3 (c) ... weighs 0 until the gold measures it' (atu-method, w107 part D3(c)); readers-bofm 241c830 boundary_matrix grade follows it; D6: readers-bofm e41c12c 'boundary_matrix's D6 follows w107 (D6)'. Guide parts are wiki-only."
+    },
+    "w108": {
+      "status": "owed",
+      "tracker": "W108_EXTRAPOSED_SUBJECT (ledger owed; SEAM_W108 / SEAM_W108B built default-off, readers-bofm 49f55ca / 8064239, not in edition-flags). Framework carried (atu-method a1b3759, f6e0bb8 with w308 (a)). Live Alma 37:12 still breaks 'And it may suffice / if I only say' (pinned)."
+    },
+    "w110": {
+      "status": "owed",
+      "tracker": "W110_KIN_NOT_EXTENDED (ledger owed). Framework {FW-SIZE-OUTER} carried (atu-method 01185ed); BAR_NAME kin exemption still tests only father/mother. No published line was to move (Moroni 5:2 live joined)."
+    },
+    "w111": {
+      "status": "none",
+      "reason": "Overtaken by w113 (Stan, 2026-12-05): no further recruiting, freeze lifted; the freeze build (readers-bofm 3408961) was retired by d7cf150."
+    },
+    "w112": {
+      "status": "owed",
+      "tracker": "FROM_COMPLEMENT_FORCE_UNGROUNDED (ledger owed; SEAM_FROM_OBJ built default-off, readers-bofm adbe9ac, not in edition-flags). Framework {FW-BAR-COMP} carried (atu-method 6f63093). Live Alma 58:8 still splits the verb from its from-phrase."
+    },
+    "w113": {
+      "status": "done",
+      "evidence": "Pilot freeze retired in publish_edition (readers-bofm d7cf150; ledger W111_PILOT_FREEZE_NOT_BUILT closed, atu-method 35cfee0); {FW-HANDSET} names the gold pilot's readings as calibration weights (w113)."
+    },
+    "w114": {
+      "status": "owed",
+      "tracker": "W114_GRADED_KEEP_COST (ledger owed; 'now buildable', 2026-12-15). Framework FW-KEEP-CEIL rewritten (atu-method 6f63093); design note only (readers-bofm da6634b)."
+    },
+    "w115": {
+      "status": "owed",
+      "tracker": "W115_PERFORMATIVE_JOIN_DEFAULT (ledger owed: five gate holds on switch-gate-held) and W115C_NEEDS_INPUT_BREAK (engine split at 2 Ne 33:13 rests on a stale input line; verse held). Done parts: SEAM_W115A shipped (readers-bofm 2df3e5a, 19 verses); framework FW-ADDRESS (c2) (atu-method df33f38); SEAM_W115C=1 in edition-flags; live 2 Ne 33:13 shows the address split between members (held lines)."
+    },
+    "w117": {
+      "status": "none",
+      "reason": "Withdrawn the same day and sent to Stan as w122; its rule sentence was replaced by w286."
+    },
+    "w118": {
+      "status": "owed",
+      "tracker": "W143_APPOSITIVE_JOIN_REACH (ledger owed; w118 folded into w143 (b); SEAM_W143 / alias SEAM_W118 default off, not in edition-flags). Must-join Mormon 3:18 still broken live."
+    },
+    "w119": {
+      "status": "done",
+      "evidence": "SEAM_W119 + liken repair shipped (readers-bofm e49b207; retired list); ledger W119_LIKEN_UNTO closed with live check. Live 1 Ne 22:8 'wherefore, it is likened unto their being nourished by the Gentiles' joined."
+    },
+    "w120": {
+      "status": "done",
+      "evidence": "Built into SEAM_NOUN_APPOS, shipped (readers-bofm e2450be, 'FW-BAR-REL w93, FW-ACT w96, w120'; retired list); ledger W120_POSTPONED_APPOSITIVE_CLAUSE closed done. Its anchor Ether 13:20 is now pinned joined under Stan's later w261/w263/w279 (final-pins.json), so live shows no break there."
+    },
+    "w121": {
+      "status": "done",
+      "evidence": "SEAM_W121 = 1 in edition-flags, shipped at readers-bofm c7273f8 (2026-12-17, a95 line test, a85); ledger W121_INDIRECT_SPEECH_WEIGHED closed. Release half withdrawn by w282, reinstated as weighed by a95/w313. Live Mosiah 18:24 matches the a85 layout."
+    },
+    "w122": {
+      "status": "none",
+      "reason": "Nothing ordered downstream ('no change; Jarom 1:14 holds'). For trailing according-to phrases it is reversed by Stan's w287 / w296 (a); live Jarom 1:14 now breaks before 'according to the writings of the kings' under w296."
+    },
+    "w123": {
+      "status": "none",
+      "reason": "Subsumed under w122 (a); its row orders 'no build change'."
+    },
+    "w124": {
+      "status": "done",
+      "evidence": "SEAM_W124 + SEAM_W121_CLAUSELEN shipped (readers-bofm 51024a1, 7 verses, 11 held; retired list); ledger W124_THOUGHT_VERB_CONTENT closed done. Release half withdrawn by w282."
+    },
+    "w126": {
+      "status": "done",
+      "evidence": "Its join is now carried by w341 (which amends it): SEAM_W341 = 1 in edition-flags. Live 3 Ne 5:10 'which was engraven on the plates which were called the plates of Nephi.' joined (w341 recorded it as broken before)."
+    },
+    "w128": {
+      "status": "none",
+      "reason": "Row orders 'none to build'; the w320 (b) amendment is w320's work."
+    },
+    "w129": {
+      "status": "none",
+      "reason": "Row orders 'none to build'."
+    },
+    "w130": {
+      "status": "done",
+      "evidence": "SEAM_W130 = 1 and SEAM_W130_LOOKAHEAD = 1 in edition-flags; shipped readers-bofm bc750c7 (2026-12-16); framework FW-KEEP-SCOPE / FW-SEAM-SH carried. Live Alma 50:39 'the son of Nephihah was appointed to fill the judgment-seat, in the stead of his father;' joined. (Ledger W130_TRAILING_ADJUNCT_JOIN still reads owed, stale: its last 'off' note predates bc750c7.)"
+    },
+    "w131": {
+      "status": "done",
+      "evidence": "SEAM_W131 shipped with twelve switches (readers-bofm 014152d; retired list); framework FW-WT-PAIR carried. Live Mosiah 19:29 splits 'nor seek to destroy them', Mosiah 23:17 'to preach or to teach' joined. Alma 12:31 is held (ud-fold-held.txt) and still joined. The w144 amendment (SEAM_W144) is w144's work."
+    },
+    "w132": {
+      "status": "owed",
+      "tracker": "W132_FALL_INTO_HANDS (ledger owed): the past-bound heavy join weight is not built (framework notes it inert while w134 (a) and w259 stand). Omni 1:2 checked live (frozen chapter)."
+    },
+    "w133": {
+      "status": "done",
+      "evidence": "Framework FW-IU-NOT-ATU line 271 (atu-method a1b3759); the ordered 'no build' held (ledger notes 'build nothing new on their prosodic grounds'); the re-grounding it owed was delivered by w342 / w343 (atu-method 8331600)."
+    },
+    "w134": {
+      "status": "done",
+      "evidence": "Framework FW-SIZE-OUTER carried (atu-method 373b513; amended by m140, 63b6ac9); SEAM_OUTER_ATU shipped (readers-bofm 014152d). Live: Mosiah 7:1 splits at its clause seam; Mormon 4:1 stays one long line; 3 Ne 8:5 layout kept."
+    },
+    "w135": {
+      "status": "done",
+      "evidence": "Framework FW-KEEP-R7 two purpose weights and FW-SIZE-OUTER (atu-method fbf7f65); SEAM_W135 shipped (readers-bofm d173138) and SEAM_W135_BELOW_BOUND (b578936); (c) superseded by w259, (a)'s gold-pilot sizing dropped by w290. Live Alma 17:8 one line (a must-not)."
+    },
+    "w137": {
+      "status": "done",
+      "evidence": "Framework FW-KEEP-JD carried (atu-method c6e85a0); SEAM_FRAME_JOIN v2 shipped with w137 (b) (readers-bofm 120e969; retired list). Later amended by w329 (c2) (length grade) and w229. Live Alma 54:10 'But, as the Lord liveth, our armies shall come upon you' joined."
+    },
+    "w139": {
+      "status": "none",
+      "reason": "Withdrawn by w329 (b) (Stan, 2026-12-14), as its own row records; ledger W139_FRONTED_PURPOSE_JOIN closed as superseded."
+    },
+    "w140": {
+      "status": "done",
+      "evidence": "w140 (a) built into SEAM_CONJ_CLAUSE's F1 (readers-bofm 7a5b2ef), shipped in 014152d (retired list); ledger W140_COMPLEMENT_CONJUNCT closed done. Anchors 1 Ne 3:25, 4:28 are in a frozen chapter (not checked)."
+    },
+    "w141": {
+      "status": "done",
+      "evidence": "atu-method {FW-HANDSET} (FW-WT-PAIR, d1e0d9d + b30be41 modal list); readers-bofm SEAM_W141 shipped 014152d and retired at '1' (eed649a); live Alma 26:25 has 'lest they overrun us and destroy us.' on one line, Mosiah 19:29 still split before 'nor seek'; 1 Ne 4:36 checked live (frozen chapter)"
+    },
+    "w142": {
+      "status": "done",
+      "evidence": "{FW-BAR-COMP} (FW-BAR-COMP graded with-object list, fbf7f65); readers-bofm SEAM_W142 on 8a38062, retired at '1' (eed649a); 1 Ne 6:6 checked live (frozen chapter)"
+    },
+    "w143": {
+      "status": "owed",
+      "tracker": "owed-register W143_APPOSITIVE_JOIN_REACH. Framework part done ({FW-PUNCT}, FW-SEAM-SC, 8aeeebf); SEAM_W143 built default-off (d18042a, 0ac3470, 3d2bc98) but in neither edition-flags 'flags' nor 'retired' (seam_sim.py l.6189 reads env SEAM_W143/SEAM_W118, unset), so the 56-break join never shipped"
+    },
+    "w144": {
+      "status": "done",
+      "evidence": "{FW-HANDSET} (nesting by cue); readers-bofm SEAM_W144 = '1' in edition-flags.json (on since 795398d, 2026-12-15); live Alma 32:19 keeps 'only believeth, or only hath cause to believe,' on one line before '/ and falleth into transgression?'; 1 Ne 4:28 checked live (frozen chapter)"
+    },
+    "w145": {
+      "status": "done",
+      "evidence": "{FW-SEAM-SC} (Alma 41:2 the only licensed according-to aside; 1 Ne 7:12 joins under w130); seam_sim.py l.22428-22445 asserts the 1 Ne 7:12 join (w148_finds_) under SEAM_W130 = '1' (bc750c7, 2026-12-16; 80e4b70 built w145 into it); 1 Ne 7:12 checked live (frozen chapter) - see report: frozen chapter"
+    },
+    "w146": {
+      "status": "done",
+      "evidence": "{FW-SIZE-OUTER} (what a complement conjunct is); readers-bofm SEAM_W146 shipped 004b57b, retired at '1' (eed649a); live Alma 60:12 breaks before 'and behold it is to your condemnation;' (S-a)"
+    },
+    "w147": {
+      "status": "owed",
+      "tracker": "UNTRACKED: Ether 12:3's verb-hung range 'For he did cry from the morning, / even until the going down of the sun,' (about 14 words, below the bound) is still split live by its data/text-files/v4-editorial/overrides.json entry, though w147 (a) joins verb-hung ranges below the bound; engine and framework parts done ({FW-PUNCT}; SEAM_W147 + INPUT_GUARD RANGE retired at '1', eed649a; ledger INPUT_BREAK_GUARD closed with only Alma 19:11 named as switch-gate-held)"
+    },
+    "w148": {
+      "status": "done",
+      "evidence": "{FW-HANDSET} (the phrase's head decides); readers-bofm SEAM_W130 = '1' (bc750c7, 2026-12-16) carrying w148 (80e4b70), must-finds at seam_sim.py l.22435-22445; live Mosiah 21:35 'baptized as a witness and a testimony that they were willing ...' on one line and Alma 24:16 'as a testimony that we have never used them' joined. Mosiah 18:10 and 18:13 are held split by Stan's 2026-12-10 hand-edit pins (final-pins.json), see w152"
+    },
+    "w149": {
+      "status": "done",
+      "evidence": "{FW-PUNCT} and {FW-PUNCT}; readers-bofm SEAM_W149 shipped a31a5e0, retired at '1' (eed649a); live Alma 27:27 'firm in the faith of Christ, even unto the end.', Alma 44:12 'smote it even to the earth,' and Moroni 9:10 'torturing their bodies even unto death;' each on one line"
+    },
+    "w150": {
+      "status": "done",
+      "evidence": "{FW-HANDSET} (pseudo pair is one member in a chain); readers-bofm 5c0a47a shipped SEAM_PSEUDO_COORD (retired) with the w150 (a) weight, releasing 1 Ne 1:11, 17:7, Alma 7:15, 3 Ne 27:2; live 1 Ne 17:7 'I arose and went up into the mountain, / and cried unto the Lord.'"
+    },
+    "w151": {
+      "status": "done",
+      "evidence": "{FW-WT-PAIR} lists arise by w151 (a); readers-bofm seam_sim.py l.4324 PAIR_CLOSED includes 'arise' (the engine's arise stands, as the ruling ordered)"
+    },
+    "w152": {
+      "status": "done",
+      "evidence": "{FW-UNSURE} (calibration: Mosiah 18:10 a must-join, no longer m92-protected); seam_sim.py l.22428-22436 asserts the join before 'as a witness' under SEAM_W130 = '1'. Live Mosiah 18:10 still breaks before 'as a witness ...' because Stan's later hand edit (final-pins.json, 'Stan's hand edit, 6-stan-edits round 1 (2026-12-10; m92, m149)') pins that line; w325 (2) records the conflict - see report"
+    },
+    "w153": {
+      "status": "none",
+      "reason": "Ruled no general gate; the follow column says 'none: no rule or line changes; atu-method told' (recorded at {FW-PUNCT}, e0254e0)"
+    },
+    "w154": {
+      "status": "done",
+      "evidence": "{FW-BAR-CORREL} (sufficient/enough ... that in FW-BAR-CORREL, now a weight under w170); readers-bofm SEAM_W156 (w156 + w154) on 19c7f23, retired at '1' (eed649a); [a pending retest verse] checked live (frozen chapter)"
+    },
+    "w155": {
+      "status": "done",
+      "evidence": "{FW-SEAM-SH}; readers-bofm 6d1b27a retired SEAM_EVEN_SH (w155 rides on w149 (c)'s join); live Mosiah 12:3, Ether 15:22 and 2 Ne 27:3 keep the even-as phrase joined. Mormon 4:18 is published split, but by Stan's own marked lines pinned 2026-12-10 (final-pins.json, m92) - see report"
+    },
+    "w156": {
+      "status": "done",
+      "evidence": "{FW-BAR-CORREL} (so/such ... that a weight); readers-bofm SEAM_W156 on 19c7f23, retired at '1' (eed649a); live Hel 6:17 'so long with the riches of the world that they had not been stirred up ...' on one line. Build defect W156_BREAK_BELOW_BOUND (four verses held at v5) is tracked separately"
+    },
+    "w157": {
+      "status": "done",
+      "evidence": "{FW-PUNCT} (restating corrective an S-c aside, join weight); readers-bofm SEAM_W157 = '1' in edition-flags.json (c4eaf0d, 2026-12-13); live Alma 48:16 'not in the shedding of blood but in doing good,' on one line; Hel 3:33 stays Stan's pin as ruled"
+    },
+    "w159": {
+      "status": "owed",
+      "tracker": "owed-register W143_APPOSITIVE_JOIN_REACH (the ledger note says the four rows join 'with W143 as a weight'; SEAM_W143 never shipped). Framework part done ({FW-PUNCT}, 1bc8731). Live: Moroni 10:4, Mormon 9:22, 2 Ne 27:34 are one line each; 2 Ne 2:30 still breaks 'unto you all, / my sons, in the last days of my probation;' (consistent only with the vocative reading the ruling allows)"
+    },
+    "w160": {
+      "status": "owed",
+      "tracker": "owed-register W143_APPOSITIVE_JOIN_REACH (ledger note: 2 Ne 8:19 joins as a trailing phrase once the build ships). Framework line done ({FW-PUNCT}); live 2 Ne 8:19 still has 'thy desolation and destruction, and the famine and the sword' on its own line"
+    },
+    "w161": {
+      "status": "owed",
+      "tracker": "owed-register W143_APPOSITIVE_JOIN_REACH (ledger note: 2 Ne 3:7 'his brethren' joins under w143); 2 Ne 3:7 is also on ud-fold-held.txt. Framework line done ({FW-PUNCT}); live 2 Ne 3:7 still starts a line with 'his brethren, which shall be of great worth unto them,'"
+    },
+    "w162": {
+      "status": "none",
+      "reason": "Reversed by w170 (2)(c) (sufficient/enough ... that is a weight, not a bar); {FW-BAR-CORREL} and readers-bofm 96ba55f carry the reversal"
+    },
+    "w163": {
+      "status": "done",
+      "evidence": "{FW-MOT-REF} (FW-MOT-REF clause-level only); readers-bofm 58f8173 retired the any-a/an blocker and its patch under SEAM_W130 (= '1' since bc750c7), and seam_sim.py l.11077 MOTREF_RETIRED defaults to '1' (on since 2026-12-11); live Mosiah 21:35 joins its content-clause role phrase"
+    },
+    "w164": {
+      "status": "owed",
+      "tracker": "owed-register HOLD_LIFT_QUEUE (generic drain of switch-gate-held.txt; the two verses are not named there). SEAM_W164 shipped 2fddf5f (7 verses; 2 Ne 6:13 'wait for the coming' joined live) and retired at '1' (eed649a), but two named sites stay split, held in held-lines.json as 'switch gate: changed by a shipped switch, not released': Alma 52:21 'he resolved / upon a plan' and Alma 48:25 'should rejoice / over the blood'"
+    },
+    "w165": {
+      "status": "done",
+      "evidence": "{FW-UNSURE} (listed pairs barred in the passive); built in SEAM_W164 (beac6d4, shipped 2fddf5f, retired at '1'); live Alma 22:31 'which is filled with all manner of wild animals' and Alma 7:1 'wholly confined to the judgment-seat' each on one line"
+    },
+    "w166": {
+      "status": "done",
+      "evidence": "{FW-TEST-FWD} (appended clause closes, be restored); readers-bofm a22f38b under SEAM_W146, shipped 004b57b ([a pending retest verse], Mosiah 12:12 released), retired at '1'; live Mosiah 12:12 'and this because of thine iniquities.' on its own line; [a pending retest verse] checked live (frozen chapter)"
+    },
+    "w167": {
+      "status": "done",
+      "evidence": "{FW-UNSURE} (approach + towards/near a carried bar); built in SEAM_W164 (beac6d4, shipped 2fddf5f, retired at '1'); live Alma 50:5 'attempt to approach near the walls of the city.' unbroken"
+    },
+    "w168": {
+      "status": "done",
+      "evidence": "{FW-TEST-FWD} (all before this/that; as role phrase); readers-bofm a22f38b under SEAM_W146 (retired at '1'); live Mosiah 10:13 'and all this because that Nephi ...', Mosiah 20:21 'and all this because we would not hearken ...' and 3 Ne 7:25 'and this as a witness' each start a line"
+    },
+    "w169": {
+      "status": "none",
+      "reason": "Closed as overtaken by w294 (b); no address class rule ordered ({FW-COMPLETE} records it)"
+    },
+    "w170": {
+      "status": "done",
+      "evidence": "{FW-UNSURE} (beg for a weight) and {FW-BAR-CORREL} (sufficient/enough ... that a weight, reversing w162), atu-method 81d7c00; readers-bofm seam_sim 96ba55f removed the bar branch so the W156 weight applies, with cb69019's follow-up; [a pending retest verse] checked live (frozen chapter)"
+    },
+    "w171": {
+      "status": "done",
+      "evidence": "{FW-GOAL-PAIR} FW-GOAL-PAIR (parts (1)(d), (2), (3)); readers-bofm SEAM_W171 published 82f2a78 and retired at '1' (dfa39e8); live Alma 62:45 'went forth, / and did declare ...' and Hel 5:33 'the voice came, / and did speak ...' break past the 10-word weight, as ruled. The 2026-12-18 class correction on stand is tracked as W171_STAND_IS_LOCATION"
+    },
+    "w172": {
+      "status": "owed",
+      "tracker": "atu-method rulings-execution.json m177 row (status owed): the part (1) figure joins Alma 27:4, but live Alma 27:4 still breaks 'for they were treated / as though they were angels ...' (held-lines.json 'w254 / w258: held at the released lines'). Rest done: {FW-AS-IF} FW-AS-IF; SEAM_W172 = '1' (published 82f2a78); 1 Ne 8:25 and 8:14 checked live (frozen chapter)"
+    },
+    "w173": {
+      "status": "owed",
+      "tracker": "owed-register AS_IT_WERE_JOIN_NOT_LIVE: live Mosiah 27:11 'and he descended / as it were in a cloud;' is split though w173 (1) joins it. Part (2) done: SEAM_W173 = '1' (795398d), {FW-UNSURE}; 1 Ne 8:26 checked live (frozen chapter)"
+    },
+    "w174": {
+      "status": "done",
+      "evidence": "{FW-RBAR-LONE}; readers-bofm fb1c458 turned SEAM_W174_AMEN_JOIN on (all 42 closing Amens joined), retired at '1' (4b11c06); live Moroni 4:3 ends '... to be with them. Amen.' and 1 Ne 14:30 'And thus it is. Amen.' on one line"
+    },
+    "w176": {
+      "status": "done",
+      "evidence": "{FW-KEEP-JD} (FW-KEEP-JD, 2d503ef); readers-bofm SEAM_W176_TWO_FRAMES = '1' (2725a91, released 1 Ne 3:15, Alma 5:26, 21:5, 22:18, Hel 15:12, Moroni 6:7); live Hel 15:12 breaks between 'and notwithstanding the many afflictions which they shall have,' and the second 'and notwithstanding ...' frame"
+    },
+    "w177": {
+      "status": "done",
+      "evidence": "{FW-RBAR-FLOOR} (a leading and counts toward the floor, 2d503ef); live Ether 3:14 has 'and that eternally,' as its own line"
+    },
+    "w178": {
+      "status": "owed",
+      "tracker": "owed-register W87B_SHORT_DESCRIBING_REL: framework carried (ef86f0c, {FW-BAR-REL}) and w87b_site narrowed (27a8ef1), but SEAM_W87B is in neither edition-flags 'flags' nor 'retired'; live 2 Ne 8:15 'the Lord thy God, / whose waves roared;', 2 Ne 28:4, Jacob 7:9, Hel 9:27 and Alma 63:17 are all still split"
+    },
+    "w179": {
+      "status": "owed",
+      "tracker": "owed-register W179_VERB_CLASSES: {FW-COMPLETE} carries the verb classes (b3702ff), but the speech class in seam_sim W121_SAYING lacks show, teach and exhort and SEAM_W121's rebuild is pending (a85, per the ledger's 2026-12-15 reconciliation)"
+    },
+    "w180": {
+      "status": "none",
+      "reason": "Held, not to build, and amended by w184 (a), which replaces its build order ('atu-method -> readers-bofm: as w184 (a)'); the owed work is classed under w184"
+    },
+    "w181": {
+      "status": "none",
+      "reason": "Withdrawn by w329 (a) (2026-12-14): fronted except/unless/save clauses now take their own line by default under w319 (b)"
+    },
+    "w182": {
+      "status": "owed",
+      "tracker": "owed-register W182_D4_SISTER: {FW-MOT-D4} carries the sister test (b3702ff), but per the ledger no w182 code exists in seam_sim and the narrowing waits on A21_STACK_RELEASE (parked)"
+    },
+    "w183": {
+      "status": "none",
+      "reason": "Superseded by w329 (a) and (c2) (2026-12-14): the fronted as/since frames it joined now take their own line by default (comment as length-graded), leaving (3) no join to keep; w229, which also reversed it, was itself withdrawn by w254"
+    },
+    "w184": {
+      "status": "owed",
+      "tracker": "owed-register W184_DO_AS_JOIN: {FW-SEAM-SH} carried (93366d2), but SEAM_DO_AS ships as a retired bar; live Mosiah 12:16 'thou mayest do with him / as seemeth thee good.' and Hel 9:37 'went and did, / even according as Nephi had said' still split"
+    },
+    "w185": {
+      "status": "done",
+      "evidence": "readers-bofm 4e41b03 (modern view: plural at the 18 plain -eth/hath/doth sites), 4ad95d6 (7 two-way sites after the two-lens review) and 03c585b (m203's five two-way plurals); atu-method apparatus.md carried the criterion (1c0bb7f)"
+    },
+    "w186": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work.md l.833 (status 2026-12-07: 'Mosiah 27:16 ships via its override when its ud-fold hold lifts'). Engine part done (SEAM_W186_FLOOR_OVER_PRECEDENCE constant True, 8f280c5; the Mosiah 26:29 fix shipped as SEAM_CONJ_FRONTED_OBJ, retired), and overrides.json has the ruled lines, but held-lines.json keeps the UD-fold lines, so live Mosiah 27:16 still reads 'Now I say unto thee: / Go, and remember ...'"
+    },
+    "w187": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work.md l.833 (status: 'Mosiah 4:30, Alma 18:3, 40:21 stay FW-SIZE-OUTER review-held - m140 items if they are to move'). SEAM_W187_THIS_MUCH_SPLIT shipped bda5d35, retired at '1'; live Alma 7:8, Alma 40:21 and Mosiah 13:10 split as ruled; Alma 18:3 still joins 'but this much we do know, that he cannot be slain ...' (held-lines.json 'engine review (w102 (2))'); Mosiah 4:30 checked live (frozen chapter)"
+    },
+    "w188": {
+      "status": "done",
+      "evidence": "{FW-ADDRESS} (FW-ADDRESS, dda51da); readers-bofm SEAM_SHORT_QUOTE_FRAME_JOIN on 4b11c06 (1 Ne 11:19, 11:30-32, 13:1, 14:18), retired at '1' (2801e04); live 1 Ne 13:1 and 14:18 keep 'saying: Look!' on the frame's line; 1 Ne 11:19 checked live (frozen chapter)"
+    },
+    "w189": {
+      "status": "none",
+      "reason": "Follow column: 'atu-method: none to build (m150's pin stands)'; no class or mechanism added"
+    },
+    "w190": {
+      "status": "none",
+      "reason": "Withdrawn by w287 (2026-12-11): no speaker class; w212's terms replaced ({FW-SEAM-SC} marks it WITHDRAWN)"
+    },
+    "w192": {
+      "status": "owed",
+      "tracker": "UNTRACKED: atu-method's ordered list of every join-default with the lines it holds (measurement only) does not exist; only the framework line is carried (atu-method e107431, {FW-CLAUSE-END} FW-CLAUSE-END). No ledger class or Open-Work line; rulings-uncited-in-engine-2026-12-11.md files it as 'not code (a test to design)'"
+    },
+    "w193": {
+      "status": "done",
+      "evidence": "readers-bofm 2725a91 shipped SEAM_W176_TWO_FRAMES (edition-flags.json SEAM_W176_TWO_FRAMES = \"1\"); ledger class W176_COORD_FRAMES_BREAK closed; {FW-KEEP-JD} FW-KEEP-JD carries w193 (a) (atu-method 2d503ef). Live check: Alma 58:20 breaks before 'or when the army had passed by,'"
+    },
+    "w194": {
+      "status": "done",
+      "evidence": "readers-bofm 83864f6 (on main) pinned [a pending retest verse] to three lines, replacing the m146 pin; final-pins.json '1nephi 10:5' cites w194 with stan_lines [0,1,2]; atu-method m153 records it. Live lines NOT read: 1 Ne 10 is blinded, so the live check is by the pin and commit only"
+    },
+    "w195": {
+      "status": "done",
+      "evidence": "final-pins.json 'alma 58:20' cites w195 (Stan's lines 1-3; atu-method 1426a81, gate 59). Live check: Alma 58:20 reads 'And it came to pass that when the Lamanites had passed by, / or when the army had passed by, / Gid and Teomner did rise up from their secret places,' as Stan's three lines"
+    },
+    "w196": {
+      "status": "done",
+      "evidence": "Reversed by w205, then restored by w285 (w205 withdrawn). The modal widening shipped as W285 (readers-bofm f891045, 2026-12-17; edition-flags SEAM_W285_FINITE = \"1\", SEAM_W285_PARTS = \"jd,input\"); ledger class W285_JD_MODALS_NOT_LIVE closed. Live checks: Alma 58:20's last line 'and did cut off the spies of the Lamanites that they should not return to the city.' is joined; Alma 43:40 'And Lehi retained his armies upon the bank of the river Sidon that they should not cross.' is joined"
+    },
+    "w198": {
+      "status": "done",
+      "evidence": "1 Ne 13 split before relatives (readers-bofm 4ef35c3; atu-method gate 61, 47126ac; framework FW-BAR-REL 0ddc073). The book-wide class was withdrawn by w206 (ledger W198_RELATIVE_SPLIT closed: 'w87 (b) governs; no book-wide split'). Live check: 1 Ne 13:5 'Behold the formation of a church / which is most abominable above all other churches, / which slayeth the saints of God,'"
+    },
+    "w200": {
+      "status": "done",
+      "evidence": "readers-bofm 4ef35c3 (1 Ne 13 relatives published); atu-method 1e692bb (FW-BAR-REL); final-pins.json '1nephi 13:29' and '1nephi 13:30'. Live check: 1 Ne 13:29 'which thou hast seen with the Gentiles / which have gone forth out of captivity,' and '/ which were plain unto the understanding of the children of men,' on one line; 1 Ne 13:30 'the Gentiles / who have gone forth out of captivity,'"
+    },
+    "w202": {
+      "status": "done",
+      "evidence": "readers-bofm 4ef35c3; atu-method 1e692bb; pin '1nephi 13:29'. Live check: 1 Ne 13:29 'according to the plainness which is in the Lamb of God / --because of these things which are taken away out of the gospel of the Lamb,'"
+    },
+    "w203": {
+      "status": "done",
+      "evidence": "readers-bofm 4ef35c3 and pin '1nephi 13:30'; atu-method 1e692bb. Live check: 1 Ne 13:30 'who have gone forth out of captivity, / and have been lifted up by the power of God above all other nations,' (break before 'and have been lifted up'; that line whole, as the 2026-12-10 correction requires)"
+    },
+    "w204": {
+      "status": "done",
+      "evidence": "Stan's sites built (readers-bofm 4ef35c3; atu-method aed7aba carried w204 and updated the gate lenses). The general reading and the book reach were withdrawn by w206 (atu-method eb6d2c5; ledger W198_RELATIVE_SPLIT closed). Live check: 1 Ne 13:30 'upon the face of the land / which is choice above all other lands, / which is the land that the Lord God hath covenanted with thy father ...'"
+    },
+    "w205": {
+      "status": "none",
+      "reason": "Withdrawn by w285 (2026-12-11). It was built and published, then undone (readers-bofm e2c16a7 undo release; ledger W205_FINITE_PURPOSE_BREAKS closed as superseded)"
+    },
+    "w206": {
+      "status": "done",
+      "evidence": "Ordered work was to strike the general w198 / w200 / w204 sentences in FW-BAR-REL: atu-method eb6d2c5; {FW-BAR-REL} now reads 'The general reading of w198 / w200 / w204 (every relative on a noun may start a line) is withdrawn.' The row orders no build beyond w87 (b); w87 (b) / w178 (a)'s own build (SEAM_W87B, unshipped) is tracked separately as W87B_SHORT_DESCRIBING_REL. The row is still marked unaudited"
+    },
+    "w207": {
+      "status": "owed",
+      "tracker": "Ledger class W226_COMMA_WEAK_WEIGHT (owed, covers w207/w226; reach report waits on the stripped-text parse, m160) and readers-bofm Open-Work.md:846. Done part: framework FW-PUNCT / FW-BAR-REL carry it (atu-method f26aa8c; {FW-BAR-REL}, :569). Not built: no reach report, no engine weight"
+    },
+    "w208": {
+      "status": "none",
+      "reason": "Withdrawn by w284 (2026-12-11). Built and published, then undone in readers-bofm e2c16a7; ledger W208_ASIDE_IN_SUBJECT_BREAKS closed"
+    },
+    "w210": {
+      "status": "done",
+      "evidence": "atu-method 0ccf403 ('w210 dropped; relative tags are query-only'); readers-bofm 303141e, Open-Work.md:848 ('provisional identifying / describing tags are for queries only; no line rule may read them'). The order was docs-only"
+    },
+    "w211": {
+      "status": "none",
+      "reason": "Withdrawn by w254 (2026-12-10). Published (fe77cfa), then the step was turned off (3a88c45) and the openings rejoined (350fb57); ledger W211_OPENING_CLAUSE_BREAKS closed. The fronted-clause break now comes from w319 (b) / w332 (a)"
+    },
+    "w212": {
+      "status": "none",
+      "reason": "Superseded: terms replaced by w287 (then w296). Published under w212 (3c3b5ac), then replaced by the w212b release on w296's terms (f086180); SEAM_W212_ACCORDING_TO is in edition-flags 'retired'"
+    },
+    "w213": {
+      "status": "none",
+      "reason": "Orders nothing to build ('atu-method, readers-bofm: no line-grouping layer'); {FW-COMPLETE} records it (atu-method 0ed5862)"
+    },
+    "w214": {
+      "status": "done",
+      "evidence": "Built and published on Stan's word (readers-bofm eb4509c). The part where nothing comes between was withdrawn by w254 (step off 3a88c45, openings rejoined 350fb57; ledger W214_AICTP_LONG_OPENINGS closed). The surviving part (an opening with a setting or absolute between) is live through w215's step (SEAM_W215_STACKED = \"1\"). Live check: Alma 56:1 '... of the reign of the judges, / on the second day in the first month, / Moroni received an epistle ...'"
+    },
+    "w215": {
+      "status": "done",
+      "evidence": "edition-flags.json SEAM_W215_STACKED = \"1\" (added readers-bofm 2eff557; parse-based absolute d5f9eba); ledger W215_STACKED_SETTINGS closed done. Live check: Alma 16:1 '... over the people of Nephi, / on the fifth day of the second month, / there having been much peace in the land of Zarahemla, / ... / there was a cry of war heard throughout the land.'"
+    },
+    "w217": {
+      "status": "none",
+      "reason": "Follow column orders only wiki work (show Stan the 4 open sites) and says 'nothing for atu-method or readers-bofm yet'"
+    },
+    "w218": {
+      "status": "done",
+      "evidence": "Built switch off with reach by phrase type (readers-bofm a21131a, cb68a69), then published for Stan's chosen types (b736e4d; edition-flags SEAM_W218_SINGLES = \"1\"); {FW-KEEP-SCOPE} (atu-method 9208c7c); ledger W218_PHRASE_BREAK_PAST_10_WORDS closed done. Live check: Ether 2:8 breaks before 'the true and only God,'"
+    },
+    "w219": {
+      "status": "done",
+      "evidence": "Framework carries it (atu-method 3170e7f; {FW-PURPOSE-TO}). Built: renaming and 'to' phrases as SEAM_W218_SINGLES = \"1\" (readers-bofm b736e4d); series redirected by w223 to SEAM_SERIES_IN_TWOS = \"1\" (3afa951). Live check: Ether 2:8 renaming break before 'the true and only God,'"
+    },
+    "w221": {
+      "status": "done",
+      "evidence": "Ordered framework only: atu-method 6f0faef and {FW-PURPOSE-TO} ('Pairs stay joined ... This is w221'), scope quote added 132ea3b / 215c4c8"
+    },
+    "w222": {
+      "status": "done",
+      "evidence": "readers-bofm 622c5bf published repeated openers in 12 verses; SEAM_W222_OPENERS in edition-flags 'retired'; {FW-OPENER}; ledger W222_REPEATED_OPENERS closed done. Live check: 2 Ne 13:5 'every one by another, / and every one by his neighbor;'"
+    },
+    "w223": {
+      "status": "done",
+      "evidence": "Framework carries it ({FW-PURPOSE-TO} and FW-LIST-DEFAULT :490). Built and published as lists in twos (readers-bofm 3afa951; SEAM_SERIES_IN_TWOS = \"1\"). Live check: Hel 1:14 'and armed them with swords, and with cimeters / and with bows, and with arrows, / and with head-plates, and with breastplates,'"
+    },
+    "w225": {
+      "status": "none",
+      "reason": "Superseded by w288 (c) (2026-12-12): replaced by a one-edge layout. w225 itself was built and published (readers-bofm 9bd16bc, 9 verses; SEAM_W225_ADVERBIAL = \"1\" still on); retiring it and building w288 is owed under ledger class W225_ADVERBIAL_IN_SUBJECT"
+    },
+    "w226": {
+      "status": "owed",
+      "tracker": "Ledger class W226_COMMA_WEAK_WEIGHT (owed; no reach report; waits on the stripped-text parse, m160 / PARSE_ON_PUNCTUATED_TEXT) and readers-bofm Open-Work.md:846. Framework part done (atu-method f26aa8c; FW-PUNCT {FW-PUNCT})"
+    },
+    "w228": {
+      "status": "none",
+      "reason": "Closed as overtaken by w257; follow column says 'no build'"
+    },
+    "w229": {
+      "status": "none",
+      "reason": "Withdrawn by w254, never built (ledger W229_LONG_OPENINGS closed; only a read-only reach existed)"
+    },
+    "w231": {
+      "status": "done",
+      "evidence": "readers-bofm 69df158 and e561496 published the set expressions; SEAM_W231_SET_EXPRESSIONS in edition-flags 'retired'; ledger W231_SET_EXPRESSIONS closed done. Live check: 3 Ne 12:19 'and come unto me with a broken heart and a contrite spirit.' whole; Mormon 9:11 'even the God of Abraham, and the God of Isaac, and the God of Jacob;' whole"
+    },
+    "w232": {
+      "status": "none",
+      "reason": "Follow column: 'nothing to build'"
+    },
+    "w233": {
+      "status": "owed",
+      "tracker": "Ledger class OUTER_RULED_BREAKS_SHUT (owed): the engine's outer-bound both-parts test still shuts breaks a ruling names. Done part: framework §2.1 guard and FW-SIZE-OUTER (atu-method 16c4871; {FW-SIZE-OUTER}, :447 FW-TEST-W233); the because-of class shipped (readers-bofm 22663cb, SEAM_OUTER_RULED_PHRASE = \"1\"). Lists (w223/w265) and describing relatives are not built, and no reach report exists"
+    },
+    "w234": {
+      "status": "owed",
+      "tracker": "UNTRACKED: atu-method holds the approved site sentence ('The text is set in sense lines: meant to represent a single thought unit.') only in its generated Rulings.md mirror; the sentence is on no site and no Open-Work, ledger or pending-decision line tracks placing it once Stan says"
+    },
+    "w235": {
+      "status": "owed",
+      "tracker": "Ledger class OUTER_RULED_BREAKS_SHUT (owed). Done part: framework (atu-method ebe810e; framework §1 (Purpose), :285, :448); because-of breaks past the bound shipped (readers-bofm 22663cb, SEAM_OUTER_RULED_PHRASE = \"1\"). Lists, according-to and describing-relative breaks past the bound are still shut by the outer test"
+    },
+    "w236": {
+      "status": "done",
+      "evidence": "readers-bofm 0e9686a built the bar (set_expressions.py and seam_sim FW-THAT-WHICH); ledger W236_THAT_WHICH_BAR closed done. The ruling moves no published line (173 adjacent, 0 split)"
+    },
+    "w237": {
+      "status": "none",
+      "reason": "Follow column names only wiki pages (`seam`, `line-rules`; 'no break it plainly changes'). It was a guard on the W205 build, which w285 withdrew (ledger W237_THAT_CONTENT_NOT_PURPOSE closed). Framework FW-THAT-CONTENT ({FW-THAT-CONTENT}) records it anyway"
+    },
+    "w238": {
+      "status": "done",
+      "evidence": "readers-bofm 08158b8 (Alma 60:13, Mormon 9:31, 2 Ne 24:29); edition-flags SEAM_W238_DENIED = \"1\" (narrowed to SEAM_DENIED_LIST = \"1\", a84); ledger W238_DENIED_REASON_JOIN closed done. Live check: Alma 60:13 'therefore ye need not suppose that the righteous are lost because they are slain;' is one line"
+    },
+    "w239": {
+      "status": "none",
+      "reason": "Follow column: `seam`, `line-rules` · no build (rewords the relative test; no cue, lean or bar changes)"
+    },
+    "w240": {
+      "status": "done",
+      "evidence": "readers-bofm a37ce5a (11 verses; SEAM_W240_ONE_NOT, now in edition-flags 'retired'); second-negative fix e08fcd9; ledger W240_ONE_NOT_PAIR_JOIN closed done. Live check: Alma 26:19 'yea, why did he not let the sword of his justice fall upon us, and doom us to eternal despair?' is one line"
+    },
+    "w241": {
+      "status": "done",
+      "evidence": "atu-method d7de2eb; {FW-SEAM-SF} and :168 ('Alma 47:2 ... w241 ... its published lines stand'); final-pins.json 'alma 47:2' holds Stan's lines. Live check: Alma 47:2 'And it came to pass that they would not, / or the more part of them would not, / obey the commandments of the king.' (w349, which re-rules w241, is pending; ship hold in force)"
+    },
+    "w242": {
+      "status": "owed",
+      "tracker": "Ledger class W306_BELOW_BOUND_NOT_FORCED (owed) and readers-bofm Open-Work.md:179 ('w242 (a) / w306 (a) is unbuilt ... 4 Ne 1:15 is joined at 27'). Done part: past the outer bound the because-of break shipped (readers-bofm 22663cb, SEAM_OUTER_RULED_PHRASE = \"1\"; live 3 Ne 2:13 '... with utter destruction / because of this war, which had become exceedingly sore.'). Below the bound it is not built; the relative-closing exception is still open for Stan"
+    },
+    "w243": {
+      "status": "owed",
+      "tracker": "UNTRACKED: the engine step (past about 14 words, break only before a phrase shown not needed) is not built. Framework carries it (atu-method 0ed5862; {FW-UNSURE} says 'Not built: the engine step waits on the required-phrase tag (w220, Waiting)'), and readers-bofm has read-only previews only (bc1608d, db1d583). No ledger class, owed-register row or Open-Work line; the weak-break class is not yet defined or counted"
+    },
+    "w244": {
+      "status": "done",
+      "evidence": "atu-method 3ec13f7 (canon w244) and 8370b12 (struck 'in doubt take the break'); framework {FW-UNSURE} ({FW-UNSURE} and the FW-UNSURE rule); readers-bofm ab170aa re-worded the hold reasons under FW-UNSURE; ledger REVIEW_VERDICT_RUNS_AS_BAR closed on it"
+    },
+    "w245": {
+      "status": "done",
+      "evidence": "readers-bofm 997f08f pinned it (final-pins.json '2nephi 12:14' cites w245); atu-method 85909df. Live check: 2 Ne 12:14 'And upon all the high mountains, / and upon all the hills, / and upon all the nations which are lifted up, / and upon every people;'"
+    },
+    "w246": {
+      "status": "done",
+      "evidence": "readers-bofm 997f08f (pin '2nephi 12:15' cites w246); atu-method e886ebd. Live check: 2 Ne 12:15 'And upon every high tower, / and upon every fenced wall;'"
+    },
+    "w247": {
+      "status": "done",
+      "evidence": "readers-bofm e561496 pinned both (pins '2nephi 28:26' and '2nephi 29:7' cite w247); atu-method 3b66d36, {FW-OPENER}. Live check: 2 Ne 28:26 'and denieth the power of God, / and the gift of the Holy Ghost!'; 2 Ne 29:7 'and that I rule in the heavens above / and in the earth beneath;'"
+    },
+    "w248": {
+      "status": "done",
+      "evidence": "readers-bofm e561496 pinned both (pins 'alma 43:10' and '1nephi 3:24' cite w248); atu-method 1408db7. Live check: Alma 43:10 'For they knew that if they should fall into the hands of the Lamanites,' joined; 1 Ne 3:24 checked live (frozen chapter)"
+    },
+    "w249": {
+      "status": "done",
+      "evidence": "atu-method {FW-GOLD} (m159): the verse readings w245 to w249 stand as rulings; 1 Ne 3:24 checked live (frozen chapter)"
+    },
+    "w250": {
+      "status": "done",
+      "evidence": "atu-method {FW-DEPLOY} {FW-DEPLOY} states w250; readers-bofm 0a3e5e9 (publish fails if a ruled verse case is not shown; ruled steps run after the holds); ledger HOLDS_BLOCK_RULED_CHANGES closed done. Note: holds still keep some ruled moves out (Alma 19:14 under w293, 3 Ne 12:2 under w289)"
+    },
+    "w251": {
+      "status": "done",
+      "evidence": "atu-method {FW-RELEASE-BATCH} states the batch-release rule; held-verse batches released after both lenses: readers-bofm c7cd5c7 (m204 waves 1-3, 226 verses), bd0b4b8 (53), da20a6a (wave 4, 127). Remaining holds are tracked under ledger NOT_ONE_BUILD_FROM_CURRENT_RULES"
+    },
+    "w252": {
+      "status": "done",
+      "evidence": "as reversed 2026-12-14: edition-flags SEAM_W252_OATH = \"1\" (built de73495, shipped fd46d2a as a86); {FW-HENDIADYS}; 1 Ne 3:15 and 4:32 checked live (frozen chapter)"
+    },
+    "w253": {
+      "status": "none",
+      "reason": "withdrawn by w254, never built (ledger W253_LONG_SUBJECT closed superseded; {FW-LONG-SUBJ})"
+    },
+    "w254": {
+      "status": "done",
+      "evidence": "atu-method {FW-COMPLETE} {FW-COMPLETE} (amended by w319 (b)); readers-bofm 3a88c45 (w211/w214 steps off) and 350fb57 (openings rejoined in 306 verses, released by w258); live 2 Ne 9:44 keeps 'know ... that the God of Israel' on one line"
+    },
+    "w255": {
+      "status": "owed",
+      "tracker": "ledger W255_WITNESSES_NOT_BUILT (step 7 of the parse priority; TF 1.1 has no witness features)"
+    },
+    "w256": {
+      "status": "owed",
+      "tracker": "ledger unshipped_switch_status SEAM_W256 (AWAITING-GATE) and W256_OPEN_RELATIVE_LEAN_NOT_BUILT; readers-bofm Open-Work l.194. Built c3c708f, default off; not in edition-flags.json"
+    },
+    "w257": {
+      "status": "none",
+      "reason": "side-by-side and protection superseded by w262 (ledger W257_SIDE_BY_SIDE_NOT_BUILT closed superseded)"
+    },
+    "w258": {
+      "status": "done",
+      "evidence": "readers-bofm 350fb57 published the w254 rejoins (306 verses) through atu-method's gate sec. 88; 6-stan-edits refresh built and run after each gold push (readers-bofm 56ec599, sync_v6 --refresh). Its protection clause was superseded by w262"
+    },
+    "w259": {
+      "status": "done",
+      "evidence": "edition-flags SEAM_PURPOSE_TO_JOIN = \"1\" (d6d4cdd) and SEAM_PURPOSE_TO_BETWEEN = \"1\" (the 2026-12-16 describing-relative reading); readers-bofm 2863648 published 230 verses; live Alma 1:2 keeps 'there was a man brought before him to be judged,' on one line"
+    },
+    "w261": {
+      "status": "owed",
+      "tracker": "ledger REL_PAIR_SENT_THROUGH_M107: FW-REL-PAIR has no engine code (SEAM_REL_PAIR built default off, not in edition-flags); the published joins (90ab6d2, 127 verb-pair verses; live Alma 1:2 'a man who was large, and was noted for his much strength.') reached the edition as pins. Object case: SB_PRED_PAIR_IN_RELATIVE"
+    },
+    "w262": {
+      "status": "done",
+      "evidence": "atu-method {FW-HANDSET} {FW-HANDSET} (amended by w314); readers-bofm 2863648 published the w259 joins with the formerly hand-set verses included, and 350fb57 the w254 rejoins"
+    },
+    "w263": {
+      "status": "done",
+      "evidence": "edition-flags SEAM_FW_SHARED_WORD = \"1\" (shipped in the m207 bundle 024d7e9 / 6581506; ledger FW_SHARED_WORD_NOT_IN_ENGINE closed 2026-12-18, verified live); first published in 90ab6d2; live Alma 1:5 'they began to support him and give him money.' on one line"
+    },
+    "w264": {
+      "status": "owed",
+      "tracker": "ledger W264_OPENING_END_NOT_REPRODUCED (the no-holds build loses the published breaks at Alma 1:1, 51:1, 57:28, 59:1, Mosiah 25:17); also rulings-execution m184. Live 1 Ne 18:4 keeps the ruled layout"
+    },
+    "w265": {
+      "status": "owed",
+      "tracker": "ledger W265_LIST_DEFAULT_REACH_ONLY (w265.py reach-only, 9cd6b4d; no publish step, no reach report to Stan) and OUTER_RULED_BREAKS_SHUT"
+    },
+    "w266": {
+      "status": "done",
+      "evidence": "readers-bofm 28fd7cf and a4b152d: README {FW-BAR-CORREL}-137 claims only that the 1830 wording is public domain and the 2020 status is not established; TF 0.2 kept private (ledger TF_STALE_REPLACE closed). The permission request was overtaken by w269 ({FW-RELEASE-BATCH})"
+    },
+    "w267": {
+      "status": "done",
+      "evidence": "SEAM_REL_WHICHNOUN shipped in readers-bofm 90ab6d2 (now in edition-flags 'retired'), 13 which+noun verses published after Stan's yes (atu-method gates sec. 95, 101); {FW-WHICH-NOUN} {FW-WHICH-NOUN}; live Jacob 4:9 'which earth was created by the power of his word.' and Alma 31:3 'which wilderness was full of the Lamanites.' on their own lines"
+    },
+    "w268": {
+      "status": "done",
+      "evidence": "readers-bofm 90ab6d2 published the verb-pair joins with the named cases held; live 2 Ne 9:51 keeps 'that which perisheth not, / neither can be corrupted', and 3 Ne 19:14, Alma 34:35, 41:7, Hel 7:5 keep their breaks. Residual: 2 Ne 9:51's hold reason still reads 'regeneration 2026-12' and ruled-cases.tsv has no row (ledger REL_PAIR_SENT_THROUGH_M107 note, 2026-12-17)"
+    },
+    "w269": {
+      "status": "owed",
+      "tracker": "ledger REBUILD_ON_1830_BASE (the base swap; step 1 alignment only, 15789be); v5-published is still the 2020 text"
+    },
+    "w270": {
+      "status": "none",
+      "reason": "edition superseded by w272 (Rulings.md row 491)"
+    },
+    "w271": {
+      "status": "owed",
+      "tracker": "ledger REBUILD_ON_1830_BASE step (2) (w280 departure candidates); no departure list exists yet; amended by w280"
+    },
+    "w273": {
+      "status": "owed",
+      "tracker": "ledger REBUILD_ON_1830_BASE (the 1830 base build; its plan names wording only, not punctuation, capitals or paragraphs)"
+    },
+    "w274": {
+      "status": "owed",
+      "tracker": "ledger REBUILD_ON_1830_BASE (the 1830 base build; its plan names wording only, not spelling)"
+    },
+    "w275": {
+      "status": "owed",
+      "tracker": "ledger REBUILD_ON_1830_BASE (the 1830 base build; its plan does not name headings or summaries; the live pages carry the reader's own pericope headers)"
+    },
+    "w276": {
+      "status": "owed",
+      "tracker": "UNTRACKED: the Modern setting does not swap saith -> says or which (of people) -> who (0 data-orig=\"saith\" and 0 data-orig=\"which\" swaps in readers-bofm books/*.html); no ledger, Open-Work or task line names w276"
+    },
+    "w277": {
+      "status": "done",
+      "evidence": "readers-bofm 481d1f9 removed data/text-files/lds-scriptures.txt from the public repository (no longer tracked); {FW-RELEASE-BATCH}"
+    },
+    "w278": {
+      "status": "done",
+      "evidence": "v5-published is still the 2020 text (files *-2020-sb-v5.txt; README l.134); {FW-RELEASE-BATCH}; m161 holds the 2020 files until the swap commit"
+    },
+    "w279": {
+      "status": "owed",
+      "tracker": "ledger REL_PAIR_SENT_THROUGH_M107 (FW-REL-PAIR, which carries w279, has no engine code; SEAM_REL_PAIR default off). Published part done: readers-bofm 194f900 and 90ab6d2 (gates sec. 99-100); live Ether 7:21, Ether 13:30 and Mosiah 11:9 keep their 'in which' / 'all of which' pairs on one line"
+    },
+    "w280": {
+      "status": "owed",
+      "tracker": "ledger REBUILD_ON_1830_BASE step (2) (w280 departure candidates); no departure list exists yet"
+    },
+    "w281": {
+      "status": "owed",
+      "tracker": "ledger REBUILD_ON_1830_BASE step (2) (w281 copy variants); no copy-difference list exists yet"
+    },
+    "w282": {
+      "status": "owed",
+      "tracker": "ledger W282_ASIDE_CONTENT_JOIN_GAP (the content-clause join is not enforced where an aside stands between verb and clause; also M204_RELEASE_LENS_REJECTS' w282 group, 7 held verses). Release drop done: seam_sim.py l.7175 W124 = False, l.12935 shape (a) dropped; undo release e2c16a7. Amended by w313 (2) (b)"
+    },
+    "w283": {
+      "status": "done",
+      "evidence": "atu-method {FW-REL-PAIR} carries w283 (FW-REL-PAIR unchanged); ledger REL_PAIR_SENT_THROUGH_M107 lists the four as must-nots; live 2 Ne 4:34 'man / or maketh flesh his arm.', 2 Ne 9:16, 2 Ne 28:31 and 1 Ne 21:1 keep their second-verb breaks"
+    },
+    "w284": {
+      "status": "done",
+      "evidence": "readers-bofm e2c16a7 (undo release, 123 verses) removed SEAM_W208_ASIDE from edition-flags (absent now); ledger W208_ASIDE_IN_SUBJECT_BREAKS closed superseded"
+    },
+    "w285": {
+      "status": "done",
+      "evidence": "readers-bofm e2c16a7 undo release (SEAM_W205_PURPOSE removed); edition-flags SEAM_W285_FINITE = \"1\" (8088eb0), SEAM_W285_PARTS = \"jd,input\" (f891045); live Mosiah 24:15 'did strengthen them that they could bear up their burdens with ease,' on one line"
+    },
+    "w286": {
+      "status": "done",
+      "evidence": "atu-method {FW-GUARD-BC} and {FW-GUARD-STATUS} cite w286 (a) for the backward-containment guard (FW-GUARD-BC / m156), commit 5337cdb. Note: atu-method Rulings.md row 507 marks w286 'reversed by w287', which the w287 row does not support"
+    },
+    "w287": {
+      "status": "none",
+      "reason": "its terms were replaced by w296 (a) before any build; the rule shipped on w296's terms (readers-bofm f086180, w212b)"
+    },
+    "w288": {
+      "status": "owed",
+      "tracker": "ledger W225_ADVERBIAL_IN_SUBJECT and readers-bofm Open-Work l.54-55: SEAM_W225_ADVERBIAL = \"1\" still ships the two-edge layout; no w288 build exists. Framework done (211150d, {FW-RBAR-SUBJ})"
+    },
+    "w289": {
+      "status": "owed",
+      "tracker": "UNTRACKED: the readers-bofm check of 3 Ne 12:2 is not done; live still joins the two-member that-series that a32 splits under w289 (verse is ud-fold-held). Framework part done (7ce488d; {FW-SIZE-OUTER}, {FW-WT-SHAREDAUX}); the other five short-pair sites split live"
+    },
+    "w290": {
+      "status": "done",
+      "evidence": "atu-method 62e637c replaced the six NEEDS-RULING marks; {FW-BARS}, 304, 337, 340, 387, 389 carry '[Ruled w290 (a) ...]'"
+    },
+    "w291": {
+      "status": "done",
+      "evidence": "atu-method e1d183c; {FW-BARS} {FW-WITNESS} carries w291 (b)"
+    },
+    "w292": {
+      "status": "owed",
+      "tracker": "UNTRACKED: the readers-bofm build that drops published breaks at seams the rules neither open nor bar on lines past the bound, with its reach report. Framework part done ({FW-SIZE-OUTER}); no build commit; nearest ledger class UNLICENSED_INPUT_BREAK does not cite w292"
+    },
+    "w293": {
+      "status": "owed",
+      "tracker": "UNTRACKED: the reach's moves are not published: live Alma 15:18 and Alma 19:14 still run the bare absolute into its main clause (19:14 is switch-gate-held; 15:18 unchanged since 387b213). Framework part done (535afd1, c8292ea; {FW-COMPLETE})"
+    },
+    "w294": {
+      "status": "owed",
+      "tracker": "ledger M204_RELEASE_LENS_REJECTS (group 'auxiliary cut before an interposed piece, w294 (b)', 13 held verses) covers part. UNTRACKED: the general w294 (b) build and its verse report; Jacob 5:3 and Jacob 3:10 pins (m142, m150) still break before the piece live. Framework done (d7de2eb, {FW-COMPLETE})"
+    },
+    "w295": {
+      "status": "owed",
+      "tracker": "UNTRACKED: live Alma 13:13 still splits 'that ye may also enter into that rest.' from its pair; no hold or ledger line names it. 2 Ne 8:16 and Alma 19:22 join live; undo-held.txt keeps the whole-list cases"
+    },
+    "w296": {
+      "status": "done",
+      "evidence": "readers-bofm f086180 published the w212b step on w296's terms (49 verses; SEAM_W212_ACCORDING_TO in edition-flags 'retired'); atu-method e7e1ece cleared the NEEDS-RULING mark; live Jacob 4:9 'according to his will and pleasure?' on its own line. Residual engine class OUTER_RULED_BREAKS_SHUT (past the bound) is owed"
+    },
+    "w297": {
+      "status": "none",
+      "reason": "its release order was replaced by Stan's m175 (a) (atu-method, 2026-12-12): the four verses stay in set-expressions-held.txt. That hold's reason text predates w297 and does not cite it, and m175's premise that all four are published broken does not hold for Hel 16:18 (joined live)"
+    },
+    "w298": {
+      "status": "done",
+      "evidence": "C5 and C6a ran on the Book of Mormon and were audited before any parse use (atu-method 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md; rulings-execution m173 done; nothing entered the live parse); C6b/C7 stay query-only (ledger LEVER2_C6_C7_TRIAL_NOT_STARTED closed; redesign vs drop pending m202)"
+    },
+    "w299": {
+      "status": "owed",
+      "tracker": "ledger SEAM_LEST_FEAR_LIST_MISSES (owed-register probe NOT done). Part built: framework FW-THAT-CONTENT carries w299 (a) (atu-method a44035e, {FW-THAT-CONTENT}). Engine join owed: LEST_FEAR still lexical; live v5-published still breaks before 'lest' at 1 Ne 18:10, 20:5, Alma 36:11, 50:28, Hel 4:20 (checked this session)."
+    },
+    "w301": {
+      "status": "done",
+      "evidence": "atu-method 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md l.3 and {FW-SIZE-OUTER} run the slice protocol on w301 (b)'s rule (commit 10afd29); nothing further ordered (agree-item slice is Stan's to call)."
+    },
+    "w303": {
+      "status": "owed",
+      "tracker": "atu-method rulings-execution.json m198 (owed) and gold-study-build-plan-2026-12-13.md items (a)/(d). Part built: publication layer live (readers-bofm 97efe93, gold_layer.py; chapters published e.g. c0b148c), export scorer gold_study_score.py (13977a8). Owed: per-gap rule trace (build plan (a), staged by m198, not built) and error analysis by cause / book-wide search (build plan (d), waits on parse cleanup and TF rebuild)."
+    },
+    "w304": {
+      "status": "done",
+      "evidence": "score-at-close gate: atu-method 986bb49/fbf71d0 (a test chapter unseals only on its w304 score file); retest hold: readers-bofm gold_layer.py pending_draw() l.76-126 keeps a pending draw's shown line (de3d24d); test-chapter export block: atu-method 811e4ce (unscored test chapters sealed out of git), gold_ledger.py withholding (6a17a04)."
+    },
+    "w305": {
+      "status": "done",
+      "evidence": "separate scoring column built: readers-bofm gold_study_score.py READINGS l.70 ('as_marked', 'w305_join_unfiltered', 'awaits_excluded') and the reading-voice column ({FW-SIZE-OUTER}-41); chapter-end review dropped per the 2026-12-15 amendment (atu-method gold-study skill ecb1d87). Note: the 'nothing between' filter is not built (the column is labeled unfiltered)."
+    },
+    "w306": {
+      "status": "owed",
+      "tracker": "ledger W306_BELOW_BOUND_NOT_FORCED (owed) and readers-bofm Open-Work 'engine's whole-verse lines' item 5 ('w242 (a) / w306 (a) is unbuilt'). Part built: {FW-HANDSET} reads w242 on length alone (atu-method ce5ff6f); seam_sim _w130_cut20 (W130_CUT_SYL=20, shipped with SEAM_W130) only releases the seam below the bound, so the break is not taken by default. Live 4 Ne 1:15 keeps its trailing 'because of' phrase on a 27-word line (its noun carries a relative, w242's exemption still open)."
+    },
+    "w307": {
+      "status": "owed",
+      "tracker": "ledger SB_PRED_PAIR_IN_RELATIVE (owed; exit for the [a pending retest verse] pin). w261's object-relative case is not built: live Mormon 3:16 still splits 'the things which I saw / and heard' (checked this session), the move w307 named. Framework {FW-REL-PAIR} carries the reading."
+    },
+    "w308": {
+      "status": "owed",
+      "tracker": "ledger W108_EXTRAPOSED_SUBJECT (owed) and FROM_COMPLEMENT_FORCE_UNGROUNDED (open); readers-bofm Open-Work line 'Not cleared: W108 / W108B wait on Stan's w308' (stale since 2026-12-18). Part built: framework FW-BARS restated (atu-method b656d92, f6e0bb8; {FW-BARS}, {FW-BAR-COMP}, {FW-BASIS}). Not done: W108/W108B and SEAM_FROM_OBJ have not shipped (SEAM_W108 default off at seam_sim l.8967, absent from edition-flags.json); no readers-bofm reach for 'no line moves'."
+    },
+    "w309": {
+      "status": "owed",
+      "tracker": "atu-method rulings-execution.json m187 (owed: TC2-TC7 site inventory and tagging, mechanism code, alternate branches through both lenses). edition-flags.json has no theory-switch list; readers-bofm alternates not built."
+    },
+    "w311": {
+      "status": "done",
+      "evidence": "atu-method framework opening {FW-COMPLETE} and footnote [^18] {FW-BASIS} (ATU may hold several components; commit 9e9e2e4, 0098bc3)."
+    },
+    "w312": {
+      "status": "done",
+      "evidence": "atu-method {FW-COMPLETE} ('a span that is whole in itself ... which may run across several foci (w311, w312)') and {FW-BASIS} (focus in Chafe's narrow sense); commit 9e9e2e4."
+    },
+    "w313": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work 'a85 rebuild on a95' item (align W121_SAYING with framework FW-BAR-COMP's verbs of saying: show, teach, exhort) and 'whole-verse lines' missed seam 3 (persuade). Part done: FW-BAR-COMP {FW-BAR-COMP}-126 amended (atu-method d56263e, 68fa333); SEAM_W121=1 shipped (readers-bofm c7273f8; live Hel 10:11 breaks before 'that thus saith'). Owed: W121_SAYING (seam_sim l.10833) still lacks show, teach, exhort and persuade that the framework class names."
+    },
+    "w314": {
+      "status": "owed",
+      "tracker": "UNTRACKED: readers-bofm's corpus-wide re-grounding or dropping of must-holds that rest only on Stan lines or pins (m191 (3)); only the m190 ship-list switches' fixtures were re-grounded (readers-bofm 3f5271b, e.g. Moroni 8:30 dropped from BA_KEEP). The only note is the follow column of atu-method method-decision-log.md m191 ('Owed: readers-bofm re-grounds or drops Stan-line-only must-holds'); rulings-execution.json marks m191 'none', and no ledger class or Open-Work line names it. m191 logged and m192 ruled (done)."
+    },
+    "w315": {
+      "status": "done",
+      "evidence": "{FW-SEAM-SC} carries the name + the + bare noun default (atu-method e3cbc39); SEAM_W315=1 in edition-flags.json (shipped fd46d2a); live Moroni 8:3 keeps 'unto God the Father' on one line."
+    },
+    "w316": {
+      "status": "done",
+      "evidence": "the gold page (atu-nlp-wiki admin/gold-study/prototype.html) records each chapter's fill source in S.fillOf when a split is drawn, tested by make_test.py l.144; {FW-GOLD} carries w316 (a) (atu-method 0ed5862). Recompute against the raw engine waits on that run, as the ruling says."
+    },
+    "w317": {
+      "status": "done",
+      "evidence": "reopen route: atu-method gold_challenges.py writes backend/replies-atu-method.json with question: True (l.383-390); the page reads replies-<repo>.json (prototype.html {FW-HANDSET}-340); publication layer live (readers-bofm 97efe93, gold_layer.py)."
+    },
+    "w318": {
+      "status": "done",
+      "evidence": "readers-bofm gold_layer.py l.8-9: a 'retest_update' entry republishes the chapter to show a done retest's line (afa589d). No retest done yet, so no line shows it."
+    },
+    "w319": {
+      "status": "done",
+      "evidence": "SEAM_W319=1 with SEAM_W319_LEN=15 in edition-flags.json (shipped 3498150, a93); {FW-SEAM-SA-SERIES}, {FW-COMPLETE}, {FW-COMPLETE}, {FW-KEEP-JD} (atu-method cfe9b32); live Mosiah 8:6 breaks after 'as soon as Ammon had read the record,'."
+    },
+    "w320": {
+      "status": "done",
+      "evidence": "SEAM_W320=1 in edition-flags.json (shipped 48b1831, a89); {FW-SEAM-SG-RETIRED}, {FW-SEAM-SG-RETIRED}, {FW-RBAR-SUBJ} (atu-method 7775ca4, c046e4b); live Alma 3:22 'Now Alma himself / being afflicted with a wound / did not go up'."
+    },
+    "w321": {
+      "status": "owed",
+      "tracker": "ledger unshipped_switch_status SEAM_W321 ('IN-BATCH - a92 ruled yes'); readers-bofm Open-Work 'SEAM_W321 narrowed ... a92 asks Stan to ship it' and the 'built and approved but never shipped' queue. Part done: framework FW-BAR-COMP {FW-COMPLETE} (atu-method 8e9a89a, 17c425b); narrowed switch built default off (readers-bofm 9871e73). Not shipped: SEAM_W321 absent from edition-flags.json; live Alma 36:30 and Ether 12:35 (its two movers) are still joined before 'that'."
+    },
+    "w322": {
+      "status": "done",
+      "evidence": "SEAM_W322=1 in edition-flags.json (shipped a0a9f2e, a91); {FW-HANDSET} (atu-method e599a70, 5e1b7f9); live Hel 4:21 'the prophecies of Alma, / and also the words of Mosiah;'."
+    },
+    "w323": {
+      "status": "done",
+      "evidence": "atu-method gold-study skill (.claude/skills/gold-study/SKILL.md) reads backend/retest-exposed-atu-wiki.json, keyed per draw (3186133, 4f7f96d); readers-bofm gold_import docstring (3aa29f7); holds unchanged as ordered."
+    },
+    "w324": {
+      "status": "done",
+      "evidence": "SEAM_W324=1 in edition-flags.json (shipped 48b1831, a89); {FW-SEAM-SG-RETIRED}, {FW-RBAR-SUBJ} (atu-method 73de903); live Hel 1:21 'Pacumeni, / who was the chief judge, / did flee'."
+    },
+    "w325": {
+      "status": "done",
+      "evidence": "run merge built in SEAM_W324 (readers-bofm 4d37e92, an ancestor of the 48b1831 ship); {FW-SEAM-SG-RETIRED} (atu-method 86402fd). Its named site Mosiah 3:5 is in a frozen chapter (gold stands)."
+    },
+    "w326": {
+      "status": "done",
+      "evidence": "built in SEAM_W324 (readers-bofm 1eca592, ancestor of ship 48b1831); {FW-SEAM-SG-RETIRED} (atu-method 2cd6746); live 2 Ne 6:8 has no break before 'from whence', and 3 Ne 2:9 keeps the nested relative on its outer line."
+    },
+    "w327": {
+      "status": "done",
+      "evidence": "built in SEAM_W320 (readers-bofm 1eca592, ancestor of ship 48b1831); {FW-SEAM-SG-RETIRED} (atu-method 2cd6746); live Mosiah 20:13 'he having received a wound / has fallen' and Alma 2:4 'he, being a wicked man, / would deprive'."
+    },
+    "w328": {
+      "status": "done",
+      "evidence": "SEAM_W322_BOTH folded into SEAM_W322, shipped a0a9f2e; {FW-HANDSET} and {FW-TEST-FWD}'s 15:14 sentence amended (atu-method 2cd6746); live Mosiah 22:14 joins 'and also the records', 1 Ne 15:14 breaks before 'and also to the knowledge'."
+    },
+    "w329": {
+      "status": "done",
+      "evidence": "SEAM_W319 widened (readers-bofm 887f37c) and shipped with SEAM_W319_LEN=15 (3498150); {FW-KEEP-JD}-330 (atu-method 59dd82a); live Alma 7:16 breaks before 'the same will remember' (verse held)."
+    },
+    "w331": {
+      "status": "done",
+      "evidence": "framework FW-BAR-COMP {FW-COMPLETE} names the wish frame as not bare, 1 Ne 1:18 its anchor (atu-method ebb1a68); narrowed SEAM_W321 build (readers-bofm 9871e73) and its reach (0dd252c); no line moves by this ruling. The switch's ship is owed under w321."
+    },
+    "w332": {
+      "status": "done",
+      "evidence": "folded into SEAM_W319 (readers-bofm bb09ca0), shipped 3498150; {FW-SEAM-SA-SERIES}, {FW-COMPLETE} (atu-method 2e33106); live Alma 8:8 'when Alma had come to the city of Ammonihah / he began to preach'."
+    },
+    "w333": {
+      "status": "done",
+      "evidence": "atu-method gold_challenges.py l.22 notes the w333 (a) default (a reopened frozen line stays on the reader, no hold); readers-bofm publication layer has no hold for challenges. Note: {FW-GOLD} still says 'What shows while such a line waits is open (w333)'."
+    },
+    "w334": {
+      "status": "owed",
+      "tracker": "readers-bofm edition-flags.json holds['alma 24:17'] ('BOFM-R-FTHAT hold, pending w334 ... published lines kept until w334 is ruled') and Open-Work's formula-'that' parse item. Part done: framework w176 text (atu-method b5d185f, {FW-KEEP-JD}). Owed: the w176 detector change and release of the Alma 24:17 hold (no readers-bofm commit). Live Alma 24:17 and 3 Ne 18:13 already break as ruled."
+    },
+    "w335": {
+      "status": "done",
+      "evidence": "SEAM_W319_LEN length test built (readers-bofm f0fdd31), figure ruled a98 = 15 and shipped (edition-flags SEAM_W319_LEN '15', 3498150); {FW-KEEP-JD} (atu-method ad2c7ff, b76ea34)."
+    },
+    "w337": {
+      "status": "done",
+      "evidence": "atu-method built and ran the a70 prompt under w337's bar: estimation run failed (3b) on C7 (atu-method 96b9489; rulings-execution m200 done), and the fallback (5) applied (ledger A70_QUEUE_UNREAD closed: in-doubt hold stays, gold settles); {FW-SEAM-SA} carries w337 (7) (a7a233c). (6)'s replacement case stays unmet; no further a70 work without a new ask."
+    },
+    "w338": {
+      "status": "done",
+      "evidence": "SEAM_W338=1 in edition-flags.json (shipped 7159eb4); {FW-SIZE-OUTER} (atu-method 9d8a56b, 3cdc5eb); live Alma 24:27 'but there were more than a thousand brought to the knowledge of the truth;' on one line."
+    },
+    "w339": {
+      "status": "done",
+      "evidence": "SEAM_W339=1 in edition-flags.json (shipped 795398d); {FW-BAR-LINEEND}, {FW-UNSURE} (atu-method 3f27148); live Alma 43:46 and Alma 9:13 open the quote line with 'that:'."
+    },
+    "w340": {
+      "status": "owed",
+      "tracker": "readers-bofm Open-Work 'Shipped 2026-12-16' item ('w340 (a)'s word-for-word citations with no person shift stay unbuilt'); seam_sim l.17679 'Not built: a word-for-word citation with no deictic shift'. Part done: framework FW-BAR-LINEEND and citation bullet (atu-method 3f27148, {FW-BAR-LINEEND}, {FW-UNSURE}); SEAM_W339 shipped. Reach expected 0."
+    },
+    "w341": {
+      "status": "done",
+      "evidence": "SEAM_W341=1 in edition-flags.json (shipped 7159eb4); {FW-UNSURE} as a very strong join (atu-method 4a75cf6); live 3 Ne 5:10 now 'which was engraven on the plates ...' on one line (the reach's one mover)."
+    },
+    "w342": {
+      "status": "owed",
+      "tracker": "ledger TWO_RELATIVES_ON_ONE_NOUN (owed); readers-bofm Open-Work 'w342, w343, w345: CLEARED, after wave 2' item 2. Part done: {FW-BAR-REL} (atu-method 8331600). Build not done (no readers-bofm commit)."
+    },
+    "w343": {
+      "status": "owed",
+      "tracker": "ledger W91_NOT_BUILT (owed); readers-bofm Open-Work 'w342, w343, w345: CLEARED' item 3. Part done: {FW-SEAM-SA-SERIES} (atu-method 8331600). Build not done."
+    },
+    "w344": {
+      "status": "owed",
+      "tracker": "ledger W108_EXTRAPOSED_SUBJECT (owed); readers-bofm Open-Work 'Not cleared: W108 / W108B wait on Stan's w308' (stale; w308 ruled 2026-12-18). Part done: {FW-BAR-COMP} predicand wording and force (atu-method 8331600, f6e0bb8). Not shipped: SEAM_W108/W108B default off; live Alma 37:12 still 'And it may suffice / if I only say'."
+    },
+    "w345": {
+      "status": "owed",
+      "tracker": "ledger W212B_ALMA_62_28_HOLD and W212B_GUARD_B_ENOS_1_18 (owed); readers-bofm Open-Work 'w342, w343, w345: CLEARED' item 1. Guard B not rebuilt; Alma 62:28's named hold stands (live 62:28 breaks before 'according to their desires', 29:5 joins)."
+    },
+    "w351": {
+      "status": "done",
+      "evidence": "atu-method 2-evidence/ud-tag-accuracy-2026-12-18.md {FW-SIZE-OUTER} keeps the came-to-pass convention and points at w351 with the GUM convention gap (d13a8b6); nothing moves."
     }
   }
 }

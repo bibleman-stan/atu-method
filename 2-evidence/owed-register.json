@@ -1480,6 +1480,116 @@
       "reach_verses": 6604,
       "age_days": 7,
       "idle_days": 0
+    },
+    {
+      "id": "W83_STANDING_OUTPUT_CHECK",
+      "owner": "atu-method (detector, run every increment)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W147_ETHER_12_3_OVERRIDE",
+      "owner": "readers-bofm (release the overrides.json entry; atu-method gates)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 1,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W192_JOIN_DEFAULT_LIST",
+      "owner": "atu-method (measurement)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 0,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W234_SITE_SENSE_LINE_SENTENCE",
+      "owner": "readers-bofm (place it on the site)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 0,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W243_PAST14_UNNEEDED_PHRASE_BREAK",
+      "owner": "readers-bofm (waits on w220, with Stan as Waiting)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "PARKED 2026-12-18: waits on w220 (the required-phrase tag), Waiting with Stan; framework",
+      "reach_verses": null,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W276_MODERN_SAITH_WHICH",
+      "owner": "readers-bofm (modern-words view)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 167,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W289_3NE_12_2_CHECK",
+      "owner": "readers-bofm (check; the verse is ud-fold-held)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 1,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W292_DROP_UNLICENSED_PAST_BOUND",
+      "owner": "readers-bofm (build with reach report; atu-method gates)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W293_BARE_ABSOLUTE_MOVES",
+      "owner": "readers-bofm (Alma 19:14 is switch-gate-held; release through the lens)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 2,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W295_ALMA_13_13_PAIR",
+      "owner": "readers-bofm (atu-method gates)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 1,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W314_MUST_HOLD_REGROUNDING",
+      "owner": "readers-bofm (corpus-wide pass; atu-method gates)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": null,
+      "age_days": 0,
+      "idle_days": 0
     }
   ]
 }

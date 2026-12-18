@@ -1692,6 +1692,100 @@
         "reach_verses": 6604,
         "owner": "atu-method (owner by w272's own follow-up column: 'atu-method - a proofread 1830 text, then re-parse; nothing publishes until Stan has seen the changes'); readers-bofm builds the base files, the re-parse and the publish",
         "status": "Owed since 2026-12-11, dropped until 2026-12-18. Plan (atu-method): (1) align the wiki's 1830 transcription (derived/datasets/bom-1830-wikisource, the 1830 printing's own chapters, unproofread) word by word to v0's verses (w272: the later chapters and verses); (2) classify every difference: 1830 reading kept (edition change after 1830), transcription error (checked against public-domain 1830 page scans), w280 departure candidate, w281 copy variant; (3) proofread the transcription errors against the scans; (4) readers-bofm builds the 1830 base files, re-parses, and re-keys the lever 2 records; (5) the gold carry-over waits on w346 (open, Stan's); (6) Stan sees the changed wording before anything publishes (w272). Relative-word tagging may run now as a layer on the current text if it is re-keyed to the 1830 wording later and its about 954 sites where 1837 changed which to who/whom are flagged as the editors' relative (atu-nlp-wiki 2026-12-18)."
+      },
+      "W83_STANDING_OUTPUT_CHECK": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w83 owed and tracked nowhere",
+        "verses": "w83 (3): lines holding two own-subject clauses with no edge, checked on every increment",
+        "owner": "atu-method (detector, run every increment)",
+        "status": "Owed: prototyped once (a0bb3c3, miss-audit-bofm-2026-12-04.md), never committed as a detector; build it calibrated and run it at each increment.",
+        "ruling": "w83",
+        "reach_note": "unmeasured: the detector's first run sets it"
+      },
+      "W147_ETHER_12_3_OVERRIDE": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w147 owed and tracked nowhere",
+        "verses": "Ether 12:3 'For he did cry from the morning, / even until the going down of the sun,' split by a v4-editorial overrides.json entry though w147 (a) joins verb-hung ranges below the bound",
+        "owner": "readers-bofm (release the overrides.json entry; atu-method gates)",
+        "status": "Owed: release the override (a87, newer ruling wins), lens the verse, ship.",
+        "ruling": "w147",
+        "reach_verses": 1
+      },
+      "W192_JOIN_DEFAULT_LIST": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w192 owed and tracked nowhere",
+        "verses": "an ordered list of every join-default with the lines it holds (measurement only)",
+        "owner": "atu-method (measurement)",
+        "status": "Owed: generate it from the engine's join-default table plus a reach run; no published line moves.",
+        "ruling": "w192",
+        "reach_verses": 0
+      },
+      "W234_SITE_SENSE_LINE_SENTENCE": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w234 owed and tracked nowhere",
+        "verses": "the approved site sentence: 'The text is set in sense lines: meant to represent a single thought unit.'",
+        "owner": "readers-bofm (place it on the site)",
+        "status": "Owed: Stan approved the sentence; place it on the site (about page or header) and live-check.",
+        "ruling": "w234",
+        "reach_verses": 0
+      },
+      "W243_PAST14_UNNEEDED_PHRASE_BREAK": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w243 owed and tracked nowhere",
+        "verses": "the engine step: past about 14 words, break only before a phrase shown not needed",
+        "owner": "readers-bofm (waits on w220, with Stan as Waiting)",
+        "status": "PARKED 2026-12-18: waits on w220 (the required-phrase tag), Waiting with Stan; framework.md FW-CLAUSE-END area says 'Not built'.",
+        "ruling": "w243",
+        "reach_note": "unmeasured: waits on the required-phrase tag (w220)"
+      },
+      "W276_MODERN_SAITH_WHICH": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w276 owed and tracked nowhere",
+        "verses": "the Modern setting swaps saith -> says and which (of people) -> who; today 0 such swaps in books/*.html; 167 v0 verses contain 'saith'",
+        "owner": "readers-bofm (modern-words view)",
+        "status": "Owed: add the swaps to the modern-words view (data-orig), checked live.",
+        "ruling": "w276",
+        "reach_verses": 167
+      },
+      "W289_3NE_12_2_CHECK": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w289 owed and tracked nowhere",
+        "verses": "3 Ne 12:2: live joins the two-member that-series that a32 splits under w289",
+        "owner": "readers-bofm (check; the verse is ud-fold-held)",
+        "status": "Owed: the check and, if it holds, the release through the lens.",
+        "ruling": "w289",
+        "reach_verses": 1
+      },
+      "W292_DROP_UNLICENSED_PAST_BOUND": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w292 owed and tracked nowhere",
+        "verses": "drop published breaks at seams the rules neither open nor bar, on lines past the bound",
+        "owner": "readers-bofm (build with reach report; atu-method gates)",
+        "status": "Owed: build default-off with its reach report; lens; ship.",
+        "ruling": "w292",
+        "reach_note": "unmeasured: the build's reach report sets it",
+        "notes": [
+          "Related: UNLICENSED_INPUT_BREAK."
+        ]
+      },
+      "W293_BARE_ABSOLUTE_MOVES": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w293 owed and tracked nowhere",
+        "verses": "Alma 15:18 and Alma 19:14 still run the bare absolute into the main clause live",
+        "owner": "readers-bofm (Alma 19:14 is switch-gate-held; release through the lens)",
+        "status": "Owed: publish the reach's moves (lens both verses).",
+        "ruling": "w293",
+        "reach_verses": 2
+      },
+      "W295_ALMA_13_13_PAIR": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w295 owed and tracked nowhere",
+        "verses": "Alma 13:13 still splits 'that ye may also enter into that rest.' from its pair",
+        "owner": "readers-bofm (atu-method gates)",
+        "status": "Owed: reconcile with sec. 128's lensed line, then fix or record why not.",
+        "ruling": "w295",
+        "reach_verses": 1,
+        "notes": [
+          "Check against gates sec. 128: Alma 13:13's purpose clause was lensed as keeping its own line (w285 weighed by length) - reconcile w295 with that before moving it."
+        ]
+      },
+      "W314_MUST_HOLD_REGROUNDING": {
+        "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w314 owed and tracked nowhere",
+        "verses": "re-grounding or dropping must-holds that rest only on Stan lines or pins (m191 (3))",
+        "owner": "readers-bofm (corpus-wide pass; atu-method gates)",
+        "status": "Owed: only the m190 ship-list fixtures were re-grounded (3f5271b); do the rest corpus-wide.",
+        "ruling": "w314",
+        "reach_note": "unmeasured: the pass's own count sets it"
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
