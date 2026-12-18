@@ -1,5 +1,5 @@
 {
-  "_readme": "Hand-kept status for Rulings.md: judgments a keyword cannot find (flawed logic, obsolete, superseded without saying so). Key = ruling ID. Fields: status (in force | amended | superseded | reversed | retired | obsolete), by, note (with the evidence). Wins over the keyword pass. 'silent' in a note = the later ruling changes this one without naming it (the class m89's tests exist to catch). Entries below: 2026-12-02 review, three Sonnet reviewers per log, every item re-read by a hostile Opus check (26 confirmed, 4 rejected); statuses as corrected by that check.",
+  "_readme": "Hand-kept status for Rulings.md: judgments a keyword cannot find (flawed logic, obsolete, superseded without saying so). Key = ruling ID. Fields: status (in force | amended | superseded | reversed | retired | obsolete), by, note (with the evidence). Wins over the keyword pass. 'silent' in a note = the later ruling changes this one without naming it (the class m89's tests exist to catch). Entries below: 2026-12-02 review, three Sonnet reviewers per log, every item re-read by a hostile Opus check (26 confirmed, 4 rejected); statuses as corrected by that check. Optional field impl (applied | pending | -) overrides the keyword pass's implementation column, for a ruling whose text says applied when the disk says otherwise (w300, 2026-12-18).",
   "m1": {
     "status": "amended",
     "by": "amended by w46 (a′): tagged [ours] and tested in the a59 simulation",
@@ -125,5 +125,10 @@
     "status": "amended",
     "by": "narrowed by atu-nlp-wiki w97 (audited 86c5e2e, 2026-12-04)",
     "note": "a D3 point no longer activates the fronted-frame join-default at the frame-clause seam (framework l.183); camera angle may still activate other licensed, guarded breaks a join-default holds"
+  },
+  "w300": {
+    "status": "in force",
+    "impl": "pending",
+    "note": "Not applied (atu-method recount 2026-12-18 on readers-bofm data/parses/v0-cache-conllu at 3a40c11: relative 'that' in acl:relcl on a time/place/reason/manner noun is PRON obl 38 times, none with a case child, against SCONJ mark 30; the atu-nlp-wiki count, reproduced exactly). The 33 corrections the triage row names were never filed: no record in readers-bofm 5-machinery/parse/ledger.jsonl, none in the private reviews (calibrated search). Ledger W300_RELATIVE_THAT_NOT_APPLIED."
   }
 }

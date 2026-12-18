@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 517, amended 82, reversed 18, superseded 14, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 646.
+Counts: in force 518, amended 83, reversed 18, superseded 14, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 648.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -560,7 +560,7 @@ Counts: in force 517, amended 82, reversed 18, superseded 14, overtaken 7, retir
 | 547 | 2026-12-12 | **w297** (atu-nlp-wiki) | Ruled (a): the comma-set appositive the Son of God, the Father of heaven and earth is not w231's God the Father expression. The four held verses (Mosiah 3:8, 7:27, Hel … | in force | - |  |
 | 548 | 2026-12-12 | **w298** (atu-nlp-wiki) | Ruled (a): the Book of Mormon run goes ahead for C5 (purpose vs complement) and C6a (relative-clause kind). C6b (attachment) and C7 (-ing clause) stay provisional and … | in force | applied |  |
 | 549 | 2026-12-12 | **w299** (atu-nlp-wiki) | Ruled (a): a lest clause that says what is feared is a required content clause: it stays with its fear word, with no break before lest, at any length below the outer … | in force | - |  |
-| 550 | 2026-12-12 | **w300** (atu-nlp-wiki) | Ruled (a): the parse follows UD's own stated test for relative that, the role in the clause. An argument gap (subject, object, stranded-preposition oblique) makes that a … | in force | applied |  |
+| 550 | 2026-12-12 | **w300** (atu-nlp-wiki) | Ruled (a): the parse follows UD's own stated test for relative that, the role in the clause. An argument gap (subject, object, stranded-preposition oblique) makes that a … — **note:** Not applied (atu-method recount 2026-12-18 on readers-bofm data/parses/v0-cache-conllu at 3a40c11: relative 'that' in acl:relcl on a time/place/reason/manner noun is PRON obl 38 times, none with a case child, against SCONJ mark 30; the atu-nlp-wiki count, reproduced exactly). The 33 corrections the triage row names were never filed: no record in readers-bofm 5-machinery/parse/ledger.jsonl, none in the private reviews (calibrated search). Ledger W300_RELATIVE_THAT_NOT_APPLIED. | in force | pending |  |
 | 551 | 2026-12-12 | **w301** (atu-nlp-wiki) | Ruled (b): a blind preference test on disagreements is the evidence above silver. A class counts as "reader beats the parse" only if the lower end of a 95% interval on … | in force | applied |  |
 | 552 | 2026-12-12 | **w302** (atu-nlp-wiki) | Ruled: yes, for private use inside the closed system (the wiki and its derived/ folder). Not ruled: public release. The standing limit stands for atu-method and … | in force | - |  |
 | 553 | 2026-12-13 | **m185** (atu-method) | Ruled by Stan: "yes to m185/6" (typed in the atu-method session, 2026-12-13). Build a rule-consistency check, in three parts. (1) Anchor registry: every ruling that … | in force | applied |  |
@@ -614,7 +614,7 @@ Counts: in force 517, amended 82, reversed 18, superseded 14, overtaken 7, retir
 | 601 | 2026-12-14 | **w324** (atu-nlp-wiki) | Ruled (b): a describing (supplementary) relative clause between a subject and its verb is a parenthetical and takes its own line, with a break before and after it … | in force | - | amended m105 |
 | 602 | 2026-12-14 | **w325** (atu-nlp-wiki) | Ruled (a): describing relatives in a row between a subject and its verb form one parenthetical: they share one line, with a break before and after the run (Mosiah 3:5 … | in force | - |  |
 | 603 | 2026-12-14 | **w326** (atu-nlp-wiki) | Ruled (b): under w324, only a describing relative on the subject's own head is broken off; a describing relative nested inside the subject's relative stays on the line … | in force | applied |  |
-| 604 | 2026-12-14 | **w327** (atu-nlp-wiki) | Ruled (b): FW-RBAR-LONE holds against w320 (b): a one-word pronoun subject does not take a line by itself before a participle aside; it rides with its aside, and only … | in force | - |  |
+| 604 | 2026-12-14 | **w327** (atu-nlp-wiki) | Ruled (b): FW-RBAR-LONE holds against w320 (b): a one-word pronoun subject does not take a line by itself before a participle aside; it rides with its aside, and only … | amended | - | amended by w320 |
 | 605 | 2026-12-14 | **w328** (atu-nlp-wiki) | Ruled (a): the break before an appended member is taken only when both members pass w322's dependent test. Each member has a dependent after its head noun, or after the … | in force | - | amended m40 |
 | 606 | 2026-12-14 | **w329** (atu-nlp-wiki) | Ruled: (a) yes: fronted except / unless / save (w181 (a)) and fronted causal, analogy and manner as and causal since (w183 (1)–(2)) take their own line by default, as … | in force | - |  |
 | 607 | 2026-12-14 | **w330** (atu-nlp-wiki) | Origin: Stan's direction (atu-nlp-wiki session ae6672c8, 2026-12-14), after Claude reported that the grammars in raw/ name the phenomenon behind his … | in force | - |  |
@@ -657,3 +657,5 @@ Counts: in force 517, amended 82, reversed 18, superseded 14, overtaken 7, retir
 | 644 | 2026-12-18 | **m207** (atu-method) | Decided by atu-method under the m147 delegation: the order of operations for BoFM ships . Measured: a publish takes about 2 hours, about 90 minutes of it single-core … | in force | pending |  |
 | 645 | 2026-12-18 | **m208** (atu-method) | Ruled (a) . m147's one-week review (due 2026-12-13, never held) is answered: no second machine now. The measured bottleneck is publishing, about 2 hours a publish with … | in force | pending |  |
 | 646 | 2026-12-18 | **m209** (atu-method) | Ruled . The efficiency that counts is the time from Stan's flag to the fix being live, because a fast fix keeps his line of insight going within the day. Machine time is … | in force | applied |  |
+| 647 | 2026-12-18 | **a105** (readers-bofm) | Ruled: take the pin off . Mosiah 18:13's pin (his 6-stan-edits round 1 hand edit, 2026-12-10, kept by name in a100) comes off, and the verse takes the rules' lines: the … | in force | applied |  |
+| 648 | 2026-12-18 | **a106** (readers-bofm) | Ruled: yes . .claude/worktrees is added to search.exclude and files.watcherExclude, and to a python.analysis.exclude that keeps Pylance's own defaults written out. | in force | - |  |

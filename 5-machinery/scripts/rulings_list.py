@@ -197,6 +197,8 @@ def build():
             r["status"] = next((k for k in ("reversed", "superseded", "retired") if k in kinds), "amended")
         both = r["ruling"] + " " + r["follow"]
         r["impl"] = "pending" if PENDING.search(both) else "applied" if APPLIED.search(both) else "-"
+        if manual.get(r["id"], {}).get("impl"):   # a hand-kept execution status wins (w300, 2026-12-18:
+            r["impl"] = manual[r["id"]]["impl"]   # its text said "applied" while nothing was on disk)
     fam = {"m": 0, "a": 1, "w": 2}
     rows.sort(key=lambda r: (r["date"], fam[r["id"][0]], int(r["id"][1:])))
     return rows
