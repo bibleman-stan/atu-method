@@ -18,7 +18,12 @@ and lens-overmerge.json and lens-atomicity.json: shells that already carry the p
   {"1": {"ref": "...", "1": {"verdict": "clear" | "reject", "rule": "...", "line": "...", "note": "..."}, "2": {...}}, ...}
 A reject needs a rule, a note and the offending line, word for word; further faults go in "also": [{"rule", "line", "note"}]. A clear may
 stand alone. tally.json is always recomputed from the lens files, never trusted. It says of each fault whether the other layout has the
-same line: if it does, going back repairs nothing. decisions.json (a shell is written by tally) holds one row per fault in a live layout:
+same line: if it does, going back repairs nothing. decisions.json (tally writes the shells) holds one row per fault in a live layout. Its
+"fault" is a hash of the verse, layout, lens, line, rule and reason, so a decision answers that one fault: when a lens file changes, tally
+keeps the decisions whose fault is unchanged, writes a new shell for the rest, and moves the old answers to decisions-old.json. Each row has
+  cause (w354): "no-ruling", "lens-error", "misapplied" (the live line does not follow the ruling: a missed exception, a wrong parse, not
+  built), "calibration", "opposed" (two rulings; both IDs), "against-ruling" (applied correctly, and the reason still holds), "weighed" or
+  "unsettled". Search the rulings for the verse, read the ruling's exceptions and look at the parse before choosing one.
   disposition "restore" (the other layout, only if both lenses clear it), "retain" (the live line stands; say why), "third-layout" (neither
   will do) or "rule-conflict" (a ruling puts the boundary there: the live line stays as it is, the case stays pending and is counted under
   that ruling), with ruling, why, by and date. The revisions are the receipt's.
@@ -26,6 +31,7 @@ The lens sees bare words, two layouts in a random order that differ only in thei
 Frozen and unscored gold chapters are refused: counted, never named.
 """
 import argparse
+import datetime
 import hashlib
 import importlib.util
 import json
@@ -50,6 +56,7 @@ WORD = re.compile(r"[A-Za-z]+(?:['\u2019][A-Za-z]+)*(?:-[A-Za-z]+)*")
 LENSES = {"overmerge": "over-merge", "atomicity": "atomicity"}
 DISPOSITIONS = {"same-layout", "other-layout", "overtaken", "not-a-verdict"}
 DECISIONS = {"restore", "retain", "third-layout", "rule-conflict"}
+CAUSES = {"no-ruling": 0, "lens-error": 0, "misapplied": 1, "calibration": 0, "opposed": 2, "against-ruling": 1, "weighed": 0, "unsettled": 0}   # least rulings or canon IDs
 HASHED = ("packet.json", "packet.md", "key.json", "history")
 HEAD = "# Lens packet. Each item shows one verse laid out two ways. The text is bare words: no punctuation is shown."
 
@@ -276,6 +283,8 @@ def verdicts(d: Path) -> tuple:
             rows = {x: got[n].get(x) or {} for x in ("1", "2")}
             if got[n].get("ref") != key[n]["ref"] or any(r.get("verdict") not in ("clear", "reject") for r in rows.values()):
                 bad.append(f"{lens} item {n}: not a whole verdict on {key[n]['ref']}")
+            elif any(r["verdict"] == "clear" and r.get("also") for r in rows.values()):
+                bad.append(f"{lens} item {n}: a clear verdict that lists faults")
             elif not all(said(f.get("rule")) and said(f.get("note"), 10) for r in rows.values() for f in fault_rows(r)):
                 bad.append(f"{lens} item {n}: a reject without its rule and reason")
             elif not all(said(f.get("line")) and op.norm(f["line"]) in lines[n][x] for x, r in rows.items() for f in fault_rows(r)):
@@ -304,7 +313,7 @@ def counted(d: Path) -> tuple:
     for n, k in key.items():
         if not k["fault"]:
             at = {"live" if k[x] == k["live"] else "other": x for x in "12"}
-            found = [{"side": side, "lens": x, "rule": f["rule"], "line": f["line"],
+            found = [{"side": side, "lens": x, "rule": f["rule"], "line": f["line"], "note": f["note"],
                       "in_both": op.norm(f["line"]) in cuts[n]["2" if at[side] == "1" else "1"]}
                      for side in ("live", "other") for x in LENSES for f in fault_rows(got[x][n][k[at[side]]])]
             rows.append({"n": n, "ref": k["ref"], **{side: [x for x in LENSES if any(f["side"] == side and f["lens"] == x for f in found)] for side in at},
@@ -312,8 +321,27 @@ def counted(d: Path) -> tuple:
     return {"sha256": sums(d), "rejected_by": rows}, []
 
 
-def live_faults(t: dict) -> list:
-    return [(r, f) for r in t["rejected_by"] for f in r["faults"] if f["side"] == "live"]
+def live_faults(t: dict) -> dict:
+    """{hash of the whole fault: (its verse's row, the fault)}. Two that read alike are told apart by their order."""
+    out, seen = {}, {}
+    for r in t["rejected_by"]:
+        for f in r["faults"]:
+            if f["side"] == "live":
+                what = json.dumps([t["sha256"]["packet.md"], r["ref"], f["lens"], f["line"], f["rule"], f["note"]], ensure_ascii=False)
+                seen[what] = seen.get(what, 0) + 1
+                out[digest(f"{what}{seen[what]}".encode("utf-8"))[:16]] = (r, f)
+    return out
+
+
+def is_date(x) -> bool:
+    try:
+        return len(x) == 10 and bool(datetime.date.fromisoformat(x))
+    except (TypeError, ValueError):
+        return False
+
+
+def labels(i: str, r: dict, f: dict) -> dict:
+    return {"fault": i, "ref": r["ref"], "lens": f["lens"], "rule": f["rule"], "line": f["line"]}
 
 
 def tally(d: Path) -> tuple:
@@ -322,9 +350,14 @@ def tally(d: Path) -> tuple:
     if bad:
         return [], bad
     put(d / "tally.json", t)
-    if not (d / "decisions.json").exists():
-        put(d / "decisions.json", [{"ref": r["ref"], "lens": f["lens"], "line": f["line"], "disposition": "", "ruling": "", "why": "", "by": "", "date": ""}
-                                   for r, f in live_faults(t)])
+    need, p = live_faults(t), d / "decisions.json"
+    had = get(p) if p.exists() else []
+    kept = {x["fault"]: x for x in had if x.get("fault") in need}
+    gone = [x for x in had if x.get("fault") not in need and said(x.get("disposition"))]
+    if gone:   # answers to a fault that has changed: kept, never counted
+        q = d / "decisions-old.json"
+        put(q, (get(q) if q.exists() else []) + gone)
+    put(p, [kept.get(i) or {**labels(i, *x), "cause": "", "disposition": "", "ruling": "", "why": "", "by": "", "date": ""} for i, x in need.items()])
     return t["rejected_by"], []
 
 
@@ -333,18 +366,21 @@ def undecided(d: Path, t: dict) -> list:
     if not (d / "decisions.json").is_file():
         return ["no decisions.json: run tally first"]
     rows, bad = get(d / "decisions.json"), []
-    ident = lambda ref, x: (ref, x["lens"], " ".join(op.norm(x["line"])))
-    need = {ident(r["ref"], f): r for r, f in live_faults(t)}
-    have = [ident(x["ref"], x) for x in rows]
+    need = live_faults(t)
+    have = [x.get("fault") for x in rows]
     if len(set(have)) != len(have) or set(have) != set(need):
         bad.append(f"decisions.json: {len(set(need) - set(have))} faults without a row, {len(set(have) - set(need))} rows for no fault, {len(have) - len(set(have))} twice")
-    for x, i in zip(rows, have):
-        if (x.get("disposition") not in DECISIONS or not said(x.get("why"), 10) or not said(x.get("by"))
-                or not re.fullmatch(r"20\d\d-\d\d-\d\d", str(x.get("date")))):
+    for x, i in ((x, x["fault"]) for x in rows if x.get("fault") in need):
+        ids = set(re.findall(r"\b[wam]\d+|FW-[A-Z0-9-]+", str(x.get("ruling"))))
+        if any(x.get(k) != v for k, v in labels(i, *need[i]).items()):
+            bad.append(f"{need[i][0]['ref']}: a decision labeled for another fault")
+        elif (x.get("disposition") not in DECISIONS or x.get("cause") not in CAUSES or not said(x.get("why"), 10) or not said(x.get("by")) or not is_date(x.get("date"))):
             bad.append(f"{x['ref']} ({x['lens']}): no whole decision")
-        elif x["disposition"] == "restore" and need.get(i, {}).get("other"):
+        elif len(ids) < CAUSES[x["cause"]]:
+            bad.append(f"{x['ref']}: cause {x['cause']} needs {CAUSES[x['cause']]} ruling IDs")
+        elif x["disposition"] == "restore" and need[i][0]["other"]:
             bad.append(f"{x['ref']}: goes back to lines a lens rejects")
-        elif x["disposition"] == "rule-conflict" and not re.search(r"\b[wam]\d+", str(x.get("ruling"))):
+        elif x["disposition"] == "rule-conflict" and not ids:
             bad.append(f"{x['ref']}: a rule conflict that names no ruling")
     for ref in dict.fromkeys(x["ref"] for x in rows):
         kinds = {x["disposition"] for x in rows if x["ref"] == ref}
@@ -362,16 +398,17 @@ def unsettled(d: Path, record=gates) -> list:
     if not (d / "tally.json").is_file() or get(d / "tally.json") != t:
         return ["tally.json is not what these verdicts give: run tally first"]
     hist, rec = get(d / "history.json"), record()
-    left, late = [(h["ref"], h["passage"]) for h in hist], []
+    left, late = [(h["ref"], h["sec"], h["passage"]) for h in hist], []
     for it in get(d / "packet.json"):
         for sec, q in gh.mentions(rec, it["ref"]):
-            if (it["ref"], q) in left:
-                left.remove((it["ref"], q))
+            if (it["ref"], sec, q) in left:
+                left.remove((it["ref"], sec, q))
             elif gh.NEG.search(q):
                 late.append({"ref": it["ref"], "sec": sec, "passage": q, "disposition": "", "why": "", "added": True})
     if late:   # the gate record grew after the packet was made: give each new passage a row to settle
         put(d / "history.json", hist + late)
-    bad = [f"{h['ref']} sec. {h['sec']}: a passage newer than the packet, now in history.json" for h in late]
+    bad = [f"{ref} sec. {sec}: history.json has a passage the gate record does not" for ref, sec, _ in left]
+    bad += [f"{h['ref']} sec. {h['sec']}: a passage newer than the packet, now in history.json" for h in late]
     bad += [f"{h['ref']} sec. {h['sec']}: no disposition" for h in hist if h["disposition"] not in DISPOSITIONS or not said(h["why"], 10)]
     return bad + undecided(d, t)
 
@@ -429,7 +466,8 @@ def calibrate() -> None:
         for why_, v, h in (("a missed planted fault", {"1": clear}, sha), ("no verdict on a layout", {"1": {"ref": "alma 1:1", "1": row["1"]}}, sha), ("an item not in the packet", {"1": row, "2": row}, sha),
                            ("a verdict on another packet", {"1": row}, "0" * 64), ("a reject with no reason", {"1": {**row, **{x: {"verdict": "reject"} for x in "12"}}}, sha),
                            *((w, {"1": {**row, at: {**row[at], **ch}}}, sha) for w, ch in (("a null rule", {"rule": None}), ("a blank note", {"note": " " * 10}), ("a line of neither layout", {"line": "and I go"}),
-                                                                                         ("a second fault with no reason", {"also": [{"rule": "R", "line": "I go", "note": ""}]})))):
+                                                                                         ("a second fault with no reason", {"also": [{"rule": "R", "line": "I go", "note": ""}]}),
+                                                                                         ("a clear that lists a fault", {"verdict": "clear", "also": [why]})))):
             om(v, h)
             assert tally(d)[1] and not (d / "tally.json").exists(), f"must-find: {why_}"
         om({"1": row})
@@ -445,6 +483,8 @@ def calibrate() -> None:
         assert unsettled(d, more) and unsettled(d, more) and len(get(d / "history.json")) == 3, "must-find: a later passage, given one row"
         put(d / "history.json", [{**x, "disposition": "overtaken", "why": "a long enough reason"} for x in get(d / "history.json")])
         assert unsettled(d, more) == [] and verify(d, **kw) == [], "must-not: a settled later passage spoils the packet"
+        put(d / "history.json", [{**x, "sec": "999"} if x.get("added") else x for x in get(d / "history.json")])
+        assert unsettled(d, more), "must-find: a later passage moved to another section"
         put(d / "history.json", [{**x, "added": True} for x in get(d / "history.json")])
         assert verify(d, **kw), "must-find: an original passage passed off as a later one"
         put(d / "history.json", h)
@@ -458,10 +498,11 @@ def calibrate() -> None:
         fill = lambda lens, v: put(q / f"lens-{lens}.json", {"packet_sha256": h1, "lens": lens, "verdicts": {"1": v}})
         fill("atomicity", clear)
         fill("overmerge", {**clear, L1: {"verdict": "reject", **why, "line": "And Nephi said"}})
-        assert tally(q)[0][0]["faults"] == [{"side": "live", "lens": "overmerge", "rule": "R", "line": "And Nephi said", "in_both": False}], "the live fault"
+        assert tally(q)[0][0]["faults"] == [{"side": "live", "lens": "overmerge", "rule": "R", "line": "And Nephi said", "note": why["note"], "in_both": False}], "the live fault"
         put(q / "history.json", [{**x, "disposition": "other-layout", "why": "it judged another cut"} for x in get(q / "history.json")])
-        good, whole = get(q / "tally.json"), {"ruling": "w1", "why": "a long enough reason", "by": "X", "date": "2026-12-18"}
-        dec = lambda **x: put(q / "decisions.json", [{"ref": "alma 1:1", "lens": "overmerge", "line": "And Nephi said", **whole, **x}])
+        good, whole = get(q / "tally.json"), {"cause": "misapplied", "ruling": "w1", "why": "a long enough reason", "by": "X", "date": "2026-12-18"}
+        shell = get(q / "decisions.json")[0]
+        dec = lambda **x: put(q / "decisions.json", [{**shell, **whole, **x}])
         assert unsettled(q, lambda: rec), "must-find: a live fault with no decision"
         dec(disposition="restore")
         assert unsettled(q, lambda: rec) == [], f"must-not: {unsettled(q, lambda: rec)}"
@@ -470,9 +511,21 @@ def calibrate() -> None:
             assert unsettled(q, lambda: rec), f"must-find: {why_}"
         put(q / "tally.json", good)
         for why_, x in (("no such disposition", {"disposition": "maybe"}), ("a conflict with no ruling", {"disposition": "rule-conflict", "ruling": "the canon"}), ("a blank reason", {"disposition": "retain", "why": " " * 12}),
-                        ("a decision on another line", {"disposition": "retain", "line": "behold I go"})):
+                        ("a decision on another line", {"disposition": "retain", "line": "behold I go"}), ("a day that is not in the calendar", {"disposition": "retain", "date": "2026-02-31"}),
+                        ("no cause", {"disposition": "retain", "cause": ""}), ("two rulings opposed, one named", {"disposition": "retain", "cause": "opposed"})):
             dec(**x)
             assert unsettled(q, lambda: rec), f"must-find: {why_}"
+        om1 = {"verdict": "reject", **why, "line": "And Nephi said"}
+        for why_, v, old in (("a second fault on the same line answered by one decision", {**om1, "also": [{"rule": "S", "line": "And Nephi said", "note": "another long reason"}]}, False),
+                             ("an old decision on a new reason", {**om1, "note": "a different reason altogether"}, True), ("an old decision on a new rule", {**om1, "rule": "S"}, True)):
+            fill("overmerge", {**clear, L1: om1})
+            tally(q), dec(disposition="restore")
+            assert unsettled(q, lambda: rec) == [], f"must-not: before {why_}"
+            fill("overmerge", {**clear, L1: v})
+            tally(q)
+            assert unsettled(q, lambda: rec) and (q / "decisions-old.json").exists() == old, f"must-find: {why_}"
+            assert old or any(x["disposition"] == "restore" for x in get(q / "decisions.json")), "must-not: lose the decision whose fault stands"
+        fill("overmerge", {**clear, L1: om1})
         fill("atomicity", {**clear, "12".replace(L1, ""): {"verdict": "reject", **why}})
         tally(q), dec(disposition="restore")
         assert unsettled(q, lambda: rec), "must-find: going back to lines a lens rejects"

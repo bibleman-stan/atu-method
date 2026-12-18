@@ -1769,10 +1769,10 @@
       "parked": "",
       "reach_verses": null,
       "probe": {
-        "done": false,
-        "evidence": "SEAM_W130_LOOKAHEAD is live; still held or pinned: none (of 1); mosiah 18:13 'the Almighty God | as a testimony' is broken, wanted joined",
+        "done": true,
+        "evidence": "SEAM_W130_LOOKAHEAD is live; still held or pinned: none (of 1); mosiah 18:13 'the Almighty God | as a testimony' is joined, wanted joined",
         "by_hand": false,
-        "state": "unsatisfied"
+        "state": "satisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1849,10 +1849,10 @@
       "parked": "",
       "reach_verses": null,
       "probe": {
-        "done": false,
-        "evidence": "mosiah 18:13 'said these words | the Spirit of the Lord' is broken, wanted joined",
+        "done": true,
+        "evidence": "mosiah 18:13 'said these words | the Spirit of the Lord' is joined, wanted joined",
         "by_hand": false,
-        "state": "unsatisfied"
+        "state": "satisfied"
       },
       "age_days": 2,
       "idle_days": 1
