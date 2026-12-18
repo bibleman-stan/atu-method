@@ -1685,6 +1685,13 @@
         "reach_verses": 0,
         "owner": "atu-method (build a calibrated guard in health_ci over the staged diff, reading retest_pending / scored from gold_snapshot read-only)",
         "status": "Owed: atu-method's builders withhold such verses (gold_snapshot.withhold), but nothing checks commit text or messages. Mirror the wiki's admin/retest_guard.py: must-find a planted draw near 'break'/'line'; must-not the same verse with no layout word."
+      },
+      "REBUILD_ON_1830_BASE": {
+        "found": "2026-12-18: Stan's w272 (2026-12-11, 'yes': the 1830 wording is the base) has no build a week later; found when atu-method wrongly filed m210 as an open question",
+        "verses": "the whole text: readers-bofm's v0 is the 2020 LDS text (v0-bofm-original README l.9); the only 1830 text is the wiki's unchecked Wikisource transcription (98% aligned)",
+        "reach_verses": 6604,
+        "owner": "unassigned until set with atu-nlp-wiki and readers-bofm (2026-12-18); register FAILs unassigned rows from 2026-12-21",
+        "status": "Owed: (1) a checked 1830 source, aligned word for word to v0, departing only under w271 / w280 / w281; (2) the UD/TF rebuild on it, with relative-word tagging built in (Stan's spec, 2026-12-11); (3) GOLD_CARRYOVER_1830_ALIGNMENT before any frozen chapter publishes on the new base. Changes words readers see, by Stan's own ruling."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."

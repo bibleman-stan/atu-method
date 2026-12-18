@@ -1011,8 +1011,8 @@
       "tracker": "readers-bofm: reuse + determinism rerun first, gate scripts into the repo, post-engine publishes wait; atu-method: §7.3 audit of the scoped v5 recheck design; release-train §6"
     },
     "m210": {
-      "status": "owed",
-      "tracker": "readers-bofm: relative-word tagging as a layer on the current parse, after the W300 / ACL batches"
+      "status": "none",
+      "evidence": "withdrawn as a non-question: w272 (Stan 2026-12-11 'yes') already rules the 1830 base; the owed build is ledger REBUILD_ON_1830_BASE"
     },
     "m211": {
       "status": "owed",
@@ -1025,6 +1025,10 @@
     "m213": {
       "status": "owed",
       "tracker": "readers-bofm: zero-reach parse records ship on the mechanical gate from the W300 bundle"
+    },
+    "w272": {
+      "status": "owed",
+      "tracker": "ledger REBUILD_ON_1830_BASE: no checked 1830 base text exists in readers-bofm (v0 is the 2020 text); owner and plan being set 2026-12-18"
     }
   }
 }

@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 523, amended 84, reversed 18, superseded 14, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 654.
+Counts: in force 522, amended 84, reversed 18, superseded 14, overtaken 7, retired 3, withdrawn 3, merged 2, obsolete 1; total 654.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -503,7 +503,7 @@ Counts: in force 523, amended 84, reversed 18, superseded 14, overtaken 7, retir
 | 490 | 2026-12-11 | **w269** (atu-nlp-wiki) | Ruled: the reader's base text moves from the current (2020) edition to a public-domain edition. Which edition is w270. Overtakes the permission request under w266. | in force | untracked |  |
 | 491 | 2026-12-11 | **w270** (atu-nlp-wiki) | Ruled (a): the 1920 edition is the base text, with its chapters and verses; readings from other public-domain witnesses may replace its wording where warranted (when … | superseded | untracked | superseded by w272 |
 | 492 | 2026-12-11 | **w271** (atu-nlp-wiki) | Ruled (a): depart from the 1830 wording only for a printing error, or where another public-domain witness has a reading that changes the sense or sentence structure … | amended | untracked | amended by w280 |
-| 493 | 2026-12-11 | **w272** (atu-nlp-wiki) | Ruled (a): the 1830 wording is the base text, with the later chapters and verses; departures only for stated reasons (rule: w271); the 2013/2020 text is consulted, not … | in force | untracked | superseded w270 |
+| 493 | 2026-12-11 | **w272** (atu-nlp-wiki) | Ruled (a): the 1830 wording is the base text, with the later chapters and verses; departures only for stated reasons (rule: w271); the 2013/2020 text is consulted, not … | in force | pending | superseded w270 |
 | 494 | 2026-12-11 | **w273** (atu-nlp-wiki) | Ruled (a): punctuation, capitals and paragraphs are the 1830 printing's own. | in force | untracked |  |
 | 495 | 2026-12-11 | **w274** (atu-nlp-wiki) | Ruled (a): 1830 spellings are kept. | in force | untracked |  |
 | 496 | 2026-12-11 | **w275** (atu-nlp-wiki) | Ruled (a): headings and summaries that are part of the 1830 text are shown; nothing later. | in force | untracked |  |
@@ -657,7 +657,7 @@ Counts: in force 523, amended 84, reversed 18, superseded 14, overtaken 7, retir
 | 644 | 2026-12-18 | **m207** (atu-method) | Decided by atu-method under the m147 delegation: the order of operations for BoFM ships . Measured: a publish takes about 2 hours, about 90 minutes of it single-core … | in force | pending |  |
 | 645 | 2026-12-18 | **m208** (atu-method) | Ruled (a) . m147's one-week review (due 2026-12-13, never held) is answered: no second machine now. The measured bottleneck is publishing, about 2 hours a publish with … | in force | pending |  |
 | 646 | 2026-12-18 | **m209** (atu-method) | Ruled . The efficiency that counts is the time from Stan's flag to the fix being live, because a fast fix keeps his line of insight going within the day. Machine time is … | in force | pending |  |
-| 647 | 2026-12-18 | **m210** (atu-method) | Decided by atu-method under the m147 delegation (Stan, typed in the atu-method session 2026-12-18: "your current batch of pending decisions are displeasing to me; they … | in force | pending |  |
+| 647 | 2026-12-18 | **m210** (atu-method) | Withdrawn: a non-question. atu-method filed it as "nobody has decided what the rebuild is", and then closed it as (c), tagging as a layer on the current text. Both were … | withdrawn | - |  |
 | 648 | 2026-12-18 | **m211** (atu-method) | Decided by atu-method under the m147 delegation (same direction). The aging gate: report-only for one week (the owed register already prints probes and owners at every … | in force | pending |  |
 | 649 | 2026-12-18 | **m212** (atu-method) | Decided by atu-method under the m147 delegation (same direction). One builder slot in three goes to the oldest owed item that moves no published line; amends m190. | in force | pending | amended m190 |
 | 650 | 2026-12-18 | **m213** (atu-method) | Decided by atu-method under the m147 delegation (same direction). A parse record that moves no published line ships on a mechanical gate (a byte-identical dry run … | in force | pending |  |
