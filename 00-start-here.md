@@ -12,6 +12,7 @@
 
 | | |
 |---|---|
+| [[WORKBOARD.md]] | Reader queue snapshot, outstanding work and open decisions. Check the queue timestamp before relying on a job report. See [[2-evidence/publish-reuse-2026-12-18.md]] for the m214 reference run and cache mismatch. |
 | [colometry-project board](https://github.com/users/bibleman-stan/projects/1) | **What is in flight** — every item whose status changes, across all repos. |
 | [[method-pending-decisions.md]] | **What needs your ruling** — open decisions only, each with a permanent ID (`m1`, `m2` …), a recommendation, why that one, and its cons. Close one by ID: *"close m11: …"*. |
 | [[method-decision-log.md]] | **What you have already decided**, under the same IDs — and what work each ruling still has to follow. |
