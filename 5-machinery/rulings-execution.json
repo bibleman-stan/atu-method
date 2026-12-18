@@ -1029,6 +1029,10 @@
     "w272": {
       "status": "owed",
       "tracker": "ledger REBUILD_ON_1830_BASE (owner atu-method per w272's column; plan in the ledger entry, step 1 the word alignment)"
+    },
+    "m215": {
+      "status": "owed",
+      "tracker": "readers-bofm builds option A (expect_v5 records checked post-engine) after reuse lands; atu-method gates with the conditions in the m215 row"
     }
   }
 }
