@@ -1460,6 +1460,16 @@
       "reach_verses": 4,
       "age_days": 0,
       "idle_days": 0
+    },
+    {
+      "id": "RETEST_GUARD_ON_COMMITS",
+      "owner": "atu-method (build a calibrated guard in health_ci over the staged diff, reading retest_pending / scored from gold_snapshot read-only)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 0,
+      "age_days": 0,
+      "idle_days": 0
     }
   ]
 }

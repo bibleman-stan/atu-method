@@ -1674,6 +1674,13 @@
         "reach_verses": 4,
         "owner": "readers-bofm (reach report: which of the 4 are stand sites; whether Mosiah 7:8 rests on w171; _W171_GOAL admits before/upon)",
         "status": "Owed: reach first. Class correction: stand is a stance verb whose before / upon phrases are locations (Quirk pp.205, 1381; CGEL pp.258, 307), not goals. The verb list stands until Stan rules; the wiki opens an entry after the reach."
+      },
+      "RETEST_GUARD_ON_COMMITS": {
+        "found": "2026-12-18 atu-nlp-wiki (6d4be3c) after relaying a reach list that named two pending retest draws (Mosiah 4:18, Ether 1:4) as joined; atu-method's own commits today were checked clean by grep",
+        "verses": "any pending, unexposed retest draw or verse in an unscored test chapter (today: 1 Ne 9) named within about 80 characters of a layout word",
+        "reach_verses": 0,
+        "owner": "atu-method (build a calibrated guard in health_ci over the staged diff, reading retest_pending / scored from gold_snapshot read-only)",
+        "status": "Owed: atu-method's builders withhold such verses (gold_snapshot.withhold), but nothing checks commit text or messages. Mirror the wiki's admin/retest_guard.py: must-find a planted draw near 'break'/'line'; must-not the same verse with no layout word."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
