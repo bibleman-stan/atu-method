@@ -82,16 +82,6 @@
       "idle_days": 3
     },
     {
-      "id": "BC_GUARD_RULED_WEIGHT",
-      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
-      "filed": "2026-12-04",
-      "moved": "2026-12-15",
-      "parked": "",
-      "reach_verses": null,
-      "age_days": 14,
-      "idle_days": 3
-    },
-    {
       "id": "LEVER2_C2_NOT_APPLIED",
       "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
       "filed": "2026-12-04",
@@ -790,7 +780,7 @@
       "reach_verses": null,
       "probe": {
         "done": false,
-        "evidence": "a build check naming PARSE_WORDS_BEHIND_TEXT in: none"
+        "evidence": "parse_words_check.py is not committed in readers-bofm"
       },
       "age_days": 8,
       "idle_days": 3
@@ -804,7 +794,7 @@
       "reach_verses": null,
       "probe": {
         "done": false,
-        "evidence": "audit_guard_check called from: nowhere outside itself"
+        "evidence": "audit_guard_check.py is not run by the publisher with its result checked"
       },
       "age_days": 8,
       "idle_days": 0
@@ -848,7 +838,7 @@
       "reach_verses": null,
       "probe": {
         "done": false,
-        "evidence": "ledger.jsonl records tagged lda-wave3: 0 (21 of 24 verses to restore)"
+        "evidence": "lda-wave3 verses whose corrections are in today's parse: 3 of 24"
       },
       "age_days": 13,
       "idle_days": 3
@@ -1139,7 +1129,7 @@
     },
     {
       "id": "GOLD_CARRYOVER_1830_ALIGNMENT",
-      "owner": "Stan (waits on m210)",
+      "owner": "atu-method (the count and the carry-over step; publishing a frozen chapter waits on Stan's w346)",
       "filed": "2026-12-16",
       "moved": "2026-12-16",
       "parked": "",

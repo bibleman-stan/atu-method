@@ -55,25 +55,25 @@ book	verse	op	2020	1830	class
 1_Nephi	4:27	replace	who	which	relative
 1_Nephi	4:35	delete	yea		function-word
 1_Nephi	4:38	replace	journeyed	journied	spelling
-1_Nephi	5:1	replace	come	came	spelling
+1_Nephi	5:1	replace	come	came	near-word
 1_Nephi	5:1	replace	exceedingly	exceeding	degree
-1_Nephi	5:4	replace	come	came	spelling
-1_Nephi	5:5	replace	things	thing	spelling
+1_Nephi	5:4	replace	come	came	near-word
+1_Nephi	5:5	replace	things	thing	near-word
 1_Nephi	5:6	replace	journeyed	journied	spelling
-1_Nephi	5:8	replace	given	gave	spelling
+1_Nephi	5:8	replace	given	gave	near-word
 1_Nephi	5:10	insert		that	function-word
 1_Nephi	5:11	replace	who were	which was	relative
 1_Nephi	5:14	replace	who	which	relative
 1_Nephi	5:14	replace	who	which	relative
 1_Nephi	5:14	replace	who	which	relative
 1_Nephi	5:18	replace	who	which	relative
-1_Nephi	5:21	replace	records	record	spelling
+1_Nephi	5:21	replace	records	record	near-word
 1_Nephi	5:22	replace	journeyed	journied	spelling
 1_Nephi	6:1	insert		chapter ii	heading
 1_Nephi	6:2	replace	descendants	a descendant	residue
 1_Nephi	6:4	replace	fulness	fullness	spelling
 1_Nephi	6:5	replace	those who	them which	relative
-1_Nephi	7:1	replace	meet	mete	spelling
+1_Nephi	7:1	replace	meet	mete	near-word
 1_Nephi	7:6	replace	journeyed	journied	spelling
 1_Nephi	7:6	replace	me	i	residue
 1_Nephi	7:8	replace	ye are	thou art	residue
@@ -82,9 +82,9 @@ book	verse	op	2020	1830	class
 1_Nephi	7:13	replace	to	in	residue
 1_Nephi	7:16	replace	exceedingly	exceeding	degree
 1_Nephi	7:21	insert		that	function-word
-1_Nephi	7:21	replace	towards	toward	spelling
+1_Nephi	7:21	replace	towards	toward	near-word
 1_Nephi	7:22	insert		that	function-word
-1_Nephi	8:1	replace	fruit	fruits	spelling
+1_Nephi	8:1	replace	fruit	fruits	near-word
 1_Nephi	8:4	replace	methought	me thought	spelling
 1_Nephi	8:4	delete	in my dream		residue
 1_Nephi	8:7	insert		and after i had followed him	residue
@@ -95,7 +95,7 @@ book	verse	op	2020	1830	class
 1_Nephi	8:12	replace	exceedingly	exceeding	degree
 1_Nephi	8:12	replace	desirable	desirous	residue
 1_Nephi	8:18	delete	partake of the fruit and		residue
-1_Nephi	8:20	replace	strait	straight	spelling
+1_Nephi	8:20	replace	strait	straight	near-word
 1_Nephi	8:23	replace	exceedingly	exceeding	degree
 1_Nephi	8:23	replace	who	which	relative
 1_Nephi	8:25	insert		that	function-word
@@ -192,7 +192,7 @@ book	verse	op	2020	1830	class
 1_Nephi	12:6	replace	showed	shewed	verb-form
 1_Nephi	12:8	replace	who	which	relative
 1_Nephi	12:9	replace	said	saith	verb-form
-1_Nephi	12:9	replace	rememberest	remembereth	spelling
+1_Nephi	12:9	replace	rememberest	remembereth	near-word
 1_Nephi	12:9	replace	who	which	relative
 1_Nephi	12:10	replace	whom	which	relative
 1_Nephi	12:11	replace	said	saith	verb-form
@@ -259,7 +259,7 @@ book	verse	op	2020	1830	class
 1_Nephi	13:41	delete	both		residue
 1_Nephi	13:42	insert		that	function-word
 1_Nephi	13:42	replace	has	hath	verb-form
-1_Nephi	14:2	insert		if it so be that they harden not their hearts against the lamb	heading
+1_Nephi	14:2	insert		if it so be that they harden not their hearts against the lamb	residue
 1_Nephi	14:2	insert		if it so be that they	residue
 1_Nephi	14:2	replace	blessed	blest	residue
 1_Nephi	14:7	replace	marvelous	marvellous	spelling
@@ -275,7 +275,7 @@ book	verse	op	2020	1830	class
 1_Nephi	14:10	delete	only		residue
 1_Nephi	14:12	replace	who	which	relative
 1_Nephi	14:12	replace	who	which	relative
-1_Nephi	14:12	replace	dominions	dominion	spelling
+1_Nephi	14:12	replace	dominions	dominion	near-word
 1_Nephi	14:12	replace	were	was	verb-form
 1_Nephi	14:12	replace	whom	which	relative
 1_Nephi	14:13	delete	all		residue
@@ -287,8 +287,8 @@ book	verse	op	2020	1830	class
 1_Nephi	15:1	insert		chapter iv	heading
 1_Nephi	15:3	replace	were	was	verb-form
 1_Nephi	15:3	insert		had	function-word
-1_Nephi	15:5	replace	destruction	destructions	spelling
-1_Nephi	15:12	replace	father	fathers	spelling
+1_Nephi	15:5	replace	destruction	destructions	near-word
+1_Nephi	15:12	replace	father	fathers	near-word
 1_Nephi	15:13	insert		that	function-word
 1_Nephi	15:13	replace	shall be	hath	residue
 1_Nephi	15:13	insert		himself	residue
@@ -312,7 +312,7 @@ book	verse	op	2020	1830	class
 1_Nephi	16:20	replace	exceedingly	exceeding	degree
 1_Nephi	16:21	replace	exceedingly	exceeding	degree
 1_Nephi	16:22	insert		that	function-word
-1_Nephi	16:24	replace	words	word	spelling
+1_Nephi	16:24	replace	words	word	near-word
 1_Nephi	16:33	replace	traveling	travelling	spelling
 1_Nephi	16:33	insert		that	function-word
 1_Nephi	16:33	replace	traveled	travelled	spelling
@@ -354,7 +354,7 @@ book	verse	op	2020	1830	class
 1_Nephi	17:41	replace	fiery	firy	spelling
 1_Nephi	17:41	replace	who	which	relative
 1_Nephi	17:43	replace	who	which	relative
-1_Nephi	17:44	replace	them	they	spelling
+1_Nephi	17:44	replace	them	they	near-word
 1_Nephi	17:45	replace	has	hath	verb-form
 1_Nephi	17:46	replace	the	that	residue
 1_Nephi	17:46	delete	to		function-word
@@ -373,7 +373,7 @@ book	verse	op	2020	1830	class
 1_Nephi	18:3	replace	showed	shewed	verb-form
 1_Nephi	18:4	replace	exceedingly	exceeding	degree
 1_Nephi	18:6	insert		that	function-word
-1_Nephi	18:7	replace	elder	eldest	spelling
+1_Nephi	18:7	replace	elder	eldest	near-word
 1_Nephi	18:8	insert		that	function-word
 1_Nephi	18:9	insert		that	function-word
 1_Nephi	18:9	insert		to	function-word
@@ -383,7 +383,7 @@ book	verse	op	2020	1830	class
 1_Nephi	18:14	insert		not	residue
 1_Nephi	18:14	replace	exceedingly	exceeding	degree
 1_Nephi	18:15	insert		that	function-word
-1_Nephi	18:15	replace	judgments	judgment	spelling
+1_Nephi	18:15	replace	judgments	judgment	near-word
 1_Nephi	18:15	replace	were	was	verb-form
 1_Nephi	18:15	replace	were	was	verb-form
 1_Nephi	18:15	replace	swollen	much swolen	residue
@@ -416,9 +416,9 @@ book	verse	op	2020	1830	class
 1_Nephi	19:13	replace	those who	they which	relative
 1_Nephi	19:13	delete	they		function-word
 1_Nephi	19:13	insert		saith the prophet	residue
-1_Nephi	19:13	replace	turn	turned	spelling
+1_Nephi	19:13	replace	turn	turned	near-word
 1_Nephi	19:13	delete	the		function-word
-1_Nephi	19:14	replace	turn	turned	spelling
+1_Nephi	19:14	replace	turn	turned	near-word
 1_Nephi	19:16	replace	who	which	relative
 1_Nephi	19:20	replace	those who	they which	relative
 1_Nephi	19:20	replace	show	shew	verb-form
@@ -426,7 +426,7 @@ book	verse	op	2020	1830	class
 1_Nephi	19:21	replace	show	shew	verb-form
 1_Nephi	19:21	replace	show	shew	verb-form
 1_Nephi	19:22	insert		chapter vi	heading
-1_Nephi	19:23	replace	books	book	spelling
+1_Nephi	19:23	replace	books	book	near-word
 1_Nephi	19:23	insert		wherefore	residue
 1_Nephi	19:24	replace	who	which	relative
 1_Nephi	19:24	replace	who	of which	residue
@@ -443,10 +443,10 @@ book	verse	op	2020	1830	class
 1_Nephi	20:5	replace	showed	shewed	verb-form
 1_Nephi	20:6	replace	showed	shewed	verb-form
 1_Nephi	20:8	replace	wouldst	wouldest	spelling
-1_Nephi	20:9	replace	name's	name	spelling
+1_Nephi	20:9	replace	name's	name	near-word
 1_Nephi	20:12	insert		and	function-word
 1_Nephi	20:13	insert		and	function-word
-1_Nephi	20:13	replace	call	called	spelling
+1_Nephi	20:13	replace	call	called	near-word
 1_Nephi	20:14	replace	who	which	relative
 1_Nephi	20:17	replace	who	which	relative
 1_Nephi	20:17	replace	who	which	relative
@@ -461,13 +461,13 @@ book	verse	op	2020	1830	class
 1_Nephi	21:14	replace	show	shew	verb-form
 1_Nephi	21:20	replace	whom	which	relative
 1_Nephi	21:20	replace	first	other	residue
-1_Nephi	21:20	replace	strait	straight	spelling
+1_Nephi	21:20	replace	strait	straight	near-word
 1_Nephi	21:26	replace	savior	saviour	spelling
 1_Nephi	22:1	insert		chapter vii	heading
 1_Nephi	22:1	insert		after that i	residue
 1_Nephi	22:2	replace	said	sayeth	verb-form
 1_Nephi	22:2	insert		made	residue
-1_Nephi	22:2	replace	prophets	prophet	spelling
+1_Nephi	22:2	replace	prophets	prophet	near-word
 1_Nephi	22:3	replace	spiritual	spritual	spelling
 1_Nephi	22:4	replace	behold	before	residue
 1_Nephi	22:4	replace	who	which	relative
@@ -527,15 +527,15 @@ book	verse	op	2020	1830	class
 2_Nephi	1:27	replace	he	him	residue
 2_Nephi	1:28	replace	who	which	relative
 2_Nephi	2:1	replace	firstborn	first born	spelling
-2_Nephi	2:2	replace	nevertheless	nevertheles	spelling
+2_Nephi	2:2	replace	nevertheless	nevertheles	near-word
 2_Nephi	2:2	replace	firstborn	first born	spelling
 2_Nephi	2:3	replace	redeemed	reedeemed	spelling
 2_Nephi	2:4	replace	today	to day	spelling
 2_Nephi	2:7	replace	who	which	relative
 2_Nephi	2:8	replace	who	which	relative
 2_Nephi	2:9	replace	firstfruits	first fruits	spelling
-2_Nephi	2:10	replace	come	cometh	spelling
-2_Nephi	2:10	replace	holiness	holines	spelling
+2_Nephi	2:10	replace	come	cometh	near-word
+2_Nephi	2:10	replace	holiness	holines	near-word
 2_Nephi	2:11	replace	firstborn	first born	spelling
 2_Nephi	2:11	replace	needs	neeeds	spelling
 2_Nephi	2:12	replace	naught	nought	spelling
@@ -565,7 +565,7 @@ book	verse	op	2020	1830	class
 2_Nephi	3:19	replace	are	is	verb-form
 2_Nephi	3:20	insert		that	function-word
 2_Nephi	3:21	replace	who	which	relative
-2_Nephi	3:24	replace	rise	raise	spelling
+2_Nephi	3:24	replace	rise	raise	near-word
 2_Nephi	3:24	replace	who	which	relative
 2_Nephi	4:1	insert		chapter iii	heading
 2_Nephi	4:3	replace	said	sayeth	verb-form
@@ -578,9 +578,9 @@ book	verse	op	2020	1830	class
 2_Nephi	4:11	insert		that	function-word
 2_Nephi	4:12	insert		that	function-word
 2_Nephi	4:12	delete	my father		residue
-2_Nephi	4:12	replace	spoken	spake	spelling
+2_Nephi	4:12	replace	spoken	spake	near-word
 2_Nephi	4:14	replace	his	the	residue
-2_Nephi	4:14	replace	spoken	spake	spelling
+2_Nephi	4:14	replace	spoken	spake	near-word
 2_Nephi	4:15	replace	delighteth	deliteth	spelling
 2_Nephi	4:17	replace	showing	shewing	spelling
 2_Nephi	4:17	replace	marvelous	marvellous	spelling
@@ -635,14 +635,14 @@ book	verse	op	2020	1830	class
 2_Nephi	6:12	replace	has	hath	verb-form
 2_Nephi	6:12	replace	has	hath	verb-form
 2_Nephi	6:13	replace	who	which	relative
-2_Nephi	6:14	replace	believe	believeth	spelling
+2_Nephi	6:14	replace	believe	believeth	near-word
 2_Nephi	6:18	replace	savior	saviour	spelling
-2_Nephi	7:2	replace	came	come	spelling
+2_Nephi	7:2	replace	came	come	near-word
 2_Nephi	7:5	replace	opened	appointed	residue
 2_Nephi	7:9	replace	who	which	relative
 2_Nephi	7:11	replace	kindle	kindleth	spelling
 2_Nephi	8:3	replace	places	plaees	spelling
-2_Nephi	8:3	replace	wilderness	wildernesss	spelling
+2_Nephi	8:3	replace	wilderness	wildernesss	near-word
 2_Nephi	8:4	replace	for	thing of	residue
 2_Nephi	8:9	replace	he	it	residue
 2_Nephi	8:10	replace	he who	it which	residue
@@ -671,12 +671,12 @@ book	verse	op	2020	1830	class
 2_Nephi	9:16	replace	who	which	relative
 2_Nephi	9:16	replace	who	which	relative
 2_Nephi	9:16	delete	as		function-word
-2_Nephi	9:16	replace	flame	flames	spelling
+2_Nephi	9:16	replace	flame	flames	near-word
 2_Nephi	9:16	replace	has	hath	verb-form
 2_Nephi	9:18	replace	who	which	relative
 2_Nephi	9:18	replace	who	which	relative
 2_Nephi	9:20	replace	anything	any thing	spelling
-2_Nephi	9:20	replace	knows	know	spelling
+2_Nephi	9:20	replace	knows	know	near-word
 2_Nephi	9:21	replace	who	which	relative
 2_Nephi	9:23	replace	baptized	baptised	spelling
 2_Nephi	9:24	replace	baptized	baptised	spelling
@@ -700,7 +700,7 @@ book	verse	op	2020	1830	class
 2_Nephi	10:2	replace	has	hath	verb-form
 2_Nephi	10:3	replace	those who	they which	relative
 2_Nephi	10:5	replace	priestcrafts	priest crafts	spelling
-2_Nephi	10:6	replace	bloodshed	bloodsheds	spelling
+2_Nephi	10:6	replace	bloodshed	bloodsheds	near-word
 2_Nephi	10:6	replace	who	which	relative
 2_Nephi	10:10	replace	said	saith	verb-form
 2_Nephi	10:11	replace	who	which	relative
@@ -730,25 +730,25 @@ book	verse	op	2020	1830	class
 2_Nephi	13:18	delete	their		residue
 2_Nephi	13:20	replace	headbands	head bands	spelling
 2_Nephi	13:23	replace	veils	vails	spelling
-2_Nephi	14:3	replace	they	them	spelling
+2_Nephi	14:3	replace	they	them	near-word
 2_Nephi	14:3	replace	remain	remaineth	residue
 2_Nephi	14:6	replace	daytime	day time	spelling
 2_Nephi	15:10	replace	homer	horner	spelling
 2_Nephi	15:23	replace	who	which	relative
 2_Nephi	15:25	delete	is		function-word
 2_Nephi	16:1	insert		chapter ix	heading
-2_Nephi	16:2	replace	seraphim	seraphims	spelling
+2_Nephi	16:2	replace	seraphim	seraphims	near-word
 2_Nephi	16:5	delete	is unto		function-word
 2_Nephi	16:5	delete	am		residue
-2_Nephi	16:6	replace	seraphim	seraphims	spelling
+2_Nephi	16:6	replace	seraphim	seraphims	near-word
 2_Nephi	16:8	delete	am		residue
-2_Nephi	16:9	replace	understood	understand	spelling
+2_Nephi	16:9	replace	understood	understand	near-word
 2_Nephi	16:10	replace	be converted	convert	residue
 2_Nephi	16:13	insert		in it	function-word
 2_Nephi	17:1	replace	that	and	residue
-2_Nephi	17:1	replace	toward	towards	spelling
+2_Nephi	17:1	replace	toward	towards	near-word
 2_Nephi	17:4	replace	firebrands	fire brands	spelling
-2_Nephi	18:3	replace	bare	bear	spelling
+2_Nephi	18:3	replace	bare	bear	near-word
 2_Nephi	18:10	replace	naught	nought	spelling
 2_Nephi	18:14	replace	offense	offence	spelling
 2_Nephi	19:1	insert		the	function-word
@@ -765,7 +765,7 @@ book	verse	op	2020	1830	class
 2_Nephi	20:15	replace	ax	axe	residue
 2_Nephi	20:20	replace	remnant	remant	spelling
 2_Nephi	21:6	insert		the	function-word
-2_Nephi	21:14	replace	towards	toward	spelling
+2_Nephi	21:14	replace	towards	toward	near-word
 2_Nephi	22:2	replace	has	is	residue
 2_Nephi	23:1	insert		chapter x	heading
 2_Nephi	23:10	replace	his	her	residue
@@ -780,11 +780,11 @@ book	verse	op	2020	1830	class
 2_Nephi	25:4	insert		that	function-word
 2_Nephi	25:4	replace	those	they	verb-form
 2_Nephi	25:11	insert		that	function-word
-2_Nephi	25:11	replace	land	lands	spelling
+2_Nephi	25:11	replace	land	lands	near-word
 2_Nephi	25:13	insert		that	function-word
 2_Nephi	25:13	replace	sepulchre	sepulcher	spelling
 2_Nephi	25:13	replace	those who	they that	relative
-2_Nephi	25:13	replace	delighteth	delighted	spelling
+2_Nephi	25:13	replace	delighteth	delighted	near-word
 2_Nephi	25:16	insert		that	function-word
 2_Nephi	25:18	replace	the	tbe	residue
 2_Nephi	25:18	replace	who	which	relative
@@ -792,7 +792,7 @@ book	verse	op	2020	1830	class
 2_Nephi	25:20	insert		that	function-word
 2_Nephi	25:22	replace	who	which	relative
 2_Nephi	25:23	insert		that	function-word
-2_Nephi	25:27	replace	deadness	deadnes	spelling
+2_Nephi	25:27	replace	deadness	deadnes	near-word
 2_Nephi	25:27	insert		that	function-word
 2_Nephi	25:27	insert		had	function-word
 2_Nephi	25:28	replace	plainly	plain	degree
@@ -802,7 +802,7 @@ book	verse	op	2020	1830	class
 2_Nephi	26:3	replace	against them	againstt hem	spelling
 2_Nephi	26:4	replace	those who	they that	relative
 2_Nephi	26:7	replace	have	hath	verb-form
-2_Nephi	26:8	replace	persecution	persecutions	spelling
+2_Nephi	26:8	replace	persecution	persecutions	near-word
 2_Nephi	26:10	insert		shall	residue
 2_Nephi	26:10	replace	naught	nought	spelling
 2_Nephi	26:10	replace	yield	yieldeth	residue
@@ -817,7 +817,7 @@ book	verse	op	2020	1830	class
 2_Nephi	26:18	replace	those who	they which	relative
 2_Nephi	26:19	replace	those who	they which	relative
 2_Nephi	26:20	insert		the	function-word
-2_Nephi	26:21	replace	cause	causeth	spelling
+2_Nephi	26:21	replace	cause	causeth	near-word
 2_Nephi	26:24	replace	anything	any thing	spelling
 2_Nephi	26:27	replace	to	unto	residue
 2_Nephi	26:29	replace	priestcrafts	priest crafts	spelling
@@ -840,13 +840,13 @@ book	verse	op	2020	1830	class
 2_Nephi	27:27	replace	show	shew	verb-form
 2_Nephi	27:28	replace	show	shew	verb-form
 2_Nephi	27:28	insert		not	residue
-2_Nephi	27:29	replace	darkness	darknesss	spelling
+2_Nephi	27:29	replace	darkness	darknesss	near-word
 2_Nephi	27:31	replace	naught	nought	spelling
 2_Nephi	27:32	replace	naught	nought	spelling
 2_Nephi	28:1	insert		chapter xii	heading
 2_Nephi	28:2	delete	and		function-word
 2_Nephi	28:2	replace	is	are	verb-form
-2_Nephi	28:3	replace	others	other	spelling
+2_Nephi	28:3	replace	others	other	near-word
 2_Nephi	28:5	replace	today	to day	spelling
 2_Nephi	28:7	replace	tomorrow	to morrow	spelling
 2_Nephi	28:8	replace	tomorrow	to mrrow	residue
@@ -859,7 +859,7 @@ book	verse	op	2020	1830	class
 2_Nephi	28:30	delete	from		residue
 2_Nephi	28:32	replace	for	fo	residue
 2_Nephi	29:1	replace	marvelous	marvellous	spelling
-2_Nephi	29:4	replace	travails	travels	spelling
+2_Nephi	29:4	replace	travails	travels	near-word
 2_Nephi	29:5	replace	have	hath	verb-form
 2_Nephi	29:7	replace	those who	they which	relative
 2_Nephi	29:9	replace	today	to day	spelling
@@ -870,7 +870,7 @@ book	verse	op	2020	1830	class
 2_Nephi	30:2	replace	who	which	relative
 2_Nephi	30:4	replace	descendants	a descendant	residue
 2_Nephi	30:6	replace	pure	white	residue
-2_Nephi	30:17	replace	work	works	spelling
+2_Nephi	30:17	replace	work	works	near-word
 2_Nephi	30:18	insert		must	residue
 2_Nephi	31:1	insert		chapter xiii	heading
 2_Nephi	31:8	insert		that	function-word
@@ -882,11 +882,11 @@ book	verse	op	2020	1830	class
 2_Nephi	31:14	insert		that	function-word
 2_Nephi	31:17	insert		that	function-word
 2_Nephi	31:17	replace	should	sould	spelling
-2_Nephi	31:18	replace	strait	straight	spelling
-2_Nephi	31:18	replace	witnesses	witness	spelling
+2_Nephi	31:18	replace	strait	straight	near-word
+2_Nephi	31:18	replace	witnesses	witness	near-word
 2_Nephi	31:19	insert		that	function-word
 2_Nephi	31:19	replace	gotten	got	residue
-2_Nephi	31:19	replace	strait	straight	spelling
+2_Nephi	31:19	replace	strait	straight	near-word
 2_Nephi	32:1	insert		chapter xiv	heading
 2_Nephi	32:1	insert		that	function-word
 2_Nephi	32:4	insert		that	function-word
@@ -900,7 +900,7 @@ book	verse	op	2020	1830	class
 2_Nephi	33:5	replace	harshly	harsh	degree
 2_Nephi	33:9	delete	can		residue
 2_Nephi	33:9	insert		cannot	residue
-2_Nephi	33:9	replace	strait	straight	spelling
+2_Nephi	33:9	replace	strait	straight	near-word
 2_Nephi	33:11	replace	show	shew	verb-form
 2_Nephi	33:13	replace	those who	they which	relative
 3_Nephi	1:1	insert		chapter i and helaman was the son of helaman which was the son of alma which was the son of alma being a descendant of nephi which was the son of lehi which came out of jerusalem in the first year of the reign of zedekiah the king of judah	heading
@@ -916,7 +916,7 @@ book	verse	op	2020	1830	class
 3_Nephi	1:15	replace	were	was	verb-form
 3_Nephi	1:16	replace	who	which	relative
 3_Nephi	1:16	delete	who		function-word
-3_Nephi	1:16	replace	words	word	spelling
+3_Nephi	1:16	replace	words	word	near-word
 3_Nephi	1:23	replace	was	were	verb-form
 3_Nephi	1:25	replace	or	nor	residue
 3_Nephi	1:27	replace	who	which	relative
@@ -930,7 +930,7 @@ book	verse	op	2020	1830	class
 3_Nephi	2:8	replace	when	which	residue
 3_Nephi	2:9	replace	who	which	relative
 3_Nephi	2:9	replace	who	which	relative
-3_Nephi	2:9	replace	nowhere	no where	residue
+3_Nephi	2:9	replace	nowhere	no where	spelling
 3_Nephi	2:12	replace	who	which	relative
 3_Nephi	2:12	replace	the	their	residue
 3_Nephi	2:13	replace	exceedingly	exceeding	degree
@@ -939,7 +939,7 @@ book	verse	op	2020	1830	class
 3_Nephi	2:17	replace	exceedingly	exceeding	degree
 3_Nephi	2:18	insert		again	residue
 3_Nephi	3:1	insert		chapter ii	heading
-3_Nephi	3:1	replace	leader	leaders	spelling
+3_Nephi	3:1	replace	leader	leaders	near-word
 3_Nephi	3:2	replace	exceedingly	exceeding	degree
 3_Nephi	3:3	replace	who	which	relative
 3_Nephi	3:3	replace	who	which	relative
@@ -949,7 +949,7 @@ book	verse	op	2020	1830	class
 3_Nephi	3:14	insert		there should be	residue
 3_Nephi	3:14	replace	who	which	relative
 3_Nephi	3:15	replace	ye will	that they would	residue
-3_Nephi	3:15	replace	nowise	no wise	residue
+3_Nephi	3:15	replace	nowise	no wise	spelling
 3_Nephi	3:16	replace	marvelous	marvellous	spelling
 3_Nephi	3:18	delete	chief		residue
 3_Nephi	3:19	insert		of	function-word
@@ -971,13 +971,13 @@ book	verse	op	2020	1830	class
 3_Nephi	4:13	insert		to	function-word
 3_Nephi	4:18	replace	to	unto	residue
 3_Nephi	4:19	delete	and		function-word
-3_Nephi	4:22	replace	came	come	spelling
+3_Nephi	4:22	replace	came	come	near-word
 3_Nephi	4:23	replace	furthermost	farthermost	spelling
 3_Nephi	4:26	replace	who	which	relative
 3_Nephi	4:27	replace	who	which	relative
-3_Nephi	4:28	replace	fell	fall	spelling
-3_Nephi	4:29	replace	felled	fell	spelling
-3_Nephi	4:29	replace	felled	fell	spelling
+3_Nephi	4:28	replace	fell	fall	near-word
+3_Nephi	4:29	replace	felled	fell	near-word
+3_Nephi	4:29	replace	felled	fell	near-word
 3_Nephi	4:30	replace	righteousness	righteonsness	spelling
 3_Nephi	5:1	replace	who	which	relative
 3_Nephi	5:1	insert		thing in	residue
@@ -1023,7 +1023,7 @@ book	verse	op	2020	1830	class
 3_Nephi	6:23	replace	who	which	relative
 3_Nephi	6:23	replace	who	which	relative
 3_Nephi	6:25	replace	who	which	relative
-3_Nephi	6:25	replace	lord	land	spelling
+3_Nephi	6:25	replace	lord	land	near-word
 3_Nephi	6:27	replace	who	which	relative
 3_Nephi	6:29	replace	who	which	relative
 3_Nephi	7:1	replace	show	shew	verb-form
@@ -1083,7 +1083,7 @@ book	verse	op	2020	1830	class
 3_Nephi	10:14	replace	are	is	verb-form
 3_Nephi	10:16	replace	particularly	particular	degree
 3_Nephi	10:16	replace	who are	which is	relative
-3_Nephi	10:17	replace	these	those	spelling
+3_Nephi	10:17	replace	these	those	near-word
 3_Nephi	10:17	replace	testify	testifies	residue
 3_Nephi	10:18	replace	show	shew	verb-form
 3_Nephi	10:18	replace	who	which	relative
@@ -1103,7 +1103,7 @@ book	verse	op	2020	1830	class
 3_Nephi	11:10	replace	whom	of which	residue
 3_Nephi	11:10	replace	shall	that should	residue
 3_Nephi	11:11	replace	drunk	drank	spelling
-3_Nephi	11:12	replace	spoken	spake	spelling
+3_Nephi	11:12	replace	spoken	spake	near-word
 3_Nephi	11:12	replace	show	shew	verb-form
 3_Nephi	11:16	insert		it came to pass that	formula
 3_Nephi	11:19	insert		he	function-word
@@ -1160,10 +1160,10 @@ book	verse	op	2020	1830	class
 3_Nephi	14:9	replace	who	whom	relative
 3_Nephi	14:9	insert		he	function-word
 3_Nephi	14:11	replace	who	which	relative
-3_Nephi	14:13	replace	strait	straight	spelling
+3_Nephi	14:13	replace	strait	straight	near-word
 3_Nephi	14:13	replace	which	that	relative
 3_Nephi	14:13	replace	who	which	relative
-3_Nephi	14:14	replace	strait	straight	spelling
+3_Nephi	14:14	replace	strait	straight	near-word
 3_Nephi	14:15	replace	who	which	relative
 3_Nephi	14:21	replace	who	which	relative
 3_Nephi	14:24	replace	who	which	relative
@@ -1188,7 +1188,7 @@ book	verse	op	2020	1830	class
 3_Nephi	16:4	replace	who	which	relative
 3_Nephi	16:4	replace	whom	which	relative
 3_Nephi	16:4	replace	who	which	relative
-3_Nephi	16:6	replace	witnesses	witness	spelling
+3_Nephi	16:6	replace	witnesses	witness	near-word
 3_Nephi	16:8	insert		that	function-word
 3_Nephi	16:8	replace	who	which	relative
 3_Nephi	16:8	replace	who	which	relative
@@ -1196,7 +1196,7 @@ book	verse	op	2020	1830	class
 3_Nephi	16:9	replace	who	which	relative
 3_Nephi	16:9	replace	who	which	relative
 3_Nephi	16:9	replace	byword	by word	spelling
-3_Nephi	16:10	replace	those	these	spelling
+3_Nephi	16:10	replace	those	these	near-word
 3_Nephi	16:12	replace	show	shew	verb-form
 3_Nephi	16:14	replace	who	which	relative
 3_Nephi	16:15	replace	its savor	his savour	residue
@@ -1210,7 +1210,7 @@ book	verse	op	2020	1830	class
 3_Nephi	17:6	replace	are	is	verb-form
 3_Nephi	17:7	replace	are	is	verb-form
 3_Nephi	17:8	replace	show	shew	verb-form
-3_Nephi	17:9	replace	them	they	spelling
+3_Nephi	17:9	replace	them	they	near-word
 3_Nephi	17:10	replace	who	which	relative
 3_Nephi	17:10	replace	who	which	relative
 3_Nephi	17:12	replace	set	sat	residue
@@ -1220,14 +1220,14 @@ book	verse	op	2020	1830	class
 3_Nephi	17:17	replace	marvelous	marvellous	spelling
 3_Nephi	17:17	replace	the joy	thejoy	spelling
 3_Nephi	17:20	replace	said	saith	verb-form
-3_Nephi	17:21	replace	bare	bear	spelling
+3_Nephi	17:21	replace	bare	bear	near-word
 3_Nephi	17:23	replace	said	saith	verb-form
-3_Nephi	18:3	replace	bread	break	spelling
+3_Nephi	18:3	replace	bread	break	near-word
 3_Nephi	18:3	replace	brake	berak	spelling
 3_Nephi	18:4	replace	eaten	eat	residue
 3_Nephi	18:5	replace	said	saith	verb-form
 3_Nephi	18:5	replace	those who	they which	relative
-3_Nephi	18:6	replace	given	gave	spelling
+3_Nephi	18:6	replace	given	gave	near-word
 3_Nephi	18:7	replace	shown	shewn	verb-form
 3_Nephi	18:8	insert		had	function-word
 3_Nephi	18:10	replace	said	saith	verb-form
@@ -1236,7 +1236,7 @@ book	verse	op	2020	1830	class
 3_Nephi	18:13	replace	are ready	is already	residue
 3_Nephi	18:15	replace	be	are	residue
 3_Nephi	18:16	replace	who	which	relative
-3_Nephi	18:17	replace	spoken	spake	spelling
+3_Nephi	18:17	replace	spoken	spake	near-word
 3_Nephi	18:17	replace	multitude	mnltitude	spelling
 3_Nephi	18:17	replace	said	saith	verb-form
 3_Nephi	18:20	insert		and	function-word
@@ -1247,7 +1247,7 @@ book	verse	op	2020	1830	class
 3_Nephi	18:31	replace	repent	repenteth	residue
 3_Nephi	18:34	replace	have	hath	verb-form
 3_Nephi	18:34	insert		beforetime	residue
-3_Nephi	18:37	replace	bare	bear	spelling
+3_Nephi	18:37	replace	bare	bear	near-word
 3_Nephi	18:37	replace	show	shew	verb-form
 3_Nephi	19:1	insert		chapter ix	heading
 3_Nephi	19:3	replace	exceedingly	exceeding	degree
@@ -1264,13 +1264,13 @@ book	verse	op	2020	1830	class
 3_Nephi	19:29	replace	those whom	them which	relative
 3_Nephi	19:29	insert		unto	function-word
 3_Nephi	19:30	insert		it came to pass that	formula
-3_Nephi	19:30	replace	spoken	spake	spelling
-3_Nephi	19:30	replace	them	then	spelling
+3_Nephi	19:30	replace	spoken	spake	near-word
+3_Nephi	19:30	replace	them	then	near-word
 3_Nephi	19:34	replace	marvelous	marvellous	spelling
 3_Nephi	19:34	replace	uttered	utttered	spelling
 3_Nephi	19:35	replace	said	saith	verb-form
 3_Nephi	19:35	replace	show	shew	verb-form
-3_Nephi	20:3	replace	brake	break	spelling
+3_Nephi	20:3	replace	brake	break	near-word
 3_Nephi	20:4	replace	eaten	eat	residue
 3_Nephi	20:8	replace	said	saith	verb-form
 3_Nephi	20:8	replace	eateth	eatheth	spelling
@@ -1287,7 +1287,7 @@ book	verse	op	2020	1830	class
 3_Nephi	20:16	replace	who	which	relative
 3_Nephi	20:19	replace	hoofs	hoops	spelling
 3_Nephi	20:19	replace	who	which	relative
-3_Nephi	20:20	replace	shall	shalt	spelling
+3_Nephi	20:20	replace	shall	shalt	near-word
 3_Nephi	20:23	replace	who	which	relative
 3_Nephi	20:36	replace	written	writen	spelling
 3_Nephi	20:38	replace	naught	nought	spelling
@@ -1329,16 +1329,16 @@ book	verse	op	2020	1830	class
 3_Nephi	24:3	replace	purifier	purifyer	spelling
 3_Nephi	24:5	replace	judgment	judgement	spelling
 3_Nephi	24:7	replace	say	said	residue
-3_Nephi	24:11	replace	fields	field	spelling
-3_Nephi	24:14	replace	ordinances	ordinance	spelling
-3_Nephi	24:15	replace	they	them	spelling
-3_Nephi	25:2	replace	healing	healings	spelling
+3_Nephi	24:11	replace	fields	field	near-word
+3_Nephi	24:14	replace	ordinances	ordinance	near-word
+3_Nephi	24:15	replace	they	them	near-word
+3_Nephi	25:2	replace	healing	healings	near-word
 3_Nephi	25:4	replace	judgments	judgements	spelling
 3_Nephi	26:5	replace	who	which	relative
 3_Nephi	26:6	insert		chapter xii	heading
 3_Nephi	26:8	replace	written	wrote	residue
 3_Nephi	26:11	replace	was	were	verb-form
-3_Nephi	26:11	replace	forbade	forbid	spelling
+3_Nephi	26:11	replace	forbade	forbid	near-word
 3_Nephi	26:13	replace	show	shew	verb-form
 3_Nephi	26:14	replace	marvelous	marvellous	spelling
 3_Nephi	26:14	delete	he		function-word
@@ -1361,25 +1361,25 @@ book	verse	op	2020	1830	class
 3_Nephi	27:28	insert		it	function-word
 3_Nephi	27:31	replace	who	which	relative
 3_Nephi	27:33	replace	said	saith	verb-form
-3_Nephi	27:33	replace	strait	straight	spelling
-3_Nephi	27:33	replace	strait	straight	spelling
+3_Nephi	27:33	replace	strait	straight	near-word
+3_Nephi	27:33	replace	strait	straight	near-word
 3_Nephi	27:33	replace	travel	traveleth	residue
 3_Nephi	28:3	replace	said	saith	verb-form
-3_Nephi	28:4	replace	spoken	spake	spelling
+3_Nephi	28:4	replace	spoken	spake	near-word
 3_Nephi	28:6	replace	said	saith	verb-form
 3_Nephi	28:6	replace	who	which	relative
-3_Nephi	28:12	replace	spoken	spake	spelling
+3_Nephi	28:12	replace	spoken	spake	near-word
 3_Nephi	28:12	replace	who	which	relative
 3_Nephi	28:20	replace	sufficient	sufficiently	degree
 3_Nephi	28:25	replace	was	were	verb-form
 3_Nephi	28:27	replace	shall know	knoweth	residue
-3_Nephi	28:29	replace	kindreds	kindred	spelling
+3_Nephi	28:29	replace	kindreds	kindred	near-word
 3_Nephi	28:30	replace	show	shew	verb-form
 3_Nephi	28:31	replace	marvelous	marvellous	spelling
 3_Nephi	28:31	replace	judgment	judgement	spelling
 3_Nephi	28:32	replace	marvelous	marvellous	spelling
 3_Nephi	28:32	replace	judgment	judgement	spelling
-3_Nephi	28:33	replace	give	gives	spelling
+3_Nephi	28:33	replace	give	gives	near-word
 3_Nephi	28:33	replace	marvelous	marvellous	spelling
 3_Nephi	28:34	replace	whom	which	relative
 3_Nephi	28:34	replace	those whom	them which	relative
@@ -1421,7 +1421,7 @@ book	verse	op	2020	1830	class
 4_Nephi	1:37	replace	worshipers	worshippers	spelling
 4_Nephi	1:37	replace	who	which	relative
 4_Nephi	1:38	replace	who	which	relative
-4_Nephi	1:39	replace	abomination	abominations	spelling
+4_Nephi	1:39	replace	abomination	abominations	near-word
 4_Nephi	1:40	replace	exceedingly	exceeding	degree
 4_Nephi	1:42	replace	gadianton	gaddianton	spelling
 4_Nephi	1:43	replace	who	which	relative
@@ -1435,8 +1435,8 @@ Alma	1:3	insert		own	residue
 Alma	1:3	insert		had	function-word
 Alma	1:7	replace	who	which	relative
 Alma	1:8	replace	he who	him that	residue
-Alma	1:10	replace	crimes	crime	spelling
-Alma	1:11	replace	pled	plead	spelling
+Alma	1:10	replace	crimes	crime	near-word
+Alma	1:11	replace	pled	plead	near-word
 Alma	1:13	replace	who	which	relative
 Alma	1:14	replace	it has	they have	residue
 Alma	1:16	replace	were	was	verb-form
@@ -1449,7 +1449,7 @@ Alma	1:30	replace	who were	which was	relative
 Alma	1:30	replace	were	was	verb-form
 Alma	1:30	replace	were	was	verb-form
 Alma	1:30	replace	were	was	verb-form
-Alma	1:30	replace	respect	respects	spelling
+Alma	1:30	replace	respect	respects	near-word
 Alma	1:32	replace	babblings	bablings	spelling
 Alma	1:32	delete	persecuting		residue
 Alma	1:32	replace	committing	commiting	spelling
@@ -1464,7 +1464,7 @@ Alma	2:12	insert		for	function-word
 Alma	2:13	replace	were	was	verb-form
 Alma	2:15	insert		up	residue
 Alma	2:16	insert		he	function-word
-Alma	2:17	replace	sidon	sidom	spelling
+Alma	2:17	replace	sidon	sidom	near-word
 Alma	2:18	insert		a	function-word
 Alma	2:19	replace	were	was	verb-form
 Alma	2:19	replace	were	was	verb-form
@@ -1483,7 +1483,7 @@ Alma	3:5	replace	and so forth	c	residue
 Alma	3:6	replace	who	which	relative
 Alma	3:6	replace	who	which	relative
 Alma	3:7	replace	ishmaelitish	the ismaelitish	residue
-Alma	3:10	replace	whosoever	whomsoever	spelling
+Alma	3:10	replace	whosoever	whomsoever	near-word
 Alma	3:10	replace	was	were	verb-form
 Alma	3:11	replace	who	which	relative
 Alma	3:12	replace	who	which	relative
@@ -1520,7 +1520,7 @@ Alma	5:6	replace	has	hath	verb-form
 Alma	5:7	replace	awakened	awaked	spelling
 Alma	5:9	replace	were	was	verb-form
 Alma	5:11	replace	were	was	verb-form
-Alma	5:11	replace	words	word	spelling
+Alma	5:11	replace	words	word	near-word
 Alma	5:15	replace	have	hath	verb-form
 Alma	5:21	replace	has	hath	verb-form
 Alma	5:21	replace	who	which	relative
@@ -1538,17 +1538,17 @@ Alma	5:45	insert		not	residue
 Alma	5:47	insert		as	function-word
 Alma	5:48	insert		of	function-word
 Alma	5:48	replace	who	which	relative
-Alma	5:51	replace	nowise	no wise	residue
+Alma	5:51	replace	nowise	no wise	spelling
 Alma	5:52	replace	ax	axe	residue
-Alma	5:54	replace	persecution	persecutions	spelling
+Alma	5:54	replace	persecution	persecutions	near-word
 Alma	5:54	replace	are	is	verb-form
 Alma	5:56	replace	who	which	relative
 Alma	5:62	replace	who	which	relative
 Alma	6:1	insert		chapter iv	heading
-Alma	6:2	replace	whosoever	whomsoever	spelling
+Alma	6:2	replace	whosoever	whomsoever	near-word
 Alma	6:2	replace	were	was	verb-form
 Alma	6:2	replace	were	was	verb-form
-Alma	6:3	replace	whosoever	whomsoever	spelling
+Alma	6:3	replace	whosoever	whomsoever	near-word
 Alma	6:3	replace	who	which	relative
 Alma	6:5	replace	none were	no one was	residue
 Alma	6:7	replace	who	which	relative
@@ -1556,9 +1556,9 @@ Alma	6:8	replace	who	which	relative
 Alma	6:8	insert		for	function-word
 Alma	7:1	insert		chapter v the words of alma which he delivered to the people in gideon according to his own record	heading
 Alma	7:4	replace	exceedingly	exceeding	degree
-Alma	7:5	replace	affliction	afflictions	spelling
+Alma	7:5	replace	affliction	afflictions	near-word
 Alma	7:8	replace	are	is	verb-form
-Alma	7:12	replace	bind	binds	spelling
+Alma	7:12	replace	bind	binds	near-word
 Alma	7:12	replace	succor	suffer	residue
 Alma	7:12	replace	according	acccording	spelling
 Alma	7:14	replace	who	which	relative
@@ -1573,14 +1573,14 @@ Alma	7:25	replace	who	which	relative
 Alma	8:1	insert		chapter vi	heading
 Alma	8:5	insert		it came to pass that	formula
 Alma	8:6	replace	traveled	travelled	spelling
-Alma	8:8	replace	come	came	spelling
+Alma	8:8	replace	come	came	near-word
 Alma	8:9	replace	gotten	got	residue
 Alma	8:10	replace	who were	which was	relative
 Alma	8:13	insert		had	function-word
 Alma	8:14	replace	who were	which was	relative
 Alma	8:14	insert		and	function-word
 Alma	8:14	insert		that	function-word
-Alma	8:15	replace	receivedst	received	spelling
+Alma	8:15	replace	receivedst	received	near-word
 Alma	8:17	replace	has	hath	verb-form
 Alma	8:18	insert		it came to pass that	formula
 Alma	8:18	replace	is	was	residue
@@ -1590,7 +1590,7 @@ Alma	8:19	replace	said	saith	verb-form
 Alma	8:20	replace	said	saith	verb-form
 Alma	8:20	replace	whom	which	relative
 Alma	8:20	replace	said	saith	verb-form
-Alma	8:20	replace	wilt	will	spelling
+Alma	8:20	replace	wilt	will	near-word
 Alma	8:21	replace	set	sat	residue
 Alma	8:23	replace	eaten	eat	residue
 Alma	8:23	replace	said	saith	verb-form
@@ -1609,11 +1609,11 @@ Alma	9:5	replace	marvelous	marvellous	spelling
 Alma	9:6	replace	said	sayeth	verb-form
 Alma	9:6	replace	marvelous	marvellous	spelling
 Alma	9:11	replace	woe	wo	residue
-Alma	9:12	replace	nowise	no wise	residue
+Alma	9:12	replace	nowise	no wise	spelling
 Alma	9:12	replace	has	hath	verb-form
 Alma	9:14	replace	has	hath	verb-form
 Alma	9:16	replace	are	is	verb-form
-Alma	9:16	replace	caused	causeth	spelling
+Alma	9:16	replace	caused	causeth	near-word
 Alma	9:19	replace	his	this	residue
 Alma	9:19	replace	who are	which is	relative
 Alma	9:19	replace	transgressions	transgransgressions	residue
@@ -1640,14 +1640,14 @@ Alma	10:6	replace	the	our	residue
 Alma	10:7	insert		a	function-word
 Alma	10:7	replace	who is	which art	residue
 Alma	10:7	replace	has	hath	verb-form
-Alma	10:7	replace	shalt	shall	spelling
+Alma	10:7	replace	shalt	shall	near-word
 Alma	10:8	insert		a	function-word
 Alma	10:8	replace	whom	which	relative
 Alma	10:8	replace	who has	which hath	relative
 Alma	10:10	delete	has		residue
 Alma	10:10	insert		hath	function-word
 Alma	10:10	replace	has	hath	verb-form
-Alma	10:11	replace	kinsfolk	kinsfolks	spelling
+Alma	10:11	replace	kinsfolk	kinsfolks	near-word
 Alma	10:12	replace	who	which	relative
 Alma	10:12	replace	were	was	verb-form
 Alma	10:13	replace	who	which	relative
@@ -1671,7 +1671,7 @@ Alma	11:1	replace	who	which	relative
 Alma	11:1	replace	those who were	which was	residue
 Alma	11:1	replace	who	which	relative
 Alma	11:2	replace	owed	oweth	spelling
-Alma	11:2	replace	judged	judgeth	spelling
+Alma	11:2	replace	judged	judgeth	near-word
 Alma	11:2	replace	were	are	residue
 Alma	11:2	replace	owed	oweth	spelling
 Alma	11:2	replace	stripped	striped	spelling
@@ -1716,16 +1716,16 @@ Alma	12:11	replace	they	he	residue
 Alma	12:11	replace	their hearts	his heart	residue
 Alma	12:11	replace	them	him	residue
 Alma	12:13	replace	has	hath	verb-form
-Alma	12:14	replace	works	work	spelling
+Alma	12:14	replace	works	work	near-word
 Alma	12:14	replace	dare to	durst	residue
 Alma	12:15	replace	our	their	residue
 Alma	12:15	replace	has	hath	verb-form
-Alma	12:15	replace	meet	mete	spelling
+Alma	12:15	replace	meet	mete	near-word
 Alma	12:16	replace	a	the	residue
-Alma	12:17	replace	flame	flames	spelling
-Alma	12:20	replace	came	come	spelling
+Alma	12:17	replace	flame	flames	near-word
+Alma	12:20	replace	came	come	near-word
 Alma	12:21	replace	the	this	residue
-Alma	12:21	replace	cherubim	cherubims	spelling
+Alma	12:21	replace	cherubim	cherubims	near-word
 Alma	12:22	replace	said	saith	verb-form
 Alma	12:22	delete	the		function-word
 Alma	12:22	insert		that	function-word
@@ -1753,8 +1753,8 @@ Alma	13:10	replace	who	which	relative
 Alma	13:10	replace	their	the	residue
 Alma	13:12	replace	exceedingly	exceeding	degree
 Alma	13:12	replace	who	which	relative
-Alma	13:13	replace	meet	mete	spelling
-Alma	13:17	replace	abomination	abominations	spelling
+Alma	13:13	replace	meet	mete	near-word
+Alma	13:17	replace	abomination	abominations	near-word
 Alma	13:20	replace	wrest	arrest	residue
 Alma	13:24	insert		for	function-word
 Alma	13:26	replace	known	knwon	spelling
@@ -1812,9 +1812,9 @@ Alma	16:1	insert		chapter xi	heading
 Alma	16:2	replace	upon	on	residue
 Alma	16:2	insert		to	function-word
 Alma	16:3	replace	who	which	relative
-Alma	16:3	replace	taken	taking	spelling
+Alma	16:3	replace	taken	taking	near-word
 Alma	16:4	replace	who	which	relative
-Alma	16:5	replace	whither	whether	spelling
+Alma	16:5	replace	whither	whether	near-word
 Alma	16:6	replace	who	which	relative
 Alma	16:8	replace	who	which	relative
 Alma	16:8	insert		which	function-word
@@ -1825,7 +1825,7 @@ Alma	16:12	insert		it came to pass that	formula
 Alma	16:13	replace	to	unto	residue
 Alma	16:13	replace	temples	tempels	spelling
 Alma	16:13	replace	were	was	verb-form
-Alma	16:14	replace	respect	respects	spelling
+Alma	16:14	replace	respect	respects	near-word
 Alma	16:15	replace	who	which	relative
 Alma	16:16	insert		for	function-word
 Alma	16:16	insert		for	function-word
@@ -1850,7 +1850,7 @@ Alma	17:18	replace	having	havgn	spelling
 Alma	17:19	replace	who	which	relative
 Alma	17:20	replace	who	which	relative
 Alma	17:21	replace	who	which	relative
-Alma	17:22	replace	desire	desires	spelling
+Alma	17:22	replace	desire	desires	near-word
 Alma	17:25	replace	said	saith	verb-form
 Alma	17:25	replace	therefore	therfore	spelling
 Alma	17:26	insert		it came to pass that	formula
@@ -1909,7 +1909,7 @@ Alma	18:36	replace	at	to	residue
 Alma	18:36	insert		to	function-word
 Alma	18:36	insert		and	function-word
 Alma	18:37	replace	travail and so forth	travel c	residue
-Alma	18:39	replace	known	know	spelling
+Alma	18:39	replace	known	know	near-word
 Alma	19:4	replace	said	saith	verb-form
 Alma	19:6	delete	was		function-word
 Alma	19:6	replace	marvelous	marvellous	spelling
@@ -1965,20 +1965,20 @@ Alma	20:23	insert		that	function-word
 Alma	20:23	insert		the	function-word
 Alma	20:24	replace	said	saith	verb-form
 Alma	20:24	insert		and	function-word
-Alma	20:26	replace	desire	desires	spelling
+Alma	20:26	replace	desire	desires	near-word
 Alma	20:26	replace	destroy	destoy	spelling
 Alma	20:26	replace	said	saith	verb-form
 Alma	20:28	insert		it came to pass that	formula
 Alma	20:28	replace	were	was	verb-form
 Alma	20:29	replace	exceedingly	exceeding	degree
-Alma	20:29	replace	kinds	kind	spelling
+Alma	20:29	replace	kinds	kind	near-word
 Alma	20:30	replace	smitten	smote	residue
 Alma	20:30	replace	arrived in	arriven to	residue
 Alma	21:1	insert		chapter xiii an account of the preaching af aaron and muloki and their brethren to the lamanites	heading
-Alma	21:3	replace	strong	stronger	spelling
+Alma	21:3	replace	strong	stronger	near-word
 Alma	21:4	replace	first	firstly	degree
 Alma	21:5	insert		that	function-word
-Alma	21:6	replace	hearts	heart	spelling
+Alma	21:6	replace	hearts	heart	near-word
 Alma	21:8	replace	said	saith	verb-form
 Alma	21:8	replace	traditions	traditons	spelling
 Alma	21:10	insert		that	function-word
@@ -1986,7 +1986,7 @@ Alma	21:11	replace	their	the	residue
 Alma	21:11	insert		a	function-word
 Alma	21:12	replace	therefore	therefere	spelling
 Alma	21:14	replace	who	which	relative
-Alma	21:17	replace	traditions	tradition	spelling
+Alma	21:17	replace	traditions	tradition	near-word
 Alma	21:20	replace	who were	which was	relative
 Alma	21:21	replace	who were	which was	relative
 Alma	21:21	replace	who	which	relative
@@ -2001,13 +2001,13 @@ Alma	22:8	replace	said	saith	verb-form
 Alma	22:9	replace	said	saith	verb-form
 Alma	22:11	replace	said	saith	verb-form
 Alma	22:14	replace	anything	any thing	spelling
-Alma	22:14	replace	atone	atoneth	spelling
+Alma	22:14	replace	atone	atoneth	near-word
 Alma	22:14	replace	and so forth	c	residue
 Alma	22:15	replace	said	saith	verb-form
 Alma	22:15	replace	said	saith	verb-form
 Alma	22:16	replace	said	saith	verb-form
 Alma	22:16	delete	wilt		residue
-Alma	22:20	replace	pled	plead	spelling
+Alma	22:20	replace	pled	plead	near-word
 Alma	22:22	insert		and	function-word
 Alma	22:23	replace	marveled	marvelled	spelling
 Alma	22:25	insert		it came to pass that	formula
@@ -2036,13 +2036,13 @@ Alma	23:12	replace	who	which	relative
 Alma	23:14	replace	were	was	verb-form
 Alma	23:14	replace	wheresoever	whithersoever	residue
 Alma	23:16	replace	who	people which	residue
-Alma	23:17	replace	names	name	spelling
+Alma	23:17	replace	names	name	near-word
 Alma	24:1	replace	who	which	relative
 Alma	24:1	replace	who were	which was	relative
 Alma	24:1	replace	who	which	relative
 Alma	24:2	replace	exceedingly	exceeding	degree
 Alma	24:4	replace	selfsame	self same	spelling
-Alma	24:4	replace	preparations	preparation	spelling
+Alma	24:4	replace	preparations	preparation	near-word
 Alma	24:5	replace	who	which	relative
 Alma	24:6	replace	who	which	relative
 Alma	24:10	replace	taken	took	residue
@@ -2080,7 +2080,7 @@ Alma	25:13	replace	who were	which was	relative
 Alma	26:1	replace	say	sayeth	residue
 Alma	26:2	replace	has	hath	verb-form
 Alma	26:3	replace	marvelous	marvellous	spelling
-Alma	26:5	replace	might	mights	spelling
+Alma	26:5	replace	might	mights	near-word
 Alma	26:9	replace	who	which	relative
 Alma	26:9	replace	been	heen	residue
 Alma	26:11	replace	said	saith	verb-form
@@ -2121,20 +2121,20 @@ Alma	27:14	insert		it came to pass that	formula
 Alma	27:15	replace	said	saith	verb-form
 Alma	27:20	insert		it came to pass that	formula
 Alma	27:21	replace	who	which	relative
-Alma	27:24	replace	condition	conditions	spelling
+Alma	27:24	replace	condition	conditions	near-word
 Alma	27:26	insert		it came to pass that	formula
 Alma	27:27	replace	who	which	relative
 Alma	27:29	insert		the	function-word
 Alma	28:2	delete	there was		residue
 Alma	28:5	replace	all	every one	residue
 Alma	28:5	replace	who	which	relative
-Alma	28:7	replace	endeth	ended	spelling
+Alma	28:7	replace	endeth	ended	near-word
 Alma	28:11	replace	moldering	mouldering	spelling
 Alma	29:2	insert		no	residue
 Alma	29:3	insert		had	function-word
 Alma	29:4	insert		had not	residue
 Alma	29:4	delete	not		residue
-Alma	29:4	replace	desire	desires	spelling
+Alma	29:4	replace	desire	desires	near-word
 Alma	29:4	replace	they	it	residue
 Alma	29:5	replace	have	hath	verb-form
 Alma	29:5	insert		or	residue
@@ -2147,9 +2147,9 @@ Alma	30:5	delete	that		function-word
 Alma	30:5	delete	the commencement of		residue
 Alma	30:12	insert		and he	function-word
 Alma	30:13	replace	anything	any thing	spelling
-Alma	30:16	replace	effect	effects	spelling
+Alma	30:16	replace	effect	effects	near-word
 Alma	30:16	replace	frenzied	phrensied	residue
-Alma	30:16	replace	traditions	tradition	spelling
+Alma	30:16	replace	traditions	tradition	near-word
 Alma	30:19	replace	who	which	relative
 Alma	30:20	replace	who	which	relative
 Alma	30:21	insert		it came to pass that	formula
@@ -2226,7 +2226,7 @@ Alma	32:7	replace	whom	which	relative
 Alma	32:7	replace	who	which	relative
 Alma	32:7	replace	said	saith	verb-form
 Alma	32:15	replace	are	art	residue
-Alma	32:16	replace	humble	humbleth	spelling
+Alma	32:16	replace	humble	humbleth	near-word
 Alma	32:16	replace	stubbornness	stubborness	spelling
 Alma	32:17	replace	who	which	relative
 Alma	32:21	replace	are	is	verb-form
@@ -2275,7 +2275,7 @@ Alma	34:28	replace	who	which	relative
 Alma	34:30	delete	ye		residue
 Alma	34:36	replace	has	hath	verb-form
 Alma	34:36	replace	shall	should	residue
-Alma	34:39	replace	temptations	temptation	spelling
+Alma	34:39	replace	temptations	temptation	near-word
 Alma	35:6	replace	who	which	relative
 Alma	35:8	replace	who	which	relative
 Alma	35:8	replace	who	which	relative
@@ -2284,13 +2284,13 @@ Alma	35:14	insert		their	residue
 Alma	35:15	replace	among	amog	spelling
 Alma	35:15	replace	exceedingly	exceeding	degree
 Alma	36:1	insert		chapter xvii the commandments of alma to his son helaman	heading
-Alma	36:3	replace	whosoever	whomsoever	spelling
+Alma	36:3	replace	whosoever	whomsoever	near-word
 Alma	36:3	replace	their	his	residue
 Alma	36:5	replace	has	hath	verb-form
 Alma	36:11	insert		that	function-word
-Alma	36:14	replace	thought	thoughts	spelling
+Alma	36:14	replace	thought	thoughts	near-word
 Alma	36:15	replace	oh	o	residue
-Alma	36:17	replace	prophesy	prophecy	spelling
+Alma	36:17	replace	prophesy	prophecy	near-word
 Alma	36:18	replace	am	art	residue
 Alma	36:18	replace	am	art	residue
 Alma	36:20	replace	oh	o	residue
@@ -2315,14 +2315,14 @@ Alma	37:2	insert		shall	residue
 Alma	37:4	insert		and	function-word
 Alma	37:4	replace	has	hath	verb-form
 Alma	37:8	replace	has	hath	verb-form
-Alma	37:9	replace	thousands	thousand	spelling
+Alma	37:9	replace	thousands	thousand	near-word
 Alma	37:10	replace	who	which	relative
 Alma	37:13	replace	said	saith	verb-form
 Alma	37:14	replace	has	hath	verb-form
 Alma	37:14	replace	has	hath	verb-form
 Alma	37:14	replace	show	shew	verb-form
 Alma	37:17	replace	has	hath	verb-form
-Alma	37:17	replace	promises	promise	spelling
+Alma	37:17	replace	promises	promise	near-word
 Alma	37:17	replace	has	hath	verb-form
 Alma	37:18	replace	preserve	reserve	residue
 Alma	37:18	replace	show	shew	verb-form
@@ -2348,12 +2348,12 @@ Alma	37:45	replace	surely	suredly	spelling
 Alma	37:45	replace	their	its	residue
 Alma	38:1	insert		chapter xviii the commandments of alma to his son shiblon	heading
 Alma	38:1	replace	cut	cast	residue
-Alma	38:4	replace	know	knew	spelling
-Alma	38:4	replace	know	knew	spelling
+Alma	38:4	replace	know	knew	near-word
+Alma	38:4	replace	know	knew	near-word
 Alma	38:9	replace	or	nor	residue
 Alma	39:1	insert		chapter xix the commandments of alma to his son corianton	heading
 Alma	39:6	replace	has	hath	verb-form
-Alma	39:9	replace	nowise	no wise	residue
+Alma	39:9	replace	nowise	no wise	spelling
 Alma	39:9	replace	oh	o	residue
 Alma	39:10	delete	with		residue
 Alma	39:11	insert		that	function-word
@@ -2387,10 +2387,10 @@ Alma	41:10	replace	has	hath	verb-form
 Alma	41:14	replace	you	ye	verb-form
 Alma	41:15	replace	do	doth	verb-form
 Alma	42:2	replace	they were	he was	residue
-Alma	42:2	replace	cherubim	cherubims	spelling
-Alma	42:3	replace	become	became	spelling
+Alma	42:2	replace	cherubim	cherubims	near-word
+Alma	42:3	replace	become	became	near-word
 Alma	42:3	insert		that	function-word
-Alma	42:3	replace	cherubim	cherubims	spelling
+Alma	42:3	replace	cherubim	cherubims	near-word
 Alma	42:5	replace	partaken	partook	residue
 Alma	42:6	insert		therefore	function-word
 Alma	42:7	replace	ye	we	residue
@@ -2419,7 +2419,7 @@ Alma	43:13	replace	who	which	relative
 Alma	43:13	replace	who	which	relative
 Alma	43:13	replace	who	which	relative
 Alma	43:16	replace	who	which	relative
-Alma	43:17	replace	government	governments	spelling
+Alma	43:17	replace	government	governments	near-word
 Alma	43:17	replace	captain	commander	residue
 Alma	43:19	insert		it came to pass that	formula
 Alma	43:19	replace	breastplates	breast plates	spelling
@@ -2434,7 +2434,7 @@ Alma	43:35	insert		it came to pass that	formula
 Alma	43:35	replace	which	who	relative
 Alma	43:38	replace	breastplates	breast plates	spelling
 Alma	43:38	replace	armshields	arm shields	spelling
-Alma	43:41	insert		it came to pass that moroni and his army	heading
+Alma	43:41	insert		it came to pass that moroni and his army	residue
 Alma	43:42	insert		it came to pass that	formula
 Alma	43:43	replace	fight	have fought	residue
 Alma	43:43	replace	exceedingly	exceeding	degree
@@ -2460,9 +2460,9 @@ Alma	44:13	replace	who	which	relative
 Alma	44:13	replace	who	which	relative
 Alma	44:14	insert		saying	residue
 Alma	44:14	replace	has	hath	verb-form
-Alma	44:15	replace	that	they	spelling
+Alma	44:15	replace	that	they	near-word
 Alma	44:16	replace	exceedingly	exceeding	degree
-Alma	44:17	replace	might	mights	spelling
+Alma	44:17	replace	might	mights	near-word
 Alma	44:18	replace	exceedingly	exceeding	degree
 Alma	44:19	insert		he	function-word
 Alma	44:20	insert		it came to pass that	formula
@@ -2485,7 +2485,7 @@ Alma	45:14	replace	who	which	relative
 Alma	45:15	replace	helaman	helama	spelling
 Alma	45:17	replace	who	which	relative
 Alma	45:18	insert		his	residue
-Alma	45:19	replace	scriptures	scripture	spelling
+Alma	45:19	replace	scriptures	scripture	near-word
 Alma	45:19	replace	has	hath	verb-form
 Alma	45:21	replace	dissensions	dissentions	spelling
 Alma	45:23	replace	dissension	dissention	spelling
@@ -2497,9 +2497,9 @@ Alma	46:6	replace	dissensions	dissentions	spelling
 Alma	46:6	replace	exceedingly	exceeding	degree
 Alma	46:7	replace	who	which	relative
 Alma	46:7	replace	exceedingly	exceeding	degree
-Alma	46:7	replace	hand	hands	spelling
+Alma	46:7	replace	hand	hands	near-word
 Alma	46:8	replace	do	doth	verb-form
-Alma	46:10	replace	device	devices	spelling
+Alma	46:10	replace	device	devices	near-word
 Alma	46:11	replace	who	which	relative
 Alma	46:11	replace	dissensions	dissentions	spelling
 Alma	46:13	insert		thereof	function-word
@@ -2541,9 +2541,9 @@ Alma	47:2	replace	exceedingly afraid	exceeding fraid	residue
 Alma	47:5	replace	who	which	relative
 Alma	47:5	replace	who	which	relative
 Alma	47:10	replace	who	which	relative
-Alma	47:13	replace	given	gave	spelling
+Alma	47:13	replace	given	gave	near-word
 Alma	47:14	insert		the	function-word
-Alma	47:15	replace	pled	plead	spelling
+Alma	47:15	replace	pled	plead	near-word
 Alma	47:21	insert		for	function-word
 Alma	47:23	replace	as	and	residue
 Alma	47:26	replace	fallen	fell	residue
@@ -2552,7 +2552,7 @@ Alma	47:34	replace	all them who	also they which	residue
 Alma	47:35	replace	who were	which was	relative
 Alma	47:36	replace	dissensions	dissentions	spelling
 Alma	48:2	replace	who	which	relative
-Alma	48:6	replace	toward	towards	spelling
+Alma	48:6	replace	toward	towards	near-word
 Alma	48:7	insert		a	function-word
 Alma	48:14	replace	offense	offence	spelling
 Alma	48:17	insert		no	residue
@@ -2578,7 +2578,7 @@ Alma	49:30	replace	exceedingly	exceeding	degree
 Alma	49:30	insert		c	heading
 Alma	49:30	replace	who	which	relative
 Alma	49:30	replace	baptized	baptised	spelling
-Alma	50:1	insert		c chapter xxii	residue
+Alma	50:1	insert		c chapter xxii	heading
 Alma	50:1	replace	his people	themselves	residue
 Alma	50:3	insert		that	function-word
 Alma	50:5	replace	who	which	relative
@@ -2593,7 +2593,7 @@ Alma	50:21	replace	quarrelings	quarrellings	spelling
 Alma	50:24	replace	second	seeond	spelling
 Alma	50:25	replace	seashore	sea shore	spelling
 Alma	50:26	replace	who	which	relative
-Alma	50:26	replace	arms	armss	spelling
+Alma	50:26	replace	arms	armss	near-word
 Alma	50:27	replace	who	which	relative
 Alma	50:28	replace	who	which	relative
 Alma	50:28	replace	exceedingly	exceeding	degree
@@ -2614,7 +2614,7 @@ Alma	51:8	replace	who	which	relative
 Alma	51:8	replace	who	which	relative
 Alma	51:11	replace	who	which	relative
 Alma	51:11	replace	wonderfully	wonderful	degree
-Alma	51:12	replace	begun	began	spelling
+Alma	51:12	replace	begun	began	near-word
 Alma	51:13	replace	who	which	relative
 Alma	51:14	replace	exceedingly	exceeding	degree
 Alma	51:14	insert		of	function-word
@@ -2631,8 +2631,8 @@ Alma	51:24	replace	who	which	relative
 Alma	51:27	replace	strongholds	strong holds	spelling
 Alma	51:32	replace	harass	harrass	spelling
 Alma	51:36	replace	awakened	awoke	residue
-Alma	51:37	replace	endeth	ended	spelling
-Alma	51:37	replace	endeth	ended	spelling
+Alma	51:37	replace	endeth	ended	near-word
+Alma	51:37	replace	endeth	ended	near-word
 Alma	52:1	insert		chapter xxiv	heading
 Alma	52:8	replace	who	which	relative
 Alma	52:8	replace	whom	which	relative
@@ -2642,7 +2642,7 @@ Alma	52:13	replace	whom	which	relative
 Alma	52:13	replace	harass	harrass	spelling
 Alma	52:13	replace	was	were	verb-form
 Alma	52:15	delete	and		function-word
-Alma	52:15	replace	begun	began	spelling
+Alma	52:15	replace	begun	began	near-word
 Alma	52:18	replace	at	to	residue
 Alma	52:19	replace	strongholds	strong holds	spelling
 Alma	52:20	insert		that	function-word
@@ -2652,7 +2652,7 @@ Alma	52:22	replace	in	into	residue
 Alma	52:24	replace	who	which	relative
 Alma	52:24	replace	who	which	relative
 Alma	52:26	insert		a	function-word
-Alma	52:36	replace	whither	whether	spelling
+Alma	52:36	replace	whither	whether	near-word
 Alma	52:38	replace	who	which	relative
 Alma	52:40	replace	who	which	relative
 Alma	52:40	replace	who	which	relative
@@ -2671,16 +2671,16 @@ Alma	53:18	replace	who	which	relative
 Alma	53:20	replace	exceedingly	exceeding	degree
 Alma	53:20	replace	who	which	relative
 Alma	53:23	replace	eighth	eigth	spelling
-Alma	54:1	insert		c chapter xxv	residue
+Alma	54:1	insert		c chapter xxv	heading
 Alma	54:1	delete	the commencement of		residue
 Alma	54:2	replace	were	was	verb-form
 Alma	54:3	replace	whom	which	relative
 Alma	54:5	replace	written	wrote	residue
 Alma	54:6	replace	somewhat	something	residue
-Alma	54:6	replace	land	lands	spelling
+Alma	54:6	replace	land	lands	near-word
 Alma	54:7	replace	have	hath	verb-form
 Alma	54:8	delete	once		residue
-Alma	54:13	replace	land	lands	spelling
+Alma	54:13	replace	land	lands	near-word
 Alma	54:15	insert		he	function-word
 Alma	54:16	replace	threatenings	threatnings	spelling
 Alma	54:19	replace	threatenings	threatnings	spelling
@@ -2705,9 +2705,9 @@ Alma	55:12	replace	said	saith	verb-form
 Alma	55:16	insert		the	function-word
 Alma	55:16	insert		in	function-word
 Alma	55:18	replace	awakened	awoke	residue
-Alma	55:19	replace	drunkenness	drunkennes	spelling
+Alma	55:19	replace	drunkenness	drunkennes	near-word
 Alma	55:20	replace	who	which	relative
-Alma	55:20	replace	given	gave	spelling
+Alma	55:20	replace	given	gave	near-word
 Alma	55:21	replace	who	which	relative
 Alma	55:22	replace	surrounded	surronded	spelling
 Alma	55:24	replace	possession	possesion	spelling
@@ -2716,7 +2716,7 @@ Alma	55:25	replace	whom	which	relative
 Alma	55:26	replace	exceedingly	exceeding	degree
 Alma	55:27	replace	whom	which	relative
 Alma	55:30	replace	attempt	atempt	spelling
-Alma	55:31	replace	time	times	spelling
+Alma	55:31	replace	time	times	near-word
 Alma	55:31	insert		yea they would not take of wine	residue
 Alma	55:31	replace	first	firstly	degree
 Alma	55:33	replace	morianton	morionton	spelling
@@ -2733,13 +2733,13 @@ Alma	56:10	insert		the	function-word
 Alma	56:10	insert		of the numerority of	residue
 Alma	56:10	replace	had	having	residue
 Alma	56:13	delete	of		function-word
-Alma	56:15	replace	might	mights	spelling
+Alma	56:15	replace	might	mights	near-word
 Alma	56:21	replace	strongholds	strong holds	spelling
 Alma	56:28	replace	were	was	verb-form
 Alma	56:30	insert		an	function-word
 Alma	56:31	delete	of		function-word
-Alma	56:37	replace	might	mights	spelling
-Alma	56:37	replace	suppose	supposed	spelling
+Alma	56:37	replace	might	mights	near-word
+Alma	56:37	replace	suppose	supposed	near-word
 Alma	56:40	replace	nor	or	residue
 Alma	56:42	replace	of	on	residue
 Alma	56:46	replace	should	shall	residue
@@ -2754,8 +2754,8 @@ Alma	57:6	insert		a	function-word
 Alma	57:8	replace	show	shew	verb-form
 Alma	57:8	replace	provisions	provisons	spelling
 Alma	57:12	replace	unto	into	residue
-Alma	57:14	replace	thing	things	spelling
-Alma	57:17	replace	ammoron	ammon	spelling
+Alma	57:14	replace	thing	things	near-word
+Alma	57:17	replace	ammoron	ammon	near-word
 Alma	57:18	replace	whom	which	relative
 Alma	57:22	replace	who	which	relative
 Alma	57:24	replace	who	which	relative
@@ -2779,7 +2779,7 @@ Alma	58:2	replace	much	exceeding	residue
 Alma	58:2	replace	strongholds	strong holds	spelling
 Alma	58:3	replace	expedient	expdient	spelling
 Alma	58:3	insert		of the	function-word
-Alma	58:3	replace	regained	retained	spelling
+Alma	58:3	replace	regained	retained	near-word
 Alma	58:5	insert		not	residue
 Alma	58:6	replace	lamanites	lamanitas	spelling
 Alma	58:6	replace	strongholds	strong holds	spelling
@@ -2795,7 +2795,7 @@ Alma	58:21	replace	who	which	relative
 Alma	58:23	replace	strongholds	strong holds	spelling
 Alma	58:23	replace	traveled	travelled	spelling
 Alma	58:24	replace	exceedingly afraid	exceeding fraid	residue
-Alma	58:24	replace	come	came	spelling
+Alma	58:24	replace	come	came	near-word
 Alma	58:26	insert		that	function-word
 Alma	58:27	replace	at	to	residue
 Alma	58:31	replace	who	which	relative
@@ -2816,7 +2816,7 @@ Alma	58:41	insert		that he	function-word
 Alma	58:41	delete	he		function-word
 Alma	58:41	replace	have	hath	verb-form
 Alma	59:1	insert		chapter xxvii	heading
-Alma	59:3	replace	regaining	retaining	spelling
+Alma	59:3	replace	regaining	retaining	near-word
 Alma	59:5	replace	who	which	relative
 Alma	59:6	replace	who	which	relative
 Alma	59:7	replace	exceedingly	exceeding	degree
@@ -2867,7 +2867,7 @@ Alma	61:3	replace	who	which	relative
 Alma	61:3	replace	exceedingly	exceeding	degree
 Alma	61:4	replace	judgment	judgement	spelling
 Alma	61:7	replace	who	which	relative
-Alma	61:7	replace	risen	rose	spelling
+Alma	61:7	replace	risen	rose	near-word
 Alma	61:8	insert		in the	function-word
 Alma	61:9	replace	you have	ye hath	verb-form
 Alma	61:9	replace	judgment	judgement	spelling
@@ -2888,13 +2888,13 @@ Alma	62:18	delete	of		function-word
 Alma	62:19	replace	exceedingly	exceeding	degree
 Alma	62:26	replace	who	which	relative
 Alma	62:29	replace	burden	burthen	spelling
-Alma	62:30	replace	regained	retained	spelling
+Alma	62:30	replace	regained	retained	near-word
 Alma	62:30	replace	who	which	relative
 Alma	62:30	replace	prisoners	prisones	spelling
 Alma	62:31	insert		a	function-word
 Alma	62:35	replace	exceedingly	exceeding	degree
-Alma	62:36	replace	awaken	awake	spelling
-Alma	62:36	replace	servants	servant	spelling
+Alma	62:36	replace	awaken	awake	near-word
+Alma	62:36	replace	servants	servant	near-word
 Alma	62:37	replace	exceedingly	exceeding	degree
 Alma	62:37	replace	who	which	relative
 Alma	62:37	replace	exceedingly	exceeding	degree
@@ -2915,7 +2915,7 @@ Alma	63:14	replace	who	which	relative
 Alma	63:17	replace	who	which	relative
 Enos	1:1	insert		chapter i	heading
 Enos	1:2	insert		that	function-word
-Enos	1:3	replace	forests	forest	spelling
+Enos	1:3	replace	forests	forest	near-word
 Enos	1:3	insert		and the words of my father	residue
 Enos	1:7	replace	said	sayeth	verb-form
 Enos	1:8	replace	said	sayeth	verb-form
@@ -2931,7 +2931,7 @@ Enos	1:16	replace	covenanted	covenated	spelling
 Enos	1:19	replace	about	obout	residue
 Enos	1:20	replace	bear record	bare rerecord	residue
 Enos	1:20	replace	feeding	feading	spelling
-Enos	1:20	replace	girdle	girded	spelling
+Enos	1:20	replace	girdle	girded	near-word
 Enos	1:20	delete	in		function-word
 Enos	1:20	replace	ax	axe	residue
 Enos	1:21	replace	many	much	residue
@@ -2948,14 +2948,14 @@ Ether	1:34	insert		a	function-word
 Ether	1:34	insert		being	residue
 Ether	1:34	insert		for	function-word
 Ether	1:36	replace	who	which	relative
-Ether	1:42	replace	lands	land	spelling
+Ether	1:42	replace	lands	land	near-word
 Ether	1:43	replace	who	which	relative
 Ether	1:43	insert		of	function-word
 Ether	1:43	insert		which	function-word
 Ether	2:2	insert		the	function-word
 Ether	2:4	replace	cloud	clowd	spelling
 Ether	2:6	insert		the	function-word
-Ether	2:10	replace	decree	decrees	spelling
+Ether	2:10	replace	decree	decrees	near-word
 Ether	2:11	insert		be	function-word
 Ether	2:11	replace	have	hath	verb-form
 Ether	2:12	replace	who	which	relative
@@ -2977,8 +2977,8 @@ Ether	2:20	delete	so		residue
 Ether	2:20	insert		thereof	function-word
 Ether	2:25	insert		howbeit	residue
 Ether	3:1	replace	molten	moulten	spelling
-Ether	3:3	replace	hast	hath	spelling
-Ether	3:3	replace	these	this	spelling
+Ether	3:3	replace	hast	hath	near-word
+Ether	3:3	replace	these	this	near-word
 Ether	3:3	replace	molten	moulten	spelling
 Ether	3:5	replace	show	shew	verb-form
 Ether	3:9	delete	not		residue
@@ -3048,7 +3048,7 @@ Ether	7:7	replace	exceedingly	exceeding	degree
 Ether	7:8	replace	judgment	judgement	spelling
 Ether	7:9	replace	molten	moulten	spelling
 Ether	7:9	replace	whom	which	relative
-Ether	7:9	replace	drawn	drew	spelling
+Ether	7:9	replace	drawn	drew	near-word
 Ether	7:9	insert		that	function-word
 Ether	7:11	replace	judgment	judgement	spelling
 Ether	7:11	replace	exceedingly	exceeding	degree
@@ -3067,22 +3067,22 @@ Ether	8:2	replace	many	much	residue
 Ether	8:3	replace	him	them	residue
 Ether	8:5	replace	exceedingly	exceeding	degree
 Ether	8:6	replace	slain	slew	residue
-Ether	8:6	replace	pled	plead	spelling
+Ether	8:6	replace	pled	plead	near-word
 Ether	8:7	replace	exceedingly	exceeding	degree
 Ether	8:8	replace	exceedingly	exceeding	degree
 Ether	8:9	replace	exceedingly	exceeding	degree
 Ether	8:9	replace	said	saith	verb-form
-Ether	8:13	replace	kinsfolk	kinsfolks	spelling
+Ether	8:13	replace	kinsfolk	kinsfolks	near-word
 Ether	8:13	replace	said	saith	verb-form
 Ether	8:15	replace	were	was	verb-form
 Ether	8:17	replace	who	which	relative
-Ether	8:17	replace	kindred	kindreds	spelling
+Ether	8:17	replace	kindred	kindreds	near-word
 Ether	8:18	insert		a	function-word
 Ether	8:21	replace	whom	which	relative
-Ether	8:22	replace	avenge	avengeth	spelling
+Ether	8:22	replace	avenge	avengeth	near-word
 Ether	8:23	replace	shown	shewn	verb-form
 Ether	8:24	replace	who	which	relative
-Ether	8:24	replace	built	build	spelling
+Ether	8:24	replace	built	build	near-word
 Ether	8:25	replace	who	which	relative
 Ether	8:25	replace	who	which	relative
 Ether	8:25	replace	who	which	relative
@@ -3097,7 +3097,7 @@ Ether	9:12	replace	who	which	relative
 Ether	9:15	replace	exceedingly	exceeding	degree
 Ether	9:16	replace	exceedingly	exceeding	degree
 Ether	9:16	replace	exceedingly	exceeding	degree
-Ether	9:18	replace	kinds	kind	spelling
+Ether	9:18	replace	kinds	kind	near-word
 Ether	9:20	replace	upon	opon	residue
 Ether	9:21	replace	judgment	judgement	spelling
 Ether	9:22	insert		that	function-word
@@ -3112,13 +3112,13 @@ Ether	10:1	replace	who	which	relative
 Ether	10:4	replace	exceedingly	exceeding	degree
 Ether	10:6	replace	exceedingly	exceeding	degree
 Ether	10:6	replace	was	were	verb-form
-Ether	10:8	replace	rise	raise	spelling
+Ether	10:8	replace	rise	raise	near-word
 Ether	10:9	replace	exceedingly	exceeding	degree
 Ether	10:10	replace	by	in the	residue
 Ether	10:12	replace	exceedingly	exceeding	degree
 Ether	10:12	insert		in	function-word
 Ether	10:13	replace	exceedingly	exceeding	degree
-Ether	10:14	replace	rise	raise	spelling
+Ether	10:14	replace	rise	raise	near-word
 Ether	10:14	replace	by	in the	residue
 Ether	10:15	replace	by	in the	residue
 Ether	10:16	insert		that	function-word
@@ -3181,7 +3181,7 @@ Ether	13:5	insert		that	function-word
 Ether	13:5	insert		up	residue
 Ether	13:6	insert		the	function-word
 Ether	13:10	replace	who	which	relative
-Ether	13:10	replace	garments	garment	spelling
+Ether	13:10	replace	garments	garment	near-word
 Ether	13:10	replace	who	which	relative
 Ether	13:10	replace	who	which	relative
 Ether	13:11	replace	who	which	relative
@@ -3223,7 +3223,7 @@ Ether	14:14	replace	wilderness	wildernsss	spelling
 Ether	14:16	replace	exceedingly	exceeding	degree
 Ether	14:18	insert		thereof	function-word
 Ether	14:24	replace	who	which	relative
-Ether	14:27	replace	them	they	spelling
+Ether	14:27	replace	them	they	near-word
 Ether	14:29	replace	exceedingly	exceeding	degree
 Ether	14:31	replace	was	were	verb-form
 Ether	15:1	insert		that	function-word
@@ -3239,7 +3239,7 @@ Ether	15:15	replace	breastplates	breast plates	spelling
 Ether	15:16	insert		that	function-word
 Ether	15:16	replace	they	it	residue
 Ether	15:22	replace	who	which	relative
-Ether	15:24	replace	might	mights	spelling
+Ether	15:24	replace	might	mights	near-word
 Ether	15:25	replace	were	was	verb-form
 Ether	15:29	delete	the		function-word
 Ether	15:31	replace	smitten	smote	residue
@@ -3294,10 +3294,10 @@ Helaman	2:8	replace	who	which	relative
 Helaman	2:8	replace	said	saith	verb-form
 Helaman	2:8	replace	judgment	judgement	spelling
 Helaman	2:9	replace	judgment	judgement	spelling
-Helaman	2:11	replace	nowhere	no where	residue
+Helaman	2:11	replace	nowhere	no where	spelling
 Helaman	3:1	insert		chapter ii	heading
 Helaman	3:3	replace	was	were	verb-form
-Helaman	3:3	replace	contention	contentions	spelling
+Helaman	3:3	replace	contention	contentions	near-word
 Helaman	3:3	replace	exceedingly	exceeding	degree
 Helaman	3:3	replace	who	which	relative
 Helaman	3:4	replace	exceedingly	exceeding	degree
@@ -3309,7 +3309,7 @@ Helaman	3:7	replace	exceedingly	exceeding	degree
 Helaman	3:9	replace	who	which	relative
 Helaman	3:10	replace	exceedingly	exceeding	degree
 Helaman	3:12	replace	who	which	relative
-Helaman	3:19	replace	contention	contentions	spelling
+Helaman	3:19	replace	contention	contentions	near-word
 Helaman	3:20	replace	judgment	judgement	spelling
 Helaman	3:20	replace	judgments	judgements	spelling
 Helaman	3:23	replace	robber	nobler	residue
@@ -3317,7 +3317,7 @@ Helaman	3:23	replace	who	which	relative
 Helaman	3:24	replace	exceedingly	exceeding	degree
 Helaman	3:28	replace	who	which	relative
 Helaman	3:29	delete	may		residue
-Helaman	3:29	replace	strait	straight	spelling
+Helaman	3:29	replace	strait	straight	near-word
 Helaman	3:31	replace	was	were	verb-form
 Helaman	3:32	replace	exceedingly	exceeding	degree
 Helaman	3:36	replace	exceedingly	exceeding	degree
@@ -3326,17 +3326,17 @@ Helaman	3:36	replace	exceedingly	exceeding	degree
 Helaman	3:37	replace	judgment	judgement	spelling
 Helaman	4:3	replace	exceedingly afraid	exceeding fraid	residue
 Helaman	4:4	replace	who	which	relative
-Helaman	4:9	replace	regained	retained	spelling
-Helaman	4:10	replace	regaining	retaining	spelling
+Helaman	4:9	replace	regained	retained	near-word
+Helaman	4:10	replace	regaining	retaining	near-word
 Helaman	4:11	replace	who	which	relative
 Helaman	4:12	replace	stealing	steeling	spelling
-Helaman	4:12	replace	rising	raising	spelling
+Helaman	4:12	replace	rising	raising	near-word
 Helaman	4:14	replace	who	which	relative
-Helaman	4:16	replace	regained	retained	spelling
+Helaman	4:16	replace	regained	retained	near-word
 Helaman	4:19	replace	were	was	verb-form
 Helaman	4:21	replace	naught	nought	spelling
 Helaman	4:22	replace	they saw	thus seeing	residue
-Helaman	4:23	replace	begun	began	spelling
+Helaman	4:23	replace	begun	began	near-word
 Helaman	4:23	replace	judgments	judgements	spelling
 Helaman	4:25	delete	exceedingly		residue
 Helaman	4:25	insert		exceeding	residue
@@ -3361,7 +3361,7 @@ Helaman	5:26	replace	shown	shewn	verb-form
 Helaman	5:27	replace	who	which	relative
 Helaman	5:29	replace	whom	which	relative
 Helaman	5:33	replace	marvelous	marvellous	spelling
-Helaman	5:36	replace	faces	face	spelling
+Helaman	5:36	replace	faces	face	near-word
 Helaman	5:36	replace	whom	which	relative
 Helaman	5:38	replace	do	doth	verb-form
 Helaman	5:39	replace	said	saith	verb-form
@@ -3376,7 +3376,7 @@ Helaman	5:45	replace	marvelous	marvellous	spelling
 Helaman	5:47	replace	who	which	relative
 Helaman	5:49	replace	who	which	relative
 Helaman	5:49	replace	bidden	bid	residue
-Helaman	5:50	replace	evidences	evidencess	spelling
+Helaman	5:50	replace	evidences	evidencess	near-word
 Helaman	6:2	replace	who	which	relative
 Helaman	6:2	replace	prophesying	prophecying	spelling
 Helaman	6:5	replace	exceedingly	exceeding	degree
@@ -3389,13 +3389,13 @@ Helaman	6:12	replace	exceedingly	exceeding	degree
 Helaman	6:15	replace	judgment	judgement	spelling
 Helaman	6:15	replace	who	which	relative
 Helaman	6:16	replace	exceedingly	exceeding	degree
-Helaman	6:17	replace	bloodshed	bloodsheds	spelling
+Helaman	6:17	replace	bloodshed	bloodsheds	near-word
 Helaman	6:18	replace	who	which	relative
 Helaman	6:19	replace	who	which	relative
 Helaman	6:19	replace	judgment	judgement	spelling
 Helaman	6:20	replace	exceedingly	exceeding	degree
 Helaman	6:20	insert		whatsoever was	residue
-Helaman	6:21	replace	part	parts	spelling
+Helaman	6:21	replace	part	parts	near-word
 Helaman	6:21	insert		in	function-word
 Helaman	6:24	replace	who	which	relative
 Helaman	6:28	replace	who	which	relative
@@ -3404,14 +3404,14 @@ Helaman	6:28	replace	who	which	relative
 Helaman	6:29	replace	has	hath	verb-form
 Helaman	6:30	replace	who	which	relative
 Helaman	6:31	replace	exceedingly	exceeding	degree
-Helaman	6:35	replace	hardness	hardnes	spelling
-Helaman	6:36	replace	words	word	spelling
+Helaman	6:35	replace	hardness	hardnes	near-word
+Helaman	6:36	replace	words	word	near-word
 Helaman	6:39	delete	the		function-word
 Helaman	7:1	insert		chapter iii the prophecy of nephi the son of helaman god threatens the people of nephi that he will visit them in his anger to their utter destruction except they repent of their wickedness god smiteth the people of nephi with pestilence they repent and turn unto him samnel a lamanite prophesies unto the nephites	heading
 Helaman	7:2	replace	who were	which was	relative
 Helaman	7:4	replace	judgment	judgement	spelling
 Helaman	7:5	replace	because	bacause	spelling
-Helaman	7:5	replace	easily	easy	spelling
+Helaman	7:5	replace	easily	easy	near-word
 Helaman	7:7	replace	oh	o	residue
 Helaman	7:8	replace	those	them	verb-form
 Helaman	7:10	delete	by		residue
@@ -3516,7 +3516,7 @@ Helaman	9:41	replace	has	hath	verb-form
 Helaman	9:41	replace	has	hath	verb-form
 Helaman	9:41	replace	has	hath	verb-form
 Helaman	10:2	replace	shown	shewn	verb-form
-Helaman	10:4	replace	hast	hath	spelling
+Helaman	10:4	replace	hast	hath	near-word
 Helaman	10:6	replace	angels	angles	spelling
 Helaman	10:8	insert		and	function-word
 Helaman	10:9	insert		and	function-word
@@ -3531,7 +3531,7 @@ Helaman	11:24	replace	who	which	relative
 Helaman	11:26	replace	exceedingly	exceeding	degree
 Helaman	11:31	replace	who	which	relative
 Helaman	12:2	replace	exceedingly	exceeding	degree
-Helaman	12:3	replace	pestilence	pestilences	spelling
+Helaman	12:3	replace	pestilence	pestilences	near-word
 Helaman	12:6	replace	naught	nought	spelling
 Helaman	12:9	replace	do	doth	verb-form
 Helaman	12:12	replace	do	doth	verb-form
@@ -3545,7 +3545,7 @@ Helaman	12:16	replace	say	saith	verb-form
 Helaman	12:16	insert		and	function-word
 Helaman	12:17	replace	say	saith	verb-form
 Helaman	12:17	insert		and	function-word
-Helaman	12:18	replace	hide	hideth	spelling
+Helaman	12:18	replace	hide	hideth	near-word
 Helaman	12:18	replace	who	that	relative
 Helaman	12:19	insert		and	function-word
 Helaman	12:20	insert		and	function-word
@@ -3569,8 +3569,8 @@ Helaman	13:15	replace	are	is	verb-form
 Helaman	13:16	replace	are	is	verb-form
 Helaman	13:16	replace	are	is	verb-form
 Helaman	13:17	replace	who are	which is	relative
-Helaman	13:19	replace	hide	hideth	spelling
-Helaman	13:19	replace	treasures	treasure	spelling
+Helaman	13:19	replace	hide	hideth	near-word
+Helaman	13:19	replace	treasures	treasure	near-word
 Helaman	13:20	replace	and	i	residue
 Helaman	13:21	replace	have	hath	verb-form
 Helaman	13:22	delete	with		residue
@@ -3590,7 +3590,7 @@ Helaman	13:37	replace	those	them	verb-form
 Helaman	13:38	replace	are	is	verb-form
 Helaman	14:2	replace	said	saith	verb-form
 Helaman	14:10	replace	have	hath	verb-form
-Helaman	14:11	insert		i	heading
+Helaman	14:11	insert		i	function-word
 Helaman	14:11	delete	i		function-word
 Helaman	14:11	replace	judgments	judgements	spelling
 Helaman	14:11	replace	do	doth	verb-form
@@ -3602,11 +3602,11 @@ Helaman	14:22	insert		both	residue
 Helaman	14:23	insert		thereof	function-word
 Helaman	14:29	replace	judgment	judgement	spelling
 Helaman	15:3	replace	who	which	relative
-Helaman	15:3	replace	these	those	spelling
+Helaman	15:3	replace	these	those	near-word
 Helaman	15:5	replace	judgments	judgements	spelling
 Helaman	15:6	replace	who	which	relative
 Helaman	15:7	replace	led	lead	residue
-Helaman	15:8	replace	yourselves	yourselve	spelling
+Helaman	15:8	replace	yourselves	yourselve	near-word
 Helaman	15:9	replace	should	shall	residue
 Helaman	15:12	replace	have	hath	verb-form
 Helaman	15:13	insert		their	residue
@@ -3614,8 +3614,8 @@ Helaman	15:15	replace	shown	shewn	verb-form
 Helaman	15:15	replace	shown	shewn	verb-form
 Helaman	15:15	replace	who	which	relative
 Helaman	16:1	replace	who	which	relative
-Helaman	16:1	replace	word	words	spelling
-Helaman	16:1	replace	come	came	spelling
+Helaman	16:1	replace	word	words	near-word
+Helaman	16:1	replace	come	came	near-word
 Helaman	16:2	replace	who	which	relative
 Helaman	16:3	insert		this	residue
 Helaman	16:3	replace	who	which	relative
@@ -3638,17 +3638,17 @@ Jacob	1:11	replace	and so forth	c	residue
 Jacob	1:14	insert		they	function-word
 Jacob	1:14	replace	those who	they which	relative
 Jacob	1:17	replace	first	firstly	degree
-Jacob	1:19	replace	might	mights	spelling
+Jacob	1:19	replace	might	mights	near-word
 Jacob	2:1	insert		chapter ii	heading
 Jacob	2:6	replace	must	might	residue
 Jacob	2:7	replace	exceedingly	exceeding	degree
 Jacob	2:9	replace	who	which	relative
 Jacob	2:9	replace	who	which	relative
-Jacob	2:12	replace	begun	began	spelling
+Jacob	2:12	replace	begun	began	near-word
 Jacob	2:12	delete	for		function-word
 Jacob	2:13	insert		that	function-word
 Jacob	2:13	insert		that	function-word
-Jacob	2:13	replace	than	then	spelling
+Jacob	2:13	replace	than	then	near-word
 Jacob	2:15	replace	show	shew	verb-form
 Jacob	2:19	insert		that	function-word
 Jacob	2:20	insert		that	function-word
@@ -3658,13 +3658,13 @@ Jacob	2:23	replace	burdens	burthens	spelling
 Jacob	2:28	replace	delight	delighteth	residue
 Jacob	2:28	replace	are	is	verb-form
 Jacob	2:29	replace	people	peeple	spelling
-Jacob	2:33	replace	them	they	spelling
+Jacob	2:33	replace	them	they	near-word
 Jacob	2:35	replace	ascend	ascendeth	residue
 Jacob	3:3	insert		shall	residue
-Jacob	3:5	replace	cursing	cursings	spelling
-Jacob	3:5	replace	father	fathers	spelling
-Jacob	3:11	replace	words	word	spelling
-Jacob	3:11	replace	souls	soul	spelling
+Jacob	3:5	replace	cursing	cursings	near-word
+Jacob	3:5	replace	father	fathers	near-word
+Jacob	3:11	replace	words	word	near-word
+Jacob	3:11	replace	souls	soul	near-word
 Jacob	4:1	insert		chapter iii	heading
 Jacob	4:2	replace	anything	any thing	spelling
 Jacob	4:2	replace	brethren	brethen	spelling
@@ -3680,7 +3680,7 @@ Jacob	5:10	replace	did	done	verb-form
 Jacob	5:15	replace	said	sayeth	verb-form
 Jacob	5:16	replace	said	sayeth	verb-form
 Jacob	5:17	replace	sprung	sprang	spelling
-Jacob	5:17	replace	begun	began	spelling
+Jacob	5:17	replace	begun	began	near-word
 Jacob	5:18	replace	said	sayeth	verb-form
 Jacob	5:18	replace	have	hath	verb-form
 Jacob	5:18	replace	have	hath	verb-form
@@ -3709,7 +3709,7 @@ Jacob	5:38	replace	said	sayeth	verb-form
 Jacob	5:41	replace	said	sayeth	verb-form
 Jacob	5:45	insert		that	function-word
 Jacob	5:46	replace	have	hath	verb-form
-Jacob	5:46	replace	hoped	hope	spelling
+Jacob	5:46	replace	hoped	hope	near-word
 Jacob	5:47	delete	about		residue
 Jacob	5:47	replace	has	hath	verb-form
 Jacob	5:48	replace	said	sayeth	verb-form
@@ -3725,28 +3725,28 @@ Jacob	5:50	replace	said	saith	verb-form
 Jacob	5:51	replace	said	saith	verb-form
 Jacob	5:54	insert		that	function-word
 Jacob	5:57	replace	said	sayeth	verb-form
-Jacob	5:61	replace	might	mights	spelling
-Jacob	5:62	replace	might	mights	spelling
+Jacob	5:61	replace	might	mights	near-word
+Jacob	5:62	replace	might	mights	near-word
 Jacob	5:64	insert		so	residue
 Jacob	5:64	delete	so		residue
 Jacob	5:71	replace	said	saith	verb-form
-Jacob	5:71	replace	might	mights	spelling
-Jacob	5:71	replace	might	mights	spelling
+Jacob	5:71	replace	might	mights	near-word
+Jacob	5:71	replace	might	mights	near-word
 Jacob	5:72	insert		to it	function-word
-Jacob	5:74	replace	fruits	fruit	spelling
+Jacob	5:74	replace	fruits	fruit	near-word
 Jacob	5:75	replace	called	calleth	spelling
 Jacob	5:75	replace	said	sayeth	verb-form
 Jacob	5:75	insert		that	function-word
 Jacob	5:75	replace	have	hath	verb-form
 Jacob	6:1	insert		chapter iv	heading
-Jacob	6:1	replace	prophecy	prophesy	spelling
+Jacob	6:1	replace	prophecy	prophesy	near-word
 Jacob	6:2	insert		in	function-word
 Jacob	6:3	replace	who	which	relative
 Jacob	6:6	replace	today	to day	spelling
 Jacob	6:7	insert		that	function-word
 Jacob	6:8	insert		that	function-word
 Jacob	6:10	insert		that	function-word
-Jacob	6:11	replace	strait	straight	spelling
+Jacob	6:11	replace	strait	straight	near-word
 Jacob	7:1	insert		chapter v	heading
 Jacob	7:1	insert		that	function-word
 Jacob	7:2	replace	did	done	verb-form
@@ -3773,9 +3773,9 @@ Jacob	7:19	replace	said	sayeth	verb-form
 Jacob	7:19	insert		that	function-word
 Jacob	7:22	replace	who	which	relative
 Jacob	7:24	replace	was	were	verb-form
-Jacob	7:24	replace	bloodshed	bloodsheds	spelling
+Jacob	7:24	replace	bloodshed	bloodsheds	near-word
 Jacob	7:24	replace	sought	sough	spelling
-Jacob	7:25	replace	arms	armies	spelling
+Jacob	7:25	replace	arms	armies	near-word
 Jacob	7:25	insert		the	function-word
 Jacob	7:27	replace	has	hath	verb-form
 Jarom	1:1	insert		chapter i	heading
@@ -3786,7 +3786,7 @@ Jarom	1:5	replace	exceedingly	exceeding	degree
 Jarom	1:6	replace	exceedingly	exceeding	degree
 Jarom	1:8	replace	exceedingly	exceeding	degree
 Jarom	1:13	replace	dissensions	dissentions	spelling
-Jarom	1:14	replace	records	record	spelling
+Jarom	1:14	replace	records	record	near-word
 Jarom	1:14	replace	those	that	residue
 Mormon	1:1	insert		chapter i	heading
 Mormon	1:2	replace	said	saith	verb-form
@@ -3806,7 +3806,7 @@ Mormon	1:18	replace	who	which	relative
 Mormon	2:1	insert		that	function-word
 Mormon	2:3	replace	exceedingly	exceeding	degree
 Mormon	2:4	replace	angola	angelah	spelling
-Mormon	2:4	replace	might	mights	spelling
+Mormon	2:4	replace	might	mights	near-word
 Mormon	2:10	replace	murderers	rumderers	residue
 Mormon	2:12	replace	sorrow	sorrowing	residue
 Mormon	2:15	replace	passed	past	residue
@@ -3841,7 +3841,7 @@ Mormon	4:15	replace	exceedingly	exceeding	degree
 Mormon	4:19	replace	exceedingly	exceeding	degree
 Mormon	4:20	replace	boaz	beaz	spelling
 Mormon	4:21	replace	exceedingly	exceeding	degree
-Mormon	5:2	replace	hope	hopes	spelling
+Mormon	5:2	replace	hope	hopes	near-word
 Mormon	5:2	replace	judgments	judgements	spelling
 Mormon	5:2	insert		had	function-word
 Mormon	5:4	replace	strongholds	strong holds	spelling
@@ -3855,7 +3855,7 @@ Mormon	5:9	replace	abridgment	abridgement	spelling
 Mormon	5:10	replace	who have	which hath	relative
 Mormon	5:14	insert		the	function-word
 Mormon	5:18	replace	anything	any thing	spelling
-Mormon	5:19	replace	blessings	blessing	spelling
+Mormon	5:19	replace	blessings	blessing	near-word
 Mormon	5:19	replace	who	which	relative
 Mormon	5:20	insert		that	function-word
 Mormon	5:21	replace	have	hath	verb-form
@@ -3903,7 +3903,7 @@ Mormon	8:2	replace	cumorah	camorah	spelling
 Mormon	8:2	replace	who	which	relative
 Mormon	8:3	replace	remain	i remaineth	residue
 Mormon	8:5	replace	and ore	friends	residue
-Mormon	8:5	replace	kinsfolk	kinsfolks	spelling
+Mormon	8:5	replace	kinsfolk	kinsfolks	near-word
 Mormon	8:5	insert		that	function-word
 Mormon	8:6	replace	savior	saviour	spelling
 Mormon	8:7	replace	marvelous	marvellous	spelling
@@ -3911,7 +3911,7 @@ Mormon	8:9	delete	the		function-word
 Mormon	8:10	replace	who	which	relative
 Mormon	8:10	replace	was	were	verb-form
 Mormon	8:14	replace	who	which	relative
-Mormon	8:15	replace	wills	will	spelling
+Mormon	8:15	replace	wills	will	near-word
 Mormon	8:15	replace	single	singled	spelling
 Mormon	8:16	replace	he	him	residue
 Mormon	8:18	replace	saith show	sayeth shew	residue
@@ -3931,7 +3931,7 @@ Mormon	8:34	replace	shown	shewn	verb-form
 Mormon	8:34	replace	marvelous	marvellous	spelling
 Mormon	8:35	replace	shown	shewn	verb-form
 Mormon	8:36	replace	who	which	relative
-Mormon	8:37	replace	substance	substances	spelling
+Mormon	8:37	replace	substance	substances	near-word
 Mormon	8:38	replace	who	which	relative
 Mormon	9:3	insert		your	residue
 Mormon	9:7	replace	are	is	verb-form
@@ -3958,7 +3958,7 @@ Mormon	9:21	replace	him	them	residue
 Mormon	9:22	replace	said	saith	verb-form
 Mormon	9:22	replace	who	which	relative
 Mormon	9:26	replace	who	that	relative
-Mormon	9:29	replace	nowise	no wise	residue
+Mormon	9:29	replace	nowise	no wise	spelling
 Mormon	9:30	replace	have	hear	residue
 Mormon	9:31	replace	who	which	relative
 Mormon	9:31	insert		that which	function-word
@@ -4021,10 +4021,10 @@ Moroni	8:16	replace	them	him	residue
 Moroni	8:20	replace	need	needeth	residue
 Moroni	8:20	replace	naught	nought	spelling
 Moroni	8:21	replace	judgment	judgement	spelling
-Moroni	8:22	replace	them	they	spelling
+Moroni	8:22	replace	them	they	near-word
 Moroni	8:24	insert		had not	residue
 Moroni	8:24	delete	not		residue
-Moroni	8:27	replace	proven	proved	spelling
+Moroni	8:27	replace	proven	proved	near-word
 Moroni	8:29	replace	were	was	verb-form
 Moroni	8:29	replace	savior	saviour	spelling
 Moroni	9:1	insert		chapter ix the second epistle of mormon to his son moroni	heading
@@ -4037,7 +4037,7 @@ Moroni	9:15	replace	judgment	judgement	spelling
 Moroni	9:16	replace	who	which	relative
 Moroni	9:16	replace	whithersoever	withersoever	spelling
 Moroni	9:19	replace	everything	every thing	spelling
-Moroni	9:19	replace	suffering	sufferings	spelling
+Moroni	9:19	replace	suffering	sufferings	near-word
 Moroni	9:19	replace	everything	every thing	spelling
 Moroni	9:22	replace	behold	beold	spelling
 Moroni	9:22	replace	will	would	residue
@@ -4053,14 +4053,14 @@ Moroni	10:7	replace	tomorrow	to morrow	spelling
 Moroni	10:8	replace	who	which	relative
 Moroni	10:11	replace	exceedingly	exceeding	degree
 Moroni	10:16	replace	divers	diverse	spelling
-Moroni	10:17	replace	come	comes	spelling
+Moroni	10:17	replace	come	comes	near-word
 Moroni	10:19	replace	today	to day	spelling
-Moroni	10:21	replace	nowise	no wise	residue
+Moroni	10:21	replace	nowise	no wise	spelling
 Moroni	10:23	replace	are	is	verb-form
 Moroni	10:26	replace	who	which	relative
 Moroni	10:27	replace	were	was	verb-form
 Moroni	10:29	replace	show	shew	verb-form
-Moroni	10:32	replace	nowise	no wise	residue
+Moroni	10:32	replace	nowise	no wise	spelling
 Moroni	10:34	insert		the end	residue
 Mosiah	1:1	insert		chapter i	heading
 Mosiah	1:1	replace	who	which	relative
@@ -4078,7 +4078,7 @@ Mosiah	2:11	replace	you	thee	residue
 Mosiah	2:12	replace	any	no	residue
 Mosiah	2:13	replace	nor	or	residue
 Mosiah	2:13	replace	nor	or	residue
-Mosiah	2:13	insert		i	heading
+Mosiah	2:13	insert		i	function-word
 Mosiah	2:13	replace	i	not	residue
 Mosiah	2:18	replace	ought	had	residue
 Mosiah	2:18	insert		ought	residue
@@ -4105,7 +4105,7 @@ Mosiah	2:35	replace	has	hath	verb-form
 Mosiah	2:36	replace	has	hath	verb-form
 Mosiah	2:37	replace	has	hath	verb-form
 Mosiah	2:38	replace	do	doth	verb-form
-Mosiah	2:38	replace	flame	flames	spelling
+Mosiah	2:38	replace	flame	flames	near-word
 Mosiah	2:40	replace	who	which	relative
 Mosiah	2:40	replace	plainly	plain	degree
 Mosiah	3:5	replace	who	which	relative
@@ -4116,7 +4116,7 @@ Mosiah	3:13	replace	exceedingly	exceeding	degree
 Mosiah	3:15	replace	showed	shewed	verb-form
 Mosiah	3:17	replace	any	no	residue
 Mosiah	3:18	replace	drink	drinketh	residue
-Mosiah	3:18	replace	believe	believeth	spelling
+Mosiah	3:18	replace	believe	believeth	near-word
 Mosiah	3:19	replace	unless	but if	residue
 Mosiah	3:19	replace	yields	yieldeth	verb-form
 Mosiah	3:20	replace	savior	saviour	spelling
@@ -4187,18 +4187,18 @@ Mosiah	7:20	replace	has	hath	verb-form
 Mosiah	7:20	replace	has	hath	verb-form
 Mosiah	7:20	delete	he		function-word
 Mosiah	7:22	replace	did	done	verb-form
-Mosiah	7:23	replace	affliction	afflictions	spelling
+Mosiah	7:23	replace	affliction	afflictions	near-word
 Mosiah	7:23	insert		have	function-word
 Mosiah	7:23	delete	have		function-word
 Mosiah	7:24	replace	has	hath	verb-form
 Mosiah	7:26	replace	are	is	verb-form
 Mosiah	7:27	replace	said	saith	verb-form
 Mosiah	7:27	replace	said	saith	verb-form
-Mosiah	7:30	replace	effect	effects	spelling
+Mosiah	7:30	replace	effect	effects	near-word
 Mosiah	7:33	insert		and	function-word
 Mosiah	8:1	replace	who	which	relative
 Mosiah	8:7	replace	said	saith	verb-form
-Mosiah	8:7	insert		i	heading
+Mosiah	8:7	insert		i	function-word
 Mosiah	8:8	replace	traveled	travelled	spelling
 Mosiah	8:8	insert		c	heading
 Mosiah	8:8	replace	who	which	relative
@@ -4223,21 +4223,21 @@ Mosiah	8:18	replace	has	hath	verb-form
 Mosiah	8:19	replace	were	was	verb-form
 Mosiah	8:20	replace	marvelous	marvellous	spelling
 Mosiah	9:1	insert		chapter vi the record of zeniff an account of his people from the time they left the land of zarahemla until the time that they were delivered out of the hands of the lamanites	heading
-Mosiah	9:1	insert		i	heading
-Mosiah	9:2	replace	greater	greatest	spelling
+Mosiah	9:1	insert		i	function-word
+Mosiah	9:2	replace	greater	greatest	near-word
 Mosiah	9:14	replace	off	of	residue
 Mosiah	10:7	replace	had	having	residue
 Mosiah	10:8	insert		about	residue
 Mosiah	10:15	replace	arrived in	arriven to	residue
 Mosiah	10:18	replace	has	hath	verb-form
 Mosiah	10:18	insert		hath	function-word
-Mosiah	10:18	replace	these	this	spelling
+Mosiah	10:18	replace	these	this	near-word
 Mosiah	11:1	insert		chapter vii	heading
 Mosiah	11:6	insert		were	function-word
 Mosiah	11:6	delete	were		function-word
 Mosiah	11:11	replace	were	was	verb-form
 Mosiah	11:11	replace	were	was	verb-form
-Mosiah	11:27	replace	spoken	spake	spelling
+Mosiah	11:27	replace	spoken	spake	near-word
 Mosiah	11:27	replace	said	saith	verb-form
 Mosiah	11:28	replace	has	hath	verb-form
 Mosiah	12:1	insert		again	residue
@@ -4253,7 +4253,7 @@ Mosiah	12:18	replace	said	saith	verb-form
 Mosiah	12:20	replace	said	saith	verb-form
 Mosiah	12:21	replace	saith	sayeth	spelling
 Mosiah	12:25	replace	said	saith	verb-form
-Mosiah	12:25	replace	desire	desireth	spelling
+Mosiah	12:25	replace	desire	desireth	near-word
 Mosiah	12:26	delete	you		residue
 Mosiah	12:27	replace	teach ye	teachest thou	residue
 Mosiah	12:29	replace	said	saith	verb-form
@@ -4282,10 +4282,10 @@ Mosiah	13:25	insert		chapter viii	heading
 Mosiah	13:33	replace	who	which	relative
 Mosiah	14:4	replace	has	hath	verb-form
 Mosiah	14:11	insert		of	function-word
-Mosiah	14:12	replace	bore	bare	spelling
+Mosiah	14:12	replace	bore	bare	near-word
 Mosiah	15:1	replace	said	saith	verb-form
 Mosiah	15:6	insert		and	function-word
-Mosiah	15:9	replace	towards	toward	spelling
+Mosiah	15:9	replace	towards	toward	near-word
 Mosiah	15:11	replace	has	hath	verb-form
 Mosiah	15:11	replace	who	which	relative
 Mosiah	15:11	delete	you		residue
@@ -4306,7 +4306,7 @@ Mosiah	15:21	replace	resurrection	rssurrection	spelling
 Mosiah	15:22	insert		these	residue
 Mosiah	15:23	replace	has	hath	verb-form
 Mosiah	15:23	replace	has	hath	verb-form
-Mosiah	15:24	replace	these	there	spelling
+Mosiah	15:24	replace	these	there	near-word
 Mosiah	15:24	replace	have	hath	verb-form
 Mosiah	15:25	replace	have	hath	verb-form
 Mosiah	15:26	insert		had	function-word
@@ -4332,8 +4332,8 @@ Mosiah	17:12	replace	has	hath	verb-form
 Mosiah	18:5	replace	daytime	day time	spelling
 Mosiah	18:7	replace	at	to	residue
 Mosiah	18:8	replace	are	is	verb-form
-Mosiah	18:10	replace	desire	desires	spelling
-Mosiah	18:11	replace	desire	desires	spelling
+Mosiah	18:10	replace	desire	desires	near-word
+Mosiah	18:11	replace	desire	desires	near-word
 Mosiah	18:13	replace	whom	which	relative
 Mosiah	18:13	replace	has	hath	verb-form
 Mosiah	18:14	replace	were	was	verb-form
@@ -4365,10 +4365,10 @@ Mosiah	20:16	replace	has	hath	verb-form
 Mosiah	20:18	replace	whom	which	relative
 Mosiah	20:18	replace	are	is it	residue
 Mosiah	20:18	replace	the ones who	which	residue
-Mosiah	20:21	replace	words	word	spelling
+Mosiah	20:21	replace	words	word	near-word
 Mosiah	21:5	replace	were	was	verb-form
 Mosiah	21:7	replace	armor	armour	spelling
-Mosiah	21:18	replace	secured	secure	spelling
+Mosiah	21:18	replace	secured	secure	near-word
 Mosiah	21:20	replace	who	which	relative
 Mosiah	21:21	insert		of	function-word
 Mosiah	21:23	insert		he	function-word
@@ -4395,8 +4395,8 @@ Mosiah	23:9	replace	were	was	verb-form
 Mosiah	23:10	replace	has	hath	verb-form
 Mosiah	23:12	insert		as	function-word
 Mosiah	23:14	replace	trust	trusting	residue
-Mosiah	23:14	replace	teacher	teachers	spelling
-Mosiah	23:14	replace	minister	ministers	spelling
+Mosiah	23:14	replace	teacher	teachers	near-word
+Mosiah	23:14	replace	minister	ministers	near-word
 Mosiah	23:17	replace	they	it	residue
 Mosiah	23:20	delete	the city of		residue
 Mosiah	23:22	replace	putteth	puteth	spelling
@@ -4406,8 +4406,8 @@ Mosiah	23:24	replace	show	shew	verb-form
 Mosiah	23:24	replace	were	was	verb-form
 Mosiah	23:25	replace	was	were	verb-form
 Mosiah	23:26	replace	in	into	residue
-Mosiah	23:31	replace	begun	began	spelling
-Mosiah	23:31	replace	begun	began	spelling
+Mosiah	23:31	replace	begun	began	near-word
+Mosiah	23:31	replace	begun	began	near-word
 Mosiah	23:33	replace	who were	which was	relative
 Mosiah	23:34	insert		it came to pass that	formula
 Mosiah	23:35	replace	traveling	travelling	spelling
@@ -4445,7 +4445,7 @@ Mosiah	25:7	replace	who	which	relative
 Mosiah	25:7	replace	were	was	verb-form
 Mosiah	25:8	replace	exceedingly	exceeding	degree
 Mosiah	25:9	replace	who	which	relative
-Mosiah	25:10	replace	give	gave	spelling
+Mosiah	25:10	replace	give	gave	near-word
 Mosiah	25:11	replace	who were	which was	relative
 Mosiah	25:12	insert		when	residue
 Mosiah	25:12	replace	who	which	relative
@@ -4471,9 +4471,9 @@ Mosiah	26:11	replace	mayest	may	residue
 Mosiah	26:12	replace	said	saith	verb-form
 Mosiah	26:15	replace	who	which	relative
 Mosiah	26:18	replace	who are	which is	relative
-Mosiah	26:20	replace	shalt	shall	spelling
+Mosiah	26:20	replace	shalt	shall	near-word
 Mosiah	26:22	insert		that	function-word
-Mosiah	26:22	replace	whomsoever	whosoever	spelling
+Mosiah	26:22	replace	whomsoever	whosoever	near-word
 Mosiah	26:23	replace	unto	in	residue
 Mosiah	26:27	insert		will	residue
 Mosiah	26:27	delete	will		residue
@@ -4493,7 +4493,7 @@ Mosiah	27:14	replace	who	which	relative
 Mosiah	27:14	replace	has	hath	verb-form
 Mosiah	27:16	replace	has	hath	verb-form
 Mosiah	27:16	replace	has	hath	verb-form
-Mosiah	27:26	replace	nowise	no wise	residue
+Mosiah	27:26	replace	nowise	no wise	spelling
 Mosiah	27:28	replace	wading	wandering	residue
 Mosiah	27:29	replace	marvelous	marvellous	spelling
 Mosiah	27:29	replace	racked	wrecked	residue
@@ -4536,7 +4536,7 @@ Mosiah	29:14	replace	any	no	residue
 Mosiah	29:15	replace	has	hath	verb-form
 Mosiah	29:15	replace	has	hath	verb-form
 Mosiah	29:15	replace	has	hath	verb-form
-Mosiah	29:19	replace	remain	remained	spelling
+Mosiah	29:19	replace	remain	remained	near-word
 Mosiah	29:22	replace	has	hath	verb-form
 Mosiah	29:22	replace	who	which	relative
 Mosiah	29:25	replace	have	hath	verb-form
@@ -4549,14 +4549,14 @@ Mosiah	29:32	replace	sees	seeth	verb-form
 Mosiah	29:32	replace	remains	remaineth	verb-form
 Mosiah	29:34	insert		had not	residue
 Mosiah	29:34	delete	not		residue
-Mosiah	29:34	replace	burden	burdens	spelling
+Mosiah	29:34	replace	burden	burdens	near-word
 Mosiah	29:36	replace	were	was	verb-form
 Mosiah	29:41	replace	did	done	verb-form
 Mosiah	29:42	delete	first		residue
 Mosiah	29:42	replace	having	had	residue
 Mosiah	29:44	replace	who were	which was	relative
 Omni	1:1	insert		chapter i	heading
-Omni	1:10	insert		i	heading
+Omni	1:10	insert		i	function-word
 Omni	1:10	replace	my	mine	residue
 Omni	1:12	replace	who	which	relative
 Omni	1:14	replace	who were	which was	relative
@@ -4584,7 +4584,7 @@ Words_of_Mormon	1:7	replace	are	is	verb-form
 Words_of_Mormon	1:9	replace	has	hath	verb-form
 Words_of_Mormon	1:11	replace	henceforth	hence forth	spelling
 Words_of_Mormon	1:12	delete	of		function-word
-Words_of_Mormon	1:16	replace	contention	contentions	spelling
+Words_of_Mormon	1:16	replace	contention	contentions	near-word
 Words_of_Mormon	1:16	replace	dissensions	dissentions	spelling
 Words_of_Mormon	1:16	replace	who	which	relative
 Words_of_Mormon	1:18	insert		wherefore they	residue

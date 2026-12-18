@@ -8,17 +8,25 @@ Classes (a difference is a candidate until proofread; the class says where it go
   spelling      the same word spelled otherwise (shew/show, travelled/traveled, saviour/savior, baptise/baptize)
   function-word an inserted or dropped short word (that, and, yea, the, it, of ...)
   formula       an inserted or dropped 'it came to pass (that)' (later editions dropped many)
-  heading       a long 1830-only insert at a chapter boundary (1830 chapter summaries; w275 keeps them)
+  heading       an 1830-only insert holding a chapter marker ("chapter iv"), with its summary if it has one (w275 keeps
+                them), or a stray "c" from a split marker. Length alone is no evidence of a heading, and a lone "i" is the
+                pronoun (CodAM, 2026-12-18: 1 Ne 14:2 and Alma 43:41 were scripture filed as headings)
+  near-word     two different real words that look alike (house/horse, begun/began, word/words): a grammar edit or a
+                misread, so it is proofread like the residue
   residue       anything else: proofread against the 1830 page images before it is accepted (w272, w280, w281)
-The first five are expected 1830 readings, which w272 keeps; they still go to Stan's review of the changes before
+The classes other than near-word and residue are expected 1830 readings, which w272 keeps; they still go to Stan's review of the changes before
 anything publishes. Calibrated in-script on one known example per class and a plain substitution that must be residue.
 Output: 2-evidence/align-1830/classified.tsv and a summary.
 Usage: py -3 -I 5-machinery/scripts/classify_1830.py
 """
 import csv
 import re
+import sys
 from collections import Counter
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import align_1830   # the 2020 text reader
 
 HUB = Path(__file__).resolve().parents[2]
 SRC = HUB / "2-evidence" / "align-1830"
@@ -30,7 +38,9 @@ VERB_PAIRS = {("said", "saith"), ("has", "hath"), ("does", "doth"), ("are", "is"
 FORMULA = {("it", "came", "to", "pass", "that"), ("it", "came", "to", "pass"), ("and", "it", "came", "to", "pass", "that")}
 FUNC = {"that", "and", "yea", "the", "it", "of", "a", "an", "to", "in", "unto", "for", "he", "they", "i", "behold", "also", "even", "now",
         "therefore", "had", "thereof", "as", "is", "was", "were", "be", "been", "have", "hath", "did", "do", "which", "who", "on", "upon"}
-MEANING = {"not", "no", "never", "nor", "neither"}   # an inserted or dropped negative always stays residue
+MEANING = {"not", "no", "never", "nor", "neither", "none", "nothing", "cannot"}   # a negative on either side stays residue
+MARKER = re.compile(r"\bchapter [ivxlc]+\b")
+PROOF = ("near-word", "residue")     # the classes read against the page images
 
 
 def lev(a: str, b: str) -> int:
@@ -43,12 +53,17 @@ def lev(a: str, b: str) -> int:
     return prev[-1]
 
 
-def classify(op: str, w2020: str, w1830: str) -> str:
+def near_word(x: str, y: str, vocab: frozenset) -> bool:
+    """Both spellings are words of the 2020 text, or they differ only by a final s: not one word spelled two ways."""
+    return (x in vocab and y in vocab) or x + "s" == y or y + "s" == x
+
+
+def classify(op: str, w2020: str, w1830: str, vocab: frozenset = frozenset()) -> str:
     a, b = w2020.split(), w1830.split()
-    if op == "insert" and len(b) > 8:
+    if op == "insert" and (MARKER.search(w1830) or b == ["c"]):
         return "heading"
-    if op == "insert" and (b[:1] == ["chapter"] or b == ["c"] or (len(b) <= 3 and all(re.fullmatch(r"[ivxlc]+", w) for w in b))):
-        return "heading"
+    if op == "replace" and "".join(a) == "".join(b):
+        return "spelling"            # a compound written as two words, or the reverse (any thing, to day, can not)
     if (op == "insert" and tuple(b) in FORMULA) or (op == "delete" and tuple(a) in FORMULA):
         return "formula"
     if set(a) & MEANING or set(b) & MEANING:
@@ -67,11 +82,9 @@ def classify(op: str, w2020: str, w1830: str) -> str:
             if x.endswith("ly") and x[:-2] == y or y.endswith("ly") and y[:-2] == x:
                 return "degree"
             if x[0] == y[0] and lev(x, y) <= 2 and min(len(x), len(y)) >= 4:
-                return "spelling"
+                return "near-word" if near_word(x, y, vocab) else "spelling"
         if any(sa == p and sb == q or sa == q and sb == p for p, q in REL_PHRASE):
             return "relative"
-        if "".join(a) == "".join(b):
-            return "spelling"            # a compound written as two words, or the reverse (any thing, to day)
         if len(a) == len(b) and len(a) <= 3 and (sa & REL or sb & REL) and all(
                 x == y or (x in REL and y in REL) or (x, y) in VERB_PAIRS or (y, x) in VERB_PAIRS for x, y in zip(a, b)):
             return "relative"            # who were -> which was, those who -> they that
@@ -84,18 +97,30 @@ def calibrate():
     cases = [("replace", "who", "which", "relative"), ("replace", "those who", "they which", "relative"),
              ("replace", "said", "saith", "verb-form"), ("replace", "exceedingly", "exceeding", "degree"),
              ("replace", "traveled", "travelled", "spelling"), ("insert", "", "that", "function-word"),
-             ("insert", "", "an account of lehi and his wife sariah and his four sons", "heading"),
+             ("insert", "", "chapter i an account of lehi and his wife sariah and his four sons", "heading"),
+             ("insert", "", "c", "heading"), ("insert", "", "i", "function-word"), ("insert", "", "a b c d e f g h not", "residue"),
+             ("insert", "", "it came to pass that moroni and his army", "residue"), ("replace", "cannot", "can not", "spelling"),
+             ("replace", "horse", "house", "near-word"), ("replace", "word", "words", "near-word"), ("replace", "flame", "flames", "near-word"),
              ("replace", "sword", "word", "residue"), ("replace", "fire", "water", "residue"),
              ("replace", "anything", "any thing", "spelling"), ("replace", "who were", "which was", "relative"),
              ("insert", "", "it came to pass that", "formula"), ("insert", "", "chapter ii", "heading"),
              ("delete", "not", "", "residue"), ("insert", "", "not", "residue"), ("replace", "said", "sayeth", "verb-form")]
     for op, a, b, want in cases:
-        got = classify(op, a, b)
+        got = classify(op, a, b, frozenset({"horse", "house", "word", "words", "traveled", "flame"}))
         assert got == want, f"calibration: {op} {a!r}->{b!r} gave {got}, want {want}"
+
+
+def vocabulary() -> frozenset:
+    """Every word of the 2020 text, all 15 books (an incomplete text would pass misreads as spellings)."""
+    files = sorted(align_1830.V0.glob("*.txt"))
+    v = [w for f in files for _, ws in align_1830.v0_verses(f) for w in ws]
+    assert len(files) >= 15 and len(v) > 250000 and {"house", "horse"} <= set(v), f"2020 text incomplete: {len(files)} files, {len(v)} words"
+    return frozenset(v)
 
 
 def main():
     calibrate()
+    vocab = vocabulary()
     out, by_book = [], {}
     for f in sorted(SRC.glob("*.tsv")):
         if f.stem == "classified":
@@ -103,7 +128,7 @@ def main():
         rows = list(csv.DictReader(f.open(encoding="utf-8"), delimiter="\t"))
         c = Counter()
         for r in rows:
-            k = classify(r["op"], r["2020"], r["1830"])
+            k = classify(r["op"], r["2020"], r["1830"], vocab)
             c[k] += 1
             out.append((f.stem, r["verse"], r["op"], r["2020"], r["1830"], k))
         by_book[f.stem] = c
@@ -115,7 +140,8 @@ def main():
     for c in by_book.values():
         total.update(c)
     print(f"{len(out)} differences: " + ", ".join(f"{k} {v}" for k, v in total.most_common()))
-    print(f"residue to proofread against the 1830 scan: {total['residue']} in {len({(b, v) for b, v, *_, k in out if k == 'residue'})} verses")
+    print(f"to proofread against the 1830 scan ({' + '.join(PROOF)}): {sum(total[k] for k in PROOF)} in "
+          f"{len({(b, v) for b, v, *_, k in out if k in PROOF})} verses")
 
 
 if __name__ == "__main__":

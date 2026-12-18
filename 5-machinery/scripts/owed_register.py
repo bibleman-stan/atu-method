@@ -14,6 +14,7 @@ the 10 rows idle longest. loop_health shows those at every session start; the co
 Calibrated in-script: the date parser on known strings; each probe's counter on synthetic input.
 Usage: py -3 -I 5-machinery/scripts/owed_register.py
 """
+import ast
 import datetime as dt
 import json
 import re
@@ -73,36 +74,116 @@ def _relative_that_obl(conllu_dir: Path) -> int:
     return n
 
 
-def probe_w300():
-    n = _relative_that_obl(BOFM / "data" / "parses" / "v0-cache-conllu")
+BOOKS = 15
+BUILD_FILE = "5-machinery/scripts/publish_edition.py"
+
+
+def _missing_books(folder: Path, pattern: str) -> str:
+    """'' when the folder holds all 15 non-empty book files; else what is missing. A probe never reads an absent or
+    partial corpus as "nothing left to do" (CodAM, 2026-12-18)."""
+    full = [f for f in folder.glob(pattern) if f.stat().st_size > 0] if folder.exists() else []
+    return "" if len(full) == BOOKS else f"INPUT INCOMPLETE: {len(full)} of {BOOKS} {pattern} files in {folder.name}"
+
+
+def _w300_done(folder: Path):
+    gap = _missing_books(folder, "*.conllu")
+    if gap:
+        return False, gap
+    n = _relative_that_obl(folder)
     return n == 0, f"relative 'that' as PRON obl on time/place/reason/manner nouns in v0-cache-conllu: {n}"
 
 
-def _grep_files(needle: str, files: list) -> list:
-    hits = []
-    for rel in files:
-        p = BOFM / rel
-        if p.exists() and needle in p.read_text(encoding="utf-8", errors="replace"):
-            hits.append(rel)
-    return hits
+def probe_w300():
+    return _w300_done(BOFM / "data" / "parses" / "v0-cache-conllu")
+
+
+def _runs_check(source: str, script: str) -> bool:
+    """True only when the code runs `script` as a subprocess, unconditionally reachable by name, and stops the build on
+    its return code: a call holding the script's name, its result assigned, and an `if <result>.returncode` whose body
+    exits or raises. A comment, a docstring or an ignored result is not a check."""
+    tree = ast.parse(source)
+    dead = {id(x) for n in ast.walk(tree) if isinstance(n, ast.If) and isinstance(n.test, ast.Constant) and not n.test.value
+            for b in n.body for x in ast.walk(b)}
+    names = set()
+    for n in ast.walk(tree):
+        if id(n) in dead or not (isinstance(n, ast.Assign) and isinstance(n.value, ast.Call)):
+            continue
+        f = n.value.func
+        if isinstance(f, ast.Attribute) and f.attr == "run" and any(
+                isinstance(c, ast.Constant) and isinstance(c.value, str) and c.value.endswith(script) for c in ast.walk(n.value)):
+            names |= {t.id for t in n.targets if isinstance(t, ast.Name)}
+    for n in ast.walk(tree):
+        if id(n) in dead or not isinstance(n, ast.If):
+            continue
+        reads = {a.value.id for a in ast.walk(n.test) if isinstance(a, ast.Attribute) and a.attr == "returncode" and isinstance(a.value, ast.Name)}
+        stops = any(isinstance(x, ast.Raise) or (isinstance(x, ast.Call) and isinstance(x.func, ast.Attribute) and x.func.attr == "exit")
+                    for b in n.body for x in ast.walk(b))
+        if reads & names and stops:
+            return True
+    return False
+
+
+def _committed(rel: str) -> str:
+    """The file at readers-bofm HEAD ('' if absent): an uncommitted edit is not wired."""
+    r = subprocess.run(["git", "-C", str(BOFM), "show", f"HEAD:{rel}"], capture_output=True, text=True, encoding="utf-8",
+                       stdin=subprocess.DEVNULL)
+    return r.stdout if r.returncode == 0 else ""
+
+
+def _probe_wired(script: str):
+    src = _committed(BUILD_FILE)
+    if not src:
+        return False, f"INPUT INCOMPLETE: {BUILD_FILE} not readable at readers-bofm HEAD"
+    if not _committed("5-machinery/scripts/" + script):
+        return False, f"{script} is not committed in readers-bofm"
+    ok = _runs_check(src, script)
+    return ok, f"{script} {'runs in the publisher and stops it on failure' if ok else 'is not run by the publisher with its result checked'}"
 
 
 def probe_audit_guard():
-    hits = _grep_files("audit_guard_check", ["5-machinery/scripts/publish_edition.py", "5-machinery/scripts/publish_steps.py",
-                                             ".git/hooks/pre-commit", ".githooks/pre-commit"])
-    return bool(hits), f"audit_guard_check called from: {', '.join(hits) or 'nowhere outside itself'}"
+    return _probe_wired("audit_guard_check.py")
 
 
 def probe_words_behind():
-    hits = _grep_files("PARSE_WORDS_BEHIND_TEXT", ["5-machinery/scripts/publish_edition.py", "5-machinery/scripts/publish_steps.py",
-                                                   ".git/hooks/pre-commit", ".githooks/pre-commit"])
-    return bool(hits), f"a build check naming PARSE_WORDS_BEHIND_TEXT in: {', '.join(hits) or 'none'}"
+    return _probe_wired("parse_words_check.py")
+
+
+COLS = {"HEAD": 1, "DEPREL": 2, "UPOS": 3, "LEMMA": 4, "FORM": 5}   # v0-cache token rows
+WAVE3_VERSES = 24
+
+
+def _wave3_present(survivors: list, cache: dict) -> set:
+    """Distinct verses whose every lda-wave3 correction reads its corrected value in the parse."""
+    ok, bad = set(), set()
+    for sv in survivors:
+        for g in sv["edit_groups"]:
+            for e in g["edits"]:
+                head, si = e["sent_id"].rsplit("_s", 1)
+                b, c, v = head.rsplit("_", 2)
+                s = cache.get(b, {}).get(f"{c}:{v}", [])
+                row = next((t for t in s[int(si)] if t[0] == e["token"]), None) if int(si) < len(s) else None
+                hit = row is not None and str(row[COLS[e["column"].upper()]]) == str(e["new"])
+                (ok if hit else bad).add(sv["ref"])
+    return ok - bad
 
 
 def probe_lda_wave3():
-    p = BOFM / "5-machinery" / "parse" / "ledger.jsonl"
-    n = sum(1 for line in p.open(encoding="utf-8") if "lda-wave3" in line) if p.exists() else 0
-    return n >= 21, f"ledger.jsonl records tagged lda-wave3: {n} (21 of 24 verses to restore)"
+    """Reads the corrected values themselves, not ledger records: 21 duplicate records of one verse once passed."""
+    f = BOFM / "data" / "parses" / "audit" / "lda-wave3-survivors.json"
+    folder = BOFM / "data" / "parses" / "v0-cache"
+    if not f.exists():
+        return False, f"INPUT INCOMPLETE: {f.name} not found"
+    sv = json.loads(f.read_text(encoding="utf-8"))["survivors"]
+    refs = {s["ref"] for s in sv}
+    if len(refs) != WAVE3_VERSES:
+        return False, f"INPUT INCOMPLETE: {len(refs)} distinct verses in {f.name}, {WAVE3_VERSES} expected"
+    books = {r.rsplit(" ", 1)[0] for r in refs}
+    gone = sorted(b for b in books if not (folder / f"{b}.json").exists())
+    if gone:
+        return False, f"INPUT INCOMPLETE: no v0-cache file for {', '.join(gone)}"
+    cache = {b: json.loads((folder / f"{b}.json").read_text(encoding="utf-8")) for b in books}
+    n = len(_wave3_present(sv, cache))
+    return n == WAVE3_VERSES, f"lda-wave3 verses whose corrections are in today's parse: {n} of {WAVE3_VERSES}"
 
 
 LEST_VERSES = [("1_nephi", "18:10"), ("1_nephi", "20:5"), ("alma", "36:11"), ("alma", "50:28"), ("helaman", "4:20")]
@@ -125,9 +206,16 @@ def _verse_lines(book_key: str, ref: str) -> list:
     return out
 
 
-def probe_lest():
-    broken = [f"{b} {r}" for b, r in LEST_VERSES if any(l.lower().startswith("lest") for l in _verse_lines(b, r))]
+def _lest_done(verses: dict):
+    lost = [r for r, ls in verses.items() if not any(re.search(r"\blest\b", l, re.I) for l in ls)]
+    if lost:
+        return False, f"INPUT INCOMPLETE: no 'lest' found in {', '.join(lost)}"
+    broken = [r for r, ls in verses.items() if any(l.lower().startswith("lest") for l in ls)]
     return not broken, f"verses still breaking before 'lest' in v5-published: {', '.join(broken) or 'none'}"
+
+
+def probe_lest():
+    return _lest_done({f"{b} {r}": _verse_lines(b, r) for b, r in LEST_VERSES})
 
 
 PROBES = {
@@ -149,6 +237,24 @@ def calibrate(tmp: Path) -> None:
     assert _relative_that_obl(tmp) == 1, "must-find: a PRON obl relative that on 'time'"
     (tmp / "a.conllu").write_text(bad.replace("PRON\t_\t_\t5\tobl", "SCONJ\t_\t_\t5\tmark"), encoding="utf-8")
     assert _relative_that_obl(tmp) == 0, "must-not: the converted SCONJ mark"
+    # CodAM's counterexamples to the first probes (2026-12-18): each once read as done.
+    assert _w300_done(tmp / "absent")[0] is False and _w300_done(tmp)[0] is False, "must-not: an absent or one-book corpus is done"
+    full = tmp / "full"
+    full.mkdir(exist_ok=True)
+    for i in range(BOOKS):
+        (full / f"{i}.conllu").write_text(bad.replace("PRON\t_\t_\t5\tobl", "SCONJ\t_\t_\t5\tmark"), encoding="utf-8")
+    assert _w300_done(full)[0] is True, "must-find: fifteen converted books"
+    run = 'r = subprocess.run([sys.executable, str(R / "x/zz_check.py")])\n'
+    stop = "if r.returncode != 0:\n    sys.exit('no')\n"
+    assert _runs_check(run + stop, "zz_check.py"), "must-find: a run whose failure stops the build"
+    for why, src in (("a comment alone", "# zz_check.py runs here\n"), ("a string alone", 'NOTE = "zz_check.py"\n'),
+                     ("an ignored result", run), ("dead code", "if False:\n" + "".join("    " + l + "\n" for l in (run + stop).splitlines()))):
+        assert not _runs_check(src, "zz_check.py"), f"must-not: {why}"
+    sv = [{"ref": f"zz 1:{i}", "edit_groups": [{"edits": [{"sent_id": f"zz_1_{i}_s0", "token": 1, "column": "HEAD", "new": "5"}]}]} for i in (1, 2)]
+    cache = {"zz": {"1:1": [[[1, 5, "obl", "NOUN", "x", "x"]]], "1:2": [[[1, 3, "obl", "NOUN", "x", "x"]]]}}
+    assert _wave3_present(sv + [sv[0]] * 20, cache) == {"zz 1:1"}, "must count distinct corrected verses, not records"
+    assert _lest_done({"a": []})[0] is False, "must-not: a verse not found is done"
+    assert _lest_done({"a": ["fear came", "lest he go"]})[0] is False and _lest_done({"a": ["fear came lest he go"]})[0] is True, "lest"
 
 
 def build(today: str) -> list:
