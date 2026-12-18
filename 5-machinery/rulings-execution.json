@@ -981,6 +981,14 @@
     "m206": {
       "status": "done",
       "evidence": "readers-bofm b0b0b80 (capitals lowercased where punctuation is stripped), live at sw v571; framework FW-PUNCT 'Stripped means the capitals too' (3829d80)"
+    },
+    "m207": {
+      "status": "owed",
+      "tracker": "done: release-train §1/§1a/§4/§6, cleared_vs_shipped checks (regen staleness, reach_verses), skill. Owed: the first bundle ships (readers-bofm, after the regeneration); 45 flags retired; parallel books; reach_verses counted for the older owed classes"
+    },
+    "m208": {
+      "status": "owed",
+      "tracker": "readers-bofm parallel books (Open-Work PUBLISH_RUNTIME), first after the bundle; atu-method review 2026-12-25"
     }
   }
 }

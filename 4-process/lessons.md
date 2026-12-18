@@ -237,3 +237,13 @@ atu-method ruled the regeneration's input-break gate twice before a probe showed
 **The rule taken:** before ruling a gate over engine behaviour, ask for (or run) a probe over the actual population, here all 49 added breaks, and read its result first.
 
 **What caught it:** readers-bofm's builder, which probed every added break and refused to build past a contradiction instead of forcing the rule.
+
+### [2026-12-18] A ruling called a habit, and a review nobody held
+
+Asked whether the ship order was sound, atu-method told Stan the one-at-a-time rule was "a working habit, not a ruling". It had grepped for the wrong phrases. The rule is m147 §1, Stan's own ruling, and the bundle atu-method then ordered amended it without saying so. The same look found that m147's one-week review (2026-12-13) was never held, though its tracking row had recorded the gap since 2026-12-15.
+
+**The class:** a negative claim ("not a ruling") made from a search that could not have found the answer. This is standing default #6's "a zero is a claim too". A second class: a dated review written into a contract with nothing that fires on its date.
+
+**The rule taken:** before calling a process rule a habit, read the contract that governs it (`4-process/bofm-release-train.md`) and grep the decision log by topic. This is now line 5 of the bofm-measurement-lane skill's ship-order block. m207 records the amendment. The missed review is m208.
+
+**What caught it:** the turn after, when Stan asked for the changes to be logged and atu-method opened the workflow document to record them.

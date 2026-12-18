@@ -4,11 +4,18 @@ Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short 
 
 ## 1. One switch, one release
 
-- Each switch (or pin set) is gated **against current main**, released **on its own**, and live-checked. It never waits for, or rides with, other work.
+- Each switch (or pin set) is gated **against current main** and live-checked. It never waits for unlensed work.
+- **Bundling (m207 (1)):** items already lensed whose verse sets do not overlap may ship in **one publish** under an attribution gate: every verse that moves belongs to exactly one item's list, each list lands exactly at its lensed lines, an unexplained mover stops the bundle, and a failing part drops alone. A bundle counts as one item against the cap. Why: a publish takes about 2 hours (readers-bofm f1abbe6), and serial ships each need a fresh dry run on the main the last one made. A ship that changes the input for everything after it (a regeneration) stays its own publish.
 - **No more than 3 in flight** at once. "In flight" means built but not yet live-checked. A fourth item waits until one lands. The ledger records the queue under `release_train` (`in_flight`, `cap`), and `loop_health.py` warns when the cap is exceeded.
 - A new item never joins a gate that has already started. It takes the next slot.
 - A failed gate drops only that item. The others carry on.
-- **Order:** pins first (they are cheap, and Stan has already seen the lines), then switches by reach (fewest changed verses first), so that the gates stay small.
+- **Release order:** pins first (they are cheap, and Stan has already seen the lines), then switches by reach (fewest changed verses first), so that the gates stay small.
+
+## 1a. Build order and fix before review (m207 (3), (4))
+
+- **Build order:** m152's Stan-flagged classes first, then owed classes by the verses they reach, largest first. Every owed class filed from 2026-12-18 carries `reach_verses` in the ledger; `cleared_vs_shipped.py` fails one that does not, and lists the owed classes largest first.
+- **Fix before review:** a held verse the lens has rejected is not lensed again until a switch for its class moves it. Review reads what a switch moves, not the same held verses again (gates sec. 129: 90 of 406 passed; the rest are held for classes already owed).
+- **No mechanical pre-review screen.** A length or frame-count check would reject correct lines the canon allows past the bound (Hel 12:4 under m140). The lens decides.
 
 ## 2. Stan's lines: a class fix first, a pin only as the fallback (m152)
 
@@ -38,6 +45,8 @@ Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short 
 - Every default-off switch has a classification in the ledger's `unshipped_switch_status`. A switch with no classification is a finding (`loop_health.py`).
 - A switch read outside the engine (for example by `publish_edition.py`) must also count as on when its name is in edition-flags `retired`, not only in `flags`. Otherwise retiring it silently turns it off. W174's publish-step attach (m151 (3)) read only `flags`; readers-bofm caught it before retirement, 2026-12-07. Before retiring any switch, grep every script that reads edition-flags for its name. The publish after retirement must show v5 unchanged for that switch's verses.
 - Measurement modes (for example `SEAM_REACH_MODE`) are tools, not switches. They are classified as TOOL and never ship.
+- **Flag retirement is overdue** (45 shipped flags unretired on 2026-12-18). readers-bofm retires them in one byte-identical ship after the current bundle, before new switches, so dry runs stop carrying them.
+- **A parse change regenerates its inputs in the same ship (m207 (2)).** Any ship that changes `data/parses/v0-cache` runs `regen_gate.py`; its regeneration movers must be the corrected verses. `cleared_vs_shipped.py` fails when the parse is newer than the last v4-assembled regeneration (LEVER2_INPUT_BREAKS_STALE: lever 2 records shipped for days without reaching input lines).
 
 ## 5. Stan's questions go out in one queue
 
@@ -47,10 +56,11 @@ Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short 
 ## 6. Build speed
 
 - readers-bofm measures whether a release can rebuild only the books its change touches (`regen_to_dir.py` per book), in place of a full corpus build. The full build stays the gate's final step.
+- **Publish runtime (2026-12-18):** about 2 hours, about 90 minutes of it seam_sim's simulation on one core of eight. Owed by readers-bofm, first after the current bundle: books simulated in parallel, gated byte-identical against the serial run (Open-Work PUBLISH_RUNTIME).
 
 ## Review
 
-At one week (2026-12-13), compare the backlog numbers below with `loop_health.py` and decide whether the second machine is needed.
+At one week (2026-12-13), compare the backlog numbers below with `loop_health.py` and decide whether the second machine is needed. **Not held on that date;** found 2026-12-18 and ruled as **m208 (a)**: no second machine now; parallel books first. **Next review: 2026-12-25**, with publish wall time before and after parallel books and the owed backlog from `loop_health.py`.
 
 Baseline (loop_health, 2026-12-06): 99 owed ledger classes, 26 rulings ruled but not carried out, 23 switches never classified.
 

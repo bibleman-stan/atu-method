@@ -209,6 +209,58 @@ def calibrate_stranded() -> None:
     assert got == ["SEAM_ZZ_A", "SEAM_ZZ_B"], f"must-find the two still off, got {got}"
 
 
+PARSE_PATH = "data/parses/v0-cache"
+INPUT_PATH = "data/text-files/v4-assembled"
+
+
+def _last_touch(path: str, rev: str = "HEAD") -> int:
+    """Committer time of the last commit at or before `rev` that touched `path` in readers-bofm."""
+    out = subprocess.run(["git", "-C", str(BOFM), "log", "-1", "--format=%ct", rev, "--", path],
+                         capture_output=True, text=True, encoding="utf-8", check=True).stdout.strip()
+    return int(out) if out else 0
+
+
+def input_stale(parse_t: int, input_t: int) -> bool:
+    """m207 (2): the parse changed after the input lines were last regenerated, so lever 2 corrections do not
+    reach the seams inside input lines (LEVER2_INPUT_BREAKS_STALE). A commit touching both is not stale."""
+    return parse_t > input_t
+
+
+def calibrate_input_stale() -> None:
+    assert input_stale(200, 100) and not input_stale(100, 100) and not input_stale(100, 200), "synthetic"
+    # Real must-find: de330e8 (2026-12-17) shipped three lever 2 records without regenerating v4-assembled.
+    assert input_stale(_last_touch(PARSE_PATH, "de330e8"), _last_touch(INPUT_PATH, "de330e8")), \
+        "must-find: de330e8's parse change after the last regeneration"
+    # Real must-not: bc3da09 (2026-12-18) is the regeneration itself.
+    assert not input_stale(_last_touch(PARSE_PATH, "bc3da09"), _last_touch(INPUT_PATH, "bc3da09")), \
+        "must-not: bc3da09 regenerated the inputs"
+
+
+REACH_FROM = "2026-12-18"   # m207 (4): classes filed from this date carry reach_verses
+
+
+def _found_date(entry: dict) -> str:
+    m = re.search(r"20\d\d-\d\d-\d\d", str(entry.get("found", "")))
+    return m.group(0) if m else ""
+
+
+def unranked_new(owed: dict) -> list:
+    return sorted(k for k, v in owed.items()
+                  if _found_date(v) >= REACH_FROM and not isinstance(v.get("reach_verses"), int))
+
+
+def ranked(owed: dict) -> list:
+    return sorted(((k, v["reach_verses"]) for k, v in owed.items() if isinstance(v.get("reach_verses"), int)),
+                  key=lambda x: -x[1])
+
+
+def calibrate_reach() -> None:
+    owed = {"ZZ_OLD": {"found": "2026-12-04 x"}, "ZZ_NEW": {"found": "2026-12-18 x"},
+            "ZZ_NEW_OK": {"found": "2026-12-19", "reach_verses": 5}, "ZZ_BIG": {"found": "", "reach_verses": 40}}
+    assert unranked_new(owed) == ["ZZ_NEW"], f"must-find only the new class without a count, got {unranked_new(owed)}"
+    assert ranked(owed) == [("ZZ_BIG", 40), ("ZZ_NEW_OK", 5)], f"must rank by count, got {ranked(owed)}"
+
+
 def check() -> list:
     """Rows for loop_health: (flag, message)."""
     cleared = json.loads(LEDGER.read_text(encoding="utf-8"))["switches"]
@@ -221,6 +273,18 @@ def check() -> list:
     owed = json.loads(LEDGER.read_text(encoding="utf-8")).get("defect_classes_owed", {}).get("classes", {})
     if owed:
         rows.append(("WARN", f"BoFM defect classes found but not yet live-fixed ({len(owed)}): {', '.join(owed)}"))
+        calibrate_reach()
+        top, bare = ranked(owed), unranked_new(owed)
+        rows.append(("WARN", "BoFM owed classes by verses reached, build largest first (m207 (4)): "
+                             + ("; ".join(f"{k} {n}" for k, n in top[:8]) or "none counted yet")
+                             + f" - {len(owed) - len(top)} without a count"))
+        if bare:
+            rows.append(("FAIL", f"owed classes filed since {REACH_FROM} without reach_verses (m207 (4)): {', '.join(bare)}"))
+    calibrate_input_stale()
+    p_t, i_t = _last_touch(PARSE_PATH), _last_touch(INPUT_PATH)
+    if input_stale(p_t, i_t):
+        rows.append(("FAIL", "readers-bofm parse (v0-cache) changed after v4-assembled was last regenerated - "
+                             "run regen_gate.py in the same ship (m207 (2), LEVER2_INPUT_BREAKS_STALE)"))
     ledger = json.loads(LEDGER.read_text(encoding="utf-8"))
     gated = {k: v for k, v in ledger.get("on_wiki_audit_pass", {}).items() if k != "about" and v}
     if gated:

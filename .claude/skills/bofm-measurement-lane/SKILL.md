@@ -1,6 +1,6 @@
 ---
 name: bofm-measurement-lane
-description: Who runs what for the Book of Mormon reader (m189). Use before asking readers-bofm to measure, count, sweep, size a reach, run a determinism check, run a gauge pack, or run a lever 2 trial; before exporting a readers-bofm commit with bofm_measure_export.py; or whenever deciding whether a BoFM task belongs to atu-method or readers-bofm.
+description: Who runs what for the Book of Mormon reader (m189). Use before asking readers-bofm to measure, count, sweep, size a reach, run a determinism check, run a gauge pack, or run a lever 2 trial; before exporting a readers-bofm commit with bofm_measure_export.py; or whenever deciding whether a BoFM task belongs to atu-method or readers-bofm. Also before ordering, queueing or bundling BoFM ships, before writing a gates section's Go line, before sending held verses to the lens, and before filing an owed engine class (m207).
 ---
 
 # The BoFM measurement lane (m189 (a), Stan 2026-12-13)
@@ -22,3 +22,12 @@ description: Who runs what for the Book of Mormon reader (m189). Use before aski
 - **compare the engine with `data/text-files/v5-pregold`, never `v5-published`** (from readers-bofm 97efe93, 2026-12-14). Stan's frozen gold is laid over v5-published, so a measure read from it scores his lines as engine output (publication (b) tactical lens, H4). v5-published is right only where the question is what the site shows. **v5-pregold is not the raw engine either:** it carries readers-bofm's pins (`data/text-files/v4-editorial/final-pins.json`) and stored holds (`5-machinery/scripts/held-lines.json`) and the ruled publish steps. A claim about what *the engine* does excludes those verses (`gold_challenges.protected_refs`), or reads a measure export's own run (`_runs/base/oral`), which is seam_sim alone. 2026-12-14: "the engine already breaks 1 Ne 1:19" was read off a held verse; seam_sim joins it. atu-method's readers: `bofm_hotspots.py`, `w313_sites.py`, `witness_trend.py` (which reads v5-pregold at every commit that has it), and the private `reach_counts.py`.
 
 Nothing is written to readers-bofm's repo except by readers-bofm (m51).
+
+## Ship order (m207, 2026-12-18; contract `4-process/bofm-release-train.md` §1, §1a, §4)
+
+Check these before writing any gate's **Go:** line or any ship plan to readers-bofm:
+1. **Bundle what can be bundled.** Lensed items whose verse sets don't overlap go in one publish under an attribution gate: every mover belongs to exactly one list, each list lands at its lensed lines, an unexplained mover stops the bundle, and a failing part drops alone. A publish costs about 2 hours, so never queue lensed, non-overlapping ships one after another. A regeneration stays its own publish.
+2. **A parse change regenerates its inputs in the same ship** (regen_gate.py). Its regeneration movers must be the corrected verses. `cleared_vs_shipped.py` fails otherwise.
+3. **Fix before review.** Don't send a held verse the lens has rejected back to the lens until a switch for its class moves it.
+4. **File every owed class with `reach_verses`** (the count of published or held verses it reaches). Build the largest first, after Stan-flagged classes (m152). `cleared_vs_shipped.py` fails a class filed since 2026-12-18 without the count.
+5. **Before calling a rule a habit, grep the release train and the decision log for it.** One-at-a-time was m147 §1, a ruling. atu-method called it a habit on 2026-12-18 without looking.
