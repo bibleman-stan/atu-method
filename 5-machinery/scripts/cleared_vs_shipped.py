@@ -236,6 +236,41 @@ def calibrate_input_stale() -> None:
         "must-not: bc3da09 regenerated the inputs"
 
 
+ENGINE_PATHS = ["5-machinery/scripts/seam_sim.py", "5-machinery/scripts/publish_edition.py"]
+DETERMINISM_RECORD = "5-machinery/scripts/determinism-last.json"   # readers-bofm writes {commit, date, result}
+
+
+def determinism_findings(record: dict | None, engine_t: int, record_t: int, now: float) -> list:
+    """m209 (d): a real publish reuses its dry run, so the off-path rerun is the only check that the engine
+    gives the same answer twice. Fail on a recorded mismatch; warn when an engine change is more than a
+    day newer than the last rerun, or when no rerun has been recorded."""
+    if record is None:
+        return [("WARN", "no determinism rerun recorded yet (readers-bofm " + DETERMINISM_RECORD + ", m209 (d))")]
+    if record.get("result") != "equal":
+        return [("FAIL", f"determinism rerun at {record.get('commit', '?')} did not equal the live v5: {record.get('result')}")]
+    if engine_t > record_t and now - engine_t > 86400:
+        return [("WARN", "engine code changed more than a day after the last determinism rerun - rerun when the machine is free (m209 (d))")]
+    return []
+
+
+def calibrate_determinism() -> None:
+    assert determinism_findings({"result": "differs: 2 verses"}, 0, 0, 0)[0][0] == "FAIL", "must-find a mismatch"
+    assert determinism_findings({"result": "equal"}, 200000, 100, 300000)[0][0] == "WARN", "must-find a stale rerun"
+    assert determinism_findings({"result": "equal"}, 100, 200, 300000) == [], "must-not: rerun newer than the engine"
+    assert determinism_findings({"result": "equal"}, 200000, 100, 210000) == [], "must-not: engine change under a day old"
+
+
+def check_determinism() -> list:
+    import time
+    calibrate_determinism()
+    r = subprocess.run(["git", "-C", str(BOFM), "show", f"HEAD:{DETERMINISM_RECORD}"],
+                       capture_output=True, text=True, encoding="utf-8", stdin=subprocess.DEVNULL)
+    rec = json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
+    engine_t = max(_last_touch(p) for p in ENGINE_PATHS)
+    rec_t = _last_touch(DETERMINISM_RECORD) if rec else 0
+    return determinism_findings(rec, engine_t, rec_t, time.time())
+
+
 REACH_FROM = "2026-12-18"   # m207 (4): classes filed from this date carry reach_verses
 
 
@@ -280,6 +315,7 @@ def check() -> list:
                              + f" - {len(owed) - len(top)} without a count"))
         if bare:
             rows.append(("FAIL", f"owed classes filed since {REACH_FROM} without reach_verses (m207 (4)): {', '.join(bare)}"))
+    rows += check_determinism()
     calibrate_input_stale()
     p_t, i_t = _last_touch(PARSE_PATH), _last_touch(INPUT_PATH)
     if input_stale(p_t, i_t):
