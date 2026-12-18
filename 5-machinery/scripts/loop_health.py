@@ -105,6 +105,90 @@ def check_environment() -> list:
     return out
 
 
+_UTILS = {"tail", "grep", "sleep", "cat", "head", "cut", "awk", "sed", "tee", "wc", "sort", "uniq", "xargs"}   # never bash/sh: a detached job runs under one
+
+
+def stray_processes(procs: list, now: float, min_age: float = 3600.0) -> tuple:
+    """Split orphaned processes into (stop, report).
+
+    Orphaned: the parent is gone, or the parent's PID was reused by a process
+    started after the child. Older than `min_age` seconds. Shell utilities
+    (tail, grep, sleep, ...; both halves of a `tail -f | grep` watch) are stopped:
+    with their session gone, nothing reads them. Python is reported, never
+    stopped, because a long job can look the same.
+    Each proc: {"pid", "ppid", "start" (epoch s), "name", "cmd"}."""
+    by_pid = {p["pid"]: p for p in procs}
+    stop, report = [], []
+    for p in procs:
+        parent = by_pid.get(p["ppid"])
+        orphan = parent is None or parent["start"] > p["start"]
+        if not orphan or now - p["start"] < min_age:
+            continue
+        name = p["name"].lower().removesuffix(".exe")
+        if name in _UTILS:
+            stop.append(p)
+        elif name in ("python", "py", "pythonw"):
+            report.append(p)
+    return stop, report
+
+
+def _calibrate_strays() -> None:
+    now = 100000.0
+    procs = [
+        {"pid": 1, "ppid": 999, "start": 1000.0, "name": "tail.exe", "cmd": "tail -f old.log"},      # orphan, old: stop
+        {"pid": 2, "ppid": 999, "start": 1000.0, "name": "grep.exe", "cmd": "grep x"},               # its pipe partner: stop
+        {"pid": 3, "ppid": 10, "start": 1000.0, "name": "tail.exe", "cmd": "tail -f live.log"},      # parent alive: keep
+        {"pid": 10, "ppid": 0, "start": 500.0, "name": "bash.exe", "cmd": "bash"},
+        {"pid": 4, "ppid": 999, "start": now - 60, "name": "grep.exe", "cmd": "grep y"},             # young orphan: keep
+        {"pid": 5, "ppid": 11, "start": 1000.0, "name": "sleep.exe", "cmd": "sleep 9"},              # parent PID reused: stop
+        {"pid": 11, "ppid": 0, "start": 5000.0, "name": "notepad.exe", "cmd": "notepad"},
+        {"pid": 6, "ppid": 999, "start": 1000.0, "name": "python.exe", "cmd": "python job.py"},      # report only
+        {"pid": 7, "ppid": 999, "start": 1000.0, "name": "Code.exe", "cmd": "code"},                 # not ours: ignore
+        {"pid": 8, "ppid": 999, "start": 1000.0, "name": "bash.exe", "cmd": "bash -c publish"},       # orphaned bash: never stopped
+    ]
+    stop, report = stray_processes(procs, now)
+    assert sorted(p["pid"] for p in stop) == [1, 2, 5], f"must-find the orphaned watch halves, got {[p['pid'] for p in stop]}"
+    assert [p["pid"] for p in report] == [6], f"python is reported, not stopped, got {[p['pid'] for p in report]}"
+
+
+def _process_list() -> list:
+    """Windows process list via CIM: pid, parent, start (epoch s), name, command line."""
+    ps = ("Get-CimInstance Win32_Process | ForEach-Object { [pscustomobject]@{pid=$_.ProcessId; ppid=$_.ParentProcessId; "
+          "start=if ($_.CreationDate) { [double](([DateTimeOffset]$_.CreationDate).ToUnixTimeSeconds()) } else { 0 }; "
+          "name=$_.Name; cmd=$_.CommandLine } } | ConvertTo-Json -Compress")
+    out = subprocess.run(["powershell", "-NoProfile", "-Command", ps], capture_output=True, text=True,
+                         encoding="utf-8", errors="replace", stdin=subprocess.DEVNULL, timeout=60).stdout
+    rows = json.loads(out or "[]")
+    return [dict(r, cmd=r.get("cmd") or "") for r in (rows if isinstance(rows, list) else [rows])]
+
+
+def check_stray_processes() -> list:
+    """Stan 2026-12-18 (readers-bofm session): "someone has to take ownership for
+    this; if you can't figure out what is going on, it gets stopped". Found that
+    day: 18 tail.exe + 18 grep.exe output watches from 2026-12-11 to 12-17, their
+    sessions long gone; two sessions each left the last one for the other, and
+    one session cleared the grep halves but missed the tail halves. This check
+    stops orphaned shell utilities older than an hour and reports orphaned python."""
+    import time
+    if os.name != "nt":
+        return [("ok", "process sweep runs on Windows only")]
+    _calibrate_strays()
+    stop, report = stray_processes(_process_list(), time.time())
+    out, stopped = [], []
+    for p in stop:
+        try:
+            os.kill(p["pid"], 9)
+            stopped.append(f"{p['pid']} {p['name']} ({p['cmd'][:60]})")
+        except OSError as e:
+            out.append(("WARN", f"could not stop orphaned {p['name']} {p['pid']}: {e}"))
+    if stopped:
+        out.append(("WARN", f"stopped {len(stopped)} orphaned shell process(es) over an hour old: " + "; ".join(stopped)))
+    if report:
+        out.append(("FAIL", "orphaned python over an hour old - find its owner or stop it: "
+                            + "; ".join(f"{p['pid']} ({p['cmd'][:90]})" for p in report)))
+    return out or [("ok", "no orphaned watch or shell processes")]
+
+
 _HOOK_PATH_RE = re.compile(
     r"(?<![\w./-])((?:data|5-machinery|validators|scripts|books|1-method)/[\w./()|\\-]*)")
 
@@ -904,6 +988,7 @@ def main() -> int:
         ("rulings ruled vs carried out", check_rulings_execution),
         ("wiki + reader rulings carried into canon (Stan: in sync)", check_sibling_carry),
         ("environment (can the checks below run at all?)", check_environment),
+        ("stray processes (Stan 2026-12-18: unexplained gets stopped)", check_stray_processes),
         ("hook wiring (do installed safeguards still fire?)", check_hooks),
         ("dormancy since last check", check_dormancy),
         ("full-audit due? (move-count trigger)", check_audit_due),
