@@ -190,6 +190,9 @@ def build():
             continue
         by[rid]["status"] = v.get("status", by[rid]["status"])
         by[rid]["note"] = v.get("note", "")
+        if v.get("drop_by"):          # a link the keyword pass misread (w286, 2026-12-18)
+            assert v["drop_by"] in by[rid]["by"], f"{rid}: drop_by {v['drop_by']!r} matches no link - remove it"
+            by[rid]["by"].remove(v["drop_by"])
         if v.get("by"):
             by[rid]["by"].append(v["by"])
     for r in rows:

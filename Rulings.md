@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 523, amended 84, reversed 18, superseded 15, overtaken 7, retired 3, withdrawn 3, merged 2, obsolete 1; total 656.
+Counts: in force 524, amended 84, reversed 17, superseded 15, overtaken 7, retired 3, withdrawn 3, merged 2, obsolete 1; total 656.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -517,7 +517,7 @@ Counts: in force 523, amended 84, reversed 18, superseded 15, overtaken 7, retir
 | 504 | 2026-12-11 | **w283** (atu-nlp-wiki) | Ruled (b): w261's join of two verbs under one relative marker stays with who and which (and w279's in which, during which); pairs under that or whose follow the clause … | in force | applied |  |
 | 505 | 2026-12-11 | **w284** (atu-nlp-wiki) | Ruled (c): w208 is withdrawn. Asides between a subject and its verb follow m104, m105 and w87 (b) as before. The audit's one failing defect was that a delegated ruling … | in force | applied |  |
 | 506 | 2026-12-11 | **w285** (atu-nlp-wiki) | Ruled (c): w205 is withdrawn. A finite trailing purpose clause (that with a modal; lest) joins its main clause again (w196 (a), and the purpose halves of m119 and m122 … | in force | applied |  |
-| 507 | 2026-12-11 | **w286** (atu-nlp-wiki) | Ruled (a): a delegated ruling cannot amend or reverse a ruling of Stan's; one that would goes to him first. This replaces the sentence that lived only in the withdrawn … | reversed | applied | reversed by w287; superseded w117 |
+| 507 | 2026-12-11 | **w286** (atu-nlp-wiki) | Ruled (a): a delegated ruling cannot amend or reverse a ruling of Stan's; one that would goes to him first. This replaces the sentence that lived only in the withdrawn … — **note:** Not reversed by w287: the keyword pass misread w287's wording. m156 and {FW-GUARD-BC} rest on it. | in force | applied | superseded w117 |
 | 508 | 2026-12-11 | **w287** (atu-nlp-wiki) | Ruled: no speaker class for now; every trailing according to phrase splits or not by what the data establish, and w190 (a) is withdrawn (not kept as an exception), as … | in force | - | reversed w190; reversed w286 |
 | 509 | 2026-12-11 | **w293** (atu-nlp-wiki) | Ruled (a): a fronted participial absolute that stands alone before its main clause (no it came to pass opening; Moroni being in their course of march, …) takes its own … | in force | pending |  |
 | 510 | 2026-12-11 | **w295** (atu-nlp-wiki) | Ruled: for a31 (a purpose clause after a list splits off only when it belongs to the whole list; on the last member it joins), a list is three or more members; two items … | in force | pending |  |

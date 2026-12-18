@@ -209,6 +209,28 @@ def calibrate_stranded() -> None:
     assert got == ["SEAM_ZZ_A", "SEAM_ZZ_B"], f"must-find the two still off, got {got}"
 
 
+def live_but_marked(ledger: dict, shipped: dict) -> list:
+    """Switches that are on in the live edition while the ledger's unshipped section still calls them anything but
+    LIVE. The mirror of stranded(): on 2026-12-18 sixteen rows (SEAM_W121, SEAM_W130 among them) said awaiting, held
+    or in-batch for switches already on, because a ship never came back to its row."""
+    out = set()
+    for key, status in ledger.get("unshipped_switch_status", {}).items():
+        part_row = any(w.islower() and w.isalnum() for w in key.replace("/", " ").split())   # "SEAM_W84 member / alike":
+        if key != "about" and not part_row and not status.startswith("LIVE"):            # parts, not the switch
+            out |= {n for n in classified_names({"unshipped_switch_status": {key: status}}) if str(shipped.get(n, "0")) not in ("0", "")}
+    return sorted(out)
+
+
+def calibrate_live_but_marked() -> None:
+    led = {"unshipped_switch_status": {"about": "x", "SEAM_ZZ_ON": "HELD - x", "SEAM_ZZ_FIG": "IN-BATCH - x",
+                                       "SEAM_ZZ_RET": "OWED - x", "SEAM_ZZ_OFF": "HELD - x", "SEAM_ZZ_ZERO": "OWED - x",
+                                       "SEAM_ZZ_SAID": "LIVE - x", "SEAM_ZZ_PART member / alike": "PARKED - x"}}
+    got = live_but_marked(led, {"SEAM_ZZ_ON": "1", "SEAM_ZZ_FIG": "15", "SEAM_ZZ_RET": RETIRED_VALUE,
+                                "SEAM_ZZ_ZERO": "0", "SEAM_ZZ_SAID": "1", "SEAM_ZZ_PART": RETIRED_VALUE})
+    assert got == ["SEAM_ZZ_FIG", "SEAM_ZZ_ON", "SEAM_ZZ_RET"], \
+        f"must-find the on, figure-valued and retired switches; must-not the off, zero, LIVE or part-row ones; got {got}"
+
+
 PARSE_PATH = "data/parses/v0-cache"
 INPUT_PATH = "data/text-files/v4-assembled"
 
@@ -344,6 +366,11 @@ def check() -> list:
     if stuck:
         rows.append(("WARN", f"BoFM switches marked on their way but still off ({len(stuck)}) - rulings in them are not "
                              f"live: {', '.join(stuck)}"))
+    calibrate_live_but_marked()
+    late = live_but_marked(ledger, shipped_flags())
+    if late:
+        rows.append(("FAIL", f"BoFM switches live in the edition but not marked LIVE in unshipped_switch_status "
+                             f"({len(late)}) - correct the row: {', '.join(late)}"))
     if not gaps:
         return rows + [("ok", f"all {len(cleared)} cleared BoFM switches are shipped")]
     names = ", ".join(n for n, *_ in gaps)

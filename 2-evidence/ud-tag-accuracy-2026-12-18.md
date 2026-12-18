@@ -20,7 +20,7 @@
 | **acl** (no subtype) | 970 | **51/59 = 86%** | **75–93%** | 1 | 8 items: relatives opened by *whereby* / *whereof* / *as* (should be acl:relcl); *until* clauses and "diligent in keeping" (advcl); an extraposed infinitive subject (csubj); "blessed is he" (parataxis); a *saying* clause on the wrong noun |
 
 **Reading it.**
-- **Six of the seven labels are 97–100% correct.** That is far above m109's 66% and 58%, so the parse folds and lever 2 have worked where it counts.
+- **Six of the seven labels are 97–100% correct.** m109's 66% and 58% cannot be compared with them: the two measurements do not share a sample or a design, so this table does not show that the parse folds or lever 2 caused a gain (corrected 2026-12-18, on CodAM's point).
 - **acl is the weak label.** The point estimate is 86%, and it may be as low as 75%. That is roughly 130 of 970 acl tokens misfiled (13.6%; 95% range about 7–25%).
 - Its errors are clauses the line rules treat differently: relatives, adverbial clauses, subject clauses. So acl is the next lever 2 class. It is filed in the ledger as ACL_CLAUSE_MISLABEL.
 

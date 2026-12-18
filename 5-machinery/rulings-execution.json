@@ -367,7 +367,7 @@
     },
     "m175": {
       "status": "none",
-      "evidence": "readers-bofm keeps the set-expressions hold with w297 (a) as its reason"
+      "evidence": "readers-bofm keeps the set-expressions hold with w297 (a) as its reason. 2026-12-18: the ruling's premise, that all four published lines are broken, no longer holds for Hel 16:18, which v5-published now joins; Mosiah 7:27 and Ether 4:7 still break"
     },
     "m176": {
       "status": "done",
@@ -1944,7 +1944,7 @@
     },
     "w286": {
       "status": "done",
-      "evidence": "atu-method {FW-GUARD-BC} and {FW-GUARD-STATUS} cite w286 (a) for the backward-containment guard (FW-GUARD-BC / m156), commit 5337cdb. Note: atu-method Rulings.md row 507 marks w286 'reversed by w287', which the w287 row does not support"
+      "evidence": "atu-method {FW-GUARD-BC} and {FW-GUARD-STATUS} cite w286 (a) for the backward-containment guard (FW-GUARD-BC / m156), commit 5337cdb."
     },
     "w287": {
       "status": "none",
@@ -2116,7 +2116,7 @@
     },
     "w333": {
       "status": "done",
-      "evidence": "atu-method gold_challenges.py l.22 notes the w333 (a) default (a reopened frozen line stays on the reader, no hold); readers-bofm publication layer has no hold for challenges. Note: {FW-GOLD} still says 'What shows while such a line waits is open (w333)'."
+      "evidence": "atu-method gold_challenges.py l.22 notes the w333 (a) default (a reopened frozen line stays on the reader, no hold); readers-bofm publication layer has no hold for challenges. {FW-GOLD} states the ruling since 2026-12-18."
     },
     "w334": {
       "status": "owed",

@@ -130,5 +130,10 @@
     "status": "in force",
     "impl": "pending",
     "note": "Not applied (atu-method recount 2026-12-18 on readers-bofm data/parses/v0-cache-conllu at 3a40c11: relative 'that' in acl:relcl on a time/place/reason/manner noun is PRON obl 38 times, none with a case child, against SCONJ mark 30; the atu-nlp-wiki count, reproduced exactly). The 33 corrections the triage row names were never filed: no record in readers-bofm 5-machinery/parse/ledger.jsonl, none in the private reviews (calibrated search). Ledger W300_RELATIVE_THAT_NOT_APPLIED."
+  },
+  "w286": {
+    "status": "in force",
+    "note": "Not reversed by w287: the keyword pass misread w287's wording. m156 and {FW-GUARD-BC} rest on it.",
+    "drop_by": "reversed by w287"
   }
 }
