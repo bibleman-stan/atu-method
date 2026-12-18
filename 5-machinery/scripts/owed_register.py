@@ -133,17 +133,31 @@ def _runs_check(source: str, script: str) -> bool:
                                             and isinstance(c.func.value, ast.Name) and c.func.value.id == "sys"
                                             and bool(c.args) and not (isinstance(c.args[0], ast.Constant) and c.args[0].value in (0, None)))
 
+    def final(node):
+        """The last path component of a script argument: "a/b.py", R / "a" / "b.py", str(...), os.path.join(...). Else None."""
+        if isinstance(node, ast.Constant) and isinstance(node.value, str):
+            return re.split(r"[/\\]", node.value)[-1]
+        if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div):
+            return final(node.right)
+        if isinstance(node, ast.Call) and node.args and ((isinstance(node.func, ast.Name) and node.func.id in ("str", "Path") and len(node.args) == 1)
+                                                         or (isinstance(node.func, ast.Attribute) and node.func.attr == "join")):
+            return final(node.args[-1])
+        return None
+
     def launches(call):
-        """The command is a list whose program is Python and whose script is this one: `echo guard.py` runs nothing (CodAM)."""
+        """The command is a list whose program is Python and whose script is this one: `echo guard.py`, `python -c guard.py` and
+        `python guard.py/other.py` run something else (CodAM). An option not listed here is not understood, so the row stays owed."""
         argv = call.args[0].elts if call.args and isinstance(call.args[0], ast.List) else []
         prog = argv[0] if argv else None
         python = (isinstance(prog, ast.Attribute) and prog.attr == "executable") or (
             isinstance(prog, ast.Constant) and re.fullmatch(r"py|python3?", str(prog.value))) or (isinstance(prog, ast.Name) and prog.id.lower().startswith("py"))
         rest = argv[1:]
-        while rest and isinstance(rest[0], ast.Constant) and str(rest[0].value).startswith("-"):   # Python's own options; -X and -W take a value
-            rest = rest[2 if rest[0].value in ("-X", "-W") else 1:]
-        return bool(python and rest) and any(isinstance(c, ast.Constant) and isinstance(c.value, str) and re.split(r"[/\\]", c.value)[-1] == script
-                                             for c in ast.walk(rest[0]))
+        while rest and isinstance(rest[0], ast.Constant) and str(rest[0].value).startswith("-"):
+            o = rest[0].value
+            if not (o in ("-X", "-W") or re.fullmatch(r"-(3(\.\d+)?|[IBEsSPu]|OO?)", str(o))):
+                return False
+            rest = rest[2 if o in ("-X", "-W") else 1:]
+        return bool(python and rest) and final(rest[0]) == script
 
     def block(body):
         for i, st in enumerate(body):
@@ -292,6 +306,11 @@ def calibrate(tmp: Path) -> None:
     stop = "if r.returncode != 0:\n    sys.exit('no')\n"
     assert _runs_check(run + stop, "zz_check.py"), "must-find: a run whose failure stops the build"
     assert _runs_check(run.replace("[sys.executable, ", '[sys.executable, "-I", "-X", "utf8", ') + stop, "zz_check.py"), "must-find: the same run with Python options"
+    for how in ('"x/zz_check.py"', 'R / "x" / "zz_check.py"', 'os.path.join(R, "x", "zz_check.py")'):
+        assert _runs_check(run.replace('str(R / "x/zz_check.py")', how) + stop, "zz_check.py"), f"must-find: {how}"
+    for why, argv in (("code, not a script", '"-c", "zz_check.py"'), ("a version query", '"--version", "zz_check.py"'), ("another script in a folder of that name", 'str(R / "zz_check.py" / "other.py")'),
+                      ("a module", '"-m", "zz_check.py"')):
+        assert not _runs_check(run.replace('str(R / "x/zz_check.py")', argv) + stop, "zz_check.py"), f"must-not: {why}"
     for why, src in (("a comment alone", "# zz_check.py runs here\n"), ("a string alone", 'NOTE = "zz_check.py"\n'),
                      ("an ignored result", run), ("another program given the script", 'r = subprocess.run([sys.executable, "other.py", "zz_check.py"])\n' + stop), ("a script only named", 'r = subprocess.run(["echo", "zz_check.py"])\n' + stop),
                      ("the wrong polarity", run + "if not r.returncode:\n    sys.exit('no')\n"), ("the == 0 polarity", run + "if r.returncode == 0:\n    sys.exit('no')\n"),

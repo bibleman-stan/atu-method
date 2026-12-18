@@ -996,7 +996,29 @@
   ]
  },
  "PARSE_CAME_TO_PASS_HEAD": {
-  "kind": "to_pass"
+  "kind": "to_pass",
+  "part": "head"
+ },
+ "PARSE_CAME_TO_PASS_LABEL": {
+  "kind": "to_pass",
+  "part": "label"
+ },
+ "PURPOSE_AFTER_LIST_HUNG_ON_LAST": {
+  "kind": "all",
+  "of": [
+   {
+    "kind": "broken",
+    "verse": "moroni 7:34",
+    "a": "and have faith in me",
+    "b": "that ye may be saved"
+   },
+   {
+    "kind": "text",
+    "repo": "bofm",
+    "pattern": "moroni 7:34",
+    "path": "5-machinery/scripts/*.py"
+   }
+  ]
  },
  "ACL_CLAUSE_MISLABEL": {
   "kind": "file",

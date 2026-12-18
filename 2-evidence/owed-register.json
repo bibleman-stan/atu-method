@@ -2405,12 +2405,44 @@
       "id": "PARSE_CAME_TO_PASS_HEAD",
       "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
       "filed": "2026-12-18",
-      "moved": "2026-12-18",
+      "moved": "2026-12-28",
       "parked": "",
-      "reach_verses": 54,
+      "reach_verses": 33,
       "probe": {
         "done": false,
-        "evidence": "came-to-pass that-clauses not filed as ccomp of 'pass': 54 of 1308",
+        "evidence": "came-to-pass that-clauses that are ccomp of came: 33 of 1308",
+        "by_hand": false,
+        "state": "unsatisfied"
+      },
+      "age_days": 0,
+      "idle_days": -10
+    },
+    {
+      "id": "PARSE_CAME_TO_PASS_LABEL",
+      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-28",
+      "parked": "",
+      "reach_verses": 21,
+      "probe": {
+        "done": false,
+        "evidence": "came-to-pass that-clauses with a label other than ccomp: 21 of 1308",
+        "by_hand": false,
+        "state": "unsatisfied"
+      },
+      "age_days": 0,
+      "idle_days": -10
+    },
+    {
+      "id": "PURPOSE_AFTER_LIST_HUNG_ON_LAST",
+      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 52,
+      "probe": {
+        "done": false,
+        "evidence": "moroni 7:34 'and have faith in me | that ye may be saved' is joined, wanted broken; 'moroni 7:34' found in 0 committed files under 5-machinery/scripts/*.py",
         "by_hand": false,
         "state": "unsatisfied"
       },

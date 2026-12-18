@@ -1172,7 +1172,8 @@
         "exit": "structural rule: lest clause is content when its governor is an apprehension/guard predicate or a light frame whose obl/nsubj is the noun fear/dread, and the complement slot is not filled by a to-infinitive. Needs reach run and both lenses.",
         "notes": [
           "2026-12-15 reconciliation: still-open. w299 (a) (a fear-lest clause is a required content clause; five verses join) is not built. All five named verses still break before 'lest' in v5. LEST_FEAR is still lexical (LEST_FEAR_LEMMAS). Receipt: seam_sim.py:4358-4359 LEST_FEAR = True; LEST_FEAR_LEMMAS = frozenset({...}); v5 1 Ne 18:10 'began to fear exceedingly / lest the Lord', 1 Ne 20:5 'for fear / lest thou', Alma 36:11 'amazement / lest', Alma 50:28 'fearful / lest', Hel 4:20 'great fear, / lest'; log grep w299: none Remaining: The structural lest-content rule, reach run and both lenses; the five verses join",
-          "2026-12-18 (atu-nlp-wiki 89932ff, checked by atu-method in v5-published): the w299 join is still owed - 1 Ne 18:10, 1 Ne 20:5, Alma 36:11, Alma 50:28 and Hel 4:20 break before 'lest'. w299 relabelled: CGEL makes lest adversative (p.1000) with one meaning (p.730), so the split stays Stan's extension with partial support. Owed-register probe added."
+          "2026-12-18 (atu-nlp-wiki 89932ff, checked by atu-method in v5-published): the w299 join is still owed - 1 Ne 18:10, 1 Ne 20:5, Alma 36:11, Alma 50:28 and Hel 4:20 break before 'lest'. w299 relabelled: CGEL makes lest adversative (p.1000) with one meaning (p.730), so the split stays Stan's extension with partial support. Owed-register probe added.",
+          "2026-12-18 lensed (gates sec. 134). Go: 1 Ne 18:10, Hel 9:5, Alma 58:9 whole; 1 Ne 20:5, Alma 36:11 and Alma 50:28 with only the lest seam joined (Alma 36:11 also joins its 'that I fell'). Hel 4:20 keeps its published lines: the whole verse is 39 syllables, and w299 and the frame join (w98 (2), w103 (d)) pull opposite ways; the wiki is asked."
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
         "reach_verses": 5
@@ -1562,7 +1563,8 @@
         "notes": [
           "The grouping is a keyword match, calibrated on one must-find and one must-not. The counts are where to start looking, not the size of each class.",
           "2026-12-18 Alma 56:44 went live in wave 1 as 'Therefore what say ye, / my sons, will ye go', which both lenses had turned down in gates sec. 45 ({FW-ADDRESS}). It goes back to one line in the next bundle (gates sec. 131).",
-          "2026-12-18 the stripped rerun of the 68 conflicting layouts (gates sec. 132): 15 live layouts keep a fault their earlier lines share or exceed, so nothing moves. They are this class's work: Mormon 2:27, Mormon 4:11, Alma 31:35, Alma 33:1, Alma 40:14, Alma 44:8, Alma 56:43, 2 Ne 25:27, 2 Ne 27:27, 1 Ne 17:9, Moroni 8:8, Mosiah 9:2, Mosiah 26:28, Hel 7:21, Hel 12:4."
+          "2026-12-18 the stripped rerun of the 68 conflicting layouts (gates sec. 132): 15 live layouts keep a fault their earlier lines share or exceed, so nothing moves. They are this class's work: Mormon 2:27, Mormon 4:11, Alma 31:35, Alma 33:1, Alma 40:14, Alma 44:8, Alma 56:43, 2 Ne 25:27, 2 Ne 27:27, 1 Ne 17:9, Moroni 8:8, Mosiah 9:2, Mosiah 26:28, Hel 7:21, Hel 12:4.",
+          "2026-12-18 (gates sec. 134): the list of 15 in the note above is superseded. On a blind second reading of the 37 contested layouts, 7 live layouts clear (Alma 31:35, Alma 37:24, Alma 44:8, 2 Ne 25:27, Moroni 8:8, Mosiah 26:28, Hel 5:9), 11 earlier layouts come back, and the rest wait for a third layout or a ruling."
         ],
         "reach_verses": 316,
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
@@ -1732,13 +1734,30 @@
       },
       "PARSE_CAME_TO_PASS_HEAD": {
         "found": "2026-12-18, by the fresh-context audit of w351 (atu-nlp-wiki 3f509d9), reproduced by atu-method the same day",
-        "verses": "54 of 1,308 that-clauses of 'it came to pass' are not filed as ccomp of 'pass', the convention w351 keeps: 33 are ccomp of 'came', the rest csubj, conj, parataxis, advcl, xcomp, obl, obj or advmod. All but 6 stand outside the frozen gold chapters. Examples: Alma 2:20, Alma 44:8, Mosiah 7:14 (ccomp of came); 2 Ne 24:3, 2 Ne 24:4, 3 Ne 7:14, Ether 8:25 (csubj); Alma 8:3, Alma 45:2, Hel 1:14 (parataxis); Alma 45:20, Alma 63:1, Hel 4:18, Hel 7:1 (advcl); Mosiah 24:10, Mosiah 24:16 (xcomp).",
-        "reach_verses": 54,
-        "status": "Owed (lever 2). One construction and one target shape, so it is a deterministic relabel, not a reader pass: the clause becomes ccomp of 'pass', 'pass' stays xcomp of 'came'. Read by hand first: 3 Ne 8:1 (the clause head is 'record', so the that-clause's own head is wrong) and Mosiah 27:10 (its head is 'go'). Then the udtools gate, a dry run for the layout reach, and both lenses on any mover. Frozen chapters as counts only.",
+        "verses": "33 of 1,308 that-clauses of 'it came to pass' are ccomp of 'came' where w351 (a) files them as ccomp of 'pass'. Examples: Alma 2:20, Alma 44:8, Mosiah 7:14. The other 21 departures change label, not only head, and are PARSE_CAME_TO_PASS_LABEL.",
+        "reach_verses": 33,
+        "status": "Owed (lever 2), target 2026-12-28. A head move only: the clause becomes ccomp of 'pass', 'pass' stays xcomp of 'came'. The engine's finder (readers-bofm bofm_v1_fabric.py, aictp_main_complements) accepts either head, so little or no line movement is expected; simulate and report the movement before the cache changes. Then the udtools gate and both lenses on any mover. Frozen chapters as counts only.",
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
         "notes": [
-          "The audit counted 1,306; atu-method counts 1,308, with the same four groups (1,254 right, 33, 4 csubj, 17 other)."
+          "The audit counted 1,306; atu-method counts 1,308, with the same four groups (1,254 right, 33, 4 csubj, 17 other).",
+          "2026-12-18 split in two on the wiki's third audit of w351 (passed; may be built). The wiki's second audit relabelled in memory and 3 of 111 formula verses in 3 Nephi moved, so the label does reach lines."
         ]
+      },
+      "PARSE_CAME_TO_PASS_LABEL": {
+        "found": "2026-12-18, split from PARSE_CAME_TO_PASS_HEAD on the wiki's audits of w351",
+        "verses": "21 of 1,308 that-clauses of 'it came to pass' carry another label. 4 are csubj, the rival reading w351 weighed, not errors (2 Ne 24:3, 2 Ne 24:4, 3 Ne 7:14, Ether 8:25); 17 are parataxis, advcl, xcomp, obl, obj, conj or advmod (Alma 8:3, Alma 45:2, Hel 1:14; Alma 45:20, Alma 63:1, Hel 4:18, Hel 7:1; Mosiah 24:10, Mosiah 24:16).",
+        "reach_verses": 21,
+        "status": "Owed (lever 2), target 2026-12-28, after the head-only class. Read every site by hand first where the clause's own head may be wrong: 3 Ne 8:1 (its head is 'record') and Mosiah 27:10 (its head is 'go'). These relabels can move lines: the wiki reports that correcting Alma 14:27's parse takes it from 4 lines to 6. Simulate and report each verse's movement before the cache changes; both lenses on every mover.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "notes": []
+      },
+      "PURPOSE_AFTER_LIST_HUNG_ON_LAST": {
+        "found": "2026-12-18: Moroni 7:34 went live joined ('and have faith in me, that ye may be saved'), against w295, which names it as a whole-list purpose clause (the wiki; gates sec. 134)",
+        "verses": "w295's three named verses, 2 Ne 23:2, Jacob 5:27 and Moroni 7:34, all hang the purpose clause on the LAST verb of the list in the parse, so the engine's test for a31 (whole list when it hangs on the list's head) cannot see them. Of 52 purpose clauses after three or more members (frozen and unscored chapters aside), 45 hang on the last member, 4 on a middle one and 3 on the first. Since the m204 releases three of the 52 changed: Moroni 7:34 and Ether 4:1 from a break to a join, 1 Ne 19:5 from a join to a break.",
+        "reach_verses": 52,
+        "status": "Owed. (1) Moroni 7:34 goes back to '... and have faith in me, / that ye may be saved.' in the next bundle. (2) w295's three verses become anchors the publisher's calibration must hold (the line opens with 'that'), so no release can undo them. (3) The parse: the parser hangs such a clause on the nearest verb by default, so 'on the last member' is no evidence that it belongs to the last one. Correct the three ruled verses by lever 2; the other sites need a reading of scope (whole list or last member), and until then the engine should send a purpose clause after three or more members to review, not join it. Ether 4:1 is read in the rerun of the 405.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."

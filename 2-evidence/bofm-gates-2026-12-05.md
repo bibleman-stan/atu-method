@@ -1820,3 +1820,46 @@ The earlier layout was rejected in 86 of the 100, so going back is seldom the re
 **Owner and date for the third layouts:** atu-method, 2026-12-23, as engine classes and not one by one.
 
 **The tool.** lens_packet.py was rebuilt once more on CodAM's second review: one word stream per verse with the two sets of line ends over it, so the layouts can differ in nothing else; each lens file carries the hash of the packet it answers; the live layout is checked against the edition at the named revision; a receipt must be whole. The sample's three packets were brought into the new form and checked: the text the readers saw is byte-identical, and the layouts differ only in line ends in all 106 items.
+
+## 134. How steady the lenses are; the 37 contested layouts read again; w299; a release that undid a ruling, 2026-12-18 (nothing published by this record)
+
+**1. How steady the lenses are** (asked for by atu-nlp-wiki, design with CodAM). The 27 layouts the random 100 rejected, and 27 of the 73 it cleared (drawn by seed 20261219), were mixed without labels and read by four fresh readers. They knew neither the earlier verdicts nor the proportions. All four planted faults were caught.
+
+| First reading | Layouts | Second reading agrees | Second reading differs |
+|---|---|---|---|
+| Rejected | 27 | 23, each by the same lens on the same line | 4: 2 Ne 17:3, Alma 5:44, Alma 5:56, Moroni 7:2 |
+| Cleared | 27 | 26 | 1: Hel 13:24 |
+
+The five differences, settled against the rules:
+- **Three first rejections were not warranted.** Moroni 7:2: the break asked for falls inside a cleft ({FW-BAR-CLEFT}). 2 Ne 17:3: *thou and Shearjashub thy son* is the subject, not an aside, so there is no resumption seam. Alma 5:44: joined, the line is 37 syllables, and past the bound a clause-final relative may take its line (w87 (b), w102 (1)).
+- **One rests on weights alone.** Alma 5:56 stands at exactly 35 syllables. Nothing moves.
+- **One clear was a miss.** Hel 13:24 carries a trailing *because of* phrase in a 24-syllable line (w306 (a), ruled and not built).
+
+So about 1 rejection in 8 was wrong (3 of 27, 4 with the weighed one), and about 1 clear in 27. Weighted to the 100: about 3 wrong rejections and about 3 missed faults. **What this does not show:** the readers are one model on one brief, so agreement between them is steadiness, not proof. The planted faults and Codex's check are the outside tests.
+
+**Rule for the 405 that follow:** one reading each. Nothing moves, and no third layout is built, on a single rejection: every rejected live layout is read again by fresh readers first. Done by 2026-12-21 as before.
+
+**2. The 37 contested layouts** (sec. 132's withdrawn 22, and its 15), read blind with both layouts judged; both planted faults caught. One decision per fault is in the private packet folder, with the rule, the reason and the revisions.
+
+| | Layouts | Verses |
+|---|---|---|
+| The live layout clears and stays | 7 | Alma 31:35, Alma 37:24, Alma 44:8, 2 Ne 25:27, Moroni 8:8, Mosiah 26:28, Hel 5:9 |
+| The earlier layout clears and comes back, once CodAM has checked the decisions | 11 | 2 Ne 15:8, Mosiah 27:9, Mormon 9:26, Alma 28:6, Moroni 7:34, Ether 14:16, Alma 25:9, Hel 4:13, Mosiah 20:12, Alma 17:11, 3 Ne 16:16 |
+| A third layout is needed, and is with the lenses | 17 | Hel 10:14, Ether 11:21, Alma 40:14, 2 Ne 27:27, Mosiah 9:2, Alma 56:43, 3 Ne 19:29, Mormon 2:27, 3 Ne 1:8, Alma 43:44, Hel 15:17, 1 Ne 17:9, Mosiah 27:33, 1 Ne 13:27, Hel 12:4, 3 Ne 12:34, Hel 7:21 |
+| The live line stays as a weighed case | 2 | Mormon 4:11 (joined it is 36 syllables); Alma 33:1 (the lenses pull opposite ways on weights, w243 (a) against scope) |
+
+- **Moroni 7:34 does not wait for anyone.** w295, Stan's ruling, names it: *and have faith in me, / that ye may be saved.* It goes in the next bundle.
+- **Alma 44:8 and a98's count** (the wiki's question): the engine leaves out *And now it came to pass* and counts *that* (readers-bofm seam_sim.py, `_w17x_words`; {FW-SIZE-FRAMECOUNT}). The joined line is 10 words, inside a98's 15, so the live line follows the ruling.
+- **Hel 10:14:** the sentence is 14 words, so a98 keeps it whole. Neither w329 (a)'s break nor the earlier break is the ruled layout.
+- The random 100's seven go-backs (sec. 133) held on the second reading: rejected again on the same line, with the earlier lines clear both times.
+
+**3. w299, the *lest* clause.** Both lenses, four planted faults caught. **Go:** 1 Ne 18:10, Hel 9:5 and Alma 58:9 whole; 1 Ne 20:5, Alma 50:28 and Alma 36:11 with only the *lest* seam joined (Alma 36:11 also joins *that I fell to the earth*, 25 syllables). The other faults in those last three stand in the published lines too, and their repairs are in the third-layout packet. **Hel 4:20 keeps its published lines:** the whole verse is 39 syllables, so something must break. w299 keeps *fear* with *lest*, the frame rules keep *because of the greatness ...* with its clause (w98 (2), w103 (d)), and which gives way is asked of the wiki.
+
+**4. A release undid a ruling, and why.** Moroni 7:34 had been held since 2026-12-12 with its reason written down: w295, "exit: an engine test that tells a whole-list purpose clause from a pair's". That test was never built. The 87-verse release (readers-bofm 024d7e9) lifted the hold by name, because both lenses had passed the joined line, and no step read the reason. w295's other two verses, 2 Ne 23:2 and Jacob 5:27, still have their holds and their lines.
+- Since the m204 releases began, 438 holds have been lifted. Most gave only a general reason. **About 30 named a ruling, a defect or an exit:** among them the purpose joins past 17 words (1 Ne 20:7, 3 Ne 18:31, Alma 17:11), the a/an joins whose note says a lens prefers the published break (2 Ne 29:2, 2 Ne 5:24, Alma 15:15, Alma 19:16, Alma 24:16, Alma 53:4, Alma 7:6, Alma 28:6), the unruled single-remnant cases (3 Ne 19:23, 3 Ne 19:28, 3 Ne 19:29), 2 Ne 33:11 and Ether 13:15. Each is in this rerun or the 405, and its hold's reason is read when its verdict is decided.
+- **Required of readers-bofm's release step from now on:** a hold whose reason names a ruling or an exit is lifted only with a written statement of how the exit was met. A lens pass is not one. The step refuses otherwise, with a planted case that proves it.
+- **Why the engine joined it:** the parser hangs a trailing purpose clause on the nearest verb. All three verses w295 names hang theirs on the last verb of the list, and a31's test reads that as "belongs to the last member". Of 52 such clauses after three or more members, 45 hang on the last one. The parse cannot answer the question a31 asks. Filed as PURPOSE_AFTER_LIST_HUNG_ON_LAST. Two other verses in the class changed in the releases: Ether 4:1 (now joined; it is in the 405) and 1 Ne 19:5 (now broken).
+
+**5. The tool** (CodAM's third review). `reconcile` works the tally out again from the lens files and compares the whole of it, so an erased or invented rejection is caught. A rule, a note or a reason must be real text, not padding or null. A receipt must name commits that exist. A rejection must name a line of its own layout, and the tally says whether the other layout has the same line. Each fault in a live layout needs a written decision, and "go back" is refused if a lens rejects the earlier lines. Gate passages written after a packet was made get a row to settle.
+
+**Owner and dates:** atu-method. The 405, 2026-12-21. Third layouts, 2026-12-23.

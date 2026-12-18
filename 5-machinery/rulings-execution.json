@@ -1980,7 +1980,7 @@
     },
     "w295": {
       "status": "owed",
-      "tracker": "ledger W295_ALMA_13_13_PAIR (live Alma 13:13 still splits 'that ye may also enter into that rest.' from its pair; no hold or ledger line names it. 2 Ne 8:16 and Alma 19:22 join live; undo-held.txt keeps the whole-list cases)"
+      "tracker": "ledger W295_ALMA_13_13_PAIR (live Alma 13:13 still splits 'that ye may also enter into that rest.' from its pair; no hold or ledger line names it. 2 Ne 8:16 and Alma 19:22 join live; undo-held.txt keeps the whole-list cases) and PURPOSE_AFTER_LIST_HUNG_ON_LAST (Moroni 7:34 went live joined against w295; the three named verses become publisher anchors)"
     },
     "w296": {
       "status": "done",
@@ -2164,7 +2164,7 @@
     },
     "w351": {
       "status": "owed",
-      "tracker": "ledger PARSE_CAME_TO_PASS_HEAD (54 clauses that depart from the convention w351 keeps). The citation in 2-evidence/ud-tag-accuracy-2026-12-18.md is corrected."
+      "tracker": "ledger PARSE_CAME_TO_PASS_HEAD (33, head only) and PARSE_CAME_TO_PASS_LABEL (21, label changes); the third audit passed 2026-12-18, so both may be built, each simulated first. The note 2-evidence/ud-tag-accuracy-2026-12-18.md is corrected."
     },
     "w353": {
       "status": "owed",
