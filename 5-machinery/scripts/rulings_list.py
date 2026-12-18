@@ -52,6 +52,8 @@ LOGS = [
     ("w", "atu-nlp-wiki", decision_file(HOME / "work" / "atu-nlp-wiki", "wiki"), True),
 ]
 STATUS_FILE = HUB / "5-machinery" / "rulings-status.json"
+EXEC_FILE = HUB / "5-machinery" / "rulings-execution.json"
+EXEC_ROWS = json.loads(EXEC_FILE.read_text(encoding="utf-8"))["rulings"] if EXEC_FILE.exists() else {}
 OUT_PUBLIC = HUB / "Rulings.md"
 
 ID = r"\b([maw]\d{1,3})\b"
@@ -196,9 +198,15 @@ def build():
             kinds = {b.split()[0] for b in r["by"]}
             r["status"] = next((k for k in ("reversed", "superseded", "retired") if k in kinds), "amended")
         both = r["ruling"] + " " + r["follow"]
-        r["impl"] = "pending" if PENDING.search(both) else "applied" if APPLIED.search(both) else "-"
-        if manual.get(r["id"], {}).get("impl"):   # a hand-kept execution status wins (w300, 2026-12-18:
-            r["impl"] = manual[r["id"]]["impl"]   # its text said "applied" while nothing was on disk)
+        # Implementation status comes only from the execution record (atu-nlp-wiki dropped-work audit fix 1, 2026-12-18:
+        # the keyword pass read w300 "applied" from the word "live" while nothing was on disk). No row = untracked.
+        ex = EXEC_ROWS.get(r["id"])
+        if ex:
+            r["impl"] = {"done": "applied", "owed": "pending", "none": "-", "dropped": "DROPPED"}.get(ex.get("status"), ex.get("status") or "?")
+        elif manual.get(r["id"], {}).get("impl"):
+            r["impl"] = manual[r["id"]]["impl"]
+        else:
+            r["impl"] = "untracked"
     fam = {"m": 0, "a": 1, "w": 2}
     rows.sort(key=lambda r: (r["date"], fam[r["id"][0]], int(r["id"][1:])))
     return rows

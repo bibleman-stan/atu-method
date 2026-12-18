@@ -993,6 +993,18 @@
     "m209": {
       "status": "owed",
       "tracker": "readers-bofm: parallel books (now, in a worktree), per-book fast path; atu-method: turnaround in the 2026-12-25 review"
+    },
+    "w300": {
+      "status": "owed",
+      "tracker": "ledger W300_RELATIVE_THAT_NOT_APPLIED (owed-register probe: 38 PRON obl relative that in v0-cache-conllu); readers-bofm lever 2 batch after TF 1.2"
+    },
+    "a106": {
+      "status": "done",
+      "evidence": "readers-bofm 0bbf4a1 (.claude/worktrees added to the three .vscode exclude lists; Stan 2026-12-18 '- yes', verified in the atu-method transcript)"
+    },
+    "a105": {
+      "status": "owed",
+      "tracker": "readers-bofm 3a40c11 (pin dropped, input committed); the real publish lands next, then atu-method checks Mosiah 18:13 live against gates sec. 116 / 127"
     }
   }
 }

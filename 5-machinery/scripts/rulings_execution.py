@@ -24,6 +24,21 @@ LOG = decision_file(REPO, "method")
 EXEC = REPO / "5-machinery" / "rulings-execution.json"
 ROW_RE = re.compile(r"^\| \*\*m(\d+)\*\* \|", re.M)
 STATUSES = {"done", "none", "owed", "dropped"}
+RULINGS_MD = REPO / "Rulings.md"
+SIBLING_FROM = "2026-12-18"   # atu-nlp-wiki dropped-work audit fix 1: w- and a-rulings ruled from this date need a row
+SIB_RE = re.compile(r"^\| \d+ \| (20\d\d-\d\d-\d\d) \| \*\*([wa]\d+)\*\*", re.M)
+
+
+def sibling_rulings(md: str) -> list:
+    """(id, date) for every w- and a-ruling in the generated Rulings.md."""
+    return [(i, d) for d, i in SIB_RE.findall(md)]
+
+
+def sibling_problems(sibs: list, rows: dict, cutoff: str) -> tuple:
+    """(new rulings with no row - FAIL, older rulings with no row - backfill count)."""
+    new = [i for i, d in sibs if d >= cutoff and i not in rows]
+    old = [i for i, d in sibs if d < cutoff and i not in rows]
+    return new, old
 
 
 def ruled_ids(log_text: str, from_id: int) -> list:
@@ -60,6 +75,11 @@ def calibrate() -> None:
     bad["m9"] = {"status": "dropped", "tracker": ""}
     got = sorted(p[0] for p in problems(ids, bad))
     assert got == ["m7", "m8", "m9"], f"must-find: unrowed / tracker-less / dropped, got {got}"
+    md = "| 1 | 2026-12-17 | **w1** (atu-nlp-wiki) | x |\n| 2 | 2026-12-19 | **a2** (readers-bofm) | x |\n| 3 | 2026-12-19 | **m3** (atu-method) | x |\n"
+    sib = sibling_rulings(md)
+    assert sib == [("w1", "2026-12-17"), ("a2", "2026-12-19")], f"must-find w/a rows only, got {sib}"
+    assert sibling_problems(sib, {}, "2026-12-18") == (["a2"], ["w1"]), "must-find: new unrowed fails, old counts"
+    assert sibling_problems(sib, {"a2": {"status": "none"}}, "2026-12-18") == ([], ["w1"]), "must-not: a rowed new ruling"
 
 
 def load():
@@ -83,6 +103,14 @@ def check() -> list:
         out.append(("FAIL", "RULINGS WITH NO EXECUTION TRACKING: " + "; ".join(f"{k} {m}" for k, m in bad)))
     else:
         out.append(("ok", f"every ruling m{ex['from_id']}+ ({len(ids)}) has an execution row"))
+    if RULINGS_MD.exists():
+        sib = sibling_rulings(RULINGS_MD.read_text(encoding="utf-8"))
+        new, old = sibling_problems(sib, rows, SIBLING_FROM)
+        if new:
+            out.append(("FAIL", f"w-/a-rulings ruled since {SIBLING_FROM} with no execution row: {', '.join(new)}"))
+        if old:
+            out.append(("WARN", f"{len(old)} of {len(sib)} older w-/a-rulings have no execution row yet (backfill owed; "
+                                f"until then Rulings.md shows them 'untracked', never a keyword guess)"))
     return out
 
 
