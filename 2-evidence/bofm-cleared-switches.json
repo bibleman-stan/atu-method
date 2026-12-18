@@ -1581,7 +1581,11 @@
     "SEAM_W321": "IN-BATCH - a92 ruled yes by Stan 2026-12-15 (\"a92 - narrowed rule accepted (pass on)\", typed in the atu-method session); ships after a93 and a94 (classified 2026-12-15 sweep)"
   },
   "on_wiki_audit_pass": {
-    "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain."
+    "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
+    "w349_w350": [
+      "HOLD (atu-nlp-wiki 2026-12-18, its grounding audit): no new BoFM ship that touches Alma 47:2, Alma 7:16, or any 'whosoever ... the same' site until w349 (re-ruling w241) and w350 (re-ruling w329 (c2)) are ruled by Stan. Already-live lines stay as they are.",
+      "Then: the wiki's class corrections to w299, w327, w173 (1) and w171 (3), and the SEAM_W320 scope question (Quirk p.1125: only having/being -ing clauses are unambiguously supplementive right after a noun), go through atu-method's usual gate before any engine change."
+    ]
   },
   "defect_classes_closed": {
     "about": "Classes moved out of defect_classes_owed once their status records DONE / FIXED / CLOSED, so loop_health's count of open classes is true (self-audit 2026-12-04: four closed classes were still counted as open).",
