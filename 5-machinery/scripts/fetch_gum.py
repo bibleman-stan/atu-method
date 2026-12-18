@@ -10,8 +10,10 @@ possible Test E for w347). Notes: 2-evidence/external-gum.md.
 It lives beside the other vendored corpora, in ../biblical-corpora/gum, as a
 plain clone. It is never committed to a public repository: the texts carry
 mixed Creative Commons licenses, several non-commercial share-alike. Reddit
-documents (GUM_reddit_*) have underscores in place of their text; restoring
-them needs Reddit's API and is not done.
+documents (GUM_reddit_*) ship with underscores in place of their text. Stan accepted
+Reddit's non-commercial terms on 2026-12-18 and the text was restored in most layers by
+gum_restore_reddit.py, including rst/disrpt; dep/ and coref/ontogum/conllu stay blank
+(an upstream restore failure). The calibration below reads dep/, so it still holds.
 
 Usage:  py -3 -I 5-machinery/scripts/fetch_gum.py           # clone if missing, then verify
         py -3 -I 5-machinery/scripts/fetch_gum.py --verify  # verify only
