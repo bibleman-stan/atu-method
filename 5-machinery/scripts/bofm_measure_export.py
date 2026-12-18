@@ -18,6 +18,12 @@ Never delete an export with a plain recursive delete: use `remove`, which unlink
 """
 import argparse, hashlib, io, json, os, shutil, subprocess, sys, tarfile, tempfile
 from pathlib import Path
+import os
+
+# Git exports GIT_INDEX_FILE, GIT_DIR and the like to a hook's children, and they outrank "git -C": a calibration repo would then
+# write into the commit being made (CodAM, 2026-12-18). Every repo here is named explicitly, so drop them.
+for _k in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_PREFIX", "GIT_OBJECT_DIRECTORY", "GIT_COMMON_DIR", "GIT_ALTERNATE_OBJECT_DIRECTORIES"):
+    os.environ.pop(_k, None)
 
 DEFAULT_LINKS = [
     "data/parses/audit",                  # lever 2's candidate files

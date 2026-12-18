@@ -139,7 +139,9 @@ def id_findings(pending: str, log: str) -> list:
 
 
 def run(args, cwd=None, timeout=1800):
-    env = dict(os.environ, PYTHONIOENCODING="utf-8")
+    # a hook's GIT_INDEX_FILE and kin must not reach a checker that builds its own repo (CodAM, 2026-12-18)
+    env = {k: v for k, v in os.environ.items() if k not in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_PREFIX", "GIT_OBJECT_DIRECTORY")}
+    env["PYTHONIOENCODING"] = "utf-8"
     r = subprocess.run(args, cwd=cwd, capture_output=True, text=True, encoding="utf-8",
                        errors="replace", timeout=timeout, env=env)
     return r.returncode, (r.stdout or "") + (r.stderr or "")

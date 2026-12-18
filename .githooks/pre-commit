@@ -21,8 +21,12 @@ fi
 
 # 3. The workboard (wf-workboard): regenerated and staged when its builder exists.
 if [ -f 5-machinery/scripts/workboard.py ]; then
-  wb=$(py -3 -I 5-machinery/scripts/workboard.py < /dev/null 2>&1) && git add WORKBOARD.md || {
+  # The old board is set aside first, so a builder that succeeds without writing one cannot pass on it (CodAM, 2026-12-18).
+  old=$(mktemp) && { [ ! -f WORKBOARD.md ] || mv WORKBOARD.md "$old"; } || { echo "pre-commit: cannot set the old workboard aside"; exit 1; }
+  wb=$(py -3 -I 5-machinery/scripts/workboard.py < /dev/null 2>&1) && [ -s WORKBOARD.md ] && git add WORKBOARD.md || {
+    [ ! -s "$old" ] || mv "$old" WORKBOARD.md
     printf '%s\n' "$wb" | tail -15
     echo "pre-commit: the workboard step failed"; exit 1; }
+  rm -f "$old"
 fi
 exit 0

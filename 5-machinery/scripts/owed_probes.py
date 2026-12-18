@@ -30,6 +30,12 @@ import tokenize
 from collections import Counter
 from functools import lru_cache
 from pathlib import Path
+import os
+
+# Git exports GIT_INDEX_FILE, GIT_DIR and the like to a hook's children, and they outrank "git -C": a calibration repo would then
+# write into the commit being made (CodAM, 2026-12-18). Every repo here is named explicitly, so drop them.
+for _k in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_PREFIX", "GIT_OBJECT_DIRECTORY", "GIT_COMMON_DIR", "GIT_ALTERNATE_OBJECT_DIRECTORIES"):
+    os.environ.pop(_k, None)
 
 HUB = Path(__file__).resolve().parents[2]
 BOFM = HUB.parent / "readers-bofm"
@@ -138,21 +144,21 @@ def norm(s: str) -> list:
 
 
 def seam(vlines: list, a: str, b: str) -> str:
-    """'joined', 'broken' or '' (the words a then b are not in the verse)."""
+    """'joined', 'broken', 'ambiguous' (the words stand there more than once, laid out differently) or '' (not in the verse)."""
     a, b = " ".join(norm(a)), " ".join(norm(b))
-    m = re.search(rf"\b{re.escape(a)}( \| | ){re.escape(b)}\b", " | ".join(vlines))
-    return "" if not m else ("broken" if "|" in m.group(1) else "joined")
+    got = {"broken" if "|" in m else "joined" for m in re.findall(rf"\b{re.escape(a)}( \| | ){re.escape(b)}\b", " | ".join(vlines))}
+    return "ambiguous" if len(got) > 1 else next(iter(got), "")
 
 
 def edge_hit(sents: list, sp: dict) -> tuple:
-    """(token found, token with the wanted head / deprel / upos found). Rows: id, head, deprel, upos, lemma, form."""
-    seen = ok = False
+    """(tokens with that form, how many have the wanted head / deprel / upos). Rows: id, head, deprel, upos, lemma, form."""
+    seen = ok = 0
     for s in sents:
         forms = {t[0]: t[5].lower() for t in s}
         for t in s:
             if t[5].lower() == sp["form"].lower():
-                seen = True
-                ok |= (("head" not in sp or forms.get(t[1], "root") == sp["head"].lower()) and ("deprel" not in sp or t[2] == sp["deprel"])
+                seen += 1
+                ok += (("head" not in sp or forms.get(t[1], "root") == sp["head"].lower()) and ("deprel" not in sp or t[2] == sp["deprel"])
                        and ("upos" not in sp or t[3] == sp["upos"]))
     return seen, ok
 
@@ -192,6 +198,8 @@ def refuse(cid: str, spec: dict) -> str:
         return f"{cid}: unknown probe kind {spec.get('kind')!r}"
     if spec["kind"] == "none" and len(spec.get("reason", "")) < 20:
         return f"{cid}: 'none' needs a reason that says what closes the row"
+    if spec["kind"] == "all" and not spec.get("of") or spec["kind"] == "released" and not spec.get("verses"):
+        return f"{cid}: an empty '{spec['kind']}' would read as done"
     for r in refs(spec):
         m = re.fullmatch(r"([1-4]?[a-z-]+) (\d+):\d+", r)
         if not m:
@@ -221,6 +229,8 @@ def run(sp: dict) -> tuple:
         return not still, f"still held or pinned: {', '.join(still) or 'none'} (of {len(sp['verses'])})"
     if k in ("joined", "broken"):
         got = seam(lines().get(sp["verse"], []), sp["a"], sp["b"])
+        if got == "ambiguous":
+            return False, f"AMBIGUOUS: '{sp['a']} | {sp['b']}' stands more than once in {sp['verse']}, laid out differently"
         if not got:
             return gap(f"the words are not in v5-pregold {sp['verse']}")
         return got == k, f"{sp['verse']} '{sp['a']} | {sp['b']}' is {got}, wanted {k}"
@@ -238,6 +248,9 @@ def run(sp: dict) -> tuple:
         seen, ok = edge_hit(parse(book).get(cv, []), sp)
         if not seen:
             return gap(f"'{sp['form']}' is not in the parse of {sp['verse']}")
+        if 0 < ok < seen and not sp.get("not"):
+            return False, f"AMBIGUOUS: {ok} of {seen} tokens '{sp['form']}' in {sp['verse']} fit; the spec must say which"
+        ok = ok > 0
         want = " ".join(f"{x}={sp[x]}" for x in ("head", "deprel", "upos") if x in sp)
         neg = bool(sp.get("not"))
         return ok != neg, f"{sp['verse']} '{sp['form']}' {'has' if ok else 'lacks'} {want}{' (must lack it)' if neg else ''}"
@@ -246,6 +259,9 @@ def run(sp: dict) -> tuple:
         if len(books) != BOOKS:
             return gap(f"{len(books)} of {BOOKS} parse files")
         col = {"upos": 3, "lemma": 4}[sp["field"]]
+        empty = [f for f in books if not any(t for ss in parse(f.rsplit("/", 1)[1][:-5]).values() for s in ss for t in s)]
+        if empty:
+            return gap(f"{len(empty)} parse files hold no token")
         n = sum(1 for f in books for ss in parse(f.rsplit("/", 1)[1][:-5]).values() for s in ss for t in s if str(t[col]) == sp["value"])
         return n == 0, f"parse tokens with {sp['field']} {sp['value']}: {n}"
     if k == "code":
@@ -274,6 +290,14 @@ def run(sp: dict) -> tuple:
     raise AssertionError(k)
 
 
+def state(done: bool, evidence: str) -> str:
+    """One vocabulary for every kind (CodAM, 2026-12-18). Only 'satisfied' is done; the other four keep the row open, for different reasons."""
+    if done:
+        return "satisfied"
+    return ("manual" if evidence.startswith("no artifact probe") else "ambiguous" if "AMBIGUOUS" in evidence
+            else "incomplete" if "INPUT INCOMPLETE" in evidence or evidence.startswith("probe failed") else "unsatisfied")
+
+
 def load() -> dict:
     specs = {k: v for k, v in json.loads(SPECS.read_text(encoding="utf-8")).items() if k != "about"}
     bad = [w for w in (refuse(k, v) for k, v in specs.items()) if w]
@@ -284,9 +308,13 @@ def load() -> dict:
 def calibrate() -> None:
     v = ["now he went unto them", "and spake"]
     assert seam(v, "unto them", "and spake") == "broken" and seam(v, "he went", "unto them") == "joined" and seam(v, "he went", "and") == "", "seam"
+    assert seam(["go up", "and up and", "go up and"], "up", "and") == "ambiguous", "must-find: one phrase, laid out two ways"
+    assert refuse("ZZ", {"kind": "all", "of": []}) and refuse("ZZ", {"kind": "released", "verses": []}), "must refuse an empty spec"
+    assert [state(*x) for x in ((True, ""), (False, "x"), (False, "INPUT INCOMPLETE: x"), (False, "AMBIGUOUS: x"), (False, "no artifact probe: x"))] == [
+        "satisfied", "unsatisfied", "incomplete", "ambiguous", "manual"], "states"
     s = [[[1, 2, "nsubj", "PRON", "he", "He"], [2, 0, "root", "VERB", "go", "went"], [3, 2, "obl", "NOUN", "land", "land"]]]
-    assert edge_hit(s, {"form": "land", "head": "went", "deprel": "obl"}) == (True, True), "must-find edge"
-    assert edge_hit(s, {"form": "land", "head": "he"}) == (True, False) and edge_hit(s, {"form": "sea"}) == (False, False), "must-not edge"
+    assert edge_hit(s, {"form": "land", "head": "went", "deprel": "obl"}) == (1, 1), "must-find edge"
+    assert edge_hit(s, {"form": "land", "head": "he"}) == (1, 0) and edge_hit(s, {"form": "sea"}) == (0, 0), "must-not edge"
     src = '"""doc FOO"""\nx = 1  # FOO\ny = "BAR"\ndef f():\n    """FOO"""\n    return y\n'
     assert "FOO" not in code_only(src) and "BAR" in code_only(src) and re.search(r"x = 1", code_only(src)), f"code_only: {code_only(src)!r}"
     for line, want in (("own-line: alma 62:28  # x", "alma 62:28"), ("1nephi 18:4  # y", "1nephi 18:4"), ("words-of-mormon 1:3", "words-of-mormon 1:3")):

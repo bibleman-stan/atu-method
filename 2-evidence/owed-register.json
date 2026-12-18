@@ -11,7 +11,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 50:21, 3nephi 17:9 (of 3)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -26,7 +27,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: a question to settle, not a build: whether Stan's two gold lines opening with 'that:' overturn the frame-line practice; atu-method closes it when the wiki or Stan answers",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 14,
       "idle_days": 3
@@ -41,7 +43,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W88.*: none; still held or pinned: 2nephi 15:11, 3nephi 20:40 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 0
@@ -56,7 +59,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_PART_CONJ is not live",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -71,7 +75,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: 2nephi 10:2, helaman 8:24 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -86,7 +91,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: mosiah 25:21, helaman 13:23 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -101,7 +107,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 59:1 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -116,7 +123,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: mosiah 18:12, alma 32:1, 3nephi 26:15, 2nephi 12:3, mormon 8:31, jacob 6:5, ether 8:16, moroni 7:45 (of 8)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -131,7 +139,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W89.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -146,7 +155,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W88.*: none; SEAM_W87B is not live",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -161,7 +171,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W91.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -176,7 +187,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W90.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -191,7 +203,8 @@
       "probe": {
         "done": false,
         "evidence": "committed files matching ^5-machinery/scripts/w93_(review_)?lister\\.py$ in bofm: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -206,7 +219,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W292.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 2
@@ -221,7 +235,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: needs a calibrated detector over the whole correlative family; no candidate list exists, so nothing on disk can be counted yet. readers-bofm closes it with the sweep's before and after counts",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 14,
       "idle_days": 0
@@ -236,7 +251,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_SYLLABLE_BOUND is not live",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -251,7 +267,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: a standing program, not one deliverable; each of its classes has its own row. atu-method closes it when the class queue in measurement-lane.md is empty",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 14,
       "idle_days": 3
@@ -266,7 +283,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 57:6 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -281,7 +299,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: mosiah 7:10 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -296,7 +315,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: ether 8:8 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -311,7 +331,8 @@
       "probe": {
         "done": false,
         "evidence": "seam_sim.py code does not match /_FRAME_LEAD = \\([^)]*\"for\"/",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -326,7 +347,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: 2nephi 10:20, alma 31:28, alma 40:1 (of 3)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -341,7 +363,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 51:27, 3nephi 5:24 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -356,7 +379,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: 1nephi 13:34, mosiah 12:11, alma 2:23, alma 57:28, alma 50:39 (of 6); 2nephi 6:9 'they should scourge him | and crucify him' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 0
@@ -371,7 +395,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_FROM_OBJ is not live",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 14,
       "idle_days": 3
@@ -386,7 +411,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W114.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 13,
       "idle_days": 3
@@ -401,7 +427,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 37:45, 3nephi 13:25 (of 5)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 13,
       "idle_days": 3
@@ -416,7 +443,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_W130 is live; still held or pinned: alma 50:39, mosiah 18:28 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 16,
       "idle_days": 2
@@ -431,7 +459,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: its open items sit in frozen gold chapters, which a public register may not track verse by verse; readers-bofm reports the items closed and atu-method checks them privately",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 13,
       "idle_days": 3
@@ -446,7 +475,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W132.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 13,
       "idle_days": 3
@@ -461,7 +491,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_W108 is not live; SEAM_W108B is not live",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 13,
       "idle_days": 3
@@ -476,7 +507,8 @@
       "probe": {
         "done": false,
         "evidence": "ether 2:1 'Nimrod' lacks deprel=parataxis; ether 2:3 'deseret' lacks upos=PROPN",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 13,
       "idle_days": 3
@@ -491,7 +523,8 @@
       "probe": {
         "done": false,
         "evidence": "seam_sim.py code does not match /INPUT_GUARD = [^\\n]*(CORREL|COMP|FWD)/",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -506,7 +539,8 @@
       "probe": {
         "done": false,
         "evidence": "helaman 3:31 'land' has head=rejoicing deprel=nmod (must lack it); helaman 3:31 'land' has head=regions deprel=nmod (must lack it)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -521,7 +555,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_W143 is not live",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -536,7 +571,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_A34_TAG is not live",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -551,7 +587,8 @@
       "probe": {
         "done": false,
         "evidence": "committed files matching ^2-evidence/.*engine-bar-on-ruled-break.*\\.md$ in bofm: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -566,7 +603,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_W87B is not live",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -581,7 +619,8 @@
       "probe": {
         "done": false,
         "evidence": "parse tokens with lemma begg: 0; ether 14:21 'covered' has head=great (must lack it); alma 23:6 'say' has head=fall (must lack it); 2nephi 28:3 'churches' lacks deprel=dislocated; mosiah 18:10 'pour' has head=serve (must lack it)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 1
@@ -596,7 +635,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 46:21 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -611,7 +651,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: helaman 1:10, 3nephi 7:18, ether 14:27 (of 4)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -626,7 +667,8 @@
       "probe": {
         "done": false,
         "evidence": "2nephi 12:5 'come ye | and let us walk' is joined, wanted broken",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 0
@@ -641,7 +683,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: jacob 4:5 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -656,7 +699,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 36:26 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -671,7 +715,8 @@
       "probe": {
         "done": false,
         "evidence": "verses held or pinned anywhere: 2187 (target 0)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -686,7 +731,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: moroni 8:22 (of 3)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -701,7 +747,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 49:20 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -716,7 +763,8 @@
       "probe": {
         "done": false,
         "evidence": "alma 36:22 'our father Lehi saw | God sitting' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -731,7 +779,8 @@
       "probe": {
         "done": false,
         "evidence": "mormon 5:10 'that realize | and know' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -746,7 +795,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: helaman 14:15 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -761,7 +811,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 40:3 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -776,7 +827,8 @@
       "probe": {
         "done": false,
         "evidence": "moroni 7:37 'children' has deprel=parataxis (must lack it)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -791,7 +843,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W182.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -806,7 +859,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: parked 2026-12-06: the re-cut reached nothing on the live parse. It reopens when a lever 2 record gives Mosiah 18:10 a coordinate that-stack, and readers-bofm then re-cuts it",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 12,
       "idle_days": 3
@@ -821,7 +875,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 14:27, alma 32:13, alma 37:43, alma 22:6, 2nephi 31:20 (of 5)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 13,
       "idle_days": 3
@@ -836,7 +891,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: 1nephi 13:37 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 13,
       "idle_days": 3
@@ -851,7 +907,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: 1nephi 17:41, 2nephi 26:30, 3nephi 15:2, 3nephi 18:5, 3nephi 18:39, alma 57:24, ether 3:22 (of 7)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -866,7 +923,8 @@
       "probe": {
         "done": false,
         "evidence": "seam_sim.py code does not match /W121_SAYING = [^\\n]*\"(show|teach|exhort)\"/",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -881,7 +939,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W182.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -896,7 +955,8 @@
       "probe": {
         "done": false,
         "evidence": "mosiah 12:16 'do with him | as seemeth' is broken, wanted joined; helaman 9:37 'went and did | even according as' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -911,7 +971,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: 3nephi 5:5, alma 41:11, alma 46:18, jacob 3:13 (of 6)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 12,
       "idle_days": 3
@@ -926,7 +987,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_SA_FAR_EDGE.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 11,
       "idle_days": 3
@@ -941,7 +1003,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: 1nephi 12:19 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 11,
       "idle_days": 3
@@ -956,7 +1019,8 @@
       "probe": {
         "done": false,
         "evidence": "3nephi 28:18 'unto all the people | uniting as many' is broken, wanted broken; still held or pinned: 3nephi 28:18 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 11,
       "idle_days": 3
@@ -971,7 +1035,8 @@
       "probe": {
         "done": false,
         "evidence": "1nephi 21:9 'Go' lacks head=say; 1nephi 21:9 'Show' lacks head=say",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 11,
       "idle_days": 3
@@ -986,7 +1051,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 49:1, ether 2:8 (of 4)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 11,
       "idle_days": 3
@@ -1001,7 +1067,8 @@
       "probe": {
         "done": false,
         "evidence": "mormon 3:16 'which I saw | and heard' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 9,
       "idle_days": 3
@@ -1016,7 +1083,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: 3nephi 9:15 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 8,
       "idle_days": 3
@@ -1031,7 +1099,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W226.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 3,
       "idle_days": 3
@@ -1046,7 +1115,8 @@
       "probe": {
         "done": false,
         "evidence": "publish_edition.py code matches /SEAM_W225_ADVERBIAL/ (must not)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1061,7 +1131,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: the defect is a seam's type inside the engine, not a line or a stored value; readers-bofm closes it with a probe run showing no verb-object seam typed S-a",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 8,
       "idle_days": 3
@@ -1076,7 +1147,8 @@
       "probe": {
         "done": false,
         "evidence": "parse tokens with upos PUNCT: 34975",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 8,
       "idle_days": 3
@@ -1091,7 +1163,8 @@
       "probe": {
         "done": false,
         "evidence": "committed files matching ^data/tf/.*witness in bofm: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 8,
       "idle_days": 3
@@ -1106,7 +1179,8 @@
       "probe": {
         "done": false,
         "evidence": "parse_words_check.py is not committed in readers-bofm",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 8,
       "idle_days": 3
@@ -1121,7 +1195,8 @@
       "probe": {
         "done": false,
         "evidence": "audit_guard_check.py is not run by the publisher with its failure stopping the build",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 8,
       "idle_days": 0
@@ -1136,7 +1211,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: needs a UD validator run and the sweep's own build-gate checks, not a file; readers-bofm closes it with the re-count in the correction ledger",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 8,
       "idle_days": 3
@@ -1151,7 +1227,8 @@
       "probe": {
         "done": false,
         "evidence": "committed files matching ^2-evidence/.*verse-end.*\\.md$ in bofm: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 8,
       "idle_days": 3
@@ -1166,7 +1243,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_W256 is not live",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 8,
       "idle_days": 3
@@ -1181,7 +1259,8 @@
       "probe": {
         "done": false,
         "evidence": "lda-wave3 verses whose corrections are in today's parse: 3 of 24",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 13,
       "idle_days": 3
@@ -1196,7 +1275,8 @@
       "probe": {
         "done": false,
         "evidence": "verses held or pinned anywhere: 2187 (target 0)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 8,
       "idle_days": 3
@@ -1211,7 +1291,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: helaman 9:21, mosiah 18:30 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 7,
       "idle_days": 3
@@ -1226,7 +1307,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 1:1, alma 51:1, alma 57:28, alma 59:1, mosiah 25:17 (of 5)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 7,
       "idle_days": 3
@@ -1241,7 +1323,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W110.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 7,
       "idle_days": 3
@@ -1256,7 +1339,8 @@
       "probe": {
         "done": false,
         "evidence": "seam_probe.py code matches /SA_NEAR_EDGE_FLOOR =/ (must not)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 7,
       "idle_days": 3
@@ -1271,7 +1355,8 @@
       "probe": {
         "done": false,
         "evidence": "2nephi 9:44 'judged of their works | that the God of Israel' is joined, wanted joined; still held or pinned: 2nephi 9:44 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 7,
       "idle_days": 3
@@ -1286,7 +1371,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 62:28 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1301,7 +1387,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 62:28 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1316,7 +1403,8 @@
       "probe": {
         "done": false,
         "evidence": "verses still breaking before 'lest' in v5-published: 1_nephi 18:10, 1_nephi 20:5, alma 36:11, alma 50:28, helaman 4:20",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 0
@@ -1331,7 +1419,8 @@
       "probe": {
         "done": false,
         "evidence": "seam_sim.py code matches /seam_why \\( bk_ , cv_ , \"\" , at_ \\) \\n\\s*except ValueError : \\n\\s*continue/ (must not)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1346,7 +1435,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 17:16, 1nephi 20:7 (of 3)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1361,7 +1451,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 10:22, ether 2:8 (of 3)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1376,7 +1467,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_W57D is not live",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1391,7 +1483,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: an adjudication of one token (2 Ne 24:28 'that'), whose stored value is right or wrong only by that verdict; readers-bofm closes it with the verdict in the correction ledger",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1406,7 +1499,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: mormon 2:21 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1421,7 +1515,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: jacob 2:9, ether 15:33 (of 3)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1436,7 +1531,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 50:39, 1nephi 22:17 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1451,7 +1547,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_(W265|W218_SERIES).*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 1
@@ -1466,7 +1563,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: 1nephi 18:6 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1481,7 +1579,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: latent: only a later parse that labels these clauses advcl reaches it, so nothing is owed today; atu-method reopens or closes it at the next parse change",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1496,7 +1595,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: latent by design: the flag moves no verse and waits for one that needs it; atu-method closes it if the 1830 re-parse also moves none",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1511,7 +1611,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: the verse is in a frozen gold chapter, which a public register may not track; it closes with OUTER_OPEN_FRAME_THAT_TOP",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 6,
       "idle_days": 3
@@ -1526,7 +1627,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 7:16 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 4,
       "idle_days": 3
@@ -1541,7 +1643,8 @@
       "probe": {
         "done": false,
         "evidence": "committed files matching ^5-machinery/scripts/frozen_calibration_scan\\.py$ in bofm: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 0
@@ -1556,7 +1659,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_HE_WHO.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1571,7 +1675,8 @@
       "probe": {
         "done": false,
         "evidence": "seam_sim.py code does not match /M107_BANDS = (?![^\\n]*if False)[^\\n]*\"silent\"/",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1586,7 +1691,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_FRAGMENT.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1601,7 +1707,8 @@
       "probe": {
         "done": false,
         "evidence": "w346 is not ruled yet; committed files matching ^2-evidence/align-1830/.*carry.* in hub: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1616,7 +1723,8 @@
       "probe": {
         "done": false,
         "evidence": "w348 is not ruled yet; still held or pinned: 1nephi 15:3, alma 9:22, mormon 6:11, mosiah 9:3, mosiah 21:26 (of 9)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1631,7 +1739,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_OUTER_RULED_(LIST|REL|SAY).*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1646,7 +1755,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_NOUN_APPOS_DOUBT_JOIN is live; still held or pinned: mosiah 8:18 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 1
@@ -1661,7 +1771,8 @@
       "probe": {
         "done": false,
         "evidence": "bofm_generate.py code matches /_split_at_stack_leaders/ (must not)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1676,7 +1787,8 @@
       "probe": {
         "done": false,
         "evidence": "SEAM_W130_LOOKAHEAD is live; still held or pinned: none (of 1); mosiah 18:13 'the Almighty God | as a testimony' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1691,7 +1803,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 11:1 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1706,7 +1819,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W306.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1721,7 +1835,8 @@
       "probe": {
         "done": false,
         "evidence": "moroni 2:2 'lay your hands | ye shall give' is broken, wanted joined; alma 56:43 'by Antipus | we knew not' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 0
@@ -1736,7 +1851,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: mosiah 18:9 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 2
@@ -1751,7 +1867,8 @@
       "probe": {
         "done": false,
         "evidence": "mosiah 18:13 'said these words | the Spirit of the Lord' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 2,
       "idle_days": 1
@@ -1766,7 +1883,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_(PURPOSE_R5|R5_WEIGHT).*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1781,7 +1899,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 32:41 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1796,7 +1915,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 29:10, alma 55:15, alma 14:8, 2nephi 17:16 (of 6)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1811,7 +1931,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_PAIR_PREDICATE.*|PAIR_PRED.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1826,7 +1947,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_REL_PAIR.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1841,7 +1963,8 @@
       "probe": {
         "done": false,
         "evidence": "ud_validate_helper.py code does not match /CLI \\. (exists|is_file) \\(/",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1856,7 +1979,8 @@
       "probe": {
         "done": false,
         "evidence": "publish_edition.py code does not match /expect_v5/",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1871,7 +1995,8 @@
       "probe": {
         "done": false,
         "evidence": "2nephi 33:13 'my beloved brethren | all those who' is broken, wanted broken; still held or pinned: 2nephi 33:13 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1886,7 +2011,8 @@
       "probe": {
         "done": false,
         "evidence": "alma 8:29 'Repent ye | for thus saith' is joined, wanted joined; ether 4:10 'do not speak | judge ye' is joined, wanted joined; still held or pinned: ether 4:10 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1901,7 +2027,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: ether 13:5 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1916,7 +2043,8 @@
       "probe": {
         "done": false,
         "evidence": "1nephi 17:20 'they had died | before they came' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1931,7 +2059,8 @@
       "probe": {
         "done": false,
         "evidence": "seam_sim.py code matches /_FRAME_LEAD =/ (must not)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1946,7 +2075,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_(READER|A70)_VERDICT.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 1
@@ -1961,7 +2091,8 @@
       "probe": {
         "done": false,
         "evidence": "verses held or pinned anywhere: 2187 (target 0); alma 56:44 'what say ye | my sons' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 1,
       "idle_days": 0
@@ -1976,7 +2107,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: alma 9:25, helaman 12:22 (of 2)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -1991,7 +2123,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: a possible identity clash inside one run, never observed; readers-bofm closes it with the planted id-reuse test its fix must ship with",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2006,7 +2139,8 @@
       "probe": {
         "done": false,
         "evidence": "still held or pinned: 3nephi 3:25 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2021,7 +2155,8 @@
       "probe": {
         "done": false,
         "evidence": "relative 'that' as PRON obl on time/place/reason/manner nouns in v0-cache-conllu: 38",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2036,7 +2171,8 @@
       "probe": {
         "done": false,
         "evidence": "committed files matching ^5-machinery/(scripts|parse)/.*acl_(clause_)?mislabel.*\\.py$ in bofm: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2051,7 +2187,8 @@
       "probe": {
         "done": false,
         "evidence": "mosiah 27:11 'he descended | as it were' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2066,7 +2203,8 @@
       "probe": {
         "done": false,
         "evidence": "seam_sim.py code matches /_W171_GOAL = \\{[^}]*\"(before|upon)\"/ (must not)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2081,7 +2219,8 @@
       "probe": {
         "done": false,
         "evidence": "committed files matching ^5-machinery/scripts/retest_guard\\.py$ in hub: none; 'retest_guard' found in 0 committed files under .githooks/pre-commit",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2096,7 +2235,8 @@
       "probe": {
         "done": false,
         "evidence": "1830 differences read against the page images: 0 of 1111; committed files matching ^data/text-files/v0-[^/]*1830[^/]*/ in bofm: none; w346 is not ruled yet",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 7,
       "idle_days": 0
@@ -2111,7 +2251,8 @@
       "probe": {
         "done": false,
         "evidence": "committed files matching ^5-machinery/scripts/w83_.*\\.py$ in hub: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2126,7 +2267,8 @@
       "probe": {
         "done": false,
         "evidence": "ether 12:3 'from the morning | even until' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2141,7 +2283,8 @@
       "probe": {
         "done": false,
         "evidence": "committed files matching ^2-evidence/join-default.*\\.(md|tsv|json)$ in hub: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2156,7 +2299,8 @@
       "probe": {
         "done": false,
         "evidence": "'meant to represent a single thought unit' found in 0 committed files under *.html",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2171,7 +2315,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: parked 2026-12-18 until Stan rules w220 (the required-phrase tag); the wiki reports the ruling and readers-bofm then builds it",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2186,7 +2331,8 @@
       "probe": {
         "done": false,
         "evidence": "'data-orig=\"saith\"' found in 0 committed files under books",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2201,7 +2347,8 @@
       "probe": {
         "done": false,
         "evidence": "3nephi 12:2 'ye have seen me | and that ye know' is joined, wanted broken",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2216,7 +2363,8 @@
       "probe": {
         "done": false,
         "evidence": "live switches matching SEAM_W292.*: none",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2231,7 +2379,8 @@
       "probe": {
         "done": false,
         "evidence": "alma 15:18 'having seen all these things | therefore he took' is joined, wanted broken; still held or pinned: alma 19:14 (of 1)",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2246,7 +2395,8 @@
       "probe": {
         "done": false,
         "evidence": "alma 13:13 'meet for repentance | that ye may also' is broken, wanted joined",
-        "by_hand": false
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0
@@ -2261,7 +2411,8 @@
       "probe": {
         "done": false,
         "evidence": "no artifact probe: needs each must-hold's ground read, not a file check; readers-bofm closes it with the list of must-holds and the ground given to each",
-        "by_hand": true
+        "by_hand": true,
+        "state": "manual"
       },
       "age_days": 0,
       "idle_days": 0

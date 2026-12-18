@@ -21,6 +21,12 @@ import re
 import subprocess
 import tempfile
 from pathlib import Path
+import os
+
+# Git exports GIT_INDEX_FILE, GIT_DIR and the like to a hook's children, and they outrank "git -C": a calibration repo would then
+# write into the commit being made (CodAM, 2026-12-18). Every repo here is named explicitly, so drop them.
+for _k in ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_PREFIX", "GIT_OBJECT_DIRECTORY", "GIT_COMMON_DIR", "GIT_ALTERNATE_OBJECT_DIRECTORIES"):
+    os.environ.pop(_k, None)
 
 HUB = Path(__file__).resolve().parents[2]
 BOFM = HUB.parent / "readers-bofm"
@@ -131,8 +137,8 @@ def _runs_check(source: str, script: str) -> bool:
         for i, st in enumerate(body):
             if isinstance(st, ast.Assign) and isinstance(st.value, ast.Call) and len(st.targets) == 1 and isinstance(st.targets[0], ast.Name):
                 f, name = st.value.func, st.targets[0].id
-                if isinstance(f, ast.Attribute) and f.attr == "run" and any(
-                        isinstance(c, ast.Constant) and isinstance(c.value, str) and c.value.endswith(script) for c in ast.walk(st.value)):
+                if isinstance(f, ast.Attribute) and f.attr == "run" and isinstance(f.value, ast.Name) and f.value.id == "subprocess" and any(
+                        isinstance(c, ast.Constant) and isinstance(c.value, str) and re.split(r"[/\\]", c.value)[-1] == script for c in ast.walk(st.value)):
                     for nx in body[i + 1:]:
                         if isinstance(nx, ast.If) and failed(nx.test, name) and stops(nx.body):
                             return True
@@ -279,6 +285,7 @@ def calibrate(tmp: Path) -> None:
                      ("the wrong polarity", run + "if not r.returncode:\n    sys.exit('no')\n"), ("the == 0 polarity", run + "if r.returncode == 0:\n    sys.exit('no')\n"),
                      ("a result overwritten before the check", run + "r = subprocess.run(['other'])\n" + stop),
                      ("a check in another function", "def f():\n    " + run + "def g():\n    " + stop.replace("\n    ", "\n        ")),
+                     ("another object's run", (run + stop).replace("subprocess.run", "runner.run")), ("a script whose name only ends the same", (run + stop).replace("x/zz", "x/not_zz")),
                      ("a clean exit", run + "if r.returncode != 0:\n    sys.exit(0)\n"), ("dead code", "if False:\n" + "".join("    " + l + "\n" for l in (run + stop).splitlines()))):
         assert not _runs_check(src, "zz_check.py"), f"must-not: {why}"
     sv = [{"ref": f"zz 1:{i}", "edit_groups": [{"edits": [{"sent_id": f"zz_1_{i}_s0", "token": 1, "column": "HEAD", "new": "5"}]}]} for i in (1, 2)]
@@ -299,6 +306,7 @@ def probe_specs() -> dict:
 
 def build(today: str) -> list:
     specs, by_hand = probe_specs()
+    import owed_probes   # probe_specs put this folder on the path
     probes = {**specs, **PROBES}
     owed = json.loads(LEDGER.read_text(encoding="utf-8"))["defect_classes_owed"]["classes"]
     rows = []
@@ -318,7 +326,7 @@ def build(today: str) -> list:
                 done, ev = probes[cid]()
             except Exception as ex:   # a probe that cannot run says so
                 done, ev = False, f"probe failed: {ex.__class__.__name__}: {ex}"
-            row["probe"] = {"done": done, "evidence": ev, "by_hand": cid in by_hand}
+            row["probe"] = {"done": done, "evidence": ev, "by_hand": cid in by_hand, "state": owed_probes.state(done, ev)}
         else:
             row["no_spec"] = True
         def days(d):
