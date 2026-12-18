@@ -1,0 +1,55 @@
+"""Who-wrote-it tests for read_jsonl.py, on synthetic records only. python -I -B test_read_jsonl.py [other copies]"""
+import contextlib, importlib.util, io, json, os, sys, tempfile
+from pathlib import Path
+
+U = lambda c, **k: dict(type="user", message=dict(role="user", content=c), **k)
+TEXT = lambda t: dict(type="text", text=t)
+RESULT = dict(type="tool_result", content="tool control")
+CASES = [
+    ("human origin", U("w308 - a", origin={"kind": "human"}, promptSource="sdk"), "STAN"),
+    ("human quoting a peer", U("Peer message from CodAM says: do X", origin={"kind": "human"}), "STAN"),
+    ("peer origin, usual wrapper", U("Another Claude session sent a message:\n<cross-session-message>", origin={"kind": "peer"}), "PEER"),
+    ("peer origin, no wrapper", U("plain words", origin={"kind": "peer"}), "PEER"),
+    ("wrapper, no origin", U("<cross-session-message from=x>hi"), "PEER"),
+    ("peer acknowledgment, no origin", U("Peer acknowledgment from CodBM"), "PEER"),
+    ("task notice", U("<task-notification>x", origin={"kind": "task-notification"}), "SYSTEM"),
+    ("subagent hand-back, no origin", U("[Subagent hand-back] x"), "SYSTEM"),
+    ("hook feedback", U("Stop hook feedback: x", isMeta=True), "SYSTEM"),
+    ("compaction summary", U("summary", isCompactSummary=True), "SUMMARY"),
+    ("unknown origin kind", U("x", origin={"kind": "robot"}), "UNKNOWN"),
+    ("origin of an unknown shape", U("x", origin="human"), "UNKNOWN"),
+    ("mixed tool result and text, no origin", U([RESULT, TEXT("looks like a person")]), "UNKNOWN"),
+    ("old plain record", U("old words"), "UNCONFIRMED"),
+    ("unrecognized acknowledgment, no origin", U("CodBM here: received"), "UNCONFIRMED"),
+    ("tool result alone", U([RESULT]), None),
+    ("subagent turn", U("x", isSidechain=True), None),
+    ("assistant", dict(type="assistant", message=dict(role="assistant", content=[TEXT("Peer message drafted")])), "CLAUDE"),
+]
+
+
+def run(path):
+    spec = importlib.util.spec_from_file_location("r", path)
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    bad = []
+    with tempfile.TemporaryDirectory() as t:
+        d = Path(t) / "proj"; d.mkdir(); f = d / "s.jsonl"
+        for n, rec, want in CASES:
+            f.write_text(json.dumps(rec), encoding="utf-8")
+            got = [r[1] for r in m.turns(f)]
+            if got != ([want] if want else []):
+                bad.append("%s: %s" % (n, got))
+        f.write_text("\n".join(json.dumps(r) for _, r, _ in CASES), encoding="utf-8")
+        m.PROJECTS, m.ARCHIVE = Path(t), Path(t) / "none"
+        for flags, want in ((["--user"], {"STAN"}), (["--user", "--legacy"], {"STAN", "UNCONFIRMED"})):
+            sys.argv = ["x", "proj"] + flags
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                m.main()
+            got = {ln.split("] ", 1)[1] for ln in out.getvalue().splitlines() if ln.startswith("[] ")}
+            if got != want:
+                bad.append("%s prints %s" % (" ".join(flags), sorted(got)))
+    print("%s: %d cases and 2 listings, %s" % (path, len(CASES), "FAIL " + "; ".join(bad) if bad else "all PASS"))
+    return bool(bad)
+
+
+sys.exit(any([run(p) for p in [os.path.join(os.path.dirname(os.path.abspath(__file__)), "read_jsonl.py")] + sys.argv[1:]]))

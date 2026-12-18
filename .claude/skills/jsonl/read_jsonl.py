@@ -75,28 +75,30 @@ def opener(p: Path):
 
 
 # Who wrote a user-role record. Claude Code stores peer messages, task notices and hook text under role "user" too, so
-# the role alone never means Stan (CodAM's audit, 2026-12-18). origin.kind decides; older records without it fall back
-# on the text; anything else is UNKNOWN, which never counts as Stan's word.
-_PEER = re.compile(r"\s*(Another Claude session sent|<cross-session-message|<agent-message|Peer (message|report|request|relay|reply|context)\b|\[Cross-session)", re.I)
+# the role alone never means Stan (CodAM's audit and retest, 2026-12-18). The recorded origin decides, so a message of
+# Stan's that quotes a peer stays Stan's. Without an origin the text can show a record is NOT Stan's, never that it is:
+# a plain old record is UNCONFIRMED, and one mixed with tool results is UNKNOWN. Tests: test_read_jsonl.py.
+_PEER = re.compile(r"\s*(Another Claude session sent|<cross-session-message|<agent-message|Peer (message|report|request|relay|reply|context|acknowledg\w*)\b|\[Cross-session)", re.I)
 _SYSTEM = re.compile(r"\s*(<task-notification|\[SYSTEM NOTIFICATION|\[Subagent hand-back|Stop hook feedback|<local-command|<command-name|\[Request interrupted|\[Image: source|Caveat: The messages below)", re.I)
 
 
 def speaker(o: dict, text: str) -> str:
-    if (o.get("message") or {}).get("role") == "assistant":
+    m = o.get("message") or {}
+    if m.get("role") == "assistant" or o.get("type") == "assistant":
         return "CLAUDE"
     if o.get("isCompactSummary"):
         return "SUMMARY"
+    origin = o.get("origin")
+    if origin:
+        kind = origin.get("kind") if isinstance(origin, dict) else None
+        return {"human": "STAN", "peer": "PEER", "task-notification": "SYSTEM"}.get(kind, "UNKNOWN")
     if _PEER.match(text):
         return "PEER"
-    if _SYSTEM.match(text):
+    if _SYSTEM.match(text) or o.get("isMeta"):
         return "SYSTEM"
-    origin = o.get("origin")
-    kind = origin.get("kind") if isinstance(origin, dict) else None
-    if kind:
-        return {"human": "STAN", "peer": "PEER", "task-notification": "SYSTEM"}.get(kind, "UNKNOWN")
-    if o.get("isMeta"):
-        return "SYSTEM"
-    return "UNKNOWN" if "promptSource" in o else "STAN?"
+    c = m.get("content")
+    mixed = isinstance(c, list) and any(isinstance(b, dict) and b.get("type") == "tool_result" for b in c)
+    return "UNKNOWN" if mixed or "promptSource" in o else "UNCONFIRMED"
 
 
 def turns(path: Path) -> list:
@@ -148,7 +150,8 @@ def main() -> int:
     ap.add_argument("--session")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--grep")
-    ap.add_argument("--user", action="store_true", help="Stan's own turns only (STAN, or STAN? on old records with no origin)")
+    ap.add_argument("--user", action="store_true", help="only turns recorded as typed by Stan")
+    ap.add_argument("--legacy", action="store_true", help="with --user: add UNCONFIRMED turns (old records with no origin; never Stan's word by themselves)")
     ap.add_argument("--max-chars", type=int, default=3000)
     args = ap.parse_args()
 
@@ -175,7 +178,7 @@ def main() -> int:
 
     rows = turns(path)
     if args.user:
-        rows = [r for r in rows if r[1] in ("STAN", "STAN?")]
+        rows = [r for r in rows if r[1] == "STAN" or (args.legacy and r[1] == "UNCONFIRMED")]
     if args.grep:
         rx = re.compile(args.grep, re.I)
         rows = [r for r in rows if rx.search(r[2])]
