@@ -1659,7 +1659,10 @@
         "verses": "Sampled errors: relatives opened by whereby / whereof / as filed as acl (should be acl:relcl); until-clauses and 'diligent in keeping' (advcl); an extraposed infinitive subject (csubj); 'blessed is he' (parataxis); a saying-clause on the wrong noun",
         "reach_verses": 130,
         "status": "Owed (lever 2). Estimate: about 13.6% of the 970 acl tokens, so about 130 (95% range about 70-240); verses may hold several, so the count is tokens as an upper bound. Route: a calibrated detector for the deterministic sub-shapes first (whereby / whereof / as relatives -> acl:relcl), then two line-blind readers for the rest, udtools gate, a dry run for the layout reach, lens on the movers.",
-        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "notes": [
+          "2026-12-18 participle-switch deprel check (readers-bofm reach report (4)): W320 reads advcl/acl (5 conj rows remain, none on a verb); W324 relatives only; PURPOSE_TO_* count every clausal label alike; SUBJ_TITLE selects no participle; FW_ACT_NAMED's name arm is advcl only, and would fire at 8 conj sites if they were advcl, all genuine coordinated predicates. No relabel owed from the participle question."
+        ]
       },
       "AS_IT_WERE_JOIN_NOT_LIVE": {
         "found": "2026-12-18 atu-nlp-wiki class re-audit (89932ff), checked by atu-method in v5-published",
@@ -1670,10 +1673,10 @@
       },
       "W171_STAND_IS_LOCATION": {
         "found": "2026-12-18 atu-nlp-wiki class re-audit (89932ff)",
-        "verses": "w171 (3)'s added verbs joined 4 verses; Mosiah 7:8 'and they stood before the king, and were permitted' (joined at 9 words) may rest on w171; about 15 stand + place + and V pairs by text scan; bow ... before (1 Ne 7:20, Mosiah 20:25) raises the same question",
-        "reach_verses": 4,
+        "verses": "Reach report (readers-bofm, read-only, 2026-12-18, private builds/reach-w171-acl-2026-12-18/): the '4 verses' was the 2026-12-12 pre-ship scan, not today's engine. Today w171_site refuses 2 Ne 26:5 and Alma 14:24 (test a) and 3 Ne 17:10 (test t); Alma 50:30 'fell upon her and beat' is the one live join, a goal (an attack), not a stand site. Of 26 added-verb sites (2 frozen, counted only), the only stand site on one line within 10 words is Alma 14:19 'stood before them, and said'; that line came with SEAM_DIRECT_SPEECH (40734e2), not w171. Mosiah 7:8 does not rest on w171 ('were' between 'and' and 'permitted'; unchanged since ed3bd5c). Mosiah 20:25 passes test (t) only because 'before them' counts as a goal, but at 22 words it is past the bound and split live.",
+        "reach_verses": 1,
         "owner": "readers-bofm (reach report: which of the 4 are stand sites; whether Mosiah 7:8 rests on w171; _W171_GOAL admits before/upon)",
-        "status": "Owed: reach first. Class correction: stand is a stance verb whose before / upon phrases are locations (Quirk pp.205, 1381; CGEL pp.258, 307), not goals. The verb list stands until Stan rules; the wiki opens an entry after the reach."
+        "status": "Owed: one simulation - does w171's weight contribute to Alma 14:19's join? If not, the class correction moves no published line, and the change is to _W171_GOAL (drop before/upon for stand, a location) with a reach of 0. The verb list stands until Stan rules; the wiki opens its entry on this reach."
       },
       "RETEST_GUARD_ON_COMMITS": {
         "found": "2026-12-18 atu-nlp-wiki (6d4be3c) after relaying a reach list that named two pending retest draws (Mosiah 4:18, Ether 1:4) as joined; atu-method's own commits today were checked clean by grep",
