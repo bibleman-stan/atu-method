@@ -270,3 +270,9 @@ Stan asked why a one-verse change took "80" minutes. An independent audit found 
 **The rule taken:** before ranking speed-ups, trace one real change end to end from its timestamps (flag, queue, each stage, live). Rank by minutes on that path, not by what makes the machine faster in general. A decided speed-up is not a delivered one: say which it is.
 
 **What caught it:** an audit agent briefed with paths and facts but not atu-method's conclusions (m214).
+
+### [2026-12-18] A rule decided in the morning, not applied by the afternoon
+
+m207 (1) made bundling the default at about 03:00. By afternoon atu-method had handed readers-bofm three jobs that each needed a full engine run (W300, w299, the frozen-calibration moves), each as its own item, without checking them against the rule. Stan had to ask whether to stop everything, and then why bundling hadn't been suggested. He had been clear; the failure was handling each item as it arrived instead of re-planning the queue.
+
+**The rule taken:** the check runs at the hand-off, not from memory. The bofm-measurement-lane skill's ship-order block now opens with step 0: before handing over any full-run item, list what else is queued and bundle the ones whose verses don't overlap.

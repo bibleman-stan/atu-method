@@ -26,6 +26,7 @@ Nothing is written to readers-bofm's repo except by readers-bofm (m51).
 ## Ship order (m207, 2026-12-18; contract `4-process/bofm-release-train.md` §1, §1a, §4)
 
 Check these before writing any gate's **Go:** line or any ship plan to readers-bofm:
+0. **Before handing readers-bofm ANY new item that needs a full engine run** (a switch, a parse batch, a calibration re-anchor), list everything else already queued for a full run and bundle the ones whose verses don't overlap into one publish. Say in the hand-off which bundle it joins. Don't queue it alone because it arrived alone (2026-12-18: W300, w299 and the frozen-calibration moves were queued as three separate publishes until Stan asked why).
 1. **Bundle what can be bundled.** Lensed items whose verse sets don't overlap go in one publish under an attribution gate: every mover belongs to exactly one list, each list lands at its lensed lines, an unexplained mover stops the bundle, and a failing part drops alone. A publish costs about 2 hours, so never queue lensed, non-overlapping ships one after another. A regeneration stays its own publish.
 2. **A parse change regenerates its inputs in the same ship** (regen_gate.py). Its regeneration movers must be the corrected verses. `cleared_vs_shipped.py` fails otherwise.
 3. **Fix before review.** Don't send a held verse the lens has rejected back to the lens until a switch for its class moves it.
