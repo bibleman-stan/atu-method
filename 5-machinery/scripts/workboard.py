@@ -55,9 +55,12 @@ def queue_lines(q: dict) -> list[str]:
              "Regenerating this board does not check whether jobs are still running. "
              "Verify the run log and outputs before restarting or handing off.", "",
              "| reported job | pid | started | eta |", "|---|---|---|---|"]
-    for r in q.get("running", []):
-        r = r if isinstance(r, dict) else {"what": str(r).replace("|", "/")}   # readers-bofm also writes a job as plain text
-        lines.append(f"| {r.get('what', '?')} | {r.get('pid') or '-'} | {r.get('started') or '-'} | {r.get('eta') or '-'} |")
+    cell = lambda x: " ".join(str(x or "-").replace("|", "/").split())
+    for r in q.get("running") or []:
+        r = r if isinstance(r, dict) else {"what": r}   # readers-bofm also writes a job as plain text
+        # a job that says it is planned or finished must not read as running: show every other field it carries
+        rest = "; ".join(f"{k}: {r[k]}" for k in r if k not in ("what", "pid", "started", "eta"))
+        lines.append(f"| {cell(r.get('what') or '?')}{' (' + cell(rest) + ')' if rest else ''} | {cell(r.get('pid'))} | {cell(r.get('started'))} | {cell(r.get('eta'))} |")
     if not q.get("running"):
         lines.append("| No jobs reported | - | - | - |")
     return lines
@@ -71,7 +74,9 @@ def calibrate() -> None:
     jobs = queue_lines({"updated": "T1", "running": [{"what": "trial", "pid": 123}]})
     assert "| trial | 123 | - | - |" in jobs and "T1" in jobs[2]
     assert "| scoring run | - | - | - |" in queue_lines({"running": ["scoring run"]}), "must-find a job written as plain text"
-    assert "No jobs reported" in queue_lines({})[-1]
+    assert "No jobs reported" in queue_lines({})[-1] and "No jobs reported" in queue_lines({"running": None})[-1]
+    odd = queue_lines({"running": [{"what": "a | b\n## Done", "status": "planned", "exit": 0}]})[-1]
+    assert odd.count("|") == 5 and "\n" not in odd and "status: planned" in odd and "exit: 0" in odd, f"must-find a job's own status, in one row: {odd!r}"
 
 
 def build(now: str) -> str:
