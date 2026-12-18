@@ -1739,3 +1739,23 @@ The first bundle under m207 (1). Built in readers-bofm's wt-bundle, off the live
 **Go:** the real publish. Its reach must be exactly the 86 release verses at their lensed lines, 3 Ne 12:40 unchanged, and the 14 FW verses at their lensed lines.
 
 **Live 2026-12-18:** inputs 024d7e9, publish 6581506, sw v578. atu-method checked every verse against the lensed lines on bomreader.com: the 14 FW verses, the 86 release verses, and 3 Ne 12:40 at its held lines. All 101 match. The validator baseline went from 813 to 814 (polysyndetic chain at 3 Ne 18:32, Alma 44:15 and Hel 7:21; rule_17 at Alma 44:15; all on lensed lines) and was re-set under a99 on atu-method's read.
+
+## 131. The m204 releases checked against earlier verdicts, 2026-12-18 (nothing published by this record)
+
+**Why:** the owed-register probes found 2 Ne 12:5 live with a join that sec. 15 had turned down. atu-nlp-wiki asked for the whole class.
+
+**Against this record (secs. 1-103), all 333 verses released in waves 1-4:** three are live at a layout an earlier gate turned down. All three go back to their earlier lines in the next bundle (readers-bofm has confirmed and queued them):
+- 2 Ne 12:5 (sec. 15): *come ye / and let us walk in the light of the Lord*.
+- 2 Ne 6:9 (sec. 56): *they should scourge him and crucify him, / according to the words of the angel*. The live cut goes against {FW-WT-SHAREDAUX}.
+- Alma 56:44 (sec. 45): one line. The live cut takes *my sons* off its clause ({FW-ADDRESS}).
+
+Read and not errors: Ether 3:14 (w177 (a), Stan, released the line the earlier gates had held); 2 Ne 20:14 and Mosiah 14:7 (within the 15 words of {FW-KEEP-JD}).
+
+**Against the m204 packets themselves:** 71 layouts that a lens rejected in one m204 pass are live, because a later pass cleared them (2 of them in frozen chapters). In one, both lenses had rejected. The later packets did not show the earlier verdicts.
+
+**The larger fault (atu-method's):** all 72 m204 packets, secs. 104 to 129, showed the edition's punctuation. {FW-PUNCT}'s reader clause (m95) says a verdict reached on punctuated text "stands only where a stripped rerun agrees", and sec. 60 had said packets would be stripped from then on. No stripped rerun was made, so the m204 releases (waves 1-4 and the 87 of sec. 129) rest on verdicts that do not yet stand.
+
+**What follows:**
+1. The 68 public conflicting layouts that have a different earlier layout are rerun blind on stripped text, by both lenses, with planted faults. The result decides them.
+2. Their rejection rate decides how the rest of the releases are rerun. Until then the lines stay as they are; nothing is pulled on suspicion.
+3. `lens_packet.py` builds packets on stripped text and refuses one that shows a mark. `gate_history.py` adds earlier verdicts to a packet and refuses one that leaves any out.

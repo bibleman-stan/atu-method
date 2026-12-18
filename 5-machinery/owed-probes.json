@@ -152,14 +152,25 @@
   ]
  },
  "FOLD_EXPOSED_ENGINE_MISREADS": {
-  "kind": "released",
-  "verses": [
-   "1nephi 13:34",
-   "mosiah 12:11",
-   "alma 2:23",
-   "alma 57:28",
-   "alma 50:39",
-   "2nephi 6:9"
+  "kind": "all",
+  "of": [
+   {
+    "kind": "released",
+    "verses": [
+     "1nephi 13:34",
+     "mosiah 12:11",
+     "alma 2:23",
+     "alma 57:28",
+     "alma 50:39",
+     "2nephi 6:9"
+    ]
+   },
+   {
+    "kind": "joined",
+    "verse": "2nephi 6:9",
+    "a": "they should scourge him",
+    "b": "and crucify him"
+   }
   ]
  },
  "FROM_COMPLEMENT_FORCE_UNGROUNDED": {
@@ -957,8 +968,19 @@
   "pattern": "SEAM_(READER|A70)_VERDICT.*"
  },
  "M204_RELEASE_LENS_REJECTS": {
-  "kind": "holds_max",
-  "n": 0
+  "kind": "all",
+  "of": [
+   {
+    "kind": "holds_max",
+    "n": 0
+   },
+   {
+    "kind": "joined",
+    "verse": "alma 56:44",
+    "a": "what say ye",
+    "b": "my sons"
+   }
+  ]
  },
  "FRAME_KIND_NOUN_CONTENT_FRONTED": {
   "kind": "released",

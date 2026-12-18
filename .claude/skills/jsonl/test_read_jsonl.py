@@ -4,6 +4,7 @@ from pathlib import Path
 
 U = lambda c, **k: dict(type="user", message=dict(role="user", content=c), **k)
 TEXT = lambda t: dict(type="text", text=t)
+Q = lambda c, **k: dict(type="attachment", attachment=dict(type="queued_command", prompt=c, **k))
 RESULT = dict(type="tool_result", content="tool control")
 CASES = [
     ("human origin", U("w308 - a", origin={"kind": "human"}, promptSource="sdk"), "STAN"),
@@ -21,6 +22,12 @@ CASES = [
     ("mixed tool result and text, no origin", U([RESULT, TEXT("looks like a person")]), "UNKNOWN"),
     ("old plain record", U("old words"), "UNCONFIRMED"),
     ("unrecognized acknowledgment, no origin", U("CodBM here: received"), "UNCONFIRMED"),
+    ("typed mid-turn", Q([TEXT("so the chafe thing is interesting")], commandMode="prompt", origin={"kind": "human"}), "STAN"),
+    ("typed mid-turn, plain string", Q("w348 - a", origin={"kind": "human"}), "STAN"),
+    ("peer mid-turn", Q("plain words", origin={"kind": "peer"}), "PEER"),
+    ("task notice mid-turn", Q("<task-notification>x", origin={"kind": "task-notification"}), "SYSTEM"),
+    ("mid-turn, no origin", Q("words"), "UNCONFIRMED"),
+    ("another attachment", dict(type="attachment", attachment=dict(type="file", prompt="x", origin={"kind": "human"})), None),
     ("tool result alone", U([RESULT]), None),
     ("subagent turn", U("x", isSidechain=True), None),
     ("assistant", dict(type="assistant", message=dict(role="assistant", content=[TEXT("Peer message drafted")])), "CLAUDE"),

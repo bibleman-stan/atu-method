@@ -492,7 +492,8 @@
         "notes": [
           "2026-12-05 more m107 must-finds from the post-fold gates (pair of verbs each carrying a complement, joined): 2 Ne 15:14, 2 Ne 28:22, Mosiah 19:6, Alma 33:10, Jacob 3:6 (CONJ_CLAUSE gate), Alma 58:15 (fold re-gate). Blocks shipping SEAM_CONJ_CLAUSE.",
           "2026-12-07 gates sec. 56: 2 Ne 6:9 must-find for (a) - with w190 on, the 35-syllable line 'and after he should manifest himself they should scourge him and crucify him, according to the words of the angel who spake it unto me.' is cut at 'scourge him / and crucify him' against FW-WT-SHAREDAUX; held at v5 until this lands.",
-          "2026-12-15 reconciliation: still-open. Every verse it names is still an edition-flag hold from the C2 + a61 fold. Receipt: readers-bofm 5-machinery/scripts/edition-flags.json (HEAD) holds 1nephi 13:34, mosiah 12:11 (m107), alma 2:23 (S-a), mosiah 6:3, alma 57:28 (w98 frame join), alma 50:39 (S-h) :: 'C2+a61 fold hold (atu-method two lenses 2026-12-04) ...' Remaining: Items (a)-(e), with these verses as must-finds; 2 Ne 6:9 for (a)."
+          "2026-12-15 reconciliation: still-open. Every verse it names is still an edition-flag hold from the C2 + a61 fold. Receipt: readers-bofm 5-machinery/scripts/edition-flags.json (HEAD) holds 1nephi 13:34, mosiah 12:11 (m107), alma 2:23 (S-a), mosiah 6:3, alma 57:28 (w98 frame join), alma 50:39 (S-h) :: 'C2+a61 fold hold (atu-method two lenses 2026-12-04) ...' Remaining: Items (a)-(e), with these verses as must-finds; 2 Ne 6:9 for (a).",
+          "2026-12-18 2 Ne 6:9 went live in m204 wave 1 cut at 'scourge him / and crucify him', the layout gates sec. 56 turned down. It goes back to the held lines in the next bundle (gates sec. 131); the shared-auxiliary pair weight still does not fire."
         ],
         "owner": "readers-bofm"
       },
@@ -1568,7 +1569,10 @@
         "found": "2026-12-17 the regeneration and m204 release lens pass (gates sec. 129): 316 of 406 movers rejected by one lens or both",
         "verses": "Rough groups, from keywords in the reviewers' cited rules; a verse can be in several groups, and 64 rejects matched none: shared-word or pair split (75), relative cut from its head or describing relative folded in (50), past the outer bound (49), frame joined past 15 words (48), series folded (44), to-purpose cut from its verb (36), short finite purpose split off (17), fronted phrase left alone (16), so…that correlative cut (15), auxiliary cut before an interposed piece, w294 (b) (13), 'saith the Lord' tag left alone (10), two independent clauses joined (9), two-word floor line (9), verbs cut from their required that-clause, w282 (7: 1 Ne 12:7, 1 Ne 14:27, 2 Ne 9:16, Alma 21:8, Alma 29:9, Alma 43:30), cut inside a noun phrase or name (4: 2 Ne 1:19, Alma 46:17, Hel 6:29, Hel 7:9). The per-group verse lists and verdict notes are in the private review folder.",
         "status": "Owed. These are what the engine does once a review hold is lifted. The holds stay, and none lifts until a switch for its class has been lensed on those verses. Several groups overlap classes already owed: CORRELATIVE_FAMILY_MISPARSE, OUTER_SPLIT_PURPOSE_INF, PURPOSE_R5_CUTOFF_NOT_WEIGHT, FRONTED_FRAME_JOIN_AT_15_NOT_TAKEN, FRONTED_OBJ_CUT_FROM_VERB, PAIR_JOIN_WHOLE_LINE_ONLY, FW_SHARED_WORD_NOT_IN_ENGINE, SA_NEAR_EDGE_FLOOR_PROXY. Next step: triage each group against those classes by reading the verdict notes, then route each to a switch or to an existing class. The groups are not rulings.",
-        "notes": "The grouping is a keyword match, calibrated on one must-find and one must-not. The counts are where to start looking, not the size of each class.",
+        "notes": [
+          "The grouping is a keyword match, calibrated on one must-find and one must-not. The counts are where to start looking, not the size of each class.",
+          "2026-12-18 Alma 56:44 went live in wave 1 as 'Therefore what say ye, / my sons, will ye go', which both lenses had turned down in gates sec. 45 ({FW-ADDRESS}). It goes back to one line in the next bundle (gates sec. 131)."
+        ],
         "reach_verses": 316,
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },

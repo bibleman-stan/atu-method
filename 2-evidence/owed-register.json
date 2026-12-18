@@ -350,16 +350,16 @@
       "id": "FOLD_EXPOSED_ENGINE_MISREADS",
       "owner": "readers-bofm",
       "filed": "2026-12-04",
-      "moved": "2026-12-15",
+      "moved": "2026-12-18",
       "parked": "",
       "reach_verses": null,
       "probe": {
         "done": false,
-        "evidence": "still held or pinned: 1nephi 13:34, mosiah 12:11, alma 2:23, alma 57:28, alma 50:39 (of 6)",
+        "evidence": "still held or pinned: 1nephi 13:34, mosiah 12:11, alma 2:23, alma 57:28, alma 50:39 (of 6); 2nephi 6:9 'they should scourge him | and crucify him' is broken, wanted joined",
         "by_hand": false
       },
       "age_days": 14,
-      "idle_days": 3
+      "idle_days": 0
     },
     {
       "id": "FROM_COMPLEMENT_FORCE_UNGROUNDED",
@@ -1955,16 +1955,16 @@
       "id": "M204_RELEASE_LENS_REJECTS",
       "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
       "filed": "2026-12-17",
-      "moved": "2026-12-17",
+      "moved": "2026-12-18",
       "parked": "",
       "reach_verses": 316,
       "probe": {
         "done": false,
-        "evidence": "verses held or pinned anywhere: 2187 (target 0)",
+        "evidence": "verses held or pinned anywhere: 2187 (target 0); alma 56:44 'what say ye | my sons' is broken, wanted joined",
         "by_hand": false
       },
       "age_days": 1,
-      "idle_days": 1
+      "idle_days": 0
     },
     {
       "id": "FRAME_KIND_NOUN_CONTENT_FRONTED",

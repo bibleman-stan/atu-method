@@ -2165,6 +2165,10 @@
     "w351": {
       "status": "done",
       "evidence": "atu-method 2-evidence/ud-tag-accuracy-2026-12-18.md {FW-SIZE-OUTER} keeps the came-to-pass convention and points at w351 with the GUM convention gap (d13a8b6); nothing moves."
+    },
+    "w353": {
+      "status": "owed",
+      "tracker": "atu-nlp-wiki admin/partner-trial.md item 1 (m214 cache repair: CodBM builds, ClAM accepts) and the trial review, ud_status wf-partner-review, due 2026-12-23; the gold and public-repo rules are in atu-method AGENTS.md (uncommitted 2026-12-18) and still missing from readers-bofm AGENTS.md (untracked)"
     }
   }
 }

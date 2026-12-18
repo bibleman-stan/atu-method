@@ -26,11 +26,18 @@ TOPIC = re.compile(r"UD/TF|lever-2|lever 2|\bC5\b|\bC6\b|\bC7\b", re.I)
 BYPASS = "<!-- udtf-ok:"
 TAIL = 6_000_000
 NOT_HUMAN = ("<cross-session", "<task-notification", "<system-reminder", "[SYSTEM", "<command-", "<local-command",
-             "<agent-message", "This session is being continued", "Caveat:")
+             "<agent-message", "Another Claude session sent", "[Request interrupted", "This session is being continued", "Caveat:")
+
+
+def queued(entry):
+    """A message typed while the session was working: an attachment with its own origin, not a user record (atu-nlp-wiki 4f877cc)."""
+    a = entry.get("attachment")
+    return a if entry.get("type") == "attachment" and isinstance(a, dict) and a.get("type") == "queued_command" else None
 
 
 def text_of(entry):
-    c = (entry.get("message") or {}).get("content")
+    q = queued(entry)
+    c = q.get("prompt") if q else (entry.get("message") or {}).get("content")
     if isinstance(c, str):
         return c
     if isinstance(c, list):
@@ -39,11 +46,18 @@ def text_of(entry):
 
 
 def is_human(entry):
+    q = queued(entry)
+    if q:
+        o = q.get("origin")
+        return isinstance(o, dict) and o.get("kind") == "human" and bool(text_of(entry).strip())
     if entry.get("type") != "user" or entry.get("isMeta") or entry.get("isCompactSummary"):
         return False
     c = (entry.get("message") or {}).get("content")
     if isinstance(c, list) and any(isinstance(b, dict) and b.get("type") == "tool_result" for b in c):
         return False
+    origin = entry.get("origin")     # the recorded sender outranks the wording: a peer's plain words are not Stan's, his quote of a peer is
+    if origin:
+        return isinstance(origin, dict) and origin.get("kind") == "human" and bool(text_of(entry).strip())
     t = text_of(entry).strip()
     return bool(t) and not t.startswith(NOT_HUMAN)
 
@@ -135,6 +149,17 @@ def selftest():
         ("must-not: bypass", verdict([_u("hi"), _a("ok <!-- udtf-ok: one-word ack -->")]) is None),
         ("must-not: no human turn (cross-session start only)",
          verdict([_u("<cross-session-message from=x>hello</cross-session-message>"), _a("ack")]) is None),
+        ("must-not: a peer's plain words, by recorded origin",
+         verdict([dict(_u("status please"), origin={"kind": "peer"}), _a("ack")]) is None),
+        ("must-find: Stan quoting a peer, by recorded origin",
+         verdict([dict(_u("<cross-session-message> what is this?"), origin={"kind": "human"}), _a("ack")]) is not None),
+        ("must-find: a message Stan types mid-turn starts the turn anew",
+         verdict([_u("hi"), _send("UD/TF?"), {"type": "attachment", "attachment": {"type": "queued_command", "prompt": "and this?",
+                  "origin": {"kind": "human"}}}, _a("UD/TF: x")]) is not None),
+        ("must-not: a peer's queued message does not",
+         verdict([_u("hi"), _send("UD/TF?"), {"type": "attachment", "attachment": {"type": "queued_command", "prompt": "peer words",
+                  "origin": {"kind": "peer"}}}, _a("UD/TF: x")]) is None),
+        ("must-not: an interruption notice", verdict([_u("[Request interrupted by user]"), _a("ack")]) is None),
         ("must-not: tool_result entries do not start a turn",
          verdict([_u("hi"), _send("UD/TF?"), {"type": "user", "message": {"content": [{"type": "tool_result"}]}},
                   _a("UD/TF: C5 running")]) is None),

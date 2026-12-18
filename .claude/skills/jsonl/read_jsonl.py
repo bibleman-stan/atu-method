@@ -77,12 +77,29 @@ def opener(p: Path):
 # Who wrote a user-role record. Claude Code stores peer messages, task notices and hook text under role "user" too, so
 # the role alone never means Stan (CodAM's audit and retest, 2026-12-18). The recorded origin decides, so a message of
 # Stan's that quotes a peer stays Stan's. Without an origin the text can show a record is NOT Stan's, never that it is:
-# a plain old record is UNCONFIRMED, and one mixed with tool results is UNKNOWN. Tests: test_read_jsonl.py.
+# a plain old record is UNCONFIRMED, and one mixed with tool results is UNKNOWN. A message typed while the session was
+# working is not a user record at all: it is an attachment, "queued_command", with its own origin. Tests: test_read_jsonl.py.
 _PEER = re.compile(r"\s*(Another Claude session sent|<cross-session-message|<agent-message|Peer (message|report|request|relay|reply|context|acknowledg\w*)\b|\[Cross-session)", re.I)
 _SYSTEM = re.compile(r"\s*(<task-notification|\[SYSTEM NOTIFICATION|\[Subagent hand-back|Stop hook feedback|<local-command|<command-name|\[Request interrupted|\[Image: source|Caveat: The messages below)", re.I)
 
 
+def queued(o: dict):
+    """the queued_command attachment, or None"""
+    a = o.get("attachment")
+    return a if o.get("type") == "attachment" and isinstance(a, dict) and a.get("type") == "queued_command" else None
+
+
+def text_of(o: dict) -> str:
+    """the words of a record: a message's text blocks, or a queued message's prompt"""
+    q = queued(o)
+    c = q.get("prompt") if q else (o.get("message") or {}).get("content")
+    if isinstance(c, list):
+        c = "\n".join(b.get("text", "") for b in c if isinstance(b, dict) and b.get("type") == "text")
+    return c.strip() if isinstance(c, str) else ""
+
+
 def speaker(o: dict, text: str) -> str:
+    o = queued(o) or o
     m = o.get("message") or {}
     if m.get("role") == "assistant" or o.get("type") == "assistant":
         return "CLAUDE"
@@ -102,37 +119,27 @@ def speaker(o: dict, text: str) -> str:
 
 
 def turns(path: Path) -> list:
-    """(timestamp, speaker, text) for real conversation turns only."""
+    """(timestamp, role, text) for real conversation turns only."""
     out = []
     with opener(path) as fh:
         for line in fh:
-            if '"message"' not in line:
+            if '"message"' not in line and '"queued_command"' not in line:
                 continue
             try:
                 o = json.loads(line)
             except ValueError:
                 continue
-            if o.get("isSidechain"):
+            if o.get("isSidechain"):          # subagent work, not the dialogue
                 continue
-            m = o.get("message") or {}
-            if m.get("role") not in ("user", "assistant"):
+            role = "user" if queued(o) else (o.get("message") or {}).get("role")
+            if role not in ("user", "assistant"):
                 continue
-            c = m.get("content")
-            if isinstance(c, str):
-                text = c
-            elif isinstance(c, list):
-                text = "\n".join(b.get("text", "") for b in c
-                                 if isinstance(b, dict)
-                                 and b.get("type") == "text")
-            else:
-                continue
-            text = text.strip()
-            if not text:
+            text = text_of(o)
+            if not text:                      # tool-only turn
                 continue
             if text.startswith("<") and "system-reminder" in text[:200]:
                 continue
-            out.append((o.get("timestamp", "")[:19].replace("T", " "),
-                        speaker(o, text), text))
+            out.append((o.get("timestamp", "")[:19].replace("T", " "), speaker(o, text), text))
     return out
 
 
