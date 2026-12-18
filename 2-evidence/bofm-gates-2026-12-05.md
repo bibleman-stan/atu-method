@@ -1696,3 +1696,22 @@ The switch implements FW-SHARED-WORD (w263) in the engine. Its guard reads the v
 **Outside this release:** the atomicity lens notes that 1 Ne 17:20 splits a *better … than* complement below the bound (*that they had died / before they came out of Jerusalem than to have suffered*), in both the old and released layouts. This release doesn't cause it. Ledger THAN_COMPLEMENT_CUT_BELOW_BOUND.
 
 **Go:** after the regeneration ships, rebased with the composition or reach-match check, reach exactly these 14.
+
+## 129. Regeneration of v4-assembled (LEVER2_INPUT_BREAKS_STALE) and the m204 release, lens on the dry runs, 2026-12-17
+
+The lens covered 406 movers in 12 packets: packet 0 holds the regeneration's 12 movers, packets 1-11 the review holds the release would lift. Each mover was read whole by both lenses, with a planted fault in every packet. Every planted fault was caught by its lens, and no verdict is missing.
+
+**Regeneration (packet 0), pass both (3):** 1 Ne 17:45, 3 Ne 19:29, Moroni 8:8. **Rejected (9), keep their committed lines:** Mosiah 24:23, Mosiah 27:22, Ether 13:12, Ether 15:10, Ether 15:19, Alma 1:33, Alma 46:28, 3 Ne 5:3, Alma 8:17. Alma 8:10 stays held (READER_VERDICT_NOT_READ_BY_ENGINE). 2 Ne 33:13 and Ether 4:10 move to the hold file the release never lifts.
+
+**Release (packets 1-11), pass both (87):** p1 Mosiah 9:2, 2 Ne 27:27, 2 Ne 18:4, 1 Ne 21:5. p2 Alma 20:18, Mosiah 14:2, Mosiah 28:6, Alma 30:41. p3 Alma 46:27, Hel 10:14, Hel 7:21, Hel 5:9, Alma 44:15, Alma 31:38, Alma 52:20, Alma 52:27, Alma 42:30. p4 3 Ne 1:19, Mormon 2:27, Hel 11:31, 3 Ne 18:12, Hel 14:10, Mormon 3:15, 3 Ne 18:32, Hel 15:17, 3 Ne 27:32, 3 Ne 27:33, Mormon 4:11, 3 Ne 14:1, Hel 12:4. p5 Moroni 7:37, Moroni 8:26, Moroni 7:35, W of M 1:11, Moroni 7:32, Ether 7:5, Mormon 7:9, Ether 11:21, 2 Ne 32:8, Mosiah 15:6. p6 Alma 40:14, Alma 25:17, Alma 53:16, Alma 44:11, Alma 19:31, Alma 56:43, Alma 46:36, Alma 49:5, Alma 51:14, Alma 35:15. p7 3 Ne 12:40, Alma 17:11, Alma 28:6, Hel 9:10, Alma 62:41, Ether 13:18, Hel 4:13, Hel 12:17, 3 Ne 2:18, Hel 15:13. p8 Alma 49:8, Ether 14:16, Alma 33:1, Moroni 7:34, 1 Ne 17:9, 1 Ne 13:27, Alma 30:18, 1 Ne 11:8, Alma 33:7, Alma 43:48. p9 2 Ne 9:7, Mosiah 10:18, Alma 25:9, 2 Ne 20:19, Mosiah 1:3, Alma 37:24, Mosiah 26:28, Mosiah 27:24. p10 Hel 13:19, 3 Ne 3:8, 3 Ne 12:34, Mormon 9:26, Alma 43:44, 3 Ne 1:8, Alma 44:8, 3 Ne 16:16, Alma 45:14. p11 none.
+- Mosiah 9:2 clears because it matches the w320 (b) anchor (Mosiah 17:4). 2 Ne 27:27 clears as w294 (b)'s resumption layout. Both clears rest on a reading of canon.
+- Hel 12:4 keeps a long line under m140. The break it replaces separated *are* from its fronted complement, which canon bars.
+
+**Rejected (316) stay held.** The engine classes they show are in the ledger as M204_RELEASE_LENS_REJECTS, a rough keyword grouping waiting to be triaged against classes already owed. Some rejects fault a line the held version already has (p1: 2 Ne 28:23, Jacob 1:19). Keeping the hold changes nothing there; the fault goes to the ledger with the rest.
+
+**Go:**
+1. The regeneration ships without --release-holds, from its own dry run with patch B folded in. Its reach must be exactly the three passing movers.
+2. Then the release ships as one ship, because every batch has now cleared. The 87 holds are lifted by name only, with a reach-match check against this list on the main after the regeneration.
+3. Then sec. 128 and the lever 2 batch, each as its own ship.
+
+The verdicts, keys and tally are in the private review folder.
