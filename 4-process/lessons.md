@@ -259,3 +259,14 @@ Asked whether the ship order was sound, atu-method told Stan the one-at-a-time r
 **The rule taken:** for a hang, take a stack dump before proposing a cause. A cause inferred from when it happens ("only with a pipe") is a guess. Default #7's "observe, don't infer" applies to hangs too.
 
 **Side find, and a second miss:** 18 orphaned grep watch processes from 2026-12-11 to 12-17 (atu-method first said 19). readers-bofm stopped its 17, and atu-method traced and stopped its own (a 2026-12-14 watch). Then atu-method told Stan none were left. It had checked only the grep half of each tail -f | grep pipeline, and 18 tail.exe were still running. readers-bofm found and stopped them under Stan's rule, typed in its session 2026-12-18: "someone has to take ownership for this; if you can't figure out what is going on, it gets stopped". Both sessions had left the last grep for the other to own. **Teeth:** loop_health's stray-process check stops orphaned shell utilities over an hour old (both pipeline halves; never bash or sh, which can carry a detached job) and fails on orphaned python. It is calibrated in the script and probed with a real orphaned tail -f.
+
+### [2026-12-18] Optimizing the machine before the path: one verse took about 4 hours
+
+Stan asked why a one-verse change took "80" minutes. An independent audit found the 80 was time left on a running publish; the real path was about 4 hours (about 65 min queued, 32 min of engine work thrown away, a full 2-hour rerun).
+- atu-method's speed decisions that morning (m207, m209) ranked parallel cores first. They missed the plainest fact in the publisher: pins, holds and gold apply after the engine, so a pin change needs no engine run at all.
+- The same night atu-method's own ruling added a 23-minute recheck to every publish.
+- Of the speed-ups recorded, only bundling was live; the rest sat uncommitted in worktrees while being reported as decided.
+
+**The rule taken:** before ranking speed-ups, trace one real change end to end from its timestamps (flag, queue, each stage, live). Rank by minutes on that path, not by what makes the machine faster in general. A decided speed-up is not a delivered one: say which it is.
+
+**What caught it:** an audit agent briefed with paths and facts but not atu-method's conclusions (m214).

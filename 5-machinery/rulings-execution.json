@@ -1005,6 +1005,10 @@
     "a105": {
       "status": "owed",
       "tracker": "readers-bofm 3a40c11 (pin dropped, input committed); the real publish lands next, then atu-method checks Mosiah 18:13 live against gates sec. 116 / 127"
+    },
+    "m214": {
+      "status": "owed",
+      "tracker": "readers-bofm: reuse + determinism rerun first, gate scripts into the repo, post-engine publishes wait; atu-method: §7.3 audit of the scoped v5 recheck design; release-train §6"
     }
   }
 }
