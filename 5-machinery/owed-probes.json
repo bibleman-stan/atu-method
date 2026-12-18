@@ -8,10 +8,6 @@
    "3nephi 17:9"
   ]
  },
- "COMPLEMENTIZER_ON_QUOTE_LINE": {
-  "kind": "none",
-  "reason": "a question to settle, not a build: whether Stan's two gold lines opening with 'that:' overturn the frame-line practice; atu-method closes it when the wiki or Stan answers"
- },
  "TWO_RELATIVES_ON_ONE_NOUN": {
   "kind": "all",
   "of": [
@@ -998,6 +994,9 @@
   "verses": [
    "3nephi 3:25"
   ]
+ },
+ "PARSE_CAME_TO_PASS_HEAD": {
+  "kind": "to_pass"
  },
  "ACL_CLAUSE_MISLABEL": {
   "kind": "file",

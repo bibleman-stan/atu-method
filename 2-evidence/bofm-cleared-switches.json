@@ -270,16 +270,6 @@
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
-      "COMPLEMENTIZER_ON_QUOTE_LINE": {
-        "found": "2026-12-04 read-ahead",
-        "verses": "1 Ne 3:15 'said unto them / that: As the Lord liveth'",
-        "status": "class to measure: BoFM keeps citing 'that' on the frame line (l.223, a33)",
-        "notes": [
-          "2026-12-15 reconciliation: stale-unclear. A class 'to measure', with no measurement found (no commit hit in readers-bofm or atu-method). Its only anchor, 1 Ne 3:15, is now Stan's frozen gold line, and that line keeps 'that:' on the quote line: 'But behold I said unto them / that: As the Lord liveth, and as we live,'. Receipt: v5 1 Ne 3:15; data/gold/gold.json lists 1 Ne 3:15 GOLD (1ne3-v1 and 1ne3-v4); git log --grep=COMPLEMENTIZER_ON_QUOTE_LINE empty in both repos Remaining: Decide whether this is a defect at all, given Stan's gold line at its only anchor. If yes, run the measurement; if no, withdraw.",
-          "2026-12-15 probe: needs-ruling. Measured. v5-pregold keeps the citing 'that:' at the end of the frame line 14 times and opens a quote line with it once (1 Ne 3:15, a w252 pin). v5-published opens the quote line with it twice, both Stan's frozen gold: 1 Ne 3:15 'that: As the Lord liveth, and as we live,' and 1 Ne 4:14 'that: Inasmuch as thy seed shall keep my commandments...' (pregold 4:14 has '...saying that:' on the frame line, so Stan moved it). Canon says the opposite: framework.md 'Where the citing complementizer sits follows each corpus's quote-line practice (GNT: ... opens the quote line; BoFM: \"that\" stays on the frame line)', and line 110 FW-BAR-LINEEND exempts it on that ground (a33). Receipt: grep v5-pregold: '^that:' 1, 'that:$' 14, mid-line 0; v5-published '^that:' 2 (1_nephi lines for 3:15 and 4:14, the latter at line 514); gold.json 1 Ne 3 (1ne3-v1, 1ne3-v4) and 1 Ne 4 (1ne4-v1, 1ne4-v2) held lists do not include 3:15 or 4:14; framework.md, :464. Remaining: Question for Stan (through the wiki, since framework / a33 is canon): do his two gold lines that open the quote line with 'that:' (1 Ne 3:15, 4:14) overturn the BoFM practice 'that stays on the frame line'? If yes, the 14 frame-line 'that:' lines are the class's reach and line 110/line 464 change; if no, the class is withdrawn and the two gold lines stand as his readings."
-        ],
-        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
-      },
       "TWO_RELATIVES_ON_ONE_NOUN": {
         "found": "2026-12-04 read-ahead",
         "verses": "1 Ne 2:13 'the Jews / who were at Jerusalem, / who sought'; 3:20",
@@ -1571,7 +1561,8 @@
         "status": "Owed. These are what the engine does once a review hold is lifted. The holds stay, and none lifts until a switch for its class has been lensed on those verses. Several groups overlap classes already owed: CORRELATIVE_FAMILY_MISPARSE, OUTER_SPLIT_PURPOSE_INF, PURPOSE_R5_CUTOFF_NOT_WEIGHT, FRONTED_FRAME_JOIN_AT_15_NOT_TAKEN, FRONTED_OBJ_CUT_FROM_VERB, PAIR_JOIN_WHOLE_LINE_ONLY, FW_SHARED_WORD_NOT_IN_ENGINE, SA_NEAR_EDGE_FLOOR_PROXY. Next step: triage each group against those classes by reading the verdict notes, then route each to a switch or to an existing class. The groups are not rulings.",
         "notes": [
           "The grouping is a keyword match, calibrated on one must-find and one must-not. The counts are where to start looking, not the size of each class.",
-          "2026-12-18 Alma 56:44 went live in wave 1 as 'Therefore what say ye, / my sons, will ye go', which both lenses had turned down in gates sec. 45 ({FW-ADDRESS}). It goes back to one line in the next bundle (gates sec. 131)."
+          "2026-12-18 Alma 56:44 went live in wave 1 as 'Therefore what say ye, / my sons, will ye go', which both lenses had turned down in gates sec. 45 ({FW-ADDRESS}). It goes back to one line in the next bundle (gates sec. 131).",
+          "2026-12-18 the stripped rerun of the 68 conflicting layouts (gates sec. 132): 15 live layouts keep a fault their earlier lines share or exceed, so nothing moves. They are this class's work: Mormon 2:27, Mormon 4:11, Alma 31:35, Alma 33:1, Alma 40:14, Alma 44:8, Alma 56:43, 2 Ne 25:27, 2 Ne 27:27, 1 Ne 17:9, Moroni 8:8, Mosiah 9:2, Mosiah 26:28, Hel 7:21, Hel 12:4."
         ],
         "reach_verses": 316,
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
@@ -1738,6 +1729,16 @@
         "status": "Owed: only the m190 ship-list fixtures were re-grounded (3f5271b); do the rest corpus-wide.",
         "ruling": "w314",
         "reach_note": "unmeasured: the pass's own count sets it"
+      },
+      "PARSE_CAME_TO_PASS_HEAD": {
+        "found": "2026-12-18, by the fresh-context audit of w351 (atu-nlp-wiki 3f509d9), reproduced by atu-method the same day",
+        "verses": "54 of 1,308 that-clauses of 'it came to pass' are not filed as ccomp of 'pass', the convention w351 keeps: 33 are ccomp of 'came', the rest csubj, conj, parataxis, advcl, xcomp, obl, obj or advmod. All but 6 stand outside the frozen gold chapters. Examples: Alma 2:20, Alma 44:8, Mosiah 7:14 (ccomp of came); 2 Ne 24:3, 2 Ne 24:4, 3 Ne 7:14, Ether 8:25 (csubj); Alma 8:3, Alma 45:2, Hel 1:14 (parataxis); Alma 45:20, Alma 63:1, Hel 4:18, Hel 7:1 (advcl); Mosiah 24:10, Mosiah 24:16 (xcomp).",
+        "reach_verses": 54,
+        "status": "Owed (lever 2). One construction and one target shape, so it is a deterministic relabel, not a reader pass: the clause becomes ccomp of 'pass', 'pass' stays xcomp of 'came'. Read by hand first: 3 Ne 8:1 (the clause head is 'record', so the that-clause's own head is wrong) and Mosiah 27:10 (its head is 'go'). Then the udtools gate, a dry run for the layout reach, and both lenses on any mover. Frozen chapters as counts only.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "notes": [
+          "The audit counted 1,306; atu-method counts 1,308, with the same four groups (1,254 right, 33, 4 csubj, 17 other)."
+        ]
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
@@ -3507,6 +3508,18 @@
         "status": "Closed 2026-12-18 (owed-register probe, then read by atu-method): The aux-bar build joins 'almost as it were fleeth' at Alma 26:20; both lenses accepted it, and v5-pregold carries it with no hold, pin or override.",
         "notes": [
           "Status before closing: Owed, needs a probe: the line-end bar may misfire where a parenthetic 'as it were' sits inside the clause. FW-AS-IF says 'as it were' set inside another constituent (Alma 26:20, 29:16) is not reached by w173, so the bar must be checked on its own grounds. Probe what fires there before any fix."
+        ],
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "state": "closed"
+      },
+      "COMPLEMENTIZER_ON_QUOTE_LINE": {
+        "found": "2026-12-04 read-ahead",
+        "verses": "1 Ne 3:15 'said unto them / that: As the Lord liveth'",
+        "status": "Closed 2026-12-18. The question was answered by w339 (audited) and w340 (a) (Stan, 2026-12-15: \"w340 - yes\"): the citing 'that' opens the quote line. SEAM_W339 is live. Outside the frozen gold chapters no line, engine or published, ends in a citing 'that:'. Inside them 1 published line does; that is a reading for Stan's gold to settle, not an engine class.",
+        "notes": [
+          "2026-12-15 reconciliation: stale-unclear. A class 'to measure', with no measurement found (no commit hit in readers-bofm or atu-method). Its only anchor, 1 Ne 3:15, is now Stan's frozen gold line, and that line keeps 'that:' on the quote line: 'But behold I said unto them / that: As the Lord liveth, and as we live,'. Receipt: v5 1 Ne 3:15; data/gold/gold.json lists 1 Ne 3:15 GOLD (1ne3-v1 and 1ne3-v4); git log --grep=COMPLEMENTIZER_ON_QUOTE_LINE empty in both repos Remaining: Decide whether this is a defect at all, given Stan's gold line at its only anchor. If yes, run the measurement; if no, withdraw.",
+          "2026-12-15 probe: needs-ruling. Measured. v5-pregold keeps the citing 'that:' at the end of the frame line 14 times and opens a quote line with it once (1 Ne 3:15, a w252 pin). v5-published opens the quote line with it twice, both Stan's frozen gold: 1 Ne 3:15 'that: As the Lord liveth, and as we live,' and 1 Ne 4:14 'that: Inasmuch as thy seed shall keep my commandments...' (pregold 4:14 has '...saying that:' on the frame line, so Stan moved it). Canon says the opposite: framework.md 'Where the citing complementizer sits follows each corpus's quote-line practice (GNT: ... opens the quote line; BoFM: \"that\" stays on the frame line)', and line 110 FW-BAR-LINEEND exempts it on that ground (a33). Receipt: grep v5-pregold: '^that:' 1, 'that:$' 14, mid-line 0; v5-published '^that:' 2 (1_nephi lines for 3:15 and 4:14, the latter at line 514); gold.json 1 Ne 3 (1ne3-v1, 1ne3-v4) and 1 Ne 4 (1ne4-v1, 1ne4-v2) held lists do not include 3:15 or 4:14; framework.md, :464. Remaining: Question for Stan (through the wiki, since framework / a33 is canon): do his two gold lines that open the quote line with 'that:' (1 Ne 3:15, 4:14) overturn the BoFM practice 'that stays on the frame line'? If yes, the 14 frame-line 'that:' lines are the class's reach and line 110/line 464 change; if no, the class is withdrawn and the two gold lines stand as his readings.",
+          "Status before closing: class to measure: BoFM keeps citing 'that' on the frame line (l.223, a33)"
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
         "state": "closed"

@@ -185,6 +185,13 @@ def calibrate() -> bool:
     ok = True
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
+        # A hook's index must never reach the test repo below: run this file's own import with one set, and look for the drop.
+        leak = subprocess.run([sys.executable, "-I", "-c", "import importlib.util, os, sys; s = importlib.util.spec_from_file_location('v', sys.argv[1]); "
+                               "s.loader.exec_module(importlib.util.module_from_spec(s)); print(os.environ.get('GIT_INDEX_FILE'))", str(Path(__file__).resolve())],
+                              env={**os.environ, "GIT_INDEX_FILE": str(td / "alternate.idx")}, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+        if leak.stdout.strip() != "None":
+            print("MISCALIBRATED: a hook's GIT_INDEX_FILE reaches the calibration repo")
+            return False
         repo, vault = td / "repo", td / "vault"
         repo.mkdir(); vault.mkdir()
         subprocess.run(["git", "init", "-q", str(repo)], check=True)

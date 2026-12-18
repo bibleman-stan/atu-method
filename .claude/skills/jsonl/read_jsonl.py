@@ -1,30 +1,27 @@
 #!/usr/bin/env python3
 """Dump the recent back-and-forth from another workspace's session transcript.
 
-Backs the `JSONL: <workspace>` command. Claude Code writes every session to
-    ~/.claude/projects/<cwd-slug>/<session-uuid>.jsonl
-where the slug is the working directory with separators replaced by dashes
-(C:\\Users\\bibleman\\repos\\atu-method -> c--Users-bibleman-repos-atu-method).
+Backs the `JSONL: <workspace>` command. Reads Claude Code's own session record,
+which is the authoritative account of what was said — unlike a summary, which is
+lossy, or memory, which after compaction is worse.
 
-These transcripts are the durable record: the context window degrades at
-compaction, the JSONL does not.
+Resolves a friendly name ("readers-bofm", "wiki", "bofm") against the project
+directories under ~/.claude/projects/, picks the most recently active session,
+and prints the last N user/assistant exchanges VERBATIM.
 
-Merged 2026-08-07 from two independently-built versions — readers-bofm's
-5-machinery/scripts/dump_session_tail.py and a user-level one — after each session shipped
-the same tool the same day without seeing the other. Keeps the flag interface,
-adds --grep and gzipped-archive reading.
-
-Emits only user/assistant prose. Tool calls, tool results, sidechain (subagent)
-turns and system reminders are dropped — noise when reconstructing a conversation.
+Deliberately excluded, because they are noise rather than conversation:
+tool calls and tool results, sidechain turns (subagent work), and system
+reminders. What remains is what Stan said and what Claude said back.
 
     python read_jsonl.py readers-bofm
-    python read_jsonl.py atu-nlp-wiki --turns 40
-    python read_jsonl.py bofm --list
+    python read_jsonl.py atu-method --turns 40
+    python read_jsonl.py bofm --user           # Stan's turns only (intent scan)
+    python read_jsonl.py bofm --list           # sessions, newest first
+    python read_jsonl.py bofm --session <id>
     python read_jsonl.py bofm --grep marschall
 """
 
 import argparse
-import datetime
 import gzip
 import io
 import json
@@ -43,10 +40,12 @@ def resolve(name: str) -> Path:
         sys.exit(f"no project store at {PROJECTS}")
     dirs = [d for d in PROJECTS.iterdir() if d.is_dir()]
     key = name.lower().strip().rstrip("/")
-    for pick in ([d for d in dirs if d.name.lower() == key],
-                 [d for d in dirs if d.name.lower().endswith("-" + key)]):
-        if len(pick) == 1:
-            return pick[0]
+    exact = [d for d in dirs if d.name.lower() == key]
+    if exact:
+        return exact[0]
+    tail = [d for d in dirs if d.name.lower().endswith("-" + key)]
+    if len(tail) == 1:
+        return tail[0]
     part = [d for d in dirs if key in d.name.lower()]
     if len(part) == 1:
         return part[0]
@@ -59,7 +58,7 @@ def resolve(name: str) -> Path:
 
 
 def sessions(d: Path) -> list:
-    """Session files newest-first: live store plus any gzipped archive."""
+    """Session files newest-first, live store plus any gzipped archive."""
     out = list(d.glob("*.jsonl"))
     arch = ARCHIVE / d.name
     if arch.exists():
@@ -131,8 +130,8 @@ def turns(path: Path) -> list:
                 continue
             if o.get("isSidechain"):          # subagent work, not the dialogue
                 continue
-            role = "user" if queued(o) else (o.get("message") or {}).get("role")
-            if role not in ("user", "assistant"):
+            # only these three are the conversation; an "api-request-blob" holds second copies of it (ClBM, 2026-12-18)
+            if o.get("type") not in ("user", "assistant") and not queued(o):
                 continue
             text = text_of(o)
             if not text:                      # tool-only turn
@@ -143,25 +142,40 @@ def turns(path: Path) -> list:
     return out
 
 
+def selfcheck() -> None:
+    """A wrong name here can turn into a false ruling, so no transcript is read until the planted cases pass."""
+    import importlib.util
+    f = Path(__file__).resolve().with_name("test_read_jsonl.py")
+    if not f.exists():
+        sys.exit(f"refusing to read: {f.name} is missing beside this script")
+    sys.dont_write_bytecode = True
+    spec = importlib.util.spec_from_file_location("test_read_jsonl", f)
+    t = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(t)
+    bad = t.cases(turns)
+    if bad:
+        sys.exit("refusing to read: who-wrote-it self-check failed: " + "; ".join(bad))
+
+
 def main() -> int:
-    # Windows consoles default to cp1252: without this, the first non-Latin-1
-    # character kills the run mid-transcript and the traceback goes to stderr,
-    # so the output just looks like a short transcript (atu-nlp-wiki, 2026-12-01).
+    # Windows consoles default to cp1252; one curly quote would kill the run mid-output
+    # and the truncated transcript would look complete. Always write UTF-8.
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
     ap.add_argument("workspace")
-    # 12, not 30: these files run to tens of megabytes, and a wide dump buries
-    # the answer while eating the context needed to act on it.
-    ap.add_argument("--turns", type=int, default=12)
+    ap.add_argument("--turns", type=int, default=30)
+    ap.add_argument("--user", action="store_true",
+                    help="Stan's turns only (fast intent scan)")
+    ap.add_argument("--legacy", action="store_true",
+                    help="with --user: add old records that carry no origin (UNCONFIRMED, never proof of Stan's word)")
     ap.add_argument("--session")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--grep")
-    ap.add_argument("--user", action="store_true", help="only turns recorded as typed by Stan")
-    ap.add_argument("--legacy", action="store_true", help="with --user: add UNCONFIRMED turns (old records with no origin; never Stan's word by themselves)")
     ap.add_argument("--max-chars", type=int, default=3000)
     args = ap.parse_args()
 
+    selfcheck()
     d = resolve(args.workspace)
     files = sessions(d)
     if not files:
@@ -170,9 +184,10 @@ def main() -> int:
     if args.list:
         print(f"{d.name} — {len(files)} session(s), newest first\n")
         for p in files[:20]:
+            n = len(turns(p))
+            import datetime
             ts = datetime.datetime.fromtimestamp(p.stat().st_mtime)
-            print(f"  {p.stem[:36]:38} {ts:%Y-%m-%d %H:%M}  "
-                  f"{len(turns(p)):>5} turns"
+            print(f"  {p.stem[:36]:38} {ts:%Y-%m-%d %H:%M}  {n:>4} turns"
                   + ("  [archived]" if p.suffix == ".gz" else ""))
         return 0
 
@@ -185,7 +200,10 @@ def main() -> int:
 
     rows = turns(path)
     if args.user:
+        old = [r for r in rows if r[1] == "UNCONFIRMED"]
         rows = [r for r in rows if r[1] == "STAN" or (args.legacy and r[1] == "UNCONFIRMED")]
+        if old and not args.legacy:
+            print(f"note: {len(old)} record(s) carry no origin and are left out; --legacy adds them, marked UNCONFIRMED")
     if args.grep:
         rx = re.compile(args.grep, re.I)
         rows = [r for r in rows if rx.search(r[2])]
@@ -196,16 +214,15 @@ def main() -> int:
     print("=" * 78)
     print(f"{d.name}  ·  session {path.stem[:36]}")
     print(f"{len(rows)} turns total; showing last {len(shown)}"
+          + (" (Stan only)" if args.user else "")
           + (f" matching /{args.grep}/" if args.grep else ""))
     print("=" * 78)
     for ts, who, text in shown:
         print(f"\n[{ts}] {who}")
         if len(text) > args.max_chars:
-            # Truncation is lossy in a direction: the END of a long assistant
-            # message is where the recommendation and open questions live.
             print(text[:args.max_chars])
-            print(f"… [+{len(text) - args.max_chars} chars cut from the END — "
-                  f"re-run with a higher --max-chars if this one matters]")
+            print(f"… [+{len(text) - args.max_chars} chars truncated; "
+                  f"raise --max-chars to see the rest]")
         else:
             print(text)
     return 0

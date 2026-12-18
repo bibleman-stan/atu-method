@@ -18,22 +18,6 @@
       "idle_days": 3
     },
     {
-      "id": "COMPLEMENTIZER_ON_QUOTE_LINE",
-      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
-      "filed": "2026-12-04",
-      "moved": "2026-12-15",
-      "parked": "",
-      "reach_verses": null,
-      "probe": {
-        "done": false,
-        "evidence": "no artifact probe: a question to settle, not a build: whether Stan's two gold lines opening with 'that:' overturn the frame-line practice; atu-method closes it when the wiki or Stan answers",
-        "by_hand": true,
-        "state": "manual"
-      },
-      "age_days": 14,
-      "idle_days": 3
-    },
-    {
       "id": "TWO_RELATIVES_ON_ONE_NOUN",
       "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
       "filed": "2026-12-04",
@@ -2413,6 +2397,22 @@
         "evidence": "no artifact probe: needs each must-hold's ground read, not a file check; readers-bofm closes it with the list of must-holds and the ground given to each",
         "by_hand": true,
         "state": "manual"
+      },
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "PARSE_CAME_TO_PASS_HEAD",
+      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 54,
+      "probe": {
+        "done": false,
+        "evidence": "came-to-pass that-clauses not filed as ccomp of 'pass': 54 of 1308",
+        "by_hand": false,
+        "state": "unsatisfied"
       },
       "age_days": 0,
       "idle_days": 0

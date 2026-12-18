@@ -8,6 +8,7 @@ A probe answers one question from the committed artifacts: is this row's remaini
   live_re    pattern           a switch whose name matches is live (for work not yet built under a known name)
   edge       verse, form, [head], [deprel], [upos], [not]   the parse has that token with that head form / label / word class
   no_token   field, value      no parse token anywhere has this lemma or upos
+  to_pass    (no fields)       every that-clause of "it came to pass" is ccomp of "pass" (w351)
   code       file, pattern, [absent]   the committed code (comments and strings' prose removed) matches, or no longer matches
   file       repo, pattern     a committed file's path matches
   text       repo, pattern, [path]     a committed text file holds the pattern
@@ -45,7 +46,7 @@ REPOS = {"bofm": BOFM, "hub": HUB, "wiki": WIKI}
 SCRIPTS = "5-machinery/scripts/"
 # Frozen chapters and unscored test chapters (gold-study record, 2026-12-18). A spec may not name their verses.
 GOLD = {"1nephi": set(range(1, 12)), "ether": {1}, "mosiah": {2, 3, 4, 5, 6}, "omni": {1}, "words-of-mormon": {1}}
-KINDS = {"released", "joined", "broken", "live", "live_re", "edge", "no_token", "code", "file", "text", "ruled", "holds_max", "proofread", "all", "none"}
+KINDS = {"released", "joined", "broken", "live", "live_re", "edge", "no_token", "to_pass", "code", "file", "text", "ruled", "holds_max", "proofread", "all", "none"}
 BOOKS = 15
 HOLD_LINE = re.compile(r"^(?:own-line:\s*)?([1-4]?[a-z-]+ \d+:\d+)\b")
 
@@ -146,7 +147,7 @@ def norm(s: str) -> list:
 def seam(vlines: list, a: str, b: str) -> str:
     """'joined', 'broken', 'ambiguous' (the words stand there more than once, laid out differently) or '' (not in the verse)."""
     a, b = " ".join(norm(a)), " ".join(norm(b))
-    got = {"broken" if "|" in m else "joined" for m in re.findall(rf"\b{re.escape(a)}( \| | ){re.escape(b)}\b", " | ".join(vlines))}
+    got = {"broken" if "|" in m else "joined" for m in re.findall(rf"(?=\b{re.escape(a)}( \| | ){re.escape(b)}\b)", " | ".join(vlines))}
     return "ambiguous" if len(got) > 1 else next(iter(got), "")
 
 
@@ -161,6 +162,19 @@ def edge_hit(sents: list, sp: dict) -> tuple:
                 ok += (("head" not in sp or forms.get(t[1], "root") == sp["head"].lower()) and ("deprel" not in sp or t[2] == sp["deprel"])
                        and ("upos" not in sp or t[3] == sp["upos"]))
     return seen, ok
+
+
+def to_pass(sents: list) -> tuple:
+    """(that-marked clauses governed by "came to pass", how many are not ccomp of "pass"). A frame may stand between."""
+    n = off = 0
+    for s in sents:
+        marked = {t[1] for t in s if t[5].lower() == "that" and t[2] == "mark"}
+        for a, b, c in zip(s, s[1:], s[2:]):
+            if a[5].lower() in ("came", "come", "comes", "cometh") and (b[5].lower(), c[5].lower()) == ("to", "pass"):
+                got = [t for t in s if t[0] > c[0] and t[1] in (a[0], c[0]) and t[0] in marked]
+                n += len(got)
+                off += sum((t[1], t[2]) != (c[0], "ccomp") for t in got)
+    return n, off
 
 
 VERDICTS = {"ok", "misread", "source-error"}
@@ -264,6 +278,13 @@ def run(sp: dict) -> tuple:
             return gap(f"{len(empty)} parse files hold no token")
         n = sum(1 for f in books for ss in parse(f.rsplit("/", 1)[1][:-5]).values() for s in ss for t in s if str(t[col]) == sp["value"])
         return n == 0, f"parse tokens with {sp['field']} {sp['value']}: {n}"
+    if k == "to_pass":
+        books = [f for f in tree("bofm") if re.fullmatch(r"data/parses/v0-cache/[^/]+\.json", f)]
+        got = [to_pass([s for ss in parse(f.rsplit("/", 1)[1][:-5]).values() for s in ss]) for f in books]
+        n, off = sum(g[0] for g in got), sum(g[1] for g in got)
+        if len(books) != BOOKS or not n:
+            return gap(f"{len(books)} of {BOOKS} parse files, {n} clauses")
+        return off == 0, f"came-to-pass that-clauses not filed as ccomp of 'pass': {off} of {n}"
     if k == "code":
         src = head("bofm", sp["file"])
         if not src:
@@ -309,12 +330,17 @@ def calibrate() -> None:
     v = ["now he went unto them", "and spake"]
     assert seam(v, "unto them", "and spake") == "broken" and seam(v, "he went", "unto them") == "joined" and seam(v, "he went", "and") == "", "seam"
     assert seam(["go up", "and up and", "go up and"], "up", "and") == "ambiguous", "must-find: one phrase, laid out two ways"
+    assert seam(["go go", "go"], "go", "go") == "ambiguous", "must-find: overlapping matches (CodAM, 2026-12-18)"
     assert refuse("ZZ", {"kind": "all", "of": []}) and refuse("ZZ", {"kind": "released", "verses": []}), "must refuse an empty spec"
     assert [state(*x) for x in ((True, ""), (False, "x"), (False, "INPUT INCOMPLETE: x"), (False, "AMBIGUOUS: x"), (False, "no artifact probe: x"))] == [
         "satisfied", "unsatisfied", "incomplete", "ambiguous", "manual"], "states"
     s = [[[1, 2, "nsubj", "PRON", "he", "He"], [2, 0, "root", "VERB", "go", "went"], [3, 2, "obl", "NOUN", "land", "land"]]]
     assert edge_hit(s, {"form": "land", "head": "went", "deprel": "obl"}) == (1, 1), "must-find edge"
     assert edge_hit(s, {"form": "land", "head": "he"}) == (1, 0) and edge_hit(s, {"form": "sea"}) == (0, 0), "must-not edge"
+    ctp = [[1, 2, "expl", "PRON", "it", "it"], [2, 0, "root", "VERB", "come", "came"], [3, 4, "mark", "PART", "to", "to"], [4, 2, "xcomp", "VERB", "pass", "pass"],
+           [5, 7, "mark", "SCONJ", "that", "that"], [6, 7, "nsubj", "PRON", "he", "he"], [7, 4, "ccomp", "VERB", "go", "went"]]
+    assert to_pass([ctp]) == (1, 0) and to_pass([ctp[:6] + [[7, 2, "ccomp", "VERB", "go", "went"]]]) == (1, 1), "to_pass head"
+    assert to_pass([ctp[:6] + [[7, 4, "advcl", "VERB", "go", "went"]]]) == (1, 1) and to_pass([ctp[:4]]) == (0, 0), "to_pass label"
     src = '"""doc FOO"""\nx = 1  # FOO\ny = "BAR"\ndef f():\n    """FOO"""\n    return y\n'
     assert "FOO" not in code_only(src) and "BAR" in code_only(src) and re.search(r"x = 1", code_only(src)), f"code_only: {code_only(src)!r}"
     for line, want in (("own-line: alma 62:28  # x", "alma 62:28"), ("1nephi 18:4  # y", "1nephi 18:4"), ("words-of-mormon 1:3", "words-of-mormon 1:3")):

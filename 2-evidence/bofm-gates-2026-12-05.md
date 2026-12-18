@@ -1759,3 +1759,35 @@ Read and not errors: Ether 3:14 (w177 (a), Stan, released the line the earlier g
 1. The 68 public conflicting layouts that have a different earlier layout are rerun blind on stripped text, by both lenses, with planted faults. The result decides them.
 2. Their rejection rate decides how the rest of the releases are rerun. Until then the lines stay as they are; nothing is pulled on suspicion.
 3. `lens_packet.py` builds packets on stripped text and refuses one that shows a mark. `gate_history.py` adds earlier verdicts to a packet and refuses one that leaves any out.
+
+## 132. The stripped rerun: the 68 conflicting layouts, and the draw for the rest, 2026-12-18 (nothing published by this record)
+
+**What was read.** Two packets, 68 layouts and four planted faults, both lenses on each, bare words. Checked again by the rebuilt tool: all 68 show the words of the verse, and the judged layout is the live one in all 68.
+
+**Limit of these two packets.** They told the reader which layout to judge (B) and which was for comparison (A). They did not say that B was live, but a reader could guess it. The packets below do not have this fault.
+
+**Planted faults:** 4 of 4 caught by the lens meant to catch them.
+
+**Three counts, kept apart:**
+
+| | Layouts |
+|---|---|
+| Both lenses clear the live layout | 31 |
+| A lens rejects it: the rerun disagrees with the m204 release | 37 |
+| ... of these, wrong after adjudication: the fault is new in the live layout | 22 |
+| ... of these, the earlier lines share the fault or have a worse one: nothing moves | 15 |
+
+A disagreement shows that the verdict was unstable, not which verdict was right. atu-method adjudicated by one test: does the rejected fault stand in the live layout and not in the earlier one?
+
+**Back to their earlier lines (22).** They travel in one list with whatever the rest of the rerun rejects, so they ship together:
+- **Joined too far (14):** 3 Ne 16:16, Alma 28:6, Mormon 9:26, Mosiah 27:33, Hel 4:13, Moroni 7:34, Alma 17:11, 3 Ne 12:34, Mosiah 27:9, Mosiah 20:12, Alma 43:44, Ether 14:16, Alma 25:9, Alma 37:24.
+- **Cut too far (8):** Hel 10:14, 1 Ne 13:27, 3 Ne 19:29, Hel 15:17, 2 Ne 15:8, 3 Ne 1:8, Hel 5:9, Ether 11:21. (3 Ne 1:8 was rejected by both lenses.)
+- Low confidence in the reader's own words: Alma 37:24, 3 Ne 1:8. In doubt the earlier lines stand.
+
+**Nothing moves (15):** listed in the ledger under M204_RELEASE_LENS_REJECTS. Both layouts are faulty, so the engine owes a third.
+
+**The size of the rest.** 577 public verses have different lines on the site than before m204 began (c7cd5c7^). None of the live layouts outside the 68 had been shown to a lens on bare text. Less the 68, the three of sec. 131 that go back, and Ether 3:14 (ruled, w177), **505 layouts** are left. 19 more are in frozen or unscored gold chapters and stay out.
+
+**The draw.** The 505 were shuffled with seed 20261218 (sorted list, sha256 19f6f9b70bf95fe0). The first 100 are the random sample; the other 405 are the remainder, in 12 packets. The pool and the split are mechanical, but the results of the 68 had already been read when the draw was made. The sample's verdicts count toward the full rerun, so nothing is read twice.
+
+**How the 505 are read.** `lens_packet.py`, rebuilt on CodAM's findings: one entry point; the same checks on a packet read back as on a fresh one; two layouts in random order, both judged, with nothing that says which is live; earlier gate passages listed apart and settled only after the verdicts are in. The 68's rejection rate overstates the rate elsewhere, because they were picked for their conflicts; the sample gives the rate. It sets the urgency of the remainder, not whether it is read.

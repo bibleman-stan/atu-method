@@ -133,12 +133,20 @@ def _runs_check(source: str, script: str) -> bool:
                                             and isinstance(c.func.value, ast.Name) and c.func.value.id == "sys"
                                             and bool(c.args) and not (isinstance(c.args[0], ast.Constant) and c.args[0].value in (0, None)))
 
+    def launches(call):
+        """The command is a list whose program is Python and whose script is this one: `echo guard.py` runs nothing (CodAM)."""
+        argv = call.args[0].elts if call.args and isinstance(call.args[0], ast.List) else []
+        prog = argv[0] if argv else None
+        python = (isinstance(prog, ast.Attribute) and prog.attr == "executable") or (
+            isinstance(prog, ast.Constant) and re.fullmatch(r"py|python3?", str(prog.value))) or (isinstance(prog, ast.Name) and prog.id.lower().startswith("py"))
+        return bool(python) and any(isinstance(c, ast.Constant) and isinstance(c.value, str) and re.split(r"[/\\]", c.value)[-1] == script
+                                    for el in argv[1:] for c in ast.walk(el))
+
     def block(body):
         for i, st in enumerate(body):
             if isinstance(st, ast.Assign) and isinstance(st.value, ast.Call) and len(st.targets) == 1 and isinstance(st.targets[0], ast.Name):
                 f, name = st.value.func, st.targets[0].id
-                if isinstance(f, ast.Attribute) and f.attr == "run" and isinstance(f.value, ast.Name) and f.value.id == "subprocess" and any(
-                        isinstance(c, ast.Constant) and isinstance(c.value, str) and re.split(r"[/\\]", c.value)[-1] == script for c in ast.walk(st.value)):
+                if isinstance(f, ast.Attribute) and f.attr == "run" and isinstance(f.value, ast.Name) and f.value.id == "subprocess" and launches(st.value):
                     for nx in body[i + 1:]:
                         if isinstance(nx, ast.If) and failed(nx.test, name) and stops(nx.body):
                             return True
@@ -281,7 +289,7 @@ def calibrate(tmp: Path) -> None:
     stop = "if r.returncode != 0:\n    sys.exit('no')\n"
     assert _runs_check(run + stop, "zz_check.py"), "must-find: a run whose failure stops the build"
     for why, src in (("a comment alone", "# zz_check.py runs here\n"), ("a string alone", 'NOTE = "zz_check.py"\n'),
-                     ("an ignored result", run),
+                     ("an ignored result", run), ("a script only named", 'r = subprocess.run(["echo", "zz_check.py"])\n' + stop),
                      ("the wrong polarity", run + "if not r.returncode:\n    sys.exit('no')\n"), ("the == 0 polarity", run + "if r.returncode == 0:\n    sys.exit('no')\n"),
                      ("a result overwritten before the check", run + "r = subprocess.run(['other'])\n" + stop),
                      ("a check in another function", "def f():\n    " + run + "def g():\n    " + stop.replace("\n    ", "\n        ")),

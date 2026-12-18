@@ -2163,8 +2163,8 @@
       "tracker": "ledger W212B_ALMA_62_28_HOLD and W212B_GUARD_B_ENOS_1_18 (owed); readers-bofm Open-Work 'w342, w343, w345: CLEARED' item 1. Guard B not rebuilt; Alma 62:28's named hold stands (live 62:28 breaks before 'according to their desires', 29:5 joins)."
     },
     "w351": {
-      "status": "done",
-      "evidence": "atu-method 2-evidence/ud-tag-accuracy-2026-12-18.md {FW-SIZE-OUTER} keeps the came-to-pass convention and points at w351 with the GUM convention gap (d13a8b6); nothing moves."
+      "status": "owed",
+      "tracker": "ledger PARSE_CAME_TO_PASS_HEAD (54 clauses that depart from the convention w351 keeps). The citation in 2-evidence/ud-tag-accuracy-2026-12-18.md is corrected."
     },
     "w353": {
       "status": "owed",
