@@ -776,7 +776,12 @@ def _hook_cwd() -> str:
     if sys.stdin is None or sys.stdin.isatty():
         return ""
     try:
-        raw = sys.stdin.read()
+        _calibrate_payload()
+    except AssertionError as e:
+        print(f"loop_health: stdin reader failed calibration, treating as a hand run: {e}", file=sys.stderr)
+        return ""
+    try:
+        raw = _read_payload(sys.stdin.fileno(), 3.0)
     except Exception:
         return ""
     if not raw.strip():
@@ -785,6 +790,84 @@ def _hook_cwd() -> str:
         return (json.loads(raw) or {}).get("cwd", "") or ""
     except Exception:
         return ""
+
+
+def _read_payload(fd: int, wait: float) -> str:
+    """Read the hook's JSON payload without ever leaving a read pending on stdin.
+
+    The old `sys.stdin.read()` waited for end-of-file. A hook closes stdin, but a
+    command run inside a session can inherit a stdin that stays open with nothing
+    on it, and the read never returned (a 2026-12-15 run hung for 82 hours).
+    A reader thread is no cure on Windows: its pending read on the shared pipe
+    stalls every child that inherits stdin (git in cleared_vs_shipped.shipped_flags,
+    stack dump 2026-12-18). So: ask how many bytes are waiting (PeekNamedPipe,
+    or select on POSIX), read only those, stop when they parse as JSON, and give
+    up after `wait` seconds. A stdin that is not a pipe (a file, NUL) cannot block
+    for long, so it is read to its end."""
+    import time
+    deadline = time.time() + wait
+    buf = b""
+    if os.name == "nt":
+        import ctypes
+        import msvcrt
+        from ctypes import wintypes
+        handle = wintypes.HANDLE(msvcrt.get_osfhandle(fd))
+        peek = ctypes.windll.kernel32.PeekNamedPipe
+        while True:
+            avail = wintypes.DWORD(0)
+            if not peek(handle, None, 0, None, ctypes.byref(avail), None):
+                if ctypes.windll.kernel32.GetFileType(handle) == 3:   # FILE_TYPE_PIPE: writer closed
+                    return buf.decode("utf-8", errors="replace")
+                while True:                                           # a file or NUL: finite
+                    chunk = os.read(fd, 65536)
+                    if not chunk:
+                        return (buf).decode("utf-8", errors="replace")
+                    buf += chunk
+            if avail.value:
+                buf += os.read(fd, avail.value)
+                try:
+                    json.loads(buf.decode("utf-8"))
+                    return buf.decode("utf-8")
+                except ValueError:
+                    pass
+            elif time.time() >= deadline:
+                return buf.decode("utf-8", errors="replace")
+            else:
+                time.sleep(0.05)
+    import select
+    while True:
+        ready, _, _ = select.select([fd], [], [], max(0.0, deadline - time.time()))
+        if not ready:
+            return buf.decode("utf-8", errors="replace")
+        chunk = os.read(fd, 65536)
+        if not chunk:
+            return buf.decode("utf-8", errors="replace")
+        buf += chunk
+        try:
+            json.loads(buf.decode("utf-8"))
+            return buf.decode("utf-8")
+        except ValueError:
+            pass
+
+
+def _calibrate_payload() -> None:
+    """Must-find: a payload written to a pipe that stays open is read at once.
+    Must-not: an open pipe with nothing on it returns "" within the wait."""
+    import time
+    r, w = os.pipe()
+    os.write(w, b'{"cwd": "c:/x/atu-method"}')
+    t0 = time.time()
+    got = _read_payload(r, 2.0)
+    assert json.loads(got)["cwd"] == "c:/x/atu-method" and time.time() - t0 < 1.0, \
+        f"must-find: payload on an open pipe, got {got!r}"
+    r2, w2 = os.pipe()
+    t0 = time.time()
+    assert _read_payload(r2, 0.2) == "" and time.time() - t0 < 1.0, "must-not: open empty pipe returns empty"
+    for x in (w, r, w2, r2):
+        try:
+            os.close(x)
+        except OSError:
+            pass
 
 
 def main() -> int:

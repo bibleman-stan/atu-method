@@ -247,3 +247,15 @@ Asked whether the ship order was sound, atu-method told Stan the one-at-a-time r
 **The rule taken:** before calling a process rule a habit, read the contract that governs it (`4-process/bofm-release-train.md`) and grep the decision log by topic. This is now line 5 of the bofm-measurement-lane skill's ship-order block. m207 records the amendment. The missed review is m208.
 
 **What caught it:** the turn after, when Stan asked for the changes to be logged and atu-method opened the workflow document to record them.
+
+### [2026-12-18] The 82-hour hang, diagnosed twice wrong before a stack dump
+
+`loop_health.py` read its stdin to the end of input (it doubles as the SessionStart hook, which sends a JSON payload). A hook closes stdin, but a command run inside a session can inherit a stdin that stays open and empty, and the read never returned. That is how a 2026-12-15 one-off ran for 82 hours, and how a 2026-12-18 commit stalled behind it.
+
+- **First wrong diagnosis, given to Stan:** "piping its output hangs it". A timed probe refuted it: file, full pipe and early-closing pipe all finished in about 18 s.
+- **Second, a wrong fix:** reading stdin on a thread with a timeout. A stack dump showed the main thread blocked in `git show`. On Windows, the thread's pending read on the shared pipe stalls every child that inherits stdin.
+- **What worked:** a stack dump after a timeout (`faulthandler.dump_traceback_later`), then a reader that never leaves a read pending. It asks the pipe how many bytes are waiting, reads only those, and gives up after 3 s. It is calibrated in the script, and probed with an open empty stdin (23 s, no hang), an out-of-family hook payload held open (silent at once), and an in-family payload (reports).
+
+**The rule taken:** for a hang, take a stack dump before proposing a cause. A cause inferred from when it happens ("only with a pipe") is a guess. Default #7's "observe, don't infer" applies to hangs too.
+
+**Side find:** 19 stray grep watch processes from 2026-12-11 to 12-17, whose parent sessions had exited. Seventeen were readers-bofm's builders' and one was this session's (a 2026-12-14 output watch); all stopped by their owners. The last one readers-bofm could not trace closed on its own.
