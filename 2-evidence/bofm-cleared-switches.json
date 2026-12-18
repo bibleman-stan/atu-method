@@ -1488,6 +1488,12 @@
         "verses": "'For it came to pass' (4 sites), 'Yea and it came to pass' (4), 'Behold,' leads (about 40)",
         "status": "Owed (small). seam_sim has two frame-lead sets: frame_words (count) skips and/but/now/thus; frame_words_tok (w57 (d)'s frame list) skips and/but/now/for/yea/o and a comma-followed 'behold', with no 'thus'. A lead skipped by one and counted by the other makes the frame's length and the frame list disagree. Align them, but ground each lead on its own: 'now' and 'but' are cleared (da704d7, moderate); 'thus' is weak (one site); 'for' is a reason conjunction and 'behold' has w62's own ruling, so neither follows from the audit. Measure the line effect first.",
         "notes": []
+      },
+      "READER_VERDICT_NOT_READ_BY_ENGINE": {
+        "found": "2026-12-17 the regeneration dry run (readers-bofm): Alma 8:10 fails its lens check (i)",
+        "verses": "Alma 8:10 'Nevertheless Alma labored much in the spirit, / wrestling with God in mighty prayer' (a102 and a103: supplementive, all four readers); Alma 24:11 (a103 purpose verdict for W285_DISC)",
+        "status": "Owed. FW-SEAM-SA's w60 bullet sends a participle held only by the noun-phrase condition to the a70 readers, and 'the break is taken when both find the clause adds a circumstance'. The readers found it, but the engine has no way to read a per-site reader verdict, so it still joins 'wrestling'. Fix: a verdict file of reader-settled per-site classes (readers-a102/a103 ids), read by the participle step (and by W285_DISC for Alma 24:11), default-off, calibrated with Alma 8:10 as the must-find and a planted unsettled participle as the must-not. Alma 8:10 stays held until it ships and its lines pass the lens (break before 'wrestling'; 'prayer, that he would pour' kept together).",
+        "notes": []
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
