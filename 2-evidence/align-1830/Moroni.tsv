@@ -1,0 +1,95 @@
+verse	op	2020	1830
+1:1	insert		chapter i
+1:2	replace	exceedingly	exceeding
+2:1	insert		chapter ii
+2:2	insert		that
+2:2	replace	to	on
+2:2	delete	upon	
+3:1	insert		chapter iii
+3:1	replace	who	which
+4:1	insert		chapter iv
+4:1	insert		that
+4:1	delete	or	
+5:1	insert		chapter v
+6:1	insert		chapter vi
+6:3	replace	to	unto
+6:4	insert		that
+6:4	insert		the
+6:9	delete	to	
+7:1	insert		chapter vii
+7:3	replace	henceforth	hence forth
+7:11	replace	a	the
+7:16	replace	he	they
+7:16	replace	show	shew
+7:17	replace	do	doth
+7:17	replace	do	doth
+7:17	replace	who	which
+7:18	replace	judgment	judgement
+7:24	replace	divers	diverse
+7:26	replace	surely	suredly
+7:27	replace	have	hath
+7:27	insert		that
+7:27	replace	sat	set
+7:28	replace	who have	that hath
+7:28	replace	who	that
+7:29	insert		that
+7:29	replace	have	hath
+7:29	replace	have	hath
+7:30	replace	showing	shewing
+7:35	replace	show	shew
+7:35	replace	has	hath
+7:36	replace	have	hath
+7:36	replace	has	hath
+7:44	replace	in	of
+7:47	replace	him	them
+8:1	insert		chapter viii
+8:5	replace	have	has
+8:10	replace	those who	they which
+8:12	replace	changeable	changeble
+8:14	replace	need	needeth
+8:14	delete	of	
+8:16	replace	them	him
+8:20	replace	need	needeth
+8:20	replace	naught	nought
+8:21	replace	judgment	judgement
+8:22	replace	them	they
+8:24	insert		had not
+8:24	delete	not	
+8:27	replace	proven	proved
+8:29	replace	were	was
+8:29	replace	savior	saviour
+9:1	insert		chapter ix the second epistle of mormon to his son moroni
+9:1	delete	of	
+9:2	insert		the
+9:10	insert		that
+9:10	insert		that
+9:14	replace	judgment	judgement
+9:15	replace	judgment	judgement
+9:16	replace	who	which
+9:16	replace	whithersoever	withersoever
+9:19	replace	everything	every thing
+9:19	replace	suffering	sufferings
+9:19	replace	everything	every thing
+9:22	replace	behold	beold
+9:22	replace	will	would
+9:24	replace	deserted	dissented
+9:24	replace	desert	dissent
+9:25	replace	showing	shewing
+10:1	insert		chapter x
+10:1	replace	have	has
+10:2	insert		that
+10:4	insert		and
+10:7	replace	today	to day
+10:7	replace	tomorrow	to morrow
+10:8	replace	who	which
+10:11	replace	exceedingly	exceeding
+10:16	replace	divers	diverse
+10:17	replace	come	comes
+10:19	replace	today	to day
+10:21	replace	nowise	no wise
+10:23	replace	are	is
+10:26	replace	who	which
+10:27	replace	were	was
+10:29	replace	show	shew
+10:32	replace	nowise	no wise
+10:34	insert		the end

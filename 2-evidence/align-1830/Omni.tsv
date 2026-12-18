@@ -1,0 +1,20 @@
+verse	op	2020	1830
+1:1	insert		chapter i
+1:10	insert		i
+1:10	replace	my	mine
+1:12	replace	who	which
+1:14	replace	who were	which was
+1:14	insert		that
+1:16	replace	journeyed	journied
+1:16	replace	were	was
+1:17	replace	exceedingly	exceeding
+1:17	insert		not
+1:22	replace	are	is
+1:25	delete	and	
+1:25	replace	are	is
+1:26	replace	who	which
+1:27	replace	who	which
+1:27	replace	who	which
+1:28	insert		a
+1:30	replace	who	which
+1:30	replace	lie	lay
