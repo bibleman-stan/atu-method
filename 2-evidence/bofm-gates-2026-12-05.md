@@ -1737,3 +1737,5 @@ The first bundle under m207 (1). Built in readers-bofm's wt-bundle, off the live
 - **3 Ne 12:40:** FW-SHARED-WORD joins *will sue thee at the law and take away thy coat* (one helping verb written once; 5 and 4 words; an *if* clause is not one of w141's frames). The release's three-line version was lensed in an engine without FW. The verse keeps its live lines and counts as an FW verse; its hold lifts with no line change. The hold had masked FW's reach at ce4b624, and the bundle's attribution caught the interaction.
 
 **Go:** the real publish. Its reach must be exactly the 86 release verses at their lensed lines, 3 Ne 12:40 unchanged, and the 14 FW verses at their lensed lines.
+
+**Live 2026-12-18:** inputs 024d7e9, publish 6581506, sw v578. atu-method checked every verse against the lensed lines on bomreader.com: the 14 FW verses, the 86 release verses, and 3 Ne 12:40 at its held lines. All 101 match. The validator baseline went from 813 to 814 (polysyndetic chain at 3 Ne 18:32, Alma 44:15 and Hel 7:21; rule_17 at Alma 44:15; all on lensed lines) and was re-set under a99 on atu-method's read.
