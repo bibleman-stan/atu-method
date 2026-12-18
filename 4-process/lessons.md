@@ -225,3 +225,15 @@ Three checks gave a clean answer they had not earned:
 - a builder's first step is the line-effect estimate, and it stops and reports before writing a switch that would move nothing (now in readers-bofm's builder briefs).
 
 **What caught them:** readers-bofm's planted-error rerun, its trace of the four verses, and its builder's own estimate. All three were caught before any line moved.
+
+### [2026-12-17] A gate designed from a model of the engine, twice in an hour
+
+atu-method ruled the regeneration's input-break gate twice before a probe showed what the engine actually does:
+- First, a bar check keyed to score() alone. score() is one stage of the engine's verdict, not all of it: a later pass (DIRECT_SPEECH) takes seams score() bars (Alma 45:16).
+- Then a whole-layout agreement test ("would the engine break here with the break joined back"). The engine is built to rely on input breaks for clause seams, so that test blocked the corrected parse's ordinary clause breaks: the improvement the regeneration exists to deliver (25 of 42 verses).
+
+**The class:** ruling a mechanism's design from a picture of the code rather than from a probe of it. That is standing default #7's "STOP signal", committed by the ruler, not a builder.
+
+**The rule taken:** before ruling a gate over engine behaviour, ask for (or run) a probe over the actual population, here all 49 added breaks, and read its result first.
+
+**What caught it:** readers-bofm's builder, which probed every added break and refused to build past a contradiction instead of forcing the rule.
