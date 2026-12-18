@@ -8,6 +8,13 @@
       "source": "method-decision-log.md m208; 4-process/bofm-release-train.md Review",
       "held": null,
       "baseline": "before parallel books: the 2026-12-18 regeneration real publish ran about 01:12 to 03:16, about 2 h 4 min, single core (readers-bofm report); its dry run took about 2 h (Open-Work PUBLISH_RUNTIME, f1abbe6)"
+    },
+    {
+      "id": "m211-gate-live",
+      "due": "2026-12-25",
+      "what": "m211: the aging gate on ship commits goes live after one week of report-only; check readers-bofm built it and the owed register's oldest rows",
+      "source": "method-decision-log.md m211",
+      "held": null
     }
   ]
 }

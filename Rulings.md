@@ -7,7 +7,7 @@
 - **Links** are found by keyword (supersedes, replaces, reverses, amends, retires, in place of); a link the row does not state in those words is missing until the status file adds it.
 - Each ruling is a **summary** cut from its own row (≤ 170 characters); the full ruling, with Stan's words, is in the repo's Decision-Log.
 
-Counts: in force 520, amended 83, reversed 18, superseded 14, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 650.
+Counts: in force 523, amended 84, reversed 18, superseded 14, overtaken 7, retired 3, withdrawn 2, merged 2, obsolete 1; total 654.
 
 | # | date | ID | ruling | status | impl. | changed by · changes |
 |---|---|---|---|---|---|---|
@@ -568,7 +568,7 @@ Counts: in force 520, amended 83, reversed 18, superseded 14, overtaken 7, retir
 | 555 | 2026-12-13 | **m187** (atu-method) | Ruled by Stan, option (a): "m287 a", then "I meant 187" (typed in the atu-method session, 2026-12-13). Three kinds of setting stay apart in canon and code. A fixed … | in force | pending |  |
 | 556 | 2026-12-13 | **m188** (atu-method) | Ruled by Stan, option (a): "m188 a" (typed in the atu-method session, 2026-12-13). A1 is split. The describing part (a describing relative typed S-c and carrying m88's … | in force | applied |  |
 | 557 | 2026-12-13 | **m189** (atu-method) | Ruled by Stan, option (a): "let's adopt your suggestions and try to eliminate bottlenecks; make sure everything is well-documented" (typed in the atu-method session … | in force | applied |  |
-| 558 | 2026-12-13 | **m190** (atu-method) | Stan's direction, typed in the atu-method session: "i want to see IT largely/mostly doing things moving the website forward toward cleaner/better breaks" (IT = … | in force | pending |  |
+| 558 | 2026-12-13 | **m190** (atu-method) | Stan's direction, typed in the atu-method session: "i want to see IT largely/mostly doing things moving the website forward toward cleaner/better breaks" (IT = … | amended | pending | amended by m212 |
 | 559 | 2026-12-13 | **m191** (atu-method) | Stan's direction, typed in the readers-bofm session (queued message, 2026-12-13 22:57Z, verified in the readers-bofm session JSONL): "at this point, the only "my … | in force | - | amended w262 |
 | 560 | 2026-12-13 | **m192** (atu-method) | Ruled (a) , on atu-method's recommendation. The question, from m191: should the BoFM's pins, holds and overrides that rest only on an earlier Stan line or an engine line … | in force | - |  |
 | 561 | 2026-12-13 | **a80** (readers-bofm) | Ruled: yes . SEAM_EXCEPT_BUT ships: Mosiah 25:13 "conferred upon none but those who were descendants of Nephi." is one line (w50: "none but those" is one idea). … | in force | untracked |  |
@@ -657,7 +657,11 @@ Counts: in force 520, amended 83, reversed 18, superseded 14, overtaken 7, retir
 | 644 | 2026-12-18 | **m207** (atu-method) | Decided by atu-method under the m147 delegation: the order of operations for BoFM ships . Measured: a publish takes about 2 hours, about 90 minutes of it single-core … | in force | pending |  |
 | 645 | 2026-12-18 | **m208** (atu-method) | Ruled (a) . m147's one-week review (due 2026-12-13, never held) is answered: no second machine now. The measured bottleneck is publishing, about 2 hours a publish with … | in force | pending |  |
 | 646 | 2026-12-18 | **m209** (atu-method) | Ruled . The efficiency that counts is the time from Stan's flag to the fix being live, because a fast fix keeps his line of insight going within the day. Machine time is … | in force | pending |  |
-| 647 | 2026-12-18 | **m214** (atu-method) | Decided by atu-method under the m147 delegation and m209 (speed from flag to live), on an independent audit of why one verse took hours (Stan, typed in the atu-method … | in force | pending |  |
-| 648 | 2026-12-18 | **a105** (readers-bofm) | Ruled: take the pin off . Mosiah 18:13's pin (his 6-stan-edits round 1 hand edit, 2026-12-10, kept by name in a100) comes off, and the verse takes the rules' lines: the … | in force | pending |  |
-| 649 | 2026-12-18 | **a106** (readers-bofm) | Ruled: yes . .claude/worktrees is added to search.exclude and files.watcherExclude, and to a python.analysis.exclude that keeps Pylance's own defaults written out. | in force | applied |  |
-| 650 | 2026-12-18 | **w308** (atu-nlp-wiki) | Ruled (a): every bar is a very strong join, never absolute. It gives way only to a named exception, such as an interrupting piece or an aside (w108 (b) (2) at Alma 41:2 … | in force | untracked |  |
+| 647 | 2026-12-18 | **m210** (atu-method) | Decided by atu-method under the m147 delegation (Stan, typed in the atu-method session 2026-12-18: "your current batch of pending decisions are displeasing to me; they … | in force | pending |  |
+| 648 | 2026-12-18 | **m211** (atu-method) | Decided by atu-method under the m147 delegation (same direction). The aging gate: report-only for one week (the owed register already prints probes and owners at every … | in force | pending |  |
+| 649 | 2026-12-18 | **m212** (atu-method) | Decided by atu-method under the m147 delegation (same direction). One builder slot in three goes to the oldest owed item that moves no published line; amends m190. | in force | pending | amended m190 |
+| 650 | 2026-12-18 | **m213** (atu-method) | Decided by atu-method under the m147 delegation (same direction). A parse record that moves no published line ships on a mechanical gate (a byte-identical dry run … | in force | pending |  |
+| 651 | 2026-12-18 | **m214** (atu-method) | Decided by atu-method under the m147 delegation and m209 (speed from flag to live), on an independent audit of why one verse took hours (Stan, typed in the atu-method … | in force | pending |  |
+| 652 | 2026-12-18 | **a105** (readers-bofm) | Ruled: take the pin off . Mosiah 18:13's pin (his 6-stan-edits round 1 hand edit, 2026-12-10, kept by name in a100) comes off, and the verse takes the rules' lines: the … | in force | pending |  |
+| 653 | 2026-12-18 | **a106** (readers-bofm) | Ruled: yes . .claude/worktrees is added to search.exclude and files.watcherExclude, and to a python.analysis.exclude that keeps Pylance's own defaults written out. | in force | applied |  |
+| 654 | 2026-12-18 | **w308** (atu-nlp-wiki) | Ruled (a): every bar is a very strong join, never absolute. It gives way only to a named exception, such as an interrupting piece or an aside (w108 (b) (2) at Alma 41:2 … | in force | untracked |  |

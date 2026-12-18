@@ -1009,6 +1009,22 @@
     "m214": {
       "status": "owed",
       "tracker": "readers-bofm: reuse + determinism rerun first, gate scripts into the repo, post-engine publishes wait; atu-method: §7.3 audit of the scoped v5 recheck design; release-train §6"
+    },
+    "m210": {
+      "status": "owed",
+      "tracker": "readers-bofm: relative-word tagging as a layer on the current parse, after the W300 / ACL batches"
+    },
+    "m211": {
+      "status": "owed",
+      "tracker": "aging gate live 2026-12-25 (reviews-due); report-only until then via the owed register"
+    },
+    "m212": {
+      "status": "owed",
+      "tracker": "readers-bofm builder queue: one slot in three to the oldest line-neutral owed item"
+    },
+    "m213": {
+      "status": "owed",
+      "tracker": "readers-bofm: zero-reach parse records ship on the mechanical gate from the W300 bundle"
     }
   }
 }
