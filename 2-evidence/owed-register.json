@@ -937,11 +937,15 @@
       "id": "SEAM_LEST_FEAR_LIST_MISSES",
       "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
       "filed": "2026-12-12",
-      "moved": "2026-12-15",
+      "moved": "2026-12-18",
       "parked": "",
-      "reach_verses": null,
+      "reach_verses": 5,
+      "probe": {
+        "done": false,
+        "evidence": "verses still breaking before 'lest' in v5-published: 1_nephi 18:10, 1_nephi 20:5, alma 36:11, alma 50:28, helaman 4:20"
+      },
       "age_days": 6,
-      "idle_days": 3
+      "idle_days": 0
     },
     {
       "id": "SEAM_LEST_FEAR_CALIBRATION_VACUOUS",
@@ -1087,11 +1091,11 @@
       "id": "CALIBRATION_ON_FROZEN_GOLD",
       "owner": "readers-bofm",
       "filed": "2026-12-16",
-      "moved": "2026-12-17",
+      "moved": "2026-12-18",
       "parked": "",
       "reach_verses": null,
       "age_days": 2,
-      "idle_days": 1
+      "idle_days": 0
     },
     {
       "id": "HE_WHO_IDENTIFYING",
@@ -1217,11 +1221,11 @@
       "id": "FRONTED_OBJ_CUT_FROM_VERB",
       "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
       "filed": "2026-12-16",
-      "moved": "2026-12-16",
+      "moved": "2026-12-18",
       "parked": "",
       "reach_verses": null,
       "age_days": 2,
-      "idle_days": 2
+      "idle_days": 0
     },
     {
       "id": "W53_EVEN_AFTERTHOUGHT_NOT_TAKEN",
@@ -1434,6 +1438,26 @@
       "moved": "2026-12-18",
       "parked": "",
       "reach_verses": 130,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "AS_IT_WERE_JOIN_NOT_LIVE",
+      "owner": "readers-bofm (trace why the w173 (1) join does not reach it; atu-method gates)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 1,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "W171_STAND_IS_LOCATION",
+      "owner": "readers-bofm (reach report: which of the 4 are stand sites; whether Mosiah 7:8 rests on w171; _W171_GOAL admits before/upon)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 4,
       "age_days": 0,
       "idle_days": 0
     }

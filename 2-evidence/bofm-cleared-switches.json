@@ -1228,9 +1228,11 @@
         "status": "shipped list is lexical (governor lemma only). RULED 2026-12-12: w299 (a), Stan: a fear-lest clause is a required content clause (FW-THAT-CONTENT); build the structural test; five breaking verses join (1 Ne 18:10, 1 Ne 20:5, Alma 36:11, Alma 50:28, Hel 4:20).",
         "exit": "structural rule: lest clause is content when its governor is an apprehension/guard predicate or a light frame whose obl/nsubj is the noun fear/dread, and the complement slot is not filled by a to-infinitive. Needs reach run and both lenses.",
         "notes": [
-          "2026-12-15 reconciliation: still-open. w299 (a) (a fear-lest clause is a required content clause; five verses join) is not built. All five named verses still break before 'lest' in v5. LEST_FEAR is still lexical (LEST_FEAR_LEMMAS). Receipt: seam_sim.py:4358-4359 LEST_FEAR = True; LEST_FEAR_LEMMAS = frozenset({...}); v5 1 Ne 18:10 'began to fear exceedingly / lest the Lord', 1 Ne 20:5 'for fear / lest thou', Alma 36:11 'amazement / lest', Alma 50:28 'fearful / lest', Hel 4:20 'great fear, / lest'; log grep w299: none Remaining: The structural lest-content rule, reach run and both lenses; the five verses join"
+          "2026-12-15 reconciliation: still-open. w299 (a) (a fear-lest clause is a required content clause; five verses join) is not built. All five named verses still break before 'lest' in v5. LEST_FEAR is still lexical (LEST_FEAR_LEMMAS). Receipt: seam_sim.py:4358-4359 LEST_FEAR = True; LEST_FEAR_LEMMAS = frozenset({...}); v5 1 Ne 18:10 'began to fear exceedingly / lest the Lord', 1 Ne 20:5 'for fear / lest thou', Alma 36:11 'amazement / lest', Alma 50:28 'fearful / lest', Hel 4:20 'great fear, / lest'; log grep w299: none Remaining: The structural lest-content rule, reach run and both lenses; the five verses join",
+          "2026-12-18 (atu-nlp-wiki 89932ff, checked by atu-method in v5-published): the w299 join is still owed - 1 Ne 18:10, 1 Ne 20:5, Alma 36:11, Alma 50:28 and Hel 4:20 break before 'lest'. w299 relabelled: CGEL makes lest adversative (p.1000) with one meaning (p.730), so the split stays Stan's extension with partial support. Owed-register probe added."
         ],
-        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "reach_verses": 5
       },
       "SEAM_LEST_FEAR_CALIBRATION_VACUOUS": {
         "found": "2026-12-12 readers-bofm undo release e2c16a7 (atu-method two-lens audit)",
@@ -1481,7 +1483,9 @@
         "found": "2026-12-16 NOUN_APPOS_DOUBT_JOIN verse gate (gates sec. 113), atomicity lens",
         "verses": "Moroni 2:2 'that to him upon whom ye shall lay your hands, / ye shall give…'; Alma 56:43 'whether they were overtaken by Antipus / we knew not' (both held at published lines)",
         "status": "Owed. A fronted object is cut from the verb it waits for, against FW-BAR-COMP's 'its object, a fronted object included (m104)' and FW-SEAM-SD's 'never a fronted object waiting for its verb' (the Mosiah 18:3 shape). Next: readers-bofm traces which step takes each break, and a reach for the class.",
-        "notes": [],
+        "notes": [
+          "2026-12-18: Alma 43:10 published with a break inside its fronted object (m97 bars it): 'that whosoever should worship God in spirit / and in truth, ... the Lamanites would destroy'. It is a w350 site (fronted object with a gap), so it is held until w350 is ruled."
+        ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "W53_EVEN_AFTERTHOUGHT_NOT_TAKEN": {
@@ -1656,6 +1660,20 @@
         "reach_verses": 130,
         "status": "Owed (lever 2). Estimate: about 13.6% of the 970 acl tokens, so about 130 (95% range about 70-240); verses may hold several, so the count is tokens as an upper bound. Route: a calibrated detector for the deterministic sub-shapes first (whereby / whereof / as relatives -> acl:relcl), then two line-blind readers for the rest, udtools gate, a dry run for the layout reach, lens on the movers.",
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
+      },
+      "AS_IT_WERE_JOIN_NOT_LIVE": {
+        "found": "2026-12-18 atu-nlp-wiki class re-audit (89932ff), checked by atu-method in v5-published",
+        "verses": "Mosiah 27:11 'and he descended / as it were in a cloud;' - published split although w173 (1) joins it (FW-AS-IF)",
+        "reach_verses": 1,
+        "owner": "readers-bofm (trace why the w173 (1) join does not reach it; atu-method gates)",
+        "status": "Owed: trace and fix. The join rests on w173 (1) (Stan's own ruling), not on FW-AS-IF's as-if ground (style disjunct, Quirk p.1074 Note [e])."
+      },
+      "W171_STAND_IS_LOCATION": {
+        "found": "2026-12-18 atu-nlp-wiki class re-audit (89932ff)",
+        "verses": "w171 (3)'s added verbs joined 4 verses; Mosiah 7:8 'and they stood before the king, and were permitted' (joined at 9 words) may rest on w171; about 15 stand + place + and V pairs by text scan; bow ... before (1 Ne 7:20, Mosiah 20:25) raises the same question",
+        "reach_verses": 4,
+        "owner": "readers-bofm (reach report: which of the 4 are stand sites; whether Mosiah 7:8 rests on w171; _W171_GOAL admits before/upon)",
+        "status": "Owed: reach first. Class correction: stand is a stance verb whose before / upon phrases are locations (Quirk pp.205, 1381; CGEL pp.258, 307), not goals. The verb list stands until Stan rules; the wiki opens an entry after the reach."
       }
     },
     "prune_ordered": "Stan 2026-12-10, in the atu-nlp-wiki session: \"yes, have method prune the old backlog\" (verified there). Run after the builds in flight (w205, w208, w211, w212, w215, w218). Check each open class, and the matching items in readers-bofm Open-Work, against the current engine and published text. Close only what is shipped, overtaken by a later ruling, or no longer reproducible, each with its reason and commit or w-ID, moved to defect_classes_closed. Unsure stays open, marked unverified. A class needing a ruling goes to Pending-Decisions. No rule or published line changes. Then tell Stan how many remain and which matter most. Open at the time of the order: 165."
@@ -1741,7 +1759,8 @@
     "about": "Actions owed the moment an unaudited wiki ruling passes its audit. Nothing here is built or relayed as a build before then; loop_health warns while any remain.",
     "w349_w350": [
       "HOLD (atu-nlp-wiki 2026-12-18, its grounding audit): no new BoFM ship that touches Alma 47:2, Alma 7:16, or any 'whosoever ... the same' site until w349 (re-ruling w241) and w350 (re-ruling w329 (c2)) are ruled by Stan. Already-live lines stay as they are.",
-      "Then: the wiki's class corrections to w299, w327, w173 (1) and w171 (3), and the SEAM_W320 scope question (Quirk p.1125: only having/being -ing clauses are unambiguously supplementive right after a noun), go through atu-method's usual gate before any engine change."
+      "Then: the wiki's class corrections to w299, w327, w173 (1) and w171 (3), and the SEAM_W320 scope question (Quirk p.1125: only having/being -ing clauses are unambiguously supplementive right after a noun), go through atu-method's usual gate before any engine change.",
+      "Added 2026-12-18 (atu-nlp-wiki 89932ff): hold Alma 34:13 with Alma 47:2 until w349; hold Alma 43:10 (a whosoever fronted object, not caught by the 'whosoever ... the same' check) until w350; hold FW-KEEP-JD's 'reaching whatsoever and whosoever is ours', FJ_RESUMPTIVE_OBJ and CLAUSE_SEAM_TYPED_AS_MEMBER until w350."
     ]
   },
   "defect_classes_closed": {

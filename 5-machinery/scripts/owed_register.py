@@ -104,11 +104,37 @@ def probe_lda_wave3():
     return n >= 21, f"ledger.jsonl records tagged lda-wave3: {n} (21 of 24 verses to restore)"
 
 
+LEST_VERSES = [("1_nephi", "18:10"), ("1_nephi", "20:5"), ("alma", "36:11"), ("alma", "50:28"), ("helaman", "4:20")]
+
+
+def _verse_lines(book_key: str, ref: str) -> list:
+    d = BOFM / "data" / "text-files" / "v5-published"
+    f = next((x for x in d.glob("*.txt") if book_key in x.name.lower()), None)
+    if not f:
+        return []
+    out, on = [], False
+    for line in f.read_text(encoding="utf-8").splitlines():
+        if line.strip() == ref:
+            on = True
+            continue
+        if on and re.fullmatch(r"\d+:\d+", line.strip()):
+            break
+        if on and line.strip():
+            out.append(line.strip())
+    return out
+
+
+def probe_lest():
+    broken = [f"{b} {r}" for b, r in LEST_VERSES if any(l.lower().startswith("lest") for l in _verse_lines(b, r))]
+    return not broken, f"verses still breaking before 'lest' in v5-published: {', '.join(broken) or 'none'}"
+
+
 PROBES = {
     "W300_RELATIVE_THAT_NOT_APPLIED": probe_w300,
     "PARSE_REPAIRS_OVERWRITE_AUDIT": probe_audit_guard,
     "PARSE_WORDS_BEHIND_TEXT": probe_words_behind,
     "PARSE_CACHE_PROVENANCE": probe_lda_wave3,
+    "SEAM_LEST_FEAR_LIST_MISSES": probe_lest,
 }
 
 
