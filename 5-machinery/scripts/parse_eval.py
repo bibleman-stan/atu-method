@@ -461,8 +461,11 @@ def calibrate() -> None:
     assert [(c["head"], c["audit"], c["b"]) for c in o4] == [(good[3]["head"], True, [])] and not merge(lost, lost)[1], "must-find: a clause only an audit reader marked"
     assert not merge({x["id"]: good}, lost, [{x["id"]: good}])[1][0].get("audit") and not merge(lost, lost, [lost])[1], "a clause a main reader marked is no audit case"
     o5 = merge(lost, lost, [{x["id"]: good}, {x["id"]: good[::-1]}])[1][0]
-    assert [p_[0] for p_ in proposals(o5)] == [o5["a"], o5["a"], []] and [p_[0] for p_ in proposals(o4[0])] == [o4[0]["a"], []], "must-find: 'no clause' stands beside the audit readers' answers"
+    assert [p_[0] for p_ in proposals(o5)] == [o5["a"], []] and [p_[0] for p_ in proposals(o4[0])] == [o4[0]["a"], []], "must-find: 'no clause' stands beside the audit readers' answers"
     assert len(proposals({"a": [("acl", 4)], "b": [], "unsure": [False, False]})) == 2, "a case of the main readers has their two answers"
+    assert proposals({"a": [("acl", 4)], "b": [("acl", 4)], "unsure": [True, False]}) == [([("acl", 4)], False)], "one answer two gave stands once"
+    this, that = C(9, "advcl", 7, ("acl", 4)), C(9, "acl", 4, ("advcl", 7))
+    assert twice([{x["id"]: good[:3] + [this]}, {x["id"]: [that] + good[2::-1]}]), "must-find: a copy with its clauses and answers in another order"
     assert twice([lost, {**lost}]) and not twice([lost, {x["id"]: good}]) and not twice([{}, {}]), "one reader given twice"
     late = key(items, d3, o4, [{"case": f"{x['id']}:{good[3]['head']}", "none": True}])[0][x["id"]][good[3]["head"]]
     assert (late["status"], late["audit_only"]) == ("none", True) and agreement({**lost, "S999": good}, lost) == agreement(lost, lost), "only sentences both hold are compared"
@@ -555,15 +558,20 @@ def answers(items: dict, where: str, need=None) -> tuple:
 
 
 def twice(read: list) -> bool:
-    """read: what was read from each input. A reader given twice would look like two who agree."""
-    return any(a and a == b for i, a in enumerate(read) for b in read[:i])
+    """read: what was read from each input. A reader given twice would look like two who agree. The order of clauses or of a clause's answers
+    does not make a copy another reader."""
+    flat = [{i: sorted((c["head"], sorted(set(norm(c))), bool(c.get("unclear")), c.get("rule") or 0) for c in s) for i, s in X.items()} for X in read]
+    return any(a and a == b for i, a in enumerate(flat) for b in flat[:i])
 
 
 def proposals(c: dict) -> list:
     """The answers the third reader chooses among, before they are shuffled. For a clause only an audit reader marked, "no clause" is one of
-    them, since neither main reader saw one there, even when both audit readers agree."""
-    two = [(c["a"], c["unsure"][0]), (c["b"], c["unsure"][1])]
-    return two if not c.get("audit") else [x for x in two if x[0]] + [([], False)]
+    them, since neither main reader saw one there, even when both audit readers agree. Each answer stands once, so the page never tells that two
+    gave it; "not sure" stays only where everyone who gave it was not sure."""
+    each = defaultdict(list)
+    for v, unsure in [(c["a"], c["unsure"][0]), (c["b"], c["unsure"][1]), ([], False)][:3 if c.get("audit") else 2]:
+        each[tuple(v)].append(unsure)
+    return [(list(v), all(u)) for v, u in each.items()]
 
 
 def main() -> int:
