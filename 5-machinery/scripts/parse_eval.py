@@ -199,6 +199,11 @@ def norm(c: dict) -> list:
     return [(x["label"], x["to"]) for x in [c] + (more if isinstance(more, list) else [more])]
 
 
+def firsts(acc: list, *said) -> dict:
+    """For a mark with more than one accepted answer: the answer each reader put first. Two when the two main readers agree on the set but not on its first."""
+    return {"first": sorted({x[0] for x in said}, key=str)} if len(acc) > 1 else {}
+
+
 def misfit(lab, to, head, n: int) -> bool:
     """The one test of an answer, for the readers, the third reader and the key: is this no label, no word, or a word hung on itself?"""
     return lab not in LABELS or type(to) is not int or not 0 <= to <= n or to == head or (to == 0) != (lab == "root")
@@ -257,7 +262,7 @@ def merge(A: dict, B: dict, audits: list = ()) -> tuple:
             rules = sorted({c["rule"] for c in two if c.get("rule")})
             say = [sorted(set(norm(x[h]))) if h in x else [] for x in (a, b)]
             if len(two) == 2 and say[0] == say[1] and not any(c.get("unclear") for c in two):
-                done[i][h] = {"accept": say[0], "status": "agreed", "rules": rules}
+                done[i][h] = {"accept": say[0], **firsts(say[0], *map(norm, two)), "status": "agreed", "rules": rules}
             else:
                 open_.append({"id": i, "head": h, "a": say[0], "b": say[1], "unsure": [bool(x.get(h, {}).get("unclear")) for x in (a, b)], "rules": rules})
         extra = [{c["head"]: c for c in X.get(i, ())} for X in audits]
@@ -307,7 +312,7 @@ def key(items: dict, done: dict, open_: list, adj: list) -> tuple:
         if bool(acc) + bool(r.get("none")) + bool(r.get("unresolved")) != 1 or not (r.get("rule") is None or type(r["rule"]) is int and 1 <= r["rule"] <= ENTRIES):
             bad.append(f"{k}: needs exactly one of accept, none, unresolved, and a rule that is on the sheet or none")
             continue
-        out.setdefault(i, {})[int(h)] = {"accept": acc, "status": "unresolved" if r.get("unresolved") else "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated", "rules": sorted({*rules[k], *([r["rule"]] if r.get("rule") else [])}), "decided_by": r.get("rule"), **({"audit_only": True} if k in late else {})}
+        out.setdefault(i, {})[int(h)] = {"accept": acc, **firsts(acc, [(x["label"], x["to"]) for x in r.get("accept") or []]), "status": "unresolved" if r.get("unresolved") else "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated", "rules": sorted({*rules[k], *([r["rule"]] if r.get("rule") else [])}), "decided_by": r.get("rule"), **({"audit_only": True} if k in late else {})}
     return out, bad or unfit(list(items.values()), out)
 
 
@@ -329,7 +334,7 @@ def revise(items: dict, gold: dict, rows_: list) -> tuple:
         if does == ["keep"]:
             kept.add((i, h))
             continue
-        new = {"accept": acc, "status": "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated"}
+        new = {"accept": acc, **firsts(acc, [(x["label"], x["to"]) for x in r.get("accept") or []]), "status": "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated"}
         if was and set(map(tuple, was["accept"])) == set(acc) and (was["status"] == "none") == (new["status"] == "none"):
             bad.append(f"{k}: changes nothing")
             continue
@@ -396,6 +401,11 @@ def locate(x: dict, verses: dict):
     return {h - a: (lab, to if to <= 0 else to - a if a < to <= a + n else -1) for h, (lab, to) in got.items() if a < h <= a + n}
 
 
+def lead(gold: dict) -> dict:
+    """One sentence's key with only the first accepted answer of each mark (atu-nlp-wiki, 2026-12-19), to bound what the second answers are worth."""
+    return {h: {**g, "accept": g.get("first", g["accept"])} for h, g in gold.items()}
+
+
 def tally(got: dict, gold: dict) -> Counter:
     """One sentence. gold: head -> {"accept", "status"}; an unresolved word counts neither way."""
     c = Counter()
@@ -447,7 +457,11 @@ def score(items: list, gold: dict, verses: dict, lean=frozenset()) -> tuple:
     for k in cover:
         tot = sum((tally(per[x["id"]], gold[x["id"]]) for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k), Counter())
         mine = [tally(per[x["id"]], gold[x["id"]]) for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k]
-        out[k] = {"f1_interval_95": spread(mine), "coverage": dict(cover[k]), **{m: prf(tot, m) for m in ("found", "label", "attachment", "strict")}, "labels": {m: prf(tot, m) for m in LABELS}}
+        one = sum((tally(per[x["id"]], lead(gold[x["id"]])) for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k), Counter())
+        twos = [v for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k for v in gold[x["id"]].values() if len(v["accept"]) > 1]
+        out[k] = {"first_answer_only": {"marks_with_two_or_more_answers": len(twos), "of_them_the_readers_differ_on_the_first": sum(len(v.get("first", v["accept"])) > 1 for v in twos),
+                                        **{m: prf(one, m)["f1"] for m in ("found", "label", "attachment", "strict") + MAIN}},
+                  "f1_interval_95": spread(mine), "coverage": dict(cover[k]), **{m: prf(tot, m) for m in ("found", "label", "attachment", "strict")}, "labels": {m: prf(tot, m) for m in LABELS}}
     return out, per
 
 
@@ -539,6 +553,11 @@ def calibrate() -> None:
     adj = [row(4, none=True), row(7, accept=[{"label": "conj", "to": 5}]), row(9, accept=[{"label": "advcl", "to": 7}, {"label": "acl", "to": 4}])]
     K, bad = key(items, done, open_, adj)
     assert bad == [] and [K[x["id"]][h]["status"] for h in (2, 4, 5, 7, 9)] == ["agreed", "none", "agreed", "adjudicated", "several"], (K, bad)
+    assert K[x["id"]][9]["accept"] == [("acl", 4), ("advcl", 7)] and K[x["id"]][9]["first"] == [("advcl", 7)] and "first" not in K[x["id"]][7], "the third reader's first answer is kept apart from the sorted set"
+    assert lead(K[x["id"]])[9]["accept"] == [("advcl", 7)] and lead(K[x["id"]])[7] == K[x["id"]][7]
+    assert (tally({9: ("acl", 4)}, K[x["id"]])["strict", "tp"], tally({9: ("acl", 4)}, lead(K[x["id"]]))["strict", "tp"], tally({9: ("advcl", 7)}, lead(K[x["id"]]))["strict", "tp"]) == (1, 0, 1), "a second answer earns nothing when only first answers count"
+    both = [merge({x["id"]: good[:3] + [C(9, *u)]}, {x["id"]: good[:3] + [C(9, *v)]})[0][x["id"]][9]["first"] for u, v in (((("advcl", 7, ("acl", 4)),) * 2)[0:2], (("advcl", 7, ("acl", 4)), ("acl", 4, ("advcl", 7))))]
+    assert both == [[("advcl", 7)], [("acl", 4), ("advcl", 7)]], both
     assert key(items, done, open_, adj[1:])[1] and key(items, done, open_, adj[:2] + [row(9)])[1] and key(items, done, open_, adj[:2] + [row(9, none=True, unresolved=True)])[1], "must-find: a case missing, empty or answered twice"
     ruled = {x["id"]: [{**c, "rule": 8} if c["head"] in (5, 9) else c for c in good]}
     d2, o2 = merge(ruled, B)
@@ -807,7 +826,7 @@ def main() -> int:
         print(f"decided by entries {ADDED} to {ENTRIES}:", sum((v.get("decided_by") or 0) >= ADDED for s in K.values() for v in s.values()))
         print(dict(Counter(v["status"] for s in K.values() for v in s.values())), *([] if a.revise and not a.out else ["sha256", _load("lens_packet").digest(out.read_bytes())]))
         return 0
-    K = {i: {int(h): {**v, "accept": [tuple(x) for x in v["accept"]]} for h, v in s.items()} for i, s in get(a.args[1]).items()}
+    K = {i: {int(h): {**v, **{f: [tuple(x) for x in v[f]] for f in ("accept", "first") if f in v}} for h, v in s.items()} for i, s in get(a.args[1]).items()}
     if a.do == "again":
         page, n = again(items, K)
         fresh(a.out, page)

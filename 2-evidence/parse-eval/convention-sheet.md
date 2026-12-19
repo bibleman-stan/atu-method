@@ -137,6 +137,14 @@ Two subtypes are folded in: `csubj:pass` counts as `csubj`, and `advcl:relcl` co
 56. **A later *and* clause after a *that* or *for* clause, inner or outer set:** by sense; give both where sense allows both. *Ground: Ours.*
 57. **A *for* clause after two parallel main clauses:** on the one it explains; if it explains both, on the first, and the nearer is also accepted. **A second *for* clause:** on the predicate it explains; give both where sense allows both. *Ground: Ours.*
 
+**How these entries were read** where they are silent (atu-nlp-wiki, 2026-12-19). The next version of the key reads them the same way.
+
+- **Entries 40 and 50**, a second *that* clause of purpose with no joining word: where the two are parallel, entry 50's marks, and `advcl` is also accepted. Where the second serves the first, or is a result, entry 40.
+- **Entry 56** after *it came to pass that …*: both marks only where the later *and* clause is a comment, not the next event.
+- **Entry 56** also holds for a *but* clause in the same set.
+- **Entry 49**, a second content clause joined the same way: `conj` of the noun first; the first content clause is also accepted.
+- **Entry 53:** a *with* phrase counts as one of the two parts.
+
 ## 5. How the sheet is used
 
 - Where an entry says a second answer is "also accepted" or "accepted", give both: the first in the entry as your answer, the other in `"or"`. Scoring takes either.
