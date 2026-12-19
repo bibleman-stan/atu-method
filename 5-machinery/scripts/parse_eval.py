@@ -41,7 +41,8 @@ STATES = ("naked alive dead weary faint sick lame blind deaf dumb drunk drunken 
           "miserable wretched happy cold hot dry wet pale speechless prostrate helpless childless barren white filthy bare barefoot safe secure unspotted unharmed unhurt").split()
 AGAIN = {
     45: re.compile(r"\bnay\b", re.I),
-    46: re.compile(r"\b" + BE + r"(?: [\w']+){0,3} (?:here|there) (?:in|at|on|upon|among|amongst|by|before|with|within|under|beneath|above|beyond|unto|near|round)\b|\b(?:so|thus) " + BE + r"\b|\b" + BE + r"(?: [\w']+){0,2} (?:so|thus)\b(?! [\w']+(?:ly|ed)\b)", re.I),
+    46: re.compile(r"\b" + BE + r"(?: [\w']+){0,3} (?:here|there) (?:in|at|on|upon|among|amongst|by|before|with|within|under|beneath|above|beyond|unto|near|round)\b|\b(?:so|thus) " + BE + r"\b|\b" + BE + r"(?: [\w']+){0,2} (?:so|thus)\b(?! [\w']+(?:ly|ed)\b)"
+                   + r"|\b(?:that|who|whom|what|which|this|these|those|i|he|him|she|her|we|us|they|them|thou|ye) (?:it|this|that) " + BE + r"\b|\b(?:it|i|he|she|we|they|this|that|thou|ye)(?: not)? " + BE + r"(?: not)? (?:i|me|he|him|she|her|we|us|they|them|thou|thee|ye|this|that|these|those)\b", re.I),
     49: re.compile(r"\band(?: also)? that\b", re.I),
     52: re.compile(r"\b(?:" + "|".join(STATES) + r")\b", re.I),
     54: re.compile(r"\b(?:cause|reason)s? (?:that|why|wherefore)\b", re.I)}
@@ -303,18 +304,23 @@ def key(items: dict, done: dict, open_: list, adj: list) -> tuple:
 def revise(items: dict, gold: dict, rows_: list) -> tuple:
     """The key after a new version of the sheet: each row replaces the mark on one word, or adds one, and names the entry that calls for it.
     What stood there before is kept beside it, so that a change of rule never looks like a reader's answer."""
-    out, bad, seen = {i: dict(v) for i, v in gold.items()}, [], set()
+    out, bad, seen, kept = {i: dict(v) for i, v in gold.items()}, [], set(), set()
     for r in rows_:
         k = str(r.get("case"))
-        m, acc = re.fullmatch(r"(\w+):(\d+)", k), sorted({(x.get("label"), x.get("to")) for x in r.get("accept") or []}, key=str)
-        if not m or m.group(1) not in gold or k in seen or bool(acc) + bool(r.get("none")) != 1 or type(r.get("rule")) is not int or not 1 <= r["rule"] <= ENTRIES:
-            bad.append(f"{k}: needs a sentence of the sample, one row, accept or none, and the entry that calls for it")
+        m, acc = re.fullmatch(r"(\w+):([1-9]\d*)", k), sorted({(x.get("label"), x.get("to")) for x in r.get("accept") or []}, key=str)
+        does = [f for f in ("accept", "none", "keep") if f in r]
+        if (not m or m.group(1) not in gold or k in seen or len(does) != 1 or set(r) != {"case", "rule", *does} or not (acc if does == ["accept"] else r[does[0]] is True)
+                or type(r["rule"]) is not int or not 1 <= r["rule"] <= ENTRIES):
+            bad.append(f"{k}: needs a sentence of the sample, one row, exactly one of accept, none and keep, and the entry that calls for it")
             continue
         seen.add(k)
         i, h = m.group(1), int(m.group(2))
         was = out[i].get(h)
+        if does == ["keep"]:
+            kept.add((i, h))
+            continue
         new = {"accept": acc, "status": "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated"}
-        if was and sorted(map(tuple, was["accept"])) == acc and (was["status"] == "none") == (new["status"] == "none"):
+        if was and set(map(tuple, was["accept"])) == set(acc) and (was["status"] == "none") == (new["status"] == "none"):
             bad.append(f"{k}: changes nothing")
             continue
         if not was and not acc:
@@ -322,6 +328,14 @@ def revise(items: dict, gold: dict, rows_: list) -> tuple:
             continue
         out[i][h] = {**new, "rules": sorted({*(was or {}).get("rules", []), r["rule"]}), "decided_by": r["rule"], "revised_from": {"accept": was["accept"], "status": was["status"]} if was else None,
                      **({"audit_only": True} if (was or {}).get("audit_only") else {})}
+    moot, off = {(i, h) for i, h in kept}, lambda i, to: out[i].get(to, {}).get("status") == "none" and out[i][to].get("revised_from")
+    for i, v in out.items():
+        for h, c in v.items():
+            on = [to for _, to in c["accept"] if off(i, to)]
+            moot -= {(i, h)} if on else set()
+            if on and (i, h) not in kept:
+                bad.append(f'{i}:{h}: hangs on word {on[0]}, which no longer heads a clause. Give it a new row, or, if it belongs on that word all the same, {{"case": "{i}:{h}", "keep": true, "rule": n}}')
+    bad += [f"{i}:{h}: keep is only for a clause that hangs on a head this revision took away" for i, h in sorted(moot)]
     return out, bad or unfit(list(items.values()), out)
 
 
@@ -334,7 +348,7 @@ def again(items: dict, gold: dict) -> tuple:
             continue
         n.update(why)
         w = x["shown"]
-        marks = [f"  {h} ({w[h - 1]}): " + ("no clause" if not v["accept"] else " or ".join(f"{a} to {b}" + (f" ({w[b - 1]})" if b else "") for a, b in v["accept"])) for h, v in sorted(gold[i].items())]
+        marks = [f"  {h} ({w[h - 1]}): " + ("not settled" if v["status"] == "unresolved" else "no clause" if not v["accept"] else " or ".join(f"{a} to {b}" + (f" ({w[b - 1]})" if b else "") for a, b in v["accept"])) for h, v in sorted(gold[i].items())]
         page.append(f"## {i}   look for: {', '.join(f'entry {e}' for e in why)}\n" + " ".join(f"{k}.{y}" for k, y in enumerate(w, 1)) + "\n" + "\n".join(marks) + "\n")
     return "\n".join(page), {**{e: n[e] for e in AGAIN}, "sentences": len(page)}
 
@@ -546,10 +560,23 @@ def calibrate() -> None:
     for why, rs in (("no entry named", [row(9, none=True)]), ("changes nothing", [row(7, accept=[{"label": "conj", "to": 5}], rule=52)]), ("twice", [row(9, none=True, rule=53)] * 2), ("nothing to take away", [row(1, none=True, rule=53)]),
                     ("no such sentence", [{"case": "S999:2", "none": True, "rule": 53}]), ("a second root", [row(9, accept=[{"label": "root", "to": 0}], rule=52)]), ("a word that is not there", [row(12, accept=[{"label": "acl", "to": 2}], rule=52)])):
         assert revise(items, K, rs)[1], f"must-find: a revision with {why}"
+    under = {x["id"]: {**K[x["id"]], 8: {"accept": [("advcl", 9)], "status": "adjudicated", "rules": []}}}
+    assert "no longer heads" in revise(items, under, [row(9, none=True, rule=53)])[1][0], "must-find: a clause left on a word that is no longer a head"
+    assert not revise(items, under, [row(9, none=True, rule=53), row(8, accept=[{"label": "advcl", "to": 5}], rule=53)])[1], "must-not: the clause moved along with its head"
+    stay = {"case": f"{x['id']}:8", "keep": True, "rule": 53}
+    assert not revise(items, under, [row(9, none=True, rule=53), stay])[1], "must-not: kept on that word on purpose"
+    assert revise(items, under, [stay])[1], "must-find: keep where nothing was taken away"
+    two = {x["id"]: {**K[x["id"]], 8: {"accept": [("advcl", 2), ("advcl", 10)], "status": "several", "rules": []}}}
+    for why, g, rs in (("the same word as 9 and 09", K, [row(9, none=True, rule=53), {"case": f"{x['id']}:09", "accept": [{"label": "advcl", "to": 5}], "rule": 53}]),
+                       ("the same two answers in another order", two, [row(8, accept=[{"label": "advcl", "to": 10}, {"label": "advcl", "to": 2}], rule=53)]),
+                       ("none and unresolved", K, [row(9, none=True, unresolved=True, rule=53)]), ("none and accept", K, [row(9, none=True, accept=[{"label": "advcl", "to": 5}], rule=53)])):
+        got = revise(items, g, rs)[1]
+        assert got and ("changes nothing" in got[0] if g is two else "needs a sentence" in got[0]), (why, got)
+    assert "9 (wroth): not settled" in again({x["id"]: x}, {x["id"]: {9: {"accept": [], "status": "unresolved", "rules": []}}})[0]
     text, n = again({x["id"]: x}, K)
     assert n["sentences"] == 1 and n[52] == 1 and n[46] == 0 and "look for: entry 52" in text and "9 (wroth): acl to 4" in text and x["ref"] not in text and x["part"] not in text, (text, n)
     assert again({"S1": {**x, "words": ["He", "went"], "shown": ["He", "went"]}}, {"S1": {}})[1]["sentences"] == 0
-    for e, yes, no in ((45, "he said nay", "he said no"), (46, "they were there in the wilderness", "there were men in the land"), (46, "and so was it", "he did so"), (46, "he is here among us", "he came here among us"), (49, "of the plates and that they were hid", "he said that they went"),
+    for e, yes, no in ((45, "he said nay", "he said no"), (46, "they were there in the wilderness", "there were men in the land"), (46, "and so was it", "he did so"), (46, "I knew not who was he that it was", "and it came to pass that he went"), (46, "it is I", "it is good"), (46, "he is here among us", "he came here among us"), (49, "of the plates and that they were hid", "he said that they went"),
                        (52, "he came home weary", "he came home"), (54, "for this cause that they might go", "because that they went")):
         assert AGAIN[e].search(yes) and not AGAIN[e].search(no), (e, yes, no)
     full = locate(x, {"alma 1:1": [s, pair]})
@@ -699,6 +726,8 @@ def main() -> int:
         print(f"drawn from {n} sentences at {rev[:7]}, seed {SEED}: {dict(Counter(x['pool'] + ' ' + x['part'] for x in items))}; {sum(len(x['words']) for x in items)} words; audit {AUDIT}, punctuated {PUNCT}")
         print("sample.jsonl sha256", lp.digest((out / "sample.jsonl").read_bytes()))
         return 0
+    if a.do in ("key", "again") and a.out and Path(a.out).exists():
+        sys.exit("--out names a file that exists already; a key or a page is never written over" + (". To check a revision only, leave --out off" if a.revise else ""))
     d = Path(a.args[0])
     raw = rows(d / "sample.jsonl")
     items = {x["id"]: x for x in raw}
@@ -722,8 +751,6 @@ def main() -> int:
         print(json.dumps({"sentences": len(set(two[0][0]) & set(two[1][0])), "agreement": agreement(two[0][0], two[1][0])}, indent=1))
         return 0
     if a.do in ("merge", "key"):
-        if a.revise and not a.out:
-            sys.exit("--revise writes a new key beside the old one: give --out")
         (A, wa), (B, wb) = answers(items, a.args[1]), answers(items, a.args[2])
         if wa or wb:
             sys.exit(f"answers are not whole: {len(wa)} and {len(wb)} faults; run check")
@@ -753,11 +780,16 @@ def main() -> int:
                 sys.exit("\n".join(bad[:20]))
             print("revised under a later sheet:", dict(Counter("new" if v["revised_from"] is None else "changed" for s in K.values() for v in s.values() if "revised_from" in v)))
         out = Path(a.out or d / "reference.json")
-        put(out, K)
+        if not a.revise and not a.out and out.exists():
+            sys.exit("the folder has a key already; a key is never written over. Give --out")
+        if a.revise and not a.out:
+            print("checked only; nothing is written without --out")
+        else:
+            put(out, K)
         late = [v["status"] for s in K.values() for v in s.values() if v.get("audit_only")]
         print("marked only by an audit reader:", len(late), dict(Counter(late)))
         print(f"decided by entries {ADDED} to {ENTRIES}:", sum((v.get("decided_by") or 0) >= ADDED for s in K.values() for v in s.values()))
-        print(dict(Counter(v["status"] for s in K.values() for v in s.values())), "sha256", _load("lens_packet").digest(out.read_bytes()))
+        print(dict(Counter(v["status"] for s in K.values() for v in s.values())), *([] if a.revise and not a.out else ["sha256", _load("lens_packet").digest(out.read_bytes())]))
         return 0
     K = {i: {int(h): {**v, "accept": [tuple(x) for x in v["accept"]]} for h, v in s.items()} for i, s in get(a.args[1]).items()}
     if a.do == "again":
