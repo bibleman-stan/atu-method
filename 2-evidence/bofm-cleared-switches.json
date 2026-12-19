@@ -688,7 +688,8 @@
           "2026-12-17 lever 2 sweep started (atu-method, read-only, parallel to the ship queue). Shape 1: a finite that-clause the parse hangs on a verb (advcl/ccomp) within 12 tokens after a content-taking noun in the verb's phrase, no verb between. Calibrated: must-find Alma 8:10, 58:10, 20:12 on the ffb1988 cache; must-not today's corrected 8:10, 58:10 and Mosiah 18:24. 64 candidates on today's cache (private lever2/sweep/candidates-shape1.tsv; words 11, record 8, word 5, oath 4, cause 4, proclamation 4, commandments 4 ...). Candidates only: next the be-test filter, then stripped a70 readers on what the test cannot decide (its own ask to Stan).",
           "2026-12-17 a104 (sweep shape 1, 19 items, m205, 168,468 tokens): both readers 'noun' on 7 (2 Ne 10:15, 3 Ne 3:25, 3 Ne 4:6, 3 Ne 4:23, Alma 9:25, Hel 6:21, Hel 12:22: that-clause head -> acl on the noun); 'verb' on 9 (no change); split on 3 (Alma 31:10, Hel 6:22, Jarom 1:1: no change). The packets still carried sentence-initial capitals, which m206 (same day) counts as a punctuation cue; so, as m95 does for marks, the 7 changing answers stand only where a rerun on lowercased packets agrees (automatic under m205). Records follow the rerun, after the regeneration; Hel 6:21's W285 must-not needs the option (b) restatement in that dry run.",
           "2026-12-17 a104's m206 rerun (two new readers on lowercased packets, 123,819 tokens; a104 total 292,287): all 7 noun answers stand on the same arcs. Records proceed per plan after the regeneration.",
-          "2026-12-17 a104's 7 records staged (I8 steps 1-2, not shipped; after the regeneration). Two touch audited tokens (2 Ne 10:15 t12, Hel 12:22 t40), so they go through audit-exceptions.json 'corrections' rows (gates sec. 85's mechanism) as well as the ledger; accepted for reader-backed (m205) fixes, each row tagged with its lever2-readers-a104 step id. The ledger's token field is a 0-based position, now asserted against the form. udtools (main's helper, planted error counted): before/after totals identical in 2nephi, 3nephi, alma, helaman; no sentence worse."
+          "2026-12-17 a104's 7 records staged (I8 steps 1-2, not shipped; after the regeneration). Two touch audited tokens (2 Ne 10:15 t12, Hel 12:22 t40), so they go through audit-exceptions.json 'corrections' rows (gates sec. 85's mechanism) as well as the ledger; accepted for reader-backed (m205) fixes, each row tagged with its lever2-readers-a104 step id. The ledger's token field is a 0-based position, now asserted against the form. udtools (main's helper, planted error counted): before/after totals identical in 2nephi, 3nephi, alma, helaman; no sentence worse.",
+          "2026-12-18: Jacob 1:8, *to provoke him to anger* hangs on *persuade*; it belongs to *rebel* (w135 (a), w259). Lever 2; no line moves until it is mended."
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
@@ -1414,7 +1415,9 @@
         "found": "2026-12-16 over-merge re-audit of SEAM_OUTER_RULED_PHRASE (gates sec. 112)",
         "verses": "e.g. 3 Ne 1:26 (20 syllables), Mosiah 29:39 (24); reach not measured",
         "status": "Owed. w306 (a): a because-of phrase 'takes its own line when the joined line would reach about 20 syllables'. Below the bound seam_sim only releases the seam, and the weights can decline it; w212b's publish step owns according-to only and has no because-of match. FW-DEPLOY: a ruling is deployed in full. Next: readers-bofm measures how many below-bound because-of phrases at about 20 syllables or more stay joined, then builds the break as a ruled default, with w242's relative-closing exception to review.",
-        "notes": [],
+        "notes": [
+          "2026-12-18 (gates sec. 135): confirmed by two blind readings each: 4 Ne 1:28, 3 Ne 1:14, Alma 7:26, Alma 22:3, Alma 25:5, Alma 32:4, Alma 38:3, Ether 14:1, Hel 13:24. The 20 syllables measure the whole laid-out line (w358 (1), passed its audit). A phrase that closes a relative clause waits for w357 (Stan): 3 Ne 19:29, 3 Ne 19:28."
+        ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
       "FRONTED_OBJ_CUT_FROM_VERB": {
@@ -1564,7 +1567,9 @@
           "The grouping is a keyword match, calibrated on one must-find and one must-not. The counts are where to start looking, not the size of each class.",
           "2026-12-18 Alma 56:44 went live in wave 1 as 'Therefore what say ye, / my sons, will ye go', which both lenses had turned down in gates sec. 45 ({FW-ADDRESS}). It goes back to one line in the next bundle (gates sec. 131).",
           "2026-12-18 the stripped rerun of the 68 conflicting layouts (gates sec. 132): 15 live layouts keep a fault their earlier lines share or exceed, so nothing moves. They are this class's work: Mormon 2:27, Mormon 4:11, Alma 31:35, Alma 33:1, Alma 40:14, Alma 44:8, Alma 56:43, 2 Ne 25:27, 2 Ne 27:27, 1 Ne 17:9, Moroni 8:8, Mosiah 9:2, Mosiah 26:28, Hel 7:21, Hel 12:4.",
-          "2026-12-18 (gates sec. 134): the list of 15 in the note above is superseded. On a blind second reading of the 37 contested layouts, 7 live layouts clear (Alma 31:35, Alma 37:24, Alma 44:8, 2 Ne 25:27, Moroni 8:8, Mosiah 26:28, Hel 5:9), 11 earlier layouts come back, and the rest wait for a third layout or a ruling."
+          "2026-12-18 (gates sec. 134): the list of 15 in the note above is superseded. On a blind second reading of the 37 contested layouts, 7 live layouts clear (Alma 31:35, Alma 37:24, Alma 44:8, 2 Ne 25:27, Moroni 8:8, Mosiah 26:28, Hel 5:9), 11 earlier layouts come back, and the rest wait for a third layout or a ruling.",
+          "2026-12-18 (gates sec. 135): the triage is done for the 405 and the random 100. Sec. 135 lists the confirmed faults by the rule the engine misses, with verses; each group is routed to a class there. The fixed lines are in the next bundle; a group closes when the engine reaches them without a pin.",
+          "2026-12-18: Alma 32:12 stays live in review (gates sec. 135), but its two purpose clauses *that ye may be humble and that ye may learn wisdom* are joined against w83: a must-find for the engine."
         ],
         "reach_verses": 316,
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
@@ -1721,7 +1726,8 @@
         "ruling": "w295",
         "reach_verses": 1,
         "notes": [
-          "Check against gates sec. 128: Alma 13:13's purpose clause was lensed as keeping its own line (w285 weighed by length) - reconcile w295 with that before moving it."
+          "Check against gates sec. 128: Alma 13:13's purpose clause was lensed as keeping its own line (w285 weighed by length) - reconcile w295 with that before moving it.",
+          "2026-12-18: the wiki reads w295 as deciding, since it names the verse: \"... humble yourselves before God, / and bring forth fruit meet for repentance, that ye may also enter into that rest.\" Passed one audit; nothing moves until the wiki confirms the second."
         ]
       },
       "W314_MUST_HOLD_REGROUNDING": {
@@ -1756,6 +1762,46 @@
         "verses": "w295's three named verses, 2 Ne 23:2, Jacob 5:27 and Moroni 7:34, all hang the purpose clause on the LAST verb of the list in the parse, so the engine's test for a31 (whole list when it hangs on the list's head) cannot see them. Of 52 purpose clauses after three or more members (frozen and unscored chapters aside), 45 hang on the last member, 4 on a middle one and 3 on the first. Since the m204 releases three of the 52 changed: Moroni 7:34 and Ether 4:1 from a break to a join, 1 Ne 19:5 from a join to a break.",
         "reach_verses": 52,
         "status": "Owed. (1) Moroni 7:34 goes back to '... and have faith in me, / that ye may be saved.' in the next bundle. (2) w295's three verses become anchors the publisher's calibration must hold (the line opens with 'that'), so no release can undo them. (3) The parse: the parser hangs such a clause on the nearest verb by default, so 'on the last member' is no evidence that it belongs to the last one. Correct the three ruled verses by lever 2; the other sites need a reading of scope (whole list or last member), and until then the engine should send a purpose clause after three or more members to review, not join it. Ether 4:1 is read in the rerun of the 405.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "notes": []
+      },
+      "SET_IN_SPEECH_TAG": {
+        "found": "2026-12-18, the m204 rereads (gates sec. 135)",
+        "verses": "A speech tag set into the words it reports starts a line and the words run on behind it: 1 Ne 13:36, 1 Ne 19:15, 1 Ne 19:16, 1 Ne 20:22, 2 Ne 10:19, Hel 13:17, 3 Ne 16:13. Hel 10:14 is the case that raised it.",
+        "reach_verses": 7,
+        "status": "Held for w355 (open with Stan). The live form fits neither of its options. Build nothing until it is ruled.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "notes": []
+      },
+      "PHRASE_BETWEEN_SUBJECT_AND_VERB": {
+        "found": "2026-12-18, the m204 rereads (gates sec. 135)",
+        "verses": "A phrase of seven words or more set between a subject and its verb: 2 Ne 2:17, 1 Ne 17:29, Jacob 1:15, Alma 45:10, 3 Ne 9:20 (the wiki's list).",
+        "reach_verses": 5,
+        "status": "Held for w359 (open with Stan): m105 and w288 (c) cover an aside on the subject and an adverbial clause, not a phrase. Published lines stay.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "notes": []
+      },
+      "TRAILING_SPEECH_TAG_ALONE": {
+        "found": "2026-12-18, the m204 rereads (gates sec. 135)",
+        "verses": "A short tag after the words it attributes is left on a line of its own: 1 Ne 19:13, 2 Ne 3:12, 3 Ne 16:14, 3 Ne 24:17, Hel 15:17 (two), Jacob 2:24.",
+        "reach_verses": 6,
+        "status": "Owed. a34 joins the tag to the words before it. Confirmed by two blind readings each; the fixed lines are in the next bundle, and the engine must reach them by rule so no later release undoes them.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "notes": []
+      },
+      "LENGTH_RULES_NOT_REAPPLIED": {
+        "found": "2026-12-18, the m204 rereads (gates sec. 135)",
+        "verses": "A repair changes a line's length and so which length rule governs the next seam: Alma 52:31 (a98 after the *by* pair breaks), Alma 22:18 (a98 after *and be saved at the last day* joins).",
+        "reach_verses": 2,
+        "status": "Owed (design: CodAM, accepted by atu-method). After any join or break, the length-sensitive rules (a98, the 15 words of {FW-KEEP-JD}, w265, w306, the outer bound) run again on the new lines until nothing changes, in one place in the engine, with a guard that stops and reports if two rules undo each other.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "notes": []
+      },
+      "RELATIVE_BREAK_LEAVES_PART_PAST_BOUND": {
+        "found": "2026-12-18, the m204 rereads (gates sec. 135); atu-nlp-wiki w360",
+        "verses": "A break before a closing *which* or *who* clause that leaves the first part still past 35 syllables: Alma 63:1, Hel 4:8, Alma 57:6, Alma 5:47, Alma 9:23, Hel 16:20, 3 Ne 23:9 (the wiki's scan, frozen and sealed chapters left out).",
+        "reach_verses": 7,
+        "status": "Held for w360 (open with Stan). Published lines stay at this seam. Alma 5:47's accepted change is at another seam.",
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
         "notes": []
       }

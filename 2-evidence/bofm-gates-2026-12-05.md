@@ -1863,3 +1863,73 @@ So about 1 rejection in 8 was wrong (3 of 27, 4 with the weighed one), and about
 **5. The tool** (CodAM's third review). `reconcile` works the tally out again from the lens files and compares the whole of it, so an erased or invented rejection is caught. A rule, a note or a reason must be real text, not padding or null. A receipt must name commits that exist. A rejection must name a line of its own layout, and the tally says whether the other layout has the same line. Each fault in a live layout needs a written decision, and "go back" is refused if a lens rejects the earlier lines. Gate passages written after a packet was made get a row to settle.
 
 **Owner and dates:** atu-method. The 405, 2026-12-21. Third layouts, 2026-12-23.
+
+## 135. The 405 read and reread; 129 verses accepted for the next bundle; what the engine misses, 2026-12-18 (nothing published by this record)
+
+**1. The 405, one blind reading each by both lenses:** 117 live layouts rejected, 288 cleared. Every rejection was then read again by fresh readers, with 60 of the clears mixed in without labels (seeded draws).
+
+| First reading | Layouts | Second reading agrees | Second reading differs |
+|---|---|---|---|
+| Rejected | 117 | 100 on the same line, 5 on another line | 12 cleared |
+| Cleared, drawn by seed | 60 | 53 | 7 rejected |
+
+- **The clears are less steady than sec. 134 said** (7 of 60 here, 1 of 27 there). Settled against the rules, 3 of the 7 were real misses (Alma 20:12, Alma 22:18, Mosiah 18:7) and 4 are weighed seams that stay (2 Ne 27:8, 2 Ne 7:5, 3 Ne 12:19, 4 Ne 1:19). So about 1 clear in 20 hides a real miss, from a small sample.
+- **The 228 clears nobody reread** stay live, as provisional. At that rate about 11 of them hold a real miss. Building the rule behind each confirmed miss finds them; more rereading would not find them all.
+- **The rule from here on** (replaces sec. 134's): a first reading is enough for a provisional clear. Every rejection is read again by fresh readers. Clears get a seeded sample, and a separate check against the rulings and the earlier hold reasons that name the verse. A real miss opens its rule's class.
+- **Causes** (w354), by verse, first reading: ruling misapplied 83, weighed 16, lens error 6, not settled 6, two rulings opposed 5, no ruling 1. None is evidence against a ruling.
+- **CodAM's blind 16.** Its answers were frozen before the key was opened. Raw agreement with the first reading: 9 to 10 of 16. After a second look and a ruling check on both sides: 13 to 14. One difference was a six-word phrase counted as seven.
+
+**2. Where the verses stand.** Each accepted layout cleared both lenses whole and was accepted by CodAM.
+
+| | Verses |
+|---|---|
+| Go back to their earlier lines | 30 |
+| Take a new layout | 99 |
+
+The line files are in the private review folder, with the words checked against the live text. They ship as one bundle on Stan's yes.
+
+**3. What the engine misses.** The confirmed faults, by the rule that was not applied. A verse can be in two rows. This is the triage M204_RELEASE_LENS_REJECTS waited for.
+
+| The engine ... | Rule | Verses |
+|---|---|---|
+| leaves a trailing speech tag on its own line | a34 | 1 Ne 19:13, 2 Ne 3:12, 3 Ne 16:14, 3 Ne 24:17, Hel 15:17, Jacob 2:24 |
+| keeps a *because of* phrase joined past about 20 syllables | w306 (a) | 4 Ne 1:28, 3 Ne 1:14, Alma 7:26, Alma 22:3, Alma 25:5, Alma 32:4, Alma 38:3, Ether 14:1, Hel 13:24 |
+| keeps an *according to* phrase joined past that length | w296 (a) | Alma 5:2, Alma 5:47, Mosiah 29:15 |
+| folds in a describing relative | w47, {FW-REL-W47} | 1 Ne 16:37, 2 Ne 9:10, 3 Ne 28:6, Alma 20:4, Alma 32:4, Alma 43:44, Alma 50:28, Alma 52:24, Ether 3:19, Ether 7:2, Ether 8:4, Ether 14:16 |
+| cuts an identifying relative from its noun | w87 (b), {FW-BAR-REL} | 3 Ne 23:14, 3 Ne 28:6, Alma 20:12, Alma 40:9, Alma 63:17, Jacob 1:6, Mormon 5:20 |
+| passes over a clause-final relative past the bound | w87 (b), w102 (1) | 3 Ne 28:31, Alma 42:1, Alma 50:38, Hel 7:16 |
+| does not break where a sentence resumes after a set-in clause | w294 (b) | 1 Ne 15:25, 2 Ne 27:27, 3 Ne 3:19, 3 Ne 24:10, Alma 36:11, Mosiah 9:2 |
+| folds in a participle clause | w60, w86 | 3 Ne 7:12, 3 Ne 20:25, Alma 16:5, Alma 25:5, Hel 1:27, Moroni 7:22, Mosiah 19:26, Mosiah 20:12, Mosiah 27:9, Mosiah 27:33, Mosiah 28:20 |
+| cuts a *lest* clause from a verb or noun of fear | w299 | 1 Ne 20:5, Alma 36:11, Alma 50:28, Mosiah 9:11 |
+| cuts an *as if* or *even as* phrase from its clause | w172, w173, w149 | Alma 18:43, Alma 22:18, Alma 26:35, Alma 62:41, Ether 2:16, Mormon 8:26 |
+| cuts a *to* phrase of purpose from its verb | w259 | 3 Ne 6:28, Alma 20:18, Jacob 3:11, Mosiah 27:33 |
+| cuts a clause out of the frame it completes | {FW-KEEP-JD} | 1 Ne 17:20, 3 Ne 4:28, Ether 2:15 |
+| joins a clause that renames its noun | w93, w120 | Alma 20:12, Alma 43:29, Alma 56:11, Hel 9:2 |
+| joins a *for* clause | m119 | 2 Ne 30:1, 2 Ne 33:11, 3 Ne 12:34, Mormon 9:26 |
+| keeps a long list on one line | w265 | 2 Ne 14:5, Alma 1:32, Alma 51:26, Hel 12:4, Jacob 1:4, Mosiah 18:7 |
+| splits a short pair, or verbs that share one helper | {FW-WT-PAIR}, {FW-SHARED-WORD} | 1 Ne 13:27, 1 Ne 22:31, Alma 22:18, Alma 43:29, Ether 15:8, Hel 13:27 |
+| splits an appended member with no dependent on one side | w328 (a) | 3 Ne 19:23, Moroni 8:22 |
+
+New ledger classes: TRAILING_SPEECH_TAG_ALONE and LENGTH_RULES_NOT_REAPPLIED (a repair changes a line's length, so the length rules have to run again until nothing changes; CodAM's design). Held for Stan's answers: SET_IN_SPEECH_TAG (w355) and PHRASE_BETWEEN_SUBJECT_AND_VERB (w359). The other rows are work for the classes that already carry those rulings; readers-bofm names the class when it builds.
+
+**4. Verses that stay, and corrections.**
+- **Live lines that win:** 4 Ne 1:35, Alma 57:14, 3 Ne 9:5 (w328 (a)), Alma 45:21 (w98 (2)), Hel 11:9, Ether 11:21, 2 Ne 18:9, 2 Ne 1:6, Ether 12:4. Also Mosiah 26:35, Alma 12:35, 3 Ne 14:24 and 3 Ne 27:6: w283 (b) keeps the pair rule for *who* and *which* off *whosoever* and *whoso*, so those four rejections were wrong.
+- **Held for the wiki or for Stan, published lines stay:** 2 Ne 9:24 and 1 Ne 19:14 (w356), 3 Ne 19:28 and 3 Ne 19:29 (w357), Hel 10:14 (w355), 2 Ne 2:17 (w359), 1 Ne 22:5, Alma 40:20, Alma 63:1 (w360), and, until the wiki's audit of w358 passes, Alma 13:13 and 1 Ne 17:9.
+- **Stay as published:** Hel 4:20 (w299 acts only below the bound), Hel 8:18, Alma 43:53 (in review), Hel 7:21, Mosiah 25:6 (in review; both lenses cleared the live line on its third reading). 2 Ne 23:5 stays too: its *yea* phrase renames *They*, and every layout tried was rejected.
+- **Corrects sec. 134 on Hel 10:14.** It said a98 "keeps it whole". a98 measures the line that holds the seam; it does not by itself take a speech tag out of the sentence. w254 and a98 disagree there, and w355 asks Stan.
+- **Corrects this rerun on Mosiah 27:28.** Its go-back rested on w60, which asks for a verb of motion in the main clause. The joined line that is live stays (w103 (d), w334).
+- **Jacob 1:8** waits for a parse repair (*provoke* hangs on *persuade*; it belongs to *rebel*).
+
+**5. The final packet.**
+Fourteen drafts went to both lenses, then four verses again after changes. All four planted faults were caught.
+- **Clear, and accepted by CodAM (11):** Alma 25:5, Hel 14:19, 2 Ne 2:10, Alma 26:35, Alma 52:31, Alma 40:14, Mosiah 28:20, Mosiah 18:7, Hel 13:24, Alma 22:18, 2 Ne 3:12. 3 Ne 12:34 was cleared earlier, and CodAM lifted its hold.
+- **Alma 32:12 stays live, in review.** Every layout fails one lens: a cut inside the cleft breaks {FW-BAR-CLEFT}, and whole it is 40 syllables. Its two joined purpose clauses (w83) are a sure fault, left to the engine's list.
+- **2 Ne 32:8 stays live.** Sec. 126 held the break before *which teacheth a man to pray* as a doubt. Asked directly, both fresh readers took the clause as describing *the Spirit*. CodAM does not object.
+
+**6. The tool** (`lens_packet.py`).
+- The packets now print each line's words and syllables, counted by the engine's own functions. Several close calls had rested on hand counts.
+- **New step, `outgoing`** (CodAM's rule): before lines go to readers-bofm, each layout must be one both lenses judged and cleared, with the live words, and may hold no line any reader rejected for that verse unless the file says why it stands. CodAM's test of the first version found it trusted a changed packet, a missing lens file and a verdict changed since the tally; it now goes through the same checks as every other step, with those cases planted. All 129 verses pass. Eight lines needed an answer and have one; six old folders are passed over by name, each searched by hand first: none of their 229 rejections is on an outgoing line.
+- Every packet's earlier gate passages and every fault in a live layout now has a written decision, and `reconcile` passes on all 32 packets.
+- readers-bofm's release step refuses a hold whose reason names a ruling or an exit without a written statement of how it was met (5035507; its calibration refuses Moroni 7:34's old release, run here).
+
+**Owner and dates:** readers-bofm ships the bundle on Stan's yes and builds the classes; atu-method gates.

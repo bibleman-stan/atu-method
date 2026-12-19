@@ -2442,7 +2442,7 @@
       "reach_verses": 52,
       "probe": {
         "done": false,
-        "evidence": "moroni 7:34 'and have faith in me | that ye may be saved' is joined, wanted broken; 'moroni 7:34' found in 0 committed files under 5-machinery/scripts/*.py",
+        "evidence": "moroni 7:34 'and have faith in me | that ye may be saved' is joined, wanted broken; 'moroni 7:34' found in 1 committed files under 5-machinery/scripts/*.py",
         "by_hand": false,
         "state": "unsatisfied"
       },
