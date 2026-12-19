@@ -202,7 +202,7 @@ def wrong(items: dict, ans: list, need: set) -> list:
             try:
                 if not (type(c["head"]) is int and 1 <= c["head"] <= n):
                     bad.append(f"{a['id']}: a head that is no word")
-                if not (c.get("rule") is None or type(c["rule"]) is int and 1 <= c["rule"] <= 27):
+                if not (c.get("rule") is None or type(c["rule"]) is int and 1 <= c["rule"] <= 44):
                     bad.append(f"{a['id']}: word {c['head']}: no such entry")
                 for lab, to in norm(c):
                     if misfit(lab, to, c["head"], n):
