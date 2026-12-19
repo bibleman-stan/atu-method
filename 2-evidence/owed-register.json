@@ -597,7 +597,7 @@
       "id": "PARSE_20261206_LEVER2_GAPS",
       "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
       "filed": "2026-12-06",
-      "moved": "2026-12-17",
+      "moved": "2026-12-18",
       "parked": "",
       "reach_verses": null,
       "probe": {
@@ -607,7 +607,7 @@
         "state": "unsatisfied"
       },
       "age_days": 12,
-      "idle_days": 1
+      "idle_days": 0
     },
     {
       "id": "LONE_REFORMULATION_MARKER",
@@ -1797,7 +1797,7 @@
       "id": "W306_BELOW_BOUND_NOT_FORCED",
       "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
       "filed": "2026-12-16",
-      "moved": "2026-12-16",
+      "moved": "2026-12-18",
       "parked": "",
       "reach_verses": null,
       "probe": {
@@ -1807,7 +1807,7 @@
         "state": "unsatisfied"
       },
       "age_days": 2,
-      "idle_days": 2
+      "idle_days": 0
     },
     {
       "id": "FRONTED_OBJ_CUT_FROM_VERB",
@@ -2446,6 +2446,61 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "SET_IN_SPEECH_TAG",
+      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 7,
+      "no_spec": true,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "PHRASE_BETWEEN_SUBJECT_AND_VERB",
+      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 5,
+      "no_spec": true,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "TRAILING_SPEECH_TAG_ALONE",
+      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 6,
+      "no_spec": true,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "LENGTH_RULES_NOT_REAPPLIED",
+      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 2,
+      "no_spec": true,
+      "age_days": 0,
+      "idle_days": 0
+    },
+    {
+      "id": "RELATIVE_BREAK_LEAVES_PART_PAST_BOUND",
+      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+      "filed": "2026-12-18",
+      "moved": "2026-12-18",
+      "parked": "",
+      "reach_verses": 7,
+      "no_spec": true,
       "age_days": 0,
       "idle_days": 0
     }
