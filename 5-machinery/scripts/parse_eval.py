@@ -24,6 +24,7 @@ import json
 import random
 import re
 import sys
+import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -71,6 +72,15 @@ def once(pairs: list) -> dict:
 
 def get(p):
     return json.loads(Path(p).read_text(encoding="utf-8"), object_pairs_hook=once)
+
+
+def fresh(p, text: str) -> None:
+    """Write a file that is not there yet. Opening it is itself the test, so nothing that appears in between is written over."""
+    try:
+        with open(p, "x", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+    except FileExistsError:
+        sys.exit(f"{Path(p).name} exists already; a key or a page is never written over. To check a revision only, leave --out off")
 
 
 def put(p, obj):
@@ -304,10 +314,10 @@ def key(items: dict, done: dict, open_: list, adj: list) -> tuple:
 def revise(items: dict, gold: dict, rows_: list) -> tuple:
     """The key after a new version of the sheet: each row replaces the mark on one word, or adds one, and names the entry that calls for it.
     What stood there before is kept beside it, so that a change of rule never looks like a reader's answer."""
-    out, bad, seen, kept = {i: dict(v) for i, v in gold.items()}, [], set(), set()
+    out, bad, seen, kept, anew = {i: dict(v) for i, v in gold.items()}, [], set(), set(), set()
     for r in rows_:
         k = str(r.get("case"))
-        m, acc = re.fullmatch(r"(\w+):([1-9]\d*)", k), sorted({(x.get("label"), x.get("to")) for x in r.get("accept") or []}, key=str)
+        m, acc = re.fullmatch(r"([A-Za-z0-9]+):([1-9][0-9]*)", k), sorted({(x.get("label"), x.get("to")) for x in r.get("accept") or []}, key=str)
         does = [f for f in ("accept", "none", "keep") if f in r]
         if (not m or m.group(1) not in gold or k in seen or len(does) != 1 or set(r) != {"case", "rule", *does} or not (acc if does == ["accept"] else r[does[0]] is True)
                 or type(r["rule"]) is not int or not 1 <= r["rule"] <= ENTRIES):
@@ -326,6 +336,7 @@ def revise(items: dict, gold: dict, rows_: list) -> tuple:
         if not was and not acc:
             bad.append(f"{k}: there is no mark to take away")
             continue
+        anew.add((i, h))
         out[i][h] = {**new, "rules": sorted({*(was or {}).get("rules", []), r["rule"]}), "decided_by": r["rule"], "revised_from": {"accept": was["accept"], "status": was["status"]} if was else None,
                      **({"audit_only": True} if (was or {}).get("audit_only") else {})}
     moot, off = {(i, h) for i, h in kept}, lambda i, to: out[i].get(to, {}).get("status") == "none" and out[i][to].get("revised_from")
@@ -333,7 +344,7 @@ def revise(items: dict, gold: dict, rows_: list) -> tuple:
         for h, c in v.items():
             on = [to for _, to in c["accept"] if off(i, to)]
             moot -= {(i, h)} if on else set()
-            if on and (i, h) not in kept:
+            if on and (i, h) not in kept | anew:
                 bad.append(f'{i}:{h}: hangs on word {on[0]}, which no longer heads a clause. Give it a new row, or, if it belongs on that word all the same, {{"case": "{i}:{h}", "keep": true, "rule": n}}')
     bad += [f"{i}:{h}: keep is only for a clause that hangs on a head this revision took away" for i, h in sorted(moot)]
     return out, bad or unfit(list(items.values()), out)
@@ -565,6 +576,8 @@ def calibrate() -> None:
     assert not revise(items, under, [row(9, none=True, rule=53), row(8, accept=[{"label": "advcl", "to": 5}], rule=53)])[1], "must-not: the clause moved along with its head"
     stay = {"case": f"{x['id']}:8", "keep": True, "rule": 53}
     assert not revise(items, under, [row(9, none=True, rule=53), stay])[1], "must-not: kept on that word on purpose"
+    assert not revise(items, under, [row(9, none=True, rule=53), row(8, accept=[{"label": "conj", "to": 9}], rule=53)])[1], "must-not: a new label for a clause that stays on that word"
+    assert "needs a sentence" in revise(items, K, [{**row(9, none=True, rule=53), "case": f"{x['id']}:\u0669"}])[1][0], "must-find: a digit of another script"
     assert revise(items, under, [stay])[1], "must-find: keep where nothing was taken away"
     two = {x["id"]: {**K[x["id"]], 8: {"accept": [("advcl", 2), ("advcl", 10)], "status": "several", "rules": []}}}
     for why, g, rs in (("the same word as 9 and 09", K, [row(9, none=True, rule=53), {"case": f"{x['id']}:09", "accept": [{"label": "advcl", "to": 5}], "rule": 53}]),
@@ -573,6 +586,13 @@ def calibrate() -> None:
         got = revise(items, g, rs)[1]
         assert got and ("changes nothing" in got[0] if g is two else "needs a sentence" in got[0]), (why, got)
     assert "9 (wroth): not settled" in again({x["id"]: x}, {x["id"]: {9: {"accept": [], "status": "unresolved", "rules": []}}})[0]
+    with tempfile.TemporaryDirectory() as tmp:
+        fresh(Path(tmp) / "a", "one")
+        try:
+            fresh(Path(tmp) / "a", "two")
+            raise AssertionError("must-find: a file that is there already")
+        except SystemExit:
+            assert (Path(tmp) / "a").read_text(encoding="utf-8") == "one"
     text, n = again({x["id"]: x}, K)
     assert n["sentences"] == 1 and n[52] == 1 and n[46] == 0 and "look for: entry 52" in text and "9 (wroth): acl to 4" in text and x["ref"] not in text and x["part"] not in text, (text, n)
     assert again({"S1": {**x, "words": ["He", "went"], "shown": ["He", "went"]}}, {"S1": {}})[1]["sentences"] == 0
@@ -726,8 +746,6 @@ def main() -> int:
         print(f"drawn from {n} sentences at {rev[:7]}, seed {SEED}: {dict(Counter(x['pool'] + ' ' + x['part'] for x in items))}; {sum(len(x['words']) for x in items)} words; audit {AUDIT}, punctuated {PUNCT}")
         print("sample.jsonl sha256", lp.digest((out / "sample.jsonl").read_bytes()))
         return 0
-    if a.do in ("key", "again") and a.out and Path(a.out).exists():
-        sys.exit("--out names a file that exists already; a key or a page is never written over" + (". To check a revision only, leave --out off" if a.revise else ""))
     d = Path(a.args[0])
     raw = rows(d / "sample.jsonl")
     items = {x["id"]: x for x in raw}
@@ -780,12 +798,10 @@ def main() -> int:
                 sys.exit("\n".join(bad[:20]))
             print("revised under a later sheet:", dict(Counter("new" if v["revised_from"] is None else "changed" for s in K.values() for v in s.values() if "revised_from" in v)))
         out = Path(a.out or d / "reference.json")
-        if not a.revise and not a.out and out.exists():
-            sys.exit("the folder has a key already; a key is never written over. Give --out")
         if a.revise and not a.out:
             print("checked only; nothing is written without --out")
         else:
-            put(out, K)
+            fresh(out, json.dumps(K, indent=1, ensure_ascii=False) + "\n")
         late = [v["status"] for s in K.values() for v in s.values() if v.get("audit_only")]
         print("marked only by an audit reader:", len(late), dict(Counter(late)))
         print(f"decided by entries {ADDED} to {ENTRIES}:", sum((v.get("decided_by") or 0) >= ADDED for s in K.values() for v in s.values()))
@@ -794,7 +810,7 @@ def main() -> int:
     K = {i: {int(h): {**v, "accept": [tuple(x) for x in v["accept"]]} for h, v in s.items()} for i, s in get(a.args[1]).items()}
     if a.do == "again":
         page, n = again(items, K)
-        Path(a.out).write_text(page, encoding="utf-8", newline="\n")
+        fresh(a.out, page)
         print(json.dumps(n))
         return 0
     out, per = score(list(items.values()), K, parse_at(a.args[2]), parse_grounded(SHEET.read_text(encoding="utf-8")))

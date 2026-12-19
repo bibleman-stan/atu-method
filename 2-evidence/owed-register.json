@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "rows": [
     {
       "id": "PAIR_UNDER_SHARED_MODIFIER",
@@ -14,8 +14,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "TWO_RELATIVES_ON_ONE_NOUN",
@@ -30,8 +30,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 0
+      "age_days": 15,
+      "idle_days": 1
     },
     {
       "id": "PART_CONJ_AND_ANACOLUTHON",
@@ -46,8 +46,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "LINE_END_CONJUNCT",
@@ -62,8 +62,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "CLAUSE_SEAM_TYPED_AS_MEMBER",
@@ -78,8 +78,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "HELD_BY_MISFIRE",
@@ -94,8 +94,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "LEVER2_C2_NOT_APPLIED",
@@ -110,8 +110,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "W89_MET_BEFORE_NOT_BUILT",
@@ -126,8 +126,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "W88_NOT_BUILT",
@@ -142,8 +142,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "W91_NOT_BUILT",
@@ -158,8 +158,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "W90_NOT_BUILT",
@@ -174,8 +174,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "W93_REVIEW_LISTER_NOT_BUILT",
@@ -190,8 +190,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "UNLICENSED_INPUT_BREAK",
@@ -206,8 +206,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 2
+      "age_days": 15,
+      "idle_days": 3
     },
     {
       "id": "CORRELATIVE_FAMILY_MISPARSE",
@@ -222,8 +222,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 14,
-      "idle_days": 0
+      "age_days": 15,
+      "idle_days": 1
     },
     {
       "id": "OUTER_BOUND_WORD_PROXY",
@@ -238,8 +238,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "UD_MATURATION_PROGRAM",
@@ -254,8 +254,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "PREEXISTING_FROM_D3_AUDIT",
@@ -270,8 +270,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "WHEN_CLAUSE_READ_AS_RELATIVE",
@@ -286,8 +286,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "ETHER_8_8_NO_SEAM",
@@ -302,8 +302,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "FRAME_LEAD_MISSES_FOR",
@@ -318,8 +318,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "LONE_ADDRESS_LINE",
@@ -334,8 +334,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "SHIFTED_OBJECT_READ_AS_APPOS",
@@ -350,8 +350,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "FOLD_EXPOSED_ENGINE_MISREADS",
@@ -366,8 +366,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 0
+      "age_days": 15,
+      "idle_days": 1
     },
     {
       "id": "FROM_COMPLEMENT_FORCE_UNGROUNDED",
@@ -382,8 +382,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 14,
-      "idle_days": 3
+      "age_days": 15,
+      "idle_days": 4
     },
     {
       "id": "W114_GRADED_KEEP_COST",
@@ -398,8 +398,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 13,
-      "idle_days": 3
+      "age_days": 14,
+      "idle_days": 4
     },
     {
       "id": "W115_PERFORMATIVE_JOIN_DEFAULT",
@@ -414,8 +414,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 13,
-      "idle_days": 3
+      "age_days": 14,
+      "idle_days": 4
     },
     {
       "id": "W130_TRAILING_ADJUNCT_JOIN",
@@ -430,8 +430,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 16,
-      "idle_days": 2
+      "age_days": 17,
+      "idle_days": 3
     },
     {
       "id": "PARSE_FOLD_1NE_ENGINE_MISREADS",
@@ -446,8 +446,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 13,
-      "idle_days": 3
+      "age_days": 14,
+      "idle_days": 4
     },
     {
       "id": "W132_FALL_INTO_HANDS",
@@ -462,8 +462,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 13,
-      "idle_days": 3
+      "age_days": 14,
+      "idle_days": 4
     },
     {
       "id": "W108_EXTRAPOSED_SUBJECT",
@@ -478,8 +478,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 13,
-      "idle_days": 3
+      "age_days": 14,
+      "idle_days": 4
     },
     {
       "id": "PARSE_ASIDE_CONJ_AND_GLOSSED_NAME",
@@ -494,8 +494,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 13,
-      "idle_days": 3
+      "age_days": 14,
+      "idle_days": 4
     },
     {
       "id": "INPUT_BREAK_BARS_UNCALIBRATED",
@@ -510,8 +510,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "PARSE_HEL_3_31_OBL",
@@ -526,8 +526,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "W143_APPOSITIVE_JOIN_REACH",
@@ -542,8 +542,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "STAN_FLAGS_20261206_1NE_8_10",
@@ -558,8 +558,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "ENGINE_BAR_ON_RULED_BREAK",
@@ -574,8 +574,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "W87B_SHORT_DESCRIBING_REL",
@@ -590,8 +590,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "PARSE_20261206_LEVER2_GAPS",
@@ -606,8 +606,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 0
+      "age_days": 13,
+      "idle_days": 1
     },
     {
       "id": "LONE_REFORMULATION_MARKER",
@@ -622,8 +622,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "W156_BREAK_BELOW_BOUND",
@@ -638,8 +638,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "PAIR_WALK_POSTPOSED_SUBJ",
@@ -654,8 +654,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 0
+      "age_days": 13,
+      "idle_days": 1
     },
     {
       "id": "W135_NOT_PURPOSE",
@@ -670,8 +670,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "DEFAULT_SERIES_MEMBER_JOIN",
@@ -686,8 +686,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "HOLD_LIFT_QUEUE",
@@ -702,8 +702,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "ENGINE_BAR_MISFIRES",
@@ -718,8 +718,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "ASIDE_STRANDED_OPTIONAL_INF",
@@ -734,8 +734,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "ASIDE_RESUMED_OBJ",
@@ -750,8 +750,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "OPEN_SEAM_ASIDE_CLOSE",
@@ -766,8 +766,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "BAR_GOVERNS_SCOPE",
@@ -782,8 +782,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "BAR_COMP_XCOMP_OBJ",
@@ -798,8 +798,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "SPEECHFRAME_PARATAXIS_REACH",
@@ -814,8 +814,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "D4_REPEATED_OPENER_MISFIRE",
@@ -830,8 +830,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "A21_STACK_RELEASE",
@@ -846,8 +846,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "FJ_WRONG_MAIN_CLAUSE",
@@ -862,8 +862,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 13,
-      "idle_days": 3
+      "age_days": 14,
+      "idle_days": 4
     },
     {
       "id": "FJ_NONFRAME_RELAYOUT",
@@ -878,8 +878,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 13,
-      "idle_days": 3
+      "age_days": 14,
+      "idle_days": 4
     },
     {
       "id": "NOUN_APPOS_REVIEW_SUBCLASSES",
@@ -894,8 +894,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "W179_VERB_CLASSES",
@@ -910,8 +910,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "W182_D4_SISTER",
@@ -926,8 +926,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "W184_DO_AS_JOIN",
@@ -942,8 +942,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "SUBJECT_BAR_ASIDE_MISS",
@@ -958,8 +958,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 12,
-      "idle_days": 3
+      "age_days": 13,
+      "idle_days": 4
     },
     {
       "id": "SA_FAR_EDGE_SPAN",
@@ -974,8 +974,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 11,
-      "idle_days": 3
+      "age_days": 12,
+      "idle_days": 4
     },
     {
       "id": "FRONTED_OBL_NO_SD",
@@ -990,8 +990,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 11,
-      "idle_days": 3
+      "age_days": 12,
+      "idle_days": 4
     },
     {
       "id": "A70_SUPPLEMENTIVE_NOT_TAKEN",
@@ -1006,8 +1006,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 11,
-      "idle_days": 3
+      "age_days": 12,
+      "idle_days": 4
     },
     {
       "id": "PARSE_QUOTE_SENTENCE_SPLIT",
@@ -1022,8 +1022,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 11,
-      "idle_days": 3
+      "age_days": 12,
+      "idle_days": 4
     },
     {
       "id": "PIN_SWEEP_20261207",
@@ -1038,8 +1038,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 11,
-      "idle_days": 3
+      "age_days": 12,
+      "idle_days": 4
     },
     {
       "id": "SB_PRED_PAIR_IN_RELATIVE",
@@ -1054,8 +1054,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 9,
-      "idle_days": 3
+      "age_days": 10,
+      "idle_days": 4
     },
     {
       "id": "PAIR_JOIN_AT_CLAUSE_SEAM",
@@ -1070,8 +1070,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 8,
-      "idle_days": 3
+      "age_days": 9,
+      "idle_days": 4
     },
     {
       "id": "W226_COMMA_WEAK_WEIGHT",
@@ -1086,8 +1086,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 3,
-      "idle_days": 3
+      "age_days": 4,
+      "idle_days": 4
     },
     {
       "id": "W225_ADVERBIAL_IN_SUBJECT",
@@ -1102,8 +1102,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "OBJECT_SEAM_TYPED_SA",
@@ -1118,8 +1118,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 8,
-      "idle_days": 3
+      "age_days": 9,
+      "idle_days": 4
     },
     {
       "id": "PARSE_ON_PUNCTUATED_TEXT",
@@ -1134,8 +1134,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 8,
-      "idle_days": 3
+      "age_days": 9,
+      "idle_days": 4
     },
     {
       "id": "W255_WITNESSES_NOT_BUILT",
@@ -1150,8 +1150,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 8,
-      "idle_days": 3
+      "age_days": 9,
+      "idle_days": 4
     },
     {
       "id": "PARSE_WORDS_BEHIND_TEXT",
@@ -1166,8 +1166,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 8,
-      "idle_days": 3
+      "age_days": 9,
+      "idle_days": 4
     },
     {
       "id": "PARSE_REPAIRS_OVERWRITE_AUDIT",
@@ -1182,8 +1182,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 8,
-      "idle_days": 0
+      "age_days": 9,
+      "idle_days": 1
     },
     {
       "id": "PARSE_SWEEP_INTEGRITY_REST",
@@ -1198,8 +1198,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 8,
-      "idle_days": 3
+      "age_days": 9,
+      "idle_days": 4
     },
     {
       "id": "PARSE_VERSE_END_SPLITS",
@@ -1214,8 +1214,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 8,
-      "idle_days": 3
+      "age_days": 9,
+      "idle_days": 4
     },
     {
       "id": "W256_OPEN_RELATIVE_LEAN_NOT_BUILT",
@@ -1230,8 +1230,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 8,
-      "idle_days": 3
+      "age_days": 9,
+      "idle_days": 4
     },
     {
       "id": "PARSE_CACHE_PROVENANCE",
@@ -1246,8 +1246,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 13,
-      "idle_days": 3
+      "age_days": 14,
+      "idle_days": 4
     },
     {
       "id": "NOT_ONE_BUILD_FROM_CURRENT_RULES",
@@ -1262,8 +1262,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 8,
-      "idle_days": 3
+      "age_days": 9,
+      "idle_days": 4
     },
     {
       "id": "ENGINE_NEEDS_1203_BREAKS",
@@ -1278,8 +1278,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 7,
-      "idle_days": 3
+      "age_days": 8,
+      "idle_days": 4
     },
     {
       "id": "W264_OPENING_END_NOT_REPRODUCED",
@@ -1294,8 +1294,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 7,
-      "idle_days": 3
+      "age_days": 8,
+      "idle_days": 4
     },
     {
       "id": "W110_KIN_NOT_EXTENDED",
@@ -1310,8 +1310,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 7,
-      "idle_days": 3
+      "age_days": 8,
+      "idle_days": 4
     },
     {
       "id": "SA_NEAR_EDGE_FLOOR_PROXY",
@@ -1326,8 +1326,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 7,
-      "idle_days": 3
+      "age_days": 8,
+      "idle_days": 4
     },
     {
       "id": "W282_ASIDE_CONTENT_JOIN_GAP",
@@ -1342,8 +1342,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 7,
-      "idle_days": 3
+      "age_days": 8,
+      "idle_days": 4
     },
     {
       "id": "W212B_ALMA_62_28_HOLD",
@@ -1358,8 +1358,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "W212B_GUARD_B_ENOS_1_18",
@@ -1374,8 +1374,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "SEAM_LEST_FEAR_LIST_MISSES",
@@ -1390,8 +1390,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 0
+      "age_days": 7,
+      "idle_days": 1
     },
     {
       "id": "SEAM_LEST_FEAR_CALIBRATION_VACUOUS",
@@ -1406,8 +1406,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "UNDO_PURPOSE_JOIN_OVER_17_NOT_REACHED",
@@ -1422,8 +1422,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "ENGINE_REVIEW_HOLDS_NEW_IN_UNDO",
@@ -1438,8 +1438,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "FORMULA_FRAMES_COUNTED_IN_CEILING",
@@ -1454,8 +1454,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "FOLD354_FOUR_TOKENS_REPAIRED_SINCE",
@@ -1470,8 +1470,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "JD_PURPOSE_FIRES_ON_SISTER_CLAUSE_LINE",
@@ -1486,8 +1486,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "LEMMA_FOLD_MASKED_ENGINE_MOVES",
@@ -1502,8 +1502,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "RAW_ENGINE_BREAKS_TWO_RULED_CASES",
@@ -1518,8 +1518,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "W265_LIST_DEFAULT_REACH_ONLY",
@@ -1534,8 +1534,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 1
+      "age_days": 7,
+      "idle_days": 2
     },
     {
       "id": "OUTER_OPEN_FRAME_THAT_TOP",
@@ -1550,8 +1550,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "A32_V1_MODAL_COMPLEMENT_RELABEL",
@@ -1566,8 +1566,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "A32_CONJ_SERIES_FLAG_ONLY",
@@ -1582,8 +1582,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "MOSIAH_5_12_ENGINE_REVIEW_HOLD",
@@ -1598,8 +1598,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 6,
-      "idle_days": 3
+      "age_days": 7,
+      "idle_days": 4
     },
     {
       "id": "FREE_RELATIVE_TOPIC_RESUMED_JOINED",
@@ -1614,8 +1614,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 4,
-      "idle_days": 3
+      "age_days": 5,
+      "idle_days": 4
     },
     {
       "id": "CALIBRATION_ON_FROZEN_GOLD",
@@ -1630,8 +1630,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 0
+      "age_days": 3,
+      "idle_days": 1
     },
     {
       "id": "HE_WHO_IDENTIFYING",
@@ -1646,8 +1646,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 2
+      "age_days": 3,
+      "idle_days": 3
     },
     {
       "id": "SILENT_BAND_RELATIVE_RIGHT_EDGE",
@@ -1662,8 +1662,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 2
+      "age_days": 3,
+      "idle_days": 3
     },
     {
       "id": "FRAGMENT_SENTENCE_NO_MAIN_CLAUSE",
@@ -1678,8 +1678,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 2
+      "age_days": 3,
+      "idle_days": 3
     },
     {
       "id": "GOLD_CARRYOVER_1830_ALIGNMENT",
@@ -1694,8 +1694,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 2
+      "age_days": 3,
+      "idle_days": 3
     },
     {
       "id": "W348_COORDINATOR_SUBJECT_HOLD",
@@ -1710,8 +1710,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 2
+      "age_days": 3,
+      "idle_days": 3
     },
     {
       "id": "OUTER_RULED_BREAKS_SHUT",
@@ -1726,8 +1726,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 2
+      "age_days": 3,
+      "idle_days": 3
     },
     {
       "id": "NOUN_APPOS_DOUBT_WEIGHED",
@@ -1742,8 +1742,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 1
+      "age_days": 3,
+      "idle_days": 2
     },
     {
       "id": "STACK_LEADER_INPUT_UNBARRED",
@@ -1758,8 +1758,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 2
+      "age_days": 3,
+      "idle_days": 3
     },
     {
       "id": "W130_SPAN_NOT_LINE",
@@ -1774,8 +1774,8 @@
         "by_hand": false,
         "state": "satisfied"
       },
-      "age_days": 2,
-      "idle_days": 2
+      "age_days": 3,
+      "idle_days": 3
     },
     {
       "id": "ENGINE_REL_CUT_DEFINING_HEAD",
@@ -1790,8 +1790,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 2
+      "age_days": 3,
+      "idle_days": 3
     },
     {
       "id": "W306_BELOW_BOUND_NOT_FORCED",
@@ -1806,8 +1806,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 0
+      "age_days": 3,
+      "idle_days": 1
     },
     {
       "id": "FRONTED_OBJ_CUT_FROM_VERB",
@@ -1822,8 +1822,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 0
+      "age_days": 3,
+      "idle_days": 1
     },
     {
       "id": "W53_EVEN_AFTERTHOUGHT_NOT_TAKEN",
@@ -1838,8 +1838,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 2,
-      "idle_days": 2
+      "age_days": 3,
+      "idle_days": 3
     },
     {
       "id": "FRONTED_FRAME_JOIN_AT_15_NOT_TAKEN",
@@ -1854,8 +1854,8 @@
         "by_hand": false,
         "state": "satisfied"
       },
-      "age_days": 2,
-      "idle_days": 1
+      "age_days": 3,
+      "idle_days": 2
     },
     {
       "id": "PURPOSE_R5_CUTOFF_NOT_WEIGHT",
@@ -1870,8 +1870,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "PAIR_JOIN_WHOLE_LINE_ONLY",
@@ -1886,8 +1886,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "FJ_LIFT_INSIDE_FRAME_RULES",
@@ -1902,8 +1902,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "PAIR_PREDICATE_POS",
@@ -1918,8 +1918,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "REL_PAIR_SENT_THROUGH_M107",
@@ -1934,8 +1934,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "UDTOOLS_GATE_VACUOUS_IN_WORKTREE",
@@ -1950,8 +1950,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "CALIBRATION_V5_STALE_IN_DRY_RUN",
@@ -1966,8 +1966,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "W115C_NEEDS_INPUT_BREAK",
@@ -1982,8 +1982,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "GENERATOR_INPUT_BREAK_BARRED",
@@ -1998,8 +1998,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "DS_MESSENGER_FORMULA",
@@ -2014,8 +2014,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "THAN_COMPLEMENT_CUT_BELOW_BOUND",
@@ -2030,8 +2030,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "FRAME_LEAD_SETS_DIVERGE",
@@ -2046,8 +2046,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "READER_VERDICT_NOT_READ_BY_ENGINE",
@@ -2062,8 +2062,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 1
+      "age_days": 2,
+      "idle_days": 2
     },
     {
       "id": "M204_RELEASE_LENS_REJECTS",
@@ -2078,8 +2078,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 1,
-      "idle_days": 0
+      "age_days": 2,
+      "idle_days": 1
     },
     {
       "id": "FRAME_KIND_NOUN_CONTENT_FRONTED",
@@ -2094,8 +2094,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W121_SITE_IDS_ID_REUSE",
@@ -2110,8 +2110,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "NOUN_CONTENT_THAT_UNDECIDED_BAR",
@@ -2126,8 +2126,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W300_RELATIVE_THAT_NOT_APPLIED",
@@ -2142,8 +2142,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "ACL_CLAUSE_MISLABEL",
@@ -2158,8 +2158,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "AS_IT_WERE_JOIN_NOT_LIVE",
@@ -2174,8 +2174,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W171_STAND_IS_LOCATION",
@@ -2190,8 +2190,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "RETEST_GUARD_ON_COMMITS",
@@ -2206,8 +2206,8 @@
         "by_hand": false,
         "state": "satisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "REBUILD_ON_1830_BASE",
@@ -2222,8 +2222,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 7,
-      "idle_days": 0
+      "age_days": 8,
+      "idle_days": 1
     },
     {
       "id": "W83_STANDING_OUTPUT_CHECK",
@@ -2238,8 +2238,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W147_ETHER_12_3_OVERRIDE",
@@ -2254,8 +2254,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W192_JOIN_DEFAULT_LIST",
@@ -2270,8 +2270,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W234_SITE_SENSE_LINE_SENTENCE",
@@ -2286,8 +2286,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W243_PAST14_UNNEEDED_PHRASE_BREAK",
@@ -2302,8 +2302,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W276_MODERN_SAITH_WHICH",
@@ -2318,8 +2318,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W289_3NE_12_2_CHECK",
@@ -2334,8 +2334,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W292_DROP_UNLICENSED_PAST_BOUND",
@@ -2350,8 +2350,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W293_BARE_ABSOLUTE_MOVES",
@@ -2366,8 +2366,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W295_ALMA_13_13_PAIR",
@@ -2382,8 +2382,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "W314_MUST_HOLD_REGROUNDING",
@@ -2398,8 +2398,8 @@
         "by_hand": true,
         "state": "manual"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "PARSE_CAME_TO_PASS_HEAD",
@@ -2414,8 +2414,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": -10
+      "age_days": 1,
+      "idle_days": -9
     },
     {
       "id": "PARSE_CAME_TO_PASS_LABEL",
@@ -2430,8 +2430,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": -10
+      "age_days": 1,
+      "idle_days": -9
     },
     {
       "id": "PURPOSE_AFTER_LIST_HUNG_ON_LAST",
@@ -2446,8 +2446,8 @@
         "by_hand": false,
         "state": "unsatisfied"
       },
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "SET_IN_SPEECH_TAG",
@@ -2457,8 +2457,8 @@
       "parked": "",
       "reach_verses": 7,
       "no_spec": true,
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "PHRASE_BETWEEN_SUBJECT_AND_VERB",
@@ -2468,8 +2468,8 @@
       "parked": "",
       "reach_verses": 5,
       "no_spec": true,
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "TRAILING_SPEECH_TAG_ALONE",
@@ -2479,8 +2479,8 @@
       "parked": "",
       "reach_verses": 6,
       "no_spec": true,
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "LENGTH_RULES_NOT_REAPPLIED",
@@ -2490,8 +2490,8 @@
       "parked": "",
       "reach_verses": 2,
       "no_spec": true,
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     },
     {
       "id": "RELATIVE_BREAK_LEAVES_PART_PAST_BOUND",
@@ -2501,8 +2501,8 @@
       "parked": "",
       "reach_verses": 7,
       "no_spec": true,
-      "age_days": 0,
-      "idle_days": 0
+      "age_days": 1,
+      "idle_days": 1
     }
   ]
 }
