@@ -11,7 +11,7 @@ Owner: atu-method. Builder and publisher: readers-bofm. Order: text, then parse,
 | Read the doubtful ones against the 1830 page images | atu-method | done 2026-12-19 | 1,438 readings settled in `2-evidence/align-1830/proofread.tsv`: the transcription was wrong in 19, the printer in 183 (165 letter slips, 18 wrong or skipped words under w280) |
 | Build the text in verses, with the one word table | atu-method (`build_1830_base.py`) | done 2026-12-19 | 6,604 verses, 268,343 words; manifest 654c06a8c392; kept outside every repository until Stan has seen it |
 | Raw machine parse, no hand corrections | atu-method (`parse_1830.py`) | done 2026-12-19 | 8,289 sentences, 307,669 tokens; manifest ab935f4bf66e. Every word of the table is covered once and every tree is valid |
-| The same parse without punctuation, for one row of the EDU test | atu-method (`parse_1830.py --no-punct-from`) | 2026-12-19 | running |
+| The same parse without punctuation, for one row of the EDU test | atu-method (`parse_1830.py --no-punct-from`) | done 2026-12-19 | same words and sentences; manifest 28dd1c70bebe |
 | Make it the base in the engine | readers-bofm | when m217 is live, no later than 2026-12-21 | |
 | Stan sees the changed wording | Stan | page ready 2026-12-19 | nothing publishes before it (w272) |
 | Move the hand corrections onto the new parse | readers-bofm | when the base is in, no later than 2026-12-22 | by word alignment, checked by the word itself |
