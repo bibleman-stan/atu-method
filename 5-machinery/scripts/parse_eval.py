@@ -335,7 +335,7 @@ def revise(items: dict, gold: dict, rows_: list) -> tuple:
             kept.add((i, h))
             continue
         new = {"accept": acc, **firsts(acc, [(x["label"], x["to"]) for x in r.get("accept") or []]), "status": "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated"}
-        if was and set(map(tuple, was["accept"])) == set(acc) and (was["status"] == "none") == (new["status"] == "none"):
+        if was and set(map(tuple, was["accept"])) == set(acc) and (was["status"] == "none") == (new["status"] == "none") and was.get("first") == new.get("first"):
             bad.append(f"{k}: changes nothing")
             continue
         if not was and not acc:
@@ -380,6 +380,9 @@ def unfit(items: list, gold: dict) -> list:
         for h, v in g.items():
             if not (type(h) is int and 1 <= h <= n) or v["status"] not in ("agreed", "adjudicated", "several", "none", "unresolved") or bool(v["accept"]) != (v["status"] not in ("none", "unresolved")) or any(misfit(*o, h, n) for o in v["accept"]):
                 bad.append(f"{x['id']}: word {h}: not a possible answer")
+            f = v.get("first")
+            if (len(v["accept"]) > 1) != (f is not None) or f is not None and not (1 <= len(f) <= 2 and len(set(f)) == len(f) and set(f) <= set(v["accept"])):
+                bad.append(f"{x['id']}: word {h}: a mark with several answers names its first one or two, from among them; any other mark names none")
         loose = any(v["status"] == "unresolved" for v in g.values())
         bad += [f"{x['id']}: {w}" for w in broken({h: v["accept"] for h, v in g.items() if v["accept"]}) if not (loose and w == "no root")]
     return bad
@@ -403,7 +406,12 @@ def locate(x: dict, verses: dict):
 
 def lead(gold: dict) -> dict:
     """One sentence's key with only the first accepted answer of each mark (atu-nlp-wiki, 2026-12-19), to bound what the second answers are worth."""
-    return {h: {**g, "accept": g.get("first", g["accept"])} for h, g in gold.items()}
+    return {h: {**g, "accept": g["first"] if len(g["accept"]) > 1 else g["accept"]} for h, g in gold.items()}
+
+
+def bare_key(gold: dict) -> dict:
+    """A reduced sentence in the form unfit() tests: what is left of each mark is all there is."""
+    return {h: {**{k: v for k, v in g.items() if k != "first"}, **({"first": g["accept"]} if len(g["accept"]) > 1 else {})} for h, g in gold.items()}
 
 
 def tally(got: dict, gold: dict) -> Counter:
@@ -457,9 +465,12 @@ def score(items: list, gold: dict, verses: dict, lean=frozenset()) -> tuple:
     for k in cover:
         tot = sum((tally(per[x["id"]], gold[x["id"]]) for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k), Counter())
         mine = [tally(per[x["id"]], gold[x["id"]]) for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k]
-        one = sum((tally(per[x["id"]], lead(gold[x["id"]])) for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k), Counter())
-        twos = [v for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k for v in gold[x["id"]].values() if len(v["accept"]) > 1]
-        out[k] = {"first_answer_only": {"marks_with_two_or_more_answers": len(twos), "of_them_the_readers_differ_on_the_first": sum(len(v.get("first", v["accept"])) > 1 for v in twos),
+        here = [x for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k]
+        cut = {x["id"]: lead(gold[x["id"]]) for x in here}
+        tree = [x for x in here if not unfit([x], {x["id"]: bare_key(cut[x["id"]])})]   # first answers of different readers need not make one tree
+        one = sum((tally(per[x["id"]], cut[x["id"]]) for x in tree), Counter())
+        twos = [v for x in tree for v in gold[x["id"]].values() if len(v["accept"]) > 1]
+        out[k] = {"first_answer_only": {"sentences": len(tree), "sentences_left_out_because_the_first_answers_make_no_tree": len(here) - len(tree), "marks_with_two_or_more_answers": len(twos), "of_them_the_readers_differ_on_the_first": sum(len(v["first"]) > 1 for v in twos),
                                         **{m: prf(one, m)["f1"] for m in ("found", "label", "attachment", "strict") + MAIN}},
                   "f1_interval_95": spread(mine), "coverage": dict(cover[k]), **{m: prf(tot, m) for m in ("found", "label", "attachment", "strict")}, "labels": {m: prf(tot, m) for m in LABELS}}
     return out, per
@@ -558,6 +569,17 @@ def calibrate() -> None:
     assert (tally({9: ("acl", 4)}, K[x["id"]])["strict", "tp"], tally({9: ("acl", 4)}, lead(K[x["id"]]))["strict", "tp"], tally({9: ("advcl", 7)}, lead(K[x["id"]]))["strict", "tp"]) == (1, 0, 1), "a second answer earns nothing when only first answers count"
     both = [merge({x["id"]: good[:3] + [C(9, *u)]}, {x["id"]: good[:3] + [C(9, *v)]})[0][x["id"]][9]["first"] for u, v in (((("advcl", 7, ("acl", 4)),) * 2)[0:2], (("advcl", 7, ("acl", 4)), ("acl", 4, ("advcl", 7))))]
     assert both == [[("advcl", 7)], [("acl", 4), ("advcl", 7)]], both
+    nine = lambda **k: {x["id"]: {**K[x["id"]], 9: {**K[x["id"]][9], **k}}}
+    assert unfit([x], K) == [] and all(unfit([x], nine(first=f)) for f in (None, [], [("conj", 5)], [("acl", 4)] * 2, [("acl", 4), ("advcl", 7), ("conj", 5)])), "must-find: no first answer, or one that is not accepted"
+    assert unfit([x], {x["id"]: {**K[x["id"]], 7: {**K[x["id"]][7], "first": [("conj", 5)]}}}), "must-find: a first answer where there is only one"
+    assert not revise(items, K, [row(9, accept=[{"label": "acl", "to": 4}, {"label": "advcl", "to": 7}], rule=49)])[1], "must-not: the same answers, another one first"
+    assert "changes nothing" in revise(items, K, [row(9, accept=[{"label": "advcl", "to": 7}, {"label": "acl", "to": 4}], rule=49)])[1][0]
+    # 5 and 7 each stand on the root or on each other; with first answers only they hang on each other
+    ring = {x["id"]: {2: K[x["id"]][2], 5: {"accept": [("advcl", 7), ("ccomp", 2)], "first": [("advcl", 7)], "status": "several", "rules": []}, 7: {"accept": [("conj", 2), ("conj", 5)], "first": [("conj", 5)], "status": "several", "rules": []}}}
+    got3 = score([x], ring, {"alma 1:1": [s, pair]})[0]["base " + x["part"]]["first_answer_only"]
+    assert (got3["sentences"], got3["sentences_left_out_because_the_first_answers_make_no_tree"], got3["strict"]) == (0, 1, None), got3
+    got4 = score([x], K, {"alma 1:1": [s, pair]})[0]["base " + x["part"]]["first_answer_only"]
+    assert (got4["sentences"], got4["marks_with_two_or_more_answers"], got4["of_them_the_readers_differ_on_the_first"]) == (1, 1, 0), got4
     assert key(items, done, open_, adj[1:])[1] and key(items, done, open_, adj[:2] + [row(9)])[1] and key(items, done, open_, adj[:2] + [row(9, none=True, unresolved=True)])[1], "must-find: a case missing, empty or answered twice"
     ruled = {x["id"]: [{**c, "rule": 8} if c["head"] in (5, 9) else c for c in good]}
     d2, o2 = merge(ruled, B)
@@ -598,7 +620,7 @@ def calibrate() -> None:
     assert not revise(items, under, [row(9, none=True, rule=53), row(8, accept=[{"label": "conj", "to": 9}], rule=53)])[1], "must-not: a new label for a clause that stays on that word"
     assert "needs a sentence" in revise(items, K, [{**row(9, none=True, rule=53), "case": f"{x['id']}:\u0669"}])[1][0], "must-find: a digit of another script"
     assert revise(items, under, [stay])[1], "must-find: keep where nothing was taken away"
-    two = {x["id"]: {**K[x["id"]], 8: {"accept": [("advcl", 2), ("advcl", 10)], "status": "several", "rules": []}}}
+    two = {x["id"]: {**K[x["id"]], 8: {"accept": [("advcl", 2), ("advcl", 10)], "first": [("advcl", 10)], "status": "several", "rules": []}}}
     for why, g, rs in (("the same word as 9 and 09", K, [row(9, none=True, rule=53), {"case": f"{x['id']}:09", "accept": [{"label": "advcl", "to": 5}], "rule": 53}]),
                        ("the same two answers in another order", two, [row(8, accept=[{"label": "advcl", "to": 10}, {"label": "advcl", "to": 2}], rule=53)]),
                        ("none and unresolved", K, [row(9, none=True, unresolved=True, rule=53)]), ("none and accept", K, [row(9, none=True, accept=[{"label": "advcl", "to": 5}], rule=53)])):
