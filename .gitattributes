@@ -1,0 +1,2 @@
+# a shell script with CRLF line ends does not run
+.githooks/* text eol=lf
