@@ -3,8 +3,10 @@
   parse_eval.py draw --out DIR --rev REV     draw the sample from readers-bofm data/parses/v0-cache at REV; prints counts only. DIR is private
   parse_eval.py sheet --out FILE             the convention sheet as the readers see it: no grounds and no counts of what the parse does
   parse_eval.py check DIR FILE...            are a reader's answers whole, on these words, in the sheet's form?
-  parse_eval.py merge DIR A B                A and B are folders of answers. Reader agreement, and the cases for the third reader
-  parse_eval.py key DIR A B ADJ              the key, from the two readers and the third reader's answers
+  parse_eval.py agree DIR F F                how far two files or folders of answers agree on the sentences both hold
+  parse_eval.py merge DIR A B [--audit F F]  A and B are folders of answers. Reader agreement, and the cases for the third reader; a clause that
+                                             only an audit reader marked is a case too
+  parse_eval.py key DIR A B ADJ [--audit F F]   the key, from the two readers and the third reader's answers; the same audit files as merge
   parse_eval.py score DIR KEY PARSE [--base PARSE]   PARSE: a revision of readers-bofm, or a JSON file {verse: [sentences]} in the cache's form
 
 Limit: where either of two words may be the root, a later parse that splits the sentence there has both right; the strict score does not see the
@@ -217,9 +219,11 @@ def wrong(items: dict, ans: list, need: set) -> list:
     return bad
 
 
-def merge(A: dict, B: dict) -> tuple:
+def merge(A: dict, B: dict, audits: list = ()) -> tuple:
     """Two readers' answers, id -> clauses. Returns the settled clauses and the cases for the third reader, who also sees what an unsure
-    reader proposed. The order of a reader's answers, and which reader is A, change nothing."""
+    reader proposed. The order of a reader's answers, and which reader is A, change nothing.
+    audits: the audit readers' answers, for some of the sentences. A clause that one of them marks and neither main reader does is a case, shown
+    to the third reader like any other."""
     done, open_ = defaultdict(dict), []
     for i in sorted(A):
         a, b = ({c["head"]: c for c in X[i]} for X in (A, B))
@@ -231,6 +235,11 @@ def merge(A: dict, B: dict) -> tuple:
                 done[i][h] = {"accept": say[0], "status": "agreed", "rules": rules}
             else:
                 open_.append({"id": i, "head": h, "a": say[0], "b": say[1], "unsure": [bool(x.get(h, {}).get("unclear")) for x in (a, b)], "rules": rules})
+        extra = [{c["head"]: c for c in X.get(i, ())} for X in audits]
+        for h in sorted({h for x in extra for h in x} - set(a) - set(b)):
+            two = ([x[h] for x in extra if h in x] + [{}])[:2]
+            open_.append({"id": i, "head": h, "a": sorted(set(norm(two[0]))), "b": sorted(set(norm(two[1]))) if two[1] else [],
+                          "unsure": [bool(c.get("unclear")) for c in two], "rules": sorted({c["rule"] for c in two if c.get("rule")}), "audit": True})
     return done, open_
 
 
@@ -243,7 +252,7 @@ def shares(acc: list) -> dict:
 def agreement(A: dict, B: dict) -> dict:
     """Positive agreement, 2 x both / (A's + B's), at each level, then per label."""
     n, both = Counter(), Counter()
-    for i in A:
+    for i in set(A) & set(B):
         a, b = ({c["head"]: norm(c) for c in X[i]} for X in (A, B))
         for X in (a, b):
             for v in X.values():
@@ -264,6 +273,7 @@ def key(items: dict, done: dict, open_: list, adj: list) -> tuple:
     "rule" names the entry of the sheet that decided it, if one did."""
     out, rows_, bad = {i: dict(v) for i, v in done.items()}, {r.get("case"): r for r in adj}, []
     rules = {f"{c['id']}:{c['head']}": c["rules"] for c in open_}
+    late = {f"{c['id']}:{c['head']}" for c in open_ if c.get("audit")}
     if set(rows_) != set(rules) or len(adj) != len(rules):
         return {}, [f"the third reader's answers do not match the cases ({len(rules)} cases, {len(adj)} answers)"]
     for k, r in rows_.items():
@@ -272,7 +282,7 @@ def key(items: dict, done: dict, open_: list, adj: list) -> tuple:
         if bool(acc) + bool(r.get("none")) + bool(r.get("unresolved")) != 1 or not (r.get("rule") is None or type(r["rule"]) is int and 1 <= r["rule"] <= ENTRIES):
             bad.append(f"{k}: needs exactly one of accept, none, unresolved, and a rule that is on the sheet or none")
             continue
-        out.setdefault(i, {})[int(h)] = {"accept": acc, "status": "unresolved" if r.get("unresolved") else "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated", "rules": sorted({*rules[k], *([r["rule"]] if r.get("rule") else [])}), "decided_by": r.get("rule")}
+        out.setdefault(i, {})[int(h)] = {"accept": acc, "status": "unresolved" if r.get("unresolved") else "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated", "rules": sorted({*rules[k], *([r["rule"]] if r.get("rule") else [])}), "decided_by": r.get("rule"), **({"audit_only": True} if k in late else {})}
     return out, bad or unfit(list(items.values()), out)
 
 
@@ -446,6 +456,12 @@ def calibrate() -> None:
     assert d2[x["id"]][5]["rules"] == [8] and d2[x["id"]][2]["rules"] == [] and key(items, d2, o2, adj)[0][x["id"]][9]["rules"] == [8] and wrong(items, ans([{**good[0], "rule": 99}, *good[1:]]), {x["id"]})
     got2 = score([x], key(items, d2, o2, adj)[0], {"alma 1:1": [s, pair]}, {8})[0]["base " + x["part"]]["coverage"]
     assert (got2["clauses_scored"], got2["on_entries_grounded_in_the_parse"]) == (4, 2), got2
+    lost = {x["id"]: good[:3]}   # neither main reader marks the fourth clause
+    d3, o4 = merge(lost, lost, [{x["id"]: good}, {}])
+    assert [(c["head"], c["audit"], c["b"]) for c in o4] == [(good[3]["head"], True, [])] and not merge(lost, lost)[1], "must-find: a clause only an audit reader marked"
+    assert not merge({x["id"]: good}, lost, [{x["id"]: good}])[1][0].get("audit") and not merge(lost, lost, [lost])[1], "a clause a main reader marked is no audit case"
+    late = key(items, d3, o4, [{"case": f"{x['id']}:{good[3]['head']}", "none": True}])[0][x["id"]][good[3]["head"]]
+    assert (late["status"], late["audit_only"]) == ("none", True) and agreement({**lost, "S999": good}, lost) == agreement(lost, lost), "only sentences both hold are compared"
     k39 = key(items, done, open_, [adj[0], adj[1], {**adj[2], "rule": 39}])[0]
     c39 = score([x], k39, {"alma 1:1": [p0 := [t_ if n != 11 else [*t_[:2], "obl", *t_[3:]] for n, t_ in enumerate(s)], pair]})[0]["base " + x["part"]]["coverage"]
     assert p0 and (c39["decided_by_entries_added_for_the_third_reader"], c39["on_entry_39"], c39["on_entry_39_missed"]) == (1, 1, 1), c39
@@ -524,9 +540,10 @@ def parse_at(where: str) -> dict:
     return out
 
 
-def answers(items: dict, folder: str) -> tuple:
-    ans = [a for f in sorted(Path(folder).glob("*.jsonl")) for a in rows(f)]
-    return {a["id"]: a["clauses"] for a in ans if "clauses" in a}, wrong(items, ans, set(items))
+def answers(items: dict, where: str, need=None) -> tuple:
+    """need: the sentences that must be there; None, all of the sample."""
+    ans = [a for f in (sorted(Path(where).glob("*.jsonl")) if Path(where).is_dir() else [where]) for a in rows(f)]
+    return {a["id"]: a["clauses"] for a in ans if "clauses" in a}, wrong(items, ans, set(items) if need is None else need)
 
 
 def main() -> int:
@@ -534,11 +551,12 @@ def main() -> int:
         sys.stdout.reconfigure(encoding="utf-8")
     calibrate()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("do", choices=("draw", "sheet", "check", "merge", "key", "score", "calibrate"))
+    ap.add_argument("do", choices=("draw", "sheet", "check", "agree", "merge", "key", "score", "calibrate"))
     ap.add_argument("args", nargs="*")
     ap.add_argument("--out")
     ap.add_argument("--rev")
     ap.add_argument("--base")
+    ap.add_argument("--audit", nargs="+", default=[])
     a = ap.parse_args()
     if a.do == "calibrate":
         print("parse_eval: calibration passes")
@@ -583,11 +601,20 @@ def main() -> int:
             bad += len(w)
             print(f"{f}: {len(ans)} sentences, {sum(len(x.get('clauses') or []) for x in ans)} clauses, {len(w)} faults", *w[:20], sep="\n  ")
         return int(bool(bad))
+    if a.do == "agree":
+        two = [answers(items, f, {x["id"] for x in rows(f)} if Path(f).is_file() else None) for f in a.args[1:3]]
+        if any(w for _, w in two) or not set(two[0][0]) & set(two[1][0]):
+            sys.exit(f"answers are not whole ({[len(w) for _, w in two]} faults), or no sentence is in both")
+        print(json.dumps({"sentences": len(set(two[0][0]) & set(two[1][0])), "agreement": agreement(two[0][0], two[1][0])}, indent=1))
+        return 0
     if a.do in ("merge", "key"):
         (A, wa), (B, wb) = answers(items, a.args[1]), answers(items, a.args[2])
         if wa or wb:
             sys.exit(f"answers are not whole: {len(wa)} and {len(wb)} faults; run check")
-        done, open_ = merge(A, B)
+        auds = [answers(items, f, {i for i, x in items.items() if x["audit"]}) for f in a.audit]
+        if any(w for _, w in auds):
+            sys.exit(f"the audit answers are not whole: {[len(w) for _, w in auds]} faults; run check")
+        done, open_ = merge(A, B, [x for x, _ in auds])
         if a.do == "merge":
             rng, page = random.Random(SEED), []
             for c in open_:
@@ -597,12 +624,14 @@ def main() -> int:
                 page.append(f"## {c['id']}:{c['head']}\n{' '.join(f'{n}.{w}' for n, w in enumerate(items[c['id']]['shown'], 1))}\nWord {c['head']} ({items[c['id']]['shown'][c['head'] - 1]}).\n  one reader: {say(two[0])}\n  the other: {say(two[1])}\n")
             (d / "packet-third.txt").write_text("\n".join(page), encoding="utf-8", newline="\n")
             put(d / "agreement.json", agreement(A, B))
-            print(json.dumps({"settled": sum(len(v) for v in done.values()), "for the third reader": len(open_), "agreement": agreement(A, B)}, indent=1))
+            print(json.dumps({"settled": sum(len(v) for v in done.values()), "for the third reader": len(open_), "marked only by an audit reader": sum(bool(c.get("audit")) for c in open_), "agreement": agreement(A, B)}, indent=1))
             return 0
         K, bad = key(items, done, open_, [r for f in sorted(Path(a.args[3]).glob("*.jsonl")) for r in rows(f)])
         if bad:
             sys.exit("\n".join(bad[:20]))
         put(d / "reference.json", K)
+        late = [v["status"] for s in K.values() for v in s.values() if v.get("audit_only")]
+        print("marked only by an audit reader:", len(late), dict(Counter(late)))
         print("decided by entries 28 to 44:", sum((v.get("decided_by") or 0) >= ADDED for s in K.values() for v in s.values()))
         print(dict(Counter(v["status"] for s in K.values() for v in s.values())), "sha256", _load("lens_packet").digest((d / "reference.json").read_bytes()))
         return 0
