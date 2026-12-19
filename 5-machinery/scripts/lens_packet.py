@@ -10,6 +10,9 @@ live layout, and left out what earlier gates had said. Every judgment must stay 
   lens_packet.py tally DIR        after both lenses: whole verdicts on these very layouts, planted faults caught; writes tally.json
   lens_packet.py reconcile DIR    after the tally: each earlier gate passage on these verses has a written disposition, and each fault
         a lens found in a live layout has a decision in decisions.json
+  lens_packet.py outgoing FOLDER --items LINES.json    before lines go to the builder: LINES {"verses": {ref: {"lines": [...], "over": {line: why}}}}.
+        Each layout must be one both lenses judged and cleared in some packet under FOLDER, and must hold no line any reader rejected for that
+        verse in any packet, unless "over" says why that line stands. A repair can leave another fault untouched (CodAM, 2026-12-18).
   lens_packet.py applies DIR      before acting on a verdict: is the layout that was judged live still the live one?
 
 What DIR holds: packet.md (all a lens may read), packet.json (one word stream per verse, and where each layout breaks it), key.json
@@ -461,6 +464,47 @@ def moved(d: Path, text=edition, revs=heads) -> list:
             if not same(cut(it["tokens"], it["1" if k["1"] == k["live"] else "2"]), now.get(it["ref"], []))]
 
 
+def outgoing(folder: Path, sent: dict, text=edition, shut=sealed, revs=heads) -> list:
+    """What is wrong with lines about to go to the builder, judged against every packet under the folder."""
+    live, cleared, hit, bad, unread = text(revs()["bofm"]), {}, {}, [], []
+    for d in sorted(x.parent for x in folder.rglob("packet.json") if (x.parent / "lens-overmerge.json").is_file() and (x.parent / "lens-atomicity.json").is_file()):
+        items, shells = get(d / "packet.json"), [get(d / f"lens-{x}.json") for x in LENSES]
+        refs = {it["ref"] for it in items} & set(sent)
+        if not refs:
+            continue
+        if not all("tokens" in it for it in items) or not any(s.get("verdicts") for s in shells):   # an older form, or not read yet
+            unread.append(f"{d.name} ({len(refs)})")
+            continue
+        got, wrong = verdicts(d)
+        if wrong:
+            bad.append(f"{d.name}: its verdicts are not whole, so it cannot speak for {len(refs)} of these verses ({wrong[0]})")
+            continue
+        key = get(d / "key.json")
+        for it in (x for x in get(d / "packet.json") if x["ref"] in refs):
+            k = key[str(it["n"])]
+            for x in "12":
+                rows = {lens: got[lens][str(it["n"])][k[x]] for lens in LENSES}
+                if not k["fault"].get(k[x]) and all(v["verdict"] == "clear" for v in rows.values()):
+                    cleared.setdefault(it["ref"], []).append(cut(it["tokens"], it[x]))
+                for lens, v in rows.items():
+                    for f in fault_rows(v):
+                        hit.setdefault((it["ref"], tuple(op.norm(f["line"]))), []).append(f"{d.name} {lens} {f['rule']}")
+    for ref, v in sent.items():
+        lines, over = v["lines"], {tuple(op.norm(k)): w for k, w in (v.get("over") or {}).items()}
+        if shut(ref):
+            bad.append("a frozen or unscored verse is in the list")
+            continue
+        if words(lines) != words(live.get(ref, [])):
+            bad.append(f"{ref}: not the words that are live")
+        if not any(same(lines, c) for c in cleared.get(ref, [])):
+            bad.append(f"{ref}: no packet shows both lenses clearing these lines")
+        bad += [f"{ref}: a reader rejected the line \"{x}\" ({hit[ref, tuple(op.norm(x))][0]})" for x in lines
+                if (ref, tuple(op.norm(x))) in hit and not said(over.get(tuple(op.norm(x))), 10)]
+    if unread and revs is heads:
+        print("not consulted, unread or in an older form (verses in this list): " + ", ".join(unread))
+    return bad
+
+
 def calibrate() -> None:
     """Invented text only. CodAM's cases of 2026-12-18 are the must-finds."""
     pn, A, B = {"Lord", "Nephi"}, "a" * 40, "b" * 40
@@ -547,6 +591,14 @@ def calibrate() -> None:
         put(q / "history.json", [{**x, "disposition": "other-layout", "why": "it judged another cut"} for x in get(q / "history.json")])
         good, whole = get(q / "tally.json"), {"cause": "misapplied", "ruling": "w1", "why": "a long enough reason", "by": "X", "date": "2026-12-18"}
         shell = get(q / "decisions.json")[0]
+        out = lambda ls, ref="alma 1:1", **x: outgoing(q, {ref: {"lines": ls, **x}}, kw["text"], kw["shut"], lambda: {"bofm": A})
+        assert out(new) == [] and out(old), "outgoing: the cleared layout goes, the rejected one does not"
+        assert out(old, over={"And Nephi said": "a long enough reason"}) == ["alma 1:1: no packet shows both lenses clearing these lines"], "must-find: an answered line still needs a clear"
+        assert out(["And Nephi said, Behold, I go"]), "must-find: lines no lens has judged"
+        assert out(new[:1]) and out(new, "ether 1:1"), "must-find: words dropped, a sealed verse"
+        fill("atomicity", {**clear, "12".replace(L1, ""): {"verdict": "reject", **why, "line": "I go"}})
+        assert out(new), "must-find: a line the other lens rejects"
+        fill("atomicity", clear)
         dec = lambda **x: put(q / "decisions.json", [{**shell, **whole, **x}])
         assert unsettled(q, lambda: rec), "must-find: a live fault with no decision"
         dec(disposition="restore")
@@ -588,7 +640,7 @@ def calibrate() -> None:
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
-    ap.add_argument("do", choices=("prepare", "verify", "tally", "reconcile", "applies"))
+    ap.add_argument("do", choices=("prepare", "verify", "tally", "reconcile", "outgoing", "applies"))
     ap.add_argument("dir", nargs="?")
     ap.add_argument("--items")
     ap.add_argument("--out")
@@ -603,6 +655,13 @@ def main() -> int:
         if not a.dir:
             sys.exit(f"{a.do} needs the packet folder")
         d = Path(a.dir)
+        if a.do == "outgoing":
+            if not a.items:
+                sys.exit("outgoing needs --items")
+            sent = get(Path(a.items))["verses"]
+            bad = outgoing(d, sent)
+            print(f"lens_packet outgoing: {len(sent)} verses, " + (f"REFUSED, {len(bad)} faults" + "".join("\n  " + b for b in bad[:40]) if bad else "each cleared by both lenses, no rejected line left unanswered"))
+            return bool(bad)
         bad = verify(d)
         if not bad and a.do == "tally":
             rows, bad = tally(d)
