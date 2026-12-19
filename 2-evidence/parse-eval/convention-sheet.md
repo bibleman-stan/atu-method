@@ -1,6 +1,6 @@
 # Convention sheet for the parse test set
 
-**Version 1.1 (2026-12-18).** Version 1.0 (555bbb7) was passed by atu-nlp-wiki, and both main readers mark under it. Version 1.1 adds entries 28 to 44 for cases the Claude readers met that 1.0 does not cover; atu-nlp-wiki passed them with five changes, all in. Only the third reader uses 1.1. The main readers and the audit readers of both families use 1.0, so that a difference shows a miss and not a change of rule. **Not caught:** a case where both main readers agreed against an entry of 1.1. Treebank counts in section 4 are atu-nlp-wiki's, from EWT and GUM. A later change gets a new version, and the key is rescored under it. Design: atu-nlp-wiki `admin/parse-eval-design.md`.
+**Version 1.2 (2026-12-18).** Version 1.0 (555bbb7) was passed by atu-nlp-wiki, and both main readers mark under it. Version 1.1 adds entries 28 to 44 for cases the Claude readers met that 1.0 does not cover; atu-nlp-wiki passed them with five changes, all in. Version 1.2 adds entries 45 to 57 and narrows entry 19, as atu-nlp-wiki ruled on the constructions the third reader met (wiki 7d50b5c, `admin/parse-eval-sheet-1.2-rulings.md`). Only the third reader uses 1.1 and 1.2; a case that 1.2 changes is revised in the key and marked as revised. The main readers and the audit readers of both families use 1.0, so that a difference shows a miss and not a change of rule. **Not caught:** a case where both main readers agreed against an entry of 1.1 or 1.2, except in the sentences searched by their words for entries 45, 46, 49, 52 and 54. Treebank counts in section 4 are atu-nlp-wiki's, from EWT and GUM. A later change gets a new version, and the key is rescored under it. Design: atu-nlp-wiki `admin/parse-eval-design.md`.
 
 Each convention names its ground. Readers get a copy without the grounds (`parse_eval.py sheet`), because a count such as "188 of 195" would tell them what the parse does. The grounds:
 - **UD:** the Universal Dependencies English or universal page for that label, read 2026-12-18.
@@ -87,7 +87,7 @@ Two subtypes are folded in: `csubj:pass` counts as `csubj`, and `advcl:relcl` co
 16. ***whosoever*, *whoso*, *whatsoever*, *what* (= that which):** the word fills its place in the clause above, and its clause is `acl:relcl` of it. *Ground: UD for "whatever"; Parse (121 of 122).* An indirect question (*he knew not **what they said***) is `ccomp`. Where both fit, it is the question. *Ground: UD: the interrogative reading is "the default reading if both readings are plausible".*
 17. ***where* or *when* with no noun before it** (*he went **whither he would***): `advcl`.
 18. ***which* pointing to a whole clause** (*and they repented, **which** caused great joy*; *which thing …*): `advcl` of that clause's head.
-19. ***the time cometh that …*, *the day that …*:** either `acl` or `acl:relcl`, on *time* / *day*, is accepted. *Ground: Ours; UD is silent, and the Parse is split, 78 and 131.*
+19. ***the time cometh that …*, *the day that …*:** either `acl` or `acl:relcl`, on *time* / *day*, is accepted, where *that* has no role inside its clause. Where *that* is its subject or object (*the day **that** cometh*), entry 14 applies: `acl:relcl` only. *Ground: Ours for the first, where UD is silent and the Parse is split, 78 and 131; UD for the second, relativizers "fill roles such as subject, object, or oblique".*
 
 ### Other adverbial clauses
 20. ***for* giving a reason:** `advcl` of the predicate it explains. When *For* opens the sentence, its clause is the root. *Ground: Parse (1,034 of 1,073).*
@@ -121,6 +121,21 @@ Two subtypes are folded in: `csubj:pass` counts as `csubj`, and `advcl:relcl` co
 42. **No main clause in the sentence:** the root is the head of the first clause or phrase that depends on nothing else there. A subject begun and then begun again is one clause. *Ground: Ours; UD asks only for exactly one root.*
 43. **Content after *bear record*, *give commandment*, *make known* and the like:** `acl` of the noun; `ccomp` of the verb is also accepted. **A clause that spells out *this* or *all*:** `acl` of that word. *Ground: UD acl page, "the fact that nobody cares", and treebanks, 29 to 1; the second half Ours.*
 44. **Two verbs of saying on one quotation** (*the words which he spake, **saying** …*): the quotation is `ccomp` of the one nearest before it. *Ground: Ours.*
+
+### Added in version 1.2
+45. **A bare *nay*.** Before a clause of the same reply it is left unmarked, like *yea*; the clause is `ccomp` of the verb of saying, and where it opens with *for*, `advcl` is also accepted. With nothing after it, *nay* is the quotation: `ccomp`. *Ground: UD, "Quoted content is considered to be ccomp even if it is a sentence fragment"; treebanks, 12 ccomp, 5 discourse, 3 other.*
+46. **A pronoun or adverb as the predicate of *be*** (*so was it*, *he **that** it was*): it is the head, never *be*. **An adverb before a place phrase** (*they were **there** in the wilderness*): the adverb is the head, not the noun of the phrase. *Ground: UD cop page; treebanks, 26 to 1 for "here / there" and a phrase.*
+47. ***Wo be unto* + person:** the person is the head. ***Wo unto* + person, with no *be*:** *wo* is the head. Entry 33 does not reach it. *Ground: UD cop page for the first; the second Ours.*
+48. ***Like unto* + noun after *be*:** *like* is the head. ***Like* + noun without *unto*:** the noun is the head. *Ground: Ours for the first; treebanks for the second, 35 of 35.*
+49. **A content clause joined by *and* to a noun object or an *of* phrase** (*he told them of the plates, and **that** they were hid*): `conj` of that noun; `ccomp` of the verb is also accepted. *Ground: UD conj page; one treebank case.*
+50. **Repeated *that* clauses with no joining word:** `conj` of the first; `parataxis` is also accepted. Main clauses side by side keep `parataxis` (entries 24 and 27). *Ground: UD, coordinate clauses "may or may not involve an overt coordinating conjunction".*
+51. **An object, then *that they …*, after a verb of seeing:** `ccomp` of the verb. *Ground: Ours.*
+52. **An adjective that only describes the subject's state during the action** (*he came home **weary***): `advcl` of the verb. One that completes the verb is `xcomp`; where both fit, give both. *Ground: UD, "The depictive adjective is treated as an adverbial clause modifier of the higher clause".*
+53. **A leftover noun with *also* and no verb:** left out, unless at least two parts of the missing clause are there, or a clause of its own hangs on it. *Ground: Ours.*
+54. ***Cause that*, "reason why":** `acl:relcl`; `acl` is also accepted. *Ground: UD, which names "the reason why" a relative; treebanks, 6 of 6 for "reason why".*
+55. **A relative after a noun and the name set beside it:** on the first noun; the name is also accepted. *Ground: treebanks, 29 and 5.*
+56. **A later *and* clause after a *that* or *for* clause, inner or outer set:** by sense; give both where sense allows both. *Ground: Ours.*
+57. **A *for* clause after two parallel main clauses:** on the one it explains; if it explains both, on the first, and the nearer is also accepted. **A second *for* clause:** on the predicate it explains; give both where sense allows both. *Ground: Ours.*
 
 ## 5. How the sheet is used
 

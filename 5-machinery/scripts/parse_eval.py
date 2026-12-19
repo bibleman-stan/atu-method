@@ -7,6 +7,8 @@
   parse_eval.py merge DIR A B [--audit F F]  A and B are folders of answers. Reader agreement, and the cases for the third reader; a clause that
                                              only an audit reader marked is a case too
   parse_eval.py key DIR A B ADJ [--audit F F]   the key, from the two readers and the third reader's answers; the same audit files as merge
+                 [--revise FILE]             rows in the third reader's form that replace or add to what the key has, after a new version of the sheet
+  parse_eval.py again DIR KEY --out FILE     the sentences whose words may hold a construction both main readers could have missed (AGAIN), with the key's marks
   parse_eval.py score DIR KEY PARSE [--base PARSE]   PARSE: a revision of readers-bofm, or a JSON file {verse: [sentences]} in the cache's form
 
 Limit: where either of two words may be the root, a later parse that splits the sentence there has both right; the strict score does not see the
@@ -30,7 +32,19 @@ SHEET = Path(__file__).resolve().parents[2] / "2-evidence" / "parse-eval" / "con
 BASE, BASE_WORK, TOP, TOP_WORK, AUDIT, PUNCT = 250, 75, 40, 10, 40, 30
 LABELS = ("root", "conj", "parataxis", "advcl", "acl", "acl:relcl", "ccomp", "xcomp", "csubj")
 MAIN = ("advcl", "acl:relcl", "ccomp", "xcomp")   # the outcomes named before any scoring
-ENTRIES, ADDED, APART = 44, 28, 39   # the sheet's entries; the first one only the third reader had; the one the treebanks label another way
+ENTRIES, ADDED, APART = 57, 28, 39   # the sheet's entries; the first one only the third reader had; the one the treebanks label another way
+# Where both main readers may have agreed against an entry of sheet 1.2. Found from the words, never from a parse (atu-nlp-wiki 7d50b5c).
+BE = r"(?:am|art|is|are|was|wast|were|wert|be|been|being)"
+STATES = ("naked alive dead weary faint sick lame blind deaf dumb drunk drunken asleep awake hungry thirsty angry wroth sorrowful glad joyful merry sad mournful silent "
+          "dumb unpunished unclean clean pure spotless blameless guiltless innocent guilty holy righteous unrighteous wicked firm steadfast immovable faithful diligent fearless "
+          "afraid fearful ashamed empty full rich poor desolate solitary alone free captive bound whole sound strong weak mighty humble lowly proud haughty penitent contrite "
+          "miserable wretched happy cold hot dry wet pale speechless prostrate helpless childless barren white filthy bare barefoot safe secure unspotted unharmed unhurt").split()
+AGAIN = {
+    45: re.compile(r"\bnay\b", re.I),
+    46: re.compile(r"\b" + BE + r"(?: [\w']+){0,3} (?:here|there) (?:in|at|on|upon|among|amongst|by|before|with|within|under|beneath|above|beyond|unto|near|round)\b|\b(?:so|thus) " + BE + r"\b|\b" + BE + r"(?: [\w']+){0,2} (?:so|thus)\b(?! [\w']+(?:ly|ed)\b)", re.I),
+    49: re.compile(r"\band(?: also)? that\b", re.I),
+    52: re.compile(r"\b(?:" + "|".join(STATES) + r")\b", re.I),
+    54: re.compile(r"\b(?:cause|reason)s? (?:that|why|wherefore)\b", re.I)}
 FOLD = {"csubj:pass": "csubj", "csubj:outer": "csubj", "advcl:relcl": "advcl"}
 NOUNS = ("power desire commandment command promise covenant oath hope faith knowledge cause reason sign means opportunity need permission authority "
          "manner way time day witness testimony assurance belief fear intent order plan decree law privilege right strength").split()
@@ -286,6 +300,45 @@ def key(items: dict, done: dict, open_: list, adj: list) -> tuple:
     return out, bad or unfit(list(items.values()), out)
 
 
+def revise(items: dict, gold: dict, rows_: list) -> tuple:
+    """The key after a new version of the sheet: each row replaces the mark on one word, or adds one, and names the entry that calls for it.
+    What stood there before is kept beside it, so that a change of rule never looks like a reader's answer."""
+    out, bad, seen = {i: dict(v) for i, v in gold.items()}, [], set()
+    for r in rows_:
+        k = str(r.get("case"))
+        m, acc = re.fullmatch(r"(\w+):(\d+)", k), sorted({(x.get("label"), x.get("to")) for x in r.get("accept") or []}, key=str)
+        if not m or m.group(1) not in gold or k in seen or bool(acc) + bool(r.get("none")) != 1 or type(r.get("rule")) is not int or not 1 <= r["rule"] <= ENTRIES:
+            bad.append(f"{k}: needs a sentence of the sample, one row, accept or none, and the entry that calls for it")
+            continue
+        seen.add(k)
+        i, h = m.group(1), int(m.group(2))
+        was = out[i].get(h)
+        new = {"accept": acc, "status": "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated"}
+        if was and sorted(map(tuple, was["accept"])) == acc and (was["status"] == "none") == (new["status"] == "none"):
+            bad.append(f"{k}: changes nothing")
+            continue
+        if not was and not acc:
+            bad.append(f"{k}: there is no mark to take away")
+            continue
+        out[i][h] = {**new, "rules": sorted({*(was or {}).get("rules", []), r["rule"]}), "decided_by": r["rule"], "revised_from": {"accept": was["accept"], "status": was["status"]} if was else None,
+                     **({"audit_only": True} if (was or {}).get("audit_only") else {})}
+    return out, bad or unfit(list(items.values()), out)
+
+
+def again(items: dict, gold: dict) -> tuple:
+    """(page, how many sentences per entry). The page shows the whole sentence with the key's marks, since a new head moves what hangs on it."""
+    page, n = [], Counter()
+    for i, x in sorted(items.items()):
+        why = [e for e, rx in AGAIN.items() if rx.search(" ".join(x["words"]))]
+        if not why:
+            continue
+        n.update(why)
+        w = x["shown"]
+        marks = [f"  {h} ({w[h - 1]}): " + ("no clause" if not v["accept"] else " or ".join(f"{a} to {b}" + (f" ({w[b - 1]})" if b else "") for a, b in v["accept"])) for h, v in sorted(gold[i].items())]
+        page.append(f"## {i}   look for: {', '.join(f'entry {e}' for e in why)}\n" + " ".join(f"{k}.{y}" for k, y in enumerate(w, 1)) + "\n" + "\n".join(marks) + "\n")
+    return "\n".join(page), {**{e: n[e] for e in AGAIN}, "sentences": len(page)}
+
+
 def unfit(items: list, gold: dict) -> list:
     """The sample and the key belong together: each sentence once, each with its answers, each answer possible on its words."""
     bad, seen = [], Counter(x["id"] for x in items)
@@ -368,8 +421,19 @@ def score(items: list, gold: dict, verses: dict, lean=frozenset()) -> tuple:
     out = {}
     for k in cover:
         tot = sum((tally(per[x["id"]], gold[x["id"]]) for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k), Counter())
-        out[k] = {"coverage": dict(cover[k]), **{m: prf(tot, m) for m in ("found", "label", "attachment", "strict")}, "labels": {m: prf(tot, m) for m in LABELS}}
+        mine = [tally(per[x["id"]], gold[x["id"]]) for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k]
+        out[k] = {"f1_interval_95": spread(mine), "coverage": dict(cover[k]), **{m: prf(tot, m) for m in ("found", "label", "attachment", "strict")}, "labels": {m: prf(tot, m) for m in LABELS}}
     return out, per
+
+
+def spread(T: list, n=2000, seed=SEED) -> dict:
+    """A 95% interval for each F1, resampled by sentence (design, item 13). T: one tally per sentence. Too few cases gives none."""
+    rng, out = random.Random(seed), {}
+    picks = [sum((rng.choice(T) for _ in T), Counter()) for _ in range(n)]
+    for k in ("found", "label", "attachment", "strict") + MAIN:
+        f = sorted(y for y in (prf(p, k)["f1"] for p in picks) if y is not None)
+        out[k] = [f[int(.025 * len(f))], f[int(.975 * len(f)) - 1]] if len(f) >= .9 * n else None
+    return out
 
 
 def compare(ids: list, gold: dict, old: dict, new: dict, labels=MAIN, n=2000, seed=SEED) -> dict:
@@ -472,7 +536,26 @@ def calibrate() -> None:
     k39 = key(items, done, open_, [adj[0], adj[1], {**adj[2], "rule": 39}])[0]
     c39 = score([x], k39, {"alma 1:1": [p0 := [t_ if n != 11 else [*t_[:2], "obl", *t_[3:]] for n, t_ in enumerate(s)], pair]})[0]["base " + x["part"]]["coverage"]
     assert p0 and (c39["decided_by_entries_added_for_the_third_reader"], c39["on_entry_39"], c39["on_entry_39_missed"]) == (1, 1, 1), c39
-    assert key(items, done, open_, [adj[0], adj[1], {**adj[2], "rule": 45}])[1], "must-find: an entry the sheet does not have"
+    assert key(items, done, open_, [adj[0], adj[1], {**adj[2], "rule": ENTRIES + 1}])[1], "must-find: an entry the sheet does not have"
+    # a later version of the sheet (2026-12-18): word 9 changes, word 4 is added, word 7 stays
+    R1, bad = revise(items, K, [row(9, accept=[{"label": "advcl", "to": 5}], rule=52), row(3, accept=[{"label": "acl", "to": 4}], rule=52)])
+    assert bad == [] and R1[x["id"]][9]["accept"] == [("advcl", 5)] and R1[x["id"]][9]["revised_from"]["status"] == "several" and R1[x["id"]][3]["revised_from"] is None and R1[x["id"]][7] == K[x["id"]][7], (R1, bad)
+    assert K[x["id"]][9]["status"] == "several" and 3 not in K[x["id"]], "the earlier key is not touched"
+    gone = revise(items, K, [row(9, none=True, rule=53)])
+    assert not gone[1] and gone[0][x["id"]][9]["status"] == "none" and prf(tally(locate(x, {"alma 1:1": [s, pair]}), gone[0][x["id"]]), "found")["extra"] == 1, "a mark taken away counts the parse's clause there as extra"
+    for why, rs in (("no entry named", [row(9, none=True)]), ("changes nothing", [row(7, accept=[{"label": "conj", "to": 5}], rule=52)]), ("twice", [row(9, none=True, rule=53)] * 2), ("nothing to take away", [row(1, none=True, rule=53)]),
+                    ("no such sentence", [{"case": "S999:2", "none": True, "rule": 53}]), ("a second root", [row(9, accept=[{"label": "root", "to": 0}], rule=52)]), ("a word that is not there", [row(12, accept=[{"label": "acl", "to": 2}], rule=52)])):
+        assert revise(items, K, rs)[1], f"must-find: a revision with {why}"
+    text, n = again({x["id"]: x}, K)
+    assert n["sentences"] == 1 and n[52] == 1 and n[46] == 0 and "look for: entry 52" in text and "9 (wroth): acl to 4" in text and x["ref"] not in text and x["part"] not in text, (text, n)
+    assert again({"S1": {**x, "words": ["He", "went"], "shown": ["He", "went"]}}, {"S1": {}})[1]["sentences"] == 0
+    for e, yes, no in ((45, "he said nay", "he said no"), (46, "they were there in the wilderness", "there were men in the land"), (46, "and so was it", "he did so"), (46, "he is here among us", "he came here among us"), (49, "of the plates and that they were hid", "he said that they went"),
+                       (52, "he came home weary", "he came home"), (54, "for this cause that they might go", "because that they went")):
+        assert AGAIN[e].search(yes) and not AGAIN[e].search(no), (e, yes, no)
+    full = locate(x, {"alma 1:1": [s, pair]})
+    T_ = [tally(full, K[x["id"]]), tally({h: v for h, v in full.items() if h != 5}, K[x["id"]])] * 10
+    sp = spread(T_, n=400)
+    assert sp["xcomp"] is None and sp["found"][0] < prf(sum(T_, Counter()), "found")["f1"] < sp["found"][1] <= 1 and spread(T_[:1] * 5, n=50)["found"] == [1.0, 1.0] and sp == spread(T_, n=400), sp
     found = [int(n) for n in re.findall(r"(?m)^(\d+)\. ", SHEET.read_text(encoding="utf-8").split("## 4. ")[1].split("## 5. ")[0])]
     assert found == list(range(1, ENTRIES + 1)), "the sheet's entries are not what the script expects"
     page = "# T\n\nGround: Parse.\n\n## 1. A\n\n| C | H | Ground |\n|---|---|---|\n| a | b | UD |\n\n## 3. L\n\n| `acl` | x | y |\n\n## 4. S\n\n1. One. *Ground: Parse (5 of 6).*\n2. Two. *Ground: UD.* More.\n   Still two. *Ground: Ours, on the Parse.*\n3. The word parse stands here.\n\n## 5. Use\n\n- Rule. The report counts the cases that lean.\n"
@@ -579,12 +662,13 @@ def main() -> int:
         sys.stdout.reconfigure(encoding="utf-8")
     calibrate()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("do", choices=("draw", "sheet", "check", "agree", "merge", "key", "score", "calibrate"))
+    ap.add_argument("do", choices=("draw", "sheet", "check", "agree", "merge", "key", "again", "score", "calibrate"))
     ap.add_argument("args", nargs="*")
     ap.add_argument("--out")
     ap.add_argument("--rev")
     ap.add_argument("--base")
     ap.add_argument("--audit", nargs="+", default=[])
+    ap.add_argument("--revise")
     a = ap.parse_args()
     if a.do == "calibrate":
         print("parse_eval: calibration passes")
@@ -638,6 +722,8 @@ def main() -> int:
         print(json.dumps({"sentences": len(set(two[0][0]) & set(two[1][0])), "agreement": agreement(two[0][0], two[1][0])}, indent=1))
         return 0
     if a.do in ("merge", "key"):
+        if a.revise and not a.out:
+            sys.exit("--revise writes a new key beside the old one: give --out")
         (A, wa), (B, wb) = answers(items, a.args[1]), answers(items, a.args[2])
         if wa or wb:
             sys.exit(f"answers are not whole: {len(wa)} and {len(wb)} faults; run check")
@@ -661,13 +747,24 @@ def main() -> int:
         K, bad = key(items, done, open_, [r for f in sorted(Path(a.args[3]).glob("*.jsonl")) for r in rows(f)])
         if bad:
             sys.exit("\n".join(bad[:20]))
-        put(d / "reference.json", K)
+        if a.revise:
+            K, bad = revise(items, K, rows(a.revise))
+            if bad:
+                sys.exit("\n".join(bad[:20]))
+            print("revised under a later sheet:", dict(Counter("new" if v["revised_from"] is None else "changed" for s in K.values() for v in s.values() if "revised_from" in v)))
+        out = Path(a.out or d / "reference.json")
+        put(out, K)
         late = [v["status"] for s in K.values() for v in s.values() if v.get("audit_only")]
         print("marked only by an audit reader:", len(late), dict(Counter(late)))
-        print("decided by entries 28 to 44:", sum((v.get("decided_by") or 0) >= ADDED for s in K.values() for v in s.values()))
-        print(dict(Counter(v["status"] for s in K.values() for v in s.values())), "sha256", _load("lens_packet").digest((d / "reference.json").read_bytes()))
+        print(f"decided by entries {ADDED} to {ENTRIES}:", sum((v.get("decided_by") or 0) >= ADDED for s in K.values() for v in s.values()))
+        print(dict(Counter(v["status"] for s in K.values() for v in s.values())), "sha256", _load("lens_packet").digest(out.read_bytes()))
         return 0
     K = {i: {int(h): {**v, "accept": [tuple(x) for x in v["accept"]]} for h, v in s.items()} for i, s in get(a.args[1]).items()}
+    if a.do == "again":
+        page, n = again(items, K)
+        Path(a.out).write_text(page, encoding="utf-8", newline="\n")
+        print(json.dumps(n))
+        return 0
     out, per = score(list(items.values()), K, parse_at(a.args[2]), parse_grounded(SHEET.read_text(encoding="utf-8")))
     res = {"parse": a.args[2], "results": out}
     if a.base:
