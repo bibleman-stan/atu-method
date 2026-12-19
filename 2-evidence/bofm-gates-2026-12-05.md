@@ -2095,7 +2095,7 @@ Both lenses read five verses as blind two-layout items on bare words, two of the
 **Amended the same day, on CodAM's review (checked in the code at readers-bofm d147f1c): one engine run and one publish, not two steps.** The text above is kept as the list of what comes off, with these corrections:
 - `input_guard_join` in seam_sim.py skips every verse on a protected list built from the pins, the overrides and the hold lists. Removing them changes engine output, so saved output will not do for step 1.
 - Step 1's list missed the 75 verses under `holds` in edition-flags.json. They come off too.
-- The assembled input is regenerated after overrides.json loses its lines. Both entries of cross-verse-merges.json are checked for hand-set layout.
+- The assembled input is regenerated after overrides.json loses its lines. Both entries of cross-verse-merges.json (Alma 34:3/4 and 37:3/4) are hand-set layout and come off too, on Stan's word in the CodAM session.
 
 **What must still hold, or the publish stops:**
 1. The words of every verse are unchanged, and no verse is missing.
