@@ -6,7 +6,7 @@ Output, to the folder given with --out (never inside a repository: nothing on th
 seen it): <Book>.txt in v0's format (reference line, verse text), headings.tsv, paragraphs.tsv, boundaries.tsv (verse
 starts that fell inside a difference, to be read by a person), words.tsv (the one word table every later layer is keyed
 to: a running number, the verse, the place in the verse, the character span in the verse text, and the word as printed)
-and manifest.json (counts and the SHA-256 of every file).
+and manifest.json (counts and the SHA-256 of every file written here; notes kept beside them are not part of it).
 The 1830 punctuation, capitals and spellings are kept (w273, w274). Words never come from the 2020 text.
 
 Usage: py -3 -I 5-machinery/scripts/build_1830_base.py --out DIR [book ...]
@@ -236,9 +236,11 @@ def main():
                            ("words.tsv", "word\tbook\tverse\tn\tstart\tend\tform", T)):
         (out / fn).write_text(head + "\n" + "".join("\t".join(r) + "\n" for r in data), encoding="utf-8", newline="\n")
     tot["words"] = len(T)
-    files = sorted(p for p in out.iterdir() if p.suffix in (".txt", ".tsv"))
+    # only the files this script writes: a note kept in the same folder must not change the text's identity
+    files = [p for s in ORDER if (p := out / f"{s}.txt").exists()] + [
+        out / f for f in ("headings.tsv", "paragraphs.tsv", "boundaries.tsv", "words.tsv")]
     man = {"counts": tot, "sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in files}}
-    (out / "manifest.json").write_text(json.dumps(man, indent=2) + "\n", encoding="utf-8")
+    (out / "manifest.json").write_text(json.dumps(man, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(tot)
 
 

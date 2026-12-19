@@ -9,7 +9,7 @@ Owner: atu-method. Builder and publisher: readers-bofm. Order: text, then parse,
 | Align the 1830 transcription with the current text | atu-method | done | 4,589 differences; 2,930 of 6,604 verses differ |
 | Classify the differences | atu-method | done | 1,111 in 928 verses are doubtful and need the page |
 | Read the doubtful ones against the 1830 page images | atu-method | done 2026-12-19 | 1,438 readings settled in `2-evidence/align-1830/proofread.tsv`: the transcription was wrong in 19, the printer in 183 (165 letter slips, 18 wrong or skipped words under w280) |
-| Build the text in verses, with the one word table | atu-method (`build_1830_base.py`) | done 2026-12-19 | 6,604 verses, 268,343 words; manifest a6b44f167f63; kept outside every repository until Stan has seen it |
+| Build the text in verses, with the one word table | atu-method (`build_1830_base.py`) | done 2026-12-19 | 6,604 verses, 268,343 words; manifest 654c06a8c392; kept outside every repository until Stan has seen it |
 | Raw machine parse, no hand corrections | atu-method (`parse_1830.py`) | 2026-12-19 | running |
 | Make it the base in the engine | readers-bofm | when m217 is live, no later than 2026-12-21 | |
 | Stan sees the changed wording | Stan | page ready 2026-12-19 | nothing publishes before it (w272) |
