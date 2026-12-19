@@ -343,7 +343,11 @@ def main():
     with ProcessPoolExecutor(3) as ex:
         for stem, rows, hs, paras, listed, n in ex.map(book, args.books or ORDER):
             name = stem.replace("_", " ")
-            rows = [(ref, read_into(t, R.pop((name, ref), []))) for ref, t in rows]
+            for k, (ref, t) in enumerate(rows):
+                try:
+                    rows[k] = (ref, read_into(t, R.pop((name, ref), [])))
+                except SystemExit as e:
+                    raise SystemExit(f"{name} {ref}: {e}")
             (out / f"{stem}.txt").write_text("".join(f"{name} {r}\n{t}\n\n" for r, t in rows), encoding="utf-8", newline="\n")
             for ref, t in rows:
                 for k, (_, s, e) in enumerate(tokens(t), 1):

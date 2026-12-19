@@ -17,7 +17,8 @@ answer in the 1830 words; only returned verses have one.
 Stan's answers on returned verses are read from answers-w346-wiki.tsv beside the text (atu-nlp-wiki writes it): an answered
 verse becomes moved, with the line starts of the answer. "keep" must match the starts worked out here, except at a "?".
 
-Usage: py -3 -I -X utf8 5-machinery/scripts/gold_move_1830.py --base DIR
+Usage: py -3 -I -X utf8 5-machinery/scripts/gold_move_1830.py --base DIR [--public]
+--public names the files gold-move-public.tsv and gold-move-public-pending.tsv, for the text the site will show (w366).
 """
 import argparse
 import csv
@@ -133,7 +134,9 @@ def calibrate():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", required=True)
-    base = Path(ap.parse_args().base).resolve()
+    ap.add_argument("--public", action="store_true")
+    args = ap.parse_args()
+    base, stem = Path(args.base).resolve(), "gold-move-public" if args.public else "gold-move"
     calibrate()
     if any((p / ".git").exists() for p in [base, *base.parents]):
         raise SystemExit("refused: the folder is inside a repository (frozen verses are private)")
@@ -208,7 +211,7 @@ def main():
         raise SystemExit(f"refused: {len(answers)} answers match no frozen verse")
     head = ("verse\tstatus\tchanges (today > 1830)\tchanges at a break\tline starts today\tline starts 1830\t"
             "unsure today\tunsure 1830\tStan's answer\n")
-    for wait, fn in ((False, "gold-move.tsv"), (True, "gold-move-pending.tsv")):
+    for wait, fn in ((False, f"{stem}.tsv"), (True, f"{stem}-pending.tsv")):
         (base / fn).write_text(head + "".join("\t".join(r) + "\n" for r in lists[wait]), encoding="utf-8", newline="\n")
     print("text manifest", hashlib.sha256(man).hexdigest()[:12])
     print({f"{a} {b}": n for (a, b), n in sorted(tot.items())}, "| sealed chapters not read:", sealed)
