@@ -1973,3 +1973,34 @@ Fourteen drafts went to both lenses, then four verses again after changes. All f
 **3. RETEST_GUARD_ON_COMMITS: built.** `5-machinery/scripts/retest_guard.py` refuses a commit, or a commit message, that tells the layout of a verse waiting for Stan's blind retest or standing in an unscored test chapter. It catches a quoted break and the verse's name near a layout word, and it names only the file and line, since which verses are waiting is private. It has run on the real record: every guarded name and quote is caught. Over the last 60 commits it would have stopped 11 lines, 9 of them in `Rulings.md`, whose text comes from the rulings themselves. A line the same commit only moves passes.
 
 **4. The parse test set's scorer is accepted by CodAM at cfe7459,** after five more faults in the audit step, each planted: a file and a folder treated differently, one reader given twice (also in another order), a third audit reader dropped in silence, "no clause" not offered beside the audit readers' answers, and a page that told the third reader when two had agreed.
+
+## 138. The parse test set's baseline; lever 2 resumes, 2026-12-18 (nothing published by this record)
+
+**1. The baseline** (`2-evidence/parse-eval/evaluation.json`; live parse at readers-bofm 9c2cefc; key sha256 2d5676c9; scorer at cfe7459). On the 175 sealed random sentences, 819 clauses:
+
+| | precision | recall | F1 |
+|---|---|---|---|
+| clause found | .990 | .984 | .987 |
+| and the right label | .951 | .945 | .948 |
+| and the right attachment | .925 | .919 | .922 |
+| label and attachment both right | .902 | .896 | .899 |
+
+- **The four outcomes named beforehand** (label F1): adverbial clauses (`advcl`) .951, relative clauses (`acl:relcl`) .989, content clauses (`ccomp`) .914, open complements (`xcomp`) .964.
+- **In plain words:** the parse finds nearly every clause. About one clause in ten has a wrong label or hangs in the wrong place, and the place is wrong more often than the label.
+- **Weakest:** `parataxis` (.759: 18 of the 48 it marks are not) and content clauses it labels as something else (recall .850). Subject clauses are too few in the random part to judge (4).
+- The 75 working sentences give .880 on the last row. The sentences picked for rare labels are reported apart in the file and are not pooled with these.
+
+**2. How the key was made.** Stan authorized the Codex readers in CodAM's session (2026-12-19T05:36:04Z, checked in its record).
+- **Agreement between the two families' main readers:** .986 on clauses found, .978 with label and attachment both the same; every label is above .85 (lowest `acl`, .869). Each reader against the other family's audit reader: .980 and .988. Each family against itself: 1.000 (Claude) and .963 (Codex).
+- Such close agreement called for a check. The session records show that each Codex reader opened only its own folder and ran no parser.
+- **Third reader** (a separate Claude session, sheet 1.1): 216 cases. One answer 136, several accepted 52, no clause 28, unresolved 0. Entries 28 to 44 settled 50 of them.
+- **No audit reader found a clause that both main readers had missed.** An error all four share would still not show.
+- **Custody:** the copies for the Codex readers (C:/tmp/clauses-k, clauses-m) were staged after Stan's word, matched by hash, and deleted once the answers were home. The scorer ran from atu-method's main session, which saw totals only.
+
+**3. Limits.** 112 of the 819 scored clauses rest on an entry of the sheet that was taken from what the live parse does, so those favor it. A case where both main readers agreed against an entry of sheet 1.1 is not caught. The sentence limits carry some of the edition's punctuation. Model readers made the key. The third reader named 14 constructions the sheet does not settle; they go to the wiki for the next version, and any change to the key means a new hash and a new score for every version kept.
+
+**4. Lever 2 resumes.**
+- **Set point 1, named now:** the folds readers-bofm has held since 2026-12-18 and the 13 purpose-clause records below, together. The sealed part is scored again once all of them are in, and not before.
+- **The purpose clauses after a list:** 13 records, `2-evidence/lever2-purpose-scope-2026-12-18.json`. Of the 14 in sec. 137, Moroni 4:3 is left out, since one Claude reader meant a different list there. At the other 13 all three readers name the same list as the parse.
+- **Lines:** a fold that moves no line needs no reading. Any line it would move goes to both lenses first. 3 Ne 3:7 probably moves one.
+- Repairs are chosen from the 75 working sentences and the open classes, never from the sealed part.

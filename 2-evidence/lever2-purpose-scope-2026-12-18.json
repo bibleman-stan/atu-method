@@ -1,0 +1,203 @@
+{
+  "class": "PURPOSE_AFTER_LIST_HUNG_ON_LAST",
+  "parse_commit": "readers-bofm 9c2cefc36e00efba9974843ced2dbfae45648401",
+  "change": "the purpose clause hangs on the first member of the list; only the head of one token changes in each record",
+  "grounds": "w295, a31; three blind readers of two model families name the same list as the parse and give the clause to all of it (gates sec. 137, 138)",
+  "records": [
+    {
+      "verse": "3nephi 27:20",
+      "sentence": 0,
+      "token": 31,
+      "form": "sanctified",
+      "deprel": "advcl",
+      "head_now": [
+        17,
+        "come"
+      ],
+      "head_new": [
+        7,
+        "Repent"
+      ]
+    },
+    {
+      "verse": "moroni 10:31",
+      "sentence": 0,
+      "token": 43,
+      "form": "confounded",
+      "deprel": "advcl",
+      "head_now": [
+        28,
+        "strengthen"
+      ],
+      "head_new": [
+        2,
+        "awake"
+      ]
+    },
+    {
+      "verse": "jacob 5:4",
+      "sentence": 0,
+      "token": 48,
+      "form": "shoot",
+      "deprel": "advcl",
+      "head_now": [
+        41,
+        "nourish"
+      ],
+      "head_new": [
+        32,
+        "prune"
+      ]
+    },
+    {
+      "verse": "alma 13:29",
+      "sentence": 0,
+      "token": 31,
+      "form": "lifted",
+      "deprel": "advcl",
+      "head_now": [
+        17,
+        "having"
+      ],
+      "head_new": [
+        1,
+        "Having"
+      ]
+    },
+    {
+      "verse": "2nephi 23:2",
+      "sentence": 0,
+      "token": 24,
+      "form": "go",
+      "deprel": "advcl",
+      "head_now": [
+        17,
+        "shake"
+      ],
+      "head_new": [
+        1,
+        "Lift"
+      ]
+    },
+    {
+      "verse": "3nephi 30:2",
+      "sentence": 0,
+      "token": 80,
+      "form": "receive",
+      "deprel": "advcl",
+      "head_now": [
+        72,
+        "baptized"
+      ],
+      "head_new": [
+        1,
+        "Turn"
+      ]
+    },
+    {
+      "verse": "moroni 7:34",
+      "sentence": 0,
+      "token": 36,
+      "form": "saved",
+      "deprel": "advcl",
+      "head_now": [
+        27,
+        "have"
+      ],
+      "head_new": [
+        6,
+        "Repent"
+      ]
+    },
+    {
+      "verse": "2nephi 25:21",
+      "sentence": 0,
+      "token": 42,
+      "form": "fulfilled",
+      "deprel": "advcl",
+      "head_now": [
+        26,
+        "handed"
+      ],
+      "head_new": [
+        21,
+        "kept"
+      ]
+    },
+    {
+      "verse": "3nephi 21:6",
+      "sentence": 0,
+      "token": 70,
+      "form": "numbered",
+      "deprel": "advcl",
+      "head_now": [
+        57,
+        "know"
+      ],
+      "head_new": [
+        45,
+        "repent"
+      ]
+    },
+    {
+      "verse": "3nephi 3:7",
+      "sentence": 0,
+      "token": 32,
+      "form": "like",
+      "deprel": "advcl",
+      "head_now": [
+        25,
+        "become"
+      ],
+      "head_new": [
+        6,
+        "yield"
+      ]
+    },
+    {
+      "verse": "jacob 5:27",
+      "sentence": 0,
+      "token": 31,
+      "form": "bring",
+      "deprel": "advcl",
+      "head_now": [
+        21,
+        "nourish"
+      ],
+      "head_new": [
+        12,
+        "prune"
+      ]
+    },
+    {
+      "verse": "2nephi 25:26",
+      "sentence": 0,
+      "token": 34,
+      "form": "know",
+      "deprel": "advcl",
+      "head_now": [
+        24,
+        "write"
+      ],
+      "head_new": [
+        3,
+        "talk"
+      ]
+    },
+    {
+      "verse": "alma 13:28",
+      "sentence": 0,
+      "token": 29,
+      "form": "tempted",
+      "deprel": "advcl",
+      "head_now": [
+        19,
+        "watch"
+      ],
+      "head_new": [
+        5,
+        "humble"
+      ]
+    }
+  ]
+}
