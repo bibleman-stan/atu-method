@@ -10,7 +10,7 @@ live layout, and left out what earlier gates had said. Every judgment must stay 
   lens_packet.py tally DIR        after both lenses: whole verdicts on these very layouts, planted faults caught; writes tally.json
   lens_packet.py reconcile DIR    after the tally: each earlier gate passage on these verses has a written disposition, and each fault
         a lens found in a live layout has a decision in decisions.json
-  lens_packet.py outgoing FOLDER --items LINES.json    before lines go to the builder: LINES {"verses": {ref: {"lines": [...], "over": {line: why}}}, "skip": {older packet: why}}.
+  lens_packet.py outgoing FOLDER --items LINES.json    before lines go to the builder: LINES {"verses": {ref: {"lines": [...], "over": {line: why}}}}.
         Each layout must be one both lenses judged and cleared in some packet under FOLDER, and must hold no line any reader rejected for that
         verse in any packet, unless "over" says why that line stands. A repair can leave another fault untouched (CodAM, 2026-12-18).
   lens_packet.py applies DIR      before acting on a verdict: is the layout that was judged live still the live one?
@@ -42,6 +42,7 @@ import json
 import random
 import re
 import secrets
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -470,19 +471,17 @@ def unread(d: Path) -> bool:
     return all(p.is_file() and get(p).get("verdicts") == {} for p in shells) and not (d / "tally.json").exists()
 
 
-def outgoing(folder: Path, sent: dict, skip=None, text=edition, propn=names, shut=sealed, real=exists, revs=heads) -> list:
+def outgoing(folder: Path, sent: dict, text=edition, propn=names, shut=sealed, real=exists, revs=heads) -> list:
     """What is wrong with lines about to go to the builder, judged against every packet under the folder that names their verses.
     A packet speaks only if it passes verify and its tally is the one its lens files give (CodAM, 2026-12-18): a changed packet, a missing
-    lens file or a verdict changed since the tally stops the list. An older-form packet is passed over only if "skip" names it and says why."""
+    lens file or a verdict changed since the tally stops the list. Nothing can be passed over, because an exclusion can hide a verdict:
+    a folder in an older form stops the list until it is completed or kept elsewhere."""
     if not sent:
         return ["the list names no verse"]
-    live, cleared, hit, bad, skip = text(revs()["bofm"]), {}, {}, [], skip or {}
+    live, cleared, hit, bad = text(revs()["bofm"]), {}, {}, []
     for d in sorted({x.parent for f in ("packet.json", "receipt.json", "lens-*.json") for x in folder.rglob(f)}):   # found by any of its files
         name, items = d.relative_to(folder).as_posix(), get(d / "packet.json") if (d / "packet.json").is_file() else []
         refs = {it.get("ref") for it in items} & set(sent)
-        if said(skip.get(name), 10):
-            print(f"passed over, {len(refs)} of these verses: {name}: {skip[name]}")
-            continue
         if not refs and not verify(d, text, propn, shut, real):   # a packet that fails verify may have lost the verse's name
             continue
         wrong = verify(d, text, propn, shut, real)
@@ -630,6 +629,10 @@ def calibrate() -> None:
         fill("atomicity", clear)
         tally(q)
         assert out(new) == [], "must-not: the packet put right"
+        (q / "older").mkdir()
+        put(q / "older" / "lens-overmerge.json", {"1": {"verdict": "reject"}})
+        assert any("not sound evidence" in x for x in out(new)), "must-find: a folder in an older form"
+        shutil.rmtree(q / "older")
         dec = lambda **x: put(q / "decisions.json", [{**shell, **whole, **x}])
         assert unsettled(q, lambda: rec), "must-find: a live fault with no decision"
         dec(disposition="restore")
@@ -690,7 +693,8 @@ def main() -> int:
             if not a.items:
                 sys.exit("outgoing needs --items")
             f = get(Path(a.items))
-            sent, bad = f["verses"], outgoing(d, f["verses"], f.get("skip"))
+            sent = f["verses"]
+            bad = ["\"skip\" is no longer honored: take it out"] if "skip" in f else outgoing(d, sent)
             print(f"lens_packet outgoing: {len(sent)} verses, " + (f"REFUSED, {len(bad)} faults" + "".join("\n  " + b for b in bad[:40]) if bad else "each cleared by both lenses, no rejected line left unanswered"))
             return bool(bad)
         bad = verify(d)
