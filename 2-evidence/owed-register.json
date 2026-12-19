@@ -362,7 +362,7 @@
       "reach_verses": null,
       "probe": {
         "done": false,
-        "evidence": "still held or pinned: 1nephi 13:34, mosiah 12:11, alma 2:23, alma 57:28, alma 50:39 (of 6); 2nephi 6:9 'they should scourge him | and crucify him' is broken, wanted joined",
+        "evidence": "still held or pinned: 1nephi 13:34, mosiah 12:11, alma 2:23, alma 57:28, alma 50:39, 2nephi 6:9 (of 6); 2nephi 6:9 'they should scourge him | and crucify him' is joined, wanted joined",
         "by_hand": false,
         "state": "unsatisfied"
       },
@@ -649,10 +649,10 @@
       "parked": "",
       "reach_verses": null,
       "probe": {
-        "done": false,
-        "evidence": "2nephi 12:5 'come ye | and let us walk' is joined, wanted broken",
+        "done": true,
+        "evidence": "2nephi 12:5 'come ye | and let us walk' is broken, wanted broken",
         "by_hand": false,
-        "state": "unsatisfied"
+        "state": "satisfied"
       },
       "age_days": 13,
       "idle_days": 1
@@ -698,7 +698,7 @@
       "reach_verses": null,
       "probe": {
         "done": false,
-        "evidence": "verses held or pinned anywhere: 2187 (target 0)",
+        "evidence": "verses held or pinned anywhere: 2191 (target 0)",
         "by_hand": false,
         "state": "unsatisfied"
       },
@@ -1258,7 +1258,7 @@
       "reach_verses": null,
       "probe": {
         "done": false,
-        "evidence": "verses held or pinned anywhere: 2187 (target 0)",
+        "evidence": "verses held or pinned anywhere: 2191 (target 0)",
         "by_hand": false,
         "state": "unsatisfied"
       },
@@ -1381,17 +1381,17 @@
       "id": "SEAM_LEST_FEAR_LIST_MISSES",
       "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
       "filed": "2026-12-12",
-      "moved": "2026-12-18",
+      "moved": "2026-12-19",
       "parked": "",
-      "reach_verses": 5,
+      "reach_verses": 2,
       "probe": {
         "done": false,
-        "evidence": "verses still breaking before 'lest' in v5-published: 1_nephi 18:10, 1_nephi 20:5, alma 36:11, alma 50:28, helaman 4:20",
+        "evidence": "verses still breaking before 'lest' in v5-published: mosiah 9:11, 3_nephi 1:7",
         "by_hand": false,
         "state": "unsatisfied"
       },
       "age_days": 7,
-      "idle_days": 1
+      "idle_days": 0
     },
     {
       "id": "SEAM_LEST_FEAR_CALIBRATION_VACUOUS",
@@ -1401,10 +1401,10 @@
       "parked": "",
       "reach_verses": null,
       "probe": {
-        "done": false,
-        "evidence": "seam_sim.py code matches /seam_why \\( bk_ , cv_ , \"\" , at_ \\) \\n\\s*except ValueError : \\n\\s*continue/ (must not)",
+        "done": true,
+        "evidence": "seam_sim.py code does not match /seam_why \\( bk_ , cv_ , \"\" , at_ \\) \\n\\s*except ValueError : \\n\\s*continue/ (must not)",
         "by_hand": false,
-        "state": "unsatisfied"
+        "state": "satisfied"
       },
       "age_days": 7,
       "idle_days": 4
@@ -2074,7 +2074,7 @@
       "reach_verses": 316,
       "probe": {
         "done": false,
-        "evidence": "verses held or pinned anywhere: 2187 (target 0); alma 56:44 'what say ye | my sons' is broken, wanted joined",
+        "evidence": "verses held or pinned anywhere: 2191 (target 0); alma 56:44 'what say ye | my sons' is joined, wanted joined",
         "by_hand": false,
         "state": "unsatisfied"
       },
@@ -2441,10 +2441,10 @@
       "parked": "",
       "reach_verses": 52,
       "probe": {
-        "done": false,
-        "evidence": "moroni 7:34 'and have faith in me | that ye may be saved' is joined, wanted broken; 'moroni 7:34' found in 1 committed files under 5-machinery/scripts/*.py",
+        "done": true,
+        "evidence": "moroni 7:34 'and have faith in me | that ye may be saved' is broken, wanted broken; 'moroni 7:34' found in 1 committed files under 5-machinery/scripts/*.py",
         "by_hand": false,
-        "state": "unsatisfied"
+        "state": "satisfied"
       },
       "age_days": 1,
       "idle_days": 1

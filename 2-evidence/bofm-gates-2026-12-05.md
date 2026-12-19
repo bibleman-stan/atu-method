@@ -2041,3 +2041,8 @@ Fourteen drafts went to both lenses, then four verses again after changes. All f
 **4. Limits.** Those of sec. 138 (3), with two more. The word search covers only the five entries named, so an agreed error against another new entry is not caught. The third reader disagreed with five marks under entries that did not change and left them alone. Owed at the next version: a change of first answer only should keep the old first answer in the record (none of the 32 is of that kind).
 
 **5. Set point 1** is as named in sec. 138 (4): the folds held since 2026-12-18 and the 13 purpose-clause records, scored once, under this key and scorer, against 9c2cefc.
+
+**6. The ten-verse bundle is live** (readers-bofm d147f1c, sw v582; Stan: "a108 - yes"). Checked by atu-method on bomreader.com, 2026-12-19: every verse of the five books changed (1 Nephi, 2 Nephi, Alma, Helaman, Moroni) has the same words and lines live as in v5-published, and the ten verses have the cleared lines.
+- *Lest* stays with its fear word: 1 Ne 18:10, 1 Ne 20:5, Alma 36:11, Alma 50:28, Alma 58:9, Hel 9:5.
+- Earlier lines back: 2 Ne 6:9, 2 Ne 12:5, Alma 56:44, Moroni 7:34.
+- Hel 4:20 stays split, as ruled. Two more verses break before *lest* after a word that is not itself a fear word: Mosiah 9:11 (*uneasy*) and 3 Ne 1:7 (*sorrowful*). The wiki is asked whether w299 reaches them.

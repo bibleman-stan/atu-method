@@ -1995,8 +1995,8 @@
       "evidence": "C5 and C6a ran on the Book of Mormon and were audited before any parse use (atu-method 2-evidence/c5c6a-bom-run-results-and-slice-protocol-2026-12-12.md; rulings-execution m173 done; nothing entered the live parse); C6b/C7 stay query-only (ledger LEVER2_C6_C7_TRIAL_NOT_STARTED closed; redesign vs drop pending m202)"
     },
     "w299": {
-      "status": "owed",
-      "tracker": "ledger SEAM_LEST_FEAR_LIST_MISSES (owed-register probe NOT done). Part built: framework FW-THAT-CONTENT carries w299 (a) (atu-method a44035e, {FW-THAT-CONTENT}). Engine join owed: LEST_FEAR still lexical; live v5-published still breaks before 'lest' at 1 Ne 18:10, 20:5, Alma 36:11, 50:28, Hel 4:20 (checked this session)."
+      "status": "done",
+      "evidence": "readers-bofm d147f1c (SEAM_W299 = 1 in edition-flags, a structural test), live and checked 2026-12-19: 1 Ne 18:10, 20:5, Alma 36:11, 50:28 joined; Hel 4:20 past the bound, stays split by the wiki's reading of 2026-12-18; framework {FW-THAT-CONTENT} (atu-method a44035e). Whether the rule reaches 'uneasy' (Mosiah 9:11) and 'sorrowful' (3 Ne 1:7) is tracked in the ledger, SEAM_LEST_FEAR_LIST_MISSES."
     },
     "w301": {
       "status": "done",
