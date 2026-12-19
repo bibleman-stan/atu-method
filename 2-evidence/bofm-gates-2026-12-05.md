@@ -2092,6 +2092,11 @@ Both lenses read five verses as blind two-layout items on bare words, two of the
 **Step 1: what is applied after the engine.** final-pins.json; held-lines.json and every list that writes to it (switch-gate, ud-fold, w102-review, w254, regen, the w2xx and a79 step lists, undo, fold, chain3, motref, series-groups, set-expressions, drift-held.json, the engine-review hold, DASH_HELD at publish); and the release lists that answer to them (review-released.json, m140-released.txt). These steps run after the engine, so saved engine output will do if it is for the same inputs.
 **Step 2: what is inside the engine or its input.** stan-overrides.json and its guards; the verse lists read through `_held` (BP_HELD, BP_HELD_NO_G7, FRAME_FUTURE_HELD, INSOMUCH_HELD, L39_HELD, M119_HELD, PAIR_HELD, SHARED_HELD, SPEECH_ADJ_HELD_BAND, V2_HELD, _W285_EXCLUDED, DASH_HELD); and the hand-set lines in overrides.json, where the generator's own lines take over. This step needs an engine run. A calibration that asserts a held or pinned line is dropped with it, and named in the report.
 
+**Amended the same day, on CodAM's review (checked in the code at readers-bofm d147f1c): one engine run and one publish, not two steps.** The text above is kept as the list of what comes off, with these corrections:
+- `input_guard_join` in seam_sim.py skips every verse on a protected list built from the pins, the overrides and the hold lists. Removing them changes engine output, so saved output will not do for step 1.
+- Step 1's list missed the 75 verses under `holds` in edition-flags.json. They come off too.
+- The assembled input is regenerated after overrides.json loses its lines. Both entries of cross-verse-merges.json are checked for hand-set layout.
+
 **What must still hold, or the publish stops:**
 1. The words of every verse are unchanged, and no verse is missing.
 2. Every gold line is byte-identical, and the retest guard passes.
@@ -2105,4 +2110,4 @@ Both lenses read five verses as blind two-layout items on bare words, two of the
 
 **What replaces the 131 reviewed verses.** They were to ship as stored lines, which m217 ends. Their reviewed layouts become test cases (m218), with Stan's former pins.
 
-**Order:** step 1 goes ahead of everything that is not already running: the lever 2 folds, set point 1, SEAM_W361, SEAM_W143 and the two *lest* verses follow step 2. They are rules, so they ship as rules, with no holds.
+**Order (m219):** the removal goes ahead of everything that is not already running. After it comes the 1830 base text, then the new parse. The lever 2 folds, SEAM_W361, SEAM_W143 and the two *lest* verses follow the new parse. They are rules, so they ship as rules, with no holds.

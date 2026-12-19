@@ -1040,7 +1040,7 @@
     },
     "m217": {
       "status": "owed",
-      "tracker": "gates sec. 142: step 1 (publish-time pins and holds) then step 2 (verse lists in the engine and hand-set input lines), readers-bofm; due live 2026-12-20"
+      "tracker": "gates sec. 142 as amended 2026-12-19: one engine run and one publish, readers-bofm; due live 2026-12-20"
     },
     "m218": {
       "status": "owed",
@@ -2193,6 +2193,10 @@
     "w362": {
       "status": "done",
       "evidence": "the ruled wording stands in framework §1, the glossary's ATU entry and the README, 2026-12-19; no rule or site wording changed"
+    },
+    "m219": {
+      "status": "owed",
+      "tracker": "ledger REBUILD_ON_1830_BASE: proofreading (atu-method, started 2026-12-19), base files and re-parse (readers-bofm), w346 (Stan)"
     }
   }
 }

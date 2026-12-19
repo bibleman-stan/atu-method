@@ -2213,7 +2213,7 @@
       "id": "REBUILD_ON_1830_BASE",
       "owner": "atu-method (owner by w272's own follow-up column: 'atu-method - a proofread 1830 text, then re-parse; nothing publishes until Stan has seen the changes'); readers-bofm builds the base files, the re-parse and the publish",
       "filed": "2026-12-11",
-      "moved": "2026-12-18",
+      "moved": "2026-12-19",
       "parked": "",
       "reach_verses": 6604,
       "probe": {
@@ -2223,7 +2223,7 @@
         "state": "unsatisfied"
       },
       "age_days": 8,
-      "idle_days": 1
+      "idle_days": 0
     },
     {
       "id": "W83_STANDING_OUTPUT_CHECK",
