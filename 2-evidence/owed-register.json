@@ -1690,7 +1690,7 @@
       "reach_verses": null,
       "probe": {
         "done": false,
-        "evidence": "w346 is not ruled yet; committed files matching ^2-evidence/align-1830/.*carry.* in hub: none",
+        "evidence": "w346 is ruled; committed files matching ^2-evidence/align-1830/.*carry.* in hub: none",
         "by_hand": false,
         "state": "unsatisfied"
       },
@@ -2218,7 +2218,7 @@
       "reach_verses": 6604,
       "probe": {
         "done": false,
-        "evidence": "1830 differences read against the page images: 0 of 1111; committed files matching ^data/text-files/v0-[^/]*1830[^/]*/ in bofm: none; w346 is not ruled yet",
+        "evidence": "1830 differences read against the page images: 0 of 1152; committed files matching ^data/text-files/v0-[^/]*1830[^/]*/ in bofm: none; w346 is ruled",
         "by_hand": false,
         "state": "unsatisfied"
       },

@@ -11,8 +11,8 @@ The 1830 punctuation, capitals and spellings are kept (w273, w274). Words never 
 
 --readings FILE applies a private list of readings to the finished verses (w364; atu-nlp-wiki writes it): book, verse, n (the
 number in the verse of the first word changed), now, print, source. "now" must be the words standing there. --readings-for
-gives the SHA-256 of the words.tsv the list was made for (the text without readings); any other text is refused, because the
-position of an added word can be checked in no other way. The list is refused inside a repository, its hash goes in the
+gives the SHA-256 of the manifest.json the list was made for (the text without readings); any other text is refused, in its
+punctuation and paragraphs too, because the position of an added word can be checked in no other way. The list is refused inside a repository, its hash goes in the
 manifest, and nothing of its wording is printed.
 
 Usage: py -3 -I 5-machinery/scripts/build_1830_base.py --out DIR [--readings FILE --readings-for HASH] [book ...]
@@ -23,6 +23,7 @@ import hashlib
 import json
 import re
 import sys
+from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -82,11 +83,23 @@ def table(head, data):
 STRENGTH = ",:;?!."          # marks from weak to strong
 
 
+def paired(s):
+    """Does every bracket in s have its partner, in order?"""
+    s = re.sub(r"[^()]", "", s)
+    while "()" in s:
+        s = s.replace("()", "")
+    return not s
+
+
 def read_into(text, changes, moves=None):
     """The verse text with its readings put in. changes: [(n, now, print)], n counted from 1 in the verse as it stands.
     Words added at the end of a verse go before its closing mark, unless they bring their own. Where words go from between
     two marks, the stronger mark stays. A reading may not lose the end of a sentence, and one that replaces words may not lose
-    any mark between them. moves collects (start, end, where the rest goes on) for each change, for place_after."""
+    any mark between them. Every reading has to pass alone, so one cannot make good what another loses. moves collects
+    (start, end, where the rest goes on) for each change, for place_after."""
+    if len(changes) > 1:
+        for c in changes:
+            read_into(text, [c])
     tok, out, cur, last = tokens(text), "", 0, 0
     for n, now, new in sorted(changes, key=lambda c: c[0]):
         k, i = len(now.split()), n - 1
@@ -95,8 +108,9 @@ def read_into(text, changes, moves=None):
         if [text[a:z] for _, a, z in tok[i:i + k]] != now.split():
             raise SystemExit("refused: a reading's words now are not the words that stand there")
         last = i + max(k, 1)
-        marks = lambda s: [c for c in s if c in STRENGTH + "\u2014()"]  # noqa: E731
-        if new and k and [c for c in marks(text[tok[i][1]:tok[i + k - 1][2]]) if c not in marks(new)]:
+        marks = lambda s, which: Counter(c for c in s if c in which)  # noqa: E731
+        was = text[tok[i][1]:tok[i + k - 1][2]] if k else ""
+        if marks(was, STRENGTH + "\u2014()" if new else "()") - marks(new, STRENGTH + "\u2014()"):
             raise SystemExit("refused: a reading loses a mark that stands between the words it replaces")
         if k:
             a, z = tok[i][1], tok[i + k - 1][2]
@@ -108,6 +122,8 @@ def read_into(text, changes, moves=None):
                     z += 1                                # the mark after the words is the weaker one
                 else:
                     kept = kept[:-1]
+            elif not new and kept.endswith("(") and text[z:z + 1] == " ":
+                z += 1                                    # no space after an opening bracket
             out, cur = kept, z
             spot = (a, z)
         else:
@@ -123,8 +139,10 @@ def read_into(text, changes, moves=None):
         moves[:] = [(a, z, to - lead) for a, z, to in moves]
     out = out.strip()
     ends = lambda s: len(re.findall(r"[.?!]", s))  # noqa: E731
-    if changes and (not tokens(out) or out[0] in STRENGTH + ")" or "()" in out or "( " in out or ends(out) < ends(text)):
-        raise SystemExit("refused: a reading empties a verse or a bracket, or loses the end of a sentence")
+    if changes and (not tokens(out) or out[0] in STRENGTH + ")" or "()" in out or "( " in out or ends(out) < ends(text)
+                    or paired(text) and not paired(out)):
+        raise SystemExit("refused: a reading empties a verse or a bracket, parts a pair of brackets, or loses the end of a "
+                         "sentence")
     broken = re.compile(r"  | [,;:.?!]|[,;:.?!]{2}|[,;:.?!][A-Za-z]|[.?!] [a-z]|[^A-Za-z ,.;:?!()&'\u2019\u2014-]")
     if changes and len(broken.findall(out)) > len(broken.findall(text)):
         raise SystemExit("refused: a reading breaks the punctuation")
@@ -308,6 +326,21 @@ def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None, long=None):
     return rows, hs, paras, listed
 
 
+def rendered(texts, H, P, B, T, counts):
+    """{file name: its text} for everything this script writes, the manifest (without a list of readings) last."""
+    out = {f"{s}.txt": texts[s] for s in ORDER if s in texts}
+    out["headings.tsv"] = table("book\tbefore\theading", H)
+    out["paragraphs.tsv"] = table("book\tverse\tplace\toffset", P)
+    out["boundaries.tsv"] = table("book\tverse\tcase\t2020\t1830", B)
+    out["words.tsv"] = table(WORDS, T)
+    man = {"counts": counts, "sha256": {f: sha(t) for f, t in out.items()}}
+    return out | {"manifest.json": json.dumps(man, indent=2) + "\n"}
+
+
+def sha(text):
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
 def calibrate():
     v = [("1:1", A.words("And it came to pass that he went.")), ("1:2", A.words("Now he who was there spake unto them.")),
          ("1:3", A.words("And they went away."))]
@@ -336,12 +369,21 @@ def calibrate():
         assert got[place_after(v.index("up"), moves):].startswith(want), (got, moves)
     v = [("1:1", A.words("And it came to pass that he went.")), ("1:2", A.words("Now he who was there spake unto them.")),
          ("1:3", A.words("And they went away."))]
+    assert read_into("They ran, jumped, fell.", [(2, "ran jumped fell", "walked, stumbled, fell")]) == "They walked, stumbled, fell."
+    assert read_into("He (once ran home) today.", [(2, "once", "")]) == "He (ran home) today."
+    made = [rendered({"Enos": f"Enos 1:1\n{t}\n\n"}, [], [], [], word_rows("Enos", [("1:1", t)], 0), {})["manifest.json"]
+            for t in ("Go, now.", "Go; now?", "Go, now.")]
+    assert made[0] == made[2] != made[1], "two texts with other marks have one name (CodAM)"
     must_stop = {"a lost sentence end (CodAM)": lambda: read_into("Wait. Go now.", [(1, "Wait Go", "Stay here")]),
                  "a removed sentence end": lambda: read_into("Wait. Go now.", [(1, "Wait Go", "")]),
                  "a lost comma in a replacement": lambda: read_into("Wait, then go.", [(1, "Wait then", "Now")]),
                  "a verse that starts with a mark (CodAM)": lambda: read_into("Wait, then go.", [(1, "Wait", "")]),
                  "a verse without words (CodAM)": lambda: read_into("Go.", [(1, "Go", "")]),
                  "an empty bracket (CodAM)": lambda: read_into("He (once) ran.", [(2, "once", "")]),
+                 "the second of two commas lost (CodAM)": lambda: read_into("They ran, jumped, fell.", [(2, "ran jumped fell", "walked, stumbled fell")]),
+                 "half a pair of brackets (CodAM)": lambda: read_into("He (once ran home) today.", [(1, "He once", "")]),
+                 "brackets in the wrong order": lambda: read_into("He (once ran) home.", [(2, "once ran", "once) ran (")]),
+                 "a sentence end lost here and made there (CodAM)": lambda: read_into("Wait. Go home now.", [(1, "Wait Go", ""), (3, "home", "Home. Go")]),
                  "a reading at a paragraph's start": lambda: place_after(5, [(5, 5, 9)]),
                  "a reading at the wrong word": lambda: read_into("And he went.", [(2, "went", "x")]),
                  "two readings of one word": lambda: read_into("And he went.", [(1, "And he", "x"), (2, "he", "y")]),
@@ -393,14 +435,19 @@ def main():
     if bool(args.readings) != bool(args.readings_for) or args.readings and args.books:
         raise SystemExit("give --readings and --readings-for together, for the whole text")
     R = readings(args.readings) if args.readings else {}
-    plain = []
     placed = sum(map(len, R.values()))
     tot = {"verses": 0, "corrections": 0, "headings": 0, "boundaries": 0}
-    H, P, B, T, texts = [], [], [], [], {}
+    H, B = [], []
+    old, new = ({}, [], []), ({}, [], [])            # texts, paragraphs, words: before the readings and after
     with ProcessPoolExecutor(3) as ex:
         for stem, rows, hs, paras, listed, n in ex.map(book, args.books or ORDER):
             name = stem.replace("_", " ")
-            plain += word_rows(name, rows, len(plain)) if R or args.readings else []
+
+            def add(to, rows, paras):
+                to[0][stem] = "".join(f"{name} {r}\n{t}\n\n" for r, t in rows)
+                to[1].extend((name, *map(str, p)) for p in paras)
+                to[2].extend(word_rows(name, rows, len(to[2])))
+            add(old, rows, paras)
             for k, (ref, t) in enumerate(rows):
                 moves = []
                 try:
@@ -408,32 +455,25 @@ def main():
                     paras = [(p[0], p[1], place_after(p[2], moves)) if p[0] == ref and p[1] == "inside" else p for p in paras]
                 except SystemExit as e:
                     raise SystemExit(f"{name} {ref}: {e}")
-            texts[stem] = "".join(f"{name} {r}\n{t}\n\n" for r, t in rows)
-            T += word_rows(name, rows, len(T))
+            add(new, rows, paras)
             H += [(name, *h) for h in hs]
-            P += [(name, *map(str, p)) for p in paras]
             B += [(name, *x) for x in listed]
             for k, x in zip(tot, (len(rows), n, len(hs), len(listed))):
                 tot[k] += x
-    tot["words"] = len(T)
     if R and not args.books:
         raise SystemExit(f"refused: readings for {len(R)} verses that are not in the text")
-    if args.readings and hashlib.sha256(table(WORDS, plain).encode("utf-8")).hexdigest() != args.readings_for:
+    if args.readings and args.readings_for != sha(
+            rendered(old[0], H, old[1], B, old[2], tot | {"words": len(old[2])})["manifest.json"]):
         raise SystemExit("refused: the list of readings was made for another text")
-    for stem, text in texts.items():                 # nothing is written until every check has passed
-        (out / f"{stem}.txt").write_text(text, encoding="utf-8", newline="\n")
-    for fn, head, data in (("headings.tsv", "book\tbefore\theading", H), ("paragraphs.tsv", "book\tverse\tplace\toffset", P),
-                           ("boundaries.tsv", "book\tverse\tcase\t2020\t1830", B),
-                           ("words.tsv", WORDS, T)):
-        (out / fn).write_text(table(head, data), encoding="utf-8", newline="\n")
-    # only the files this script writes: a note kept in the same folder must not change the text's identity
-    files = [p for s in ORDER if (p := out / f"{s}.txt").exists()] + [
-        out / f for f in ("headings.tsv", "paragraphs.tsv", "boundaries.tsv", "words.tsv")]
-    man = {"counts": tot, "sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in files}}
+    tot["words"] = len(new[2])
+    files = rendered(new[0], H, new[1], B, new[2], tot)
     if args.readings:
+        man = json.loads(files["manifest.json"])
         man["counts"]["readings"] = placed
         man["readings_sha256"] = hashlib.sha256(Path(args.readings).read_bytes()).hexdigest()
-    (out / "manifest.json").write_text(json.dumps(man, indent=2) + "\n", encoding="utf-8", newline="\n")
+        files["manifest.json"] = json.dumps(man, indent=2) + "\n"
+    for fn, text in files.items():                   # nothing is written until every check has passed
+        (out / fn).write_text(text, encoding="utf-8", newline="\n")
     print(tot)
 
 
