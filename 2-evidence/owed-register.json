@@ -533,9 +533,9 @@
       "id": "W143_APPOSITIVE_JOIN_REACH",
       "owner": "readers-bofm",
       "filed": "2026-12-06",
-      "moved": "2026-12-15",
+      "moved": "2026-12-23",
       "parked": "",
-      "reach_verses": null,
+      "reach_verses": 54,
       "probe": {
         "done": false,
         "evidence": "SEAM_W143 is not live",
@@ -543,7 +543,7 @@
         "state": "unsatisfied"
       },
       "age_days": 13,
-      "idle_days": 4
+      "idle_days": -4
     },
     {
       "id": "STAN_FLAGS_20261206_1NE_8_10",
@@ -1383,10 +1383,10 @@
       "filed": "2026-12-12",
       "moved": "2026-12-19",
       "parked": "",
-      "reach_verses": 1,
+      "reach_verses": 2,
       "probe": {
         "done": false,
-        "evidence": "verses still breaking before 'lest' in v5-published: mosiah 9:11",
+        "evidence": "verses still breaking before 'lest' in v5-published: mosiah 9:11, 3_nephi 1:7",
         "by_hand": false,
         "state": "unsatisfied"
       },

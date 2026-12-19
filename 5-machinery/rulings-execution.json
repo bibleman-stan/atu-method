@@ -1432,7 +1432,7 @@
     },
     "w143": {
       "status": "owed",
-      "tracker": "owed-register W143_APPOSITIVE_JOIN_REACH. Framework part done ({FW-PUNCT}, FW-SEAM-SC, 8aeeebf); SEAM_W143 built default-off (d18042a, 0ac3470, 3d2bc98) but in neither edition-flags 'flags' nor 'retired' (seam_sim.py l.6189 reads env SEAM_W143/SEAM_W118, unset), so the 56-break join never shipped"
+      "tracker": "Request to Stan by 2026-12-23 (owner and steps in the ledger). owed-register W143_APPOSITIVE_JOIN_REACH. Framework part done ({FW-PUNCT}, FW-SEAM-SC, 8aeeebf); SEAM_W143 built default-off (d18042a, 0ac3470, 3d2bc98) but in neither edition-flags 'flags' nor 'retired' (seam_sim.py l.6189 reads env SEAM_W143/SEAM_W118, unset), so the 56-break join never shipped"
     },
     "w144": {
       "status": "done",
