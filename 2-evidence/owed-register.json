@@ -1125,7 +1125,7 @@
       "id": "PARSE_ON_PUNCTUATED_TEXT",
       "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
       "filed": "2026-12-10",
-      "moved": "2026-12-15",
+      "moved": "2026-12-19",
       "parked": "",
       "reach_verses": null,
       "probe": {
@@ -1135,7 +1135,7 @@
         "state": "unsatisfied"
       },
       "age_days": 9,
-      "idle_days": 4
+      "idle_days": 0
     },
     {
       "id": "W255_WITNESSES_NOT_BUILT",
@@ -1383,10 +1383,10 @@
       "filed": "2026-12-12",
       "moved": "2026-12-19",
       "parked": "",
-      "reach_verses": 2,
+      "reach_verses": 1,
       "probe": {
         "done": false,
-        "evidence": "verses still breaking before 'lest' in v5-published: mosiah 9:11, 3_nephi 1:7",
+        "evidence": "verses still breaking before 'lest' in v5-published: mosiah 9:11",
         "by_hand": false,
         "state": "unsatisfied"
       },

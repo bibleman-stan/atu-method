@@ -242,7 +242,7 @@ def probe_lda_wave3():
     return n == WAVE3_VERSES, f"lda-wave3 verses whose corrections are in today's parse: {n} of {WAVE3_VERSES}"
 
 
-LEST_VERSES = [("1_nephi", "18:10"), ("1_nephi", "20:5"), ("alma", "36:11"), ("alma", "50:28"), ("mosiah", "9:11"), ("3_nephi", "1:7")]   # Hel 4:20 keeps its break: past the bound (wiki, 2026-12-18)
+LEST_VERSES = [("1_nephi", "18:10"), ("1_nephi", "20:5"), ("alma", "36:11"), ("alma", "50:28"), ("mosiah", "9:11")]   # Hel 4:20 (past the bound) and 3 Ne 1:7 (sorrowful) keep their breaks: wiki, 2026-12-18 and 12-19
 
 
 def _verse_lines(book_key: str, ref: str) -> list:

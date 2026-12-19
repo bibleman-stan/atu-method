@@ -40,7 +40,7 @@ Reference convention: term names are bolded in source documents; first use in an
 
 ## L
 
-- **Line (ATU line)** — the method's unit: one atomic thought unit per printed line. The method adopts none of the senses of "colon"; the word always carries its owner (Marschall's côlon, the Hebrew verse colon, the punctuation mark), as evidence and comparison only (atu-nlp-wiki w22). See [framework.md §1](<framework.md#§1 Purpose>).
+- **Line (ATU line)** — the method's unit: a chunk a reader can grasp as it stands. It is usually one atomic thought unit, and sometimes only part of one (atu-nlp-wiki w199 (d), which ended "one line, one ATU"). The method adopts none of the senses of "colon"; the word always carries its owner (Marschall's côlon, the Hebrew verse colon, the punctuation mark), as evidence and comparison only (atu-nlp-wiki w22). See [framework.md §1](<framework.md#§1 Purpose>).
 - **LLM adjudication (v2, optional)** — narrow-task per-group LLM calls on the residual cases the binding rules cannot decide (one yes/no question per group, 3 passes, agreement-scored). The LLM does NOT do chapter-level rendering. *(Supersedes the retired "LLM identification stage", which made the LLM the primary identifier.)*
 
 ## M
