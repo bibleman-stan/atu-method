@@ -1,0 +1,115 @@
+# Convention sheet for the parse test set
+
+**Version 0.1 (draft, 2026-12-18).** Nothing is marked until atu-nlp-wiki has passed this sheet; it then becomes version 1.0. A later change gets a new version, and the key is rescored under it. Design: atu-nlp-wiki `admin/parse-eval-design.md`.
+
+Each convention names its ground:
+- **UD:** the Universal Dependencies English or universal page for that label, read 2026-12-18.
+- **Ruling:** a wiki ruling.
+- **Parse:** the choice the live parse already makes most of the time, where UD allows more than one. Counts are from readers-bofm `data/parses/v0-cache` at 9c2cefc, gold chapters left out.
+- **Ours:** atu-method's choice, with nothing above to settle it.
+
+## 1. What to mark
+
+For each sentence, mark every clause. A clause is a predicate with its dependents: a finite verb, an infinitive, or a participle that has its own clause role. For each clause give three things:
+
+- **head:** the number of its head word;
+- **label:** one from section 3;
+- **to:** the number of the word it attaches to (0 for the root).
+
+Every sentence has exactly one root. Use the bare words only. The sentence limits are fixed; do not split or join sentences.
+
+**Do not mark:**
+- a participle or adjective that only describes the noun after it (*a broken heart*);
+- an *-ing* word used as a noun (*the shedding of blood*);
+- a participle used as a preposition (*according to*, *concerning*, *touching*);
+- an address, a name set beside a noun, or *behold*, *lo*, *yea*, *verily*, *amen*.
+
+If the words allow two readings, give the better one first and the other in `"or"`: a list of `{"label", "to"}` for the same head. If you cannot decide, add `"unclear": true` to that clause. Do not guess.
+
+## 2. Finding the head
+
+| Case | Head | Ground |
+|---|---|---|
+| Ordinary clause | the main verb, never a helping verb (*have*, *do*, *be*, *shall*, *may*, *did*) | UD |
+| *be* + noun, adjective or phrase | the noun, adjective or the phrase's noun; *be* is not the head (*he **was** a wicked **man***: *man*) | UD csubj: "the root of the clause is the complement of the copular verb" |
+| *being* + noun or adjective | the same: the noun or adjective | UD |
+| *there was* / *there were* + noun | *was* / *were* | UD |
+| *if it so be that …* | *so*; the *that* clause is csubj of *so* | project convention, 2026-12-05 |
+| Clause with its verb left out | the first word left that would have depended on the verb, in this order: subject, object, other | UD |
+
+## 3. Labels
+
+`root`, `conj`, `parataxis`, `advcl`, `acl`, `acl:relcl`, `ccomp`, `xcomp`, `csubj`.
+
+Two subtypes are folded in: `csubj:pass` counts as `csubj`, and `advcl:relcl` counts as `advcl`.
+
+| Label | Use | Attaches to |
+|---|---|---|
+| `conj` | a clause joined to an earlier clause by *and*, *but*, *or*, *nor*, *neither*, at any level (two roots, two relatives, two participles). A joined noun or adjective is not a clause unless it has a subject, a helping verb or *be* of its own; leave it out. | the **first** clause of the set, not the nearest (UD: the first conjunct is the parent) |
+| `parataxis` | a clause set beside another with no joining word; an inserted clause; *said* inside its quotation | the head of the clause it stands beside or interrupts |
+| `advcl` | a clause that modifies a predicate: time, reason, condition, purpose, result, manner, comparison | the predicate it modifies |
+| `acl` | a clause on a noun that is not a relative: content (*the commandment **that they should go***), infinitive (*power **to speak***), participle | the noun |
+| `acl:relcl` | a relative clause: the noun has a role inside the clause | the noun or pronoun |
+| `ccomp` | a clause that is the complement of a verb or adjective and has its own subject | the verb or adjective |
+| `xcomp` | a complement that takes its subject from the clause above, and a predicate complement (*made him **king***) | the verb or adjective |
+| `csubj` | a clause that is the subject, including one postponed behind *it* | the predicate |
+
+## 4. Settled constructions
+
+### The formula
+1. ***It came to pass that …*:** *pass* is `xcomp` of *came*; the clause after *that* is `ccomp` of *pass*. The same without *that*. *Ruling w351; Parse: 63 of the 94 formulas without* that.
+2. **A time clause in the formula.** Before *that* (*it came to pass **when he had spoken** that they …*), it is `advcl` of *pass*; *came* is also accepted. After *that*, it is `advcl` of the main verb of the *that* clause. With no *that* at all, either is accepted. *Parse: 26 on the formula, 11 on the other clause.*
+
+### Clauses behind *it*
+3. **Postponed subject** (*it is expedient **that ye should know***, *it must needs be **that …***, *it was told them **that …***): `csubj` of the predicate. *UD, its example* "Did it bother you that it was raining?"; *w108 and w344, which read such a clause as the subject.*
+
+### Infinitives
+4. **Complement or purpose.** *began to speak*, *commanded him to go*, *let us go*, *caused them to flee*: `xcomp`. An infinitive that says why something was done (*he went up **to speak***): `advcl`. *UD: xcomp is for "complements … rather than adjuncts/modifiers, such as a purpose clause".*
+5. **A command or speech verb with no person named** (*he commanded **to slay** them*): `ccomp` by UD; `xcomp` is also accepted.
+6. **On a noun** (*power to speak*, *a desire to know*, *things to do*): `acl`. *Parse: 218 of 276. UD English would make a few of these `acl:relcl` ("a bagel to eat"); we do not.*
+
+### Participles
+7. **Joined participles** (*having seen … **and knowing***): the second is `conj` of the first.
+8. **After a verb of motion** (*came **running***, *went forth **preaching***): `advcl` of the motion verb. *Parse: 113 of 142.*
+9. **Set beside a subject or after a clause** (*I, Nephi, **having been born** …*; *and he departed, **taking** his family*): `advcl` of the main predicate. *UD: loose depictives are advcl, no longer acl.*
+10. **On a noun, telling which one** (*the words **spoken** by him*, *a people **called** …*): `acl`.
+11. ***saying*** **before a quotation:** `advcl` of the verb before it; the quotation is `ccomp` of *saying*. *Parse: 188 of 195.*
+12. **Preposition + *-ing*** (*by **keeping** the commandments*): `advcl` when it modifies a predicate, `acl` when it belongs to a noun (*the manner of **worshiping***).
+13. **After seeing, hearing, finding** (*I saw him **coming***; *they heard him **speak***): `xcomp` of the verb when the event is what was seen or heard; `acl` when the participle only tells which person. If both fit, give both. *Ours: UD's pages are silent.*
+
+### Relatives
+14. ***who*, *which*, *that*, *whom*, *whose*, *whereby*, *whereof*, *wherewith*, *whereunto*, *in which*, and *as* after *such* or *the same*:** `acl:relcl` of the noun they point to, not the nearest noun.
+15. ***he who*, *they that*:** `acl:relcl` of the pronoun.
+16. ***whosoever*, *whoso*, *whatsoever*, *what* (= that which):** the word fills its place in the clause above, and its clause is `acl:relcl` of it. *Parse: 121 of 122.* An indirect question (*he knew not **what they said***) is `ccomp`. Where both fit, it is the question. *UD: the interrogative reading is "the default reading if both readings are plausible".*
+17. ***where* or *when* with no noun before it** (*he went **whither he would***): `advcl`.
+18. ***which* pointing to a whole clause** (*and they repented, **which** caused great joy*; *which thing …*): `advcl` of that clause's head.
+19. ***the time cometh that …*, *the day that …*:** either `acl` or `acl:relcl`, on *time* / *day*, is accepted. *Open: the parse has 78 and 131, and UD's definitions fit both.*
+
+### Other adverbial clauses
+20. ***for* giving a reason:** `advcl` of the predicate it explains. When *For* opens the sentence, its clause is the root. *Parse: 1,034 of 1,073.*
+21. ***so … that*, *such … that*, *insomuch that*, *as … as*, *than*:** `advcl` of the predicate of the clause that holds *so* or the comparison. The word that *so* / *as* modifies is also accepted. *Attachment is ours: UD's pages are silent.*
+22. ***save*, *except*, *unless*, *lest*, *until*, *inasmuch as*, *notwithstanding*, *seeing (that)* with a clause:** `advcl`. ***save it were* / *save it be* + noun:** the noun is the head.
+
+### Speech and content
+23. **Quotation after or before its verb:** `ccomp` of the verb of saying. **Verb of saying inside the quotation:** the quotation keeps its place, and *said* is `parataxis` of its head. *UD.*
+24. **More than one independent clause in a quotation:** the first is `ccomp`; a later one is `conj` of it with a joining word, `parataxis` without one.
+25. ***I would that ye should …*:** *would* is the main verb and the clause is `ccomp` of it. *Parse: 67 of 67.*
+26. ***cause that*, *grant that*, *see that*:** `ccomp`.
+
+### Side by side
+27. ***therefore*, *wherefore*, *thus*, *nevertheless* without *and* or *but*:** adverbs, so the clause is `parataxis`. ***yea* + a clause that says it again:** `parataxis`; `conj` is also accepted.
+
+## 5. How the sheet is used
+
+- Where an entry says a second answer is "also accepted" or "accepted", give both: the first in the entry as your answer, the other in `"or"`. Scoring takes either.
+- Where two readers differ, or only one gives a second answer, a third reader decides from both.
+- A case the sheet does not cover is marked from UD's definitions and noted in `"note"`. Notes are collected for the next version.
+- Do not look up the verse, a commentary, a parse or a line layout.
+
+## 6. Form of the answer
+
+One line of JSON per sentence, in a `.jsonl` file. Each clause head appears once:
+
+```
+{"id": "S001", "clauses": [{"head": 3, "label": "root", "to": 0}, {"head": 9, "label": "advcl", "to": 3, "or": [{"label": "acl", "to": 7}]}], "note": ""}
+```
