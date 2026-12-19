@@ -12,11 +12,12 @@ Owner: atu-method. Builder and publisher: readers-bofm. Order: text, then parse,
 | Build the base files | readers-bofm | 2026-12-21 | waits on the readings |
 | Stan sees the changed wording | Stan | 2026-12-21 | nothing publishes before it (w272) |
 | Parse again; move the hand corrections | readers-bofm | 2026-12-22 | |
-| EDU layer | atu-nlp-wiki | after the parse | |
-| First rules on the new base: w361 (b), w143 (b), two *lest* verses | readers-bofm builds, atu-method gates | request 2026-12-24 | |
+| Test the EDU parsers as a possible baseline (a test; adopting one is Stan's decision) | atu-nlp-wiki | date owed | needs only the proofread text |
+| First rules on the new base: w361 (b), w143 (b), two *lest* verses | readers-bofm builds, atu-method gates | dated from the EDU test | |
+| Purge code and rules that only kept pinned verses in place | readers-bofm lists and removes, CodAM audits, atu-method decides | after m217 is live | must not delay the text |
 | Frozen chapters | Stan | waits on w346 | 174 verses change, before proofreading |
 
-The proofreading is blind: each reader sees the words either side of a gap and copies what the page prints there. Neither the transcription nor the current text is shown. Eighty places of known kinds (*which/who*, *saith/said*) are mixed in, to catch a reader who writes from memory. Any answer that differs from the transcription is read again.
+The proofreading is blind: each reader sees the words either side of a gap and copies what the page prints there. Neither the transcription nor the current text is shown. Eighty places of known kinds (*which/who*, *saith/said*) are mixed in, to catch a reader who writes from memory. Any answer that differs from the transcription is read again. Differences first filed as spelling are read too, except the well-known older spellings (*judgement*, *travelled*). Sixteen whole pages, drawn at random, are copied out and compared with the transcription, because a place where the transcription wrongly agrees with the current text appears on no list of differences.
 
 ## Before the text is swapped
 
