@@ -107,6 +107,9 @@ def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None):
     for j, (old, new) in (fixes or {}).items():
         assert b[j:j + len(old)] == old, f"correction at word {j}: transcription has {b[j:j+len(old)]}, not {old}"
         if old:
+            # a corrected word keeps the capital it was printed with
+            if raw[tok[j][1]].isupper() and new:
+                new = new[0].upper() + new[1:]
             rep[j] = (new, len(old))
         else:
             rep[j] = (new + " ", 0)
@@ -176,10 +179,10 @@ def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None):
 def calibrate():
     v = [("1:1", A.words("And it came to pass that he went.")), ("1:2", A.words("Now he who was there spake unto them.")),
          ("1:3", A.words("And they went away."))]
-    raw = ["CHAPTER I.\n\nAnd it come to pass that he went; yea, he went.\n\nNow he which was there spake unto tbem (even). And they went away.\n\nCHAPTER II."]
+    raw = ["CHAPTER I.\n\nAnd it come to pass that he went; yea, he went.\n\nNow he which was there spake unto Tbem (even). And they went away.\n\nCHAPTER II."]
     b = [t[0] for t in tokens(raw[0])]
     rows, hs, paras, listed = lay_out(v, raw, {b.index("tbem"): (["tbem"], "them")})
-    assert rows == [("1:1", "And it come to pass that he went; yea, he went."), ("1:2", "Now he which was there spake unto them (even)."),
+    assert rows == [("1:1", "And it come to pass that he went; yea, he went."), ("1:2", "Now he which was there spake unto Them (even)."),
                     ("1:3", "And they went away.")], rows
     assert [h[1] for h in hs] == ["CHAPTER I.", "CHAPTER II."], hs
     assert ("1:2", "start", 0) in paras and ("1:3", "start", 0) not in paras, paras
