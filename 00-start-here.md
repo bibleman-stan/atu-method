@@ -98,6 +98,7 @@ Findings live here, filed in the same turn they are produced (standing default #
 - [[2-evidence/motion-verb-coordination.md|motion-verb-coordination.md]] — "came and stood": Hebrew (GKC §120d, g) and English (Quirk §13.98 pseudo-coordination) treat a first verb of motion or posture as the manner of one event; grounds m107's exemption.
 - [[2-evidence/recomplementation-bofm-2026-12-15.md|recomplementation-bofm-2026-12-15.md]] — the doubled *that* ("that when X, that Y") across the Book of Mormon parse: a calibrated detector and the verse list.
 - [[2-evidence/bofm-parse-accuracy-2026-12-15.md|bofm-parse-accuracy-2026-12-15.md]] — the BoFM parse's first hand-checked accuracy score (about 97% LAS, about 95% on the clause-level arcs that decide lines) and which documented parse classes are already fixed.
+- [[2-evidence/rebuild-1830-plan.md|rebuild-1830-plan.md]] — moving the Book of Mormon base text from the 2020 wording to 1830 (w272, m219): status, checks before the swap, and every file tied to the current words.
 - [[2-evidence/retraction-log.md|retraction-log.md]] — the hub's retraction log: methodology claims this repo made and withdrew.
 - [`2-evidence/scholarship/`](2-evidence/scholarship/) — the external literature, indexed at [`scholarship/_index.md`](2-evidence/scholarship/_index.md), with per-corpus subfolders (`bofm/`, `gnt/`, `methodology/`).
 
