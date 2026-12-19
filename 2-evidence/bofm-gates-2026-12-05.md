@@ -1933,3 +1933,19 @@ Fourteen drafts went to both lenses, then four verses again after changes. All f
 - readers-bofm's release step refuses a hold whose reason names a ruling or an exit without a written statement of how it was met (5035507; its calibration refuses Moroni 7:34's old release, run here).
 
 **Owner and dates:** readers-bofm ships the bundle on Stan's yes and builds the classes; atu-method gates.
+
+## 136. 1 Ne 17:9 accepted, Alma 13:13 back for one reading; the parse test set begins, 2026-12-18 (nothing published by this record)
+
+**1. w358's two verses.** The ruling passed its fourth audit (atu-nlp-wiki cbfbe4b). Both verses went to both lenses on bare words, blind to it, with two planted faults. Both faults were caught.
+- **1 Ne 17:9: accepted.** *Lord, whither shall I go that I may find ore to molten, / that I may make tools ...* Both lenses cleared it and CodAM accepts it. The atomicity lens rejected the live break after *shall I go*: the joined line is 12 words, and nothing marks the seam ({FW-REASON}). It follows the 129 verses of sec. 135.
+- **Alma 13:13: not released yet.** Each lens rejected a different layout. Over-merge rejected the live one, which joins two verbs that each have their own object (m107). Atomicity rejected the ruled one under w263, which keeps two short verbs under one *should* on a line. The canon the lens read did not say that w295 names this verse. The wiki and CodAM both hold that w295 outweighs w263's lean here, for this verse only. {FW-SHARED-WORD} now says so, and the verse goes back to both lenses in the next packet, by 2026-12-23. The published lines stay until then.
+- **2 Ne 20:19: no change.** The wiki asked whether its break rests on purpose or result. Both readers of sec. 132 took the clause as result (*few, so that a child may*) and cleared the break.
+
+**2. Nothing released was missed by the reread.** Every verse whose breaks changed on the site since m204 began, frozen chapters and the verses settled by name aside, is in a packet read on bare words. The other verses that differ moved only a dash.
+
+**3. `outgoing` can no longer pass anything over** (CodAM's last objection, accepted at dd7889d). All 129 verses pass again.
+
+**4. The parse test set** (design: atu-nlp-wiki `admin/parse-eval-design.md`; due 2026-12-24).
+- **Sample:** 250 random sentences, 75 working and 175 sealed, plus 40 each for the two rare labels, found by words in the text. Drawn from 7,592 sentences of the live parse at readers-bofm 9c2cefc. The seed was committed first (3de0ab3). `sample.jsonl` sha256 42b3f95f24a781d94c75103096b1c6183294f39ae52f0e9e43c353570181ecef.
+- **Waiting:** the wiki's check of the convention sheet, and CodAM's check of the scorer on planted errors. No sentence is marked before the sheet passes.
+- **Lever 2 waits for the baseline:** readers-bofm holds folds into the parse until then.
