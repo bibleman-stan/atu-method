@@ -2201,10 +2201,10 @@
       "parked": "",
       "reach_verses": 0,
       "probe": {
-        "done": false,
-        "evidence": "committed files matching ^5-machinery/scripts/retest_guard\\.py$ in hub: none; 'retest_guard' found in 0 committed files under .githooks/pre-commit",
+        "done": true,
+        "evidence": "committed files matching ^5-machinery/scripts/retest_guard\\.py$ in hub: 5-machinery/scripts/retest_guard.py; 'retest_guard' found in 1 committed files under .githooks/pre-commit",
         "by_hand": false,
-        "state": "unsatisfied"
+        "state": "satisfied"
       },
       "age_days": 0,
       "idle_days": 0
