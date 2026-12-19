@@ -13,6 +13,9 @@ files beside the 1830 text, never inside a repository, and prints totals only:
 Line starts are word numbers within the verse, counted from 1 (column n of words.tsv). "?" marks a start with no single
 answer in the 1830 words; only returned verses have one.
 
+Stan's answers on returned verses are read from answers-w346-wiki.tsv beside the text (atu-nlp-wiki writes it): an answered
+verse becomes moved, with the line starts of the answer. "keep" must match the starts worked out here, except at a "?".
+
 Usage: py -3 -I -X utf8 5-machinery/scripts/gold_move_1830.py --base DIR
 """
 import argparse
@@ -64,7 +67,25 @@ def move(old, new, breaks, spelling):
     return ("returned" if at or None in to else "moved"), show, at, to
 
 
+def answered(answer, starts, own, size):
+    """The 1830 line starts (counted from 1) of an answered verse; stops on an answer that cannot be right."""
+    got = [int(x) for x in starts.split()]
+    ok = got == sorted(set(got)) and all(1 < x <= size for x in got)
+    if answer == "keep":
+        ok = ok and len(got) == len(own) and all(o is None or o + 1 == g for o, g in zip(own, got))
+    if not ok:
+        raise SystemExit("refused: an answer in answers-w346-wiki.tsv does not fit its verse")
+    return got
+
+
 def calibrate():
+    assert answered("keep", "4 9", [3, None], 12) == [4, 9]
+    for bad in (("keep", "5 9", [3, None], 12), ("keep", "4", [3, 8], 12), ("change", "9 4", [3, 8], 12), ("change", "4 13", [3], 12)):
+        try:
+            answered(*bad)
+        except SystemExit:
+            continue
+        raise AssertionError(f"a wrong answer was accepted: {bad}")
     old = "and he went up and they who saw him were glad".split()
     sp = lambda a, b: (a, b) == ("glad", "gladde")  # noqa: E731
     new = "and he went up and they which saw him were gladde".split()
@@ -108,6 +129,13 @@ def main():
                     key=lambda e: e["version"]):
         published[e["chapter"]] = e["verses"]
     sealed, checked = 0, 0
+    af, answers = base / "answers-w346-wiki.tsv", {}
+    if af.exists():
+        with af.open(encoding="utf-8", newline="") as f:
+            for r in csv.DictReader(f, delimiter="\t"):
+                if r["verse"] in answers:
+                    raise SystemExit("refused: a verse is answered twice")
+                answers[r["verse"]] = (r["answer"], r["line starts 1830"])
     for ch, sec in (S.get("sections") or {}).items():
         if S["split"].get(ch) != "dev" and not scored(cfg["gold"], ch):
             sealed += 1
@@ -124,7 +152,14 @@ def main():
                 old += A.words(w)
             cv = ref.rsplit(" ", 1)[1]
             status, show, at, to = move(old, new[f"{BOOKS.get(book, book)} {cv}"], starts, spelling)
-            wait = ref in pending
+            wait, note = ref in pending, ""
+            if ref in answers:
+                if wait or status != "returned":
+                    raise SystemExit("refused: an answer is for a verse that was not returned")
+                note, starts_new = answers.pop(ref)
+                to = [g - 1 for g in answered(note, starts_new, to, len(new[f"{BOOKS.get(book, book)} {cv}"]))]
+                status = "moved"
+                tot["answered", note] += 1
             tot["pending" if wait else "gold", status] += 1
             shown = (published.get(ch) or {}).get(ref)
             if shown is not None:
@@ -138,9 +173,11 @@ def main():
             if status != "same":
                 at1 = lambda gs: " ".join("?" if g is None else str(g + 1) for g in gs)  # noqa: E731
                 lists[wait].append((ref, status, "; ".join(show), "; ".join(at), at1(starts), at1(to),
-                                    at1(unsure_at), at1(place(g, A.diff(old, new[f"{BOOKS.get(book, book)} {cv}"])) for g in unsure_at)))
+                                    at1(unsure_at), at1(place(g, A.diff(old, new[f"{BOOKS.get(book, book)} {cv}"])) for g in unsure_at), note))
+    if answers:
+        raise SystemExit(f"refused: {len(answers)} answers match no frozen verse")
     head = ("verse\tstatus\tchanges (today > 1830)\tchanges at a break\tline starts today\tline starts 1830\t"
-            "unsure today\tunsure 1830\n")
+            "unsure today\tunsure 1830\tStan's answer\n")
     for wait, fn in ((False, "gold-move.tsv"), (True, "gold-move-pending.tsv")):
         (base / fn).write_text(head + "".join("\t".join(r) + "\n" for r in lists[wait]), encoding="utf-8", newline="\n")
     print("text manifest", hashlib.sha256(man).hexdigest()[:12])
