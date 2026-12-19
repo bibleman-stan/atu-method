@@ -2503,6 +2503,22 @@
       "no_spec": true,
       "age_days": 1,
       "idle_days": 1
+    },
+    {
+      "id": "W361_NAME_KEEPS_PARTICIPLE_LINE",
+      "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+      "filed": "2026-12-19",
+      "moved": "2026-12-19",
+      "parked": "",
+      "reach_verses": 11,
+      "probe": {
+        "done": false,
+        "evidence": "verses still breaking between the name and its -ing clause in v5-published: alma 2:16, alma 5:3, alma 12:1, alma 18:16, alma 47:36, alma 52:21, alma 56:29, alma 62:19, 13-mormon 1:5, ether 13:16, moroni 7:22",
+        "by_hand": false,
+        "state": "unsatisfied"
+      },
+      "age_days": 0,
+      "idle_days": 0
     }
   ]
 }

@@ -1046,7 +1046,7 @@
         "status": "wiki parser audit 2026-12-10, confirmed in code: the engine parses punctuated text, against FW-PUNCT. Report what moves on a stripped parse before changing.",
         "notes": [
           "2026-12-15 reconciliation: still-open. The parse still runs on punctuated text: _build_parses tokenizes the verse text as printed and passes the punctuation tokens to the parser, and the live cache carries PUNCT tokens. No stripped-parse comparison commit was found. The wiki's like-for-like trial used a punctuated sample. Receipt: bofm_generate.py:140-146 (tok(verses[key]) then parse(flat_norm)); probe of v0-cache 1nephi 1:1 shows [2,3,'punct','PUNCT',',',','...]; ledger PARSER_ACCURATE_MODEL_TRIAL '420-verse punctuated sample' Remaining: Report what moves on a punctuation-stripped parse before changing anything (also unblocks W226)",
-          "2026-12-19 (atu-nlp-wiki, w361): in 26 places with a name, an -ing clause about it and then a main clause with its own subject, the parse makes the name the participle's subject where the edition has no comma and a dislocated phrase where it has one. The site joins at 11 of the 12 without a comma and breaks at 10 of the 14 with one, so the comma reaches the layout through the parse although FW-PUNCT bars it. Change none of these lines until Stan rules w361."
+          "2026-12-19 (atu-nlp-wiki, w361): in 26 places with a name, an -ing clause about it and then a main clause with its own subject, the parse makes the name the participle's subject where the edition has no comma and a dislocated phrase where it has one. The site joins at 11 of the 12 without a comma and breaks at 10 of the 14 with one, so the comma reaches the layout through the parse although FW-PUNCT bars it. Change none of these lines until Stan rules w361. Ruled (b) the same day: W361_NAME_KEEPS_PARTICIPLE_LINE."
         ],
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)"
       },
@@ -1808,6 +1808,14 @@
         "verses": "A break before a closing *which* or *who* clause that leaves the first part still past 35 syllables: Alma 63:1, Hel 4:8, Alma 57:6, Alma 5:47, Alma 9:23, Hel 16:20, 3 Ne 23:9 (the wiki's scan, frozen and sealed chapters left out).",
         "reach_verses": 7,
         "status": "Held for w360 (open with Stan). Published lines stay at this seam. Alma 5:47's accepted change is at another seam.",
+        "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
+        "notes": []
+      },
+      "W361_NAME_KEEPS_PARTICIPLE_LINE": {
+        "found": "2026-12-19, ruled: w361 (b), Stan; narrows w320 (b)",
+        "verses": "A name, an -ing clause about it, then a main clause with its own subject; the site breaks after the name: Alma 2:16, 5:3, 12:1, 18:16, 47:36, 52:21, 56:29, 62:19, Mormon 1:5, Ether 13:16, Moroni 7:22 (the wiki's parse search; 15 more already read as ruled).",
+        "reach_verses": 11,
+        "status": "Specified for build (gates sec. 140): an arm of SEAM_W320 on the live edition, default off, then a reach report, both lenses and Stan's yes to publish. Alma 5:3 changes a line he approved under a87.",
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
         "notes": []
       }

@@ -274,7 +274,27 @@ def probe_lest():
     return _lest_done({f"{b} {r}": _verse_lines(b, r) for b, r in LEST_VERSES})
 
 
+W361_VERSES = {("alma", "2:16"): "alma", ("alma", "5:3"): "alma", ("alma", "12:1"): "alma", ("alma", "18:16"): "ammon", ("alma", "47:36"): "dissenters",
+               ("alma", "52:21"): "moroni", ("alma", "56:29"): "lamanites", ("alma", "62:19"): "lamanites", ("13-mormon", "1:5"): "mormon",
+               ("ether", "13:16"): "coriantumr", ("moroni", "7:22"): "god"}   # w361 (b): the name stays with its -ing clause
+
+
+def _w361_done(verses: dict):
+    """{ref: (name, lines)}: no line before the participle clause may end at the name."""
+    bare = lambda l: re.findall(r"[a-z]+", l.lower())
+    lost = [r for r, (n, ls) in verses.items() if not any(n in bare(l) for l in ls)]
+    if lost:
+        return False, f"INPUT INCOMPLETE: name not found in {', '.join(lost)}"
+    cut = [r for r, (n, ls) in verses.items() if any(bare(l)[-1:] == [n] for l in [x for x in ls if n in bare(x)][:2])]
+    return not cut, f"verses still breaking between the name and its -ing clause in v5-published: {', '.join(cut) or 'none'}"
+
+
+def probe_w361():
+    return _w361_done({f"{b} {r}": (n, _verse_lines(b, r)) for (b, r), n in W361_VERSES.items()})
+
+
 PROBES = {
+    "W361_NAME_KEEPS_PARTICIPLE_LINE": probe_w361,
     "W300_RELATIVE_THAT_NOT_APPLIED": probe_w300,
     "PARSE_REPAIRS_OVERWRITE_AUDIT": probe_audit_guard,
     "PARSE_WORDS_BEHIND_TEXT": probe_words_behind,
@@ -324,6 +344,9 @@ def calibrate(tmp: Path) -> None:
     assert _wave3_present(sv + [sv[0]] * 20, cache) == {"zz 1:1"}, "must count distinct corrected verses, not records"
     assert _lest_done({"a": ["fear came", "\u201cLest he go"]})[0] is False, "must-find: a quoted lest"
     assert _lest_done({"a": []})[0] is False, "must-not: a verse not found is done"
+    assert _w361_done({"a": ("alma", ["Now Alma,", "being the judge,", "therefore he went"])})[0] is False, "must-find: the name cut from its clause"
+    assert _w361_done({"a": ("alma", ["Now Alma, being the judge,", "therefore he went"])})[0] is True, "must-not: the ruled layout"
+    assert _w361_done({"a": ("alma", [])})[0] is False, "must-not: a verse not found is done"
     assert _lest_done({"a": ["fear came", "lest he go"]})[0] is False and _lest_done({"a": ["fear came lest he go"]})[0] is True, "lest"
 
 

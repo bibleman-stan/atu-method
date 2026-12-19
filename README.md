@@ -33,9 +33,15 @@ as the per-corpus apparatuses stabilize.
 ## What this is
 
 ATU Method is a methodology and Python infrastructure for producing
-**colometric reading editions** of canonical texts. Each line on the page
-renders one atomic thought unit (ATU) — a span of text a reader can take in
-as a single unit of meaning before needing the next.
+**colometric reading editions** of canonical texts. Each line is a
+chunk a reader can grasp as it stands: usually one atomic thought unit (ATU),
+and sometimes only part of one.
+
+The ATU is an operational unit: a complete part of a thought, marked in
+written text by declared, testable rules and stored as a data layer separate
+from the printed line. Its definition comes from the ancient colon, and its
+nearest computational relative is the EDU (elementary discourse unit). We
+claim the procedure, not the discovery of a unit of mind.
 
 The apparatus implements a **proposition-first generative principle** with
 five structural justifications and four merge-overrides, validated against

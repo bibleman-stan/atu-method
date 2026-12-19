@@ -2046,3 +2046,26 @@ Fourteen drafts went to both lenses, then four verses again after changes. All f
 - *Lest* stays with its fear word: 1 Ne 18:10, 1 Ne 20:5, Alma 36:11, Alma 50:28, Alma 58:9, Hel 9:5.
 - Earlier lines back: 2 Ne 6:9, 2 Ne 12:5, Alma 56:44, Moroni 7:34.
 - Hel 4:20 stays split, as ruled. Two more verses break before *lest* after a word that is not itself a fear word: Mosiah 9:11 (*uneasy*) and 3 Ne 1:7 (*sorrowful*). The wiki is asked whether w299 reaches them.
+
+## 140. w361 (b): a name stays with its -ing clause (spec for the build, 2026-12-19)
+
+**The rule** (Stan, 2026-12-19, "w361 b"; {FW-SEAM-SG-RETIRED} and the w128 bullet): where a name is followed by a participle clause about it and the main clause then has its own subject, the name stays on the participle clause's line, and the break comes after the clause. w320 (b) still reaches a subject whose own verb follows.
+
+**What the live parse shows** (v0-cache at d147f1c, read by atu-method). In all eleven verses the name hangs on the main verb as `dislocated`, and the main verb has another subject after the participle clause. In Mosiah 19:26, which must not change, *Limhi* is the main verb's only `nsubj`. In Alma 1:9, which already reads as ruled, the name is the participle's own `nsubj`.
+
+**Build** (readers-bofm; default off, as an arm of SEAM_W320 named SEAM_W361):
+1. In `w320_sites`, a site is **after-only** when the verb the name hangs on has a subject of its own that stands after the last aside: the name is `dislocated` on that verb, or an `nsubj` of it with a second `nsubj` later. The break before the aside is not made, and one the layout made there is removed. The break after the aside stands.
+2. The test reads subjects only. It reads no comma and no list of verses or names.
+3. The pronoun-agreement hold does not apply to such a site: a second subject of the same person (w361) and of another person (w293 (a)) give the same layout.
+4. A participle between a subject and its own verb keeps w320's two breaks. A bare pronoun keeps w327 (b). *I, Alma* and *I, Mormon* are names (a pronoun with a name in apposition).
+5. Breaks inside a run of asides stay as the SEAM_W320-off layout and w86 (a) have them; the outer bound applies to the joined line as to any other.
+
+**Calibration, in the script:**
+- Must find: Alma 2:16, 18:16 and Ether 13:16 lose the break after the name and keep the one before *therefore* / *wherefore*.
+- Must not: Mosiah 19:26 and Mosiah 17:4 keep the break before the participle; Mosiah 20:13 is unchanged.
+- Same answer with and without the comma: Alma 2:16 gives the same breaks when its tree is re-hung the way Alma 1:9's is, and the other way round.
+- No case comes from a frozen gold chapter.
+
+**Reach to report before the gate:** a publish dry run with the flag on and off. Expected: the eleven verses Alma 2:16, 5:3, 12:1, 18:16, 47:36, 52:21, 56:29, 62:19, Mormon 1:5, Ether 13:16, Moroni 7:22. Name any other verse that moves and any of the eleven that doesn't. Frozen chapters: counts only. Then both lenses read every moved verse whole, and Stan's yes publishes. Alma 5:3 changes a line he approved under a87; the request to him should say so.
+
+**Order:** after the m214 timings. It moves lines, so it goes in a ship of its own or with the next bundle, never inside set point 1's parse folds.

@@ -2177,6 +2177,14 @@
     "w358": {
       "status": "owed",
       "tracker": "1 Ne 17:9 accepted, follows the 129 verses (private go-backs list 4); Alma 13:13 goes to both lenses again by 2026-12-23, {FW-SHARED-WORD} now carries its exception (gates sec. 136). Hel 8:18 stays, in review."
+    },
+    "w361": {
+      "status": "owed",
+      "tracker": "framework done 2026-12-19 ({FW-SEAM-SG-RETIRED}, the w128 bullet, the m105 bullet, the absolute-clause bullet); engine spec in gates sec. 140; build, reach, lenses and publish tracked in the ledger, W361_NAME_KEEPS_PARTICIPLE_LINE"
+    },
+    "w362": {
+      "status": "done",
+      "evidence": "the ruled wording stands in framework §1, the glossary's ATU entry and the README, 2026-12-19; no rule or site wording changed"
     }
   }
 }
