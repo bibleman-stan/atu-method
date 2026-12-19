@@ -39,6 +39,16 @@ FORMULA = {("it", "came", "to", "pass", "that"), ("it", "came", "to", "pass"), (
 FUNC = {"that", "and", "yea", "the", "it", "of", "a", "an", "to", "in", "unto", "for", "he", "they", "i", "behold", "also", "even", "now",
         "therefore", "had", "thereof", "as", "is", "was", "were", "be", "been", "have", "hath", "did", "do", "which", "who", "on", "upon"}
 MEANING = {"not", "no", "never", "nor", "neither", "none", "nothing", "cannot"}   # a negative on either side stays residue
+# pairs that look like spellings but are another form or another word, read one by one (2026-12-19)
+OTHER_FORM = {tuple(x.split("/")) for x in (
+    "abide/abode answered/answereth arrived/arriven awakened/awaked called/calleth clave/cleaved drunk/drank engraved/engravened "
+    "girded/girted kindle/kindleth overcome/overcame overrun/overran owed/oweth persecutest/persecuteth separated/separateth "
+    "spake/spoke sprung/sprang worn/wore").split()} 
+OTHER_WORD = {tuple(x.split("/")) for x in (
+    "angels/angles angola/angelah antionum/antionam armor/armours boaz/beaz cumenihah/camenihah cumorah/camorah divers/diverse "
+    "furthermost/farthermost gadianton/gaddianton giddianhi/gaddianhi homer/horner hoofs/hoops jeneum/joneam mediator/mediation "
+    "morianton/morionton mulek/mulok shiblons/shublons single/singled straiten/straighten straitened/straightened "
+    "straitness/straightness stripped/striped surely/suredly them/hem zenock/zenoch zenos/zenas").split()}
 MARKER = re.compile(r"\bchapter [ivxlc]+\b")
 PROOF = ("near-word", "residue")     # the classes read against the page images
 
@@ -62,6 +72,10 @@ def classify(op: str, w2020: str, w1830: str, vocab: frozenset = frozenset()) ->
     a, b = w2020.split(), w1830.split()
     if op == "insert" and (MARKER.search(w1830) or b == ["c"]):
         return "heading"
+    if op == "replace" and (w2020, w1830) in OTHER_FORM:
+        return "verb-form"
+    if op == "replace" and ((w2020, w1830) in OTHER_WORD or (w2020, w1830) == ("a way", "away")):
+        return "near-word"
     if op == "replace" and "".join(a) == "".join(b):
         return "spelling"            # a compound written as two words, or the reverse (any thing, to day, can not)
     if (op == "insert" and tuple(b) in FORMULA) or (op == "delete" and tuple(a) in FORMULA):
@@ -96,7 +110,8 @@ def classify(op: str, w2020: str, w1830: str, vocab: frozenset = frozenset()) ->
 def calibrate():
     cases = [("replace", "who", "which", "relative"), ("replace", "those who", "they which", "relative"),
              ("replace", "said", "saith", "verb-form"), ("replace", "exceedingly", "exceeding", "degree"),
-             ("replace", "traveled", "travelled", "spelling"), ("insert", "", "that", "function-word"),
+             ("replace", "traveled", "travelled", "spelling"), ("replace", "called", "calleth", "verb-form"),
+             ("replace", "mediator", "mediation", "near-word"), ("insert", "", "that", "function-word"),
              ("insert", "", "chapter i an account of lehi and his wife sariah and his four sons", "heading"),
              ("insert", "", "c", "heading"), ("insert", "", "i", "function-word"), ("insert", "", "a b c d e f g h not", "residue"),
              ("insert", "", "it came to pass that moroni and his army", "residue"), ("replace", "cannot", "can not", "spelling"),
@@ -123,7 +138,7 @@ def main():
     vocab = vocabulary()
     out, by_book = [], {}
     for f in sorted(SRC.glob("*.tsv")):
-        if f.stem == "classified":
+        if f.stem in ("classified", "proofread"):
             continue
         rows = list(csv.DictReader(f.open(encoding="utf-8"), delimiter="\t"))
         c = Counter()

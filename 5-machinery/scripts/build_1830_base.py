@@ -9,7 +9,11 @@ to: a running number, the verse, the place in the verse, the character span in t
 and manifest.json (counts and the SHA-256 of every file written here; notes kept beside them are not part of it).
 The 1830 punctuation, capitals and spellings are kept (w273, w274). Words never come from the 2020 text.
 
-Usage: py -3 -I 5-machinery/scripts/build_1830_base.py --out DIR [book ...]
+--readings FILE applies a private list of readings to the finished verses (w364; atu-nlp-wiki writes it): book, verse, n (the
+number in the verse of the first word changed), now, print, source. "now" must be the words standing there. The list is
+refused inside a repository, its hash goes in the manifest, and only counts are printed.
+
+Usage: py -3 -I 5-machinery/scripts/build_1830_base.py --out DIR [--readings FILE] [book ...]
 """
 import argparse
 import csv
@@ -27,6 +31,16 @@ ORDER = ("1_Nephi 2_Nephi Jacob Enos Jarom Omni Words_of_Mormon Mosiah Alma Hela
          "Moroni").split()
 # verse starts read by a person: the 1830 sentence opens one word before the place the alignment gives (the word is checked)
 STARTS = {("1_Nephi", "8:19"): "and", ("1_Nephi", "10:3"): "how", ("1_Nephi", "19:21"): "for"}
+# the headings that are more than "CHAPTER N.", each read by a person (2026-12-19): {(book, verse after it): words in it}.
+# Any other heading must be exactly the chapter line, so no verse text can be filed under a heading unnoticed.
+LONG = {("1_Nephi", "1:1"): 165, ("2_Nephi", "1:1"): 30, ("Jacob", "1:1"): 33, ("Mosiah", "9:1"): 34, ("Mosiah", "23:1"): 24,
+        ("Alma", "1:1"): 70, ("Alma", "5:1"): 28, ("Alma", "7:1"): 19, ("Alma", "9:1"): 50, ("Alma", "17:1"): 44,
+        ("Alma", "21:1"): 17, ("Alma", "36:1"): 10, ("Alma", "38:1"): 10, ("Alma", "39:1"): 10, ("Alma", "45:1"): 34,
+        ("Helaman", "1:1"): 108, ("Helaman", "7:1"): 55, ("Helaman", "13:1"): 11, ("3_Nephi", "1:1"): 50,
+        ("3_Nephi", "11:1"): 36, ("4_Nephi", "1:1"): 13, ("Moroni", "9:1"): 11}
+# leftovers of the transcription that are not words (a page number, a doubled stop): (book, text as transcribed, text wanted);
+# each must occur once, and the words must stay the same, because proofread.tsv counts words
+CLEAN = [("Alma", "348\nBOOK OF ALMA.", "\nBOOK OF ALMA."), ("Alma", "Nephihah..", "Nephihah.")]
 PROOF = A.HUB / "2-evidence" / "align-1830" / "proofread.tsv"
 
 
@@ -39,11 +53,56 @@ def tokens(raw):
 
 def corrections():
     """{(book, word index): (words replaced, printed words)} for readings where the page differs from the transcription."""
+    with PROOF.open(encoding="utf-8") as f:              # a missing file stops the build
+        return distinct((r["book"], int(r["word"]), r["transcription"].split(), r["base"])
+                        for r in csv.DictReader(f, delimiter="\t") if r["base"] != r["transcription"])
+
+
+def distinct(rows):
+    """{(book, word index): (words, new text)}; two corrections that share a word stop the build."""
+    out, taken = {}, set()
+    for book, j, old, new in rows:
+        words = {(book, k) for k in range(j, j + max(1, len(old)))}
+        if words & taken:
+            raise SystemExit(f"refused: two corrections at word {j} of {book}")
+        taken |= words
+        out[book, j] = (old, new)
+    return out
+
+
+def read_into(text, changes):
+    """The verse text with its readings put in. changes: [(n, now, print)], n counted from 1 in the verse as it stands."""
+    tok, out, cur, last = tokens(text), "", 0, 0
+    for n, now, new in sorted(changes, key=lambda c: c[0]):
+        k, i = len(now.split()), n - 1
+        if not now and not new or not last <= i <= len(tok) or i + k > len(tok):
+            raise SystemExit("refused: a reading has no words, leaves its verse, or meets another one")
+        if [text[a:z] for _, a, z in tok[i:i + k]] != now.split():
+            raise SystemExit("refused: a reading's words now are not the words that stand there")
+        last = i + max(k, 1)
+        if k:
+            a, z = tok[i][1], tok[i + k - 1][2]
+            if not new:                                   # the words go, and the space before them
+                a = len(text[:a].rstrip())
+            out, cur = out + text[cur:a] + new, z
+        else:
+            a = tok[i][1] if i < len(tok) else len(text)
+            out, cur = out + text[cur:a] + (new + " " if i < len(tok) else " " + new), a
+    out = (out + text[cur:]).strip()
+    if "  " in out:
+        raise SystemExit("refused: a reading leaves a double space")
+    return out
+
+
+def readings(path):
+    """{(book, verse): [(n, now, print)]} from the private list."""
+    path = Path(path).resolve()
+    if any((p / ".git").exists() for p in path.parents):
+        raise SystemExit("refused: the list of readings is inside a repository")
     out = {}
-    if PROOF.exists():
-        for r in csv.DictReader(PROOF.open(encoding="utf-8"), delimiter="\t"):
-            if r["base"] != r["transcription"]:
-                out[(r["book"], int(r["word"]))] = (r["transcription"].split(), r["base"])
+    with path.open(encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            out.setdefault((r["book"], r["verse"]), []).append((int(r["n"]), r["now"].strip(), r["print"].strip()))
     return out
 
 
@@ -51,7 +110,7 @@ def is_heading(ws):
     return bool(ws) and ("chapter" in ws[:4] or "ghapter" in ws[:1]) or ws == ["the", "end"]
 
 
-def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None):
+def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None, long=None):
     """verses [(ref, words)], raws [chapter text] -> (rows, headings, paragraphs, boundaries).
 
     A verse runs from its first word to the word before the next verse's first word. Where the verse's first word sits in
@@ -67,9 +126,13 @@ def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None):
     b = [t[0] for t in tok]
     ops = diff(a, b)
     heads = set()
+    opens = lambda j: not raw[:tok[j][1]].strip() or bool(re.search(r"\n\s*\n\s*$", raw[:tok[j][1]]))  # noqa: E731
     for op, i1, i2, j1, j2 in ops:
-        if is_heading(b[j1:j2]):
-            heads.update(range(j1, j2))
+        if is_heading(b[j1:j2]):              # it starts where its paragraph starts; words before that are verse text
+            k = next((k for k in range(j1, j2) if opens(k) and is_heading(b[k:j2])), None)
+            assert k is not None, f"a heading that does not open a paragraph: {' '.join(b[j1:j2][:8])}"
+            assert j2 == len(tok) or opens(j2), f"a heading that ends inside a paragraph: {' '.join(b[k:j2][-8:])}"
+            heads.update(range(k, j2))
 
     def ended(j):
         """Does a sentence end just before word j?"""
@@ -113,7 +176,7 @@ def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None):
             rep[j] = (new, len(old))
         else:
             rep[j] = (new + " ", 0)
-    rows, paras = [], []
+    rows, paras, used = [], [], set()
     ends = at[1:] + [len(tok)]
     for (ref, _), j0, j1 in zip(verses, at, ends):
         body = [j for j in range(j0, j1) if j not in heads]
@@ -141,6 +204,7 @@ def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None):
                     new, n = rep[j]
                     out += raw[cur:tok[j][1]] + new
                     cur = tok[j + n - 1][2] if n else tok[j][1]
+                    used.add(j)
             txt += out + raw[cur:e]
         for m in re.finditer(r"\n\s*\n", txt.strip()):
             paras.append((ref, "inside", len(re.sub(r"\s+", " ", txt.strip()[:m.start()])) + 1))
@@ -157,13 +221,17 @@ def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None):
             e += 1
         seen.update(range(j, e + 1))
         nxt = next((verses[i][0] for i, p in enumerate(at) if p > e), "end")
+        if not re.fullmatch(r"[cg]hapter [ivxl]+|the end", " ".join(b[j:e + 1])):
+            assert (long or {}).get(nxt) == e + 1 - j, f"the heading before {nxt} has {e + 1 - j} words and is not in LONG"
         out, cur = "", tok[j][1]
         for i in range(j, e + 1):             # a heading's slips are corrected too
             if i in rep and rep[i][1]:
                 assert i + rep[i][1] - 1 <= e, "a correction runs out of its heading"
                 out += raw[cur:tok[i][1]] + rep[i][0]
                 cur = tok[i + rep[i][1] - 1][2]
-        hs.append((nxt, re.sub(r"\s+", " ", out + raw[cur:tok[e][2] + 1]).strip()))
+                used.add(i)
+        head = re.sub(r"\s+", " ", out + raw[cur:tok[e][2] + 1]).strip()
+        hs.append((nxt, re.sub(r"^BOOK OF [A-Z]+\. (?=CHAPTER)", "", head)))      # the page's running head
     # every word of the transcription, corrected, is in exactly one verse or heading
     want = []
     j = 0
@@ -179,6 +247,10 @@ def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None):
     got = [w for _, t in rows for w in A.words(t)]
     assert got == want, "a word was lost or doubled: " + str(next((i, x, y) for i, (x, y) in enumerate(zip(got, want)) if x != y)
                                                              if any(x != y for x, y in zip(got, want)) else (len(got), len(want)))
+    assert used == set(rep), f"corrections that were not applied, at words {sorted(set(rep) - used)}"
+    assert len({r for r, _ in rows}) == len(rows), "a verse reference occurs twice"
+    bad = [r for r, x in rows if re.search(r"[^A-Za-z ,.;:?!()&'\u2019\u2014-]|\.\.", x)]
+    assert not bad, f"a character that is not verse text in {bad}"
     return rows, hs, paras, listed
 
 
@@ -187,29 +259,58 @@ def calibrate():
          ("1:3", A.words("And they went away."))]
     raw = ["CHAPTER I.\n\nAnd it come to pass that he went; yea, he went.\n\nNow he which was there spake unto Tbem (even). And they went away.\n\nCHAPTER II. Af Alma"]
     b = [t[0] for t in tokens(raw[0])]
-    rows, hs, paras, listed = lay_out(v, raw, {b.index("tbem"): (["tbem"], "them"), b.index("af"): (["af"], "of")})
+    rows, hs, paras, listed = lay_out(v, raw, {b.index("tbem"): (["tbem"], "them"), b.index("af"): (["af"], "of")}, long={"end": 4})
     assert rows == [("1:1", "And it come to pass that he went; yea, he went."), ("1:2", "Now he which was there spake unto Them (even)."),
                     ("1:3", "And they went away.")], rows
     assert [h[1] for h in hs] == ["CHAPTER I.", "CHAPTER II. Of Alma"], hs
     assert ("1:2", "start", 0) in paras and ("1:3", "start", 0) not in paras, paras
-    try:
-        lay_out(v, raw, {3: (["nothere"], "x")})
-    except AssertionError:
-        return
-    raise SystemExit("calibration failed: a correction at the wrong word was accepted")
+    two = [("1:1", ["red"]), ("1:2", ["blue"])]
+    rows, hs, _, _ = lay_out(two, ["red, &c.\n\nCHAPTER II.\n\nblue."])
+    assert rows == [("1:1", "red, &c."), ("1:2", "blue.")] and hs == [("1:2", "CHAPTER II.")], (rows, hs)
+    v = "And he went, yea, up the hill."
+    assert read_into(v, [(3, "went", "goeth"), (6, "the hill", "unto a mount")]) == "And he goeth, yea, up unto a mount."
+    assert read_into(v, [(5, "up", "")]) == "And he went, yea, the hill."
+    assert read_into(v, [(1, "", "Now"), (8, "", "Amen.")]) == "Now And he went, yea, up the hill. Amen."
+    v = [("1:1", A.words("And it came to pass that he went.")), ("1:2", A.words("Now he who was there spake unto them.")),
+         ("1:3", A.words("And they went away."))]
+    must_stop = {"a reading at the wrong word": lambda: read_into("And he went.", [(2, "went", "x")]),
+                 "two readings of one word": lambda: read_into("And he went.", [(1, "And he", "x"), (2, "he", "y")]),
+                 "a reading past the verse": lambda: read_into("And he went.", [(5, "", "x")]),
+                 "a correction at the wrong word": lambda: lay_out(v, raw, {3: (["nothere"], "x")}, long={"end": 4}),
+                 "a long heading nobody read": lambda: lay_out(v, raw),
+                 "verse text on a heading's line": lambda: lay_out(two, ["red. CHAPTER II. Bright blue."]),
+                 "verse text after a heading": lambda: lay_out(two, ["red.\n\nCHAPTER II.\n\nBright blue."]),
+                 "a verse paragraph under a heading": lambda: lay_out(two, ["red.\n\nCHAPTER II.\n\nBright.\n\nblue."]),
+                 "an insertion past the end": lambda: lay_out(two, ["red. blue."], {2: ([], "x")}),
+                 "an insertion in a heading": lambda: lay_out(two, ["red.\n\nCHAPTER II.\n\nblue."], {2: ([], "x")}),
+                 "a page number": lambda: lay_out(two, ["red. 348 blue."]),
+                 "a reference twice": lambda: lay_out([("1:1", ["red"]), ("1:1", ["blue"])], ["red. blue."]),
+                 "two corrections of one word": lambda: distinct([("B", 1, ["a", "b"], "x"), ("B", 2, ["b"], "y")])}
+    for what, f in must_stop.items():
+        try:
+            f()
+        except (AssertionError, SystemExit):
+            continue
+        raise SystemExit(f"calibration failed: {what} was accepted")
 
 
 def book(stem):
     f, v = A.book_pair(stem)
     chapters = sorted(A.SRC_1830.glob(f"{stem}_Chapter_*.txt"), key=lambda p: int(re.search(r"_(\d+)$", p.stem).group(1)))
     raws = [c.read_text(encoding="utf-8") for c in chapters or [f]]
+    for _, old, new in (x for x in CLEAN if x[0] == stem):
+        assert sum(r.count(old) for r in raws) == 1, f"{old!r} does not occur once in {stem}"
+        assert A.words(old) == A.words(new), f"{old!r}: the words would change"
+        raws = [r.replace(old, new) for r in raws]
     fx = {j: x for (s, j), x in corrections().items() if s == stem}
-    return (stem, *lay_out(A.v0_verses(v), raws, fx, starts={v: w for (s, v), w in STARTS.items() if s == stem}), len(fx))
+    return (stem, *lay_out(A.v0_verses(v), raws, fx, starts={v: w for (s, v), w in STARTS.items() if s == stem},
+                           long={v: n for (s, v), n in LONG.items() if s == stem}), len(fx))
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
+    ap.add_argument("--readings")
     ap.add_argument("books", nargs="*")
     args = ap.parse_args()
     calibrate()
@@ -217,11 +318,14 @@ def main():
     if any((p / ".git").exists() for p in [out, *out.parents]):
         raise SystemExit("refused: the output folder is inside a repository (w272: nothing publishes until Stan has seen it)")
     out.mkdir(parents=True, exist_ok=True)
+    R = readings(args.readings) if args.readings else {}
+    placed = sum(map(len, R.values()))
     tot = {"verses": 0, "corrections": 0, "headings": 0, "boundaries": 0}
     H, P, B, T = [], [], [], []
     with ProcessPoolExecutor(3) as ex:
         for stem, rows, hs, paras, listed, n in ex.map(book, args.books or ORDER):
             name = stem.replace("_", " ")
+            rows = [(ref, read_into(t, R.pop((name, ref), []))) for ref, t in rows]
             (out / f"{stem}.txt").write_text("".join(f"{name} {r}\n{t}\n\n" for r, t in rows), encoding="utf-8", newline="\n")
             for ref, t in rows:
                 for k, (_, s, e) in enumerate(tokens(t), 1):
@@ -236,10 +340,15 @@ def main():
                            ("words.tsv", "word\tbook\tverse\tn\tstart\tend\tform", T)):
         (out / fn).write_text(head + "\n" + "".join("\t".join(r) + "\n" for r in data), encoding="utf-8", newline="\n")
     tot["words"] = len(T)
+    if R and not args.books:
+        raise SystemExit(f"refused: readings for {len(R)} verses that are not in the text")
     # only the files this script writes: a note kept in the same folder must not change the text's identity
     files = [p for s in ORDER if (p := out / f"{s}.txt").exists()] + [
         out / f for f in ("headings.tsv", "paragraphs.tsv", "boundaries.tsv", "words.tsv")]
     man = {"counts": tot, "sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in files}}
+    if args.readings:
+        man["counts"]["readings"] = placed
+        man["readings_sha256"] = hashlib.sha256(Path(args.readings).read_bytes()).hexdigest()
     (out / "manifest.json").write_text(json.dumps(man, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(tot)
 

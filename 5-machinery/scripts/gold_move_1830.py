@@ -1,8 +1,9 @@
 """Move Stan's frozen line marks onto the 1830 words (w346 (a), Stan 2026-12-19): which verses move, which go back to them.
 
 A verse goes back when a changed word stands directly before or after one of their breaks, or a word came or went exactly at
-the break. Every other changed verse moves without asking. A spelling difference (marvelous / marvellous) is not a changed
-word. Verses whose words are the same are counted and not listed.
+the break. It also goes back when the words beside a break could be matched in two equally good ways. Every other changed verse
+moves without asking. A spelling difference (marvelous / marvellous) is not a changed word, but only word for word and only for
+a pair classed as spelling in 2-evidence/align-1830/classified.tsv. Verses whose words are the same are counted and not listed.
 
 Reads the frozen copies of the development chapters and of test chapters that have had their one score; a sealed chapter is
 never opened (w304). A place marked unsure is not a break: it never sends a verse back, and its position is carried in its
@@ -54,16 +55,42 @@ def place(gap, ops):
     return gap + shift
 
 
-def move(old, new, breaks, spelling):
-    """(status, changes, changes at a break, new gaps) for one verse; status is same, moved or returned."""
-    ops = A.diff(old, new)
-    if not ops:
+def matched(old, new, same):
+    """({old word: new word} matched in every best alignment, {old words matched differently in different ones}).
+    The method of certain() in atu-nlp-wiki's admin/edu-test/score1830.py."""
+    n, m = len(old), len(new)
+    f, g = [[0] * (m + 1) for _ in range(n + 1)], [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n):
+        for j in range(m):
+            f[i + 1][j + 1] = f[i][j] + 1 if same(old[i], new[j]) else max(f[i][j + 1], f[i + 1][j])
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            g[i][j] = g[i + 1][j + 1] + 1 if same(old[i], new[j]) else max(g[i + 1][j], g[i][j + 1])
+    rank = {}
+    for i in range(n):
+        for j in range(m):
+            if same(old[i], new[j]) and f[i][j] + 1 + g[i + 1][j + 1] == f[n][m]:
+                rank.setdefault(f[i][j], []).append((i, j))
+    return dict(x[0] for x in rank.values() if len(x) == 1), {i for x in rank.values() if len(x) > 1 for i, _ in x}
+
+
+def move(old, new, breaks, spelling=frozenset()):
+    """(status, changes, changes at a break, new gaps) for one verse; status is same, moved or returned. A break moves without
+    asking only when the words on both sides of it are matched with certainty and still stand together."""
+    if old == new:
         return "same", [], [], list(breaks)
-    said = [(o, " ".join(old[o[1]:o[2]]), " ".join(new[o[3]:o[4]])) for o in ops]
-    show = [f"{a or '(none)'} > {b or '(none)'}" for _, a, b in said]
-    at = [s for s, (o, a, b) in zip(show, said)
-          if not (spelling(a, b) and len(a.split()) == len(b.split())) and any(o[1] <= g <= o[2] for g in breaks)]
-    to = [place(g, ops) for g in breaks]
+    ops = A.diff(old, new)
+    show = [f"{' '.join(old[i1:i2]) or '(none)'} > {' '.join(new[j1:j2]) or '(none)'}" for _, i1, i2, j1, j2 in ops]
+    sure, doubt = matched(old, new, lambda a, b: a == b or (a, b) in spelling)
+    at, to = [], []
+    for g in breaks:
+        if g - 1 in sure and g in sure and sure[g] == sure[g - 1] + 1:
+            to.append(sure[g])
+            continue
+        near = [s for s, o in zip(show, ops) if o[1] <= g <= o[2]]
+        unclear = {g - 1, g} & doubt
+        at += [s for s in near if s not in at] + (["two ways to match the words here"] if unclear and not near else [])
+        to.append(None if unclear else place(g, ops))
     return ("returned" if at or None in to else "moved"), show, at, to
 
 
@@ -87,16 +114,20 @@ def calibrate():
             continue
         raise AssertionError(f"a wrong answer was accepted: {bad}")
     old = "and he went up and they who saw him were glad".split()
-    sp = lambda a, b: (a, b) == ("glad", "gladde")  # noqa: E731
+    sp = {("glad", "gladde")}
     new = "and he went up and they which saw him were gladde".split()
     assert move(old, old, [4], sp) == ("same", [], [], [4])
     assert move(old, new, [4], sp)[0] == "moved", "a change away from the break must move"
     assert move(old, new, [6], sp)[0] == move(old, new, [7], sp)[0] == "returned", "a changed word beside the break"
-    assert move(old, new, [10], sp)[0] == "moved", "a spelling at a break is not a changed word"
+    assert move(old, new, [10], sp)[0] == "moved" and move(old, new, [10])[0] == "returned", "only a listed spelling is no change"
     ins = "and it came to pass that he went up and they who saw him were glad".split()
-    assert move(old, ins, [4, 5], sp) == ("moved", ["(none) > it came to pass that"], [], [9, 10])
+    assert move(old, ins, [4, 5], sp)[::3] == ("moved", [9, 10])
     assert move(old, "and he went up and that they who saw him were glad".split(), [5], sp)[3] == [None]
     assert move(old, "and he up and they who saw him were glad".split(), [4], sp)[3] == [3]
+    # CodAM 2026-12-19: either "go" may be the one that went or came; and "an ice box" is not a spelling of "a nice box"
+    assert move("we go go home".split(), "we go home".split(), [1])[0] == "returned"
+    assert move("we go home".split(), "we go go home".split(), [1])[0] == "returned"
+    assert move("an ice box".split(), "a nice box".split(), [1])[0] == "returned"
 
 
 def main():
@@ -113,13 +144,12 @@ def main():
     new = {}
     for r in csv.DictReader(raw.decode("utf-8").splitlines(), delimiter="\t", quoting=csv.QUOTE_NONE):
         new.setdefault(f"{r['book']} {r['verse']}", []).extend(A.words(r["form"]))
-    kinds = {}
+    spelling = set()
     with (A.HUB / "2-evidence/align-1830/classified.tsv").open(encoding="utf-8") as f:
         for r in csv.DictReader(f, delimiter="\t"):
-            kinds.setdefault((r["2020"], r["1830"]), r["class"])
-
-    def spelling(a, b):
-        return kinds.get((a, b)) == "spelling" or a.replace(" ", "") == b.replace(" ", "")
+            a, b = r["2020"].split(), r["1830"].split()
+            if r["class"] == "spelling" and len(a) == len(b) == 1:
+                spelling.add((a[0], b[0]))
 
     cfg = local_config()
     S = json.loads((Path(cfg["gold"]) / "gold-study-state.json").read_text(encoding="utf-8"))
