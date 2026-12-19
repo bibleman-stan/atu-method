@@ -460,6 +460,10 @@ def calibrate() -> None:
     d3, o4 = merge(lost, lost, [{x["id"]: good}, {}])
     assert [(c["head"], c["audit"], c["b"]) for c in o4] == [(good[3]["head"], True, [])] and not merge(lost, lost)[1], "must-find: a clause only an audit reader marked"
     assert not merge({x["id"]: good}, lost, [{x["id"]: good}])[1][0].get("audit") and not merge(lost, lost, [lost])[1], "a clause a main reader marked is no audit case"
+    o5 = merge(lost, lost, [{x["id"]: good}, {x["id"]: good[::-1]}])[1][0]
+    assert [p_[0] for p_ in proposals(o5)] == [o5["a"], o5["a"], []] and [p_[0] for p_ in proposals(o4[0])] == [o4[0]["a"], []], "must-find: 'no clause' stands beside the audit readers' answers"
+    assert len(proposals({"a": [("acl", 4)], "b": [], "unsure": [False, False]})) == 2, "a case of the main readers has their two answers"
+    assert twice([lost, {**lost}]) and not twice([lost, {x["id"]: good}]) and not twice([{}, {}]), "one reader given twice"
     late = key(items, d3, o4, [{"case": f"{x['id']}:{good[3]['head']}", "none": True}])[0][x["id"]][good[3]["head"]]
     assert (late["status"], late["audit_only"]) == ("none", True) and agreement({**lost, "S999": good}, lost) == agreement(lost, lost), "only sentences both hold are compared"
     k39 = key(items, done, open_, [adj[0], adj[1], {**adj[2], "rule": 39}])[0]
@@ -540,10 +544,26 @@ def parse_at(where: str) -> dict:
     return out
 
 
+def files(where: str) -> list:
+    return sorted(Path(where).glob("*.jsonl")) if Path(where).is_dir() else [Path(where)]
+
+
 def answers(items: dict, where: str, need=None) -> tuple:
-    """need: the sentences that must be there; None, all of the sample."""
-    ans = [a for f in (sorted(Path(where).glob("*.jsonl")) if Path(where).is_dir() else [where]) for a in rows(f)]
-    return {a["id"]: a["clauses"] for a in ans if "clauses" in a}, wrong(items, ans, set(items) if need is None else need)
+    """need: the sentences that must be there; None, all of the sample; "held", the ones it holds."""
+    ans = [a for f in files(where) for a in rows(f)]
+    return {a["id"]: a["clauses"] for a in ans if "clauses" in a}, wrong(items, ans, {a.get("id") for a in ans} if need == "held" else set(items) if need is None else need)
+
+
+def twice(read: list) -> bool:
+    """read: what was read from each input. A reader given twice would look like two who agree."""
+    return any(a and a == b for i, a in enumerate(read) for b in read[:i])
+
+
+def proposals(c: dict) -> list:
+    """The answers the third reader chooses among, before they are shuffled. For a clause only an audit reader marked, "no clause" is one of
+    them, since neither main reader saw one there, even when both audit readers agree."""
+    two = [(c["a"], c["unsure"][0]), (c["b"], c["unsure"][1])]
+    return two if not c.get("audit") else [x for x in two if x[0]] + [([], False)]
 
 
 def main() -> int:
@@ -602,7 +622,9 @@ def main() -> int:
             print(f"{f}: {len(ans)} sentences, {sum(len(x.get('clauses') or []) for x in ans)} clauses, {len(w)} faults", *w[:20], sep="\n  ")
         return int(bool(bad))
     if a.do == "agree":
-        two = [answers(items, f, {x["id"] for x in rows(f)} if Path(f).is_file() else None) for f in a.args[1:3]]
+        two = [answers(items, f, "held") for f in a.args[1:]]
+        if len(two) != 2 or twice([x for x, _ in two]):
+            sys.exit("agree compares two different readers")
         if any(w for _, w in two) or not set(two[0][0]) & set(two[1][0]):
             sys.exit(f"answers are not whole ({[len(w) for _, w in two]} faults), or no sentence is in both")
         print(json.dumps({"sentences": len(set(two[0][0]) & set(two[1][0])), "agreement": agreement(two[0][0], two[1][0])}, indent=1))
@@ -612,16 +634,18 @@ def main() -> int:
         if wa or wb:
             sys.exit(f"answers are not whole: {len(wa)} and {len(wb)} faults; run check")
         auds = [answers(items, f, {i for i, x in items.items() if x["audit"]}) for f in a.audit]
+        if len(auds) > 2 or twice([x for x, _ in auds]) or twice([A, B]):
+            sys.exit("merge and key take two different main readers and at most two different audit readers")
         if any(w for _, w in auds):
             sys.exit(f"the audit answers are not whole: {[len(w) for _, w in auds]} faults; run check")
         done, open_ = merge(A, B, [x for x, _ in auds])
         if a.do == "merge":
             rng, page = random.Random(SEED), []
             for c in open_:
-                two = [(c["a"], c["unsure"][0]), (c["b"], c["unsure"][1])]
-                rng.shuffle(two)
+                said = proposals(c)
+                rng.shuffle(said)
                 say = lambda v: "no clause with this head" if not v[0] else ("not sure, but: " if v[1] else "") + " or ".join(f"{lab} to {to}" + (f" ({items[c['id']]['shown'][to - 1]})" if to else "") for lab, to in v[0])
-                page.append(f"## {c['id']}:{c['head']}\n{' '.join(f'{n}.{w}' for n, w in enumerate(items[c['id']]['shown'], 1))}\nWord {c['head']} ({items[c['id']]['shown'][c['head'] - 1]}).\n  one reader: {say(two[0])}\n  the other: {say(two[1])}\n")
+                page.append(f"## {c['id']}:{c['head']}\n{' '.join(f'{n}.{w}' for n, w in enumerate(items[c['id']]['shown'], 1))}\nWord {c['head']} ({items[c['id']]['shown'][c['head'] - 1]}).\n" + "".join(f"  an answer: {say(v)}\n" for v in said))
             (d / "packet-third.txt").write_text("\n".join(page), encoding="utf-8", newline="\n")
             put(d / "agreement.json", agreement(A, B))
             print(json.dumps({"settled": sum(len(v) for v in done.values()), "for the third reader": len(open_), "marked only by an audit reader": sum(bool(c.get("audit")) for c in open_), "agreement": agreement(A, B)}, indent=1))
