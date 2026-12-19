@@ -2069,3 +2069,18 @@ Fourteen drafts went to both lenses, then four verses again after changes. All f
 **Reach to report before the gate:** a publish dry run with the flag on and off. Expected: the eleven verses Alma 2:16, 5:3, 12:1, 18:16, 47:36, 52:21, 56:29, 62:19, Mormon 1:5, Ether 13:16, Moroni 7:22. Name any other verse that moves and any of the eleven that doesn't. Frozen chapters: counts only. Then both lenses read every moved verse whole, and Stan's yes publishes. Alma 5:3 changes a line he approved under a87; the request to him should say so.
 
 **Order:** after the m214 timings. It moves lines, so it goes in a ship of its own or with the next bundle, never inside set point 1's parse folds.
+
+## 141. Mosiah 9:11 and 3 Ne 1:7 cleared; 3 Ne 3:7 keeps its lines, 2026-12-19 (nothing published by this record)
+
+Both lenses read five verses as blind two-layout items on bare words, two of them planted faults. Both faults were caught by the lens they were planted for.
+
+| Verse | Lines proposed | Over-merge | Atomicity | Decision |
+|---|---|---|---|---|
+| Mosiah 9:11 | *that king Laman began to grow uneasy lest by any means my people should wax strong in the land,* (25 syllables) | clear | clear; rejects the live lines | **Go**, w299 (a) |
+| 3 Ne 1:7 | *and the people who believed began to be very sorrowful lest by any means those things which had been spoken might not come to pass.* (33 syllables) | clear | clear, less surely; rejects the live lines | **Go**, w299 (a) |
+| 3 Ne 3:7 | a break before *that ye may be like unto us* | clear | rejects | **Keeps its published lines** |
+
+- **Not a blind opinion on w299.** {FW-THAT-CONTENT} names both *lest* verses as owed, and both lenses said so. Their verdicts show that the lines follow the ruling and break nothing else. Both add that if 3 Ne 1:7 were read as a negative purpose it would be wrong to join, which is the wiki's contrary point (*sorrowful* names grief). **Neither ships before the wiki's audit of that reading.**
+- **3 Ne 3:7:** three blind readers of two model families gave its purpose clause to the whole list (sec. 137 (2)); here both lenses, looking at the lines, give it to the last member. The two readings swap the verdict, so the verse stays as published (m204), and its parse move in lever 2 may not move its line.
+- **Build:** in the live parse both *lest* clauses hang on the adjective, and among the *lest* clauses in the parse no other hangs on either word. The smallest change is to add *uneasy* and *sorrowful* to the closed class the SEAM_W299 test reads, with both verses as must-finds and Alma 27:23 as a must-not. Report the reach; more than these two verses goes back to the lenses.
+- **Seen in passing, for the class triage:** in the live lines of Alma 48:13, one lens finds a four-member list without its default break, and the other finds *even to the loss of his blood* cut from its clause. Each was seen by one lens only.
