@@ -1,6 +1,6 @@
 # Convention sheet for the parse test set
 
-**Version 1.1 (draft, 2026-12-18).** Version 1.0 (555bbb7) was passed by atu-nlp-wiki, and both main readers mark under it. Version 1.1 adds entries 28 to 44 for cases the Claude readers met that 1.0 does not cover. The third reader decides by it. A later change gets a new version, and the key is rescored under it. Design: atu-nlp-wiki `admin/parse-eval-design.md`.
+**Version 1.1 (2026-12-18).** Version 1.0 (555bbb7) was passed by atu-nlp-wiki, and both main readers mark under it. Version 1.1 adds entries 28 to 44 for cases the Claude readers met that 1.0 does not cover; atu-nlp-wiki passed them with five changes, all in. Only the third reader uses 1.1. The main readers and the audit readers of both families use 1.0, so that a difference shows a miss and not a change of rule. **Not caught:** a case where both main readers agreed against an entry of 1.1. Treebank counts in section 4 are atu-nlp-wiki's, from EWT and GUM. A later change gets a new version, and the key is rescored under it. Design: atu-nlp-wiki `admin/parse-eval-design.md`.
 
 Each convention names its ground. Readers get a copy without the grounds (`parse_eval.py sheet`), because a count such as "188 of 195" would tell them what the parse does. The grounds:
 - **UD:** the Universal Dependencies English or universal page for that label, read 2026-12-18.
@@ -104,22 +104,22 @@ Two subtypes are folded in: `csubj:pass` counts as `csubj`, and `advcl:relcl` co
 27. ***therefore*, *wherefore*, *thus*, *nevertheless* without *and* or *but*:** adverbs, so the clause is `parataxis`. ***yea* + a clause that says it again:** `parataxis`; `conj` is also accepted.
 
 ### Added in version 1.1
-28. **A joined set.** Every later member is `conj` of the first, also where *and* stands only before the last. **A smaller set inside a larger one** (two verbs that share a subject, a helping verb or an object of their own): the later member goes to the first of the smaller set or of the whole; both are accepted. *Ground: UD for the first part; the second Ours, UD is silent.*
+28. **A joined set.** Every later member is `conj` of the first, also where *and* stands only before the last. **A smaller set inside a larger one** (two verbs that share a subject, a helping verb or an object of their own): the later member goes to the first of the smaller set; the first of the whole set is also accepted. *Ground: UD conj page, which hangs C on B in (A, (B, C)); the second answer Ours.*
 29. **A clause with *therefore* or *wherefore* after a joined set:** on the first clause of the set; the clause just before it is also accepted. *Ground: Ours.*
 30. **Also helping verbs:** *ought*, *need* and *durst* before a bare verb (or *ought to*), and *get* before a passive participle. The verb after them is the head. *Need to* and *dare to* are main verbs. *Ground: UD AUX page; "ought to" Ours.*
-31. ***be about to* + verb:** *about* is the head; the verb is `xcomp` of it. *Ground: Ours.*
+31. ***be about to* + verb:** *about* is the head; the verb is `xcomp` of it. *Ground: treebanks, 10 of 10 for the head.*
 32. **A clause or infinitive that is the predicate of *be*** (*his design was **to destroy** them*, *the cause is **that they fell***): its own head is the head of the whole sentence part, and *be* is not. Do not mark it a second time. *Ground: UD, "does double duty as the head of the outer copula construction".*
-33. ***be* left out** (*great their joy*): the adjective, noun or phrase that *be* would have joined to the subject is the head. *Ground: Ours, so that it agrees with the same clause with "be" in it.*
+33. ***be* left out** (*great their joy*): the adjective, noun or phrase that *be* would have joined to the subject is the head. *Ground: UD simple-syntax page, "the predicative nominal is treated as the head of the clause".*
 34. **A helping verb or *do* standing alone for a whole predicate** (*as they **did***): it is the head. *Ground: UD.*
 35. ***be* with no predicate, or meaning *exist*:** *be* is the head. *Ground: UD.*
-36. **A clause behind an object *it*** (*they thought it wisdom **that** …*, *… **to go***): a *that* clause is `ccomp` of the verb; an infinitive is `xcomp` of it, and `ccomp` is also accepted. *Ground: UD for the that clause ("I find it offputting that he's so self-satisfied"); the infinitive Ours.*
-37. ***-ing* with its own object and no *of*** (*the **keeping** the commandments*, *his **slaying** them*): a clause, whatever stands before it. Label it by its place: `csubj`, `ccomp`, or `advcl` / `acl` after a preposition. In a list of plain nouns it is left out. *Ground: Ours, UD is silent.*
-38. ***rather than*, *as if*, *than*, *as* + a phrase with no verb:** no clause. With any verb, `advcl`. *Ground: UD comparatives page for the first.*
-39. **Predicate complements after *as*, and after *have* or *get* with an object** (*esteemed them **as dross***, *had it **written***): `xcomp`. *Ground: UD, as for "I consider her honest".*
+36. **A clause behind an object *it*** (*they thought it wisdom **that** …*, *… **to go***): a *that* clause is `ccomp` of the verb; an infinitive is `ccomp` of it, and `xcomp` is also accepted. *Ground: UD for the that clause ("I find it offputting that he's so self-satisfied"); treebanks for the infinitive, 8 ccomp and 2 xcomp on the verb.*
+37. ***-ing* with its own object and no *of*** (*the **keeping** the commandments*, *his **slaying** them*): a clause, whatever stands before it. Label it by its place: `csubj`, `ccomp`, or `advcl` / `acl` after a preposition. In a list of plain nouns it is left out. *Ground: with a possessive, treebanks (8 cases, all clauses) and Quirk 17.54; with "the", Ours.*
+38. ***as if*, *than*, *as*, *rather than* + a phrase with no verb:** no clause. With any verb, `advcl`; but ***rather than* + a verb** is `conj` of the clause it is weighed against, and `advcl` is also accepted. *Ground: UD comparatives page; for "rather than", treebanks, 12 conj and 5 advcl.*
+39. **Predicate complements after *as*, and after *have* or *get* with an object** (*esteemed them **as dross***, *had it **written***): `xcomp`. *Ground: UD xcomp page, "I regard her as honest". The treebanks mark a noun after "as" obl, so no clause, in 102 cases; the report gives the cases on this entry apart.*
 40. **Two adverbial clauses with no joining word:** both on the same predicate. If the second only makes sense as serving the first, it goes on the first. *Ground: Ours.*
 41. **A main clause after its condition, opened by *and then* or *then*:** still the main clause; the *if* clause is `advcl` of it. *Ground: Ours.*
 42. **No main clause in the sentence:** the root is the head of the first clause or phrase that depends on nothing else there. A subject begun and then begun again is one clause. *Ground: Ours; UD asks only for exactly one root.*
-43. **Content after *bear record*, *give commandment*, *make known* and the like:** `ccomp` of the verb; `acl` of the noun is also accepted. **A clause that spells out *this* or *all*:** `acl` of that word. *Ground: Ours.*
+43. **Content after *bear record*, *give commandment*, *make known* and the like:** `acl` of the noun; `ccomp` of the verb is also accepted. **A clause that spells out *this* or *all*:** `acl` of that word. *Ground: UD acl page, "the fact that nobody cares", and treebanks, 29 to 1; the second half Ours.*
 44. **Two verbs of saying on one quotation** (*the words which he spake, **saying** …*): the quotation is `ccomp` of the one nearest before it. *Ground: Ours.*
 
 ## 5. How the sheet is used

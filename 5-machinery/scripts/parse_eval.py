@@ -28,6 +28,7 @@ SHEET = Path(__file__).resolve().parents[2] / "2-evidence" / "parse-eval" / "con
 BASE, BASE_WORK, TOP, TOP_WORK, AUDIT, PUNCT = 250, 75, 40, 10, 40, 30
 LABELS = ("root", "conj", "parataxis", "advcl", "acl", "acl:relcl", "ccomp", "xcomp", "csubj")
 MAIN = ("advcl", "acl:relcl", "ccomp", "xcomp")   # the outcomes named before any scoring
+ENTRIES, ADDED, APART = 44, 28, 39   # the sheet's entries; the first one only the third reader had; the one the treebanks label another way
 FOLD = {"csubj:pass": "csubj", "csubj:outer": "csubj", "advcl:relcl": "advcl"}
 NOUNS = ("power desire commandment command promise covenant oath hope faith knowledge cause reason sign means opportunity need permission authority "
          "manner way time day witness testimony assurance belief fear intent order plan decree law privilege right strength").split()
@@ -202,7 +203,7 @@ def wrong(items: dict, ans: list, need: set) -> list:
             try:
                 if not (type(c["head"]) is int and 1 <= c["head"] <= n):
                     bad.append(f"{a['id']}: a head that is no word")
-                if not (c.get("rule") is None or type(c["rule"]) is int and 1 <= c["rule"] <= 44):
+                if not (c.get("rule") is None or type(c["rule"]) is int and 1 <= c["rule"] <= ENTRIES):
                     bad.append(f"{a['id']}: word {c['head']}: no such entry")
                 for lab, to in norm(c):
                     if misfit(lab, to, c["head"], n):
@@ -259,7 +260,8 @@ def agreement(A: dict, B: dict) -> dict:
 
 
 def key(items: dict, done: dict, open_: list, adj: list) -> tuple:
-    """adj rows: {"case": "S001:7", "accept": [{"label", "to"}, ...]}, {"case", "none": true} (no clause there) or {"case", "unresolved": true}."""
+    """adj rows: {"case": "S001:7", "accept": [{"label", "to"}, ...]}, {"case", "none": true} (no clause there) or {"case", "unresolved": true}.
+    "rule" names the entry of the sheet that decided it, if one did."""
     out, rows_, bad = {i: dict(v) for i, v in done.items()}, {r.get("case"): r for r in adj}, []
     rules = {f"{c['id']}:{c['head']}": c["rules"] for c in open_}
     if set(rows_) != set(rules) or len(adj) != len(rules):
@@ -267,10 +269,10 @@ def key(items: dict, done: dict, open_: list, adj: list) -> tuple:
     for k, r in rows_.items():
         i, h = k.rsplit(":", 1)
         acc = sorted({(x.get("label"), x.get("to")) for x in r.get("accept") or []}, key=str)
-        if bool(acc) + bool(r.get("none")) + bool(r.get("unresolved")) != 1:
-            bad.append(f"{k}: needs exactly one of accept, none, unresolved")
+        if bool(acc) + bool(r.get("none")) + bool(r.get("unresolved")) != 1 or not (r.get("rule") is None or type(r["rule"]) is int and 1 <= r["rule"] <= ENTRIES):
+            bad.append(f"{k}: needs exactly one of accept, none, unresolved, and a rule that is on the sheet or none")
             continue
-        out.setdefault(i, {})[int(h)] = {"accept": acc, "status": "unresolved" if r.get("unresolved") else "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated", "rules": rules[k]}
+        out.setdefault(i, {})[int(h)] = {"accept": acc, "status": "unresolved" if r.get("unresolved") else "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated", "rules": sorted({*rules[k], *([r["rule"]] if r.get("rule") else [])}), "decided_by": r.get("rule")}
     return out, bad or unfit(list(items.values()), out)
 
 
@@ -350,7 +352,9 @@ def score(items: list, gold: dict, verses: dict, lean=frozenset()) -> tuple:
             per[x["id"]] = got
             cover[k]["scored"] += 1
             live = [v for v in g.values() if v["status"] not in ("none", "unresolved")]
-            cover[k].update(clauses_scored=len(live), on_entries_grounded_in_the_parse=sum(bool(lean & set(v.get("rules", ()))) for v in live))
+            cover[k].update(clauses_scored=len(live), on_entries_grounded_in_the_parse=sum(bool(lean & set(v.get("rules", ()))) for v in live),
+                            decided_by_entries_added_for_the_third_reader=sum((v.get("decided_by") or 0) >= ADDED for v in live),
+                            on_entry_39=sum(APART in v.get("rules", ()) for v in live), on_entry_39_missed=sum(APART in v.get("rules", ()) and h not in got for h, v in g.items() if v in live))
     out = {}
     for k in cover:
         tot = sum((tally(per[x["id"]], gold[x["id"]]) for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k), Counter())
@@ -442,6 +446,12 @@ def calibrate() -> None:
     assert d2[x["id"]][5]["rules"] == [8] and d2[x["id"]][2]["rules"] == [] and key(items, d2, o2, adj)[0][x["id"]][9]["rules"] == [8] and wrong(items, ans([{**good[0], "rule": 99}, *good[1:]]), {x["id"]})
     got2 = score([x], key(items, d2, o2, adj)[0], {"alma 1:1": [s, pair]}, {8})[0]["base " + x["part"]]["coverage"]
     assert (got2["clauses_scored"], got2["on_entries_grounded_in_the_parse"]) == (4, 2), got2
+    k39 = key(items, done, open_, [adj[0], adj[1], {**adj[2], "rule": 39}])[0]
+    c39 = score([x], k39, {"alma 1:1": [p0 := [t_ if n != 11 else [*t_[:2], "obl", *t_[3:]] for n, t_ in enumerate(s)], pair]})[0]["base " + x["part"]]["coverage"]
+    assert p0 and (c39["decided_by_entries_added_for_the_third_reader"], c39["on_entry_39"], c39["on_entry_39_missed"]) == (1, 1, 1), c39
+    assert key(items, done, open_, [adj[0], adj[1], {**adj[2], "rule": 45}])[1], "must-find: an entry the sheet does not have"
+    found = [int(n) for n in re.findall(r"(?m)^(\d+)\. ", SHEET.read_text(encoding="utf-8").split("## 4. ")[1].split("## 5. ")[0])]
+    assert found == list(range(1, ENTRIES + 1)), "the sheet's entries are not what the script expects"
     page = "# T\n\nGround: Parse.\n\n## 1. A\n\n| C | H | Ground |\n|---|---|---|\n| a | b | UD |\n\n## 3. L\n\n| `acl` | x | y |\n\n## 4. S\n\n1. One. *Ground: Parse (5 of 6).*\n2. Two. *Ground: UD.* More.\n   Still two. *Ground: Ours, on the Parse.*\n3. The word parse stands here.\n\n## 5. Use\n\n- Rule. The report counts the cases that lean.\n"
     assert parse_grounded(page) == {1, 2} and leaks(page) and for_readers(page) == "# How to mark the clauses\n\n## 1. A\n\n| C | H |\n|---|---|\n| a | b |\n\n## 3. L\n\n| `acl` | x | y |\n\n## 4. S\n\n1. One.\n2. Two. More.\n   Still two.\n3. The word parse stands here.\n\n## 5. Use\n\n- Rule.\n", for_readers(page)
     assert leaks("188 of 195") and leaks("the parse has") and not leaks("a parse or a line layout"), "leaks"
@@ -593,6 +603,7 @@ def main() -> int:
         if bad:
             sys.exit("\n".join(bad[:20]))
         put(d / "reference.json", K)
+        print("decided by entries 28 to 44:", sum((v.get("decided_by") or 0) >= ADDED for s in K.values() for v in s.values()))
         print(dict(Counter(v["status"] for s in K.values() for v in s.values())), "sha256", _load("lens_packet").digest((d / "reference.json").read_bytes()))
         return 0
     K = {i: {int(h): {**v, "accept": [tuple(x) for x in v["accept"]]} for h, v in s.items()} for i, s in get(a.args[1]).items()}
