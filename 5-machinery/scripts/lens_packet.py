@@ -10,7 +10,7 @@ live layout, and left out what earlier gates had said. Every judgment must stay 
   lens_packet.py tally DIR        after both lenses: whole verdicts on these very layouts, planted faults caught; writes tally.json
   lens_packet.py reconcile DIR    after the tally: each earlier gate passage on these verses has a written disposition, and each fault
         a lens found in a live layout has a decision in decisions.json
-  lens_packet.py outgoing FOLDER --items LINES.json    before lines go to the builder: LINES {"verses": {ref: {"lines": [...], "over": {line: why}}}}.
+  lens_packet.py outgoing FOLDER --items LINES.json    before lines go to the builder: LINES {"verses": {ref: {"lines": [...], "over": {line: why}}}, "skip": {older packet: why}}.
         Each layout must be one both lenses judged and cleared in some packet under FOLDER, and must hold no line any reader rejected for that
         verse in any packet, unless "over" says why that line stands. A repair can leave another fault untouched (CodAM, 2026-12-18).
   lens_packet.py applies DIR      before acting on a verdict: is the layout that was judged live still the live one?
@@ -464,23 +464,39 @@ def moved(d: Path, text=edition, revs=heads) -> list:
             if not same(cut(it["tokens"], it["1" if k["1"] == k["live"] else "2"]), now.get(it["ref"], []))]
 
 
-def outgoing(folder: Path, sent: dict, text=edition, shut=sealed, revs=heads) -> list:
-    """What is wrong with lines about to go to the builder, judged against every packet under the folder."""
-    live, cleared, hit, bad, unread = text(revs()["bofm"]), {}, {}, [], []
-    for d in sorted(x.parent for x in folder.rglob("packet.json") if (x.parent / "lens-overmerge.json").is_file() and (x.parent / "lens-atomicity.json").is_file()):
-        items, shells = get(d / "packet.json"), [get(d / f"lens-{x}.json") for x in LENSES]
-        refs = {it["ref"] for it in items} & set(sent)
-        if not refs:
+def unread(d: Path) -> bool:
+    """A packet no lens has answered: both shells are there and empty, and nothing was ever tallied. Anything less is not "unread"."""
+    shells = [d / f"lens-{x}.json" for x in LENSES]
+    return all(p.is_file() and get(p).get("verdicts") == {} for p in shells) and not (d / "tally.json").exists()
+
+
+def outgoing(folder: Path, sent: dict, skip=None, text=edition, propn=names, shut=sealed, real=exists, revs=heads) -> list:
+    """What is wrong with lines about to go to the builder, judged against every packet under the folder that names their verses.
+    A packet speaks only if it passes verify and its tally is the one its lens files give (CodAM, 2026-12-18): a changed packet, a missing
+    lens file or a verdict changed since the tally stops the list. An older-form packet is passed over only if "skip" names it and says why."""
+    if not sent:
+        return ["the list names no verse"]
+    live, cleared, hit, bad, skip = text(revs()["bofm"]), {}, {}, [], skip or {}
+    for d in sorted({x.parent for f in ("packet.json", "receipt.json", "lens-*.json") for x in folder.rglob(f)}):   # found by any of its files
+        name, items = d.relative_to(folder).as_posix(), get(d / "packet.json") if (d / "packet.json").is_file() else []
+        refs = {it.get("ref") for it in items} & set(sent)
+        if said(skip.get(name), 10):
+            print(f"passed over, {len(refs)} of these verses: {name}: {skip[name]}")
             continue
-        if not all("tokens" in it for it in items) or not any(s.get("verdicts") for s in shells):   # an older form, or not read yet
-            unread.append(f"{d.name} ({len(refs)})")
+        if not refs and not verify(d, text, propn, shut, real):   # a packet that fails verify may have lost the verse's name
             continue
-        got, wrong = verdicts(d)
-        if wrong:
-            bad.append(f"{d.name}: its verdicts are not whole, so it cannot speak for {len(refs)} of these verses ({wrong[0]})")
+        wrong = verify(d, text, propn, shut, real)
+        if not wrong and unread(d):
+            print(f"no lens has read it yet, {len(refs)} of these verses: {name}")
             continue
-        key = get(d / "key.json")
-        for it in (x for x in get(d / "packet.json") if x["ref"] in refs):
+        whole, why = ({}, wrong) if wrong else counted(d)
+        if not why and (not (d / "tally.json").is_file() or get(d / "tally.json") != whole):
+            why = ["tally.json is missing or is not what the lens files give: run tally and read what changed"]
+        if why:
+            bad.append(f"{name}: not sound evidence ({why[0]})")
+            continue
+        got, key = verdicts(d)[0], get(d / "key.json")
+        for it in (x for x in items if x["ref"] in refs):
             k = key[str(it["n"])]
             for x in "12":
                 rows = {lens: got[lens][str(it["n"])][k[x]] for lens in LENSES}
@@ -488,7 +504,7 @@ def outgoing(folder: Path, sent: dict, text=edition, shut=sealed, revs=heads) ->
                     cleared.setdefault(it["ref"], []).append(cut(it["tokens"], it[x]))
                 for lens, v in rows.items():
                     for f in fault_rows(v):
-                        hit.setdefault((it["ref"], tuple(op.norm(f["line"]))), []).append(f"{d.name} {lens} {f['rule']}")
+                        hit.setdefault((it["ref"], tuple(op.norm(f["line"]))), []).append(f"{name} {lens} {f['rule']}")
     for ref, v in sent.items():
         lines, over = v["lines"], {tuple(op.norm(k)): w for k, w in (v.get("over") or {}).items()}
         if shut(ref):
@@ -500,8 +516,6 @@ def outgoing(folder: Path, sent: dict, text=edition, shut=sealed, revs=heads) ->
             bad.append(f"{ref}: no packet shows both lenses clearing these lines")
         bad += [f"{ref}: a reader rejected the line \"{x}\" ({hit[ref, tuple(op.norm(x))][0]})" for x in lines
                 if (ref, tuple(op.norm(x))) in hit and not said(over.get(tuple(op.norm(x))), 10)]
-    if unread and revs is heads:
-        print("not consulted, unread or in an older form (verses in this list): " + ", ".join(unread))
     return bad
 
 
@@ -591,14 +605,31 @@ def calibrate() -> None:
         put(q / "history.json", [{**x, "disposition": "other-layout", "why": "it judged another cut"} for x in get(q / "history.json")])
         good, whole = get(q / "tally.json"), {"cause": "misapplied", "ruling": "w1", "why": "a long enough reason", "by": "X", "date": "2026-12-18"}
         shell = get(q / "decisions.json")[0]
-        out = lambda ls, ref="alma 1:1", **x: outgoing(q, {ref: {"lines": ls, **x}}, kw["text"], kw["shut"], lambda: {"bofm": A})
+        out = lambda ls, ref="alma 1:1", **x: outgoing(Path(t) / "q", {ref: {"lines": ls, **x}}, revs=lambda: {"bofm": A}, **kw)
         assert out(new) == [] and out(old), "outgoing: the cleared layout goes, the rejected one does not"
         assert out(old, over={"And Nephi said": "a long enough reason"}) == ["alma 1:1: no packet shows both lenses clearing these lines"], "must-find: an answered line still needs a clear"
         assert out(["And Nephi said, Behold, I go"]), "must-find: lines no lens has judged"
         assert out(new[:1]) and out(new, "ether 1:1"), "must-find: words dropped, a sealed verse"
+        assert outgoing(q, {}, revs=lambda: {"bofm": A}, **kw), "must-find: an empty list"
         fill("atomicity", {**clear, "12".replace(L1, ""): {"verdict": "reject", **why, "line": "I go"}})
-        assert out(new), "must-find: a line the other lens rejects"
+        assert any("tally" in x for x in out(new)), "must-find: a verdict changed since the tally"
+        tally(q)
+        assert out(new) and not any("tally" in x for x in out(new)), "must-find: a line the other lens rejects"
+        for f, keep in (("lens-atomicity.json", None), ("packet.json", None), ("packet.json", (q / "packet.json").read_bytes().replace(b"behold", b"beholds")), ("tally.json", None)):   # CodAM's cases
+            was = (q / f).read_bytes()
+            (q / f).unlink() if keep is None else (q / f).write_bytes(keep)
+            assert any("not sound evidence" in x for x in out(new)), f"must-find: {f} gone or changed"
+            (q / f).write_bytes(was)
+        was = [(q / f"lens-{x}.json").read_bytes() for x in LENSES]
+        for x in LENSES:
+            fill(x, {})
+            put(q / f"lens-{x}.json", {**get(q / f"lens-{x}.json"), "verdicts": {}})
+        assert any("not sound evidence" in x for x in out(new)), "must-find: answers wiped after a tally pass for an unread packet"
+        for x, w in zip(LENSES, was):
+            (q / f"lens-{x}.json").write_bytes(w)
         fill("atomicity", clear)
+        tally(q)
+        assert out(new) == [], "must-not: the packet put right"
         dec = lambda **x: put(q / "decisions.json", [{**shell, **whole, **x}])
         assert unsettled(q, lambda: rec), "must-find: a live fault with no decision"
         dec(disposition="restore")
@@ -658,8 +689,8 @@ def main() -> int:
         if a.do == "outgoing":
             if not a.items:
                 sys.exit("outgoing needs --items")
-            sent = get(Path(a.items))["verses"]
-            bad = outgoing(d, sent)
+            f = get(Path(a.items))
+            sent, bad = f["verses"], outgoing(d, f["verses"], f.get("skip"))
             print(f"lens_packet outgoing: {len(sent)} verses, " + (f"REFUSED, {len(bad)} faults" + "".join("\n  " + b for b in bad[:40]) if bad else "each cleared by both lenses, no rejected line left unanswered"))
             return bool(bad)
         bad = verify(d)
