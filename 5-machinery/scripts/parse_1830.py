@@ -8,8 +8,12 @@ manifest. A verse has the same shape as in v0-cache: [[id, head, deprel, upos, l
 Every word of words.tsv must be covered by parser tokens inside one verse, or the run stops: later layers are keyed to
 words.tsv (atu-nlp-wiki admin/layers-plan.md). Nothing is written to readers-bofm.
 
+--no-punct-from DIR parses again with every punctuation token removed (the EDU test's second convention). It takes the
+sentences and words of the finished parse in DIR, so only the punctuation differs, and refuses if that parse was made from
+another text, parser, model or normalizer. The sentence divisions still come from the punctuated text.
+
 Usage, with readers-bofm's python (it holds Stanza):
-  python -B -s 5-machinery/scripts/parse_1830.py --base DIR --out DIR [--threads N] [book ...]
+  python -B -s 5-machinery/scripts/parse_1830.py --base DIR --out DIR [--no-punct-from DIR] [--threads N] [book ...]
 """
 import argparse
 import csv
@@ -47,16 +51,25 @@ def uncovered(words, sents):
     return [w for w in words if not set(range(w[0], w[1])) <= chars]
 
 
+def without_punct(sents):
+    """[(form, start, end)] by sentence, without the tokens that hold no letter or digit; a sentence left empty goes."""
+    kept = [[(t[5], t[6], t[7]) for t in s if any(ch.isalnum() for ch in t[5])] for s in sents]
+    return [s for s in kept if s]
+
+
 def calibrate():
     toks = [[[1, 0, "root", "VERB", "go", "went", 0, 4], [2, 1, "advmod", "ADV", "away", "away", 5, 9]]]
     assert uncovered([(0, 4), (5, 9)], toks) == []
     assert uncovered([(0, 4), (5, 9), (10, 14)], toks) == [(10, 14)], "a word no token covers was missed"
+    s = [[1, 0, "", "", "", "Nephi", 0, 5], [2, 1, "", "", "", "\u2019s", 5, 7], [3, 1, "", "", "", ";)", 7, 9]]
+    assert without_punct([s, [s[2]]]) == [[("Nephi", 0, 5), ("\u2019s", 5, 7)]]
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", required=True)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--no-punct-from")
     ap.add_argument("--threads", type=int, default=4)
     ap.add_argument("books", nargs="*")
     a = ap.parse_args()
@@ -70,10 +83,20 @@ def main():
         raise SystemExit(f"refused: these base files do not match the manifest: {bad}")
     import stanza
     import torch
+    models = Path(stanza.resources.common.DEFAULT_MODEL_DIR) / "en"
+    made_with = {"text_manifest_sha256": sha(base / "manifest.json"), "stanza": stanza.__version__, "torch": torch.__version__,
+                 "models": {str(p.relative_to(models)).replace("\\", "/"): sha(p) for p in sorted(models.rglob("*.pt"))},
+                 "normalizer_sha256": sha(READER / "archaic_normalize.py")}
+    first = Path(a.no_punct_from).resolve() if a.no_punct_from else None
+    if first:
+        fm = json.loads((first / "manifest.json").read_text(encoding="utf-8"))
+        bad = [k for k, v in made_with.items() if fm[k] != v] + [f for f, h in fm["sha256"].items() if sha(first / f) != h]
+        if bad or first == out or "punctuation_removed_from" in fm:
+            raise SystemExit(f"refused: the parse in {first.name} is not the matching punctuated parse: {bad}")
     torch.set_num_threads(a.threads)
     sys.path.insert(0, str(READER))
     from archaic_normalize import normalize
-    tok = stanza.Pipeline("en", processors="tokenize", verbose=False, download_method=None)
+    tok = None if first else stanza.Pipeline("en", processors="tokenize", verbose=False, download_method=None)
     parse = stanza.Pipeline("en", processors="tokenize,pos,lemma,depparse", tokenize_pretokenized=True, verbose=False,
                             download_method=None)
     words = defaultdict(list)
@@ -87,10 +110,15 @@ def main():
             continue
         t0, name, verses = time.time(), path.stem.replace("_", " "), verses_of(path)
         split, flat = [], []
-        for _, text in verses:
-            ss = [s.words for s in tok(text).sentences if s.words]
+        old = json.loads((first / f"{path.stem}.json").read_text(encoding="utf-8")) if first else None
+        assert old is None or list(old) == [ref for ref, _ in verses], f"{name}: the first parse has other verses"
+        for ref, text in verses:
+            if first:
+                ss = without_punct(old[ref])
+            else:
+                ss = [[(w.text, w.start_char, w.end_char) for w in s.words] for s in tok(text).sentences if s.words]
             split.append(ss)
-            flat += [[normalize(w.text) for w in ws] for ws in ss]
+            flat += [[normalize(w[0]) for w in ws] for ws in ss]
         done = iter(parse(flat).sentences)
         book = {}
         for (ref, text), ss in zip(verses, split):
@@ -98,7 +126,7 @@ def main():
             for ws in ss:
                 p = next(done).words
                 assert len(p) == len(ws), f"{name} {ref}: the parse has {len(p)} words for {len(ws)}"
-                rows.append([[y.id, y.head, y.deprel, y.upos, y.lemma, x.text, x.start_char, x.end_char] for x, y in zip(ws, p)])
+                rows.append([[y.id, y.head, y.deprel, y.upos, y.lemma, *x] for x, y in zip(ws, p)])
             miss = uncovered(words[name, ref], rows)
             assert not miss, f"{name} {ref}: no token covers {[text[s:e] for s, e in miss]}"
             book[ref] = rows
@@ -108,11 +136,10 @@ def main():
         assert next(done, None) is None, f"{name}: parsed sentences left over"
         (out / f"{path.stem}.json").write_text(json.dumps(book, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         print(f"{name}: {len(book)} verses, {time.time() - t0:.0f} s", flush=True)
-    models = Path(stanza.resources.common.DEFAULT_MODEL_DIR) / "en"
-    info = {"text_manifest_sha256": sha(base / "manifest.json"), "stanza": stanza.__version__, "torch": torch.__version__,
-            "models": {str(p.relative_to(models)).replace("\\", "/"): sha(p) for p in sorted(models.rglob("*.pt"))},
-            "normalizer_sha256": sha(READER / "archaic_normalize.py"), "hand_corrections": 0, "counts": tot,
+    info = {**made_with, "hand_corrections": 0, "counts": tot,
             "sha256": {p.name: sha(p) for p in sorted(out.glob("*.json")) if p.name != "manifest.json"}}
+    if first:
+        info["punctuation_removed_from"] = sha(first / "manifest.json")
     (out / "manifest.json").write_text(json.dumps(info, indent=2) + "\n", encoding="utf-8", newline="\n")
     print(tot)
 
