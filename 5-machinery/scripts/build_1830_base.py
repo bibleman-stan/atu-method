@@ -70,8 +70,13 @@ def distinct(rows):
     return out
 
 
+STRENGTH = ",:;?!."          # marks from weak to strong
+
+
 def read_into(text, changes):
-    """The verse text with its readings put in. changes: [(n, now, print)], n counted from 1 in the verse as it stands."""
+    """The verse text with its readings put in. changes: [(n, now, print)], n counted from 1 in the verse as it stands.
+    Words added at the end of a verse go before its closing mark, unless they bring their own. Where words go from between
+    two marks, the stronger mark stays."""
     tok, out, cur, last = tokens(text), "", 0, 0
     for n, now, new in sorted(changes, key=lambda c: c[0]):
         k, i = len(now.split()), n - 1
@@ -84,13 +89,21 @@ def read_into(text, changes):
             a, z = tok[i][1], tok[i + k - 1][2]
             if not new:                                   # the words go, and the space before them
                 a = len(text[:a].rstrip())
-            out, cur = out + text[cur:a] + new, z
+            kept = out + text[cur:a] + new
+            if not new and kept and z < len(text) and kept[-1] in STRENGTH and text[z] in STRENGTH:
+                if STRENGTH.index(kept[-1]) > STRENGTH.index(text[z]):
+                    z += 1                                # the mark after the words is the weaker one
+                else:
+                    kept = kept[:-1]
+            out, cur = kept, z
         else:
-            a = tok[i][1] if i < len(tok) else len(text)
+            own = new[-1] in STRENGTH
+            a = tok[i][1] if i < len(tok) else len(text) if own or not tok else max(cur, tok[-1][2])
             out, cur = out + text[cur:a] + (new + " " if i < len(tok) else " " + new), a
     out = (out + text[cur:]).strip()
-    if "  " in out:
-        raise SystemExit("refused: a reading leaves a double space")
+    broken = re.compile(r"  | [,;:.?!]|[,;:.?!]{2}|[,;:.?!][A-Za-z]|[.?!] [a-z]|[^A-Za-z ,.;:?!()&'\u2019\u2014-]")
+    if changes and len(broken.findall(out)) > len(broken.findall(text)):
+        raise SystemExit(f"refused: a reading breaks the punctuation: {out[:60]!r}")
     return out
 
 
@@ -271,10 +284,15 @@ def calibrate():
     assert read_into(v, [(3, "went", "goeth"), (6, "the hill", "unto a mount")]) == "And he goeth, yea, up unto a mount."
     assert read_into(v, [(5, "up", "")]) == "And he went, yea, the hill."
     assert read_into(v, [(1, "", "Now"), (8, "", "Amen.")]) == "Now And he went, yea, up the hill. Amen."
+    assert read_into(v, [(8, "", "with them")]) == "And he went, yea, up the hill with them."
+    assert read_into(v, [(4, "yea", "")]) == "And he went, up the hill."
+    assert read_into("And he went, yea; he ran.", [(4, "yea", "")]) == "And he went; he ran."
+    assert read_into("And he went; yea, he ran.", [(4, "yea", "")]) == "And he went; he ran."
     v = [("1:1", A.words("And it came to pass that he went.")), ("1:2", A.words("Now he who was there spake unto them.")),
          ("1:3", A.words("And they went away."))]
     must_stop = {"a reading at the wrong word": lambda: read_into("And he went.", [(2, "went", "x")]),
                  "two readings of one word": lambda: read_into("And he went.", [(1, "And he", "x"), (2, "he", "y")]),
+                 "a reading that doubles a mark": lambda: read_into("And he went, yea.", [(2, "he", "he,"), (3, "went", "went,")]),
                  "a reading past the verse": lambda: read_into("And he went.", [(5, "", "x")]),
                  "a correction at the wrong word": lambda: lay_out(v, raw, {3: (["nothere"], "x")}, long={"end": 4}),
                  "a long heading nobody read": lambda: lay_out(v, raw),
