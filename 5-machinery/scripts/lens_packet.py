@@ -27,7 +27,8 @@ keeps the decisions whose fault is unchanged, writes a new shell for the rest, a
   disposition "restore" (the other layout, only if both lenses clear it), "retain" (the live line stands; say why), "third-layout" (neither
   will do) or "rule-conflict" (a ruling puts the boundary there: the live line stays as it is, the case stays pending and is counted under
   that ruling), with ruling, why, by and date. The revisions are the receipt's.
-The lens sees bare words, two layouts in a random order that differ only in their line ends, and no earlier verdict.
+The lens sees bare words, two layouts in a random order that differ only in their line ends, and no earlier verdict. Under each layout
+stand its lines' words and syllables, counted by readers-bofm's own engine: hand counts made several of the closest calls (CodAM, 2026-12-18).
 Frozen and unscored gold chapters are refused: counted, never named.
 """
 import argparse
@@ -38,6 +39,7 @@ import json
 import random
 import re
 import secrets
+import subprocess
 import sys
 import tempfile
 from functools import lru_cache
@@ -58,6 +60,8 @@ DISPOSITIONS = {"same-layout", "other-layout", "overtaken", "not-a-verdict"}
 DECISIONS = {"restore", "retain", "third-layout", "rule-conflict"}
 CAUSES = {"no-ruling": 0, "lens-error": 0, "misapplied": 1, "calibration": 0, "opposed": 2, "against-ruling": 1, "weighed": 0, "unsettled": 0}   # least rulings or canon IDs
 HASHED = ("packet.json", "packet.md", "key.json", "history")
+COUNTED = ("Under each layout: the words and syllables of its lines, in order, as the engine counts them (\"And it came to pass\" is not counted). "
+           "Use these; do not count by hand.")
 HEAD = "# Lens packet. Each item shows one verse laid out two ways. The text is bare words: no punctuation is shown."
 
 
@@ -103,12 +107,40 @@ def same(a: list, b: list) -> bool:
 
 
 def render(items: list) -> str:
-    md = [HEAD, ""]
+    """A packet made before the counts existed has none, and still renders as it did."""
+    md = [HEAD, *([COUNTED] if any("counts" in it for it in items) else []), ""]
     for it in items:
         md += [f"## Item {it['n']}: {it['ref']}", ""]
         for k in ("1", "2"):
             md += [f"Layout {k}:", *("> " + x for x in cut(it["tokens"], it[k])), ""]
+            if "counts" in it:
+                md[-1:] = ["", "Words/syllables: " + ", ".join(f"{w}/{s}" for w, s in it["counts"][k]), ""]
     return "\n".join(md)
+
+
+COUNTER = """
+import ast, collections, json, re, sys
+src, lines = json.load(sys.stdin)
+want = {"_syl_fallback", "syllables", "line_syllables", "frame_words", "frame_len"}
+keep = [n for n in ast.parse(src).body if isinstance(n, ast.FunctionDef) and n.name in want
+        or isinstance(n, ast.Assign) and any(isinstance(x, ast.Name) and x.id == "_FRAME_LEAD" for x in n.targets)]
+assert len(keep) == len(want) + 1, "the engine's counting functions have moved"
+ns = {"re": re, "_SYL_CACHE": {}, "W102_MULTI": {}, "W102_FALLBACK": collections.Counter(), "_future_on": lambda: True}
+exec(compile(ast.Module(keep, []), "seam_sim.py", "exec"), ns)
+count = lambda x: [len(x.split()) - ns["frame_words"](x.split()), ns["line_syllables"](x.split())]
+assert [count(x) for x in ("And it came to pass that they called", "wherefore he goeth", "And now they went")] == [[3, 3], [3, 5], [4, 4]], "calibration"
+print(json.dumps([count(x) for x in lines]))
+"""
+
+
+def measure(lines: list, rev: str) -> list:
+    """[words, syllables] of each line as readers-bofm's engine counts them at this revision: its functions are read, not copied."""
+    py = op.BOFM / ".venv/Scripts/python.exe"
+    run = subprocess.run([str(py), "-I", "-X", "utf8", "-c", COUNTER], input=json.dumps([op._git(op.BOFM, "show", f"{rev}:5-machinery/scripts/seam_sim.py"), lines]),
+                         capture_output=True, text=True, encoding="utf-8")
+    if run.returncode:
+        raise RuntimeError("the engine's counts: " + run.stderr[-400:])
+    return json.loads(run.stdout)
 
 
 def faults(items: list, key: dict, text, propn, shut) -> list:
@@ -126,7 +158,7 @@ def faults(items: list, key: dict, text, propn, shut) -> list:
         if it in closed:
             continue
         r, live, toks, k = it["ref"], text(it["ref"]), it.get("tokens") or [], key[str(it["n"])]
-        if set(it) != {"n", "ref", "tokens", "1", "2"} or not live:
+        if set(it) - {"counts"} != {"n", "ref", "tokens", "1", "2"} or not live:
             bad.append(f"{r}: {'no such verse' if not live else 'fields missing or unknown'}")
         elif words(toks) != words(live) or stream(toks, propn(r)) != toks:
             bad.append(f"{r}: not the bare words of the verse")
@@ -138,6 +170,9 @@ def faults(items: list, key: dict, text, propn, shut) -> list:
             bad.append(f"{r}: key.json does not say which layout is live, or plants a fault in the live one")
         elif not same(cut(toks, it["1" if k["1"] == k["live"] else "2"]), live):
             bad.append(f"{r}: the layout named live is not the edition's")
+        elif "counts" in it and not (set(it["counts"]) == {"1", "2"} and all(
+                len(it["counts"][x]) == len(it[x]) + 1 and all(len(c) == 2 and all(type(v) is int and v >= 0 for v in c) for c in it["counts"][x]) for x in "12")):
+            bad.append(f"{r}: the counts do not fit the lines")
     return bad
 
 
@@ -194,7 +229,7 @@ def heads() -> dict:
     return {k: op._git(op.REPOS[k], "rev-parse", "HEAD").strip() for k in ("bofm", "hub")}
 
 
-def prepare(src: list, out: Path, text=edition, propn=names, shut=sealed, record=gates, revs=heads, seed=None) -> list:
+def prepare(src: list, out: Path, text=edition, propn=names, shut=sealed, record=gates, revs=heads, count=measure, seed=None) -> list:
     """Write the packet, or return what is wrong and write nothing."""
     if out.exists() and any(out.iterdir()):
         return [f"{out.name} is not empty: a packet never shares a folder with earlier verdicts"]
@@ -217,6 +252,9 @@ def prepare(src: list, out: Path, text=edition, propn=names, shut=sealed, record
     bad = faults(items, key, now, propn, shut)
     if bad:
         return bad
+    flat = [(it, k, x) for it in items for k in "12" for x in cut(it["tokens"], it[k])]
+    for (it, k, _), c in zip(flat, count([x for *_, x in flat], rev["bofm"]), strict=True):
+        it.setdefault("counts", {"1": [], "2": []})[k].append(c)
     rec = record()
     out.mkdir(parents=True, exist_ok=True)
     put(out / "packet.json", items)
@@ -435,14 +473,15 @@ def calibrate() -> None:
     rec = "## 7. X\n- Alma 1:1 rejected.\n- Alma 1:1 is on hold too.\n"
     with tempfile.TemporaryDirectory() as t:
         d = Path(t) / "p"
-        go = lambda s=src, o=d, seed=1: prepare(s, o, record=lambda: rec, revs=lambda: {"bofm": A, "hub": B}, seed=seed, **{k: v for k, v in kw.items() if k != "real"})
+        go = lambda s=src, o=d, seed=1: prepare(s, o, record=lambda: rec, revs=lambda: {"bofm": A, "hub": B}, count=lambda ls, _: [[len(x.split()), 9] for x in ls], seed=seed, **{k: v for k, v in kw.items() if k != "real"})
         assert go() == [] and verify(d, **kw) == [], f"must-not: a good packet, got {go()} {verify(d, **kw)}"
         md = (d / "packet.md").read_text(encoding="utf-8")
         assert not re.search(r"hold too|reject|\bnow\b|\bnew\b|live", md), "must-not: the lens sees a verdict or which layout is live"
         assert sorted(re.findall(r"(?m)^> .*", md)) == ["> And Nephi said", "> And Nephi said behold", "> I go", "> behold I go"], "the layouts differ only in line ends"
+        assert sorted(re.findall(r"Words/syllables: (.*)", md)) == ["3/9, 3/9", "4/9, 2/9"] and render([{k: v for k, v in x.items() if k != "counts"} for x in get(d / "packet.json")]).count("syllables") == 0, "counts"
         for why, name, a, b in (("no layouts", "packet.json", '"1": [', '"x": ['), ("other words", "packet.json", '"said"', '"spake"'), ("a mark", "packet.json", '"behold"', '"behold,"'),
                                 ("a mark in the text only", "packet.md", "> I go", "> I go."), ("a line without its '>'", "packet.md", "> I go", "I go"),
-                                ("the names swapped", "key.json", '"live": "now"', '"live": "new"'), ("an empty receipt", "receipt.json", None, '{"sha256": {}}'),
+                                ("a count short", "packet.json", '"counts"', '"count"'), ("a count changed in the text only", "packet.md", "Words/syllables: ", "Words/syllables: 1"), ("the names swapped", "key.json", '"live": "now"', '"live": "new"'), ("an empty receipt", "receipt.json", None, '{"sha256": {}}'),
                                 ("a revision no repo has", "receipt.json", B, "0" * 40), ("a receipt one hash short", "receipt.json", '"history":', '"histories":'), ("an old passage reworded", "history.json", "on hold", "released")):
             p = d / name
             good = p.read_text(encoding="utf-8")
@@ -457,6 +496,9 @@ def calibrate() -> None:
             got = go(s, Path(t) / why)
             assert got and not (Path(t) / why / "packet.md").exists(), f"must refuse: {why}"
             assert why != "frozen" or "ether" not in str(got), "a frozen verse is counted, never named"
+        it0 = get(d / "packet.json")[0]
+        for c in ({"1": [[1, 2]], "2": it0["counts"]["2"]}, {"1": it0["counts"]["1"]}, {"1": [[1, "2"]] * 2, "2": it0["counts"]["2"]}):
+            assert faults([{**it0, "counts": c}], get(d / "key.json"), lambda r: old, lambda r: pn, lambda r: False), "must-find: counts that do not fit the lines"
         # verdicts
         key, sha = get(d / "key.json")["1"], digest((d / "packet.md").read_bytes())
         why = {"rule": "R", "note": "a long enough reason", "line": "and nephi said behold"}
