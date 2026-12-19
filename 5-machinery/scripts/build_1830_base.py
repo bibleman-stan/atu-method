@@ -157,12 +157,18 @@ def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None):
             e += 1
         seen.update(range(j, e + 1))
         nxt = next((verses[i][0] for i, p in enumerate(at) if p > e), "end")
-        hs.append((nxt, re.sub(r"\s+", " ", raw[tok[j][1]:tok[e][2] + 1]).strip()))
+        out, cur = "", tok[j][1]
+        for i in range(j, e + 1):             # a heading's slips are corrected too
+            if i in rep and rep[i][1]:
+                assert i + rep[i][1] - 1 <= e, "a correction runs out of its heading"
+                out += raw[cur:tok[i][1]] + rep[i][0]
+                cur = tok[i + rep[i][1] - 1][2]
+        hs.append((nxt, re.sub(r"\s+", " ", out + raw[cur:tok[e][2] + 1]).strip()))
     # every word of the transcription, corrected, is in exactly one verse or heading
     want = []
     j = 0
     while j < len(tok):
-        if j in rep:
+        if j in rep and j not in heads:
             want += A.words(rep[j][0])
             if rep[j][1]:
                 j += rep[j][1]
@@ -179,12 +185,12 @@ def lay_out(verses, raws, fixes=None, diff=A.diff, starts=None):
 def calibrate():
     v = [("1:1", A.words("And it came to pass that he went.")), ("1:2", A.words("Now he who was there spake unto them.")),
          ("1:3", A.words("And they went away."))]
-    raw = ["CHAPTER I.\n\nAnd it come to pass that he went; yea, he went.\n\nNow he which was there spake unto Tbem (even). And they went away.\n\nCHAPTER II."]
+    raw = ["CHAPTER I.\n\nAnd it come to pass that he went; yea, he went.\n\nNow he which was there spake unto Tbem (even). And they went away.\n\nCHAPTER II. Af Alma"]
     b = [t[0] for t in tokens(raw[0])]
-    rows, hs, paras, listed = lay_out(v, raw, {b.index("tbem"): (["tbem"], "them")})
+    rows, hs, paras, listed = lay_out(v, raw, {b.index("tbem"): (["tbem"], "them"), b.index("af"): (["af"], "of")})
     assert rows == [("1:1", "And it come to pass that he went; yea, he went."), ("1:2", "Now he which was there spake unto Them (even)."),
                     ("1:3", "And they went away.")], rows
-    assert [h[1] for h in hs] == ["CHAPTER I.", "CHAPTER II."], hs
+    assert [h[1] for h in hs] == ["CHAPTER I.", "CHAPTER II. Of Alma"], hs
     assert ("1:2", "start", 0) in paras and ("1:3", "start", 0) not in paras, paras
     try:
         lay_out(v, raw, {3: (["nothere"], "x")})
