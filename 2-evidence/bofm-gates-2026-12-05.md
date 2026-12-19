@@ -2084,3 +2084,25 @@ Both lenses read five verses as blind two-layout items on bare words, two of the
 - **3 Ne 3:7:** three blind readers of two model families gave its purpose clause to the whole list (sec. 137 (2)); here both lenses, looking at the lines, give it to the last member. The two readings swap the verdict, so the verse stays as published (m204), and its parse move in lever 2 may not move its line.
 - **Build:** in the live parse both *lest* clauses hang on the adjective, and among the *lest* clauses in the parse no other hangs on either word. The smallest change is to add *uneasy* and *sorrowful* to the closed class the SEAM_W299 test reads, with both verses as must-finds and Alma 27:23 as a must-not. Report the reach; more than these two verses goes back to the lenses.
 - **Seen in passing, for the class triage:** in the live lines of Alma 48:13, one lens finds a four-member list without its default break, and the other finds *even to the loss of his blood* cut from its clause. Each was seen by one lens only.
+
+## 142. m217: every hold and pin comes off, 2026-12-19 (the ship order for readers-bofm)
+
+**Go, on Stan's word** (m217). He authorized the removal on the live site, so no further yes is needed for either step. Each step is a publish of its own with nothing else in it.
+
+**Step 1: what is applied after the engine.** final-pins.json; held-lines.json and every list that writes to it (switch-gate, ud-fold, w102-review, w254, regen, the w2xx and a79 step lists, undo, fold, chain3, motref, series-groups, set-expressions, drift-held.json, the engine-review hold, DASH_HELD at publish); and the release lists that answer to them (review-released.json, m140-released.txt). These steps run after the engine, so saved engine output will do if it is for the same inputs.
+**Step 2: what is inside the engine or its input.** stan-overrides.json and its guards; the verse lists read through `_held` (BP_HELD, BP_HELD_NO_G7, FRAME_FUTURE_HELD, INSOMUCH_HELD, L39_HELD, M119_HELD, PAIR_HELD, SHARED_HELD, SPEECH_ADJ_HELD_BAND, V2_HELD, _W285_EXCLUDED, DASH_HELD); and the hand-set lines in overrides.json, where the generator's own lines take over. This step needs an engine run. A calibration that asserts a held or pinned line is dropped with it, and named in the report.
+
+**What must still hold, or the publish stops:**
+1. The words of every verse are unchanged, and no verse is missing.
+2. Every gold line is byte-identical, and the retest guard passes.
+3. The live pages match v5-published.
+
+**What no longer stops a publish:** a ruled case that does not show, a pin that does not show, or a verse the engine marks for review. Each is listed in the report. The engine prints its best layout for a verse it marks for review.
+
+**Kept for undoing it:** a tag on the commit before step 1. The removed files leave the tree and stay in history.
+
+**Report to atu-method after each step:** the verses that moved, by the list they came off (frozen chapters as counts only), and the ruled cases that no longer show.
+
+**What replaces the 131 reviewed verses.** They were to ship as stored lines, which m217 ends. Their reviewed layouts become test cases (m218), with Stan's former pins.
+
+**Order:** step 1 goes ahead of everything that is not already running: the lever 2 folds, set point 1, SEAM_W361, SEAM_W143 and the two *lest* verses follow step 2. They are rules, so they ship as rules, with no holds.

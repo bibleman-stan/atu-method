@@ -1,36 +1,27 @@
 # BoFM release train — how ruled work reaches bomreader.com
 
-Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short of bringing the second machine into the mix; we'll do that later if it looks like it's still a need"*). It replaces big-batch releases. **What stays the same:** the two-lens gate (over-merge + atomicity, with decoys, on text with the punctuation removed, m95), the over-merge red line, m41 (when in doubt, keep the published lines) and the live-check after every publish.
+Ruled as **m147** (Stan 2026-12-06: *"do everything right now to optimize short of bringing the second machine into the mix; we'll do that later if it looks like it's still a need"*). It replaces big-batch releases. **What stays the same:** the two-lens gate (over-merge + atomicity, with decoys, on text with the punctuation removed, m95), the over-merge red line, and the live-check after every publish.
 
 ## 1. One switch, one release
 
-- Each switch (or pin set) is gated **against current main** and live-checked. It never waits for unlensed work.
+- Each switch is gated **against current main** and live-checked. It never waits for unlensed work.
 - **Bundling (m207 (1)):** items already lensed whose verse sets do not overlap may ship in **one publish** under an attribution gate: every verse that moves belongs to exactly one item's list, each list lands exactly at its lensed lines, an unexplained mover stops the bundle, and a failing part drops alone. A bundle counts as one item against the cap. Why: a publish takes about 2 hours (readers-bofm f1abbe6), and serial ships each need a fresh dry run on the main the last one made. A ship that changes the input for everything after it (a regeneration) stays its own publish.
 - **No more than 3 in flight** at once. "In flight" means built but not yet live-checked. A fourth item waits until one lands. The ledger records the queue under `release_train` (`in_flight`, `cap`), and `loop_health.py` warns when the cap is exceeded.
 - A new item never joins a gate that has already started. It takes the next slot.
 - A failed gate drops only that item. The others carry on.
-- **Release order:** pins first (they are cheap, and Stan has already seen the lines), then switches by reach (fewest changed verses first), so that the gates stay small.
+- **Release order:** by reach, fewest changed verses first, so that the gates stay small.
 
-## 1a. Build order and fix before review (m207 (3), (4))
+## 1a. Build order (m207 (4))
 
 - **Build order:** m152's Stan-flagged classes first, then owed classes by the verses they reach, largest first. Every owed class filed from 2026-12-18 carries `reach_verses` in the ledger; `cleared_vs_shipped.py` fails one that does not, and lists the owed classes largest first.
-- **Fix before review:** a held verse the lens has rejected is not lensed again until a switch for its class moves it. Review reads what a switch moves, not the same held verses again (gates sec. 129: 90 of 406 passed; the rest are held for classes already owed).
 - **No mechanical pre-review screen.** A length or frame-count check would reject correct lines the canon allows past the bound (Hel 12:4 under m140). The lens decides.
 
-## 2. Stan's lines: a class fix first, a pin only as the fallback (m152)
+## 2. No holds, no pins (m217)
 
-- **A Stan-flagged verse gets a class fix first** (m152, on Stan 2026-12-07: *"ideally we should be dealing w/few pins and many 'ah, this tweaked the rules and we can release the pins' moments"*). Where the canon already gives his lines, the class that misses them goes to the **front** of the build queue, with his verse as its must-find, and the verse ships from the rule through a whole-verse gate. Until then the published lines stand.
-- **A pin is the fallback,** only where no ruled or buildable rule reaches his lines: an m92 judgment that crosses the canon (Jacob 3:10, Jacob 5:3). **Every pin names its exit,** the class or atu-nlp-wiki question whose landing would retire it.
-- **Pin sweep:** readers-bofm measures every pin against the current engine. A pin the engine now reproduces exactly is released (0 v5 change is the check); a pin that still differs is named against the class that would release it.
-- When a pin is made (fallback only), readers-bofm pins Stan's lines **directly** and ships them in the next release (m92: his lines outrank the engine).
-- atu-method then records them: a Decision-Log row if the lines cross the canon, or a ledger note if the canon already gives them. It also live-checks them. It does **not** approve them first.
-- readers-bofm still writes the §2.1 walkthrough (default #8) and sends it with the pin. If the walkthrough finds that the lines cross the canon, the conflict goes to atu-method's record and the class goes to atu-nlp-wiki. The pin ships anyway.
-- Before that verse is published, its ruling must still be verified in the source session's JSONL.
-- **A pin holds Stan's lines; the rest of the verse is not part of his ruling (m148).** When a pin is made or amended:
-  - Lines Stan did not give stay **as published**. Changing them in the pin would be a published change with no gate (m41).
-  - The pin records which of its lines are Stan's, and readers-bofm lists every other line where the engine build differs from the published text.
-  - Each listed difference goes to the next two-lens gate as a pin-adjacent item. On ACCEPT, the pin is amended. A pin never shields a non-Stan line from a switch the gate has accepted.
-  - A pin that leaves out Stan's lines and lets the engine supply the rest is a new integration shape. It is not built without a §7.3 audit, and is revisited if the pin-adjacent queue keeps growing.
+- Outside Stan's frozen gold, the site shows what the rules produce. No verse keeps stored lines for any reason.
+- **A verse Stan flags** becomes a test case, and the rule that misses it goes to the front of the build queue (m152's first half stands). If he wants a line fixed whatever the rules say, it goes into the gold.
+- **A review judges the rule, not the verse:** ship it, fix it or drop it. A verse that comes out wrong is a miss to count, not a reason to hold it.
+- Before 2026-12-19 this section set the terms for pins (m148, m152). It is in git history.
 
 ## 3. Two lanes in readers-bofm (same machine for now)
 

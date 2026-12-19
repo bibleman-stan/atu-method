@@ -1038,6 +1038,14 @@
       "status": "owed",
       "tracker": "2-evidence/lessons-from-annotation-papers-2026-12-19.md, 'What follows': (1) m214/m215 under way; (2) departures sorted by cause (the wiki's design) and (3) class triage, four ways, are atu-method's, (3) by 2026-12-23; (4) corrections layer and (5) tests out of the engine are CodAM's designs"
     },
+    "m217": {
+      "status": "owed",
+      "tracker": "gates sec. 142: step 1 (publish-time pins and holds) then step 2 (verse lists in the engine and hand-set input lines), readers-bofm; due live 2026-12-20"
+    },
+    "m218": {
+      "status": "owed",
+      "tracker": "design with the wiki (measure) and CodAM (engineering); atu-method builds the case file and the one report, first version 2026-12-21"
+    },
     "w2": {
       "status": "none",
       "evidence": "overtaken: atu-method builds its own framework (the m-series) and the lanes are m51's (wiki = theory, atu-method = implementation, readers = builds); B3's export page and C2's parallel readers-gnt rebuild were never the route taken"
