@@ -1,6 +1,7 @@
 """The fixed test set for the BoFM parse (design: atu-nlp-wiki admin/parse-eval-design.md; labels: 2-evidence/parse-eval/convention-sheet.md).
 
   parse_eval.py draw --out DIR --rev REV     draw the sample from readers-bofm data/parses/v0-cache at REV; prints counts only. DIR is private
+  parse_eval.py sheet --out FILE             the convention sheet as the readers see it: no grounds and no counts of what the parse does
   parse_eval.py check DIR FILE...            are a reader's answers whole, on these words, in the sheet's form?
   parse_eval.py merge DIR A B                A and B are folders of answers. Reader agreement, and the cases for the third reader
   parse_eval.py key DIR A B ADJ              the key, from the two readers and the third reader's answers
@@ -20,6 +21,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 SEED = 20261219
+SHEET = Path(__file__).resolve().parents[2] / "2-evidence" / "parse-eval" / "convention-sheet.md"
 BASE, BASE_WORK, TOP, TOP_WORK, AUDIT, PUNCT = 250, 75, 40, 10, 40, 30
 LABELS = ("root", "conj", "parataxis", "advcl", "acl", "acl:relcl", "ccomp", "xcomp", "csubj")
 MAIN = ("advcl", "acl:relcl", "ccomp", "xcomp")   # the outcomes named before any scoring
@@ -87,7 +89,7 @@ def clauses(sent: list, of: dict) -> dict:
         lab = FOLD.get(t[2], t[2] if t[2] in LABELS else t[2].split(":")[0])
         if lab not in LABELS or lab == "conj" and t[3] not in ("VERB", "AUX") and not kids[t[0]] & {"nsubj", "csubj", "cop", "aux", "expl"}:
             continue
-        out.setdefault(of[t[0]], (lab, 0 if lab == "root" else of.get(t[1], -1)))
+        out.setdefault(of[t[0]], (lab, 0 if t[1] == 0 else of.get(t[1], -1)))   # as the parse has it: a root hung on a word stays wrong
     return out
 
 
@@ -134,11 +136,34 @@ def render(items: list, text=None) -> str:
     return "\n".join(out)
 
 
+# ---------- the sheet ----------
+def for_readers(t: str) -> str:
+    """The sheet without its grounds. "Parse: 188 of 195" would tell a blind marker what the parse does (atu-nlp-wiki, 2026-12-18)."""
+    t = "# How to mark the clauses\n\n" + t[t.index("## 1. "):]
+    t = re.sub(r"\s*\*Ground: [^*]*\*", "", t)
+    t = re.sub(r"(?m)^(\|[^|\n]*\|[^|\n]*\|)[^|\n]*\|$", r"\1", t.split("## 3. ")[0]) + "## 3. " + t.split("## 3. ", 1)[1]
+    return re.sub(r" The report counts the cases[^\n]*", "", t)
+
+
+def leaks(t: str) -> list:
+    return re.findall(r"\b[Pp]arse\b(?! or a line layout)|Ground|\d[\d,]* of [\d,]*\d|\d+ on the", t)
+
+
+def parse_grounded(t: str) -> set:
+    """The numbered entries whose ground is, in whole or part, what the live parse does."""
+    return {int(m.group(1)) for m in re.finditer(r"(?ms)^(\d+)\. (.*?)(?=^\d+\. |^#|\Z)", t[t.index("## 4. "):t.index("## 5. ")]) if re.search(r"\*Ground: [^*]*\bParse\b", m.group(2))}
+
+
 # ---------- answers ----------
 def norm(c: dict) -> list:
     """One clause's accepted answers, best first: [(label, to), ...]."""
     more = c.get("or") or []
     return [(x["label"], x["to"]) for x in [c] + (more if isinstance(more, list) else [more])]
+
+
+def misfit(lab, to, head, n: int) -> bool:
+    """The one test of an answer, for the readers, the third reader and the key: is this no label, no word, or a word hung on itself?"""
+    return lab not in LABELS or type(to) is not int or not 0 <= to <= n or to == head or (to == 0) != (lab == "root")
 
 
 def wrong(items: dict, ans: list, need: set) -> list:
@@ -157,8 +182,10 @@ def wrong(items: dict, ans: list, need: set) -> list:
             try:
                 if not (type(c["head"]) is int and 1 <= c["head"] <= n):
                     bad.append(f"{a['id']}: a head that is no word")
+                if not (c.get("rule") is None or type(c["rule"]) is int and 1 <= c["rule"] <= 27):
+                    bad.append(f"{a['id']}: word {c['head']}: no such entry")
                 for lab, to in norm(c):
-                    if lab not in LABELS or type(to) is not int or not 0 <= to <= n or to == c["head"] or (to == 0) != (lab == "root"):
+                    if misfit(lab, to, c["head"], n):
                         bad.append(f"{a['id']}: word {c['head']}: {lab} to {to}")
             except (KeyError, TypeError):
                 bad.append(f"{a['id']}: a clause not in the sheet's form")
@@ -171,54 +198,77 @@ def wrong(items: dict, ans: list, need: set) -> list:
 
 
 def merge(A: dict, B: dict) -> tuple:
-    """Two readers' answers, id -> clauses. Returns the settled clauses and the cases for the third reader."""
+    """Two readers' answers, id -> clauses. Returns the settled clauses and the cases for the third reader, who also sees what an unsure
+    reader proposed. The order of a reader's answers, and which reader is A, change nothing."""
     done, open_ = defaultdict(dict), []
     for i in sorted(A):
-        a, b = ({c["head"]: norm(c) for c in X[i] if not c.get("unclear")} for X in (A, B))
-        vague = {c["head"] for X in (A, B) for c in X[i] if c.get("unclear")}
-        for h in sorted(set(a) | set(b) | vague):
-            if h in a and h in b and h not in vague and set(a[h]) == set(b[h]):
-                done[i][h] = {"accept": a[h], "status": "agreed"}
+        a, b = ({c["head"]: c for c in X[i]} for X in (A, B))
+        for h in sorted(set(a) | set(b)):
+            two = [x[h] for x in (a, b) if h in x]
+            rules = sorted({c["rule"] for c in two if c.get("rule")})
+            say = [sorted(set(norm(x[h]))) if h in x else [] for x in (a, b)]
+            if len(two) == 2 and say[0] == say[1] and not any(c.get("unclear") for c in two):
+                done[i][h] = {"accept": say[0], "status": "agreed", "rules": rules}
             else:
-                open_.append({"id": i, "head": h, "a": a.get(h, []), "b": b.get(h, [])})
+                open_.append({"id": i, "head": h, "a": say[0], "b": say[1], "unsure": [bool(x.get(h, {}).get("unclear")) for x in (a, b)], "rules": rules})
     return done, open_
 
 
+def shares(acc: list) -> dict:
+    """A clause with several accepted labels counts as an equal part of each, so the order of the answers decides nothing."""
+    labs = {x[0] for x in acc}
+    return {k: 1 / len(labs) for k in labs}
+
+
 def agreement(A: dict, B: dict) -> dict:
-    """Positive agreement, 2 x both / (A's + B's), at each level, then per label. First answers decide whose a case is; a match may use a second answer."""
+    """Positive agreement, 2 x both / (A's + B's), at each level, then per label."""
     n, both = Counter(), Counter()
     for i in A:
         a, b = ({c["head"]: norm(c) for c in X[i]} for X in (A, B))
         for X in (a, b):
             for v in X.values():
-                for k in ("found", "label", "attachment", "strict", v[0][0]):
-                    n[k] += 1
+                n.update({k: 1 for k in ("found", "label", "attachment", "strict")})
+                n.update(shares(v))
         for h in set(a) & set(b):
             both["found"] += 1
-            labs, tos = {x[0] for x in a[h]} & {x[0] for x in b[h]}, {x[1] for x in a[h]} & {x[1] for x in b[h]}
-            both["label"] += bool(labs)
-            both["attachment"] += bool(tos)
+            for k, j in (("label", 0), ("attachment", 1)):
+                both[k] += bool({x[j] for x in a[h]} & {x[j] for x in b[h]})
             both["strict"] += bool(set(a[h]) & set(b[h]))
-            if labs:   # a match on the second answer counts half for each reader's own label
-                both[a[h][0][0]] += .5
-                both[b[h][0][0]] += .5
-    return {k: {"agreement": round(2 * both[k] / n[k], 3), "marked by the two": n[k]} for k in ("found", "label", "attachment", "strict") + LABELS if n[k]}
+            x, y = shares(a[h]), shares(b[h])
+            both.update({k: min(x[k], y[k]) for k in set(x) & set(y)})
+    return {k: {"agreement": round(2 * both[k] / n[k], 3), "marked by the two": round(n[k], 1)} for k in ("found", "label", "attachment", "strict") + LABELS if n[k]}
 
 
-def key(done: dict, open_: list, adj: list) -> tuple:
+def key(items: dict, done: dict, open_: list, adj: list) -> tuple:
     """adj rows: {"case": "S001:7", "accept": [{"label", "to"}, ...]}, {"case", "none": true} (no clause there) or {"case", "unresolved": true}."""
     out, rows_, bad = {i: dict(v) for i, v in done.items()}, {r.get("case"): r for r in adj}, []
-    want = {f"{c['id']}:{c['head']}" for c in open_}
-    if set(rows_) != want or len(adj) != len(want):
-        return {}, [f"the third reader's answers do not match the cases ({len(want)} cases, {len(adj)} answers)"]
+    rules = {f"{c['id']}:{c['head']}": c["rules"] for c in open_}
+    if set(rows_) != set(rules) or len(adj) != len(rules):
+        return {}, [f"the third reader's answers do not match the cases ({len(rules)} cases, {len(adj)} answers)"]
     for k, r in rows_.items():
         i, h = k.rsplit(":", 1)
-        acc = [(x["label"], x["to"]) for x in r.get("accept") or []]
-        if bool(acc) + bool(r.get("none")) + bool(r.get("unresolved")) != 1 or any(lab not in LABELS for lab, _ in acc):
+        acc = sorted({(x.get("label"), x.get("to")) for x in r.get("accept") or []}, key=str)
+        if bool(acc) + bool(r.get("none")) + bool(r.get("unresolved")) != 1:
             bad.append(f"{k}: needs exactly one of accept, none, unresolved")
             continue
-        out.setdefault(i, {})[int(h)] = {"accept": acc, "status": "unresolved" if r.get("unresolved") else "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated"}
-    return out, bad
+        out.setdefault(i, {})[int(h)] = {"accept": acc, "status": "unresolved" if r.get("unresolved") else "none" if r.get("none") else "several" if len(acc) > 1 else "adjudicated", "rules": rules[k]}
+    return out, bad or unfit(list(items.values()), out)
+
+
+def unfit(items: list, gold: dict) -> list:
+    """The sample and the key belong together: each sentence once, each with its answers, each answer possible on its words."""
+    bad, seen = [], Counter(x["id"] for x in items)
+    bad += [f"{i}: {n} times in the sample" for i, n in seen.items() if n > 1] + [f"{i}: not in both the sample and the key" for i in sorted(set(seen) ^ set(gold))]
+    if bad or not items:
+        return bad or ["the sample is empty"]
+    for x in items:
+        n, g = len(x["words"]), gold[x["id"]]
+        for h, v in g.items():
+            if not (type(h) is int and 1 <= h <= n) or v["status"] not in ("agreed", "adjudicated", "several", "none", "unresolved") or bool(v["accept"]) != (v["status"] not in ("none", "unresolved")) or any(misfit(*o, h, n) for o in v["accept"]):
+                bad.append(f"{x['id']}: word {h}: not a possible answer")
+        if not any(o[0] == "root" for v in g.values() for o in v["accept"]) and not any(v["status"] == "unresolved" for v in g.values()):
+            bad.append(f"{x['id']}: no root")
+    return bad
 
 
 # ---------- scoring ----------
@@ -255,42 +305,65 @@ def tally(got: dict, gold: dict) -> Counter:
         ok = {"found": h in got, "label": lab in {x[0] for x in acc}, "attachment": to in {x[1] for x in acc}, "strict": (lab, to) in acc}
         for k, v in ok.items():
             c[k, "fn"] += not v
-        c[acc[0][0], "fn"] += not ok["label"]
+        if not ok["label"]:
+            c.update({(k, "fn"): v for k, v in shares(acc).items()})
     return c
 
 
 def prf(c: Counter, k: str) -> dict:
     tp, fp, fn = c[k, "tp"], c[k, "fp"], c[k, "fn"]
     return {"precision": round(tp / (tp + fp), 3) if tp + fp else None, "recall": round(tp / (tp + fn), 3) if tp + fn else None,
-            "f1": round(2 * tp / (2 * tp + fp + fn), 3) if tp + fp + fn else None, "right": tp, "extra": fp, "missed": fn}
+            "f1": round(2 * tp / (2 * tp + fp + fn), 3) if tp + fp + fn else None, "right": tp, "extra": fp, "missed": round(fn, 2)}
 
 
-def score(items: list, gold: dict, verses: dict) -> tuple:
-    """(totals per pool and part, counts per sentence)."""
+def score(items: list, gold: dict, verses: dict, lean=frozenset()) -> tuple:
+    """(totals per pool and part, what the parse has for each scored sentence). lean: the entries grounded in the live parse; cases resting on them favor it."""
+    bad = unfit(items, gold)
+    assert not bad, f"the sample and the key do not fit: {bad[:5]}"
     per, cover = {}, defaultdict(Counter)
     for x in items:
-        g, got, k = gold.get(x["id"], {}), locate(x, verses), f"{x['pool']} {x['part']}"
+        g, got, k = gold[x["id"]], locate(x, verses), f"{x['pool']} {x['part']}"
         cover[k].update(eligible=1, aligned=got is not None, clauses_in_key=sum(v["status"] != "none" for v in g.values()), unresolved=sum(v["status"] == "unresolved" for v in g.values()))
         if got is not None:
-            per[x["id"]] = tally(got, g)
+            per[x["id"]] = got
             cover[k]["scored"] += 1
+            live = [v for v in g.values() if v["status"] not in ("none", "unresolved")]
+            cover[k].update(clauses_scored=len(live), on_entries_grounded_in_the_parse=sum(bool(lean & set(v.get("rules", ()))) for v in live))
     out = {}
     for k in cover:
-        tot = sum((per[x["id"]] for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k), Counter())
+        tot = sum((tally(per[x["id"]], gold[x["id"]]) for x in items if x["id"] in per and f"{x['pool']} {x['part']}" == k), Counter())
         out[k] = {"coverage": dict(cover[k]), **{m: prf(tot, m) for m in ("found", "label", "attachment", "strict")}, "labels": {m: prf(tot, m) for m in LABELS}}
     return out, per
 
 
-def compare(ids: list, old: dict, new: dict, labels=MAIN, n=2000, seed=SEED) -> dict:
-    """New minus old F1 on the same sentences, with a 95% interval resampled by sentence."""
-    ids = [i for i in ids if i in old and i in new]
-    f = lambda src, pick, lab: prf(sum((src[i] for i in pick), Counter()), lab)["f1"] or 0.0
-    rng, out = random.Random(seed), {}
-    picks = [[rng.choice(ids) for _ in ids] for _ in range(n)]
+def compare(ids: list, gold: dict, old: dict, new: dict, labels=MAIN, n=2000, seed=SEED) -> dict:
+    """New minus old F1 on the same sentences, with a 95% interval resampled by sentence. A case is a word that the key, or either parse,
+    gives this label: fixed when only the new parse has it right, broken when only the old one had."""
+    both = [i for i in ids if i in old and i in new]
+    out = {"sentences paired": len(both), "left out, not aligned in both": len(ids) - len(both)}
+    if not both:
+        return {**out, **{lab: "unavailable: no sentence is scored in both" for lab in labels}}
+    T = {i: (tally(old[i], gold[i]), tally(new[i], gold[i])) for i in both}
+    f = lambda j, pick, lab: prf(sum((T[i][j] for i in pick), Counter()), lab)["f1"]
+    rng = random.Random(seed)
+    picks = [[rng.choice(both) for _ in both] for _ in range(n)]
     for lab in labels:
-        d = sorted(f(new, p, lab) - f(old, p, lab) for p in picks)
-        lo, hi = d[int(.025 * n)], d[int(.975 * n) - 1]
-        out[lab] = {"difference": round(f(new, ids, lab) - f(old, ids, lab), 3), "interval": [round(lo, 3), round(hi, 3)], "improved": lo > 0, "worse": hi < 0}
+        moves = Counter()
+        for i in both:
+            g = {h: {x[0] for x in v["accept"]} for h, v in gold[i].items() if v["status"] != "unresolved"}
+            shut = {h for h, v in gold[i].items() if v["status"] == "unresolved"}
+            for h in (set(g) | set(old[i]) | set(new[i])) - shut:
+                a, b = (s[i].get(h, (None,))[0] for s in (old, new))
+                if lab in g.get(h, set()) | {a, b}:
+                    was, is_ = (x in g[h] if g.get(h) else x is None for x in (a, b))
+                    moves["fixed" if is_ and not was else "broken" if was and not is_ else "still right" if is_ else "still wrong"] += 1
+        d = sorted(y - x for p in picks for x, y in [(f(0, p, lab), f(1, p, lab))] if x is not None and y is not None)
+        a, b = f(0, both, lab), f(1, both, lab)
+        if a is None or b is None or len(d) < .9 * n:
+            out[lab] = {"unavailable": "too few cases", **moves}
+            continue
+        lo, hi = d[int(.025 * len(d))], d[int(.975 * len(d)) - 1]
+        out[lab] = {"difference": round(b - a, 3), "interval": [round(lo, 3), round(hi, 3)], "improved": lo > 0, "worse": hi < 0, **moves}
     return out
 
 
@@ -339,12 +412,20 @@ def calibrate() -> None:
     assert merge(A, {x["id"]: good[:3] + [C(9, "advcl", 7, ("acl", 4))]})[1], "a second answer only one reader gives goes to the third"
     row = lambda h, **k: {"case": f"{x['id']}:{h}", **k}
     adj = [row(4, none=True), row(7, accept=[{"label": "conj", "to": 5}]), row(9, accept=[{"label": "advcl", "to": 7}, {"label": "acl", "to": 4}])]
-    K, bad = key(done, open_, adj)
+    K, bad = key(items, done, open_, adj)
     assert bad == [] and [K[x["id"]][h]["status"] for h in (2, 4, 5, 7, 9)] == ["agreed", "none", "agreed", "adjudicated", "several"], (K, bad)
-    assert key(done, open_, adj[1:])[1] and key(done, open_, adj[:2] + [row(9)])[1] and key(done, open_, adj[:2] + [row(9, none=True, unresolved=True)])[1], "must-find: a case missing, empty or answered twice"
+    assert key(items, done, open_, adj[1:])[1] and key(items, done, open_, adj[:2] + [row(9)])[1] and key(items, done, open_, adj[:2] + [row(9, none=True, unresolved=True)])[1], "must-find: a case missing, empty or answered twice"
+    ruled = {x["id"]: [{**c, "rule": 8} if c["head"] in (5, 9) else c for c in good]}
+    d2, o2 = merge(ruled, B)
+    assert d2[x["id"]][5]["rules"] == [8] and d2[x["id"]][2]["rules"] == [] and key(items, d2, o2, adj)[0][x["id"]][9]["rules"] == [8] and wrong(items, ans([{**good[0], "rule": 99}, *good[1:]]), {x["id"]})
+    got2 = score([x], key(items, d2, o2, adj)[0], {"alma 1:1": [s, pair]}, {8})[0]["base " + x["part"]]["coverage"]
+    assert (got2["clauses_scored"], got2["on_entries_grounded_in_the_parse"]) == (4, 2), got2
+    page = "# T\n\nGround: Parse.\n\n## 1. A\n\n| C | H | Ground |\n|---|---|---|\n| a | b | UD |\n\n## 3. L\n\n| `acl` | x | y |\n\n## 4. S\n\n1. One. *Ground: Parse (5 of 6).*\n2. Two. *Ground: UD.* More.\n   Still two. *Ground: Ours, on the Parse.*\n3. The word parse stands here.\n\n## 5. Use\n\n- Rule. The report counts the cases that lean.\n"
+    assert parse_grounded(page) == {1, 2} and leaks(page) and for_readers(page) == "# How to mark the clauses\n\n## 1. A\n\n| C | H |\n|---|---|\n| a | b |\n\n## 3. L\n\n| `acl` | x | y |\n\n## 4. S\n\n1. One.\n2. Two. More.\n   Still two.\n3. The word parse stands here.\n\n## 5. Use\n\n- Rule.\n", for_readers(page)
+    assert leaks("188 of 195") and leaks("the parse has") and not leaks("a parse or a line layout"), "leaks"
     V1 = {"alma 1:1": [s, pair]}
     full = tally(locate(x, V1), K[x["id"]])
-    assert all(prf(full, k)["f1"] == 1.0 for k in ("found", "label", "attachment", "strict", "advcl")), full
+    assert all(prf(full, k)["f1"] == 1.0 for k in ("found", "label", "attachment", "strict", "ccomp", "conj")), full
     # planted parse errors: 5 relabeled parataxis (label wrong, word right); 9 hung on 5 (label right, word wrong); 7 lost; a false acl on 4
     p = [list(t) for t in s]
     p[6][2], p[11][1], p[8][2], p[5][2] = "parataxis", 7, "obl", "acl"
@@ -355,9 +436,30 @@ def calibrate() -> None:
     assert prf(tally(locate(x, {"alma 1:1": [p]}), K2), "found")["extra"] == 0, "an unresolved word counts neither way"
     moved = {"alma 1:1": [pair, s]}
     assert locate(x, moved) is None and score([x], K, moved)[0]["base " + x["part"]]["coverage"]["aligned"] == 0, "must-find: words that moved are unscorable, and counted"
-    ids = [str(n) for n in range(40)]
-    r = compare(ids, {i: c for i in ids}, {i: full for i in ids}, n=200)
-    assert r["ccomp"]["improved"] and not r["xcomp"]["improved"] and not compare(ids, {i: full for i in ids}, {i: full for i in ids}, n=200)["ccomp"]["improved"], r
+    G, was, now_ = {str(n): K[x["id"]] for n in range(40)}, locate(x, {"alma 1:1": [p, pair]}), locate(x, V1)
+    ids = list(G)
+    of_ = lambda v: {i: v for i in ids}
+    r = compare(ids, G, of_(was), of_(now_), n=200)
+    assert r["ccomp"]["improved"] and r["ccomp"]["fixed"] == 40 and "broken" not in r["ccomp"] and r["xcomp"] == {"unavailable": "too few cases"} and r["sentences paired"] == 40, r
+    assert compare(ids, G, of_(now_), of_(was), n=200)["ccomp"]["broken"] == 40 and not compare(ids, G, of_(now_), of_(now_), n=200)["ccomp"]["improved"]
+    # CodAM's five, 2026-12-18
+    none = compare(ids, G, {}, of_(now_), n=50)
+    assert none["sentences paired"] == 0 and none["left out, not aligned in both"] == 40 and isinstance(none["ccomp"], str), "(5) nothing paired is unavailable, not a zero"
+    hung = [list(t_) for t_ in s]
+    hung[1][1] = 7
+    assert locate(x, {"alma 1:1": [hung]})[2] == ("root", 5) and not tally(locate(x, {"alma 1:1": [hung]}), K[x["id"]])["root", "fn"] and prf(tally(locate(x, {"alma 1:1": [hung]}), K[x["id"]]), "strict")["extra"] == 1, "(1) a root hung on a word is wrong"
+    for to in (7, 10, -1, True, 0):   # itself, no such word, a lost word, a boolean, the root's place
+        assert key(items, done, open_, [adj[0], row(7, accept=[{"label": "conj", "to": to}]), adj[2]])[1], f"(1) must refuse an attachment to {to!r}"
+    P2, Q2 = ({x["id"]: good[:1] + [C(5, *o)] + good[2:]} for o in (("ccomp", 2, ("advcl", 2)), ("advcl", 2, ("ccomp", 2))))
+    k1, k2 = key(items, *merge(P2, Q2), [])[0], key(items, *merge(Q2, P2), [])[0]
+    lost = {h: v for h, v in now_.items() if h != 5}
+    assert k1 == k2 and tally(lost, k1[x["id"]])["ccomp", "fn"] == tally(lost, k1[x["id"]])["advcl", "fn"] == .5 and agreement(P2, Q2) == agreement(Q2, P2), "(2) neither the order of answers nor of readers counts"
+    g = agreement({x["id"]: good[:1] + [C(5, "ccomp", 2)]}, {x["id"]: good[:1] + [C(5, "advcl", 2, ("ccomp", 2))]})   # ccomp 2 x .5 / 1.5; advcl 0 / .5
+    assert g["ccomp"]["agreement"] == .667 and g["advcl"]["agreement"] == 0, f"(3) one reader's label is no agreement: {g}"
+    o3 = merge({x["id"]: good[:3] + [{**good[3], "unclear": True}]}, {x["id"]: good})[1]
+    assert o3[0]["a"] == [("advcl", 7)] and o3[0]["unsure"] == [True, False], "(3) the third reader sees what an unsure reader proposed"
+    for why, it, gold in (("a sentence the key lacks", [x], {}), ("a sentence the sample lacks", [x], {**K, "S999": K[x["id"]]}), ("one id twice", [x, {**x, "part": "other"}], K), ("a key that hangs a word on itself", [x], {x["id"]: {**K[x["id"]], 9: {"accept": [("advcl", 9)], "status": "agreed"}}})):
+        assert unfit(it, gold), f"(4) must-find: {why}"
 
 
 def parse_at(where: str) -> dict:
@@ -382,7 +484,7 @@ def main() -> int:
         sys.stdout.reconfigure(encoding="utf-8")
     calibrate()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("do", choices=("draw", "check", "merge", "key", "score", "calibrate"))
+    ap.add_argument("do", choices=("draw", "sheet", "check", "merge", "key", "score", "calibrate"))
     ap.add_argument("args", nargs="*")
     ap.add_argument("--out")
     ap.add_argument("--rev")
@@ -390,6 +492,13 @@ def main() -> int:
     a = ap.parse_args()
     if a.do == "calibrate":
         print("parse_eval: calibration passes")
+        return 0
+    if a.do == "sheet":
+        t = for_readers(SHEET.read_text(encoding="utf-8"))
+        if leaks(t):
+            sys.exit(f"the readers' copy still tells what the parse does: {leaks(t)}")
+        Path(a.out).write_text(t, encoding="utf-8", newline="\n")
+        print(f"{a.out}: no grounds. Entries grounded in the parse: {sorted(parse_grounded(SHEET.read_text(encoding='utf-8')))}")
         return 0
     if a.do == "draw":
         lp, out = _load("lens_packet"), Path(a.out)
@@ -411,7 +520,9 @@ def main() -> int:
         print("sample.jsonl sha256", lp.digest((out / "sample.jsonl").read_bytes()))
         return 0
     d = Path(a.args[0])
-    items = {x["id"]: x for x in rows(d / "sample.jsonl")}
+    raw = rows(d / "sample.jsonl")
+    items = {x["id"]: x for x in raw}
+    assert len(items) == len(raw), "one id twice in the sample"
     if a.do == "check":
         bad = 0
         for f in a.args[1:]:
@@ -430,26 +541,26 @@ def main() -> int:
         if a.do == "merge":
             rng, page = random.Random(SEED), []
             for c in open_:
-                two = [c["a"], c["b"]]
+                two = [(c["a"], c["unsure"][0]), (c["b"], c["unsure"][1])]
                 rng.shuffle(two)
-                say = lambda v: "no clause with this head" if not v else " or ".join(f"{lab} to {to}" + (f" ({items[c['id']]['shown'][to - 1]})" if to else "") for lab, to in v)
+                say = lambda v: "no clause with this head" if not v[0] else ("not sure, but: " if v[1] else "") + " or ".join(f"{lab} to {to}" + (f" ({items[c['id']]['shown'][to - 1]})" if to else "") for lab, to in v[0])
                 page.append(f"## {c['id']}:{c['head']}\n{' '.join(f'{n}.{w}' for n, w in enumerate(items[c['id']]['shown'], 1))}\nWord {c['head']} ({items[c['id']]['shown'][c['head'] - 1]}).\n  one reader: {say(two[0])}\n  the other: {say(two[1])}\n")
             (d / "packet-third.txt").write_text("\n".join(page), encoding="utf-8", newline="\n")
             put(d / "agreement.json", agreement(A, B))
             print(json.dumps({"settled": sum(len(v) for v in done.values()), "for the third reader": len(open_), "agreement": agreement(A, B)}, indent=1))
             return 0
-        K, bad = key(done, open_, [r for f in sorted(Path(a.args[3]).glob("*.jsonl")) for r in rows(f)])
+        K, bad = key(items, done, open_, [r for f in sorted(Path(a.args[3]).glob("*.jsonl")) for r in rows(f)])
         if bad:
             sys.exit("\n".join(bad[:20]))
         put(d / "reference.json", K)
         print(dict(Counter(v["status"] for s in K.values() for v in s.values())), "sha256", _load("lens_packet").digest((d / "reference.json").read_bytes()))
         return 0
     K = {i: {int(h): {**v, "accept": [tuple(x) for x in v["accept"]]} for h, v in s.items()} for i, s in get(a.args[1]).items()}
-    out, per = score(list(items.values()), K, parse_at(a.args[2]))
+    out, per = score(list(items.values()), K, parse_at(a.args[2]), parse_grounded(SHEET.read_text(encoding="utf-8")))
     res = {"parse": a.args[2], "results": out}
     if a.base:
         old = score(list(items.values()), K, parse_at(a.base))[1]
-        res["against"] = {"parse": a.base, **{p: compare([i for i, x in items.items() if x["pool"] == "base" and x["part"] == p], old, per) for p in ("working", "sealed")}}
+        res["against"] = {"parse": a.base, **{p: compare([i for i, x in items.items() if x["pool"] == "base" and x["part"] == p], K, old, per) for p in ("working", "sealed")}}
     print(json.dumps(res, indent=1))
     return 0
 
