@@ -1986,8 +1986,8 @@ Fourteen drafts went to both lenses, then four verses again after changes. All f
 | label and attachment both right | .902 | .896 | .899 |
 
 - **The four outcomes named beforehand** (label F1): adverbial clauses (`advcl`) .951, relative clauses (`acl:relcl`) .989, content clauses (`ccomp`) .914, open complements (`xcomp`) .964.
-- **In plain words:** the parse finds nearly every clause. About one clause in ten has a wrong label or hangs in the wrong place, and the place is wrong more often than the label.
-- **Weakest:** `parataxis` (.759: 18 of the 48 it marks are not) and content clauses it labels as something else (recall .850). Subject clauses are too few in the random part to judge (4).
+- **In plain words:** the parse finds nearly every clause. Of the 819, 734 are right in label and attachment, 72 are found with a wrong label or in the wrong place, and 13 are missed. The place is wrong more often than the label.
+- **Weakest:** `parataxis` (.759: 18 of the 48 it marks are not) and content clauses it misses or labels as something else (recall .850; the totals do not say which). Subject clauses are too few in the sealed random part to judge (4).
 - The 75 working sentences give .880 on the last row. The sentences picked for rare labels are reported apart in the file and are not pooled with these.
 
 **2. How the key was made.** Stan authorized the Codex readers in CodAM's session (2026-12-19T05:36:04Z, checked in its record).
