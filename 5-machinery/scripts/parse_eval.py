@@ -41,8 +41,15 @@ def _load(name):
     return m
 
 
+def once(pairs: list) -> dict:
+    """json keeps the last of two equal names and says nothing; here that is an error."""
+    if len(dict(pairs)) < len(pairs):
+        raise ValueError(f"a name given twice: {[k for k, n in Counter(k for k, _ in pairs).items() if n > 1][:3]}")
+    return dict(pairs)
+
+
 def get(p):
-    return json.loads(Path(p).read_text(encoding="utf-8"))
+    return json.loads(Path(p).read_text(encoding="utf-8"), object_pairs_hook=once)
 
 
 def put(p, obj):
@@ -50,7 +57,7 @@ def put(p, obj):
 
 
 def rows(p):
-    return [json.loads(x) for x in Path(p).read_text(encoding="utf-8").splitlines() if x.strip()]
+    return [json.loads(x, object_pairs_hook=once) for x in Path(p).read_text(encoding="utf-8").splitlines() if x.strip()]
 
 
 # ---------- words ----------
@@ -166,6 +173,21 @@ def misfit(lab, to, head, n: int) -> bool:
     return lab not in LABELS or type(to) is not int or not 0 <= to <= n or to == head or (to == 0) != (lab == "root")
 
 
+def broken(acc: dict) -> list:
+    """What is wrong with a whole sentence, head -> its accepted answers: not one root, or clauses that hang on each other in a ring."""
+    sure, any_ = [h for h, v in acc.items() if {o[0] for o in v} == {"root"}], [h for h, v in acc.items() if any(o[0] == "root" for o in v)]
+    bad = ["no root"] if not any_ else ["more than one root"] if len(sure) > 1 or sure and len(any_) > 1 else []
+    up = {h: v[0][1] for h, v in acc.items() if len({o[1] for o in v}) == 1}
+    for h in up:
+        seen, at = set(), h
+        while at in up and at not in seen:
+            seen.add(at)
+            at = up[at]
+        if at == h:
+            return bad + ["clauses that hang on each other"]
+    return bad
+
+
 def wrong(items: dict, ans: list, need: set) -> list:
     """What is wrong with a reader's answers. It names the id only."""
     bad, seen = [], Counter(a.get("id") for a in ans)
@@ -192,8 +214,7 @@ def wrong(items: dict, ans: list, need: set) -> list:
         if not bad:
             if len({c["head"] for c in cl}) < len(cl):
                 bad.append(f"{a['id']}: one head given twice")
-            if sum(norm(c)[0][0] == "root" for c in cl) != 1:
-                bad.append(f"{a['id']}: not exactly one root")
+            bad += [f"{a['id']}: {w}" for w in broken({c["head"]: norm(c)[:1] for c in cl})]
     return bad
 
 
@@ -266,8 +287,8 @@ def unfit(items: list, gold: dict) -> list:
         for h, v in g.items():
             if not (type(h) is int and 1 <= h <= n) or v["status"] not in ("agreed", "adjudicated", "several", "none", "unresolved") or bool(v["accept"]) != (v["status"] not in ("none", "unresolved")) or any(misfit(*o, h, n) for o in v["accept"]):
                 bad.append(f"{x['id']}: word {h}: not a possible answer")
-        if not any(o[0] == "root" for v in g.values() for o in v["accept"]) and not any(v["status"] == "unresolved" for v in g.values()):
-            bad.append(f"{x['id']}: no root")
+        loose = any(v["status"] == "unresolved" for v in g.values())
+        bad += [f"{x['id']}: {w}" for w in broken({h: v["accept"] for h, v in g.items() if v["accept"]}) if not (loose and w == "no root")]
     return bad
 
 
@@ -299,7 +320,10 @@ def tally(got: dict, gold: dict) -> Counter:
         ok = {"found": bool(acc), "label": lab in {x[0] for x in acc}, "attachment": to in {x[1] for x in acc}, "strict": (lab, to) in acc}
         for k, v in ok.items():
             c[k, "tp" if v else "fp"] += 1
-        c[lab, "tp" if ok["label"] else "fp"] += 1
+        if ok["label"]:   # whichever accepted label the parse has, each earns the part it would lose on a miss
+            c.update({(k, "tp"): v for k, v in shares(acc).items()})
+        else:
+            c[lab, "fp"] += 1
     for h, acc in true.items():
         lab, to = got.get(h, (None, None))
         ok = {"found": h in got, "label": lab in {x[0] for x in acc}, "attachment": to in {x[1] for x in acc}, "strict": (lab, to) in acc}
@@ -313,7 +337,7 @@ def tally(got: dict, gold: dict) -> Counter:
 def prf(c: Counter, k: str) -> dict:
     tp, fp, fn = c[k, "tp"], c[k, "fp"], c[k, "fn"]
     return {"precision": round(tp / (tp + fp), 3) if tp + fp else None, "recall": round(tp / (tp + fn), 3) if tp + fn else None,
-            "f1": round(2 * tp / (2 * tp + fp + fn), 3) if tp + fp + fn else None, "right": tp, "extra": fp, "missed": round(fn, 2)}
+            "f1": round(2 * tp / (2 * tp + fp + fn), 3) if tp + fp + fn else None, "right": round(tp, 2), "extra": fp, "missed": round(fn, 2)}
 
 
 def score(items: list, gold: dict, verses: dict, lean=frozenset()) -> tuple:
@@ -430,7 +454,7 @@ def calibrate() -> None:
     p = [list(t) for t in s]
     p[6][2], p[11][1], p[8][2], p[5][2] = "parataxis", 7, "obl", "acl"
     c = tally(locate(x, {"alma 1:1": [p, pair]}), K[x["id"]])
-    want = {"found": (3, 1, 1), "label": (2, 2, 2), "attachment": (2, 2, 2), "strict": (1, 3, 3), "ccomp": (0, 0, 1), "parataxis": (0, 1, 0), "conj": (0, 0, 1), "acl": (0, 1, 0), "advcl": (1, 0, 0)}
+    want = {"found": (3, 1, 1), "label": (2, 2, 2), "attachment": (2, 2, 2), "strict": (1, 3, 3), "ccomp": (0, 0, 1), "parataxis": (0, 1, 0), "conj": (0, 0, 1), "acl": (.5, 1, 0), "advcl": (.5, 0, 0)}   # word 9 accepts advcl or acl: half each
     assert {k: (prf(c, k)["right"], prf(c, k)["extra"], prf(c, k)["missed"]) for k in want} == want, c
     K2 = {**K[x["id"]], 4: {"accept": [], "status": "unresolved"}}
     assert prf(tally(locate(x, {"alma 1:1": [p]}), K2), "found")["extra"] == 0, "an unresolved word counts neither way"
@@ -458,6 +482,22 @@ def calibrate() -> None:
     assert g["ccomp"]["agreement"] == .667 and g["advcl"]["agreement"] == 0, f"(3) one reader's label is no agreement: {g}"
     o3 = merge({x["id"]: good[:3] + [{**good[3], "unclear": True}]}, {x["id"]: good})[1]
     assert o3[0]["a"] == [("advcl", 7)] and o3[0]["unsure"] == [True, False], "(3) the third reader sees what an unsure reader proposed"
+    # CodAM's three, 2026-12-18, second round
+    two = {**K[x["id"]], 5: {"accept": [("advcl", 2), ("ccomp", 2)], "status": "several"}}
+    G2 = {str(n): two if n < 20 else K[x["id"]] for n in range(40)}
+    cc, ad = ({str(n): {**now_, 5: (lab, 2)} if n < 20 else lost for n in range(40)} for lab in ("ccomp", "advcl"))
+    for a_, b_ in ((cc, ad), (ad, cc)):
+        sw = compare(list(G2), G2, a_, b_, n=200)["ccomp"]
+        assert sw["difference"] == 0 and sw["interval"] == [0, 0] and not sw["improved"] and not sw["worse"] and "fixed" not in sw, f"a change from one accepted label to another is no change: {sw}"
+    assert (tally(now_, two)["ccomp", "tp"], tally(now_, two)["advcl", "tp"]) == (.5, 1.0), "a hit earns what a miss loses; word 9 gives advcl its other half"
+    assert key(items, done, open_, [row(4, accept=[{"label": "root", "to": 0}]), *adj[1:]])[1] and not broken({2: [("root", 0), ("conj", 5)], 5: [("root", 0), ("conj", 2)]}), "must-find: a second root beside a sure one; two words of which either may be the root are allowed"
+    assert broken({2: [("root", 0)], 5: [("advcl", 7)], 7: [("conj", 5)]}) and wrong(items, ans([good[0], C(5, "ccomp", 7), C(7, "conj", 5)]), {x["id"]}), "must-find: a ring"
+    for text in ('{"X": 1, "X": 2}', '{"S1": {"7": {}, "7": {}}}'):
+        try:
+            json.loads(text, object_pairs_hook=once)
+        except ValueError:
+            continue
+        raise AssertionError("must-find: a name given twice in a JSON file")
     for why, it, gold in (("a sentence the key lacks", [x], {}), ("a sentence the sample lacks", [x], {**K, "S999": K[x["id"]]}), ("one id twice", [x, {**x, "part": "other"}], K), ("a key that hangs a word on itself", [x], {x["id"]: {**K[x["id"]], 9: {"accept": [("advcl", 9)], "status": "agreed"}}})):
         assert unfit(it, gold), f"(4) must-find: {why}"
 
