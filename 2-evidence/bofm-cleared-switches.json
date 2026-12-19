@@ -1627,11 +1627,12 @@
         "status": "Owed: one simulation - does w171's weight contribute to Alma 14:19's join? If not, the class correction moves no published line, and the change is to _W171_GOAL (drop before/upon for stand, a location) with a reach of 0. The verb list stands until Stan rules; the wiki opens its entry on this reach."
       },
       "RETEST_GUARD_ON_COMMITS": {
-        "found": "2026-12-18 atu-nlp-wiki (6d4be3c) after relaying a reach list that named two pending retest draws (Mosiah 4:18, Ether 1:4) as joined; atu-method's own commits today were checked clean by grep",
-        "verses": "any pending, unexposed retest draw or verse in an unscored test chapter (today: 1 Ne 9) named within about 80 characters of a layout word",
+        "found": "2026-12-18 atu-nlp-wiki (6d4be3c) after relaying a reach list that told the layout of two pending retest draws; atu-method's own commits were checked clean by grep",
+        "verses": "any pending, unexposed retest draw or verse in an unscored test chapter named within about 80 characters of a layout word",
         "reach_verses": 0,
         "owner": "atu-method (build a calibrated guard in health_ci over the staged diff, reading retest_pending / scored from gold_snapshot read-only)",
-        "status": "Owed: atu-method's builders withhold such verses (gold_snapshot.withhold), but nothing checks commit text or messages. Mirror the wiki's admin/retest_guard.py: must-find a planted draw near 'break'/'line'; must-not the same verse with no layout word."
+        "status": "Built 2026-12-18 (gates sec. 137): 5-machinery/scripts/retest_guard.py, run by pre-commit on the added lines and by commit-msg on the message.",
+        "closed": "closed 2026-12-18: retest_guard.py in both hooks, calibrated both ways, and tried on the real record (every guarded name and quote caught; a planted message refused, a count passed)"
       },
       "REBUILD_ON_1830_BASE": {
         "found": "2026-12-18: Stan's w272 (2026-12-11, 'yes': the 1830 wording is the base) has no build a week later; found when atu-method wrongly filed m210 as an open question",
@@ -1722,7 +1723,7 @@
         "found": "2026-12-18 atu-nlp-wiki trickle backfill (5ef3a0f): w295 owed and tracked nowhere",
         "verses": "Alma 13:13 still splits 'that ye may also enter into that rest.' from its pair",
         "owner": "readers-bofm (atu-method gates)",
-        "status": "Owed: reconcile with sec. 128's lensed line, then fix or record why not.",
+        "status": "Cleared 2026-12-18 (gates sec. 137): both lenses clear w295's lines and reject the live ones, now that {FW-SHARED-WORD} names the verse. Owed: publish, after the 129 and 1 Ne 17:9.",
         "ruling": "w295",
         "reach_verses": 1,
         "notes": [
@@ -1761,7 +1762,7 @@
         "found": "2026-12-18: Moroni 7:34 went live joined ('and have faith in me, that ye may be saved'), against w295, which names it as a whole-list purpose clause (the wiki; gates sec. 134)",
         "verses": "w295's three named verses, 2 Ne 23:2, Jacob 5:27 and Moroni 7:34, all hang the purpose clause on the LAST verb of the list in the parse, so the engine's test for a31 (whole list when it hangs on the list's head) cannot see them. Of 52 purpose clauses after three or more members (frozen and unscored chapters aside), 45 hang on the last member, 4 on a middle one and 3 on the first. Since the m204 releases three of the 52 changed: Moroni 7:34 and Ether 4:1 from a break to a join, 1 Ne 19:5 from a join to a break.",
         "reach_verses": 52,
-        "status": "Owed. (1) Moroni 7:34 goes back to '... and have faith in me, / that ye may be saved.' in the next bundle. (2) w295's three verses become anchors the publisher's calibration must hold (the line opens with 'that'), so no release can undo them. (3) The parse: the parser hangs such a clause on the nearest verb by default, so 'on the last member' is no evidence that it belongs to the last one. Correct the three ruled verses by lever 2; the other sites need a reading of scope (whole list or last member), and until then the engine should send a purpose clause after three or more members to review, not join it. Ether 4:1 is read in the rerun of the 405.",
+        "status": "Read 2026-12-18 (gates sec. 137): two blind readers on bare words agree on 39 of the 52. Whole list 16, last member 21, no list at that level 2. The parse has the 16 wrong in 12 cases (hung on the last member) and unclear in 2 (a middle one). Owed, in order: (1) Moroni 7:34 in the ten-verse bundle. (2) 3 Ne 3:7, the one other place where both readers say whole list and the site joins, to both lenses in the next packet. (3) w295's three verses as anchors the publisher's calibration must hold. (4) The parse, by lever 2, after the test set's baseline: hang the 14 agreed whole-list clauses that are not on the first member there. (5) The 13 where the readers differ stay as published and go to a third reading only when a change would touch them; until then the engine sends a purpose clause after three or more members to review and does not join it.",
         "owner": "readers-bofm (builds; atu-method gates - m189 lane default)",
         "notes": []
       },

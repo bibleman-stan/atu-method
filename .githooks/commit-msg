@@ -1,0 +1,4 @@
+#!/bin/sh
+# atu-method commit-msg: the message tells no layout for a verse that waits for a blind retest (RETEST_GUARD_ON_COMMITS).
+cd "$(git rev-parse --show-toplevel)" || exit 1
+py -3 -X utf8 5-machinery/scripts/retest_guard.py --message "$1" < /dev/null || { echo "commit-msg: refused by the retest guard"; exit 1; }

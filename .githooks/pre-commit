@@ -10,6 +10,9 @@ if git diff --cached --name-only | grep -qx "method-pending-decisions.md"; then
     echo "pre-commit: refused by the Stan-only gate"; exit 1; }
 fi
 
+# 1b. Nothing tells Stan's layout for a verse that waits for a blind retest (RETEST_GUARD_ON_COMMITS). commit-msg checks the message.
+py -3 -X utf8 5-machinery/scripts/retest_guard.py --staged < /dev/null || { echo "pre-commit: refused by the retest guard"; exit 1; }
+
 # 2. health_ci must pass (it used to be run by hand before each commit).
 # Both its exit code and its PASS line must say so: it can print PASS and then fail (CodAM, 2026-12-18).
 out=$(timeout 300 py -3 5-machinery/scripts/health_ci.py < /dev/null 2>&1)
