@@ -7,6 +7,9 @@
   parse_eval.py key DIR A B ADJ              the key, from the two readers and the third reader's answers
   parse_eval.py score DIR KEY PARSE [--base PARSE]   PARSE: a revision of readers-bofm, or a JSON file {verse: [sentences]} in the cache's form
 
+Limit: where either of two words may be the root, a later parse that splits the sentence there has both right; the strict score does not see the
+split (CodAM, 2026-12-18).
+
 Custody: the sealed items, the key and anything item by item stay in DIR. This script prints totals and file names, never a sentence or a verse.
 atu-method's main session, CodAM's and ClWiki's do not open DIR's files; a separate session marks, adjudicates and runs the scorer.
 The seed stands here and is committed before the draw.
@@ -177,15 +180,10 @@ def broken(acc: dict) -> list:
     """What is wrong with a whole sentence, head -> its accepted answers: not one root, or clauses that hang on each other in a ring."""
     sure, any_ = [h for h, v in acc.items() if {o[0] for o in v} == {"root"}], [h for h, v in acc.items() if any(o[0] == "root" for o in v)]
     bad = ["no root"] if not any_ else ["more than one root"] if len(sure) > 1 or sure and len(any_) > 1 else []
-    up = {h: v[0][1] for h, v in acc.items() if len({o[1] for o in v}) == 1}
-    for h in up:
-        seen, at = set(), h
-        while at in up and at not in seen:
-            seen.add(at)
-            at = up[at]
-        if at == h:
-            return bad + ["clauses that hang on each other"]
-    return bad
+    ring = set(acc)
+    while out := {h for h in ring if any(o[1] not in ring for o in acc[h])}:   # a head with one way out of what is left is in no ring
+        ring -= out
+    return bad + ["clauses that hang on each other"] * bool(ring)
 
 
 def wrong(items: dict, ans: list, need: set) -> list:
@@ -492,6 +490,8 @@ def calibrate() -> None:
     assert (tally(now_, two)["ccomp", "tp"], tally(now_, two)["advcl", "tp"]) == (.5, 1.0), "a hit earns what a miss loses; word 9 gives advcl its other half"
     assert key(items, done, open_, [row(4, accept=[{"label": "root", "to": 0}]), *adj[1:]])[1] and not broken({2: [("root", 0), ("conj", 5)], 5: [("root", 0), ("conj", 2)]}), "must-find: a second root beside a sure one; two words of which either may be the root are allowed"
     assert broken({2: [("root", 0)], 5: [("advcl", 7)], 7: [("conj", 5)]}) and wrong(items, ans([good[0], C(5, "ccomp", 7), C(7, "conj", 5)]), {x["id"]}), "must-find: a ring"
+    assert broken({2: [("root", 0)], 1: [("advcl", 3), ("advcl", 4)], 3: [("conj", 1)], 4: [("conj", 1)]}), "must-find: a ring whichever answer is taken (CodAM, third round)"
+    assert not broken({2: [("root", 0)], 1: [("advcl", 3), ("advcl", 2)], 3: [("conj", 1)]}), "must-not: one answer leads out"
     for text in ('{"X": 1, "X": 2}', '{"S1": {"7": {}, "7": {}}}'):
         try:
             json.loads(text, object_pairs_hook=once)
