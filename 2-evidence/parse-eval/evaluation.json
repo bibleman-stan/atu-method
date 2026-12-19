@@ -3,19 +3,33 @@
   "sample_sha256": "42b3f95f24a781d94c75103096b1c6183294f39ae52f0e9e43c353570181ecef",
   "sheet": {
     "readers": "1.0",
-    "third_reader": "1.1"
+    "third_reader": "1.1, then the key revised under 1.2"
   },
   "key": {
-    "sha256": "2d5676c988dc700fe903e35d2fe11cba44cea871a2cac766d41793a2a4e9ceb3",
+    "supersedes": "the key under sheet 1.1, sha256 2d5676c988dc700fe903e35d2fe11cba44cea871a2cac766d41793a2a4e9ceb3; figures under the two keys are not compared",
+    "revised": {
+      "changed": 32
+    },
+    "made_lenient_by_entry_56": 17,
+    "revised_by_entry": {
+      "46": 4,
+      "49": 3,
+      "50": 5,
+      "52": 1,
+      "53": 1,
+      "54": 1,
+      "56": 17
+    },
+    "sha256": "3425e2313a39a380fe81931d81acc21655a376d16b80970067f01b777b89f301",
     "cases": {
-      "agreed": 1521,
-      "adjudicated": 136,
-      "several": 52,
-      "none": 28
+      "agreed": 1517,
+      "adjudicated": 117,
+      "several": 77,
+      "none": 26
     },
     "for_the_third_reader": 216,
     "marked_only_by_an_audit_reader": 0,
-    "settled_by_an_entry_only_the_third_reader_had": 50
+    "settled_by_an_entry_only_the_third_reader_had": 82
   },
   "reader_agreement": {
     "between_families_main_readers": {
@@ -346,18 +360,18 @@
   },
   "baseline": {
     "parse_commit": "readers-bofm 9c2cefc36e00efba9974843ced2dbfae45648401",
-    "key_sha256": "2d5676c988dc700fe903e35d2fe11cba44cea871a2cac766d41793a2a4e9ceb3",
-    "scorer_version": "atu-method cfe7459, sha256 7eb8ad15dba7f4ef9c5b8e5b12bf14056f45af05ac76636109ef2ddbb1b6cca4",
+    "key_sha256": "3425e2313a39a380fe81931d81acc21655a376d16b80970067f01b777b89f301",
+    "scorer_version": "atu-method 5acf5da, sha256 325a5e70fd3502754e13c5b2b5602fbb720430b5535a99d436c1105186ec4be0",
     "coverage": {
       "base sealed": {
         "eligible": 175,
         "aligned": 175,
-        "clauses_in_key": 819,
+        "clauses_in_key": 820,
         "unresolved": 0,
         "scored": 175,
-        "clauses_scored": 819,
+        "clauses_scored": 820,
         "on_entries_grounded_in_the_parse": 112,
-        "decided_by_entries_added_for_the_third_reader": 18,
+        "decided_by_entries_added_for_the_third_reader": 33,
         "on_entry_39": 1,
         "on_entry_39_missed": 1
       },
@@ -381,19 +395,19 @@
         "scored": 30,
         "clauses_scored": 207,
         "on_entries_grounded_in_the_parse": 22,
-        "decided_by_entries_added_for_the_third_reader": 10,
+        "decided_by_entries_added_for_the_third_reader": 18,
         "on_entry_39": 0,
         "on_entry_39_missed": 0
       },
       "base working": {
         "eligible": 75,
         "aligned": 75,
-        "clauses_in_key": 340,
+        "clauses_in_key": 341,
         "unresolved": 0,
         "scored": 75,
-        "clauses_scored": 340,
+        "clauses_scored": 341,
         "on_entries_grounded_in_the_parse": 53,
-        "decided_by_entries_added_for_the_third_reader": 4,
+        "decided_by_entries_added_for_the_third_reader": 7,
         "on_entry_39": 0,
         "on_entry_39_missed": 0
       },
@@ -405,7 +419,7 @@
         "scored": 30,
         "clauses_scored": 213,
         "on_entries_grounded_in_the_parse": 19,
-        "decided_by_entries_added_for_the_third_reader": 8,
+        "decided_by_entries_added_for_the_third_reader": 13,
         "on_entry_39": 0,
         "on_entry_39_missed": 0
       },
@@ -425,36 +439,36 @@
     "levels": {
       "base sealed": {
         "found": {
-          "precision": 0.99,
-          "recall": 0.984,
-          "f1": 0.987,
-          "right": 806,
-          "extra": 8,
-          "missed": 13
+          "precision": 0.993,
+          "recall": 0.985,
+          "f1": 0.989,
+          "right": 808,
+          "extra": 6,
+          "missed": 12
         },
         "label": {
-          "precision": 0.951,
+          "precision": 0.952,
           "recall": 0.945,
-          "f1": 0.948,
-          "right": 774,
-          "extra": 40,
+          "f1": 0.949,
+          "right": 775,
+          "extra": 39,
           "missed": 45
         },
         "attachment": {
-          "precision": 0.925,
-          "recall": 0.919,
-          "f1": 0.922,
-          "right": 753,
-          "extra": 61,
-          "missed": 66
+          "precision": 0.931,
+          "recall": 0.924,
+          "f1": 0.928,
+          "right": 758,
+          "extra": 56,
+          "missed": 62
         },
         "strict": {
-          "precision": 0.902,
-          "recall": 0.896,
-          "f1": 0.899,
-          "right": 734,
-          "extra": 80,
-          "missed": 85
+          "precision": 0.907,
+          "recall": 0.9,
+          "f1": 0.903,
+          "right": 738,
+          "extra": 76,
+          "missed": 82
         }
       },
       "top-acl working": {
@@ -501,61 +515,61 @@
           "missed": 3
         },
         "label": {
-          "precision": 0.909,
-          "recall": 0.918,
-          "f1": 0.913,
-          "right": 190,
-          "extra": 19,
-          "missed": 17
+          "precision": 0.919,
+          "recall": 0.928,
+          "f1": 0.923,
+          "right": 192,
+          "extra": 17,
+          "missed": 15
         },
         "attachment": {
-          "precision": 0.933,
-          "recall": 0.942,
-          "f1": 0.938,
-          "right": 195,
-          "extra": 14,
-          "missed": 12
+          "precision": 0.938,
+          "recall": 0.947,
+          "f1": 0.942,
+          "right": 196,
+          "extra": 13,
+          "missed": 11
         },
         "strict": {
-          "precision": 0.9,
-          "recall": 0.908,
-          "f1": 0.904,
-          "right": 188,
-          "extra": 21,
-          "missed": 19
+          "precision": 0.914,
+          "recall": 0.923,
+          "f1": 0.918,
+          "right": 191,
+          "extra": 18,
+          "missed": 16
         }
       },
       "base working": {
         "found": {
           "precision": 0.968,
-          "recall": 0.985,
-          "f1": 0.977,
+          "recall": 0.982,
+          "f1": 0.975,
           "right": 335,
           "extra": 11,
-          "missed": 5
+          "missed": 6
         },
         "label": {
           "precision": 0.936,
-          "recall": 0.953,
-          "f1": 0.945,
+          "recall": 0.95,
+          "f1": 0.943,
           "right": 324,
           "extra": 22,
-          "missed": 16
+          "missed": 17
         },
         "attachment": {
-          "precision": 0.887,
+          "precision": 0.89,
           "recall": 0.903,
-          "f1": 0.895,
-          "right": 307,
-          "extra": 39,
+          "f1": 0.897,
+          "right": 308,
+          "extra": 38,
           "missed": 33
         },
         "strict": {
-          "precision": 0.873,
-          "recall": 0.888,
-          "f1": 0.88,
-          "right": 302,
-          "extra": 44,
+          "precision": 0.876,
+          "recall": 0.889,
+          "f1": 0.882,
+          "right": 303,
+          "extra": 43,
           "missed": 38
         }
       },
@@ -569,28 +583,28 @@
           "missed": 3
         },
         "label": {
-          "precision": 0.917,
-          "recall": 0.93,
-          "f1": 0.923,
-          "right": 198,
-          "extra": 18,
-          "missed": 15
+          "precision": 0.921,
+          "recall": 0.934,
+          "f1": 0.928,
+          "right": 199,
+          "extra": 17,
+          "missed": 14
         },
         "attachment": {
-          "precision": 0.884,
-          "recall": 0.897,
-          "f1": 0.89,
-          "right": 191,
-          "extra": 25,
-          "missed": 22
+          "precision": 0.894,
+          "recall": 0.906,
+          "f1": 0.9,
+          "right": 193,
+          "extra": 23,
+          "missed": 20
         },
         "strict": {
-          "precision": 0.866,
-          "recall": 0.878,
-          "f1": 0.872,
-          "right": 187,
-          "extra": 29,
-          "missed": 26
+          "precision": 0.875,
+          "recall": 0.887,
+          "f1": 0.881,
+          "right": 189,
+          "extra": 27,
+          "missed": 24
         }
       },
       "top-csubj working": {
@@ -628,45 +642,337 @@
         }
       }
     },
+    "f1_interval_95": {
+      "base sealed": {
+        "found": [
+          0.983,
+          0.994
+        ],
+        "label": [
+          0.932,
+          0.964
+        ],
+        "attachment": [
+          0.899,
+          0.953
+        ],
+        "strict": [
+          0.875,
+          0.93
+        ],
+        "advcl": [
+          0.918,
+          0.973
+        ],
+        "acl:relcl": [
+          0.97,
+          1.0
+        ],
+        "ccomp": [
+          0.869,
+          0.952
+        ],
+        "xcomp": [
+          0.926,
+          0.993
+        ]
+      },
+      "top-acl working": {
+        "found": [
+          1.0,
+          1.0
+        ],
+        "label": [
+          0.924,
+          1.0
+        ],
+        "attachment": [
+          0.947,
+          1.0
+        ],
+        "strict": [
+          0.906,
+          0.983
+        ],
+        "advcl": [
+          1.0,
+          1.0
+        ],
+        "acl:relcl": [
+          0.75,
+          1.0
+        ],
+        "ccomp": [
+          1.0,
+          1.0
+        ],
+        "xcomp": [
+          1.0,
+          1.0
+        ]
+      },
+      "top-acl sealed": {
+        "found": [
+          0.964,
+          0.995
+        ],
+        "label": [
+          0.887,
+          0.957
+        ],
+        "attachment": [
+          0.912,
+          0.971
+        ],
+        "strict": [
+          0.882,
+          0.952
+        ],
+        "advcl": [
+          0.875,
+          0.981
+        ],
+        "acl:relcl": [
+          0.795,
+          1.0
+        ],
+        "ccomp": [
+          0.81,
+          0.969
+        ],
+        "xcomp": [
+          0.833,
+          1.0
+        ]
+      },
+      "base working": {
+        "found": [
+          0.947,
+          0.994
+        ],
+        "label": [
+          0.906,
+          0.973
+        ],
+        "attachment": [
+          0.845,
+          0.942
+        ],
+        "strict": [
+          0.823,
+          0.933
+        ],
+        "advcl": [
+          0.915,
+          0.991
+        ],
+        "acl:relcl": [
+          0.957,
+          1.0
+        ],
+        "ccomp": [
+          0.806,
+          0.971
+        ],
+        "xcomp": [
+          0.911,
+          1.0
+        ]
+      },
+      "top-csubj sealed": {
+        "found": [
+          0.964,
+          0.993
+        ],
+        "label": [
+          0.89,
+          0.963
+        ],
+        "attachment": [
+          0.855,
+          0.946
+        ],
+        "strict": [
+          0.83,
+          0.933
+        ],
+        "advcl": [
+          0.907,
+          0.989
+        ],
+        "acl:relcl": [
+          0.909,
+          1.0
+        ],
+        "ccomp": [
+          0.627,
+          0.947
+        ],
+        "xcomp": [
+          0.837,
+          1.0
+        ]
+      },
+      "top-csubj working": {
+        "found": [
+          0.977,
+          1.0
+        ],
+        "label": [
+          0.874,
+          1.0
+        ],
+        "attachment": [
+          0.95,
+          1.0
+        ],
+        "strict": [
+          0.874,
+          1.0
+        ],
+        "advcl": [
+          1.0,
+          1.0
+        ],
+        "acl:relcl": [
+          1.0,
+          1.0
+        ],
+        "ccomp": [
+          0.0,
+          0.933
+        ],
+        "xcomp": [
+          0.769,
+          1.0
+        ]
+      }
+    },
+    "first_answer_only": {
+      "base sealed": {
+        "sentences": 175,
+        "sentences_left_out_because_the_first_answers_make_no_tree": 0,
+        "marks_with_two_or_more_answers": 64,
+        "of_them_the_readers_differ_on_the_first": 7,
+        "found": 0.989,
+        "label": 0.94,
+        "attachment": 0.913,
+        "strict": 0.885,
+        "advcl": 0.937,
+        "acl:relcl": 0.971,
+        "ccomp": 0.901,
+        "xcomp": 0.961
+      },
+      "top-acl working": {
+        "sentences": 10,
+        "sentences_left_out_because_the_first_answers_make_no_tree": 0,
+        "marks_with_two_or_more_answers": 4,
+        "of_them_the_readers_differ_on_the_first": 1,
+        "found": 1.0,
+        "label": 0.965,
+        "attachment": 0.982,
+        "strict": 0.947,
+        "advcl": 1.0,
+        "acl:relcl": 0.857,
+        "ccomp": 1.0,
+        "xcomp": 1.0
+      },
+      "top-acl sealed": {
+        "sentences": 30,
+        "sentences_left_out_because_the_first_answers_make_no_tree": 0,
+        "marks_with_two_or_more_answers": 35,
+        "of_them_the_readers_differ_on_the_first": 2,
+        "found": 0.981,
+        "label": 0.885,
+        "attachment": 0.909,
+        "strict": 0.851,
+        "advcl": 0.892,
+        "acl:relcl": 0.821,
+        "ccomp": 0.903,
+        "xcomp": 0.96
+      },
+      "base working": {
+        "sentences": 75,
+        "sentences_left_out_because_the_first_answers_make_no_tree": 0,
+        "marks_with_two_or_more_answers": 24,
+        "of_them_the_readers_differ_on_the_first": 6,
+        "found": 0.975,
+        "label": 0.937,
+        "attachment": 0.888,
+        "strict": 0.868,
+        "advcl": 0.949,
+        "acl:relcl": 0.986,
+        "ccomp": 0.899,
+        "xcomp": 0.952
+      },
+      "top-csubj sealed": {
+        "sentences": 30,
+        "sentences_left_out_because_the_first_answers_make_no_tree": 0,
+        "marks_with_two_or_more_answers": 36,
+        "of_them_the_readers_differ_on_the_first": 2,
+        "found": 0.979,
+        "label": 0.886,
+        "attachment": 0.886,
+        "strict": 0.834,
+        "advcl": 0.884,
+        "acl:relcl": 0.786,
+        "ccomp": 0.774,
+        "xcomp": 0.97
+      },
+      "top-csubj working": {
+        "sentences": 10,
+        "sentences_left_out_because_the_first_answers_make_no_tree": 0,
+        "marks_with_two_or_more_answers": 8,
+        "of_them_the_readers_differ_on_the_first": 1,
+        "found": 0.993,
+        "label": 0.91,
+        "attachment": 0.966,
+        "strict": 0.91,
+        "advcl": 0.933,
+        "acl:relcl": 0.909,
+        "ccomp": 0.667,
+        "xcomp": 0.933
+      }
+    },
     "labels": {
       "base sealed": {
         "root": {
-          "precision": 0.977,
-          "recall": 0.977,
-          "f1": 0.977,
-          "right": 171.0,
-          "extra": 4,
-          "missed": 4.0
+          "precision": 0.983,
+          "recall": 0.983,
+          "f1": 0.983,
+          "right": 172.0,
+          "extra": 3,
+          "missed": 3.0
         },
         "conj": {
           "precision": 0.97,
-          "recall": 0.959,
-          "f1": 0.964,
-          "right": 162.0,
+          "recall": 0.956,
+          "f1": 0.963,
+          "right": 162.5,
           "extra": 5,
-          "missed": 7.0
+          "missed": 7.5
         },
         "parataxis": {
           "precision": 0.625,
-          "recall": 0.968,
-          "f1": 0.759,
+          "recall": 0.984,
+          "f1": 0.764,
           "right": 30.0,
           "extra": 18,
-          "missed": 1.0
+          "missed": 0.5
         },
         "advcl": {
           "precision": 0.971,
-          "recall": 0.931,
-          "f1": 0.951,
+          "recall": 0.925,
+          "f1": 0.948,
           "right": 135.5,
           "extra": 4,
-          "missed": 10.0
+          "missed": 11.0
         },
         "acl": {
-          "precision": 0.822,
-          "recall": 0.902,
-          "f1": 0.86,
-          "right": 18.5,
+          "precision": 0.826,
+          "recall": 0.905,
+          "f1": 0.864,
+          "right": 19.0,
           "extra": 4,
           "missed": 2.0
         },
@@ -674,15 +980,15 @@
           "precision": 0.989,
           "recall": 0.989,
           "f1": 0.989,
-          "right": 86.5,
+          "right": 86.0,
           "extra": 1,
           "missed": 1.0
         },
         "ccomp": {
           "precision": 0.989,
-          "recall": 0.85,
+          "recall": 0.849,
           "f1": 0.914,
-          "right": 93.5,
+          "right": 93.0,
           "extra": 1,
           "missed": 16.5
         },
@@ -787,26 +1093,26 @@
           "missed": 1.0
         },
         "conj": {
-          "precision": 0.846,
-          "recall": 0.951,
-          "f1": 0.895,
-          "right": 38.5,
-          "extra": 7,
+          "precision": 0.888,
+          "recall": 0.952,
+          "f1": 0.919,
+          "right": 39.83,
+          "extra": 5,
           "missed": 2.0
         },
         "parataxis": {
-          "precision": 0.704,
-          "recall": 0.76,
-          "f1": 0.731,
-          "right": 9.5,
+          "precision": 0.721,
+          "recall": 0.912,
+          "f1": 0.805,
+          "right": 10.33,
           "extra": 4,
-          "missed": 3.0
+          "missed": 1.0
         },
         "advcl": {
-          "precision": 0.899,
-          "recall": 0.973,
+          "precision": 0.898,
+          "recall": 0.972,
           "f1": 0.934,
-          "right": 35.5,
+          "right": 35.33,
           "extra": 4,
           "missed": 1.0
         },
@@ -862,27 +1168,27 @@
         },
         "conj": {
           "precision": 0.882,
-          "recall": 1.0,
-          "f1": 0.937,
+          "recall": 0.98,
+          "f1": 0.928,
           "right": 67.0,
           "extra": 9,
-          "missed": 0
+          "missed": 1.33
         },
         "parataxis": {
           "precision": 0.769,
-          "recall": 0.8,
-          "f1": 0.784,
+          "recall": 0.811,
+          "f1": 0.789,
           "right": 10.0,
           "extra": 3,
-          "missed": 2.5
+          "missed": 2.33
         },
         "advcl": {
           "precision": 0.983,
-          "recall": 0.926,
-          "f1": 0.953,
+          "recall": 0.929,
+          "f1": 0.955,
           "right": 56.33,
           "extra": 1,
-          "missed": 4.5
+          "missed": 4.33
         },
         "acl": {
           "precision": 0.903,
@@ -935,11 +1241,11 @@
           "missed": 2.0
         },
         "conj": {
-          "precision": 0.976,
-          "recall": 0.976,
-          "f1": 0.976,
-          "right": 41.5,
-          "extra": 1,
+          "precision": 1.0,
+          "recall": 0.977,
+          "f1": 0.988,
+          "right": 42.0,
+          "extra": 0,
           "missed": 1.0
         },
         "parataxis": {
@@ -975,12 +1281,12 @@
           "missed": 1.0
         },
         "ccomp": {
-          "precision": 0.765,
-          "recall": 0.788,
-          "f1": 0.776,
-          "right": 13.0,
+          "precision": 0.771,
+          "recall": 0.844,
+          "f1": 0.806,
+          "right": 13.5,
           "extra": 4,
-          "missed": 3.5
+          "missed": 2.5
         },
         "xcomp": {
           "precision": 0.941,

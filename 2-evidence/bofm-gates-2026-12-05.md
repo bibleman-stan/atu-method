@@ -1976,6 +1976,8 @@ Fourteen drafts went to both lenses, then four verses again after changes. All f
 
 ## 138. The parse test set's baseline; lever 2 resumes, 2026-12-18 (nothing published by this record)
 
+*The figures in (1) are under the sheet 1.1 key. Sec. 139 replaces them; don't compare anything with them. The rest of this section stands.*
+
 **1. The baseline** (`2-evidence/parse-eval/evaluation.json`; live parse at readers-bofm 9c2cefc; key sha256 2d5676c9; scorer at cfe7459). On the 175 sealed random sentences, 819 clauses:
 
 | | precision | recall | F1 |
@@ -2004,3 +2006,38 @@ Fourteen drafts went to both lenses, then four verses again after changes. All f
 - **The purpose clauses after a list:** 13 records, `2-evidence/lever2-purpose-scope-2026-12-18.json`. Of the 14 in sec. 137, Moroni 4:3 is left out, since one Claude reader meant a different list there. At the other 13 all three readers name the same list as the parse.
 - **Lines:** a fold that moves no line needs no reading. Any line it would move goes to both lenses first. 3 Ne 3:7 probably moves one.
 - Repairs are chosen from the 75 working sentences and the open classes, never from the sealed part.
+
+## 139. The baseline again, under sheet 1.2 (2026-12-19; nothing published by this record)
+
+**1. Why.** The wiki ruled on the fourteen constructions sheet 1.1 left open (atu-nlp-wiki 7d50b5c) and asked that the key be settled before set point 1 is scored, so that both sides use one key.
+
+**2. The baseline** (`2-evidence/parse-eval/evaluation.json`; live parse at readers-bofm 9c2cefc; key sha256 3425e231; scorer at 5acf5da). On the 175 sealed random sentences, 820 clauses:
+
+| | precision | recall | F1 | 95% interval | F1, first answer only |
+|---|---|---|---|---|---|
+| clause found | .993 | .985 | .989 | .983 to .994 | .989 |
+| and the right label | .952 | .945 | .949 | .932 to .964 | .940 |
+| and the right attachment | .931 | .924 | .928 | .899 to .953 | .913 |
+| label and attachment both right | .907 | .900 | **.903** | .875 to .930 | .885 |
+
+| Outcome named beforehand (label) | F1 | 95% interval | F1, first answer only |
+|---|---|---|---|
+| adverbial clauses (`advcl`) | .948 | .918 to .973 | .937 |
+| relative clauses (`acl:relcl`) | .989 | .970 to 1.000 | .971 |
+| content clauses (`ccomp`) | .914 | .869 to .952 | .901 |
+| open complements (`xcomp`) | .964 | .926 to .993 | .961 |
+
+- Of the 820 clauses, 738 are right in label and attachment, 70 are found with a wrong label or in the wrong place, and 12 are missed.
+- The intervals are resampled by sentence, 2,000 times. Set point 1 is judged on the paired difference over the same sentences, not on whether two intervals overlap.
+- **First answer only** (the wiki's request) counts just the answer a reader put first. It bounds what second answers are worth: .018 on the last row. 64 of the marks here have more than one accepted answer; on 7 of them the two main readers put a different one first, and either counts. No sentence had to be left out.
+- The 75 working sentences give .882 on the last row (.823 to .933).
+
+**3. How the key changed.** The third reader went through its 216 cases again, and through 88 sentences found by their words alone, where both main readers might have agreed against a new entry (45, 46, 49, 52, 54).
+- 32 of 1,737 marks changed, in all pools and parts: entry 56 changed 17, entry 50 five, entry 46 four, entry 49 three, and entries 52, 53 and 54 one each. Four of the 32 came from the word search.
+- All 17 of entry 56's changes add a second accepted answer, so the key is more lenient there.
+- The wiki accepted five readings where the sheet was silent; they stand in the sheet after entry 57. One mark had its two answers turned round to fit the fourth.
+- **Scorer:** CodAM refused three versions, for eleven faults in all, before any score was run. Each was repaired with a plant, and it accepted 5acf5da.
+
+**4. Limits.** Those of sec. 138 (3), with two more. The word search covers only the five entries named, so an agreed error against another new entry is not caught. The third reader disagreed with five marks under entries that did not change and left them alone. Owed at the next version: a change of first answer only should keep the old first answer in the record (none of the 32 is of that kind).
+
+**5. Set point 1** is as named in sec. 138 (4): the folds held since 2026-12-18 and the 13 purpose-clause records, scored once, under this key and scorer, against 9c2cefc.
